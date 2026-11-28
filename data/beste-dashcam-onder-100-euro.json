@@ -15,7 +15,7 @@
   ],
   "ico": "🚗",
   "color": "#b91c1c",
-  "updated": "2026-11-27",
+  "updated": "2026-11-28",
   "published": "2026-11-26",
   "google_wacht": true,
   "reviews_total": "",
@@ -42,7 +42,7 @@
     },
     {
       "h": "Gps: wanneer heb je het nodig?",
-      "p": "Gps legt je snelheid en locatie vast bij elke opname. Dat is nuttig als je bij een verzekeraar wilt aantonen hoe hard je reed en waar het gebeurde. In deze lijst noemen zes van de tien modellen gps: de VIOFO A119 V3, de AZDome M330 Max en M300S, de RedTiger F9 Dual en F9 Lite en de Mio MiVue J35. De Mio gebruikt de gps ook voor flitspaalwaarschuwingen. Bij de vier overige modellen wordt gps op de bol-pagina niet genoemd."
+      "p": "Gps legt je snelheid en locatie vast bij elke opname. Dat is nuttig als je bij een verzekeraar wilt aantonen hoe hard je reed en waar het gebeurde. In deze lijst noemen zes van de tien modellen gps: de VIOFO A119 V3, de AZDome M330 Max en M300S, de AZDome M350 4CH, de RedTiger F9 Lite en de Mio MiVue J35. De Mio gebruikt de gps ook voor flitspaalwaarschuwingen. Bij de vier overige modellen wordt gps op de bol-pagina niet genoemd."
     },
     {
       "h": "Parkeerstand kost bijna altijd extra",
@@ -50,7 +50,7 @@
     },
     {
       "h": "Vergeet de geheugenkaart niet",
-      "p": "Een dashcam neemt op een microSD-kaart op en overschrijft de oudste beelden als de kaart vol is. Bij de AZDome M300S zit een kaart van 64 GB in de doos, bij de twee RedTigers een kaart van 32 GB. Bij de andere modellen koop je de kaart los. Let op de maximale grootte: de Botslab HK30 Pro gaat tot 128 GB, de VIOFO A119 V3 en de DDPAI N2 tot 256 GB. Kies een kaart die geschikt is voor continu opnemen, vaak verkocht als high endurance."
+      "p": "Een dashcam neemt op een microSD-kaart op en overschrijft de oudste beelden als de kaart vol is. Bij de AZDome M300S en de AZDome M350 4CH zit een kaart van 64 GB in de doos, bij de RedTiger F9 Lite een kaart van 32 GB. Bij de andere modellen koop je de kaart los. Let op de maximale grootte: de Botslab HK30 Pro gaat tot 128 GB, de VIOFO A119 V3 en de DDPAI N2 tot 256 GB. Kies een kaart die geschikt is voor continu opnemen, vaak verkocht als high endurance."
     }
   ],
   "faq": [
@@ -68,7 +68,7 @@
     },
     {
       "q": "Heeft een goedkope dashcam gps?",
-      "a": "Vanaf ongeveer 70 euro wel. De AZDome M330 Max van rond 70 euro heeft gps, net als de RedTiger F9 Lite, de Mio MiVue J35, de RedTiger F9 Dual, de AZDome M300S en de VIOFO A119 V3. Bij de goedkoopste modellen wordt gps niet genoemd."
+      "a": "Vanaf ongeveer 70 euro wel. De AZDome M330 Max van rond 70 euro heeft gps, net als de RedTiger F9 Lite, de Mio MiVue J35, de AZDome M350 4CH, de AZDome M300S en de VIOFO A119 V3. Bij de goedkoopste modellen wordt gps niet genoemd."
     },
     {
       "q": "Werkt de parkeerstand zonder extra kabel?",
@@ -76,7 +76,7 @@
     },
     {
       "q": "Welke geheugenkaart heb je nodig voor een dashcam?",
-      "a": "Een microSD-kaart die geschikt is voor continu opnemen. Met 64 GB kom je voor de meeste ritten ruim uit. Let op de maximale grootte van de camera: 128 GB bij de Botslab HK30 Pro, 256 GB bij de VIOFO A119 V3. Bij de AZDome M300S en de RedTigers zit een kaart in de doos."
+      "a": "Een microSD-kaart die geschikt is voor continu opnemen. Met 64 GB kom je voor de meeste ritten ruim uit. Let op de maximale grootte van de camera: 128 GB bij de Botslab HK30 Pro, 256 GB bij de VIOFO A119 V3. Bij de AZDome M300S, de AZDome M350 4CH en de RedTiger F9 Lite zit een kaart in de doos."
     }
   ],
   "products": [
@@ -209,46 +209,44 @@
       "synced": "2026-11-28"
     },
     {
-      "brand": "RedTiger",
-      "name": "F9 Dual",
-      "price": 83.95,
+      "brand": "AZDome",
+      "name": "M350 4CH",
+      "price": 89.99,
       "score": 8.5,
       "label": null,
-      "reviews": "bol-score 4,4 van 5",
-      "oneliner": "4K voor, draaibare Full HD-achtercamera en 32 GB-kaart.",
+      "reviews": "bol-score 4,2 van 5",
+      "oneliner": "Vier camera's rondom, gps en een kaart van 64 GB in de doos.",
       "specs": {
-        "Resolutie": "4K voor, 1080p achter",
-        "Camera's": "Voor en achter",
-        "Beeldhoek": "170° voor, 150° achter",
-        "GPS": "Ja, ingebouwd",
-        "Parkeerstand": "Ja, met losse hardwire-kit",
-        "Max. sd-kaart": "Niet opgegeven (32 GB meegeleverd)"
+        "Resolutie": "2K voor, 3x Full HD",
+        "Camera's": "Voor, 2x interieur en achter",
+        "Beeldhoek": "170° + 170° + 150° + 150°",
+        "GPS": "Ja, in de houder",
+        "Parkeerstand": "Ja, met losse permanente voeding",
+        "Max. sd-kaart": "256 GB (64 GB meegeleverd)"
       },
       "pros": [
-        "4K-voorcamera met Sony-sensor",
-        "Achtercamera draait 360 graden",
-        "Gps en wifi met app",
-        "Geheugenkaart van 32 GB meegeleverd"
+        "Vier camera's: voor, achter en twee voor het interieur",
+        "Gps en 5 GHz wifi met app",
+        "Geheugenkaart van 64 GB meegeleverd",
+        "Scherm van 3 inch op de camera"
       ],
       "cons": [
-        "Parkeerbewaking vraagt een losse hardwire-kit",
-        "Geen scherm op de camera",
-        "Maximale kaartgrootte niet vermeld"
+        "Parkeerbewaking vraagt een losse permanente voeding",
+        "Drie van de vier camera's filmen in Full HD",
+        "Spraakbediening en handleiding zijn Engelstalig"
       ],
-      "ideal": "Wie een set voor en achter zoekt met gps en een kaart in de doos.",
-      "text": "De RedTiger F9 Dual kost bij bol rond 84 euro en is een dashcam voor en achter. De voorcamera filmt in 4K met een Sony-sensor, de achtercamera in Full HD. Die achtercamera kun je 360 graden draaien, handig om hem precies op de achterruit af te stellen. De beeldhoek is 170 graden voor en 150 graden achter. Er zit een microSD-kaart van 32 GB in de doos, zodat je meteen kunt opnemen.\n\nGps is ingebouwd en legt je locatie vast bij elke rit. Via wifi koppel je de camera aan de RedTiger-app op je telefoon. Daar bekijk, download en deel je beelden. De G-sensor zet een fragment vast zodra hij een klap voelt, zodat het niet wordt overschreven. Voor de parkeerbewaking van 24 uur heb je een hardwire-kit nodig die je apart koopt. Kopers op bol geven hem een 4,4 van 5. De camera heeft zelf geen scherm. Welke kaartgrootte hij maximaal aankan, staat niet op de bol-pagina. Met 32 GB loopt de kaart bij 4K-opnames wel snel vol, waarna de oudste beelden worden overschreven.",
-      "ean": "8720892194893",
-      "rating": 4.4,
-      "bol_title": "RedTiger F9 Dual Dashcam voor auto - Ultra 4K & 1080P - Voor en Achter Camera - WiFi en GPS - met App - Sony Sensor - Nachtzicht - Parkeerbewaking - G Sensor - Loop opname - Full HD achter camera - Met 32GB SD Kaart",
-      "url": "https://www.bol.com/nl/nl/p/redtiger-f9-dual-dashcam-voor-auto-ultra-4k-1080p-voor-en-achter-camera-wifi-en-gps-met-app-sony-sensor-nachtzicht-parkeerbewaking-g-sensor-loop-opname-full-hd-achter-camera-met-32gb-sd-kaart/9300000171179989/",
-      "image": "https://media.s-bol.com/JrWBBxzO1kLv/NZzpLL/550x550.jpg",
+      "ideal": "Wie voor, achter en in de auto wil filmen, bijvoorbeeld taxichauffeurs of wie bang is voor parkeerschade.",
+      "text": "De AZDome M350 4CH kost bij bol rond 90 euro en filmt met vier camera's tegelijk. De voorcamera neemt op in 2K, de drie andere in Full HD: twee camera's voor het interieur en de zijkanten en een losse achtercamera aan een kabel van 6 meter. Infraroodlicht van 940 nanometer helpt bij opnames in het donker. Er zit een microSD-kaart van 64 GB in de doos en de camera ondersteunt kaarten tot 256 GB.\n\nGps zit in de houder en legt snelheid en locatie vast. Via 5 GHz wifi koppel je de camera aan de AZDome-app om beelden te bekijken en te downloaden. De G-sensor zet een fragment vast zodra hij een klap voelt. Volgens AZDome werkt hij met een supercondensator en met Apple Zoek mijn. Voor de parkeerstand heb je de losse permanente voeding JYX05 nodig. Kopers op bol geven hem een 4,2 van 5. Bedenk dat vier camera's de kaart sneller vullen en dat alleen de voorcamera 2K haalt. Wil je vooral scherp beeld van de weg, dan is een 4K-set zoals de M300S logischer.",
+      "ean": "6973888262904",
+      "bol_title": "AZDome M350 4CH 360 graden dashcam voor auto - Twee interieur camera's en achtercamera - 2K + 3x Full HD resolutie - Wifi en GPS - Night vision - Parkeerbeveiliging - 64gb Micro SD kaart - 3,0 inch LCD scherm - 170 + 170 + 150 + 150 graden kijkhoek",
+      "url": "https://www.bol.com/nl/nl/p/azdome-m350-4ch-dashcam-2k-3x-full-hd-wifi-gps-64gb/9300000361281156/",
+      "image": "https://media.s-bol.com/R9zQqAPOrRnR/2xm7pNz/550x573.jpg",
+      "rating": 4.2,
       "ph": {
-        "2026-11-26": 83.95,
-        "2026-11-27": 83.95,
-        "2026-11-28": 83.95
+        "2026-11-28": 89.99
       },
-      "low_price": 83.95,
-      "ph_ean": "8720892194893",
+      "low_price": 89.99,
+      "ph_ean": "6973888262904",
       "synced": "2026-11-28"
     },
     {
@@ -367,7 +365,7 @@
         "Maximale kaartgrootte niet vermeld"
       ],
       "ideal": "Wie een compacte 4K-camera voor alleen voor met gps zoekt.",
-      "text": "De RedTiger F9 Lite kost bij bol rond 79 euro en is een dashcam voor alleen de voorruit. Hij filmt in 4K met 3840 bij 2160 pixels en 30 beelden per seconde, met een Sony-sensor en een groothoeklens van 170 graden. Gps is aanwezig: snelheid en locatie worden bij elke opname opgeslagen. Er zit bovendien een microSD-kaart van 32 GB in de doos.\n\nDe camera is klein en past achter je binnenspiegel. Via wifi en de RedTiger-app bekijk je livebeeld, download je fragmenten en pas je instellingen aan. Het rijhulpsysteem ADAS geeft waarschuwingen onderweg. De G-sensor zet beelden vast bij een klap, terwijl loop recording de oudste opnames overschrijft als de kaart vol is. Voor de parkeermodus van 24 uur heb je een hardwire-kit van RedTiger nodig, die je los koopt. RedTiger geeft 18 maanden garantie. Op deze bol-pagina staat nog geen beoordeling van kopers. De maximale kaartgrootte staat niet op de bol-pagina. Wil je ook achter filmen, dan is de F9 Dual op plek 4 de set van hetzelfde merk.",
+      "text": "De RedTiger F9 Lite kost bij bol rond 79 euro en is een dashcam voor alleen de voorruit. Hij filmt in 4K met 3840 bij 2160 pixels en 30 beelden per seconde, met een Sony-sensor en een groothoeklens van 170 graden. Gps is aanwezig: snelheid en locatie worden bij elke opname opgeslagen. Er zit bovendien een microSD-kaart van 32 GB in de doos.\n\nDe camera is klein en past achter je binnenspiegel. Via wifi en de RedTiger-app bekijk je livebeeld, download je fragmenten en pas je instellingen aan. Het rijhulpsysteem ADAS geeft waarschuwingen onderweg. De G-sensor zet beelden vast bij een klap, terwijl loop recording de oudste opnames overschrijft als de kaart vol is. Voor de parkeermodus van 24 uur heb je een hardwire-kit van RedTiger nodig, die je los koopt. RedTiger geeft 18 maanden garantie. Op deze bol-pagina staat nog geen beoordeling van kopers. De maximale kaartgrootte staat niet op de bol-pagina. Wil je ook achter filmen, kijk dan naar de AZDome M300S of de DDPAI N2 Dual uit deze lijst.",
       "ean": "5905156108424",
       "bol_title": "Redtiger - F9 Lite - Dashcam",
       "url": "https://www.bol.com/nl/nl/p/redtiger-f9-lite-dashcam/9300000397007742/",
@@ -508,6 +506,14 @@
       "low_price": 44.99,
       "ph_ean": "6973888261808",
       "synced": "2026-11-28"
+    }
+  ],
+  "wissels": [
+    {
+      "d": "2026-11-28",
+      "uit": "RedTiger F9 Dual",
+      "in": "AZDome M350 4CH",
+      "waarom": "niet meer leverbaar bij bol"
     }
   ]
 }

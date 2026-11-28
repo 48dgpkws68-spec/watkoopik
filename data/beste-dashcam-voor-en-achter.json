@@ -14,7 +14,7 @@
   ],
   "ico": "🚗",
   "color": "#b91c1c",
-  "updated": "2026-10-19",
+  "updated": "2026-11-28",
   "reviews_total": "3.000",
   "intro": "Een dashcam voor en achter legt niet alleen vast wat er voor je gebeurt, maar ook wie er achterop je bumper knalt. Bij kop-staartbotsingen is dat vaak het beeld dat telt. Wij vergeleken dual-channel dashcams op de resolutie van beide camera's, nachtzicht, GPS, parkeerstand en de ervaringen van kopers op bol. In deze lijst staan alleen modellen met een achtercamera in de doos, van een voordelige 70mai-set tot een BlackVue met cloudmeldingen.",
   "verdict": "De VIOFO A229 Pro 2CH is de beste dashcam voor en achter: 4K voor, 2K achter en uitstekend nachtbeeld voor een redelijke prijs. De 70mai A800SE Set is de beste prijs-kwaliteit omdat je voor rond de 140 euro een complete 4K-set met GPS krijgt. De BlackVue DR970X-2CH Plus II is de beste premium keuze dankzij cloudmeldingen en een bijna onzichtbare montage. Wil je ook het interieur filmen, kies dan de Vantrue N4 Pro S.",
@@ -743,82 +743,43 @@
     },
     {
       "brand": "VIOFO",
-      "name": "A329S 2CH",
-      "price": 359.95,
-      "score": 8.8,
+      "name": "A329 2CH",
+      "price": 369.95,
+      "score": 8.0,
       "label": null,
-      "reviews": "bol-score 4,5 van 5",
+      "reviews": "bol-score 4,0 van 5",
       "oneliner": "4K met 60 fps en WiFi 6 voor de veeleisende rijder.",
       "specs": {
         "Resolutie": "4K 60 fps voor, 2K achter",
         "Camera's": "Voor en achter",
-        "Nachtzicht": "Sony STARVIS 2, HDR",
-        "GPS": "Ja, in houder",
-        "Parkeerstand": "Ja, met hardwire-kit"
+        "Nachtzicht": "Sony STARVIS 2",
+        "GPS": "Ja, module meegeleverd",
+        "Parkeerstand": "Ja"
       },
       "pros": [
         "4K bij 60 beelden per seconde",
-        "Zeer snelle WiFi 6 voor grote bestanden",
-        "2K achtercamera",
-        "Supercondensator"
+        "WiFi 6 voor het snel overzetten van grote bestanden",
+        "2K achtercamera met STARVIS 2",
+        "Kaarten tot 512 GB en aansluiting voor een externe SSD"
       ],
       "cons": [
         "Duur ten opzichte van de A229 Pro",
+        "Bol-score van 4,0 is lager dan bij de andere VIOFO-modellen",
         "Grote bestanden vragen een snelle geheugenkaart"
       ],
-      "ideal": "Wie het allerscherpste vloeiende beeld wil zonder naar BlackVue-prijzen te gaan.",
-      "text": "De VIOFO A329S 2CH is het topmodel van VIOFO en de enige in deze lijst die 4K filmt bij 60 beelden per seconde. Dat geeft vloeiend beeld waarin je bij snelweg-snelheid makkelijker een kenteken uit een losse frame haalt. Achter zit een 2K-camera met STARVIS 2, net als bij de A229 Pro. Het geheel voelt degelijk en de houder met GPS klikt stevig vast.\n\nOmdat 4K bij 60 fps veel data oplevert, heeft VIOFO WiFi 6 ingebouwd. Clips van een paar minuten staan daardoor in seconden op je telefoon. Je hebt wel een snelle geheugenkaart van goede kwaliteit nodig. Net als bij de andere VIOFO-modellen werkt de parkeerstand met een losse hardwire-kit. Kopers op bol geven gemiddeld een 4,5. Voor de meeste mensen is de A229 Pro genoeg, maar wil je het maximale uit een dashcam voor en achter halen, dan is dit het model.",
-      "ean": "6972147075101",
-      "bol_title": "VIOFO A329S 2CH - Dashcam - 4K 60FPS Voorcamera & 2K Achtercamera - Sony STARVIS 2 Nachtzicht - GPS - WiFi 6 - Parkeermodus - HDR Beeldkwaliteit - ANWB Test winnaar - 2025",
-      "url": "https://www.bol.com/nl/nl/p/viofo-a329s-2ch-4k-60fps-dashcam-inclusief-cpl-filter-en-achtercamera-anwb-test-winnaar-2025/9300000247388838/",
-      "image": "https://media.s-bol.com/q1JNGNRRNW2p/nZpjJ2l/550x537.jpg",
-      "synced": "2026-11-28",
+      "ideal": "Wie het vloeiendste 4K-beeld wil zonder naar BlackVue-prijzen te gaan.",
+      "text": "De VIOFO A329 2CH is het model uit 2024 en de enige in deze lijst die 4K filmt bij 60 beelden per seconde. Dat geeft vloeiend beeld waarin je bij snelwegsnelheid makkelijker een kenteken uit een los beeld haalt. Achter zit een 2K-camera. Volgens bol hebben beide camera's een Sony STARVIS 2-sensor voor helder beeld bij weinig licht. De gps-module zit in de doos en legt locatie en snelheid vast.\n\nOmdat 4K bij 60 fps veel data oplevert, heeft VIOFO WiFi 6 ingebouwd om clips snel naar je telefoon te zetten. De camera ondersteunt microSD-kaarten tot 512 GB en je kunt een externe SSD aansluiten. Bol noemt een parkeermodus die reageert op beweging of een klap. Kopers op bol geven gemiddeld een 4,0, lager dan de 4,7 van de A229 Pro. Dit model vervangt de nieuwere A329S 2CH, die bij bol niet meer leverbaar is. Voor de meeste mensen is de A229 Pro genoeg en ruim 100 euro goedkoper. Wil je per se 60 beelden per seconde, dan is dit het model.",
+      "ean": "6972147074647",
+      "bol_title": "VIOFO A329 2CH - Dashcam - 4K 60 fps - 2024",
+      "url": "https://www.bol.com/nl/nl/p/viofo-a329-2ch-dashcam-4k-60-fps-2024/9300000196530476/",
+      "image": "https://media.s-bol.com/JnYyzR9J8Qjl/1wqQ7Y0/550x422.jpg",
+      "rating": 4.0,
       "ph": {
-        "2026-10-19": 379.95,
-        "2026-10-20": 379.95,
-        "2026-10-21": 379.95,
-        "2026-10-23": 379.95,
-        "2026-10-24": 379.95,
-        "2026-10-25": 379.95,
-        "2026-10-26": 379.95,
-        "2026-10-27": 379.95,
-        "2026-10-28": 379.95,
-        "2026-10-29": 379.95,
-        "2026-10-30": 379.95,
-        "2026-10-31": 379.95,
-        "2026-11-01": 379.95,
-        "2026-11-02": 379.95,
-        "2026-11-03": 379.95,
-        "2026-11-04": 379.95,
-        "2026-11-05": 379.95,
-        "2026-11-06": 379.95,
-        "2026-11-07": 379.95,
-        "2026-11-08": 379.95,
-        "2026-11-09": 379.95,
-        "2026-11-10": 379.95,
-        "2026-11-11": 379.95,
-        "2026-11-12": 379.95,
-        "2026-11-13": 379.95,
-        "2026-11-14": 379.95,
-        "2026-11-16": 379.95,
-        "2026-11-17": 379.95,
-        "2026-11-18": 379.95,
-        "2026-11-19": 379.95,
-        "2026-11-20": 379.95,
-        "2026-11-21": 379.95,
-        "2026-11-22": 379.95,
-        "2026-11-23": 379.95,
-        "2026-11-24": 359.95,
-        "2026-11-25": 359.95,
-        "2026-11-26": 359.95,
-        "2026-11-27": 359.95,
-        "2026-11-28": 359.95
+        "2026-11-28": 369.95
       },
-      "low_price": 359.95,
-      "ph_ean": "6972147075101",
-      "rating": 4.5,
-      "prev_price": 379.95,
-      "prev_date": "2026-11-23"
+      "low_price": 369.95,
+      "ph_ean": "6972147074647",
+      "synced": "2026-11-28"
     }
   ],
   "guide": [
@@ -876,5 +837,13 @@
   "published": "2026-10-19",
   "rel": [
     "beste-dashcam-onder-100-euro"
+  ],
+  "wissels": [
+    {
+      "d": "2026-11-28",
+      "uit": "VIOFO A329S 2CH",
+      "in": "VIOFO A329 2CH",
+      "waarom": "niet meer leverbaar bij bol, vervangen door het vorige model uit dezelfde serie"
+    }
   ]
 }

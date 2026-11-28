@@ -15,7 +15,7 @@
   ],
   "ico": "📺",
   "color": "#1b3fb3",
-  "updated": "2026-11-27",
+  "updated": "2026-11-28",
   "published": "2026-11-22",
   "google_wacht": true,
   "reviews_total": "",
@@ -292,46 +292,6 @@
       "synced": "2026-11-28"
     },
     {
-      "brand": "Sony",
-      "name": "BRAVIA 3 II 55 inch",
-      "price": 749.0,
-      "score": 8.5,
-      "label": null,
-      "reviews": "bol-score 5,0 van 5",
-      "oneliner": "Sony-beeldverwerking met 120 Hz en Google TV voor 749 euro.",
-      "specs": {
-        "Paneel": "LED (direct-led)",
-        "Verversing": "120 Hz",
-        "HDR": "Dolby Vision",
-        "Smart-tv": "Google TV",
-        "Stroomverbruik (SDR)": "klasse G (EU-label)"
-      },
-      "pros": [
-        "XR-processor van Sony voor natuurlijk beeld",
-        "100 Hz-paneel, games tot 120 Hz met VRR",
-        "Google TV met alle Nederlandse apps",
-        "Dolby Vision en Dolby Atmos"
-      ],
-      "cons": [
-        "Geen Mini LED of OLED, dus minder diep zwart",
-        "Speakers van 20 watt",
-        "Energielabel G"
-      ],
-      "ideal": "Wie veel sport en gewone tv kijkt en de rustige beeldstijl van Sony wil zonder OLED-prijs.",
-      "text": "De Sony BRAVIA 3 II is het instapmodel van Sony uit 2026 en kost in 55 inch 749 euro. Het is een led-tv met directe achtergrondverlichting, zonder Mini LED of OLED. Wat je wel krijgt is de XR-processor van Sony. Die staat bekend om natuurlijke huidtinten en rustige bewegingsweergave, iets wat bij voetbal en schaatsen opvalt. Het paneel ververst op 100 Hz en gaat volgens bol tot 120 Hz.\n\nVoor gamers noemt bol HDMI 2.1 met VRR en vier HDMI-aansluitingen. Hoeveel daarvan de volle snelheid aankunnen, staat er niet bij. Dolby Vision en Dolby Atmos zijn aanwezig en Google TV heeft alle Nederlandse streamingdiensten. De bol-score is 5,0 van 5. Het zwart is minder diep dan bij de OLED- en Mini LED-tv's in deze lijst en de speakers leveren 20 watt. Het energielabel is G, dus zuinig is hij niet. Kies de Sony om de beeldverwerking. Wil je voor minder geld meer helderheid, dan is de Samsung UE55M82HA met Mini LED het alternatief.",
-      "rating": 5.0,
-      "ean": "4548736177703",
-      "bol_title": "Sony BRAVIA 3 II - 55 inch - 4K LED - 120Hz - 2026",
-      "url": "https://www.bol.com/nl/nl/p/sony-bravia-3-ii-55-inch-4k-led-2026/9300000269397858/",
-      "image": "https://media.s-bol.com/REoYAxB8glBq/J8gVxYy/550x338.jpg",
-      "ph": {
-        "2026-11-27": 749.0
-      },
-      "low_price": 749.0,
-      "ph_ean": "4548736177703",
-      "synced": "2026-11-28"
-    },
-    {
       "brand": "Samsung",
       "name": "UE55M82HA",
       "price": 619.0,
@@ -467,6 +427,46 @@
       "synced": "2026-11-28",
       "prev_price": 648.99,
       "prev_date": "2026-11-23"
+    },
+    {
+      "brand": "Sony",
+      "name": "BRAVIA 2 II 55 inch",
+      "price": 599.0,
+      "score": 8.1,
+      "label": null,
+      "reviews": "bol-score 4,5 van 5",
+      "oneliner": "Sony-beeldverwerking en Google TV, maar een gewoon led-paneel.",
+      "specs": {
+        "Paneel": "LED",
+        "Verversing": "60 Hz",
+        "HDR": "HDR10, HLG",
+        "Smart-tv": "Google TV",
+        "Stroomverbruik (SDR)": "65 W · klasse E (EU-label)"
+      },
+      "pros": [
+        "Natuurlijke kleuren en goede opschaling",
+        "Google TV met alle apps",
+        "Dolby Atmos en DTS:X",
+        "Vier HDMI-poorten"
+      ],
+      "cons": [
+        "Geen Mini LED of quantum dots",
+        "60 Hz en geen Dolby Vision",
+        "Je betaalt vooral voor het merk"
+      ],
+      "ideal": "Wie aan Sony hecht en vooral gewone tv, nieuws en series kijkt.",
+      "text": "De Sony BRAVIA 2 II neemt de plek in van de BRAVIA 3 II, die bij bol in 55 inch niet meer te bestellen is. Het is de instap-tv van Sony en kost 599 euro. Sony staat bekend om natuurlijke kleuren en goede beeldverwerking. De 4K X-Reality PRO-techniek schaalt HD-zenders op, waardoor gewone tv er rustig en scherp uitziet. Huidtinten blijven realistisch, ook bij sport en talkshows.\n\nGoogle TV geeft je alle apps en Chromecast. Dolby Atmos en DTS:X zitten erin en er zijn vier HDMI-poorten. Toch moet je eerlijk vergelijken. Voor ongeveer 30 euro meer koop je de Hisense 55E8S, een Mini LED met 144 Hz en Dolby Vision. De Sony heeft een gewoon led-paneel, draait op 60 Hz en ondersteunt alleen HDR10 en HLG. Voor gamen op 120 beelden per seconde of films in een donkere kamer is hij daardoor de minste keus van deze tien. Kijk je vooral nieuws, voetbal op tv en series bij daglicht, dan doet hij dat prima en heb je de degelijke afwerking van Sony.",
+      "ean": "4548736180048",
+      "rating": 4.5,
+      "bol_title": "Sony BRAVIA 2 II - 55 inch - 4K LED - 2026",
+      "url": "https://www.bol.com/nl/nl/p/sony-bravia-2-ii-55-inch-4k-led-2026/9300000269397849/",
+      "image": "https://media.s-bol.com/JmKAqgNKLOvo/kZDj3mK/550x346.jpg",
+      "ph": {
+        "2026-11-28": 599.0
+      },
+      "low_price": 599.0,
+      "ph_ean": "4548736180048",
+      "synced": "2026-11-28"
     }
   ],
   "guide": [
@@ -484,7 +484,7 @@
     },
     {
       "h": "HDR: Dolby Vision of HDR10+",
-      "p": "Netflix, Disney+ en Apple TV+ gebruiken vooral Dolby Vision, Prime Video ook HDR10+. TCL, Philips en Xiaomi ondersteunen allebei. LG, Hisense en Sony hebben Dolby Vision. Samsung gebruikt alleen HDR10+. Op een felle Mini LED merk je het verschil minder dan op een donkere tv, maar wie veel Netflix kijkt, heeft het liefst Dolby Vision."
+      "p": "Netflix, Disney+ en Apple TV+ gebruiken vooral Dolby Vision, Prime Video ook HDR10+. TCL, Philips en Xiaomi ondersteunen allebei. LG en Hisense hebben Dolby Vision. De Sony BRAVIA 2 II heeft het niet. Samsung gebruikt alleen HDR10+. Op een felle Mini LED merk je het verschil minder dan op een donkere tv, maar wie veel Netflix kijkt, heeft het liefst Dolby Vision."
     },
     {
       "h": "Software: Google TV, webOS, Tizen, VIDAA of Titan OS",
@@ -522,6 +522,12 @@
     }
   ],
   "wissels": [
+    {
+      "d": "2026-11-28",
+      "uit": "Sony BRAVIA 3 II 55 inch",
+      "in": "Sony BRAVIA 2 II 55 inch",
+      "waarom": "55 inch niet meer leverbaar bij bol, het instapmodel van Sony wel"
+    },
     {
       "d": "2026-11-27",
       "uit": "Sony Bravia 5 55 inch",

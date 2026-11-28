@@ -246,46 +246,42 @@
     },
     {
       "brand": "De'Longhi",
-      "name": "Radia S TRRS0715 1500 W",
-      "price": 119.99,
+      "name": "Radia S TRRS0920 2000 W",
+      "price": 143.0,
       "score": 8.7,
       "label": null,
-      "reviews": "bol-score 4,5 van 5",
-      "oneliner": "Degelijke olieradiator van 1500 watt met zeven brede elementen.",
+      "reviews": "bol-score 4,3 van 5",
+      "oneliner": "Degelijke olieradiator van 2000 watt met negen elementen.",
       "specs": {
-        "Vermogen": "1500 W",
-        "Vorm": "7 brede elementen",
+        "Vermogen": "2000 W",
+        "Vorm": "9 elementen",
         "Bediening": "Draaiknop",
         "Timer": "Nee",
-        "Indicatie ruimte": "tot 45 m³, ca. 18 m²"
+        "Indicatie ruimte": "tot 60 m³, ca. 24 m²"
       },
       "pros": [
-        "Elementen 35 procent breder dan bij een traditionele radiator",
+        "Negen elementen en 2000 watt voor kamers tot ongeveer 24 m²",
         "Drie warmtestanden en een regelbare thermostaat",
-        "Vorstvrijstand",
-        "Weegt 9,9 kilo en staat op zwenkwielen"
+        "Vorstvrijstand en oververhittingsbeveiliging",
+        "Zwenkwielen en handvatten"
       ],
       "cons": [
         "Geen timer en geen display",
-        "Met 1500 W te licht voor een grote woonkamer"
+        "Met 12,2 kilo vrij zwaar"
       ],
-      "ideal": "Wie een betrouwbare olieradiator van een gevestigd merk zoekt voor een kleinere kamer, zonder app of display.",
-      "text": "De De'Longhi Radia S TRRS0715 is een olieradiator van 1500 watt met zeven verwarmingselementen. Volgens De'Longhi zijn die 35 procent breder dan bij een traditionele olieradiator, waardoor de warmte sneller door de kamer wordt verspreid. De fabrikant noemt hem geschikt voor ruimtes tot 45 kubieke meter. Bij een gewoon plafond is dat een kamer van ongeveer 18 vierkante meter, zoals een slaapkamer of werkkamer. Voor een grote woonkamer kies je beter een model van 2000 of 2500 watt uit deze lijst.\n\nDe bediening is eenvoudig. Je kiest een van de drie warmtestanden en stelt met een draaiknop de thermostaat in. Er is ook een vorstvrijstand. Een timer, display of app heeft hij niet, dus voor schema's kijk je beter naar de Duux of de Mill. Met 9,9 kilo is hij een stuk lichter dan de meeste radiatoren van 2500 watt en dankzij het handvat en de zwenkwielen verplaats je hem makkelijk. Kopers op bol geven hem een 4,5 van 5.",
-      "ean": "8004399850743",
-      "rating": 4.5,
-      "bol_title": "De'Longhi TRRS0715 - Elektrische Radiatoren Thermostaat",
-      "url": "https://www.bol.com/nl/nl/p/de-longhi-radia-s-trrs0715-oliegevulde-radiator-kachel/9200000047912674/",
-      "image": "https://media.s-bol.com/m40PJLqE46G0/Mj98lwR/454x840.jpg",
+      "ideal": "Wie een betrouwbare olieradiator van een gevestigd merk zoekt voor een middelgrote kamer, zonder app of display.",
+      "text": "De De'Longhi Radia S TRRS0920 is een olieradiator van 2000 watt met negen verwarmingselementen. De fabrikant noemt hem geschikt voor ruimtes tot 60 kubieke meter. Bij een gewoon plafond is dat een kamer van ongeveer 24 vierkante meter, zoals een ruime slaapkamer of een kleinere woonkamer. De'Longhi schrijft erbij dat hij bedoeld is voor goed geïsoleerde ruimtes of voor incidenteel gebruik. Voor een grote woonkamer kies je beter een model van 2500 watt uit deze lijst.\n\nDe bediening is eenvoudig. Je kiest een van de drie warmtestanden en stelt met een draaiknop de thermostaat in. Er is ook een vorstvrijstand en een beveiliging tegen oververhitting. Een timer, display of app heeft hij niet, dus voor schema's kijk je beter naar de Duux of de Mill. Met 12,2 kilo is hij niet licht, maar dankzij de handvatten en de zwenkwielen verplaats je hem makkelijk. Kopers op bol geven hem een 4,3 van 5.",
+      "ean": "8004399850798",
+      "bol_title": "De'Longhi TRRS0920 Oliegevulde Radiator",
+      "url": "https://www.bol.com/nl/nl/p/de-longhi-radia-s-trrs0920-oliegevulde-radiator-kachel/9200000047912660/",
+      "image": "https://media.s-bol.com/vgKVK5ZBAxR8/550x550.jpg",
       "ph": {
-        "2026-11-26": 131.99,
-        "2026-11-27": 119.99,
-        "2026-11-28": 119.99
+        "2026-11-28": 143.0
       },
-      "low_price": 119.99,
-      "ph_ean": "8004399850743",
-      "synced": "2026-11-28",
-      "prev_price": 131.99,
-      "prev_date": "2026-11-26"
+      "low_price": 143.0,
+      "ph_ean": "8004399850798",
+      "rating": 4.3,
+      "synced": "2026-11-28"
     },
     {
       "brand": "Mill",
@@ -709,6 +705,12 @@
   "published": "2026-10-20",
   "noindex": true,
   "wissels": [
+    {
+      "d": "2026-11-28",
+      "uit": "De'Longhi Radia S TRRS0715 1500 W",
+      "in": "De'Longhi Radia S TRRS0920 2000 W",
+      "waarom": "niet meer leverbaar bij bol, vervangen door het grotere model uit dezelfde serie"
+    },
     {
       "d": "2026-11-26",
       "uit": "De'Longhi Olieradiator V551225.BG 2500 W",
