@@ -13,6 +13,14 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-cadeau-1-jarige | speelgoed | speelgoed 1 jaar | De 10 beste cadeaus voor 1-jarigen van 2026 | 🧸
 [x] beste-speelkeuken | speelgoed | speelkeuken | De 10 beste speelkeukens van 2026 | 🍳
 [x] beste-playmobil | speelgoed | playmobil | De 10 beste Playmobil-sets van 2026 | 🏰
+# weekrapport 29 nov 2026 (Black Friday-week t/m 1 dec: eerst dure producten; vanaf 2 dec gaan de open speelgoed- en cadeauregels verderop weer voor). 34 bol-orders en 184,85 euro commissie in 7 dagen: tv's (Philips 55 inch, Samsung 50 inch, LG 43 inch), robotstofzuigers met dweil (3x Dreame L10s Ultra van 289 euro + eufy), kunstkerstboom 210 cm (26 bol-kliks, 2x Triumph Tree van 179 euro), sfeerhaard en oliegevulde radiator.
+[ ] beste-robotstofzuiger-met-dweilfunctie-onder-400-euro | huishouden | robotstofzuiger met dweilfunctie onder 400 euro | De 10 beste robotstofzuigers met dweilfunctie onder 400 euro van 2026 | 🤖
+[ ] beste-tv-55-inch-onder-600-euro | elektronica | 55 inch tv onder 600 euro | De 10 beste tv's van 55 inch onder 600 euro van 2026 | 📺
+[ ] beste-kunstkerstboom-onder-200-euro | wonen | kunstkerstboom onder 200 euro | De 10 beste kunstkerstbomen onder 200 euro van 2026 | 🎄
+[ ] beste-kunstkerstboom-met-verlichting-240-cm | wonen | kunstkerstboom met verlichting 240 cm | De 10 beste kunstkerstbomen met verlichting van 240 cm van 2026 | 🎄
+[ ] beste-elektrische-openhaard-vrijstaand | wonen | elektrische sfeerhaard vrijstaand | De 10 beste vrijstaande elektrische sfeerhaarden van 2026 | 🔥
+[ ] beste-oliegevulde-radiator-met-thermostaat | wonen | oliegevulde radiator met thermostaat | De 10 beste oliegevulde radiatoren met thermostaat van 2026 | 🔥
+
 # weekrapport 22 nov 2026 (Black Friday-week, geen goedkope cadeaus): boxspring (24 bol-kliks), kerstbomen (41 kliks + 2 Everlands-orders), tv-cluster (~75 kliks), luchtreiniger (Philips-order + Search Console), dekbedden (21 kliks). Boxspring-regels hierheen verplaatst, niets verwijderd.
 [ ] beste-elektrische-boxspring | slapen | elektrische boxspring | De 10 beste elektrische boxsprings van 2026 | 🛏️
 [x] beste-boxspring-180x200 | slapen | boxspring 180x200 | De 10 beste boxsprings van 180x200 van 2026 | 🛏️
