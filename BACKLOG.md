@@ -25,6 +25,8 @@ Formaat: slug | cat | query | titel | emoji
 [ ] beste-luchtreiniger-huisstofmijt | wonen | luchtreiniger huisstofmijt | De 10 beste luchtreinigers tegen huisstofmijt van 2026 | 🌬️
 [ ] beste-tv-beugel | elektronica | tv muurbeugel | De 10 beste tv-muurbeugels van 2026 | 🔩
 [x] beste-dekbed-240x220 | slapen | dekbed 240x220 | De 10 beste dekbedden van 240x220 van 2026 | 🛏️ (google_wacht)
+[x] beste-qled-tv-50-inch | elektronica | qled tv 50 inch | De 10 beste QLED-tv's van 50 inch van 2026 | 📺 (google_wacht)
+[x] beste-kunstkerstboom-210-cm-onder-100-euro | wonen | kunstkerstboom 210 cm | De 10 beste kunstkerstbomen van 210 cm onder 100 euro van 2026 | 🎄 (google_wacht)
 
 # Verbeterronde 19 nov 2026: boxspring is nu de best klikkende gids (21 bol-kliks bij 18 weergaven in 7 dagen, Anno 1588 Amsterdam 12 kliks) en heeft geen subgidsen; kerstboom 180 cm (open sinds 17 nov) plus deze 3 eerst
 [x] beste-kunstkerstboom-180-cm | wonen | kunstkerstboom 180 cm | De 10 beste kunstkerstbomen van 180 cm van 2026 | 🎄
