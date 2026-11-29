@@ -635,7 +635,11 @@ for g in guides:
 _used = set()
 for k in list(PRIJS):
     x = PRIJS[k]
-    if not hist_of(x["p"]): del PRIJS[k]; continue
+    # 29 nov 2026 (S25): kies de beste plek onder de vermeldingen die genoeg eigen metingen hebben. Voorheen won de beste plek ook
+    # als dat een nieuwe smalle gids met <5 meetdagen was; dan verdween de hele prijspagina (o.a. LG C5 55 inch sinds 27 nov).
+    _mh = [pp for gg, pp in x["in"] if hist_of(pp)]
+    if not _mh: del PRIJS[k]; continue
+    x["p"] = min(_mh, key=lambda pp: (pp["rank"], -len(pp.get("ph") or {})))
     s = pslug(x["p"]); s = s if s not in _used else "%s-%s" % (s, k[-4:]); _used.add(s); x["slug"] = s
 def prijs_url(p):
     x = PRIJS.get(str(p.get("ean") or ""))
@@ -1358,6 +1362,19 @@ def big_chart(h, w=640, ht=220):
     dots = "".join('<circle cx="%.1f" cy="%.1f" r="2.6" fill="currentColor"/>' % (X(d), Y(v)) for d, v in zip(h["days"], h["vals"]))
     return '<svg class="pp-chart" viewBox="0 0 %d %d" role="img" aria-label="Prijsverloop bij bol van %s tot %s">%s%s<polyline points="%s" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>%s</svg>' % (
         w, ht, e(nldate(h["first"])), e(nldate(h["days"][-1])), grid, xl, pts, dots)
+# S25 (groeimotor 29 nov 2026, uit E23): prijspagina als ChatGPT-landing. Kort antwoord in gewone taal direct onder de H1
+# (prijs nu, verschil met het gemiddelde van onze metingen, plek in de gids) met de bol-knop er meteen onder (Umami-plek
+# "prijskort"); de meetuitleg staat nu bij de grafiek. Terugdraaien = False (uitvoer dan gelijk aan voorheen).
+PRIJS_KORT_AAN = True
+def prijs_kort(p, g, h, nm):
+    s = "Kort antwoord (prijs gecontroleerd op %s): de <b>%s</b> kost nu %s bij bol." % (e(chk_date(p, g)), e(nm), eur(p["price"]))
+    laag = "de laagste was %s op %s" % (eur(h["low"]), e(nldate(h["low_day"])))
+    if h["high"] - h["low"] < 0.01: s += " Dat was hij op alle %d meetdagen sinds %s: wachten leverde tot nu toe niets op." % (h["n"], e(nldate(h["first"])))
+    elif p["price"] <= h["low"] + 0.01: s += " Dat is de laagste prijs die wij sinds %s hebben gemeten (%d meetdagen)." % (e(nldate(h["first"])), h["n"])
+    elif abs(h["rel"]) < 0.015: s += " Dat is rond het gemiddelde van onze metingen sinds %s; %s." % (e(nldate(h["first"])), laag)
+    else: s += " Dat is %s %s het gemiddelde van onze metingen sinds %s; %s." % (eur(round(abs(p["price"] - h["avg"]), 2)), "onder" if h["rel"] < 0 else "boven", e(nldate(h["first"])), laag)
+    s += ' Hij staat op nr. %d in onze <a href="../%s#p%d" data-umami-event="prijskort-gids">%s</a>.' % (p["rank"], g["url"], p["rank"], e(g["title"].lower().replace("de 10 beste", "top 10 van de beste")))
+    return '<p class="kort">%s</p>' % s
 def prijs_page(k, x):
     p, g = x["p"], x["in"][0][0]
     g = next(gg for gg, pp in x["in"] if pp is p); h = hist_of(p); nm = "%s %s" % (p["brand"], p["name"]); root = "../"
@@ -1371,7 +1388,7 @@ def prijs_page(k, x):
         elif h["rel"] <= -0.03: moment = "Hij zit nu onder zijn gemiddelde prijs, maar niet op het laagste punt: dat was %s op %s." % (eur(h["low"]), nldate(h["low_day"]))
         elif h["rel"] >= 0.03: moment = "Hij is nu duurder dan gemiddeld. De laagste prijs die wij maten was %s op %s. Geen haast? Dan loont wachten op een daling misschien." % (eur(h["low"]), nldate(h["low_day"]))
         else: moment = "De prijs zit rond het gemiddelde van onze metingen. Een echte daling van 10% of meer zie je meteen op onze aanbiedingenpagina."
-    if TODAY <= datetime.date(2026, 12, 1): moment += " Black Friday valt op 27 november: omdat wij elke dag meten, zie je hier dan of een korting echt lager is dan de weken ervoor."
+    if TODAY < datetime.date(2026, 11, 27): moment += " Black Friday valt op 27 november: omdat wij elke dag meten, zie je hier dan of een korting echt lager is dan de weken ervoor."
     days = h["days"][::-1][:30]; vals = h["vals"][::-1][:30]
     trs = "".join("<tr><td>%s</td><td><b>%s</b></td><td>%s</td></tr>" % (e(nldate(d)), eur(v), ("" if i + 1 >= len(vals) or abs(v - vals[i + 1]) < 0.01 else ("%s %s" % ("omlaag" if v < vals[i + 1] else "omhoog", eur(round(abs(v - vals[i + 1]), 2)))))) for i, (d, v) in enumerate(zip(days, vals)))
     plekken = "".join('<li>Nr. %d in de <a href="../%s#p%d">%s</a>%s</li>' % (pp["rank"], gg["url"], pp["rank"], e(gg["title"].lower().replace("de 10 beste", "top 10 van de beste")), (" · %s" % e(pp["label"])) if pp.get("label") else "") for gg, pp in sorted(x["in"], key=lambda t: t[1]["rank"]))
@@ -1380,17 +1397,20 @@ def prijs_page(k, x):
     alt = "".join('<a class="rw rv" href="../%s"><div class="rw-img">%s</div><div><h3>%s %s</h3><small>Nr. %d · nu %s</small></div><b>→</b></a>' % (
         prijs_url(q) or "%s#p%d" % (g["url"], q["rank"]), img_of(q), e(q["brand"]), e(q["name"]), q["rank"], eur(q["price"])) for q in alts)
     body = '''<div class="wrap"><nav class="crumbs"><a href="../">Home</a> › <a href="./">Prijsverloop</a> › <a href="../%s">%s</a></nav>
-<div class="ghero"><span class="kick">Prijsverloop bij bol</span><h1 class="split">%s: prijs en prijsverloop</h1><p class="intro">%s</p><p class="disc disc-top">Bevat affiliatelinks, <a href="../disclaimer.html">zo verdienen wij</a>. Alleen prijzen die wij zelf bij bol hebben gemeten, geen adviesprijzen.</p></div>
+<div class="ghero"><span class="kick">Prijsverloop bij bol</span><h1 class="split">%s: prijs en prijsverloop</h1>%s<p class="disc disc-top">Bevat affiliatelinks, <a href="../disclaimer.html">zo verdienen wij</a>. Alleen prijzen die wij zelf bij bol hebben gemeten, geen adviesprijzen.</p>%s</div>
 <div class="pp-top rv"><div class="pp-img">%s</div><div><div class="pp-now"><span>Nu bij bol</span><b>%s</b></div><p>%s</p><div style="display:flex;gap:10px;flex-wrap:wrap">%s</div><small class="muted">Prijs gecontroleerd op %s</small></div></div>
-<h2 class="rv" style="margin-top:26px">Zo bewoog de prijs</h2><div class="pp-wrap rv">%s</div>
+<h2 class="rv" style="margin-top:26px">Zo bewoog de prijs</h2>%s<div class="pp-wrap rv">%s</div>
 <h2 class="rv" style="margin-top:26px">In onze top 10's</h2><ul class="pp-in">%s</ul><p>%s</p>
 <h2 class="rv" style="margin-top:26px">Alle metingen</h2><div class="tbl"><table><thead><tr><th>Datum</th><th>Prijs bij bol</th><th>Verandering</th></tr></thead><tbody>%s</tbody></table></div>
 <h2 class="rv" style="margin-top:26px">Kenmerken</h2><div class="tbl"><table><tbody>%s</tbody></table></div>
 <div class="pc" style="margin-top:18px"><div class="pros"><h4>Pluspunten</h4><ul>%s</ul></div><div class="cons"><h4>Minpunten</h4><ul>%s</ul></div></div><p><b>Ideaal voor:</b> %s</p>
 <h2 class="rv" style="margin-top:26px">Andere modellen uit deze gids</h2><div class="rows">%s</div>
 <p class="muted" style="margin:24px 0 40px">Hoe wij meten: elke dag halen wij de prijs van alle %d producten uit onze gidsen op bij bol. Een dag zonder meting vullen we niet aan. <a href="../zo-kiezen-wij.html">Zo kiezen wij</a> · <a href="../aanbiedingen/">echte prijsdalingen</a>.</p></div>''' % (
-        g["url"], e(g["short"]), e(nm), e(intro), img_of(p), eur(p["price"]), e(moment), shop_a(p, g, "btn btn-buy magnet", "prijspagina") + amazon_a(p, g, "prijspagina"), e(chk_date(p, g)),
-        big_chart(h), plekken, e(p["oneliner"]), trs, specs, "".join("<li>%s</li>" % e(t) for t in p["pros"]), "".join("<li>%s</li>" % e(t) for t in p["cons"]), e(p["ideal"]), alt, N_PROD)
+        g["url"], e(g["short"]), e(nm),
+        prijs_kort(p, g, h, nm) if PRIJS_KORT_AAN else '<p class="intro">%s</p>' % e(intro),
+        ('<div style="margin:12px 0 4px">%s</div>' % shop_a(p, g, "btn btn-buy magnet", "prijskort")) if PRIJS_KORT_AAN else "",
+        img_of(p), eur(p["price"]), e(moment), shop_a(p, g, "btn btn-buy magnet", "prijspagina") + amazon_a(p, g, "prijspagina"), e(chk_date(p, g)),
+        ('<p>%s</p>' % e(intro)) if PRIJS_KORT_AAN else "", big_chart(h), plekken, e(p["oneliner"]), trs, specs, "".join("<li>%s</li>" % e(t) for t in p["pros"]), "".join("<li>%s</li>" % e(t) for t in p["cons"]), e(p["ideal"]), alt, N_PROD)
     url = "prijs/%s.html" % x["slug"]
     prod = {"@context": "https://schema.org", "@type": "Product", "name": nm, "brand": {"@type": "Brand", "name": p["brand"]}, "description": p["oneliner"],
             "offers": {"@type": "Offer", "price": "%.2f" % p["price"], "priceCurrency": "EUR", "url": SITE + "/" + url, "seller": {"@type": "Organization", "name": "bol"}}}
@@ -1403,6 +1423,25 @@ def prijs_page(k, x):
     ds = ("Nu %s bij bol. Op %d dagen gemeten sinds %s: laagste %s, hoogste %s. Elke dag bijgewerkt met eigen metingen." % (eur(p["price"]), h["n"], nldate(h["first"]), eur(h["low"]), eur(h["high"])))
     page(url, tt, ds, body, extra='<script type="application/ld+json">%s</script>' % json.dumps(ld, ensure_ascii=False), img=p.get("image", ""))
 for k, x in PRIJS.items(): prijs_page(k, x)
+# Verlopen prijspagina's (model staat in geen enkele gids meer of heeft te weinig metingen): noindex-doorverwijzing naar de gids uit
+# het kruimelpad, zodat een oude URL (ChatGPT haalt ze aan) geen verouderde prijs blijft tonen (29 nov 2026, S25).
+_pp_live = {"%s.html" % x["slug"] for x in PRIJS.values()} | {"index.html"}
+_pp_dir = os.path.join(OUT, "prijs")
+for _f in (sorted(os.listdir(_pp_dir)) if os.path.isdir(_pp_dir) else []):
+    if not _f.endswith(".html") or _f in _pp_live: continue
+    _old = open(os.path.join(_pp_dir, _f), encoding="utf-8").read()
+    _m = re.search(r'href="\.\./(beste/[a-z0-9-]+\.html)"', _old) or re.search(r'url=\.\./(beste/[a-z0-9-]+\.html)', _old)
+    _g = next((gg for gg in guides if _m and gg["url"] == _m.group(1)), None)
+    _to, _nm = (_g["url"], _g["title"].lower().replace("de 10 beste", "top 10 van de beste")) if _g else ("prijs/", "prijsverloop van andere modellen")
+    wr("prijs/" + _f, '''<!doctype html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prijsverloop verlopen | watkoopik</title>
+<meta name="robots" content="noindex,follow">
+<link rel="canonical" href="%s/%s">
+<script>location.replace("../%s" + location.search)</script>
+<meta http-equiv="refresh" content="0; url=../%s">
+</head><body><p>Dit model staat niet meer in onze top 10's, daarom meten wij de prijs niet meer. Bekijk de actuele <a href="../%s">%s</a>.</p></body></html>''' % (SITE, _to, _to, _to, _to, e(_nm)))
+    if "Prijsverloop verlopen" not in _old: print("let op: prijspagina %s verlopen, doorverwijzing naar %s" % (_f, _to))
 if PRIJS:
     _pl = sorted(PRIJS.values(), key=lambda x: (x["in"][0][0]["short"], x["p"]["rank"]))
     page("prijs/index.html", "Prijsverloop per model: eigen metingen bij bol | watkoopik", "Van %d populaire modellen uit onze top 10's zie je elke gemeten bol-prijs: laagste, hoogste en nu. Elke dag bijgewerkt." % len(PRIJS),

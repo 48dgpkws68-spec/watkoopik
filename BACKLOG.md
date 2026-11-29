@@ -24,7 +24,7 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-kunstkerstboom-met-verlichting-210-cm | wonen | kunstkerstboom met verlichting 210 cm | De 10 beste kunstkerstbomen met verlichting van 210 cm van 2026 | 🎄
 [ ] beste-luchtreiniger-huisstofmijt | wonen | luchtreiniger huisstofmijt | De 10 beste luchtreinigers tegen huisstofmijt van 2026 | 🌬️
 [ ] beste-tv-beugel | elektronica | tv muurbeugel | De 10 beste tv-muurbeugels van 2026 | 🔩
-[ ] beste-dekbed-240x220 | slapen | dekbed 240x220 | De 10 beste dekbedden van 240x220 van 2026 | 🛏️
+[x] beste-dekbed-240x220 | slapen | dekbed 240x220 | De 10 beste dekbedden van 240x220 van 2026 | 🛏️ (google_wacht)
 
 # Verbeterronde 19 nov 2026: boxspring is nu de best klikkende gids (21 bol-kliks bij 18 weergaven in 7 dagen, Anno 1588 Amsterdam 12 kliks) en heeft geen subgidsen; kerstboom 180 cm (open sinds 17 nov) plus deze 3 eerst
 [x] beste-kunstkerstboom-180-cm | wonen | kunstkerstboom 180 cm | De 10 beste kunstkerstbomen van 180 cm van 2026 | 🎄
@@ -383,6 +383,7 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-topper-160x200 | slapen | topper 160x200 | De 10 beste toppers van 160x200 van 2026 | 🛏️ (google_wacht)
 [x] beste-topper-140x200 | slapen | topper 140x200 | De 10 beste toppers van 140x200 van 2026 | 🛏️ (google_wacht)
 [x] beste-hoofdkussen-onder-50-euro | slapen | hoofdkussen onder 50 euro | De 10 beste hoofdkussens onder 50 euro van 2026 | 😴 (google_wacht)
+[x] beste-hoofdkussen-rugslaper | slapen | hoofdkussen voor rugslapers | De 10 beste hoofdkussens voor rugslapers van 2026 | 😴 (google_wacht)
 
 # ChatGPT-spoor 26 nov 2026 ochtend (C2: tv en kunstkerstboom)
 [x] beste-oled-tv-55-inch | elektronica | oled tv 55 inch | De 10 beste OLED-tv's van 55 inch van 2026 | 📺
