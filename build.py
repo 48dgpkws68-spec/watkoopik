@@ -1068,7 +1068,7 @@ def upgrade_tip(g):
 # K2 (groeimotor, 21 nov 2026): budgetregel op de tv-inchgidsen en maatregel op de tv-budgetgidsen.
 # ChatGPT stuurt bezoekers op maat (tv 50/55/65/75 inch), gekocht wordt op budget (tv onder 300/500).
 # Staat UIT tot het experimentplafond (< 15 lopend) het toelaat: K2_AAN = True zetten en experiment registreren.
-K2_AAN = False
+K2_AAN = True
 K2_BUDGET = [300, 400, 500, 750, 1000, 1500]
 def _k2_inch(p):
     m = re.match(r"\s*(\d{2})\s*inch", str((p.get("specs") or {}).get("Formaat", "")))
@@ -1079,14 +1079,21 @@ def k2_html(g):
     if m:
         inch = int(m.group(1)); seen = set(); items = []
         top_price = g["products"][0].get("price") or 0
-        for b in K2_BUDGET:
+        extra = [int(mm.group(1)) for mm in (re.fullmatch(r"beste-tv-%d-inch-onder-(\d+)-euro" % inch, sl) for sl in _by_slug) if mm]
+        for b in sorted(set(K2_BUDGET) | set(extra)):
             bg = _by_slug.get("beste-tv-onder-%d-euro" % b)
-            if not bg: continue
-            p = next((x for x in bg["products"] if _k2_inch(x) == inch and x.get("price") and x["price"] <= b), None)
+            # 29 nov 2026: bestaat de combigids (maat x budget), dan is dat de bestemming (nr. 1 daarvan); anders het product in de budgetgids.
+            cg = _by_slug.get("beste-tv-%d-inch-onder-%d-euro" % (inch, b))
+            if cg and cg["products"][0].get("price") and cg["products"][0]["price"] <= b:
+                p = cg["products"][0]; href = "../%s" % cg["url"]
+            else:
+                if not bg: continue
+                p = next((x for x in bg["products"] if _k2_inch(x) == inch and x.get("price") and x["price"] <= b), None)
+                href = "../%s#p%d" % (bg["url"], p["rank"]) if p else ""
             if not p or (p["brand"], p["name"]) in seen or p["price"] >= top_price: continue
             seen.add((p["brand"], p["name"]))
-            items.append('<a href="../%s#p%d" data-umami-event="budget-link" data-umami-event-gids="%s" data-umami-event-budget="%d">Onder %d euro: <b>%s %s</b> · %s</a>' % (bg["url"], p["rank"], e(g["slug"]), b, b, e(p["brand"]), e(p["name"]), eur(p["price"])))
-            if len(items) == 3: break
+            items.append('<a href="%s" data-umami-event="budget-link" data-umami-event-gids="%s" data-umami-event-budget="%d">Onder %d euro: <b>%s %s</b> · %s</a>' % (href, e(g["slug"]), b, b, e(p["brand"]), e(p["name"]), eur(p["price"])))
+            if len(items) == 5: break
         if not items: return ""
         return '<div class="k2"><span class="upg-lbl">Vast budget?</span><p>De beste %d inch tv per budget, uit onze budgetgidsen:</p><div class="k2-l">%s</div></div>' % (inch, "".join(items))
     m = re.fullmatch(r"beste-tv-onder-(\d+)-euro", g["slug"])
@@ -1105,6 +1112,7 @@ def k2_html(g):
 def combi_html(g):
     m = re.fullmatch(r"beste-tv-(\d{2})-inch", g["slug"]) or re.fullmatch(r"beste-tv-onder-(\d+)-euro", g["slug"])
     if not m: return ""
+    if "inch" in g["slug"] and k2_html(g): return ""  # K2 linkt op de inchgids al naar de combigidsen (één blok, niet twee)
     deel = "-%s-inch-" % m.group(1) if "inch" in g["slug"] else "-onder-%s-euro" % m.group(1)
     combis = [x for x in guides if re.fullmatch(r"beste-tv-\d{2}-inch-onder-\d+-euro", x["slug"]) and deel in x["slug"] + ("" if "inch" in g["slug"] else "")]
     if not combis: return ""

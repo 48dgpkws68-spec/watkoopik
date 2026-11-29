@@ -107,7 +107,7 @@
     "bron": "data"
    }
   ],
-  "_tot": "9aacb111cfbf223ba818d62beb04adc97d7829f2",
+  "_tot": "1af0931aac9c79a5fbf5576f864eb70df353b40d",
   "_ps": [
    {
     "brand": "LG",
@@ -301,7 +301,7 @@
     "bron": "data"
    }
   ],
-  "_tot": "9aacb111cfbf223ba818d62beb04adc97d7829f2",
+  "_tot": "1af0931aac9c79a5fbf5576f864eb70df353b40d",
   "_ps": [
    {
     "brand": "LG",
@@ -643,9 +643,19 @@
     "paar": true,
     "waarom": "55 inch niet meer leverbaar bij bol, de 50 inch uit dezelfde serie wel",
     "bron": "data"
+   },
+   {
+    "d": "2026-11-28",
+    "t": "vervangen",
+    "uit": "Samsung UE50U7090H",
+    "in": "Samsung UE43U7090H",
+    "plek": 5,
+    "paar": true,
+    "waarom": "50 inch niet meer leverbaar bij bol, de 43 inch van hetzelfde model wel",
+    "bron": "data"
    }
   ],
-  "_tot": "4b770ea9bc86253cdae03ff3798549d271166f55",
+  "_tot": "1af0931aac9c79a5fbf5576f864eb70df353b40d",
   "_ps": [
    {
     "brand": "LG",
@@ -669,8 +679,8 @@
    },
    {
     "brand": "Samsung",
-    "name": "UE50U7090H",
-    "ean": "8806099138974"
+    "name": "UE43U7090H",
+    "ean": "8806099138912"
    },
    {
     "brand": "Philips",
@@ -1323,9 +1333,19 @@
     "in": "CHiQ U50QST",
     "plek": 9,
     "paar": false
+   },
+   {
+    "d": "2026-11-28",
+    "t": "vervangen",
+    "uit": "Samsung UE50U7090H",
+    "in": "Philips 50PQS7801/12",
+    "plek": 10,
+    "paar": true,
+    "waarom": "niet meer leverbaar bij bol",
+    "bron": "data"
    }
   ],
-  "_tot": "819b19a9728b41088fa3e146217a399fc38c4f6a",
+  "_tot": "1af0931aac9c79a5fbf5576f864eb70df353b40d",
   "_ps": [
    {
     "brand": "Hisense",
@@ -1373,9 +1393,9 @@
     "ean": "8592344206108"
    },
    {
-    "brand": "Samsung",
-    "name": "UE50U7090H",
-    "ean": "8806099138974"
+    "brand": "Philips",
+    "name": "50PQS7801/12",
+    "ean": "8718863051665"
    }
   ]
  },
@@ -1444,14 +1464,24 @@
     "paar": true,
     "waarom": "bol verkoopt alleen nog de uitvoering met 8 GB werkgeheugen",
     "bron": "data"
+   },
+   {
+    "d": "2026-11-28",
+    "t": "vervangen",
+    "uit": "Apple MacBook Air 13 inch M2 (2022) 8 GB 256 GB",
+    "in": "Apple MacBook Air 13 inch M2 (2022) 8 GB 512 GB",
+    "plek": 1,
+    "paar": true,
+    "waarom": "bol verkoopt alleen nog de uitvoering met 512 GB opslag",
+    "bron": "data"
    }
   ],
-  "_tot": "819b19a9728b41088fa3e146217a399fc38c4f6a",
+  "_tot": "1af0931aac9c79a5fbf5576f864eb70df353b40d",
   "_ps": [
    {
     "brand": "Apple",
-    "name": "MacBook Air 13 inch M2 (2022) 8 GB 256 GB",
-    "ean": "0194253083252"
+    "name": "MacBook Air 13 inch M2 (2022) 8 GB 512 GB",
+    "ean": "0194253081845"
    },
    {
     "brand": "Lenovo",
@@ -2533,9 +2563,19 @@
     "in": "Black Box Trees Charlton smal 215 cm met LED",
     "plek": 8,
     "paar": true
+   },
+   {
+    "d": "2026-11-28",
+    "t": "vervangen",
+    "uit": "Triumph Tree Bristlecone 215 cm met 240 LED",
+    "in": "Triumph Tree Bristlecone 185 cm met 184 LED",
+    "plek": 5,
+    "paar": true,
+    "waarom": "215 cm niet meer leverbaar bij bol, zelfde boom in de maat 185 cm",
+    "bron": "data"
    }
   ],
-  "_tot": "fe6e1211df87c8a8413f4316d09961529985989b",
+  "_tot": "1af0931aac9c79a5fbf5576f864eb70df353b40d",
   "_ps": [
    {
     "brand": "Royal Christmas",
@@ -2559,8 +2599,8 @@
    },
    {
     "brand": "Triumph Tree",
-    "name": "Bristlecone 215 cm met 240 LED",
-    "ean": "8712799346147"
+    "name": "Bristlecone 185 cm met 184 LED",
+    "ean": "8712799346123"
    },
    {
     "brand": "PristinePine",
@@ -2592,8 +2632,19 @@
  "beste-kunstkerstboom": {
   "start": "2026-11-06",
   "n": 10,
-  "events": [],
-  "_tot": "9aacb111cfbf223ba818d62beb04adc97d7829f2",
+  "events": [
+   {
+    "d": "2026-11-28",
+    "t": "vervangen",
+    "uit": "Triumph Tree Bristlecone 215 cm met 240 LED",
+    "in": "Triumph Tree Bristlecone 215 cm",
+    "plek": 8,
+    "paar": true,
+    "waarom": "bol verkoopt alleen nog de uitvoering zonder verlichting",
+    "bron": "data"
+   }
+  ],
+  "_tot": "1af0931aac9c79a5fbf5576f864eb70df353b40d",
   "_ps": [
    {
     "brand": "Everlands",
@@ -2632,8 +2683,8 @@
    },
    {
     "brand": "Triumph Tree",
-    "name": "Bristlecone 215 cm met 240 LED",
-    "ean": "8712799346147"
+    "name": "Bristlecone 215 cm",
+    "ean": "8711473866520"
    },
    {
     "brand": "Everlands",
@@ -2739,9 +2790,17 @@
     "t": "nr1",
     "van": "Fabiola Oostenrijks Halfdons 4-Seizoenen Dekbed 240x220",
     "naar": "Ducky Dons Nordic 4-Seizoenen Dekbed 200x220"
+   },
+   {
+    "d": "2026-11-28",
+    "t": "vervangen",
+    "uit": "HUSH Living 4 Seizoenen Dekbed 200x200",
+    "in": "HUSH Living 4 Seizoenen Dekbed 240x200",
+    "plek": 10,
+    "paar": true
    }
   ],
-  "_tot": "819b19a9728b41088fa3e146217a399fc38c4f6a",
+  "_tot": "1af0931aac9c79a5fbf5576f864eb70df353b40d",
   "_ps": [
    {
     "brand": "Ducky Dons",
@@ -2790,8 +2849,8 @@
    },
    {
     "brand": "HUSH Living",
-    "name": "4 Seizoenen Dekbed 200x200",
-    "ean": "8721339407583"
+    "name": "4 Seizoenen Dekbed 240x200",
+    "ean": "8721339407569"
    }
   ]
  },
@@ -2892,7 +2951,7 @@
     "naar": "Honor 400 5G 8/256GB"
    }
   ],
-  "_tot": "9aacb111cfbf223ba818d62beb04adc97d7829f2",
+  "_tot": "1af0931aac9c79a5fbf5576f864eb70df353b40d",
   "_ps": [
    {
     "brand": "Honor",

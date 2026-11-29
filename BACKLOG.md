@@ -381,6 +381,8 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-winterdekbed-1-persoons | slapen | winterdekbed 1 persoons | De 10 beste winterdekbedden voor 1 persoon van 2026 | 🛏️ (google_wacht)
 [x] beste-matras-onder-300-euro | slapen | matras onder 300 euro | De 10 beste matrassen onder 300 euro van 2026 | 🛏️ (google_wacht)
 [x] beste-topper-160x200 | slapen | topper 160x200 | De 10 beste toppers van 160x200 van 2026 | 🛏️ (google_wacht)
+[x] beste-topper-140x200 | slapen | topper 140x200 | De 10 beste toppers van 140x200 van 2026 | 🛏️ (google_wacht)
+[x] beste-hoofdkussen-onder-50-euro | slapen | hoofdkussen onder 50 euro | De 10 beste hoofdkussens onder 50 euro van 2026 | 😴 (google_wacht)
 
 # ChatGPT-spoor 26 nov 2026 ochtend (C2: tv en kunstkerstboom)
 [x] beste-oled-tv-55-inch | elektronica | oled tv 55 inch | De 10 beste OLED-tv's van 55 inch van 2026 | 📺
