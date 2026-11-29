@@ -1,4 +1,29 @@
 {
  "datum": "2026-11-29",
- "overtreders": []
+ "overtreders": [
+  {
+   "slug": "beste-smartphone-met-goede-camera-onder-300-euro",
+   "grens": 300,
+   "plek": 1,
+   "product": "Google Pixel 8a 8/128GB",
+   "prijs": 367.0,
+   "ean": "0840244707934",
+   "laagste_30d": 239.9,
+   "dagen_boven": 1,
+   "dagen_gemeten": 5,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-smartphone-onder-300-euro",
+   "grens": 300,
+   "plek": 2,
+   "product": "Google Pixel 8a 128GB",
+   "prijs": 367.0,
+   "ean": "0840244707934",
+   "laagste_30d": 239.9,
+   "dagen_boven": 1,
+   "dagen_gemeten": 2,
+   "reden": "boven grens"
+  }
+ ]
 }

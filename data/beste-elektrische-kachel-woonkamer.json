@@ -24,7 +24,7 @@
     {
       "brand": "Mill",
       "name": "OIL2000WIFI3 olieradiator",
-      "price": 309.0,
+      "price": 339.99,
       "score": 9.3,
       "label": "Beste keuze",
       "reviews": "bol-score 4,1 van 5",
@@ -58,15 +58,18 @@
         "2026-11-25": 309.0,
         "2026-11-26": 309.0,
         "2026-11-27": 309.0,
-        "2026-11-28": 309.0
+        "2026-11-28": 309.0,
+        "2026-11-29": 339.99
       },
       "low_price": 309.0,
-      "synced": "2026-11-28"
+      "synced": "2026-11-29",
+      "prev_price": 309.0,
+      "prev_date": "2026-11-28"
     },
     {
       "brand": "Eurom",
       "name": "Alutherm 2000 WiFi",
-      "price": 120.99,
+      "price": 122.79,
       "score": 9.0,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,2 van 5",
@@ -111,13 +114,14 @@
         "2026-11-25": 116.29,
         "2026-11-26": 116.49,
         "2026-11-27": 116.49,
-        "2026-11-28": 120.99
+        "2026-11-28": 120.99,
+        "2026-11-29": 122.79
       },
       "low_price": 116.29,
-      "synced": "2026-11-28",
+      "synced": "2026-11-29",
       "rating": 4.2,
-      "prev_price": 116.49,
-      "prev_date": "2026-11-27"
+      "prev_price": 120.99,
+      "prev_date": "2026-11-28"
     },
     {
       "brand": "Dimplex",
@@ -180,10 +184,11 @@
         "2026-11-25": 345.0,
         "2026-11-26": 345.0,
         "2026-11-27": 345.0,
-        "2026-11-28": 345.0
+        "2026-11-28": 345.0,
+        "2026-11-29": 345.0
       },
       "low_price": 345.0,
-      "synced": "2026-11-28",
+      "synced": "2026-11-29",
       "prev_price": 354.0,
       "prev_date": "2026-11-19",
       "ph_ean": "8716412235818",
@@ -249,10 +254,11 @@
         "2026-11-25": 132.99,
         "2026-11-26": 132.99,
         "2026-11-27": 132.99,
-        "2026-11-28": 132.99
+        "2026-11-28": 132.99,
+        "2026-11-29": 132.99
       },
       "low_price": 132.99,
-      "synced": "2026-11-28",
+      "synced": "2026-11-29",
       "ph_ean": "8433325504267",
       "prev_price": 139.99,
       "prev_date": "2026-11-14",
@@ -318,10 +324,11 @@
         "2026-11-25": 179.0,
         "2026-11-26": 179.0,
         "2026-11-27": 179.0,
-        "2026-11-28": 179.0
+        "2026-11-28": 179.0,
+        "2026-11-29": 179.0
       },
       "low_price": 179.0,
-      "synced": "2026-11-28",
+      "synced": "2026-11-29",
       "prev_price": 184.0,
       "prev_date": "2026-11-19",
       "ph_ean": "5011139061454",
@@ -387,10 +394,11 @@
         "2026-11-25": 119.95,
         "2026-11-26": 119.95,
         "2026-11-27": 119.95,
-        "2026-11-28": 119.95
+        "2026-11-28": 119.95,
+        "2026-11-29": 119.95
       },
       "low_price": 119.95,
-      "synced": "2026-11-28",
+      "synced": "2026-11-29",
       "prev_price": 129.95,
       "prev_date": "2026-11-20",
       "ph_ean": "8717479114306",
@@ -456,10 +464,11 @@
         "2026-11-25": 134.99,
         "2026-11-26": 134.99,
         "2026-11-27": 134.99,
-        "2026-11-28": 134.99
+        "2026-11-28": 134.99,
+        "2026-11-29": 134.99
       },
       "low_price": 134.99,
-      "synced": "2026-11-28",
+      "synced": "2026-11-29",
       "ph_ean": "5060596026308",
       "rating": 4.1,
       "prev_price": 144.99,
@@ -525,10 +534,11 @@
         "2026-11-25": 79.89,
         "2026-11-26": 79.89,
         "2026-11-27": 79.89,
-        "2026-11-28": 79.89
+        "2026-11-28": 79.89,
+        "2026-11-29": 79.89
       },
       "low_price": 71.61,
-      "synced": "2026-11-28",
+      "synced": "2026-11-29",
       "prev_price": 77.0,
       "prev_date": "2026-11-22",
       "ph_ean": "8713415360479",
@@ -540,7 +550,7 @@
       "price": 59.99,
       "score": 8.2,
       "label": null,
-      "reviews": "bol-score 4,8 van 5",
+      "reviews": "bol-score 4,9 van 5",
       "oneliner": "Torenkachel met draaifunctie, ECO-stand, timer en afstandsbediening.",
       "specs": {
         "Type": "Keramisch, toren",
@@ -560,7 +570,7 @@
         "Bedoeld voor ruimtes tot ongeveer 20 m²"
       ],
       "ideal": "Wie snel warmte wil in de woonkamer, bijvoorbeeld voor een uurtje op de bank na thuiskomst.",
-      "text": "De Vivid Green is een keramische torenkachel van 2000 watt in een smalle zwarte behuizing. Een keramisch element wordt snel heet en een ventilator blaast de warmte direct de kamer in. Daardoor voel je al na een paar minuten verschil, handig als je even wilt opwarmen voordat de cv bijkomt. Met de draaifunctie beweegt de luchtstroom heen en weer, zodat de warmte zich over een groter deel van de kamer verspreidt.\n\nJe kiest uit een hoge en lage stand, een ECO-stand of alleen ventileren. In de ECO-stand stel je een temperatuur in tussen 15 en 35 graden en schakelt de kachel zelf in en uit. De timer loopt tot 24 uur en met de afstandsbediening regel je alles vanaf de bank. Volgens de fabrikant blijft het geluid onder 45 dB, maar bij zachte tv-geluiden hoor je hem wel. Vivid Green noemt hem geschikt voor ruimtes van 16 tot 20 m², dus in een grote woonkamer is hij vooral bijverwarming. Kopers geven hem bij bol een 4,8 van 5.",
+      "text": "De Vivid Green is een keramische torenkachel van 2000 watt in een smalle zwarte behuizing. Een keramisch element wordt snel heet en een ventilator blaast de warmte direct de kamer in. Daardoor voel je al na een paar minuten verschil, handig als je even wilt opwarmen voordat de cv bijkomt. Met de draaifunctie beweegt de luchtstroom heen en weer, zodat de warmte zich over een groter deel van de kamer verspreidt.\n\nJe kiest uit een hoge en lage stand, een ECO-stand of alleen ventileren. In de ECO-stand stel je een temperatuur in tussen 15 en 35 graden en schakelt de kachel zelf in en uit. De timer loopt tot 24 uur en met de afstandsbediening regel je alles vanaf de bank. Volgens de fabrikant blijft het geluid onder 45 dB, maar bij zachte tv-geluiden hoor je hem wel. Vivid Green noemt hem geschikt voor ruimtes van 16 tot 20 m², dus in een grote woonkamer is hij vooral bijverwarming. Kopers geven hem bij bol een 4,9 van 5.",
       "ean": "8720989002810",
       "bol_title": "Vivid Green Elektrische Kachel – 2000W – Tot 20m² – Keramische Torenkachel – Draaifunctie – Thermostaat – Timer – Afstandsbediening – Zwart",
       "url": "https://www.bol.com/nl/nl/p/elektrische-kachel/9300000386420794/",
@@ -571,12 +581,13 @@
         "2026-11-25": 79.99,
         "2026-11-26": 59.99,
         "2026-11-27": 59.99,
-        "2026-11-28": 59.99
+        "2026-11-28": 59.99,
+        "2026-11-29": 59.99
       },
       "low_price": 59.99,
       "ph_ean": "8720989002810",
-      "rating": 4.8,
-      "synced": "2026-11-28",
+      "rating": 4.9,
+      "synced": "2026-11-29",
       "prev_price": 79.99,
       "prev_date": "2026-11-25"
     },
@@ -640,10 +651,11 @@
         "2026-11-25": 67.99,
         "2026-11-26": 67.99,
         "2026-11-27": 62.99,
-        "2026-11-28": 62.99
+        "2026-11-28": 62.99,
+        "2026-11-29": 62.99
       },
       "low_price": 61.99,
-      "synced": "2026-11-28",
+      "synced": "2026-11-29",
       "prev_price": 67.99,
       "prev_date": "2026-11-26",
       "ph_ean": "8711658531762",

@@ -384,6 +384,8 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-topper-140x200 | slapen | topper 140x200 | De 10 beste toppers van 140x200 van 2026 | 🛏️ (google_wacht)
 [x] beste-hoofdkussen-onder-50-euro | slapen | hoofdkussen onder 50 euro | De 10 beste hoofdkussens onder 50 euro van 2026 | 😴 (google_wacht)
 [x] beste-hoofdkussen-rugslaper | slapen | hoofdkussen voor rugslapers | De 10 beste hoofdkussens voor rugslapers van 2026 | 😴 (google_wacht)
+[x] beste-matras-zijslaper | slapen | matras voor zijslapers | De 10 beste matrassen voor zijslapers van 2026 | 🛏️ (google_wacht, N50 29 nov 04:35)
+[x] beste-robotstofzuiger-met-dweilfunctie-onder-200-euro | huishouden | robotstofzuiger met dweilfunctie onder 200 euro | De 10 beste robotstofzuigers met dweilfunctie onder 200 euro van 2026 | 🤖 (google_wacht, N50 29 nov 04:35: onder-300-variant 15 ChatGPT-bezoekers 7d)
 
 # ChatGPT-spoor 26 nov 2026 ochtend (C2: tv en kunstkerstboom)
 [x] beste-oled-tv-55-inch | elektronica | oled tv 55 inch | De 10 beste OLED-tv's van 55 inch van 2026 | 📺
