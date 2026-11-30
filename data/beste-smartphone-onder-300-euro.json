@@ -15,7 +15,7 @@
   ],
   "ico": "📱",
   "color": "#4a3fb3",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "reviews_total": "",
   "intro": "Voor minder dan 300 euro koop je in 2026 een smartphone met 5G, een scherm van 6,1 tot 6,83 inch en een accu van 4.492 tot 8.340 mAh. De verschillen zitten in de chip, het werkgeheugen (4 tot 8 GB), het laadvermogen (18 tot 67 watt) en het jaar tot wanneer je updates krijgt (2028 tot 2031). Wij vergeleken de toestellen die nu bij bol te koop zijn op die getallen, op de prijs van 29 november 2026 en op de score bij bol. Zelf testen wij geen telefoons. Waar Notebookcheck een toestel wel in handen had, staat de uitkomst erbij.",
   "verdict": "De Honor 400 staat op 1: Snapdragon 7 Gen 3, 8 GB werkgeheugen, 256 GB opslag, 200 MP met OIS en 81% bij Notebookcheck voor 281,70 euro. Honor noemt zelf wel beveiligingsupdates tot minstens juni 2028. De Google Pixel 8a staat op 2 als beste prijs-kwaliteit: 82% bij Notebookcheck en updates tot mei 2031 voor 239,90 euro. Daar staan 128 GB opslag, een accu van 4.492 mAh en levering uiterlijk 7 december tegenover. De Xiaomi Redmi Note 17 Pro heeft de grootste accu: 8.340 mAh voor 259 euro. De Samsung Galaxy A36 is de premium keuze met IP67 en zes jaar updates voor 299,99 euro. Prijzen zijn van 29 november 2026.",
@@ -82,7 +82,7 @@
     {
       "brand": "Google",
       "name": "Pixel 8a 128GB",
-      "price": 289.48,
+      "price": 239.9,
       "score": 9.1,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,2 van 5",
@@ -106,7 +106,7 @@
         "Levering volgens bol uiterlijk 7 december (gemeten 29 november)"
       ],
       "ideal": "Wie een toestel van 6,1 inch wil met updates tot 2031 en genoeg heeft aan 128 GB.",
-      "text": "De Google Pixel 8a kost vandaag 239,90 euro bij bol in aloëgroen met 8 GB werkgeheugen en 128 GB opslag. Bol noemt op 29 november levering uiterlijk 7 december. In zwart kost hij nu 367 euro. De chip is een Google Tensor G3. Het OLED-scherm van 6,1 inch ververst op 120 Hz, al staat het volgens Notebookcheck standaard op 60 Hz. De site mat maximaal 1.556 cd/m² op een wit scherm. De hoofdcamera heeft 64 megapixel met OIS, de groothoek 13 megapixel.\n\nNotebookcheck geeft 82%, de hoogste score van de acht reviews die wij lazen. Google schrijft dat de Pixel 8 en nieuwer zeven jaar OS- en beveiligingsupdates krijgen vanaf het moment dat het toestel beschikbaar kwam. Het kwam in mei 2024 uit, dus dat loopt tot mei 2031. Bol noemt juni 2031. Daarom staat hij op 2 als beste prijs-kwaliteit. Op 1 staat hij niet: de accu van 4.492 mAh is de kleinste in deze lijst, laden gaat met maximaal 18 watt en van de 128 GB is volgens Notebookcheck 110 GB vrij, zonder geheugenkaart. Draadloos laden kan volgens bol wel en de behuizing is IP67. De bol-score is 4,2 van 5, de laagste in deze lijst.",
+      "text": "De Google Pixel 8a kost vandaag 239,90 euro bij bol in aloëgroen met 8 GB werkgeheugen en 128 GB opslag. Bol noemt op 30 november levering uiterlijk 7 december. Zwart kost weer hetzelfde. De chip is een Google Tensor G3. Het OLED-scherm van 6,1 inch ververst op 120 Hz, al staat het volgens Notebookcheck standaard op 60 Hz. De site mat maximaal 1.556 cd/m² op een wit scherm. De hoofdcamera heeft 64 megapixel met OIS, de groothoek 13 megapixel.\n\nNotebookcheck geeft 82%, de hoogste score van de acht reviews die wij lazen. Google schrijft dat de Pixel 8 en nieuwer zeven jaar OS- en beveiligingsupdates krijgen vanaf het moment dat het toestel beschikbaar kwam. Het kwam in mei 2024 uit, dus dat loopt tot mei 2031. Bol noemt juni 2031. Daarom staat hij op 2 als beste prijs-kwaliteit. Op 1 staat hij niet: de accu van 4.492 mAh is de kleinste in deze lijst, laden gaat met maximaal 18 watt en van de 128 GB is volgens Notebookcheck 110 GB vrij, zonder geheugenkaart. Draadloos laden kan volgens bol wel en de behuizing is IP67. De bol-score is 4,2 van 5, de laagste in deze lijst.",
       "ean": "0840244708351",
       "bol_title": "Google Pixel 8A - 128GB - Aloë Groen",
       "url": "https://www.bol.com/nl/nl/p/google-pixel-8a-8-128gb-groen/9300000181999988/",
@@ -115,12 +115,12 @@
       "rating": 4.2,
       "ph": {
         "2026-11-29": 239.9,
-        "2026-11-30": 289.48
+        "2026-11-30": 239.9
       },
       "low_price": 239.9,
       "synced": "2026-11-30",
-      "prev_price": 239.9,
-      "prev_date": "2026-11-29"
+      "prev_price": 289.48,
+      "prev_date": "2026-11-30"
     },
     {
       "brand": "Xiaomi",
@@ -770,6 +770,10 @@
     "noot": "GSMArena stuurt geautomatiseerde lezers door naar een betaalde toegang, daarom hebben wij die reviews niet gelezen. Bij Tweakers vonden wij geen review van deze tien toestellen. De updatejaren van Honor komen uit de lijst op honor.com/ie/tech/security-update en de zeven jaar van Google van support.google.com/pixelphone/answer/4457705. De pagina's van Xiaomi, Samsung, Motorola en Nothing konden wij vandaag niet openen of ze noemden geen jaar."
   },
   "changelog": [
+    {
+      "d": "2026-11-30",
+      "t": "Controle op 30 november: alle tien telefoons zijn te bestellen en kosten hetzelfde als gisteren. De zwarte Pixel 8a kost weer 239,90 euro, net als de aloëgroene uitvoering waar wij naar verwijzen (levering uiterlijk 7 december). De tekst bij de Pixel is daarop aangepast."
+    },
     {
       "d": "2026-11-29",
       "t": "Controle op 29 november: de zwarte Google Pixel 8a kost bij bol nu 367 euro en past niet meer onder 300 euro. Wij verwijzen naar de uitvoering in aloëgroen: 239,90 euro en volgens bol levering uiterlijk 7 december. De witte kost 259 euro. De moto g77 wordt volgens bol uiterlijk 4 december geleverd (was 3 december). De andere negen prijzen zijn gelijk aan 28 november en alle tien toestellen kosten minder dan 300 euro."
