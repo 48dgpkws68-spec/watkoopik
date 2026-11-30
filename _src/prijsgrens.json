@@ -1,4 +1,77 @@
 {
- "datum": "2026-11-29",
- "overtreders": []
+ "datum": "2026-11-30",
+ "overtreders": [
+  {
+   "slug": "beste-cadeau-voor-hem-onder-25-euro",
+   "grens": 25,
+   "plek": 6,
+   "product": "White Goblin Games Codenames partyspel",
+   "prijs": 26.39,
+   "ean": "8718026307103",
+   "laagste_30d": 19.99,
+   "dagen_boven": 1,
+   "dagen_gemeten": 14,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-kunstkerstboom-met-verlichting-onder-100-euro",
+   "grens": 100,
+   "plek": 1,
+   "product": "Black Box Trees Harma smal 185 cm met 200 LED",
+   "prijs": 106.0,
+   "ean": "8720983084676",
+   "laagste_30d": 76.99,
+   "dagen_boven": 1,
+   "dagen_gemeten": 8,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-smartphone-met-goede-camera-onder-300-euro",
+   "grens": 300,
+   "plek": 10,
+   "product": "Honor 200 Lite 5G 8/256GB",
+   "prijs": 399.95,
+   "ean": "6936520841141",
+   "laagste_30d": 189.0,
+   "dagen_boven": 1,
+   "dagen_gemeten": 6,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-smartphone-onder-200-euro",
+   "grens": 200,
+   "plek": 4,
+   "product": "Honor 200 Lite 5G 8/256GB",
+   "prijs": 399.95,
+   "ean": "6936520841141",
+   "laagste_30d": 189.0,
+   "dagen_boven": 1,
+   "dagen_gemeten": 7,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-tv-50-inch-onder-400-euro",
+   "grens": 400,
+   "plek": 1,
+   "product": "Hisense 50E7S",
+   "prijs": 440.0,
+   "ean": "6942351431161",
+   "laagste_30d": 339.0,
+   "dagen_boven": 1,
+   "dagen_gemeten": 10,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-tv-onder-400-euro",
+   "grens": 400,
+   "plek": 2,
+   "product": "Hisense 50E7S",
+   "prijs": 440.0,
+   "ean": "6942351431161",
+   "laagste_30d": 339.0,
+   "dagen_boven": 1,
+   "dagen_gemeten": 15,
+   "reden": "boven grens"
+  }
+ ]
 }
