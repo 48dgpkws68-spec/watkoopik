@@ -107,7 +107,7 @@
     "bron": "data"
    }
   ],
-  "_tot": "da30b86063e0cdb5202b065ba1ecfcd1685f5ffe",
+  "_tot": "3d00351ad3fc7804dfc9e655d9862a7b2e0ee02b",
   "_ps": [
    {
     "brand": "LG",
@@ -301,7 +301,7 @@
     "bron": "data"
    }
   ],
-  "_tot": "da30b86063e0cdb5202b065ba1ecfcd1685f5ffe",
+  "_tot": "3d00351ad3fc7804dfc9e655d9862a7b2e0ee02b",
   "_ps": [
    {
     "brand": "LG",
@@ -457,9 +457,29 @@
     "paar": true,
     "waarom": "niet meer leverbaar bij bol",
     "bron": "data"
+   },
+   {
+    "d": "2026-12-01",
+    "t": "vervangen",
+    "uit": "TCL 75T8D",
+    "in": "Hisense 75E8S",
+    "plek": 3,
+    "paar": true,
+    "waarom": "niet meer leverbaar bij bol",
+    "bron": "data"
+   },
+   {
+    "d": "2026-12-01",
+    "t": "vervangen",
+    "uit": "LG 75QNED92A6A",
+    "in": "Samsung 75R86H",
+    "plek": 6,
+    "paar": true,
+    "waarom": "niet meer leverbaar bij bol",
+    "bron": "data"
    }
   ],
-  "_tot": "da30b86063e0cdb5202b065ba1ecfcd1685f5ffe",
+  "_tot": "3d00351ad3fc7804dfc9e655d9862a7b2e0ee02b",
   "_ps": [
    {
     "brand": "Hisense",
@@ -472,9 +492,9 @@
     "ean": "5901292526658"
    },
    {
-    "brand": "TCL",
-    "name": "75T8D",
-    "ean": "5901292531058"
+    "brand": "Hisense",
+    "name": "75E8S",
+    "ean": "6942351433967"
    },
    {
     "brand": "Samsung",
@@ -487,9 +507,9 @@
     "ean": "6941948709300"
    },
    {
-    "brand": "LG",
-    "name": "75QNED92A6A",
-    "ean": "8806096447383"
+    "brand": "Samsung",
+    "name": "75R86H",
+    "ean": "8806099136147"
    },
    {
     "brand": "Hisense",
@@ -653,9 +673,19 @@
     "paar": true,
     "waarom": "50 inch niet meer leverbaar bij bol, de 43 inch van hetzelfde model wel",
     "bron": "data"
+   },
+   {
+    "d": "2026-12-01",
+    "t": "vervangen",
+    "uit": "TCL 55P61K",
+    "in": "TCL 50P61K",
+    "plek": 9,
+    "paar": true,
+    "waarom": "bol verkoopt alleen nog de 50 inch uitvoering",
+    "bron": "data"
    }
   ],
-  "_tot": "da30b86063e0cdb5202b065ba1ecfcd1685f5ffe",
+  "_tot": "3d00351ad3fc7804dfc9e655d9862a7b2e0ee02b",
   "_ps": [
    {
     "brand": "LG",
@@ -699,8 +729,8 @@
    },
    {
     "brand": "TCL",
-    "name": "55P61K",
-    "ean": "5901292527044"
+    "name": "50P61K",
+    "ean": "5901292528683"
    },
    {
     "brand": "Hisense",
@@ -893,9 +923,19 @@
     "paar": true,
     "waarom": "niet meer leverbaar bij bol, de 65OLED810 is het zustermodel dat bol wel levert",
     "bron": "data"
+   },
+   {
+    "d": "2026-12-01",
+    "t": "vervangen",
+    "uit": "Philips 65OLED810/12",
+    "in": "Philips 65OLED811",
+    "plek": 4,
+    "paar": true,
+    "waarom": "opvolger van hetzelfde model, de 65OLED810 is niet meer leverbaar bij bol",
+    "bron": "data"
    }
   ],
-  "_tot": "da30b86063e0cdb5202b065ba1ecfcd1685f5ffe",
+  "_tot": "3d00351ad3fc7804dfc9e655d9862a7b2e0ee02b",
   "_ps": [
    {
     "brand": "Philips",
@@ -914,8 +954,8 @@
    },
    {
     "brand": "Philips",
-    "name": "65OLED810/12",
-    "ean": "8718863046692"
+    "name": "65OLED811",
+    "ean": "8718863052105"
    },
    {
     "brand": "Philips",
@@ -953,7 +993,7 @@
   "start": "2026-10-21",
   "n": 10,
   "events": [],
-  "_tot": "da30b86063e0cdb5202b065ba1ecfcd1685f5ffe",
+  "_tot": "3d00351ad3fc7804dfc9e655d9862a7b2e0ee02b",
   "_ps": [
    {
     "brand": "WOOOD",
@@ -1345,7 +1385,7 @@
     "bron": "data"
    }
   ],
-  "_tot": "da30b86063e0cdb5202b065ba1ecfcd1685f5ffe",
+  "_tot": "3d00351ad3fc7804dfc9e655d9862a7b2e0ee02b",
   "_ps": [
    {
     "brand": "Hisense",
@@ -1581,7 +1621,7 @@
     "bron": "data"
    }
   ],
-  "_tot": "da30b86063e0cdb5202b065ba1ecfcd1685f5ffe",
+  "_tot": "3d00351ad3fc7804dfc9e655d9862a7b2e0ee02b",
   "_ps": [
    {
     "brand": "Lenovo",
@@ -1774,14 +1814,34 @@
     "paar": true,
     "waarom": "niet meer leverbaar bij bol",
     "bron": "data"
+   },
+   {
+    "d": "2026-12-01",
+    "t": "vervangen",
+    "uit": "LG B5 OLED55B56LA",
+    "in": "LG B6 OLED55B6ELC",
+    "plek": 1,
+    "paar": true,
+    "waarom": "opvolger van hetzelfde model, de LG B5 is niet meer leverbaar bij bol",
+    "bron": "data"
+   },
+   {
+    "d": "2026-12-01",
+    "t": "vervangen",
+    "uit": "TCL 55C89L",
+    "in": "Samsung 55R86H",
+    "plek": 4,
+    "paar": true,
+    "waarom": "niet meer leverbaar bij bol",
+    "bron": "data"
    }
   ],
-  "_tot": "da30b86063e0cdb5202b065ba1ecfcd1685f5ffe",
+  "_tot": "3d00351ad3fc7804dfc9e655d9862a7b2e0ee02b",
   "_ps": [
    {
     "brand": "LG",
-    "name": "B5 OLED55B56LA",
-    "ean": "8806096360576"
+    "name": "B6 OLED55B6ELC",
+    "ean": "8806096768433"
    },
    {
     "brand": "Hisense",
@@ -1794,9 +1854,9 @@
     "ean": "8718863052037"
    },
    {
-    "brand": "TCL",
-    "name": "55C89L",
-    "ean": "5901292531515"
+    "brand": "Samsung",
+    "name": "55R86H",
+    "ean": "8806099136161"
    },
    {
     "brand": "Samsung",
@@ -1927,7 +1987,7 @@
   "start": "2026-10-21",
   "n": 10,
   "events": [],
-  "_tot": "da30b86063e0cdb5202b065ba1ecfcd1685f5ffe",
+  "_tot": "3d00351ad3fc7804dfc9e655d9862a7b2e0ee02b",
   "_ps": [
    {
     "brand": "Anno 1588",
@@ -2488,7 +2548,7 @@
     "bron": "data"
    }
   ],
-  "_tot": "da30b86063e0cdb5202b065ba1ecfcd1685f5ffe",
+  "_tot": "3d00351ad3fc7804dfc9e655d9862a7b2e0ee02b",
   "_ps": [
    {
     "brand": "Hisense",

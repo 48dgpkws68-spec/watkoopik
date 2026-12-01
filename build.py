@@ -836,6 +836,14 @@ def chrome(active, root):
 <nav class="drawer" aria-label="Menu">%s%s</nav>
 ''' % (root or "./", LOGO, links, searchbox("search-nav", "Zoek…", False), root, searchbox(), drawer)
 
+UITJE_TIP = {  # 1 dec 2026: cadeaugids -> passende uitjeskiezer-pagina (pad, linktekst)
+    "beste-kerstcadeau-voor-ouders": ("top-10/kerstmarkten-nederland.html", "de mooiste kerstmarkten van 2026"),
+    "beste-kerstcadeau-voor-haar": ("top-10/uitjes-voor-stellen-winter.html", "de leukste winteruitjes voor stellen"),
+    "beste-kerstcadeau-voor-hem": ("top-10/winteruitjes-nederland.html", "de leukste winteruitjes van 2026"),
+    "beste-kerstcadeau-voor-kinderen": ("top-10/kerst-uitjes-met-kinderen.html", "de leukste kerstuitjes met kinderen"),
+    "beste-kerstcadeau-onder-25-euro": ("top-10/lichtfestivals-nederland.html", "de lichtfestivals van december 2026"),
+    "beste-kerstcadeau-onder-50-euro": ("top-10/kerstmarkten-nederland.html", "de mooiste kerstmarkten van 2026"),
+}
 PREF_BTN = '<a class="pref-src" href="https://google.com/preferences/source?q=watkoopik.nl" target="_blank" rel="noopener" data-umami-event="preferred-source"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="#4285F4" d="M22.5 12.3c0-.8-.1-1.5-.2-2.3H12v4.3h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2.1-1.9 3.2-4.8 3.2-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1-3.7 1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7.1H2.1a11 11 0 0 0 0 9.8z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3 .6 4.2 1.6l3.1-3.1A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg>Voeg watkoopik toe als voorkeursbron in Google</a>'
 
 # Zustersites per land (groeimotor 11 nov 2026, E39): vaste regel onderaan elke pagina, eigen land zonder link.
@@ -1250,6 +1258,11 @@ for g in guides:
     seo = zoekterm(g)  # zoekterm voor titel en meta; query blijft de bol-zoekterm
     lidw, _, ww = zoekterm_vorm(seo)
     if len(ps) != 10: body = body.replace("De top 10 in detail", "De top %d in detail" % len(ps))
+    # 1 dec 2026 (Nick: uitjeskiezer beter vindbaar in ChatGPT): kerstcadeaugidsen tippen een uitje als cadeau-alternatief.
+    # Gewone (gevolgde) link: ChatGPT leest watkoopik veel, zo vindt het uitjeskiezer. Alleen op cadeaugidsen (leveren geen bol-geld op).
+    if g["slug"] in UITJE_TIP:
+        _u, _t = UITJE_TIP[g["slug"]]
+        body = body.replace('<div class="pref-wrap">', '<p class="uitje-tip" style="margin:22px 0 0;padding:14px 16px;border-radius:12px;background:#f6f3ec;font-size:15px">Liever samen iets beleven dan iets uitpakken? Bekijk %s op <a href="https://uitjeskiezer.nl/%s" data-umami-event="uitjeskiezer-tip" data-umami-event-gids="%s">uitjeskiezer.nl</a>.</p><div class="pref-wrap">' % (_t, _u, g["slug"]), 1)
     # title max 60 (audit 24 nov 2026): zoekwoord voorop, eerst "| watkoopik" eraf, dan de staart; jaartal blijft
     _b = "Beste %s %d" % (seo, YEAR)
     title = fit_title("%s: top 10 vergeleken | watkoopik" % _b, "%s: top 10 vergeleken" % _b, "%s: top 10 | watkoopik" % _b, "%s | watkoopik" % _b, "%s: top 10" % _b, _b, g["title"])
