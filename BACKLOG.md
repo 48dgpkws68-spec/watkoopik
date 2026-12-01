@@ -29,7 +29,7 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-qled-tv-55-inch | elektronica | qled tv 55 inch | De 10 beste QLED-tv's van 55 inch van 2026 | 📺
 [x] beste-qled-tv-65-inch | elektronica | qled tv 65 inch | De 10 beste QLED-tv's van 65 inch van 2026 | 📺 (google_wacht)
 [ ] beste-boxspring-onder-500-euro | slapen | boxspring onder 500 euro | De 10 beste boxsprings onder 500 euro van 2026 | 🛏️
-[ ] beste-kerstverlichting-binnen | wonen | kerstverlichting binnen | De 10 beste kerstlampjes voor binnen van 2026 | 💡
+[x] beste-kerstverlichting-binnen | wonen | kerstverlichting binnen | De 10 beste kerstlampjes voor binnen van 2026 | 💡
 [x] beste-kunstkerstboom-met-verlichting-210-cm | wonen | kunstkerstboom met verlichting 210 cm | De 10 beste kunstkerstbomen met verlichting van 210 cm van 2026 | 🎄
 [ ] beste-luchtreiniger-huisstofmijt | wonen | luchtreiniger huisstofmijt | De 10 beste luchtreinigers tegen huisstofmijt van 2026 | 🌬️
 [ ] beste-tv-beugel | elektronica | tv muurbeugel | De 10 beste tv-muurbeugels van 2026 | 🔩
@@ -406,3 +406,6 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-tv-24-inch | elektronica | tv 24 inch | Beste tv 24 inch 2026 | 📺
 [x] beste-kunstkerstboom-120-cm | wonen | kunstkerstboom 120 cm | Beste kunstkerstboom 120 cm 2026 | 🎄
 [x] beste-oled-tv-65-inch | elektronica | 65 inch oled tv | De 10 beste OLED-tv's van 65 inch van 2026 | 📺 (google_wacht, middagrun 27 nov)
+[x] beste-kunstkerstboom-180-cm-onder-100-euro | wonen | kunstkerstboom 180 cm | Beste kunstkerstboom 180 cm onder 100 euro 2026 | 🎄
+[x] beste-kunstkerstboom-met-verlichting-120-cm | wonen | kunstkerstboom met verlichting 120 cm | Beste kunstkerstboom met verlichting 120 cm 2026 | 🎄
+[x] beste-elektrische-deken-2-persoons | slapen | elektrische deken 2 persoons | Beste elektrische deken 2 persoons 2026 | 🛏️
