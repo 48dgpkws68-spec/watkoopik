@@ -26,8 +26,8 @@
     "beste-sinterklaascadeau-onder-25-euro",
     "beste-kerstcadeau-onder-50-euro"
   ],
-  "intro": "Een cadeau voor hem onder 25 euro moet klein zijn, maar mag niet in een la verdwijnen. Denk aan Sinterklaas, Kerst, een verjaardag of de secret santa op het werk. We zetten tien bekende producten op een rij die nu bij bol onder 25 euro kosten: van zakmes en hoofdlamp tot kaartspel, trimmer en percolator. We vergeleken ze op specificaties, prijs en reviews van kopers. Rond Black Friday op 27 november 2026 kunnen prijzen schuiven, maar reken niet op korting.",
-  "verdict": "De Victorinox Spartan is het beste cadeau voor hem onder 25 euro: klein, nuttig en met levenslange garantie. De Xiaomi Power Bank 10000mAh Lite is de beste prijs-kwaliteit, omdat hij voor 17 euro elke dag van pas komt. Wil je een bekend outdoormerk geven, kies dan de Black Diamond Astro 300 hoofdlamp voor de man die buiten sport of kampeert. Voor een gezellige avond zijn Exploding Kittens en Codenames sterke keuzes onder de 25 euro.",
+  "intro": "Een cadeau voor hem onder 25 euro moet klein zijn, maar mag niet in een la verdwijnen. Denk aan Sinterklaas, Kerst, een verjaardag of de secret santa op het werk. We zetten tien bekende producten op een rij die nu bij bol onder 25 euro kosten: van zakmes en hoofdlamp tot kaartspel, thermosbeker en percolator. We vergeleken ze op specificaties, prijs en reviews van kopers. Rond Black Friday op 27 november 2026 kunnen prijzen schuiven, maar reken niet op korting.",
+  "verdict": "De Victorinox Spartan is het beste cadeau voor hem onder 25 euro: klein, nuttig en met levenslange garantie. De Xiaomi Power Bank 10000mAh Lite is de beste prijs-kwaliteit, omdat hij voor 17 euro elke dag van pas komt. Wil je een bekend outdoormerk geven, kies dan de Black Diamond Astro 300 hoofdlamp voor de man die buiten sport of kampeert. Voor een gezellige avond zijn Exploding Kittens en Hitster sterke keuzes onder de 25 euro.",
   "products": [
     {
       "brand": "Victorinox",
@@ -204,7 +204,9 @@
         "2026-11-25": 22.0,
         "2026-11-26": 22.65,
         "2026-11-27": 22.65,
-        "2026-11-28": 22.0
+        "2026-11-28": 22.0,
+        "2026-11-30": 22.0,
+        "2026-12-01": 22.0
       },
       "low_price": 18.7,
       "synced": "2026-12-01",
@@ -337,58 +339,42 @@
       "rating": 4.6
     },
     {
-      "brand": "White Goblin Games",
-      "name": "Codenames partyspel",
-      "price": 26.42,
+      "brand": "Jumbo",
+      "name": "Hitster Original muziekspel",
+      "price": 18.19,
       "score": 8.7,
       "label": null,
-      "oneliner": "Woordspel voor twee teams dat elke avond anders uitpakt.",
+      "reviews": "bol-score 4,6 van 5",
+      "oneliner": "Muziekspel waarin je nummers op de juiste plek in de tijdlijn legt.",
       "specs": {
-        "Soort": "Bordspel",
-        "Voor wie": "Spelletjesliefhebber",
-        "Formaat": "Doosformaat",
-        "Stroom": "Geen"
+        "Soort": "Partyspel",
+        "Voor wie": "Muziekliefhebber",
+        "Formaat": "Kleine doos",
+        "Stroom": "Telefoon nodig"
       },
       "pros": [
-        "Geschikt voor 4 tot 8 spelers",
-        "Een ronde duurt circa 15 minuten",
-        "Nederlandstalige woordkaarten",
-        "Bekroond met de Spiel des Jahres"
+        "Snel uitgelegd, ook voor wie zelden spelletjes speelt",
+        "Werkt met kleine en grote groepen",
+        "Nederlandstalige versie met veel Nederlandse hits",
+        "Bol-score 4,6 van 5"
       ],
       "cons": [
-        "Werkt minder goed met 2 of 3 spelers",
-        "Spelleiders moeten even inkomen"
+        "Je hebt een telefoon met de app en Spotify nodig",
+        "Na veel avonden herken je de nummers"
       ],
-      "ideal": "Mannen die graag met een groep vrienden of collega's een spelavond houden.",
-      "text": "Codenames won in 2016 de Spiel des Jahres en is nog steeds een van de populairste partyspellen op bol. Twee teams staan tegenover elkaar. Per team geeft een spionnenmeester met één woord en een getal een hint naar meerdere codenamen op tafel. Zijn teamgenoten moeten raden welke woorden bedoeld worden, zonder op de moordenaar te stuiten.\n\nDe Nederlandstalige editie van White Goblin Games heeft 200 dubbelzijdige woordkaarten, dus geen enkel spel is hetzelfde. Reviewers op bol geven het 4,7 sterren en noemen het een spel dat zowel op een verjaardag als op de afdelingsborrel werkt. Met vier spelers gaat het prima, met zes tot acht wordt het pas echt leuk. Het is minder geschikt voor een stel dat samen speelt, daarvoor is Codenames Duet bedoeld. Een ronde duurt ongeveer een kwartier. Voor rond de 24 euro is dit een sterk cadeau voor de man die graag mensen om zich heen verzamelt.",
-      "ean": "8718026307103",
-      "reviews": "bol-score 4,8 van 5",
-      "bol_title": "White Goblin Games - Codenames - Partyspel - 4 tot 8 spelers - Vanaf 8 jaar - 15 minuten - Hit in binnen- en buitenland",
-      "url": "https://www.bol.com/nl/nl/p/white-goblin-games-codenames-nieuw-artwork/9300000241246651/",
-      "image": "https://media.s-bol.com/xM5NrKDn0Enz/mwNL6Wr/543x840.jpg",
-      "synced": "2026-12-01",
-      "ph_ean": "8718026307103",
+      "ideal": "Mannen die graag vrienden over de vloer hebben en van muziek uit alle tijden houden.",
+      "text": "Hitster is een van de populairste partyspellen van de afgelopen jaren en kost bij bol 18,19 euro. Het idee is eenvoudig: je scant een kaart met de app, er speelt een nummer en je legt de kaart op de plek waar je denkt dat het jaartal hoort. Wie als eerste tien kaarten in de juiste volgorde heeft liggen, wint. De Nederlandstalige versie bevat ook veel Nederlandse hits, wat het leuk maakt voor alle leeftijden.\n\nKopers op bol geven het spel een 4,6 van 5. Ze noemen vooral dat het snel uitgelegd is en dat iedereen kan meedoen, ook wie normaal geen spelletjes speelt. Let wel op: je hebt een telefoon met de Hitster-app en een Spotify-account nodig om de muziek af te spelen. Na veel avonden ken je een deel van de kaarten, maar er zijn losse uitbreidingen. Voor de man die graag een feestje geeft of op een verjaardag de muziek regelt, is dit een cadeau dat meteen op tafel komt.",
+      "ean": "4060539123942",
+      "bol_title": "Jumbo Hitster Original – Nederlandstalig Partyspel – Muziekspel – Actiespel",
+      "url": "https://www.bol.com/nl/nl/p/hitster-partyspel-kaartspel/9300000101253647/",
+      "image": "https://media.s-bol.com/gqrnRvgM8gRr/M86LNXQ/550x825.jpg",
       "ph": {
-        "2026-11-17": 24.95,
-        "2026-11-18": 24.95,
-        "2026-11-19": 24.95,
-        "2026-11-20": 24.95,
-        "2026-11-21": 24.95,
-        "2026-11-22": 24.95,
-        "2026-11-23": 24.95,
-        "2026-11-24": 24.95,
-        "2026-11-25": 24.95,
-        "2026-11-26": 24.95,
-        "2026-11-27": 24.95,
-        "2026-11-28": 19.99,
-        "2026-11-29": 19.99,
-        "2026-11-30": 26.39,
-        "2026-12-01": 26.42
+        "2026-12-01": 18.19
       },
-      "low_price": 19.99,
-      "rating": 4.8,
-      "prev_price": 26.39,
-      "prev_date": "2026-11-30"
+      "low_price": 18.19,
+      "ph_ean": "4060539123942",
+      "rating": 4.6,
+      "synced": "2026-12-01"
     },
     {
       "brand": "LEGO",
@@ -437,63 +423,42 @@
       "prev_date": "2026-11-29"
     },
     {
-      "brand": "Remington",
-      "name": "MB320C baardtrimmer",
-      "price": 31.4,
+      "brand": "Contigo",
+      "name": "West Loop Autoseal thermosbeker 470 ml",
+      "price": 22.8,
       "score": 8.4,
       "label": null,
-      "oneliner": "Baardtrimmer met negen lengtestanden van 1,5 tot 18 millimeter.",
+      "reviews": "bol-score 4,4 van 5",
+      "oneliner": "Lekvrije thermosbeker voor koffie of thee onderweg.",
       "specs": {
-        "Soort": "Trimmer",
-        "Voor wie": "Baarddrager",
-        "Formaat": "Handformaat",
-        "Stroom": "Accu, 40 minuten"
+        "Soort": "Thermosbeker",
+        "Voor wie": "Forens",
+        "Formaat": "470 ml",
+        "Stroom": "Geen"
       },
       "pros": [
-        "Negen vergrendelbare lengtestanden van 1,5 tot 18 mm",
-        "Keramisch gecoate, zelfslijpende messen",
-        "Werkt met en zonder snoer",
-        "Uitschuifbare detailtrimmer voor de baardlijn"
+        "Autoseal-deksel sluit vanzelf na elke slok",
+        "Houdt drank uren warm",
+        "Past in de meeste bekerhouders in de auto",
+        "Met één hand te bedienen"
       ],
       "cons": [
-        "Opladen duurt 16 uur",
-        "Niet geschikt voor nat scheren"
+        "Deksel is lastig grondig schoon te maken",
+        "Romp niet geschikt voor de vaatwasser"
       ],
-      "ideal": "Mannen met een stoppelbaard of korte baard die hem zelf op lengte willen houden.",
-      "text": "Een baardtrimmer van een bekend merk onder de 25 euro is schaars, maar de Remington MB320C blijft er met 20 euro ruim onder. Hij heeft negen lengtestanden van 1,5 tot 18 millimeter, die je kiest met een zoomwiel op de handgreep. De gekozen stand vergrendelt, zodat de lengte tijdens het trimmen gelijk blijft. Een venster op de behuizing laat zien welke stand is ingesteld. Voor de randen van de baard zit er een uitschuifbare detailtrimmer op.\n\nDe messen hebben een keramische coating en zijn zelfslijpend. Op een volle accu trimt hij 40 minuten zonder snoer. Is de accu leeg, dan werkt hij ook aan het snoer. Het opladen duurt wel 16 uur, dus leg hem op tijd aan de lader. Op bol krijgt hij 4,5 sterren. Hij is niet geschikt voor nat scheren, maar wel afspoelbaar. Remington geeft 3 jaar fabrieksgarantie. Als cadeau voor hem onder 25 euro is dit een praktisch verzorgingsproduct. Combineer het eventueel met een klein flesje baardolie voor een persoonlijker pakketje.",
-      "ean": "4008496590087",
-      "reviews": "bol-score 4,6 van 5",
-      "bol_title": "Remington MB320C - Baardtrimmer",
-      "url": "https://www.bol.com/nl/nl/p/remington-mb320c-baardtrimmer/9200000011860382/",
-      "image": "https://media.s-bol.com/kVnx02qZDJBY/0GggRv/307x840.jpg",
+      "ideal": "Mannen die elke dag met de fiets, trein of auto naar het werk gaan.",
+      "text": "De Contigo West Loop is een thermosbeker van roestvrij staal met een inhoud van 470 milliliter. Het bekendste onderdeel is de Autoseal-deksel: je drukt op een knop om te drinken en zodra je loslaat sluit de beker zich weer. Daardoor lekt hij niet als hij in een tas omvalt. Volgens Contigo blijft koffie urenlang warm en blijft een koud drankje nog langer koel.\n\nDe beker past in de meeste bekerhouders in de auto en is met één hand te bedienen. Dat maakt hem geschikt voor de man die elke ochtend zijn koffie meeneemt naar kantoor of de bouwplaats. Kopers op bol geven hem een 4,4 van 5. Een minpunt dat vaak genoemd wordt is het schoonmaken van de deksel, die je af en toe goed moet uitspoelen. De romp was je met de hand. Voor 22,80 euro is het een praktisch cadeau dat hij dagelijks gebruikt.",
+      "ean": "0840276161049",
+      "bol_title": "Contigo West Loop Autoseal thermosbeker, roestvrijstalen isoleerbeker, koffiebeker-to-go, BPA-vrij, lekvrije beker-to-go met Easy-Clean-deksel, houdt tot 5 uur warm, 470 ml | Biscay Bay",
+      "url": "https://www.bol.com/nl/nl/p/contigo-west-loop-autoseal-thermo-mok-roestvrij-staal-geisoleerde-mok-koffie-mok-voor-onderweg-bpa-vrij-lekvrije-reis-mok-met-eenvoudig-te-reinigen-deksel-houdt-je-warm-tot-5-uur-470-ml/9300000033683679/",
+      "image": "https://media.s-bol.com/q9Nnmz4GoBj2/X3r0ml/341x840.jpg",
       "ph": {
-        "2026-11-11": 19.99,
-        "2026-11-12": 19.99,
-        "2026-11-13": 19.99,
-        "2026-11-14": 19.99,
-        "2026-11-16": 19.99,
-        "2026-11-17": 19.99,
-        "2026-11-18": 19.99,
-        "2026-11-19": 19.99,
-        "2026-11-20": 19.99,
-        "2026-11-21": 19.99,
-        "2026-11-22": 19.99,
-        "2026-11-23": 19.99,
-        "2026-11-24": 19.99,
-        "2026-11-25": 19.99,
-        "2026-11-26": 19.99,
-        "2026-11-27": 19.99,
-        "2026-11-28": 19.99,
-        "2026-11-29": 19.99,
-        "2026-11-30": 19.99,
-        "2026-12-01": 31.4
+        "2026-12-01": 22.8
       },
-      "low_price": 19.99,
-      "synced": "2026-12-01",
-      "ph_ean": "4008496590087",
-      "rating": 4.6,
-      "prev_price": 19.99,
-      "prev_date": "2026-11-30"
+      "low_price": 22.8,
+      "ph_ean": "0840276161049",
+      "rating": 4.4,
+      "synced": "2026-12-01"
     },
     {
       "brand": "Weber",
@@ -633,7 +598,7 @@
     },
     {
       "h": "Bekend merk boven veel functies",
-      "p": "Onder de 25 euro vind je op bol duizenden producten zonder naam met lange lijsten aan functies. Een kleiner product van Victorinox, Black Diamond of Remington gaat meestal langer mee en heeft een garantie die je makkelijk claimt. Dat geeft zekerheid als je zelf het product niet kent."
+      "p": "Onder de 25 euro vind je op bol duizenden producten zonder naam met lange lijsten aan functies. Een kleiner product van Victorinox, Black Diamond of Contigo gaat meestal langer mee en heeft een garantie die je makkelijk claimt. Dat geeft zekerheid als je zelf het product niet kent."
     },
     {
       "h": "Secret santa en collega's",
@@ -679,6 +644,18 @@
     }
   ],
   "wissels": [
+    {
+      "d": "2026-12-01",
+      "uit": "White Goblin Games Codenames partyspel",
+      "in": "Jumbo Hitster Original muziekspel",
+      "waarom": "kwam met 28,95 euro boven de prijsgrens van deze gids"
+    },
+    {
+      "d": "2026-12-01",
+      "uit": "Remington MB320C baardtrimmer",
+      "in": "Contigo West Loop Autoseal thermosbeker 470 ml",
+      "waarom": "kwam met 31,40 euro boven de prijsgrens van deze gids"
+    },
     {
       "d": "2026-11-25",
       "uit": "LEGO Technic Junglevliegtuig 42198",
