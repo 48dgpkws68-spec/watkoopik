@@ -24,7 +24,7 @@
     {
       "brand": "Philips",
       "name": "Wake-up Light HF3531/01",
-      "price": 115.0,
+      "price": 160.0,
       "score": 9.2,
       "label": "Beste keuze",
       "oneliner": "Wekker die je wakker maakt met langzaam opkomend licht.",
@@ -87,19 +87,20 @@
         "2026-11-27": 115.0,
         "2026-11-28": 115.0,
         "2026-11-29": 115.0,
-        "2026-11-30": 115.0
+        "2026-11-30": 115.0,
+        "2026-12-01": 160.0
       },
       "low_price": 115.0,
-      "synced": "2026-11-30",
-      "prev_price": 119.0,
-      "prev_date": "2026-11-24",
+      "synced": "2026-12-01",
+      "prev_price": 115.0,
+      "prev_date": "2026-11-30",
       "ph_ean": "8710103783367",
       "rating": 4.5
     },
     {
       "brand": "Denver",
       "name": "Frameo digitale fotolijst 10,1 inch",
-      "price": 63.82,
+      "price": 74.0,
       "score": 8.9,
       "label": "Beste prijs-kwaliteit",
       "oneliner": "Fotolijst waar de familie op afstand foto's naartoe stuurt.",
@@ -162,13 +163,14 @@
         "2026-11-27": 63.82,
         "2026-11-28": 63.82,
         "2026-11-29": 63.82,
-        "2026-11-30": 63.82
+        "2026-11-30": 63.82,
+        "2026-12-01": 74.0
       },
       "low_price": 63.0,
-      "synced": "2026-11-30",
+      "synced": "2026-12-01",
       "reviews": "bol-score 4,7 van 5",
-      "prev_price": 63.0,
-      "prev_date": "2026-11-02",
+      "prev_price": 63.82,
+      "prev_date": "2026-11-30",
       "ph_ean": "5706751055416",
       "rating": 4.7
     },
@@ -238,10 +240,11 @@
         "2026-11-27": 169.0,
         "2026-11-28": 169.0,
         "2026-11-29": 169.0,
-        "2026-11-30": 169.0
+        "2026-11-30": 169.0,
+        "2026-12-01": 169.0
       },
       "low_price": 169.0,
-      "synced": "2026-11-30",
+      "synced": "2026-12-01",
       "reviews": "bol-score 4,4 van 5",
       "prev_price": 169.99,
       "prev_date": "2026-10-24",
@@ -251,7 +254,7 @@
     {
       "brand": "De'Longhi",
       "name": "Nespresso Citiz EN167.B",
-      "price": 124.0,
+      "price": 132.99,
       "score": 8.7,
       "label": null,
       "oneliner": "Retro cupmachine voor espresso en lungo.",
@@ -314,13 +317,14 @@
         "2026-11-27": 124.0,
         "2026-11-28": 122.99,
         "2026-11-29": 124.0,
-        "2026-11-30": 124.0
+        "2026-11-30": 124.0,
+        "2026-12-01": 132.99
       },
       "low_price": 120.99,
-      "synced": "2026-11-30",
+      "synced": "2026-12-01",
       "reviews": "bol-score 4,4 van 5",
-      "prev_price": 122.99,
-      "prev_date": "2026-11-28",
+      "prev_price": 124.0,
+      "prev_date": "2026-11-30",
       "ph_ean": "8004399331389",
       "rating": 4.4
     },
@@ -390,10 +394,11 @@
         "2026-11-27": 38.99,
         "2026-11-28": 38.99,
         "2026-11-29": 38.99,
-        "2026-11-30": 49.99
+        "2026-11-30": 49.99,
+        "2026-12-01": 49.99
       },
       "low_price": 38.99,
-      "synced": "2026-11-30",
+      "synced": "2026-12-01",
       "reviews": "bol-score 4,4 van 5",
       "ph_ean": "4211125644048",
       "rating": 4.4,
@@ -403,7 +408,7 @@
     {
       "brand": "Inventum",
       "name": "HN135 elektrische onderdeken 150 x 80 cm",
-      "price": 38.5,
+      "price": 39.0,
       "score": 8.5,
       "label": null,
       "oneliner": "Warme onderdeken die het bed voorverwarmt.",
@@ -466,20 +471,21 @@
         "2026-11-27": 39.0,
         "2026-11-28": 38.5,
         "2026-11-29": 38.5,
-        "2026-11-30": 38.5
+        "2026-11-30": 38.5,
+        "2026-12-01": 39.0
       },
       "low_price": 37.7,
-      "synced": "2026-11-30",
+      "synced": "2026-12-01",
       "reviews": "bol-score 4,5 van 5",
-      "prev_price": 39.0,
-      "prev_date": "2026-11-27",
+      "prev_price": 38.5,
+      "prev_date": "2026-11-30",
       "ph_ean": "8712876020762",
       "rating": 4.5
     },
     {
       "brand": "Philips Hue",
       "name": "Essential starterkit E27 met Bridge en 2 lampen",
-      "price": 88.99,
+      "price": 90.0,
       "score": 8.5,
       "label": null,
       "oneliner": "Slimme lampen die je met app of schakelaar bedient.",
@@ -542,13 +548,14 @@
         "2026-11-27": 88.99,
         "2026-11-28": 88.99,
         "2026-11-29": 88.99,
-        "2026-11-30": 88.99
+        "2026-11-30": 88.99,
+        "2026-12-01": 90.0
       },
       "low_price": 63.91,
-      "synced": "2026-11-30",
+      "synced": "2026-12-01",
       "reviews": "bol-score 4,6 van 5",
-      "prev_price": 105.0,
-      "prev_date": "2026-11-21",
+      "prev_price": 88.99,
+      "prev_date": "2026-11-30",
       "ph_ean": "8721103103635",
       "rating": 4.6
     },
@@ -587,16 +594,17 @@
         "2026-11-27": 96.99,
         "2026-11-28": 96.99,
         "2026-11-29": 96.99,
-        "2026-11-30": 96.99
+        "2026-11-30": 96.99,
+        "2026-12-01": 96.99
       },
       "low_price": 96.99,
       "ph_ean": "8720389000539",
-      "synced": "2026-11-30"
+      "synced": "2026-12-01"
     },
     {
       "brand": "SMEG",
       "name": "KLF05CREU mini waterkoker 0,8 l",
-      "price": 92.0,
+      "price": 96.54,
       "score": 8.2,
       "label": null,
       "oneliner": "Kleine retro-waterkoker voor een of twee koppen thee.",
@@ -659,13 +667,14 @@
         "2026-11-27": 92.0,
         "2026-11-28": 91.31,
         "2026-11-29": 84.0,
-        "2026-11-30": 92.0
+        "2026-11-30": 92.0,
+        "2026-12-01": 96.54
       },
       "low_price": 84.0,
-      "synced": "2026-11-30",
+      "synced": "2026-12-01",
       "reviews": "bol-score 4,4 van 5",
-      "prev_price": 84.0,
-      "prev_date": "2026-11-29",
+      "prev_price": 92.0,
+      "prev_date": "2026-11-30",
       "ph_ean": "8017709302160",
       "rating": 4.4
     },
@@ -735,10 +744,11 @@
         "2026-11-27": 45.95,
         "2026-11-28": 45.95,
         "2026-11-29": 45.95,
-        "2026-11-30": 45.95
+        "2026-11-30": 45.95,
+        "2026-12-01": 45.95
       },
       "low_price": 45.95,
-      "synced": "2026-11-30",
+      "synced": "2026-12-01",
       "reviews": "bol-score 4,7 van 5",
       "ph_ean": "1200130034299",
       "rating": 4.7

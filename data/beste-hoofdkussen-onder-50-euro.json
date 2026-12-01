@@ -37,7 +37,7 @@
     {
       "brand": "Ella",
       "name": "Hoofdkussen 50x70 Afstelbaar Traagschuim",
-      "price": 29.99,
+      "price": 39.99,
       "score": 9.1,
       "label": "Beste keuze",
       "reviews": "bol-score 4,5 van 5",
@@ -69,11 +69,14 @@
       "image": "https://media.s-bol.com/qz9l1AR0v4mG/oZ7Jqm3/550x525.jpg",
       "ph": {
         "2026-11-29": 29.99,
-        "2026-11-30": 29.99
+        "2026-11-30": 29.99,
+        "2026-12-01": 39.99
       },
       "low_price": 29.99,
       "ph_ean": "8720618853202",
-      "synced": "2026-11-30"
+      "synced": "2026-12-01",
+      "prev_price": 29.99,
+      "prev_date": "2026-11-30"
     },
     {
       "brand": "Princess Line",
@@ -81,7 +84,7 @@
       "price": 15.95,
       "score": 8.9,
       "label": "Beste prijs-kwaliteit",
-      "reviews": "bol-score 4,6 van 5",
+      "reviews": "bol-score 4,5 van 5",
       "oneliner": "Synthetisch kussen van 15,95 euro dat op 60 graden in de was mag.",
       "specs": {
         "Vulling": "Synthetische vezels",
@@ -103,17 +106,18 @@
       "ideal": "Wie voor weinig geld een gewoon, wasbaar kussen zoekt of een logeerbed wil opmaken.",
       "text": "Het Princess Line hoofdkussen van 60 bij 70 cm is met 15,95 euro het goedkoopste losse kussen in deze lijst. Het is gevuld met synthetische vezels en bol geeft een vulgewicht van 900 gram op. Via de rits haal je vulling eruit voor een lager en zachter kussen of laat je alles zitten voor meer volume. Bol noemt de stevigheid medium. In de specificaties staat een hoogte van 8 cm, maar bij een los gevuld kussen hangt die af van hoeveel vulling je erin laat.\n\nSterk voor dit geld is het onderhoud: volgens bol zijn tijk en vulling wasbaar op 60 graden. In de droger mag het kussen niet. De tijk is van micropercale en het kussen is volgens de fabrikant anti-allergisch. Princess Line schrijft er zelf bij dat het geen medisch hulpmiddel is. Reken op een gewoon synthetisch kussen: de vulling zakt onder je hoofd verder in dan traagschuim of latex en je schudt het regelmatig op. De garantie is 1 jaar. Bij bol staat het op een 4,6 van 5.",
       "ean": "8720254296401",
-      "rating": 4.6,
+      "rating": 4.5,
       "bol_title": "Princess Line Hoofdkussen 60x70 cm - Aanpasbaar Hoofdkussen - Zijslaper, Rugslaper & Buikslaper - Hotelkwaliteit",
       "url": "https://www.bol.com/nl/nl/p/princess-line-basic-hoofdkussen-60x70cm/9300000015207421/",
       "image": "https://media.s-bol.com/qvnq3Oq5507p/32GxJxM/550x440.jpg",
       "ph": {
         "2026-11-29": 15.95,
-        "2026-11-30": 15.95
+        "2026-11-30": 15.95,
+        "2026-12-01": 15.95
       },
       "low_price": 15.95,
       "ph_ean": "8720254296401",
-      "synced": "2026-11-30"
+      "synced": "2026-12-01"
     },
     {
       "brand": "Comfeur",
@@ -150,16 +154,17 @@
       "image": "https://media.s-bol.com/qzo3PZl9QXr3/z6q4A7Y/550x300.jpg",
       "ph": {
         "2026-11-29": 44.95,
-        "2026-11-30": 44.95
+        "2026-11-30": 44.95,
+        "2026-12-01": 44.95
       },
       "low_price": 44.95,
       "ph_ean": "8721161762829",
-      "synced": "2026-11-30"
+      "synced": "2026-12-01"
     },
     {
       "brand": "CozySense",
       "name": "Verstelbaar Memory Foam Hoofdkussen 3 Lagen",
-      "price": 25.0,
+      "price": 28.99,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,4 van 5",
@@ -191,11 +196,14 @@
       "image": "https://media.s-bol.com/mJQn6r3qNnyG/9QqRQ03/550x542.jpg",
       "ph": {
         "2026-11-29": 25.0,
-        "2026-11-30": 25.0
+        "2026-11-30": 25.0,
+        "2026-12-01": 28.99
       },
       "low_price": 25.0,
       "ph_ean": "8721325352910",
-      "synced": "2026-11-30"
+      "synced": "2026-12-01",
+      "prev_price": 25.0,
+      "prev_date": "2026-11-30"
     },
     {
       "brand": "iSleep",
@@ -232,16 +240,17 @@
       "image": "https://media.s-bol.com/qQJVq41A5Yvy/550x442.jpg",
       "ph": {
         "2026-11-29": 29.95,
-        "2026-11-30": 29.95
+        "2026-11-30": 29.95,
+        "2026-12-01": 29.95
       },
       "low_price": 29.95,
       "ph_ean": "7434043516588",
-      "synced": "2026-11-30"
+      "synced": "2026-12-01"
     },
     {
       "brand": "Ducky Dons",
       "name": "Hoofdkussen Halfdons 15% Dons 60x70",
-      "price": 28.99,
+      "price": 28.95,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -273,16 +282,19 @@
       "image": "https://media.s-bol.com/3BkZ9KGg17M/550x205.jpg",
       "ph": {
         "2026-11-29": 28.99,
-        "2026-11-30": 28.99
+        "2026-11-30": 28.99,
+        "2026-12-01": 28.95
       },
-      "low_price": 28.99,
+      "low_price": 28.95,
       "ph_ean": "8719497713998",
-      "synced": "2026-11-30"
+      "synced": "2026-12-01",
+      "prev_price": 28.99,
+      "prev_date": "2026-11-30"
     },
     {
       "brand": "Best Life",
       "name": "Arteni Ergonomisch Hoofdkussen Traagschuim",
-      "price": 34.99,
+      "price": 39.99,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -314,11 +326,14 @@
       "image": "https://media.s-bol.com/B5JWnWgkxRXX/MQlWVj3/550x483.jpg",
       "ph": {
         "2026-11-29": 34.99,
-        "2026-11-30": 34.99
+        "2026-11-30": 34.99,
+        "2026-12-01": 39.99
       },
       "low_price": 34.99,
       "ph_ean": "8720938061097",
-      "synced": "2026-11-30"
+      "synced": "2026-12-01",
+      "prev_price": 34.99,
+      "prev_date": "2026-11-30"
     },
     {
       "brand": "iSleep",
@@ -354,16 +369,17 @@
       "image": "https://media.s-bol.com/NkxEvLYNrmLK/550x454.jpg",
       "ph": {
         "2026-11-29": 33.99,
-        "2026-11-30": 33.99
+        "2026-11-30": 33.99,
+        "2026-12-01": 33.99
       },
       "low_price": 33.99,
       "ph_ean": "7434043339330",
-      "synced": "2026-11-30"
+      "synced": "2026-12-01"
     },
     {
       "brand": "Viking Avenue",
       "name": "Hoofdkussen 60x70 Set van 2",
-      "price": 25.95,
+      "price": 29.95,
       "score": 8.1,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -394,16 +410,19 @@
       "image": "https://media.s-bol.com/yKwR8gPrK7nn/r24Dg7E/550x523.jpg",
       "ph": {
         "2026-11-29": 25.95,
-        "2026-11-30": 25.95
+        "2026-11-30": 25.95,
+        "2026-12-01": 29.95
       },
       "low_price": 25.95,
       "ph_ean": "6097103883887",
-      "synced": "2026-11-30"
+      "synced": "2026-12-01",
+      "prev_price": 25.95,
+      "prev_date": "2026-11-30"
     },
     {
       "brand": "Zavelo",
       "name": "BellyCloud Buikslaper Hoofdkussen 60x70",
-      "price": 26.2,
+      "price": 29.95,
       "score": 7.9,
       "label": null,
       "reviews": "bol-score 4,0 van 5",
@@ -435,11 +454,14 @@
       "image": "https://media.s-bol.com/x0XBpBx1xorq/PN8KJoW/550x471.jpg",
       "ph": {
         "2026-11-29": 26.2,
-        "2026-11-30": 26.2
+        "2026-11-30": 26.2,
+        "2026-12-01": 29.95
       },
       "low_price": 26.2,
       "ph_ean": "8718889109777",
-      "synced": "2026-11-30"
+      "synced": "2026-12-01",
+      "prev_price": 26.2,
+      "prev_date": "2026-11-30"
     }
   ],
   "guide": [

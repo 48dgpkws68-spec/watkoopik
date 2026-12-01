@@ -24,7 +24,7 @@
     {
       "brand": "TCL",
       "name": "65Q7D Pro",
-      "price": 929.0,
+      "price": 1109.0,
       "score": 9.3,
       "label": "Beste keuze",
       "reviews": "bol-score 5,0 van 5",
@@ -81,19 +81,20 @@
         "2026-11-27": 988.0,
         "2026-11-28": 929.0,
         "2026-11-29": 929.0,
-        "2026-11-30": 929.0
+        "2026-11-30": 929.0,
+        "2026-12-01": 1109.0
       },
       "low_price": 929.0,
-      "synced": "2026-11-30",
-      "prev_price": 988.0,
-      "prev_date": "2026-11-27",
+      "synced": "2026-12-01",
+      "prev_price": 929.0,
+      "prev_date": "2026-11-30",
       "ph_ean": "5901292531775",
       "rating": 5.0
     },
     {
       "brand": "Hisense",
       "name": "55E8S",
-      "price": 549.0,
+      "price": 629.0,
       "score": 9.0,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,6 van 5",
@@ -148,19 +149,20 @@
         "2026-11-27": 549.0,
         "2026-11-28": 628.02,
         "2026-11-29": 628.02,
-        "2026-11-30": 549.0
+        "2026-11-30": 549.0,
+        "2026-12-01": 629.0
       },
       "low_price": 549.0,
-      "synced": "2026-11-30",
+      "synced": "2026-12-01",
       "ph_ean": "6942351434582",
       "rating": 4.6,
-      "prev_price": 628.02,
-      "prev_date": "2026-11-29"
+      "prev_price": 549.0,
+      "prev_date": "2026-11-30"
     },
     {
       "brand": "TCL",
       "name": "85X11K",
-      "price": 2999.0,
+      "price": 4325.0,
       "score": 9.2,
       "label": "Beste premium",
       "reviews": "",
@@ -218,18 +220,19 @@
         "2026-11-27": 3899.0,
         "2026-11-28": 2999.0,
         "2026-11-29": 2999.0,
-        "2026-11-30": 2999.0
+        "2026-11-30": 2999.0,
+        "2026-12-01": 4325.0
       },
       "low_price": 2999.0,
-      "synced": "2026-11-30",
-      "prev_price": 3899.0,
-      "prev_date": "2026-11-27",
+      "synced": "2026-12-01",
+      "prev_price": 2999.0,
+      "prev_date": "2026-11-30",
       "ph_ean": "5901292525255"
     },
     {
       "brand": "Samsung",
       "name": "QE65QN83H",
-      "price": 1019.0,
+      "price": 1049.0,
       "score": 8.9,
       "label": null,
       "reviews": "",
@@ -285,12 +288,13 @@
         "2026-11-27": 1049.0,
         "2026-11-28": 1019.0,
         "2026-11-29": 1019.0,
-        "2026-11-30": 1019.0
+        "2026-11-30": 1019.0,
+        "2026-12-01": 1049.0
       },
       "low_price": 1019.0,
-      "synced": "2026-11-30",
-      "prev_price": 1049.0,
-      "prev_date": "2026-11-28",
+      "synced": "2026-12-01",
+      "prev_price": 1019.0,
+      "prev_date": "2026-11-30",
       "ph_ean": "8806099129613"
     },
     {
@@ -339,20 +343,21 @@
         "2026-11-27": 1338.0,
         "2026-11-28": 1338.0,
         "2026-11-29": 1338.0,
-        "2026-11-30": 1338.0
+        "2026-11-30": 1338.0,
+        "2026-12-01": 1338.0
       },
       "low_price": 1338.0,
       "ph_ean": "6942351416250",
       "rating": 4.4,
-      "synced": "2026-11-30"
+      "synced": "2026-12-01"
     },
     {
       "brand": "LG",
       "name": "55QNED86B6B",
-      "price": 699.0,
+      "price": 799.0,
       "score": 8.7,
       "label": null,
-      "reviews": "",
+      "reviews": "bol-score 5,0 van 5",
       "oneliner": "LG met Mini LED en het fijne webOS, nu op 55 inch.",
       "specs": {
         "Formaat": "55 inch",
@@ -387,16 +392,20 @@
         "2026-11-27": 699.0,
         "2026-11-28": 699.0,
         "2026-11-29": 699.0,
-        "2026-11-30": 699.0
+        "2026-11-30": 699.0,
+        "2026-12-01": 799.0
       },
       "low_price": 699.0,
       "ph_ean": "8806096694138",
-      "synced": "2026-11-30"
+      "synced": "2026-12-01",
+      "prev_price": 699.0,
+      "prev_date": "2026-11-30",
+      "rating": 5.0
     },
     {
       "brand": "Hisense",
       "name": "55U7S PRO",
-      "price": 699.0,
+      "price": 759.0,
       "score": 8.7,
       "label": null,
       "reviews": "",
@@ -453,16 +462,19 @@
         "2026-11-27": 699.0,
         "2026-11-28": 699.0,
         "2026-11-29": 699.0,
-        "2026-11-30": 699.0
+        "2026-11-30": 699.0,
+        "2026-12-01": 759.0
       },
       "low_price": 699.0,
-      "synced": "2026-11-30",
-      "ph_ean": "6942351437149"
+      "synced": "2026-12-01",
+      "ph_ean": "6942351437149",
+      "prev_price": 699.0,
+      "prev_date": "2026-11-30"
     },
     {
       "brand": "Philips",
       "name": "55MLED910",
-      "price": 689.0,
+      "price": 797.0,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,1 van 5",
@@ -518,12 +530,13 @@
         "2026-11-27": 689.0,
         "2026-11-28": 689.0,
         "2026-11-29": 689.0,
-        "2026-11-30": 689.0
+        "2026-11-30": 689.0,
+        "2026-12-01": 797.0
       },
       "low_price": 689.0,
-      "synced": "2026-11-30",
-      "prev_price": 696.0,
-      "prev_date": "2026-11-24",
+      "synced": "2026-12-01",
+      "prev_price": 689.0,
+      "prev_date": "2026-11-30",
       "ph_ean": "8718863048658",
       "rating": 4.1
     },
@@ -533,7 +546,7 @@
       "price": 699.0,
       "score": 8.5,
       "label": null,
-      "reviews": "bol-score 5,0 van 5",
+      "reviews": "bol-score 4,2 van 5",
       "oneliner": "65 inch QD-Mini LED met 144 Hz en Google TV voor rond de 700 euro.",
       "specs": {
         "Formaat": "65 inch",
@@ -568,8 +581,8 @@
       },
       "low_price": 699.0,
       "ph_ean": "5901292531065",
-      "rating": 5.0,
-      "synced": "2026-11-30"
+      "rating": 4.2,
+      "synced": "2026-12-01"
     },
     {
       "brand": "TCL",
@@ -577,7 +590,7 @@
       "price": 1292.0,
       "score": 8.3,
       "label": null,
-      "reviews": "bol-score 5,0 van 5",
+      "reviews": "bol-score 4,2 van 5",
       "oneliner": "85 inch Mini LED voor de prijs van een middenklasse 65 inch.",
       "specs": {
         "Formaat": "85 inch",
@@ -634,11 +647,11 @@
         "2026-11-30": 1292.0
       },
       "low_price": 1107.0,
-      "synced": "2026-11-30",
+      "synced": "2026-12-01",
       "prev_price": 1298.0,
       "prev_date": "2026-11-23",
       "ph_ean": "5901292531041",
-      "rating": 5.0
+      "rating": 4.2
     }
   ],
   "guide": [

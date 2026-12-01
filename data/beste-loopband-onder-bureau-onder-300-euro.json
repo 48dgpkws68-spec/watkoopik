@@ -33,7 +33,7 @@
     {
       "brand": "ACTYV",
       "name": "Loopband Inklapbaar met 6% helling (V3)",
-      "price": 223.95,
+      "price": 229.95,
       "score": 9.0,
       "label": "Beste keuze",
       "reviews": "bol-score 4,8 van 5",
@@ -67,20 +67,23 @@
         "2026-11-27": 223.95,
         "2026-11-28": 223.95,
         "2026-11-29": 223.95,
-        "2026-11-30": 223.95
+        "2026-11-30": 223.95,
+        "2026-12-01": 229.95
       },
       "low_price": 223.95,
       "ph_ean": "8721249060243",
       "rating": 4.8,
-      "synced": "2026-11-30"
+      "synced": "2026-12-01",
+      "prev_price": 223.95,
+      "prev_date": "2026-11-30"
     },
     {
       "brand": "ROBORE",
       "name": "X8F",
-      "price": 169.0,
+      "price": 189.0,
       "score": 8.8,
       "label": "Beste prijs-kwaliteit",
-      "reviews": "bol-score 4,6 van 5",
+      "reviews": "bol-score 4,7 van 5",
       "oneliner": "Automatische helling tot 20 procent en 159 kilo draaglast.",
       "specs": {
         "Max. snelheid": "12 km/u",
@@ -111,17 +114,20 @@
         "2026-11-27": 169.0,
         "2026-11-28": 169.0,
         "2026-11-29": 169.0,
-        "2026-11-30": 169.0
+        "2026-11-30": 169.0,
+        "2026-12-01": 189.0
       },
       "low_price": 169.0,
       "ph_ean": "5010065287624",
-      "rating": 4.6,
-      "synced": "2026-11-30"
+      "rating": 4.7,
+      "synced": "2026-12-01",
+      "prev_price": 169.0,
+      "prev_date": "2026-11-30"
     },
     {
       "brand": "Favy",
       "name": "Pro Loopband",
-      "price": 243.75,
+      "price": 274.95,
       "score": 8.7,
       "label": "Beste premium",
       "reviews": "bol-score 4,9 van 5",
@@ -155,17 +161,20 @@
         "2026-11-27": 243.75,
         "2026-11-28": 243.75,
         "2026-11-29": 243.75,
-        "2026-11-30": 243.75
+        "2026-11-30": 243.75,
+        "2026-12-01": 274.95
       },
       "low_price": 243.75,
       "ph_ean": "8721249707223",
       "rating": 4.9,
-      "synced": "2026-11-30"
+      "synced": "2026-12-01",
+      "prev_price": 243.75,
+      "prev_date": "2026-11-30"
     },
     {
       "brand": "Stane",
       "name": "Loopband Inklapbaar met Hellingfunctie",
-      "price": 179.0,
+      "price": 199.0,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -199,17 +208,20 @@
         "2026-11-27": 179.0,
         "2026-11-28": 179.0,
         "2026-11-29": 179.0,
-        "2026-11-30": 179.0
+        "2026-11-30": 179.0,
+        "2026-12-01": 199.0
       },
       "low_price": 179.0,
       "ph_ean": "8720938925214",
       "rating": 4.7,
-      "synced": "2026-11-30"
+      "synced": "2026-12-01",
+      "prev_price": 179.0,
+      "prev_date": "2026-11-30"
     },
     {
       "brand": "Tunturi",
       "name": "Cardio Fit T5",
-      "price": 269.09,
+      "price": 279.0,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -243,14 +255,15 @@
         "2026-11-27": 189.0,
         "2026-11-28": 189.0,
         "2026-11-29": 189.0,
-        "2026-11-30": 269.09
+        "2026-11-30": 269.09,
+        "2026-12-01": 279.0
       },
       "low_price": 189.0,
       "ph_ean": "8717842037690",
       "rating": 4.3,
-      "synced": "2026-11-30",
-      "prev_price": 189.0,
-      "prev_date": "2026-11-29"
+      "synced": "2026-12-01",
+      "prev_price": 269.09,
+      "prev_date": "2026-11-30"
     },
     {
       "brand": "AJ-Sports",
@@ -289,19 +302,20 @@
         "2026-11-27": 149.99,
         "2026-11-28": 139.99,
         "2026-11-29": 139.99,
-        "2026-11-30": 139.99
+        "2026-11-30": 139.99,
+        "2026-12-01": 139.99
       },
       "low_price": 139.99,
       "ph_ean": "8720648098932",
       "rating": 4.7,
-      "synced": "2026-11-30",
+      "synced": "2026-12-01",
       "prev_price": 149.99,
       "prev_date": "2026-11-27"
     },
     {
       "brand": "Organess",
       "name": "Loopband 1-12 km/u met hellingfunctie",
-      "price": 151.95,
+      "price": 249.95,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -335,17 +349,20 @@
         "2026-11-27": 151.95,
         "2026-11-28": 151.95,
         "2026-11-29": 151.95,
-        "2026-11-30": 151.95
+        "2026-11-30": 151.95,
+        "2026-12-01": 249.95
       },
       "low_price": 151.95,
       "ph_ean": "8721325623041",
       "rating": 4.6,
-      "synced": "2026-11-30"
+      "synced": "2026-12-01",
+      "prev_price": 151.95,
+      "prev_date": "2026-11-30"
     },
     {
       "brand": "Focus Fitness",
       "name": "Luma Switch iPlus",
-      "price": 229.0,
+      "price": 269.0,
       "score": 8.1,
       "label": null,
       "reviews": "bol-score 4,4 van 5",
@@ -379,17 +396,20 @@
         "2026-11-27": 229.0,
         "2026-11-28": 229.0,
         "2026-11-29": 229.0,
-        "2026-11-30": 229.0
+        "2026-11-30": 229.0,
+        "2026-12-01": 269.0
       },
       "low_price": 229.0,
       "ph_ean": "8718627099285",
       "rating": 4.4,
-      "synced": "2026-11-30"
+      "synced": "2026-12-01",
+      "prev_price": 229.0,
+      "prev_date": "2026-11-30"
     },
     {
       "brand": "TibaGoods",
       "name": "Loopband 1 t/m 6 km/u",
-      "price": 139.99,
+      "price": 149.99,
       "score": 8.0,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -423,17 +443,20 @@
         "2026-11-27": 139.99,
         "2026-11-28": 139.99,
         "2026-11-29": 139.99,
-        "2026-11-30": 139.99
+        "2026-11-30": 139.99,
+        "2026-12-01": 149.99
       },
       "low_price": 139.99,
       "ph_ean": "8721161060536",
       "rating": 4.7,
-      "synced": "2026-11-30"
+      "synced": "2026-12-01",
+      "prev_price": 139.99,
+      "prev_date": "2026-11-30"
     },
     {
       "brand": "Fitby",
       "name": "Loopband Walking Pad",
-      "price": 119.95,
+      "price": 129.95,
       "score": 7.8,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -467,14 +490,15 @@
         "2026-11-27": 111.95,
         "2026-11-28": 111.95,
         "2026-11-29": 119.95,
-        "2026-11-30": 119.95
+        "2026-11-30": 119.95,
+        "2026-12-01": 129.95
       },
       "low_price": 109.95,
       "ph_ean": "8721008300801",
       "rating": 4.5,
-      "synced": "2026-11-30",
-      "prev_price": 111.95,
-      "prev_date": "2026-11-28"
+      "synced": "2026-12-01",
+      "prev_price": 119.95,
+      "prev_date": "2026-11-30"
     }
   ],
   "guide": [

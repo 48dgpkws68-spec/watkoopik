@@ -33,7 +33,7 @@
     {
       "brand": "Rowenta",
       "name": "Intense Comfort SO9360",
-      "price": 79.99,
+      "price": 83.5,
       "score": 9.2,
       "label": "Beste keuze",
       "reviews": "bol-score 4,5 van 5",
@@ -74,12 +74,15 @@
         "2026-11-27": 79.99,
         "2026-11-28": 79.99,
         "2026-11-29": 79.99,
-        "2026-11-30": 79.99
+        "2026-11-30": 79.99,
+        "2026-12-01": 83.5
       },
       "low_price": 79.99,
       "ph_ean": "3121040094587",
       "rating": 4.5,
-      "synced": "2026-11-30"
+      "synced": "2026-12-01",
+      "prev_price": 79.99,
+      "prev_date": "2026-11-30"
     },
     {
       "brand": "DREO",
@@ -125,22 +128,23 @@
         "2026-11-27": 49.99,
         "2026-11-28": 44.84,
         "2026-11-29": 49.99,
-        "2026-11-30": 49.99
+        "2026-11-30": 49.99,
+        "2026-12-01": 49.99
       },
       "low_price": 44.84,
       "ph_ean": "0810181280197",
       "rating": 4.7,
-      "synced": "2026-11-30",
+      "synced": "2026-12-01",
       "prev_price": 44.84,
       "prev_date": "2026-11-28"
     },
     {
       "brand": "Princess",
       "name": "Smart Glass Panel Heater 2000W 348920",
-      "price": 89.99,
+      "price": 94.99,
       "score": 8.8,
       "label": "Beste premium",
-      "reviews": "bol-score 4,3 van 5",
+      "reviews": "bol-score 4,4 van 5",
       "oneliner": "Glazen paneelkachel met wifi, weekschema en energiekostentracker.",
       "specs": {
         "Type": "Convector, glaspaneel",
@@ -165,16 +169,19 @@
       "url": "https://www.bol.com/nl/nl/p/princess-elektrische-paneelverwarming-2000b-smart-glass-panel-heater-2000w-elektrische-kachel-wifi-app-bediening-touchscreen-thermostaat-wandmontage-348920/9300000377683226/",
       "image": "https://media.s-bol.com/N3O115E39Omv/A6DXNq9/550x550.jpg",
       "bol_title": "Princess Elektrische Paneelverwarming 2000 Watt - Wifi App met Energiekostentracker - Slimme Thermostaat - Convector Kachel - Touch Bediening - Wandmontage - Verwarmt tot 60 m³ - 348920 -Zwart",
-      "rating": 4.3,
+      "rating": 4.4,
       "ph": {
         "2026-11-27": 89.99,
         "2026-11-28": 89.99,
         "2026-11-29": 89.99,
-        "2026-11-30": 89.99
+        "2026-11-30": 89.99,
+        "2026-12-01": 94.99
       },
       "low_price": 89.99,
       "ph_ean": "8711658531823",
-      "synced": "2026-11-30"
+      "synced": "2026-12-01",
+      "prev_price": 89.99,
+      "prev_date": "2026-11-30"
     },
     {
       "brand": "Aigostar",
@@ -182,7 +189,7 @@
       "price": 79.99,
       "score": 8.7,
       "label": null,
-      "reviews": "bol-score 4,1 van 5",
+      "reviews": "bol-score 4,0 van 5",
       "oneliner": "Olieradiator met 11 ribben, timer en afstandsbediening.",
       "specs": {
         "Type": "Olieradiator",
@@ -220,12 +227,13 @@
         "2026-11-27": 79.99,
         "2026-11-28": 79.99,
         "2026-11-29": 79.99,
-        "2026-11-30": 79.99
+        "2026-11-30": 79.99,
+        "2026-12-01": 79.99
       },
       "low_price": 79.99,
       "ph_ean": "8433325385507",
-      "rating": 4.1,
-      "synced": "2026-11-30"
+      "rating": 4.0,
+      "synced": "2026-12-01"
     },
     {
       "brand": "DREO",
@@ -271,19 +279,20 @@
         "2026-11-27": 79.0,
         "2026-11-28": 79.0,
         "2026-11-29": 79.0,
-        "2026-11-30": 89.99
+        "2026-11-30": 89.99,
+        "2026-12-01": 89.99
       },
       "low_price": 79.0,
       "ph_ean": "0810181280036",
       "rating": 4.7,
-      "synced": "2026-11-30",
+      "synced": "2026-12-01",
       "prev_price": 79.0,
       "prev_date": "2026-11-29"
     },
     {
       "brand": "Rowenta",
       "name": "Vectissimo CO3030F1",
-      "price": 84.0,
+      "price": 86.7,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -324,13 +333,14 @@
         "2026-11-27": 84.0,
         "2026-11-28": 84.0,
         "2026-11-29": 84.0,
-        "2026-11-30": 84.0
+        "2026-11-30": 84.0,
+        "2026-12-01": 86.7
       },
       "low_price": 84.0,
       "ph_ean": "3121040038499",
-      "synced": "2026-11-30",
-      "prev_price": 86.7,
-      "prev_date": "2026-11-20"
+      "synced": "2026-12-01",
+      "prev_price": 84.0,
+      "prev_date": "2026-11-30"
     },
     {
       "brand": "Eurom",
@@ -376,12 +386,13 @@
         "2026-11-27": 79.89,
         "2026-11-28": 79.89,
         "2026-11-29": 79.89,
-        "2026-11-30": 89.99
+        "2026-11-30": 89.99,
+        "2026-12-01": 89.99
       },
       "low_price": 72.19,
       "ph_ean": "8713415360479",
       "rating": 4.5,
-      "synced": "2026-11-30",
+      "synced": "2026-12-01",
       "prev_price": 79.89,
       "prev_date": "2026-11-29"
     },
@@ -429,12 +440,13 @@
         "2026-11-27": 59.99,
         "2026-11-28": 59.99,
         "2026-11-29": 59.99,
-        "2026-11-30": 59.99
+        "2026-11-30": 59.99,
+        "2026-12-01": 59.99
       },
       "low_price": 49.99,
       "ph_ean": "8712876501834",
       "rating": 4.7,
-      "synced": "2026-11-30",
+      "synced": "2026-12-01",
       "prev_price": 49.99,
       "prev_date": "2026-11-19"
     },
@@ -482,19 +494,20 @@
         "2026-11-27": 59.36,
         "2026-11-28": 59.36,
         "2026-11-29": 59.36,
-        "2026-11-30": 59.36
+        "2026-11-30": 59.36,
+        "2026-12-01": 59.36
       },
       "low_price": 59.36,
       "ph_ean": "8720389041501",
       "rating": 4.4,
-      "synced": "2026-11-30",
+      "synced": "2026-12-01",
       "prev_price": 60.0,
       "prev_date": "2026-11-25"
     },
     {
       "brand": "Inventum",
       "name": "KC222WOS keramische kachel",
-      "price": 38.6,
+      "price": 39.19,
       "score": 8.0,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -535,14 +548,15 @@
         "2026-11-27": 38.6,
         "2026-11-28": 39.99,
         "2026-11-29": 38.6,
-        "2026-11-30": 38.6
+        "2026-11-30": 38.6,
+        "2026-12-01": 39.19
       },
       "low_price": 38.23,
       "ph_ean": "8712876044072",
       "rating": 4.5,
-      "synced": "2026-11-30",
-      "prev_price": 39.99,
-      "prev_date": "2026-11-28"
+      "synced": "2026-12-01",
+      "prev_price": 38.6,
+      "prev_date": "2026-11-30"
     }
   ],
   "guide": [

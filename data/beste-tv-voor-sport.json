@@ -59,16 +59,17 @@
         "2026-11-27": 999.0,
         "2026-11-28": 999.0,
         "2026-11-29": 999.0,
-        "2026-11-30": 999.0
+        "2026-11-30": 999.0,
+        "2026-12-01": 999.0
       },
       "low_price": 999.0,
       "ph_ean": "8806096361924",
-      "synced": "2026-11-30"
+      "synced": "2026-12-01"
     },
     {
       "brand": "Sony",
       "name": "BRAVIA 7 II 65 inch",
-      "price": 1899.0,
+      "price": 2150.0,
       "score": 9.2,
       "label": "Beste premium",
       "reviews": "",
@@ -97,7 +98,7 @@
       "ean": "4548736178335",
       "bol_title": "Sony BRAVIA 7 II - 65 inch - 4K RGB-LED TV - 2026 - Smart TV - True RGB",
       "url": "https://www.bol.com/nl/nl/p/sony-bravia-7-ii-65-inch-4k-rgb-miniled-2026-smart-tv/9300000301594038/",
-      "image": "https://media.s-bol.com/mrEYR7272Jvp/83ZzDj3/550x360.jpg",
+      "image": "https://media.s-bol.com/mr76KxAlrvyp/GR08vN3/550x346.jpg",
       "ph": {
         "2026-11-08": 1999.0,
         "2026-11-09": 1999.0,
@@ -120,13 +121,14 @@
         "2026-11-27": 1999.0,
         "2026-11-28": 1899.0,
         "2026-11-29": 1899.0,
-        "2026-11-30": 1899.0
+        "2026-11-30": 1899.0,
+        "2026-12-01": 2150.0
       },
       "low_price": 1899.0,
-      "synced": "2026-11-30",
+      "synced": "2026-12-01",
       "ph_ean": "4548736178335",
-      "prev_price": 1999.0,
-      "prev_date": "2026-11-27"
+      "prev_price": 1899.0,
+      "prev_date": "2026-11-30"
     },
     {
       "brand": "Samsung",
@@ -182,10 +184,11 @@
         "2026-11-27": 1689.0,
         "2026-11-28": 1549.0,
         "2026-11-29": 1549.0,
-        "2026-11-30": 1549.0
+        "2026-11-30": 1549.0,
+        "2026-12-01": 1549.0
       },
       "low_price": 1549.0,
-      "synced": "2026-11-30",
+      "synced": "2026-12-01",
       "prev_price": 1689.0,
       "prev_date": "2026-11-28",
       "ph_ean": "8806099124229"
@@ -193,7 +196,7 @@
     {
       "brand": "TCL",
       "name": "65Q7D Pro",
-      "price": 929.0,
+      "price": 1109.0,
       "score": 9.0,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -243,14 +246,15 @@
         "2026-11-27": 988.0,
         "2026-11-28": 929.0,
         "2026-11-29": 929.0,
-        "2026-11-30": 929.0
+        "2026-11-30": 929.0,
+        "2026-12-01": 1109.0
       },
       "low_price": 929.0,
-      "synced": "2026-11-30",
+      "synced": "2026-12-01",
       "ph_ean": "5901292531775",
       "rating": 5.0,
-      "prev_price": 988.0,
-      "prev_date": "2026-11-27"
+      "prev_price": 929.0,
+      "prev_date": "2026-11-30"
     },
     {
       "brand": "Samsung",
@@ -306,10 +310,11 @@
         "2026-11-27": 799.0,
         "2026-11-28": 799.0,
         "2026-11-29": 815.0,
-        "2026-11-30": 799.0
+        "2026-11-30": 799.0,
+        "2026-12-01": 799.0
       },
       "low_price": 789.0,
-      "synced": "2026-11-30",
+      "synced": "2026-12-01",
       "prev_price": 815.0,
       "prev_date": "2026-11-29",
       "ph_ean": "8806099134341",
@@ -318,7 +323,7 @@
     {
       "brand": "Samsung",
       "name": "QE65QN83H",
-      "price": 1019.0,
+      "price": 1049.0,
       "score": 8.7,
       "label": null,
       "reviews": "",
@@ -369,13 +374,14 @@
         "2026-11-27": 1049.0,
         "2026-11-28": 1019.0,
         "2026-11-29": 1019.0,
-        "2026-11-30": 1019.0
+        "2026-11-30": 1019.0,
+        "2026-12-01": 1049.0
       },
       "low_price": 1019.0,
-      "synced": "2026-11-30",
+      "synced": "2026-12-01",
       "ph_ean": "8806099129613",
-      "prev_price": 1049.0,
-      "prev_date": "2026-11-28"
+      "prev_price": 1019.0,
+      "prev_date": "2026-11-30"
     },
     {
       "brand": "TCL",
@@ -383,7 +389,7 @@
       "price": 946.0,
       "score": 8.6,
       "label": null,
-      "reviews": "bol-score 5,0 van 5",
+      "reviews": "bol-score 4,2 van 5",
       "oneliner": "75 inch QD-Mini LED voor onder de duizend euro.",
       "specs": {
         "Formaat": "75 inch",
@@ -433,11 +439,11 @@
         "2026-11-29": 946.0
       },
       "low_price": 946.0,
-      "synced": "2026-11-30",
+      "synced": "2026-12-01",
       "prev_price": 949.0,
       "prev_date": "2026-11-10",
       "ph_ean": "5901292531058",
-      "rating": 5.0
+      "rating": 4.2
     },
     {
       "brand": "TCL",
@@ -495,7 +501,7 @@
         "2026-11-29": 849.0
       },
       "low_price": 849.0,
-      "synced": "2026-11-30",
+      "synced": "2026-12-01",
       "ph_ean": "5901292531515",
       "rating": 4.7,
       "prev_price": 899.0,
@@ -507,7 +513,7 @@
       "price": 699.0,
       "score": 8.3,
       "label": null,
-      "reviews": "bol-score 5,0 van 5",
+      "reviews": "bol-score 4,2 van 5",
       "oneliner": "Mini LED met native 144 Hz voor rond de 700 euro.",
       "specs": {
         "Formaat": "65 inch",
@@ -541,13 +547,13 @@
       },
       "low_price": 699.0,
       "ph_ean": "5901292531065",
-      "rating": 5.0,
-      "synced": "2026-11-30"
+      "rating": 4.2,
+      "synced": "2026-12-01"
     },
     {
       "brand": "Hisense",
       "name": "65E7S PRO",
-      "price": 669.0,
+      "price": 698.0,
       "score": 8.1,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -598,12 +604,15 @@
         "2026-11-27": 669.0,
         "2026-11-28": 669.0,
         "2026-11-29": 669.0,
-        "2026-11-30": 669.0
+        "2026-11-30": 669.0,
+        "2026-12-01": 698.0
       },
       "low_price": 669.0,
-      "synced": "2026-11-30",
+      "synced": "2026-12-01",
       "ph_ean": "6942351432595",
-      "rating": 4.7
+      "rating": 4.7,
+      "prev_price": 669.0,
+      "prev_date": "2026-11-30"
     }
   ],
   "guide": [

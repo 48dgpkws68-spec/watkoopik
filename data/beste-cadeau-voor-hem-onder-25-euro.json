@@ -85,10 +85,11 @@
         "2026-11-27": 23.76,
         "2026-11-28": 23.76,
         "2026-11-29": 23.76,
-        "2026-11-30": 23.76
+        "2026-11-30": 23.76,
+        "2026-12-01": 23.76
       },
       "low_price": 23.76,
-      "synced": "2026-11-30",
+      "synced": "2026-12-01",
       "ph_ean": "7611160100092",
       "rating": 4.8
     },
@@ -148,10 +149,11 @@
         "2026-11-27": 16.95,
         "2026-11-28": 16.95,
         "2026-11-29": 16.95,
-        "2026-11-30": 16.95
+        "2026-11-30": 16.95,
+        "2026-12-01": 16.95
       },
       "low_price": 16.95,
-      "synced": "2026-11-30",
+      "synced": "2026-12-01",
       "ph_ean": "6941812758663",
       "rating": 4.2
     },
@@ -205,7 +207,7 @@
         "2026-11-28": 22.0
       },
       "low_price": 18.7,
-      "synced": "2026-11-30",
+      "synced": "2026-12-01",
       "ph_ean": "0793661519881",
       "prev_price": 22.65,
       "prev_date": "2026-11-27",
@@ -267,10 +269,11 @@
         "2026-11-27": 18.99,
         "2026-11-28": 18.99,
         "2026-11-29": 18.99,
-        "2026-11-30": 19.99
+        "2026-11-30": 19.99,
+        "2026-12-01": 19.99
       },
       "low_price": 18.89,
-      "synced": "2026-11-30",
+      "synced": "2026-12-01",
       "prev_price": 18.99,
       "prev_date": "2026-11-29",
       "ph_ean": "0810083040387",
@@ -325,17 +328,18 @@
         "2026-11-27": 23.95,
         "2026-11-28": 23.95,
         "2026-11-29": 23.95,
-        "2026-11-30": 23.95
+        "2026-11-30": 23.95,
+        "2026-12-01": 23.95
       },
       "low_price": 23.95,
-      "synced": "2026-11-30",
+      "synced": "2026-12-01",
       "ph_ean": "8006363011686",
       "rating": 4.6
     },
     {
       "brand": "White Goblin Games",
       "name": "Codenames partyspel",
-      "price": 26.39,
+      "price": 26.42,
       "score": 8.7,
       "label": null,
       "oneliner": "Woordspel voor twee teams dat elke avond anders uitpakt.",
@@ -362,7 +366,7 @@
       "bol_title": "White Goblin Games - Codenames - Partyspel - 4 tot 8 spelers - Vanaf 8 jaar - 15 minuten - Hit in binnen- en buitenland",
       "url": "https://www.bol.com/nl/nl/p/white-goblin-games-codenames-nieuw-artwork/9300000241246651/",
       "image": "https://media.s-bol.com/xM5NrKDn0Enz/mwNL6Wr/543x840.jpg",
-      "synced": "2026-11-30",
+      "synced": "2026-12-01",
       "ph_ean": "8718026307103",
       "ph": {
         "2026-11-17": 24.95,
@@ -378,12 +382,13 @@
         "2026-11-27": 24.95,
         "2026-11-28": 19.99,
         "2026-11-29": 19.99,
-        "2026-11-30": 26.39
+        "2026-11-30": 26.39,
+        "2026-12-01": 26.42
       },
       "low_price": 19.99,
       "rating": 4.8,
-      "prev_price": 19.99,
-      "prev_date": "2026-11-29"
+      "prev_price": 26.39,
+      "prev_date": "2026-11-30"
     },
     {
       "brand": "LEGO",
@@ -413,27 +418,28 @@
       "ean": "5702017816227",
       "reviews": "bol-score 4,9 van 5",
       "rating": 4.9,
-      "bol_title": "LEGO Technic Monster Jam™ DIGatron™ pull-back truck - 42199",
+      "bol_title": "LEGO Technic Monster Jam DIGatron pull-back Voertuig Set met Truck Speelgoed voor Kinderen 42199",
       "url": "https://www.bol.com/nl/nl/p/lego-technic-monster-jam-digatron-pull-back-truck-42199/9300000187249557/",
-      "image": "https://media.s-bol.com/rrWnGllwP1NB/OY0vZAQ/550x341.jpg",
+      "image": "https://media.s-bol.com/0JAqwwLqm5G3/QkzVGO0/550x342.jpg",
       "ph": {
         "2026-11-25": 19.99,
         "2026-11-26": 19.99,
         "2026-11-27": 19.99,
         "2026-11-28": 19.99,
         "2026-11-29": 19.99,
-        "2026-11-30": 24.99
+        "2026-11-30": 24.99,
+        "2026-12-01": 24.99
       },
       "low_price": 19.99,
       "ph_ean": "5702017816227",
-      "synced": "2026-11-30",
+      "synced": "2026-12-01",
       "prev_price": 19.99,
       "prev_date": "2026-11-29"
     },
     {
       "brand": "Remington",
       "name": "MB320C baardtrimmer",
-      "price": 19.99,
+      "price": 31.4,
       "score": 8.4,
       "label": null,
       "oneliner": "Baardtrimmer met negen lengtestanden van 1,5 tot 18 millimeter.",
@@ -479,12 +485,15 @@
         "2026-11-27": 19.99,
         "2026-11-28": 19.99,
         "2026-11-29": 19.99,
-        "2026-11-30": 19.99
+        "2026-11-30": 19.99,
+        "2026-12-01": 31.4
       },
       "low_price": 19.99,
-      "synced": "2026-11-30",
+      "synced": "2026-12-01",
       "ph_ean": "4008496590087",
-      "rating": 4.6
+      "rating": 4.6,
+      "prev_price": 19.99,
+      "prev_date": "2026-11-30"
     },
     {
       "brand": "Weber",
@@ -542,10 +551,11 @@
         "2026-11-27": 24.49,
         "2026-11-28": 22.99,
         "2026-11-29": 22.99,
-        "2026-11-30": 22.99
+        "2026-11-30": 22.99,
+        "2026-12-01": 22.99
       },
       "low_price": 19.99,
-      "synced": "2026-11-30",
+      "synced": "2026-12-01",
       "prev_price": 19.99,
       "prev_date": "2026-11-28",
       "ph_ean": "0077924048395",
@@ -607,10 +617,11 @@
         "2026-11-27": 15.99,
         "2026-11-28": 15.99,
         "2026-11-29": 15.99,
-        "2026-11-30": 15.99
+        "2026-11-30": 15.99,
+        "2026-12-01": 15.99
       },
       "low_price": 15.99,
-      "synced": "2026-11-30",
+      "synced": "2026-12-01",
       "ph_ean": "8720174772405",
       "rating": 4.6
     }

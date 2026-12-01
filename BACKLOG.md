@@ -17,7 +17,8 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-robotstofzuiger-met-dweilfunctie-onder-400-euro | huishouden | robotstofzuiger met dweilfunctie onder 400 euro | De 10 beste robotstofzuigers met dweilfunctie onder 400 euro van 2026 | 🤖 (google_wacht, ChatGPT-spoor 30 nov)
 [x] beste-tv-55-inch-onder-600-euro | elektronica | 55 inch tv onder 600 euro | De 10 beste tv's van 55 inch onder 600 euro van 2026 | 📺 (google_wacht, ChatGPT-spoor 30 nov)
 [x] beste-kunstkerstboom-onder-200-euro | wonen | kunstkerstboom onder 200 euro | De 10 beste kunstkerstbomen onder 200 euro van 2026 | 🎄 (google_wacht, ChatGPT-spoor 30 nov middag)
-[ ] beste-kunstkerstboom-met-verlichting-240-cm | wonen | kunstkerstboom met verlichting 240 cm | De 10 beste kunstkerstbomen met verlichting van 240 cm van 2026 | 🎄
+[x] beste-kunstkerstboom-met-verlichting-240-cm | wonen | kunstkerstboom met verlichting 240 cm | De 10 beste kunstkerstbomen met verlichting van 240 cm van 2026 | 🎄 (google_wacht, ChatGPT-spoor 1 dec)
+[x] beste-tv-50-inch-onder-350-euro | elektronica | 50 inch tv | De 10 beste tv's van 50 inch onder 350 euro van 2026 | 📺 (google_wacht, ChatGPT-spoor 1 dec)
 [ ] beste-elektrische-openhaard-vrijstaand | wonen | elektrische sfeerhaard vrijstaand | De 10 beste vrijstaande elektrische sfeerhaarden van 2026 | 🔥
 [ ] beste-oliegevulde-radiator-met-thermostaat | wonen | oliegevulde radiator met thermostaat | De 10 beste oliegevulde radiatoren met thermostaat van 2026 | 🔥
 

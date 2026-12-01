@@ -52,12 +52,13 @@
       "url": "https://www.bol.com/nl/nl/p/royal-christmas-kunstkerstboom-washington-promo-180-cm-inclusief-color-led-verlichting/9300000052193344/",
       "image": "https://media.s-bol.com/4ZONDQzWzpP0/xGmRYMz/453x840.jpg",
       "ph": {
-        "2026-11-30": 189.0
+        "2026-11-30": 189.0,
+        "2026-12-01": 189.0
       },
       "low_price": 189.0,
       "ph_ean": "8717591887034",
       "rating": 3.3,
-      "synced": "2026-11-30"
+      "synced": "2026-12-01"
     },
     {
       "brand": "Royal Christmas",
@@ -91,12 +92,13 @@
       "url": "https://www.bol.com/nl/nl/p/royal-christmas-manhattan-promo-hinged-240-cm-groen-kunstkerstboom/9300000071071911/",
       "image": "https://media.s-bol.com/YL9VJ8BgZqk2/BgXBpNY/454x840.jpg",
       "ph": {
-        "2026-11-30": 229.0
+        "2026-11-30": 229.0,
+        "2026-12-01": 229.0
       },
       "low_price": 229.0,
       "ph_ean": "8717931858052",
       "rating": 5.0,
-      "synced": "2026-11-30"
+      "synced": "2026-12-01"
     },
     {
       "brand": "Everlands",
@@ -151,10 +153,11 @@
         "2026-11-27": 127.99,
         "2026-11-28": 139.0,
         "2026-11-29": 139.0,
-        "2026-11-30": 139.0
+        "2026-11-30": 139.0,
+        "2026-12-01": 139.0
       },
       "low_price": 119.0,
-      "synced": "2026-11-30",
+      "synced": "2026-12-01",
       "prev_price": 127.99,
       "prev_date": "2026-11-27",
       "ph_ean": "8720093398496",
@@ -163,7 +166,7 @@
     {
       "brand": "Royal Christmas",
       "name": "Alaska Premium smal 180 cm met 200 LED",
-      "price": 141.55,
+      "price": 149.0,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,4 van 5",
@@ -213,19 +216,20 @@
         "2026-11-27": 141.55,
         "2026-11-28": 141.55,
         "2026-11-29": 141.55,
-        "2026-11-30": 141.55
+        "2026-11-30": 141.55,
+        "2026-12-01": 149.0
       },
       "low_price": 141.55,
-      "synced": "2026-11-30",
-      "prev_price": 149.0,
-      "prev_date": "2026-11-14",
+      "synced": "2026-12-01",
+      "prev_price": 141.55,
+      "prev_date": "2026-11-30",
       "ph_ean": "8717591884897",
       "rating": 4.4
     },
     {
       "brand": "Royal Christmas",
       "name": "Washington 210 cm met 350 LED",
-      "price": 139.0,
+      "price": 189.0,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -256,12 +260,15 @@
       "url": "https://www.bol.com/nl/nl/p/royal-christmas-kunstkerstboom-washington-210-cm-met-led-verlichting/9200000069013164/",
       "image": "https://media.s-bol.com/mxGk9opqjzY9/j25oKXW/497x840.jpg",
       "ph": {
-        "2026-11-30": 139.0
+        "2026-11-30": 139.0,
+        "2026-12-01": 189.0
       },
       "low_price": 139.0,
       "ph_ean": "8717591889571",
       "rating": 4.3,
-      "synced": "2026-11-30"
+      "synced": "2026-12-01",
+      "prev_price": 139.0,
+      "prev_date": "2026-11-30"
     },
     {
       "brand": "PristinePine",
@@ -316,10 +323,11 @@
         "2026-11-27": 169.95,
         "2026-11-28": 169.95,
         "2026-11-29": 169.95,
-        "2026-11-30": 169.95
+        "2026-11-30": 169.95,
+        "2026-12-01": 169.95
       },
       "low_price": 169.95,
-      "synced": "2026-11-30",
+      "synced": "2026-12-01",
       "ph_ean": "8720929477647",
       "rating": 4.9
     },
@@ -376,10 +384,11 @@
         "2026-11-27": 108.43,
         "2026-11-28": 108.43,
         "2026-11-29": 108.43,
-        "2026-11-30": 108.43
+        "2026-11-30": 108.43,
+        "2026-12-01": 108.43
       },
       "low_price": 99.0,
-      "synced": "2026-11-30",
+      "synced": "2026-12-01",
       "prev_price": 99.0,
       "prev_date": "2026-11-24",
       "ph_ean": "8719152783106",
@@ -388,7 +397,7 @@
     {
       "brand": "Black Box Trees",
       "name": "Charlton smal 215 cm met LED",
-      "price": 75.35,
+      "price": 73.82,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -429,17 +438,18 @@
         "2026-11-27": 73.77,
         "2026-11-28": 75.35,
         "2026-11-29": 75.35,
-        "2026-11-30": 75.35
+        "2026-11-30": 75.35,
+        "2026-12-01": 73.82
       },
       "low_price": 68.0,
-      "synced": "2026-11-30",
-      "prev_price": 73.77,
-      "prev_date": "2026-11-27"
+      "synced": "2026-12-01",
+      "prev_price": 75.35,
+      "prev_date": "2026-11-30"
     },
     {
       "brand": "COSTWAY",
       "name": "Kunstkerstboom smal 180 cm met sneeuw en 250 RGB LED",
-      "price": 94.99,
+      "price": 84.99,
       "score": 8.0,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -469,17 +479,20 @@
       "url": "https://www.bol.com/nl/nl/p/costway-180-cm-slanke-kunstkerstboom-met-verlichting-en-sneeuw-dennenboom-voorzien-van-250-rgb-leds-22-lichteffecten-app-bediening-afstandsbediening-timer-en-700-pvc-takpunten-snelle-montage-wit/9300000445007743/",
       "image": "https://media.s-bol.com/rAjZ4zQMpzoB/pZW45Nm/550x578.jpg",
       "ph": {
-        "2026-11-30": 94.99
+        "2026-11-30": 94.99,
+        "2026-12-01": 84.99
       },
-      "low_price": 94.99,
+      "low_price": 84.99,
       "ph_ean": "0602226110022",
       "rating": 5.0,
-      "synced": "2026-11-30"
+      "synced": "2026-12-01",
+      "prev_price": 94.99,
+      "prev_date": "2026-11-30"
     },
     {
       "brand": "Black Box Trees",
       "name": "Grimshaw 120 cm met LED op batterijen",
-      "price": 37.49,
+      "price": 41.19,
       "score": 7.9,
       "label": null,
       "reviews": "bol-score 4,2 van 5",
@@ -529,12 +542,13 @@
         "2026-11-27": 38.29,
         "2026-11-28": 37.49,
         "2026-11-29": 37.49,
-        "2026-11-30": 37.49
+        "2026-11-30": 37.49,
+        "2026-12-01": 41.19
       },
       "low_price": 37.49,
-      "synced": "2026-11-30",
-      "prev_price": 38.29,
-      "prev_date": "2026-11-27",
+      "synced": "2026-12-01",
+      "prev_price": 37.49,
+      "prev_date": "2026-11-30",
       "ph_ean": "8720983307294",
       "rating": 4.2
     }

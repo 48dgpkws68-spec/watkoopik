@@ -80,10 +80,11 @@
         "2026-11-27": 999.0,
         "2026-11-28": 999.0,
         "2026-11-29": 999.0,
-        "2026-11-30": 999.0
+        "2026-11-30": 999.0,
+        "2026-12-01": 999.0
       },
       "low_price": 999.0,
-      "synced": "2026-11-30",
+      "synced": "2026-12-01",
       "ph_ean": "4242005376902"
     },
     {
@@ -116,7 +117,7 @@
       "bol_title": "Samsung WD90DG5B15BH 5000-serie -Was-droogcombinatie - EcoBubble™ - 9/6 kg",
       "url": "https://www.bol.com/nl/nl/p/samsung-wd90dg5b15bh-5000-serie-was-droogcombinatie-ecobubble-9-6-kg/9300000183388881/",
       "image": "https://media.s-bol.com/6AZkvX7o8xP7/AD9pk43/550x770.jpg",
-      "synced": "2026-11-30",
+      "synced": "2026-12-01",
       "ph": {
         "2026-10-20": 690.0,
         "2026-10-21": 690.0,
@@ -157,7 +158,8 @@
         "2026-11-27": 690.0,
         "2026-11-28": 690.0,
         "2026-11-29": 690.0,
-        "2026-11-30": 690.0
+        "2026-11-30": 690.0,
+        "2026-12-01": 690.0
       },
       "low_price": 690.0,
       "ph_ean": "8806095589473",
@@ -166,7 +168,7 @@
     {
       "brand": "Siemens",
       "name": "iQ700 WN54C2A0EU",
-      "price": 1184.0,
+      "price": 979.55,
       "score": 9.1,
       "label": "Beste premium",
       "reviews": "",
@@ -200,10 +202,13 @@
         "2026-11-27": 1184.0,
         "2026-11-28": 1184.0,
         "2026-11-29": 1184.0,
-        "2026-11-30": 1184.0
+        "2026-11-30": 1184.0,
+        "2026-12-01": 979.55
       },
-      "low_price": 1184.0,
-      "synced": "2026-11-30"
+      "low_price": 979.55,
+      "synced": "2026-12-01",
+      "prev_price": 1184.0,
+      "prev_date": "2026-11-30"
     },
     {
       "brand": "AEG",
@@ -235,7 +240,7 @@
       "bol_title": "AEG LWR75Q164 7000 ProSteam® - Was-droogcombinatie - Autodose - Condensatie - 10 kg - NL/FR",
       "url": "https://www.bol.com/nl/nl/p/aeg-lwr75q164-7000-prosteam-was-droogcombinatie-autodose-condensatie-10-kg/9300000134929312/",
       "image": "https://media.s-bol.com/Bj6XrAm09j3J/mBlYLr/550x771.jpg",
-      "synced": "2026-11-30",
+      "synced": "2026-12-01",
       "ph": {
         "2026-10-20": 993.3,
         "2026-10-21": 993.3,
@@ -276,7 +281,8 @@
         "2026-11-27": 979.0,
         "2026-11-28": 949.0,
         "2026-11-29": 949.0,
-        "2026-11-30": 949.0
+        "2026-11-30": 949.0,
+        "2026-12-01": 949.0
       },
       "low_price": 949.0,
       "prev_price": 979.0,
@@ -339,10 +345,11 @@
         "2026-11-27": 629.0,
         "2026-11-28": 629.0,
         "2026-11-29": 629.0,
-        "2026-11-30": 629.0
+        "2026-11-30": 629.0,
+        "2026-12-01": 629.0
       },
       "low_price": 613.0,
-      "synced": "2026-11-30",
+      "synced": "2026-12-01",
       "prev_price": 630.0,
       "prev_date": "2026-11-26",
       "ph_ean": "8806096142653"
@@ -377,7 +384,7 @@
       "bol_title": "Samsung AI Wash was-droogcombinatie 6000-serie WD90DG6B85BK",
       "url": "https://www.bol.com/nl/nl/p/samsung-ai-wash-was-droogcombinatie-6000-serie-wd90dg6b85bk/9300000183388882/",
       "image": "https://media.s-bol.com/N64NBZ6mOlmK/0RXKNPy/550x756.jpg",
-      "synced": "2026-11-30",
+      "synced": "2026-12-01",
       "ph": {
         "2026-10-20": 749.0,
         "2026-10-21": 749.0,
@@ -418,7 +425,8 @@
         "2026-11-27": 749.0,
         "2026-11-28": 749.0,
         "2026-11-29": 749.0,
-        "2026-11-30": 749.0
+        "2026-11-30": 749.0,
+        "2026-12-01": 749.0
       },
       "low_price": 749.0,
       "ph_ean": "8806095589589",
@@ -454,7 +462,7 @@
       "bol_title": "Bosch WNA13400NL - Serie 4 - Was-droogcombinatie Extra Stil - Wassen en drogen in 1 keer - 8KG/5KG - SpeedPerfect, tot 65% sneller wassen - Met stoom",
       "url": "https://www.bol.com/nl/nl/p/bosch-wna13400nl-serie-4-was-droogcombinatie/9300000020550028/",
       "image": "https://media.s-bol.com/7Ok9lQBkN4GG/k85KMKX/550x769.jpg",
-      "synced": "2026-11-30",
+      "synced": "2026-12-01",
       "ph": {
         "2026-10-20": 749.0,
         "2026-10-21": 749.0,
@@ -495,7 +503,8 @@
         "2026-11-27": 749.0,
         "2026-11-28": 749.0,
         "2026-11-29": 749.0,
-        "2026-11-30": 749.0
+        "2026-11-30": 749.0,
+        "2026-12-01": 749.0
       },
       "low_price": 749.0,
       "ph_ean": "4242005250110",
@@ -532,7 +541,7 @@
       "bol_title": "Beko B5DT510446W - AutoDose - RecycledTub™ - Was-droogcombinatie",
       "url": "https://www.bol.com/nl/nl/p/beko-b3dt58447w-recycledtub-was-droogcombinatie/9300000119917781/",
       "image": "https://media.s-bol.com/3p6nQ0Xr5xY9/5OLk4A/550x825.jpg",
-      "synced": "2026-11-30",
+      "synced": "2026-12-01",
       "ph": {
         "2026-10-24": 552.99,
         "2026-10-25": 552.99,
@@ -570,7 +579,8 @@
         "2026-11-27": 529.0,
         "2026-11-28": 529.0,
         "2026-11-29": 549.99,
-        "2026-11-30": 529.0
+        "2026-11-30": 529.0,
+        "2026-12-01": 529.0
       },
       "low_price": 529.0,
       "prev_price": 549.99,
@@ -581,7 +591,7 @@
     {
       "brand": "Candy",
       "name": "BWR 495BL8-S",
-      "price": 583.38,
+      "price": 499.0,
       "score": 8.2,
       "label": null,
       "reviews": "",
@@ -617,11 +627,14 @@
         "2026-11-27": 583.38,
         "2026-11-28": 583.38,
         "2026-11-29": 583.38,
-        "2026-11-30": 583.38
+        "2026-11-30": 583.38,
+        "2026-12-01": 499.0
       },
-      "low_price": 583.38,
+      "low_price": 499.0,
       "ph_ean": "8059019105093",
-      "synced": "2026-11-30"
+      "synced": "2026-12-01",
+      "prev_price": 583.38,
+      "prev_date": "2026-11-30"
     },
     {
       "brand": "Hisense",
@@ -629,7 +642,7 @@
       "price": 519.0,
       "score": 7.9,
       "label": null,
-      "reviews": "bol-score 3,7 van 5",
+      "reviews": "bol-score 3,8 van 5",
       "oneliner": "Zuinige 9/6 kg-combinatie met stoomfunctie.",
       "specs": {
         "Wassen": "9 kg",
@@ -653,14 +666,15 @@
       "bol_title": "Hisense WD3S9043BB3 - Was-droogcombinatie - Energieklasse A (-30%) - 9 kg wassen / 6 kg drogen - 1400 toeren - Connectlife WiFi - Stoomfunctie - LED display - Inverter motor - Zwart",
       "url": "https://www.bol.com/nl/nl/p/hisense-wd3s9043bb3-was-droogcombinatie-energieklasse-a-9-kg-wassen-6-kg-drogen-1400-toeren-connectlife-wifi-stoomfunctie-led-display-inverter-motor-zwart/9300000225484170/",
       "image": "https://media.s-bol.com/OjQmz088qWBR/4xrPLGx/550x774.jpg",
-      "synced": "2026-11-30",
+      "synced": "2026-12-01",
       "ph_ean": "6901101830982",
-      "rating": 3.7,
+      "rating": 3.8,
       "ph": {
         "2026-11-27": 519.0,
         "2026-11-28": 519.0,
         "2026-11-29": 519.0,
-        "2026-11-30": 519.0
+        "2026-11-30": 519.0,
+        "2026-12-01": 519.0
       },
       "low_price": 519.0
     }

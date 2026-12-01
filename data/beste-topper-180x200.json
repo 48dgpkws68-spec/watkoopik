@@ -89,7 +89,7 @@
     {
       "brand": "Ella",
       "name": "Topper 7 cm Gel-traagschuim 180x200",
-      "price": 139.99,
+      "price": 169.99,
       "score": 9.2,
       "label": "Beste keuze",
       "reviews": "bol-score 4,6 van 5",
@@ -121,17 +121,20 @@
       "ph": {
         "2026-11-28": 139.99,
         "2026-11-29": 139.99,
-        "2026-11-30": 139.99
+        "2026-11-30": 139.99,
+        "2026-12-01": 169.99
       },
       "low_price": 139.99,
       "ph_ean": "8720618853363",
       "rating": 4.6,
-      "synced": "2026-11-30"
+      "synced": "2026-12-01",
+      "prev_price": 139.99,
+      "prev_date": "2026-11-30"
     },
     {
       "brand": "Ada Sleep",
       "name": "Premium Topper Aircell Koudschuim 8/9 cm 180x200",
-      "price": 98.1,
+      "price": 109.0,
       "score": 9.0,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,5 van 5",
@@ -163,17 +166,20 @@
       "ph": {
         "2026-11-28": 98.1,
         "2026-11-29": 98.1,
-        "2026-11-30": 98.1
+        "2026-11-30": 98.1,
+        "2026-12-01": 109.0
       },
       "low_price": 98.1,
       "ph_ean": "8720634902427",
       "rating": 4.5,
-      "synced": "2026-11-30"
+      "synced": "2026-12-01",
+      "prev_price": 98.1,
+      "prev_date": "2026-11-30"
     },
     {
       "brand": "Emma",
       "name": "Original Pro Topper 8 cm 180x200",
-      "price": 316.58,
+      "price": 324.7,
       "score": 8.9,
       "label": "Beste premium",
       "reviews": "bol-score 4,0 van 5",
@@ -205,17 +211,20 @@
       "ph": {
         "2026-11-28": 316.58,
         "2026-11-29": 316.58,
-        "2026-11-30": 316.58
+        "2026-11-30": 316.58,
+        "2026-12-01": 324.7
       },
       "low_price": 316.58,
       "ph_ean": "4251822500179",
       "rating": 4.0,
-      "synced": "2026-11-30"
+      "synced": "2026-12-01",
+      "prev_price": 316.58,
+      "prev_date": "2026-11-30"
     },
     {
       "brand": "CozySense",
       "name": "Traagschuim Topper 6 cm 180x200",
-      "price": 72.99,
+      "price": 78.99,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -246,12 +255,15 @@
       "ph": {
         "2026-11-28": 72.99,
         "2026-11-29": 72.99,
-        "2026-11-30": 72.99
+        "2026-11-30": 72.99,
+        "2026-12-01": 78.99
       },
       "low_price": 72.99,
       "ph_ean": "8721082089395",
       "rating": 4.6,
-      "synced": "2026-11-30"
+      "synced": "2026-12-01",
+      "prev_price": 72.99,
+      "prev_date": "2026-11-30"
     },
     {
       "brand": "Easy Bedden",
@@ -288,17 +300,18 @@
       "ph": {
         "2026-11-28": 149.95,
         "2026-11-29": 149.95,
-        "2026-11-30": 149.95
+        "2026-11-30": 149.95,
+        "2026-12-01": 149.95
       },
       "low_price": 149.95,
       "ph_ean": "8721238411346",
       "rating": 4.5,
-      "synced": "2026-11-30"
+      "synced": "2026-12-01"
     },
     {
       "brand": "Best Life",
       "name": "Hotel Topper Sinai Tencel 8 cm 180x200",
-      "price": 98.99,
+      "price": 109.99,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -330,12 +343,15 @@
       "ph": {
         "2026-11-28": 98.99,
         "2026-11-29": 98.99,
-        "2026-11-30": 98.99
+        "2026-11-30": 98.99,
+        "2026-12-01": 109.99
       },
       "low_price": 98.99,
       "ph_ean": "8720938061127",
       "rating": 4.5,
-      "synced": "2026-11-30"
+      "synced": "2026-12-01",
+      "prev_price": 98.99,
+      "prev_date": "2026-11-30"
     },
     {
       "brand": "Toros Bedden",
@@ -371,17 +387,18 @@
       "ph": {
         "2026-11-28": 94.9,
         "2026-11-29": 94.9,
-        "2026-11-30": 94.9
+        "2026-11-30": 94.9,
+        "2026-12-01": 94.9
       },
       "low_price": 94.9,
       "ph_ean": "8720966300267",
       "rating": 4.4,
-      "synced": "2026-11-30"
+      "synced": "2026-12-01"
     },
     {
       "brand": "BestRest Bedden",
       "name": "Split Topper Traagschuim 8 cm 180x200",
-      "price": 161.1,
+      "price": 179.0,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -412,17 +429,20 @@
       "ph": {
         "2026-11-28": 161.1,
         "2026-11-29": 161.1,
-        "2026-11-30": 161.1
+        "2026-11-30": 161.1,
+        "2026-12-01": 179.0
       },
       "low_price": 161.1,
       "ph_ean": "8720604509663",
       "rating": 4.7,
-      "synced": "2026-11-30"
+      "synced": "2026-12-01",
+      "prev_price": 161.1,
+      "prev_date": "2026-11-30"
     },
     {
       "brand": "Maan matras",
       "name": "Topper Aanpasbaar Koudschuim en Hybrid 12 cm 180x200",
-      "price": 134.95,
+      "price": 149.95,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 4,2 van 5",
@@ -454,17 +474,20 @@
       "ph": {
         "2026-11-28": 134.95,
         "2026-11-29": 134.95,
-        "2026-11-30": 134.95
+        "2026-11-30": 134.95,
+        "2026-12-01": 149.95
       },
       "low_price": 134.95,
       "ph_ean": "8721082562966",
       "rating": 4.2,
-      "synced": "2026-11-30"
+      "synced": "2026-12-01",
+      "prev_price": 134.95,
+      "prev_date": "2026-11-30"
     },
     {
       "brand": "Suitebeds",
       "name": "Topper Latex 7 cm 180x200",
-      "price": 227.05,
+      "price": 239.0,
       "score": 8.1,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -495,12 +518,15 @@
       "ph": {
         "2026-11-28": 227.05,
         "2026-11-29": 227.05,
-        "2026-11-30": 227.05
+        "2026-11-30": 227.05,
+        "2026-12-01": 239.0
       },
       "low_price": 227.05,
       "ph_ean": "7061114177326",
       "rating": 5.0,
-      "synced": "2026-11-30"
+      "synced": "2026-12-01",
+      "prev_price": 227.05,
+      "prev_date": "2026-11-30"
     }
   ]
 }

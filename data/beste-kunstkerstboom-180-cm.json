@@ -85,7 +85,7 @@
     {
       "brand": "Triumph Tree",
       "name": "Forest Frosted 185 cm",
-      "price": 139.0,
+      "price": 175.99,
       "score": 9.4,
       "label": "Beste keuze",
       "reviews": "bol-score 4,9 van 5",
@@ -125,12 +125,15 @@
         "2026-11-27": 139.0,
         "2026-11-28": 139.0,
         "2026-11-29": 139.0,
-        "2026-11-30": 139.0
+        "2026-11-30": 139.0,
+        "2026-12-01": 175.99
       },
       "low_price": 139.0,
       "ph_ean": "0756770520339",
       "rating": 4.9,
-      "synced": "2026-11-30"
+      "synced": "2026-12-01",
+      "prev_price": 139.0,
+      "prev_date": "2026-11-30"
     },
     {
       "brand": "Everlands",
@@ -174,19 +177,20 @@
         "2026-11-27": 79.99,
         "2026-11-28": 79.99,
         "2026-11-29": 79.99,
-        "2026-11-30": 79.99
+        "2026-11-30": 79.99,
+        "2026-12-01": 79.99
       },
       "low_price": 71.99,
       "ph_ean": "8718532241519",
       "rating": 4.7,
-      "synced": "2026-11-30",
+      "synced": "2026-12-01",
       "prev_price": 79.0,
       "prev_date": "2026-11-26"
     },
     {
       "brand": "Triumph Tree",
       "name": "Bristlecone 185 cm",
-      "price": 151.0,
+      "price": 152.0,
       "score": 9.1,
       "label": null,
       "reviews": "bol-score 4,9 van 5",
@@ -225,13 +229,14 @@
         "2026-11-27": 104.6,
         "2026-11-28": 147.0,
         "2026-11-29": 137.0,
-        "2026-11-30": 151.0
+        "2026-11-30": 151.0,
+        "2026-12-01": 152.0
       },
       "low_price": 104.6,
       "ph_ean": "8711473158304",
       "rating": 4.9,
-      "synced": "2026-11-30",
-      "prev_price": 149.84,
+      "synced": "2026-12-01",
+      "prev_price": 151.0,
       "prev_date": "2026-11-30"
     },
     {
@@ -275,12 +280,13 @@
         "2026-11-27": 169.95,
         "2026-11-28": 169.95,
         "2026-11-29": 169.95,
-        "2026-11-30": 169.95
+        "2026-11-30": 169.95,
+        "2026-12-01": 169.95
       },
       "low_price": 169.95,
       "ph_ean": "8720929477647",
       "rating": 4.9,
-      "synced": "2026-11-30"
+      "synced": "2026-12-01"
     },
     {
       "brand": "Triumph Tree",
@@ -315,12 +321,13 @@
       "url": "https://www.bol.com/nl/nl/p/triumph-tree-bristlecone-pilar-kerstboom-groen-tips-450-h185xd79cm/9300000187225406/",
       "image": "https://media.s-bol.com/J5gQXz3qLw1y/OMRLoXr/350x840.jpg",
       "ph": {
-        "2026-11-30": 124.19
+        "2026-11-30": 124.19,
+        "2026-12-01": 124.19
       },
       "low_price": 124.19,
       "ph_ean": "8720967792153",
       "rating": 4.9,
-      "synced": "2026-11-30"
+      "synced": "2026-12-01"
     },
     {
       "brand": "Royal Christmas",
@@ -363,17 +370,18 @@
         "2026-11-27": 79.99,
         "2026-11-28": 79.99,
         "2026-11-29": 79.99,
-        "2026-11-30": 79.99
+        "2026-11-30": 79.99,
+        "2026-12-01": 79.99
       },
       "low_price": 79.99,
       "ph_ean": "8717931854375",
       "rating": 4.5,
-      "synced": "2026-11-30"
+      "synced": "2026-12-01"
     },
     {
       "brand": "Royal Christmas",
       "name": "White Frosted smal 180 cm met 250 LED",
-      "price": 151.05,
+      "price": 159.0,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -413,19 +421,20 @@
         "2026-11-27": 151.05,
         "2026-11-28": 151.05,
         "2026-11-29": 151.05,
-        "2026-11-30": 151.05
+        "2026-11-30": 151.05,
+        "2026-12-01": 159.0
       },
       "low_price": 151.05,
       "ph_ean": "8717591880431",
       "rating": 5.0,
-      "synced": "2026-11-30",
-      "prev_price": 159.0,
-      "prev_date": "2026-11-21"
+      "synced": "2026-12-01",
+      "prev_price": 151.05,
+      "prev_date": "2026-11-30"
     },
     {
       "brand": "Maison Noelle",
       "name": "Kunstkerstboom 180 cm met 350 LED",
-      "price": 87.95,
+      "price": 89.95,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -457,17 +466,20 @@
       "ph": {
         "2026-11-28": 87.95,
         "2026-11-29": 87.95,
-        "2026-11-30": 87.95
+        "2026-11-30": 87.95,
+        "2026-12-01": 89.95
       },
       "low_price": 87.95,
       "ph_ean": "8721569480417",
       "rating": 5.0,
-      "synced": "2026-11-30"
+      "synced": "2026-12-01",
+      "prev_price": 87.95,
+      "prev_date": "2026-11-30"
     },
     {
       "brand": "Triumph Tree",
       "name": "Tuscan 185 cm",
-      "price": 57.95,
+      "price": 61.95,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -495,13 +507,14 @@
       "url": "https://www.bol.com/nl/nl/p/triumph-tree-tuscan-kunstkerstboom-h185-cm-groen/9200000021403876/",
       "image": "https://media.s-bol.com/6Zq9VK1Kq9o7/BNyO7Ax/489x840.jpg",
       "ph": {
-        "2026-11-30": 57.95
+        "2026-11-30": 57.95,
+        "2026-12-01": 61.95
       },
       "low_price": 57.95,
       "ph_ean": "0756770533131",
       "rating": 4.7,
-      "synced": "2026-11-30",
-      "prev_price": 67.95,
+      "synced": "2026-12-01",
+      "prev_price": 57.95,
       "prev_date": "2026-11-30"
     },
     {
@@ -536,11 +549,12 @@
       "url": "https://www.bol.com/nl/nl/p/black-box-trees-charlton-smalle-kunstkerstboom-h185-x-o53-cm-groen/9300000240789701/",
       "image": "https://media.s-bol.com/4XoLK3p3vB2J/XLRq0g8/254x840.jpg",
       "ph_ean": "8720983539916",
-      "synced": "2026-11-30",
+      "synced": "2026-12-01",
       "ph": {
         "2026-11-28": 36.35,
         "2026-11-29": 40.55,
-        "2026-11-30": 51.95
+        "2026-11-30": 51.95,
+        "2026-12-01": 51.95
       },
       "low_price": 33.23,
       "prev_price": 50.48,

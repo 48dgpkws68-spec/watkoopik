@@ -107,7 +107,7 @@
     "bron": "data"
    }
   ],
-  "_tot": "ff9fbd7105427581c36b5f2b54fda1dc1e44458c",
+  "_tot": "8a02b75c80051198b25482e611f8ce6ac03a67c7",
   "_ps": [
    {
     "brand": "LG",
@@ -655,7 +655,7 @@
     "bron": "data"
    }
   ],
-  "_tot": "ff9fbd7105427581c36b5f2b54fda1dc1e44458c",
+  "_tot": "8a02b75c80051198b25482e611f8ce6ac03a67c7",
   "_ps": [
    {
     "brand": "LG",
@@ -1150,7 +1150,7 @@
     "bron": "data"
    }
   ],
-  "_tot": "ff9fbd7105427581c36b5f2b54fda1dc1e44458c",
+  "_tot": "8a02b75c80051198b25482e611f8ce6ac03a67c7",
   "_ps": [
    {
     "brand": "LG",
@@ -1345,7 +1345,7 @@
     "bron": "data"
    }
   ],
-  "_tot": "ff9fbd7105427581c36b5f2b54fda1dc1e44458c",
+  "_tot": "8a02b75c80051198b25482e611f8ce6ac03a67c7",
   "_ps": [
    {
     "brand": "Hisense",
@@ -1581,7 +1581,7 @@
     "bron": "data"
    }
   ],
-  "_tot": "ff9fbd7105427581c36b5f2b54fda1dc1e44458c",
+  "_tot": "8a02b75c80051198b25482e611f8ce6ac03a67c7",
   "_ps": [
    {
     "brand": "Lenovo",
@@ -1776,7 +1776,7 @@
     "bron": "data"
    }
   ],
-  "_tot": "ff9fbd7105427581c36b5f2b54fda1dc1e44458c",
+  "_tot": "8a02b75c80051198b25482e611f8ce6ac03a67c7",
   "_ps": [
    {
     "brand": "LG",
@@ -1927,7 +1927,7 @@
   "start": "2026-10-21",
   "n": 10,
   "events": [],
-  "_tot": "ff9fbd7105427581c36b5f2b54fda1dc1e44458c",
+  "_tot": "8a02b75c80051198b25482e611f8ce6ac03a67c7",
   "_ps": [
    {
     "brand": "Anno 1588",
@@ -2318,7 +2318,7 @@
     "bron": "data"
    }
   ],
-  "_tot": "ff9fbd7105427581c36b5f2b54fda1dc1e44458c",
+  "_tot": "8a02b75c80051198b25482e611f8ce6ac03a67c7",
   "_ps": [
    {
     "brand": "Hisense",
@@ -2488,7 +2488,7 @@
     "bron": "data"
    }
   ],
-  "_tot": "ff9fbd7105427581c36b5f2b54fda1dc1e44458c",
+  "_tot": "8a02b75c80051198b25482e611f8ce6ac03a67c7",
   "_ps": [
    {
     "brand": "Hisense",
@@ -2573,19 +2573,39 @@
     "paar": true,
     "waarom": "215 cm niet meer leverbaar bij bol, zelfde boom in de maat 185 cm",
     "bron": "data"
+   },
+   {
+    "d": "2026-11-30",
+    "t": "vervangen",
+    "uit": "Royal Christmas Vermont Spruce 210 cm met 450 LED",
+    "in": "Royal Christmas Cypress Premium smal 210 cm met 350 LED",
+    "plek": 2,
+    "paar": true,
+    "waarom": "niet meer leverbaar bij bol",
+    "bron": "data"
+   },
+   {
+    "d": "2026-11-30",
+    "t": "vervangen",
+    "uit": "Triumph Tree Bristlecone 185 cm met 184 LED",
+    "in": "Royal Christmas Washington 210 cm met 350 LED",
+    "plek": 5,
+    "paar": true,
+    "waarom": "niet meer leverbaar bij bol",
+    "bron": "data"
    }
   ],
-  "_tot": "ff9fbd7105427581c36b5f2b54fda1dc1e44458c",
+  "_tot": "8a02b75c80051198b25482e611f8ce6ac03a67c7",
   "_ps": [
    {
     "brand": "Royal Christmas",
     "name": "Bergen Premium 210 cm met 350 LED",
-    "ean": "8717591889304"
+    "ean": "8717591887034"
    },
    {
     "brand": "Royal Christmas",
-    "name": "Vermont Spruce 210 cm met 450 LED",
-    "ean": "8717591890164"
+    "name": "Cypress Premium smal 210 cm met 350 LED",
+    "ean": "8717931858052"
    },
    {
     "brand": "Everlands",
@@ -2598,9 +2618,9 @@
     "ean": "8717591884897"
    },
    {
-    "brand": "Triumph Tree",
-    "name": "Bristlecone 185 cm met 184 LED",
-    "ean": "8712799346123"
+    "brand": "Royal Christmas",
+    "name": "Washington 210 cm met 350 LED",
+    "ean": "8717591889571"
    },
    {
     "brand": "PristinePine",
@@ -2619,8 +2639,8 @@
    },
    {
     "brand": "COSTWAY",
-    "name": "Kunstkerstboom smal 180 cm met 250 RGB LED",
-    "ean": "0602226109477"
+    "name": "Kunstkerstboom smal 180 cm met sneeuw en 250 RGB LED",
+    "ean": "0602226110022"
    },
    {
     "brand": "Black Box Trees",
@@ -2642,10 +2662,31 @@
     "paar": true,
     "waarom": "bol verkoopt alleen nog de uitvoering zonder verlichting",
     "bron": "data"
+   },
+   {
+    "d": "2026-11-30",
+    "t": "vervangen",
+    "uit": "Royal Christmas Vermont Spruce 210 cm met 450 LED",
+    "in": "Royal Christmas Bergen 210 cm",
+    "plek": 1,
+    "paar": false
+   },
+   {
+    "d": "2026-11-30",
+    "t": "vervangen",
+    "uit": "Triumph Tree Matterhorn smal 185 cm",
+    "in": "Royal Christmas Royal Vermont Spruce 210 cm",
+    "plek": 3,
+    "paar": false
    }
   ],
-  "_tot": "ff9fbd7105427581c36b5f2b54fda1dc1e44458c",
+  "_tot": "8a02b75c80051198b25482e611f8ce6ac03a67c7",
   "_ps": [
+   {
+    "brand": "Royal Christmas",
+    "name": "Bergen 210 cm",
+    "ean": "8717591888970"
+   },
    {
     "brand": "Everlands",
     "name": "Grandis Fir 210 cm",
@@ -2653,18 +2694,13 @@
    },
    {
     "brand": "Royal Christmas",
-    "name": "Vermont Spruce 210 cm met 450 LED",
-    "ean": "8717591890164"
+    "name": "Royal Vermont Spruce 210 cm",
+    "ean": "8717591888376"
    },
    {
     "brand": "Triumph Tree",
     "name": "Tuscan 185 cm",
-    "ean": "0756770414904"
-   },
-   {
-    "brand": "Triumph Tree",
-    "name": "Matterhorn smal 185 cm",
-    "ean": "8720967792108"
+    "ean": "0756770533131"
    },
    {
     "brand": "Everlands",
@@ -2683,8 +2719,8 @@
    },
    {
     "brand": "Triumph Tree",
-    "name": "Bristlecone 215 cm",
-    "ean": "8711473866520"
+    "name": "Forest Frosted 215 cm",
+    "ean": "0756770520346"
    },
    {
     "brand": "Everlands",
@@ -2709,9 +2745,19 @@
     "in": "Royal Christmas Rockefeller Premium 210 cm met 550 LED",
     "plek": 4,
     "paar": true
+   },
+   {
+    "d": "2026-11-30",
+    "t": "vervangen",
+    "uit": "Royal Christmas Rockefeller Premium 210 cm met 550 LED",
+    "in": "Royal Christmas Royal Vermont Spruce 210 cm",
+    "plek": 4,
+    "paar": true,
+    "waarom": "niet meer leverbaar bij bol",
+    "bron": "data"
    }
   ],
-  "_tot": "ff9fbd7105427581c36b5f2b54fda1dc1e44458c",
+  "_tot": "8a02b75c80051198b25482e611f8ce6ac03a67c7",
   "_ps": [
    {
     "brand": "Triumph Tree",
@@ -2725,13 +2771,13 @@
    },
    {
     "brand": "Triumph Tree",
-    "name": "Bristlecone 215 cm",
-    "ean": "8711473866520"
+    "name": "Bristlecone smal 215 cm",
+    "ean": "8720967792160"
    },
    {
     "brand": "Royal Christmas",
-    "name": "Rockefeller Premium 210 cm met 550 LED",
-    "ean": "8717591887546"
+    "name": "Royal Vermont Spruce 210 cm",
+    "ean": "8717591888376"
    },
    {
     "brand": "Everlands",
@@ -2798,9 +2844,17 @@
     "in": "HUSH Living 4 Seizoenen Dekbed 240x200",
     "plek": 10,
     "paar": true
+   },
+   {
+    "d": "2026-11-30",
+    "t": "vervangen",
+    "uit": "Castella Sirius 4 Seizoenen Dekbed 90% Eendendons 240x220",
+    "in": "Castella Sirius 4 Seizoenen Dekbed 90% Eendendons 240x200",
+    "plek": 2,
+    "paar": true
    }
   ],
-  "_tot": "ff9fbd7105427581c36b5f2b54fda1dc1e44458c",
+  "_tot": "8a02b75c80051198b25482e611f8ce6ac03a67c7",
   "_ps": [
    {
     "brand": "Ducky Dons",
@@ -2809,8 +2863,8 @@
    },
    {
     "brand": "Castella",
-    "name": "Sirius 4 Seizoenen Dekbed 90% Eendendons 240x220",
-    "ean": "8720701885356"
+    "name": "Sirius 4 Seizoenen Dekbed 90% Eendendons 240x200",
+    "ean": "8720701885349"
    },
    {
     "brand": "Slaapspeciaal",
@@ -2951,7 +3005,7 @@
     "naar": "Honor 400 5G 8/256GB"
    }
   ],
-  "_tot": "ff9fbd7105427581c36b5f2b54fda1dc1e44458c",
+  "_tot": "8a02b75c80051198b25482e611f8ce6ac03a67c7",
   "_ps": [
    {
     "brand": "Honor",

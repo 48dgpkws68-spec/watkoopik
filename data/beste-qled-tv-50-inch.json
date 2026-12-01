@@ -88,7 +88,7 @@
     {
       "brand": "Hisense",
       "name": "50U7SE",
-      "price": 529.0,
+      "price": 699.0,
       "score": 9.2,
       "label": "Beste keuze",
       "reviews": "",
@@ -119,11 +119,14 @@
       "image": "https://media.s-bol.com/5NQ7EMQlXRRv/w09oyEg/550x349.jpg",
       "ph": {
         "2026-11-29": 529.0,
-        "2026-11-30": 529.0
+        "2026-11-30": 529.0,
+        "2026-12-01": 699.0
       },
       "low_price": 529.0,
       "ph_ean": "6942351433486",
-      "synced": "2026-11-30"
+      "synced": "2026-12-01",
+      "prev_price": 529.0,
+      "prev_date": "2026-11-30"
     },
     {
       "brand": "Hisense",
@@ -131,7 +134,7 @@
       "price": 440.0,
       "score": 8.9,
       "label": "Beste prijs-kwaliteit",
-      "reviews": "bol-score 4,7 van 5",
+      "reviews": "bol-score 4,8 van 5",
       "oneliner": "QLED van 50 inch met Dolby Vision IQ voor 339 euro.",
       "specs": {
         "Paneel": "Hi-QLED",
@@ -159,12 +162,13 @@
       "image": "https://media.s-bol.com/D319BEGOAm4B/284Yy5M/550x342.jpg",
       "ph": {
         "2026-11-29": 339.0,
-        "2026-11-30": 440.0
+        "2026-11-30": 440.0,
+        "2026-12-01": 440.0
       },
       "low_price": 339.0,
       "ph_ean": "6942351431161",
-      "rating": 4.7,
-      "synced": "2026-11-30",
+      "rating": 4.8,
+      "synced": "2026-12-01",
       "prev_price": 339.0,
       "prev_date": "2026-11-29"
     },
@@ -202,16 +206,17 @@
       "image": "https://media.s-bol.com/J5mV511DQ9p9/AN562Gl/550x440.jpg",
       "ph": {
         "2026-11-29": 597.0,
-        "2026-11-30": 597.0
+        "2026-11-30": 597.0,
+        "2026-12-01": 597.0
       },
       "low_price": 597.0,
       "ph_ean": "8718863051917",
-      "synced": "2026-11-30"
+      "synced": "2026-12-01"
     },
     {
       "brand": "Hisense",
       "name": "50E7S PRO",
-      "price": 479.0,
+      "price": 549.0,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -242,17 +247,20 @@
       "image": "https://media.s-bol.com/R3nMzR4OkQQ0/QkAz6z9/550x369.jpg",
       "ph": {
         "2026-11-29": 479.0,
-        "2026-11-30": 479.0
+        "2026-11-30": 479.0,
+        "2026-12-01": 549.0
       },
       "low_price": 479.0,
       "ph_ean": "6942351432977",
       "rating": 4.7,
-      "synced": "2026-11-30"
+      "synced": "2026-12-01",
+      "prev_price": 479.0,
+      "prev_date": "2026-11-30"
     },
     {
       "brand": "Hisense",
       "name": "50E8S",
-      "price": 652.32,
+      "price": 615.11,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -283,12 +291,15 @@
       "image": "https://media.s-bol.com/R3OlnJKAnVRz/mqR1Xxn/550x350.jpg",
       "ph": {
         "2026-11-29": 652.32,
-        "2026-11-30": 652.32
+        "2026-11-30": 652.32,
+        "2026-12-01": 615.11
       },
-      "low_price": 652.32,
+      "low_price": 615.11,
       "ph_ean": "6942351434391",
       "rating": 4.6,
-      "synced": "2026-11-30"
+      "synced": "2026-12-01",
+      "prev_price": 652.32,
+      "prev_date": "2026-11-30"
     },
     {
       "brand": "LG",
@@ -328,7 +339,7 @@
       "low_price": 533.0,
       "ph_ean": "8806096396520",
       "rating": 4.2,
-      "synced": "2026-11-30"
+      "synced": "2026-12-01"
     },
     {
       "brand": "Philips",
@@ -364,17 +375,18 @@
       "image": "https://media.s-bol.com/855zzv2q7nx5/gLj1MPY/550x247.jpg",
       "ph": {
         "2026-11-29": 539.0,
-        "2026-11-30": 539.0
+        "2026-11-30": 539.0,
+        "2026-12-01": 539.0
       },
       "low_price": 539.0,
       "ph_ean": "8718863052754",
       "rating": 5.0,
-      "synced": "2026-11-30"
+      "synced": "2026-12-01"
     },
     {
       "brand": "Samsung",
       "name": "QE50QN73H",
-      "price": 599.0,
+      "price": 569.0,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 4,0 van 5",
@@ -405,19 +417,20 @@
       "image": "https://media.s-bol.com/E3v3699ZX6mK/w0RpNPR/550x343.jpg",
       "ph": {
         "2026-11-29": 579.0,
-        "2026-11-30": 599.0
+        "2026-11-30": 599.0,
+        "2026-12-01": 569.0
       },
-      "low_price": 579.0,
+      "low_price": 569.0,
       "ph_ean": "8806099124434",
       "rating": 4.0,
-      "synced": "2026-11-30",
-      "prev_price": 579.0,
-      "prev_date": "2026-11-29"
+      "synced": "2026-12-01",
+      "prev_price": 599.0,
+      "prev_date": "2026-11-30"
     },
     {
       "brand": "Philips",
       "name": "50PQS7801/12",
-      "price": 349.0,
+      "price": 405.0,
       "score": 8.1,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -448,17 +461,20 @@
       "image": "https://media.s-bol.com/3WDEqnA9nEQ9/ANl6D3O/550x247.jpg",
       "ph": {
         "2026-11-29": 349.0,
-        "2026-11-30": 349.0
+        "2026-11-30": 349.0,
+        "2026-12-01": 405.0
       },
       "low_price": 349.0,
       "ph_ean": "8718863051665",
       "rating": 4.7,
-      "synced": "2026-11-30"
+      "synced": "2026-12-01",
+      "prev_price": 349.0,
+      "prev_date": "2026-11-30"
     },
     {
       "brand": "CHiQ",
       "name": "U50QST",
-      "price": 339.0,
+      "price": 369.0,
       "score": 7.9,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -489,12 +505,15 @@
       "image": "https://media.s-bol.com/qzg5OG08V1m2/mqz22vG/550x355.jpg",
       "ph": {
         "2026-11-29": 339.0,
-        "2026-11-30": 339.0
+        "2026-11-30": 339.0,
+        "2026-12-01": 369.0
       },
       "low_price": 339.0,
       "ph_ean": "8592344206108",
       "rating": 4.3,
-      "synced": "2026-11-30"
+      "synced": "2026-12-01",
+      "prev_price": 339.0,
+      "prev_date": "2026-11-30"
     }
   ]
 }
