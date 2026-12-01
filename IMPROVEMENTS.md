@@ -525,3 +525,11 @@ Elke avond kiest de verbeterronde 1 tot 3 verbeteringen op basis van Umami, Sear
 - Checks: claim_check --fix 27 verschoven bol-scores (plus 3 met de hand in kerstcadeau onder 25), kies_prijs 16 haakjesprijzen, check_guide OK op alle gewijzigde gidsen, check_links 0 fout (2.774), build 326 gidsen.
 - Open: smartphone onder 200 euro: Honor 200 Lite (Beste premium) kost 399,95 en er is geen goede vervanger onder 200 gevonden. Codenames in cadeau voor hem onder 25 kost 26,39 (1 dag). beste-tv-65-inch-onder-700-euro verwijst nog naar de TCL 65T8D zonder aanbod. qled-tv 65 inch en tv onder 750 noemen de Philips 65PQS7801 nog voor 549 (kost 579). kunstkerstboom met verlichting 180 cm heeft een afwijkende score. De Royal Christmas-bomen met LED vallen deze week een voor een weg bij bol: dagelijks nalopen.
 - Voor Nick: niets.
+
+## 2026-12-01 (verbeterronde)
+- Signalen: Umami 24 uur 106 bezoekers (+20%), 222 weergaven, bounce 35%, bezoekduur 1 min 23 s; top: homepage 15, tv 85 inch 8, kunstkerstboom 210 cm 6, dashcam voor en achter 4, kunstkerstboom onder 100 euro 4; bronnen watkoopik.com 13, duckduckgo en ecosia 1.
+- Signalen: Search Console niet bekeken deze ronde (tijd ging naar koopknoppen); bol-cijfers: niet automatisch beschikbaar. check_links 0 fout (2.774), check_stock 25 kapotte koopknoppen in 14 gidsen.
+- Signalen: social 8/8 top 5 maar alle 8 WORDT VERNIEUWD, dus herplan 8; bladen matras 180x200 en 160x200 ok (5 producten, foto, naam en prijs leesbaar).
+- Gedaan: alle 25 kapotte koopknoppen opgelost (plek 1 in tv 85 inch, tv onder 1000 euro, vaatwasser en wasmachine), wissels gelogd. Tv 85 inch (dagtop): Hisense 85E7S PRO naar 1, Xiaomi S Mini LED 85 nieuw op 2. Verder opvolgers als LG B6, Philips 65OLED811, Sony BRAVIA 3 II, Bosch SMH6ZCX10E en WGB264ABNL. Verwacht: geen dode knoppen meer op druk bezochte pagina's.
+- Idee voor later: prijsgrens staat op 90 na de sync van vandaag (o.a. tv onder 500: Hisense 55E7S 549, Samsung UE55M74H 579, Hisense 65A6S 512; tv onder 1500: LG C6 1.899; tv onder 200: CHiQ 40D210M 209,99) plus 85 in 38 andere gidsen: volgende ronde eerst. Reviewclaims 19 (claim_check --fix). tv 75 inch onder 750: TCL 75T69C (plek 2) en Philips 75PUS7001 zonder aanbod.
+- Voor Nick: niets.
