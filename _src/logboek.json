@@ -2738,19 +2738,25 @@
     "in": "Royal Christmas Royal Vermont Spruce 210 cm",
     "plek": 3,
     "paar": false
+   },
+   {
+    "d": "2026-12-01",
+    "t": "nr1",
+    "van": "Royal Christmas Bergen 210 cm",
+    "naar": "Everlands Grandis Fir 210 cm"
    }
   ],
-  "_tot": "da30b86063e0cdb5202b065ba1ecfcd1685f5ffe",
+  "_tot": "423e86ca3cf3976912aa0f7c5d6c5ec7ee256e6c",
   "_ps": [
-   {
-    "brand": "Royal Christmas",
-    "name": "Bergen 210 cm",
-    "ean": "8717591888970"
-   },
    {
     "brand": "Everlands",
     "name": "Grandis Fir 210 cm",
     "ean": "8718532241526"
+   },
+   {
+    "brand": "Royal Christmas",
+    "name": "Bergen 210 cm",
+    "ean": "8717591888970"
    },
    {
     "brand": "Royal Christmas",
