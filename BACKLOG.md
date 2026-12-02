@@ -409,3 +409,7 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-kunstkerstboom-180-cm-onder-100-euro | wonen | kunstkerstboom 180 cm | Beste kunstkerstboom 180 cm onder 100 euro 2026 | 🎄
 [x] beste-kunstkerstboom-met-verlichting-120-cm | wonen | kunstkerstboom met verlichting 120 cm | Beste kunstkerstboom met verlichting 120 cm 2026 | 🎄
 [x] beste-elektrische-deken-2-persoons | slapen | elektrische deken 2 persoons | Beste elektrische deken 2 persoons 2026 | 🛏️
+[x] beste-kunstkerstboom-180-cm-smal (ChatGPT-spoor, 2 dec)
+[x] beste-kerstboomverlichting (ChatGPT-spoor, 2 dec)
+[x] beste-dekbed-allergie (ChatGPT-spoor, 2 dec)
+[x] beste-warmtepompdroger-onder-600-euro (ChatGPT-spoor, 2 dec)

@@ -133,7 +133,7 @@
     "cat": "slapen",
     "main": "beste-dekbed",
     "welk": true,
-    "match": "^(dekbed(-2-persoons|-240x220)?|4-seizoenen-dekbed(-2-persoons|-onder-100-euro)?|donzen-dekbed(-onder-200-euro)?|winterdekbed(-.+)?|flanellen-dekbedovertrek|elektrische-deken|verzwaringsdeken)$",
+    "match": "^(dekbed(-2-persoons|-240x220|-allergie)?|4-seizoenen-dekbed(-2-persoons|-onder-100-euro)?|donzen-dekbed(-onder-200-euro)?|winterdekbed(-.+)?|flanellen-dekbedovertrek|elektrische-deken|verzwaringsdeken)$",
     "intro": "Welk dekbed je nodig hebt, hangt af van het seizoen en hoe warm je slaapt. Een 4-seizoenendekbed bestaat uit twee delen die je los of samen gebruikt. Een winterdekbed is extra warm voor koude nachten. Slaap je onrustig, dan kan een verzwaringsdeken helpen. Hieronder staan al onze gidsen voor dekbedden, overtrekken en dekens naast elkaar."
   },
   {
@@ -178,7 +178,7 @@
     "meervoud": "wasmachines en drogers",
     "cat": "huishouden",
     "main": "beste-wasmachine",
-    "match": "^(wasmachine|wasdroger|warmtepompdroger|was-droogcombinatie)$",
+    "match": "^(wasmachine|wasdroger|warmtepompdroger(-.+)?|was-droogcombinatie)$",
     "intro": "Een wasmachine en droger draaien jarenlang meerdere keren per week, dus het energielabel telt echt mee in je kosten. Een warmtepompdroger is duurder in aanschaf maar veel zuiniger dan een condensdroger. Weinig ruimte? Dan is een was-droogcombinatie een optie. Hieronder staan al onze gidsen met per gids de beste keuze en de prijs van vandaag."
   },
   {
@@ -447,7 +447,7 @@
     "meervoud": "kerstverlichting",
     "cat": "wonen",
     "main": "beste-kerstverlichting-buiten",
-    "match": "^kerstverlichting.*$"
+    "match": "^(kerstverlichting.*|kerstboomverlichting)$"
   },
   {
     "key": "elektrische-deken",
