@@ -413,3 +413,7 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-kerstboomverlichting (ChatGPT-spoor, 2 dec)
 [x] beste-dekbed-allergie (ChatGPT-spoor, 2 dec)
 [x] beste-warmtepompdroger-onder-600-euro (ChatGPT-spoor, 2 dec)
+[x] Beste smalle kunstkerstboom 210 cm (chatgpt-spoor 2 dec)
+[x] Beste kerstverlichting op batterij (chatgpt-spoor 2 dec)
+[x] Beste hoofdkussen voor buikslapers (chatgpt-spoor 2 dec)
+[x] Beste matras 120x200 (chatgpt-spoor 2 dec)
