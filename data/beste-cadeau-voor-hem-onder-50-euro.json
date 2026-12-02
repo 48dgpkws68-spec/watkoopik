@@ -24,7 +24,7 @@
     {
       "brand": "JBL",
       "name": "Go 5 bluetooth speaker",
-      "price": 45.75,
+      "price": 45.95,
       "score": 9.1,
       "label": "Beste keuze",
       "oneliner": "Kleine waterdichte speaker met verrassend vol geluid.",
@@ -88,18 +88,21 @@
         "2026-11-28": 45.75,
         "2026-11-29": 45.75,
         "2026-11-30": 45.75,
-        "2026-12-01": 45.75
+        "2026-12-01": 45.75,
+        "2026-12-02": 45.95
       },
       "low_price": 45.75,
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "reviews": "bol-score 4,7 van 5",
       "ph_ean": "1200130034282",
-      "rating": 4.7
+      "rating": 4.7,
+      "prev_price": 45.75,
+      "prev_date": "2026-12-01"
     },
     {
       "brand": "Philips",
       "name": "OneBlade 360 Face QP2724/23",
-      "price": 37.94,
+      "price": 35.06,
       "score": 8.9,
       "label": "Beste prijs-kwaliteit",
       "oneliner": "Trimmen, scheren en contouren met één apparaat.",
@@ -153,19 +156,20 @@
         "2026-11-28": 33.88,
         "2026-11-29": 33.88,
         "2026-11-30": 33.88,
-        "2026-12-01": 37.94
+        "2026-12-01": 37.94,
+        "2026-12-02": 35.06
       },
       "low_price": 30.99,
-      "synced": "2026-12-01",
-      "prev_price": 33.88,
-      "prev_date": "2026-11-30",
+      "synced": "2026-12-02",
+      "prev_price": 37.94,
+      "prev_date": "2026-12-01",
       "ph_ean": "8720689029094",
       "rating": 4.6
     },
     {
       "brand": "Philips",
       "name": "Shaver 1000 Series S1141/00 scheerapparaat",
-      "price": 48.6,
+      "price": 48.0,
       "score": 8.6,
       "label": null,
       "oneliner": "Waterdicht scheerapparaat voor nat en droog scheren.",
@@ -200,13 +204,14 @@
         "2026-11-28": 48.9,
         "2026-11-29": 48.9,
         "2026-11-30": 49.95,
-        "2026-12-01": 48.6
+        "2026-12-01": 48.6,
+        "2026-12-02": 48.0
       },
       "low_price": 38.99,
       "ph_ean": "8720689018814",
-      "synced": "2026-12-01",
-      "prev_price": 49.95,
-      "prev_date": "2026-11-30"
+      "synced": "2026-12-02",
+      "prev_price": 48.6,
+      "prev_date": "2026-12-01"
     },
     {
       "brand": "Anker",
@@ -277,7 +282,7 @@
         "2026-11-30": 26.99
       },
       "low_price": 26.99,
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "reviews": "bol-score 4,6 van 5",
       "prev_price": 27.29,
       "prev_date": "2026-11-23",
@@ -287,7 +292,7 @@
     {
       "brand": "LEGO",
       "name": "Technic Ferrari FXX K 42212",
-      "price": 35.99,
+      "price": 61.08,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,8 van 5",
@@ -313,19 +318,23 @@
       "ean": "5702017816357",
       "url": "https://www.bol.com/nl/nl/p/lego-technic-ferrari-fxx-k-modelauto-42212/9300000227400273/",
       "image": "https://media.s-bol.com/7QD8o00KO84j/28Z6lwK/550x405.jpg",
-      "bol_title": "LEGO Technic Ferrari FXX K Auto Bouwpakket met Speelgoed voor Kinderen 42212",
+      "bol_title": "LEGO Technic Ferrari FXX K Auto Bouwpakket met Speelgoed voor Kinderen - Sinterklaas cadeau voor kinderen van 10 jaar oud - 42212",
       "rating": 4.8,
       "ph": {
-        "2026-11-27": 35.99
+        "2026-11-27": 35.99,
+        "2026-12-01": 35.99,
+        "2026-12-02": 61.08
       },
       "low_price": 35.99,
       "ph_ean": "5702017816357",
-      "synced": "2026-12-01"
+      "synced": "2026-12-02",
+      "prev_price": 35.99,
+      "prev_date": "2026-12-01"
     },
     {
       "brand": "Victorinox",
       "name": "Huntsman zakmes 15 functies",
-      "price": 34.28,
+      "price": 36.08,
       "score": 8.8,
       "label": null,
       "oneliner": "Klassiek Zwitsers zakmes met schaar en zaag.",
@@ -386,14 +395,15 @@
         "2026-11-28": 34.28,
         "2026-11-29": 34.28,
         "2026-11-30": 34.28,
-        "2026-12-01": 34.28
+        "2026-12-01": 34.28,
+        "2026-12-02": 36.08
       },
       "low_price": 34.28,
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "ph_ean": "7611160100283",
       "rating": 4.6,
-      "prev_price": 36.08,
-      "prev_date": "2026-11-26"
+      "prev_price": 34.28,
+      "prev_date": "2026-12-01"
     },
     {
       "brand": "Bialetti",
@@ -462,10 +472,11 @@
         "2026-11-28": 30.95,
         "2026-11-29": 30.95,
         "2026-11-30": 30.95,
-        "2026-12-01": 30.95
+        "2026-12-01": 30.95,
+        "2026-12-02": 30.95
       },
       "low_price": 27.99,
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "reviews": "bol-score 4,6 van 5",
       "prev_price": 29.49,
       "prev_date": "2026-11-24",
@@ -475,7 +486,7 @@
     {
       "brand": "Apple",
       "name": "AirTag 2e generatie",
-      "price": 31.0,
+      "price": 29.99,
       "score": 8.3,
       "label": null,
       "oneliner": "Vind je sleutels of tas terug via je iPhone.",
@@ -539,15 +550,16 @@
         "2026-11-28": 29.99,
         "2026-11-29": 29.99,
         "2026-11-30": 29.99,
-        "2026-12-01": 31.0
+        "2026-12-01": 31.0,
+        "2026-12-02": 29.99
       },
       "low_price": 28.79,
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "reviews": "bol-score 4,6 van 5",
       "ph_ean": "0195950667363",
       "rating": 4.6,
-      "prev_price": 29.99,
-      "prev_date": "2026-11-30"
+      "prev_price": 31.0,
+      "prev_date": "2026-12-01"
     },
     {
       "brand": "JBL",
@@ -616,10 +628,11 @@
         "2026-11-28": 48.99,
         "2026-11-29": 48.99,
         "2026-11-30": 48.99,
-        "2026-12-01": 48.99
+        "2026-12-01": 48.99,
+        "2026-12-02": 48.99
       },
       "low_price": 47.95,
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "reviews": "bol-score 4,5 van 5",
       "prev_price": 48.29,
       "prev_date": "2026-11-11",
@@ -629,7 +642,7 @@
     {
       "brand": "Weber",
       "name": "Digitale thermometer",
-      "price": 22.99,
+      "price": 27.5,
       "score": 8.0,
       "label": null,
       "oneliner": "Snel de kerntemperatuur van vlees meten.",
@@ -693,13 +706,14 @@
         "2026-11-28": 22.99,
         "2026-11-29": 22.99,
         "2026-11-30": 22.99,
-        "2026-12-01": 22.99
+        "2026-12-01": 22.99,
+        "2026-12-02": 27.5
       },
       "low_price": 19.99,
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "reviews": "bol-score 4,3 van 5",
-      "prev_price": 19.99,
-      "prev_date": "2026-11-28",
+      "prev_price": 22.99,
+      "prev_date": "2026-12-01",
       "ph_ean": "0077924048395",
       "rating": 4.3
     }

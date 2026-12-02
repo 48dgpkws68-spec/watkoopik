@@ -24,7 +24,7 @@
     {
       "brand": "Philips",
       "name": "PureProtect 3200 AC3220/10",
-      "price": 254.85,
+      "price": 239.0,
       "score": 9.3,
       "label": "Beste keuze",
       "reviews": "bol-score 4,7 van 5",
@@ -70,12 +70,13 @@
         "2026-11-28": 249.0,
         "2026-11-29": 249.0,
         "2026-11-30": 239.0,
-        "2026-12-01": 254.85
+        "2026-12-01": 254.85,
+        "2026-12-02": 239.0
       },
       "low_price": 239.0,
-      "synced": "2026-12-01",
-      "prev_price": 239.0,
-      "prev_date": "2026-11-30"
+      "synced": "2026-12-02",
+      "prev_price": 254.85,
+      "prev_date": "2026-12-01"
     },
     {
       "brand": "Vibrix",
@@ -132,10 +133,11 @@
         "2026-11-28": 109.95,
         "2026-11-29": 109.95,
         "2026-11-30": 109.95,
-        "2026-12-01": 129.0
+        "2026-12-01": 129.0,
+        "2026-12-02": 129.0
       },
       "low_price": 109.65,
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "prev_price": 109.95,
       "prev_date": "2026-11-30",
       "ph_ean": "8721082170000",
@@ -146,7 +148,7 @@
       "name": "Airmega 450",
       "price": 499.99,
       "score": 9.0,
-      "reviews": "bol-score 4,5 van 5",
+      "reviews": "bol-score 4,6 van 5",
       "oneliner": "Krachtige Coway met slaapstand, ook voor een grote slaapkamer.",
       "specs": {
         "CADR": "734 m³/u",
@@ -169,7 +171,7 @@
       "text": "De Coway Airmega 450 is de premium keuze in deze lijst voor wie een grote slaapkamer of open zolder heeft. Met een CADR van 734 m³/u verplaatst hij de meeste lucht van alle apparaten hier. Voor een gewone slaapkamer is dat ruim, maar het betekent dat hij op een lage stand nog genoeg lucht ververst. Zet hem voor het slapengaan even hoog en laat hem daarna in de slaapstand draaien. In die stand verlaagt hij het geluid en gaat de verlichting uit. Bol vermeldt 23,7 dB op de laagste stand.\n\nDe lucht gaat door een filter met een voorfilter, actieve kool tegen geurtjes en een HEPA-laag. Een lasersensor meet fijnstof en de automatische stand past de snelheid aan. Volgens Coway gaat het filter tot 12 maanden mee. Op bol staat hij op een 4,6. Nadelen zijn de prijs en het formaat: met 75 centimeter hoogte en 11,3 kilo is hij groot. In een kleine slaapkamer is de PureProtect 3200 of de Coway Airmega 100 genoeg.",
       "ean": "8809825509604",
       "label": "Beste premium",
-      "rating": 4.5,
+      "rating": 4.6,
       "bol_title": "Coway Luchtreiniger AIRMEGA 450 – HEPA filter + koolstoffilter – voor grote ruimtes tot 191 m² - Tegen stof, pollen en allergenen - CADR 734 m³/u – energiebesparende modus – ECARF gecertificeerd - Air Purifier - Wit",
       "url": "https://www.bol.com/nl/nl/p/coway-luchtreiniger-airmega-450-met-hepa-filter-air-purifier-cadr-734-m-u-voor-grote-ruimtes-aqi-display-energiebesparende-modus-wit/9300000257313152/",
       "image": "https://media.s-bol.com/ggnEP3QRJJxl/59W2A38/531x840.jpg",
@@ -185,11 +187,12 @@
         "2026-11-28": 349.99,
         "2026-11-29": 349.99,
         "2026-11-30": 349.99,
-        "2026-12-01": 499.99
+        "2026-12-01": 499.99,
+        "2026-12-02": 499.99
       },
       "low_price": 349.99,
       "ph_ean": "8809825509604",
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "prev_price": 349.99,
       "prev_date": "2026-11-30"
     },
@@ -199,7 +202,7 @@
       "price": 124.99,
       "score": 8.9,
       "label": "Beste prijs-kwaliteit",
-      "reviews": "bol-score 4,5 van 5",
+      "reviews": "bol-score 4,6 van 5",
       "oneliner": "Veel filtercapaciteit voor weinig geld met een rustige nachtstand.",
       "specs": {
         "CADR": "244 m³/u",
@@ -260,19 +263,20 @@
         "2026-11-28": 83.99,
         "2026-11-29": 83.99,
         "2026-11-30": 83.99,
-        "2026-12-01": 124.99
+        "2026-12-01": 124.99,
+        "2026-12-02": 124.99
       },
       "low_price": 83.99,
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "ph_ean": "8809825508829",
-      "rating": 4.5,
+      "rating": 4.6,
       "prev_price": 83.99,
       "prev_date": "2026-11-30"
     },
     {
       "brand": "Philips",
       "name": "PureProtect Mini 900 AC0921/14",
-      "price": 127.49,
+      "price": 134.99,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -336,12 +340,13 @@
         "2026-11-28": 99.99,
         "2026-11-29": 99.99,
         "2026-11-30": 99.99,
-        "2026-12-01": 127.49
+        "2026-12-01": 127.49,
+        "2026-12-02": 134.99
       },
       "low_price": 99.99,
-      "synced": "2026-12-01",
-      "prev_price": 99.99,
-      "prev_date": "2026-11-30",
+      "synced": "2026-12-02",
+      "prev_price": 127.49,
+      "prev_date": "2026-12-01",
       "ph_ean": "8720389039416",
       "rating": 4.3
     },
@@ -395,11 +400,12 @@
         "2026-11-28": 265.0,
         "2026-11-29": 265.0,
         "2026-11-30": 265.0,
-        "2026-12-01": 269.0
+        "2026-12-01": 269.0,
+        "2026-12-02": 269.0
       },
       "low_price": 265.0,
       "ph_ean": "0810043373685",
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "rating": 4.3,
       "prev_price": 265.0,
       "prev_date": "2026-11-30"
@@ -407,7 +413,7 @@
     {
       "brand": "Philips",
       "name": "AC0650/10",
-      "price": 59.99,
+      "price": 70.0,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,4 van 5",
@@ -471,19 +477,20 @@
         "2026-11-28": 59.99,
         "2026-11-29": 59.99,
         "2026-11-30": 59.99,
-        "2026-12-01": 59.99
+        "2026-12-01": 59.99,
+        "2026-12-02": 70.0
       },
       "low_price": 59.99,
-      "synced": "2026-12-01",
-      "prev_price": 63.99,
-      "prev_date": "2026-11-28",
+      "synced": "2026-12-02",
+      "prev_price": 59.99,
+      "prev_date": "2026-12-01",
       "ph_ean": "8720389025396",
       "rating": 4.4
     },
     {
       "brand": "Xiaomi",
       "name": "Smart Air Purifier 4 Compact",
-      "price": 96.39,
+      "price": 97.85,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -547,12 +554,13 @@
         "2026-11-28": 94.49,
         "2026-11-29": 97.85,
         "2026-11-30": 97.85,
-        "2026-12-01": 96.39
+        "2026-12-01": 96.39,
+        "2026-12-02": 97.85
       },
       "low_price": 74.99,
-      "synced": "2026-12-01",
-      "prev_price": 97.85,
-      "prev_date": "2026-11-30",
+      "synced": "2026-12-02",
+      "prev_price": 96.39,
+      "prev_date": "2026-12-01",
       "ph_ean": "6934177775345",
       "rating": 5.0
     },
@@ -623,10 +631,11 @@
         "2026-11-28": 79.95,
         "2026-11-29": 79.95,
         "2026-11-30": 79.95,
-        "2026-12-01": 79.95
+        "2026-12-01": 79.95,
+        "2026-12-02": 79.95
       },
       "low_price": 79.95,
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "prev_price": 89.95,
       "prev_date": "2026-11-02",
       "ph_ean": "8721569480523",
@@ -664,14 +673,15 @@
       "bol_title": "Philips PureProtect 500 Series, Luchtreiniger - CADR 60 m3/u, Ruimtes tot 25m2, 3 Laags HEPA Filtratie, Ultrastil, Aromatherapie - Wit, AC0520/10",
       "url": "https://www.bol.com/nl/nl/p/philips-pureprotect-500-series-luchtreiniger-cadr-60-m3-u-ruimtes-tot-25m2-3-laags-hepa-filtratie-ultrastil-aromatherapie-wit-ac0520-10/9300000330994904/",
       "image": "https://media.s-bol.com/W4yVD4KER7l4/Mw6Y3V5/550x830.jpg",
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "ph_ean": "8720389080739",
       "ph": {
         "2026-11-27": 52.9,
         "2026-11-28": 52.9,
         "2026-11-29": 52.9,
         "2026-11-30": 52.9,
-        "2026-12-01": 53.0
+        "2026-12-01": 53.0,
+        "2026-12-02": 53.0
       },
       "low_price": 52.9,
       "prev_price": 52.9,

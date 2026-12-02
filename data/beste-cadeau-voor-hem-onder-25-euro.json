@@ -86,10 +86,11 @@
         "2026-11-28": 23.76,
         "2026-11-29": 23.76,
         "2026-11-30": 23.76,
-        "2026-12-01": 23.76
+        "2026-12-01": 23.76,
+        "2026-12-02": 23.76
       },
       "low_price": 23.76,
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "ph_ean": "7611160100092",
       "rating": 4.8
     },
@@ -150,10 +151,11 @@
         "2026-11-28": 16.95,
         "2026-11-29": 16.95,
         "2026-11-30": 16.95,
-        "2026-12-01": 16.95
+        "2026-12-01": 16.95,
+        "2026-12-02": 16.95
       },
       "low_price": 16.95,
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "ph_ean": "6941812758663",
       "rating": 4.2
     },
@@ -206,10 +208,11 @@
         "2026-11-27": 22.65,
         "2026-11-28": 22.0,
         "2026-11-30": 22.0,
-        "2026-12-01": 22.0
+        "2026-12-01": 22.0,
+        "2026-12-02": 22.0
       },
       "low_price": 18.7,
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "ph_ean": "0793661519881",
       "prev_price": 22.65,
       "prev_date": "2026-11-27",
@@ -272,10 +275,11 @@
         "2026-11-28": 18.99,
         "2026-11-29": 18.99,
         "2026-11-30": 19.99,
-        "2026-12-01": 19.99
+        "2026-12-01": 19.99,
+        "2026-12-02": 19.99
       },
       "low_price": 18.89,
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "prev_price": 18.99,
       "prev_date": "2026-11-29",
       "ph_ean": "0810083040387",
@@ -331,10 +335,11 @@
         "2026-11-28": 23.95,
         "2026-11-29": 23.95,
         "2026-11-30": 23.95,
-        "2026-12-01": 23.95
+        "2026-12-01": 23.95,
+        "2026-12-02": 23.95
       },
       "low_price": 23.95,
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "ph_ean": "8006363011686",
       "rating": 4.6
     },
@@ -369,17 +374,18 @@
       "url": "https://www.bol.com/nl/nl/p/hitster-partyspel-kaartspel/9300000101253647/",
       "image": "https://media.s-bol.com/gqrnRvgM8gRr/M86LNXQ/550x825.jpg",
       "ph": {
-        "2026-12-01": 18.19
+        "2026-12-01": 18.19,
+        "2026-12-02": 18.19
       },
       "low_price": 18.19,
       "ph_ean": "4060539123942",
       "rating": 4.6,
-      "synced": "2026-12-01"
+      "synced": "2026-12-02"
     },
     {
       "brand": "LEGO",
       "name": "Technic Monster Jam DIGatron pull-back truck 42199",
-      "price": 24.99,
+      "price": 23.79,
       "score": 8.6,
       "label": null,
       "oneliner": "Stoere Technic-monstertruck met pull-back functie, laadschop en enorme banden.",
@@ -414,18 +420,19 @@
         "2026-11-28": 19.99,
         "2026-11-29": 19.99,
         "2026-11-30": 24.99,
-        "2026-12-01": 24.99
+        "2026-12-01": 24.99,
+        "2026-12-02": 23.79
       },
       "low_price": 19.99,
       "ph_ean": "5702017816227",
-      "synced": "2026-12-01",
-      "prev_price": 19.99,
-      "prev_date": "2026-11-29"
+      "synced": "2026-12-02",
+      "prev_price": 24.99,
+      "prev_date": "2026-12-01"
     },
     {
       "brand": "Contigo",
       "name": "West Loop Autoseal thermosbeker 470 ml",
-      "price": 22.8,
+      "price": 27.29,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,4 van 5",
@@ -453,17 +460,20 @@
       "url": "https://www.bol.com/nl/nl/p/contigo-west-loop-autoseal-thermo-mok-roestvrij-staal-geisoleerde-mok-koffie-mok-voor-onderweg-bpa-vrij-lekvrije-reis-mok-met-eenvoudig-te-reinigen-deksel-houdt-je-warm-tot-5-uur-470-ml/9300000033683679/",
       "image": "https://media.s-bol.com/q9Nnmz4GoBj2/X3r0ml/341x840.jpg",
       "ph": {
-        "2026-12-01": 22.8
+        "2026-12-01": 22.8,
+        "2026-12-02": 27.29
       },
       "low_price": 22.8,
       "ph_ean": "0840276161049",
       "rating": 4.4,
-      "synced": "2026-12-01"
+      "synced": "2026-12-02",
+      "prev_price": 22.8,
+      "prev_date": "2026-12-01"
     },
     {
       "brand": "Weber",
       "name": "Digitale thermometer",
-      "price": 22.99,
+      "price": 27.5,
       "score": 8.4,
       "label": null,
       "oneliner": "Snelle vleesthermometer om kip en steak precies goed te garen.",
@@ -517,12 +527,13 @@
         "2026-11-28": 22.99,
         "2026-11-29": 22.99,
         "2026-11-30": 22.99,
-        "2026-12-01": 22.99
+        "2026-12-01": 22.99,
+        "2026-12-02": 27.5
       },
       "low_price": 19.99,
-      "synced": "2026-12-01",
-      "prev_price": 19.99,
-      "prev_date": "2026-11-28",
+      "synced": "2026-12-02",
+      "prev_price": 22.99,
+      "prev_date": "2026-12-01",
       "ph_ean": "0077924048395",
       "rating": 4.3
     },
@@ -583,10 +594,11 @@
         "2026-11-28": 15.99,
         "2026-11-29": 15.99,
         "2026-11-30": 15.99,
-        "2026-12-01": 15.99
+        "2026-12-01": 15.99,
+        "2026-12-02": 15.99
       },
       "low_price": 15.99,
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "ph_ean": "8720174772405",
       "rating": 4.6
     }

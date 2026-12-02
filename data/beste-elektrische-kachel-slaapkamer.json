@@ -91,10 +91,11 @@
         "2026-11-28": 219.99,
         "2026-11-29": 219.99,
         "2026-11-30": 219.99,
-        "2026-12-01": 219.99
+        "2026-12-01": 219.99,
+        "2026-12-02": 219.99
       },
       "low_price": 219.99,
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "prev_price": 223.3,
       "prev_date": "2026-11-10",
       "ph_ean": "8716164989038",
@@ -103,7 +104,7 @@
     {
       "brand": "Eurom",
       "name": "Alutherm 1000 WiFi",
-      "price": 102.0,
+      "price": 104.2,
       "score": 9.0,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,2 van 5",
@@ -140,11 +141,14 @@
         "2026-11-28": 102.0,
         "2026-11-29": 102.0,
         "2026-11-30": 102.0,
-        "2026-12-01": 102.0
+        "2026-12-01": 102.0,
+        "2026-12-02": 104.2
       },
       "low_price": 102.0,
       "ph_ean": "8713415360707",
-      "synced": "2026-12-01"
+      "synced": "2026-12-02",
+      "prev_price": 102.0,
+      "prev_date": "2026-12-01"
     },
     {
       "brand": "Adax",
@@ -215,10 +219,11 @@
         "2026-11-28": 209.0,
         "2026-11-29": 209.0,
         "2026-11-30": 209.0,
-        "2026-12-01": 209.0
+        "2026-12-01": 209.0,
+        "2026-12-02": 209.0
       },
       "low_price": 209.0,
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "ph_ean": "7040664100442",
       "rating": 4.9
     },
@@ -278,10 +283,11 @@
         "2026-11-28": 205.0,
         "2026-11-29": 205.0,
         "2026-11-30": 205.0,
-        "2026-12-01": 205.0
+        "2026-12-01": 205.0,
+        "2026-12-02": 205.0
       },
       "low_price": 175.0,
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "ph_ean": "7090019822000",
       "prev_price": 227.0,
       "prev_date": "2026-11-27",
@@ -290,7 +296,7 @@
     {
       "brand": "Mill",
       "name": "CO1200WIFI3 convector",
-      "price": 207.17,
+      "price": 199.0,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -356,12 +362,13 @@
         "2026-11-28": 199.0,
         "2026-11-29": 199.0,
         "2026-11-30": 199.0,
-        "2026-12-01": 207.17
+        "2026-12-01": 207.17,
+        "2026-12-02": 199.0
       },
       "low_price": 156.0,
-      "synced": "2026-12-01",
-      "prev_price": 199.0,
-      "prev_date": "2026-11-30",
+      "synced": "2026-12-02",
+      "prev_price": 207.17,
+      "prev_date": "2026-12-01",
       "ph_ean": "7090019824691",
       "rating": 4.5
     },
@@ -434,10 +441,11 @@
         "2026-11-28": 79.99,
         "2026-11-29": 79.99,
         "2026-11-30": 79.99,
-        "2026-12-01": 84.99
+        "2026-12-01": 84.99,
+        "2026-12-02": 84.99
       },
       "low_price": 79.99,
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "prev_price": 79.99,
       "prev_date": "2026-11-30",
       "ph_ean": "8711658531809",
@@ -512,10 +520,11 @@
         "2026-11-28": 87.5,
         "2026-11-29": 87.5,
         "2026-11-30": 104.99,
-        "2026-12-01": 104.99
+        "2026-12-01": 104.99,
+        "2026-12-02": 104.99
       },
       "low_price": 87.5,
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "prev_price": 87.5,
       "prev_date": "2026-11-29",
       "ph_ean": "8716412237225",
@@ -569,12 +578,13 @@
         "2026-11-28": 129.0,
         "2026-11-29": 129.0,
         "2026-11-30": 129.0,
-        "2026-12-01": 129.0
+        "2026-12-01": 129.0,
+        "2026-12-02": 129.0
       },
       "low_price": 129.0,
       "ph_ean": "8720813382606",
       "rating": 4.4,
-      "synced": "2026-12-01"
+      "synced": "2026-12-02"
     },
     {
       "brand": "Auronic",
@@ -606,7 +616,7 @@
       "ideal": "Wie een olieradiator zonder app zoekt zonder veel geld uit te geven.",
       "text": "De Auronic olieradiator heeft 1500 watt, 7 vinnen en drie warmtestanden. Hoeveel watt de lage standen zijn, staat niet bij bol. Hier stond eerder 600 en 900 watt, maar dat konden wij niet terugvinden. Auronic noemt ruimtes tot 25 m² of ongeveer 60 m³. Op vol vermogen kost hij 41 cent per uur, gerekend met 27,1 cent per kWh.\n\nAuronic geeft een geluidsniveau op: minder dan 48 dB(A). In deze lijst doet alleen Duux dat ook. Dat is een bovengrens en geen meting van ons. Volgens de omschrijving geeft de kachel geen storend licht. In de specificaties bij bol staat wel een indicatielampje. Een timer noemt de omschrijving niet. Wil je dat hij 's nachts uitgaat, gebruik dan een tijdschakelaar die 1500 watt aankan. De kachel is 27 cm breed, 24 cm diep en 64 cm hoog. Voor het gewicht noemt bol 5,9 kg in de specificaties en 7,3 kg in de omschrijving. Hij staat op wieltjes, heeft een snoer van 160 cm en schakelt uit bij oververhitting of omvallen. De bol-score is 4,4 van 5.",
       "ean": "8720195258599",
-      "bol_title": "Auronic Olieradiator - 1500W Heater - Tot 25 m² - Elektrische kachel - Thermostaat - 3 Standen - Zwart",
+      "bol_title": "Auronic Olieradiator - 1500W Heater - Tot 25 m² - Elektrische kachel - Thermostaat - 3 Standen - Snelle Opwarming - Warmtestanden - Oliegevulde - Werkkamer - Zwart",
       "search": "Auronic Olieradiator 1500 W",
       "url": "https://www.bol.com/nl/nl/p/auronic-oil-radiator-1500w-black/9300000151965808/",
       "image": "https://media.s-bol.com/8QXlJklyVONW/Z8YKDmR/398x840.jpg",
@@ -645,10 +655,11 @@
         "2026-11-28": 74.99,
         "2026-11-29": 74.99,
         "2026-11-30": 74.99,
-        "2026-12-01": 77.99
+        "2026-12-01": 77.99,
+        "2026-12-02": 77.99
       },
       "low_price": 67.99,
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "prev_price": 74.99,
       "prev_date": "2026-11-30",
       "ph_ean": "8720195258599",
@@ -660,7 +671,7 @@
       "price": 59.99,
       "score": 7.9,
       "label": null,
-      "reviews": "bol-score 4,1 van 5",
+      "reviews": "bol-score 4,3 van 5",
       "oneliner": "Eenvoudige olieradiator van 2000 watt voor een kleine prijs.",
       "specs": {
         "Type": "Oliegevuld",
@@ -723,12 +734,13 @@
         "2026-11-28": 54.99,
         "2026-11-29": 54.99,
         "2026-11-30": 54.99,
-        "2026-12-01": 59.99
+        "2026-12-01": 59.99,
+        "2026-12-02": 59.99
       },
       "low_price": 49.99,
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "ph_ean": "8711658522555",
-      "rating": 4.1,
+      "rating": 4.3,
       "prev_price": 54.99,
       "prev_date": "2026-11-30"
     }
@@ -817,7 +829,7 @@
       },
       {
         "h": "Hoeveel wil je uitgeven?",
-        "p": "De goedkoopste vier zijn de nr. 10 Tristar (€ 60), de nr. 9 Auronic (€ 78), de nr. 6 Princess Smart Glass (€ 85) en de nr. 7 Dimplex HeatLite (€ 105). De nr. 2 Eurom (€ 102) is de goedkoopste met standen van 400 en 600 watt. De nr. 1 Duux kost € 220."
+        "p": "De goedkoopste vier zijn de nr. 10 Tristar (€ 60), de nr. 9 Auronic (€ 78), de nr. 6 Princess Smart Glass (€ 85) en de nr. 7 Dimplex HeatLite (€ 105). De nr. 2 Eurom (€ 104) is de goedkoopste met standen van 400 en 600 watt. De nr. 1 Duux kost € 220."
       }
     ],
     "wanneer": [

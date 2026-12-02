@@ -62,20 +62,21 @@
       "url": "https://www.bol.com/nl/nl/p/giftmas-kerstboomverlichting-24m-clusterverlichting-1200-warm-witte-led-s-binnen-en-buiten-warme-sfeerverlichting/9300000238232021/",
       "image": "https://media.s-bol.com/RNjE7ZkZVWqz/ElMX9xm/550x550.jpg",
       "ph": {
-        "2026-12-01": 34.95
+        "2026-12-01": 34.95,
+        "2026-12-02": 34.95
       },
       "low_price": 34.95,
       "ph_ean": "8720986036931",
       "rating": 4.6,
-      "synced": "2026-12-01"
+      "synced": "2026-12-02"
     },
     {
       "brand": "Nordlandia",
       "name": "Clusterverlichting 20 m 1000 LED warm wit",
-      "price": 27.95,
+      "price": 29.95,
       "score": 9.1,
       "label": "Beste prijs-kwaliteit",
-      "reviews": "bol-score 4,7 van 5",
+      "reviews": "bol-score 4,4 van 5",
       "oneliner": "1000 clusterlampjes op 20 meter voor minder dan 30 euro.",
       "specs": {
         "Type": "Clusterverlichting",
@@ -100,12 +101,15 @@
       "url": "https://www.bol.com/nl/nl/p/nordlandia-1000-led-clusterverlichting-kerstverlichting-20-meter-warm-wit/9300000448132082/",
       "image": "https://media.s-bol.com/D3plR5WLNlg5/r2x0Rwp/550x550.jpg",
       "ph": {
-        "2026-12-01": 27.95
+        "2026-12-01": 27.95,
+        "2026-12-02": 29.95
       },
       "low_price": 27.95,
       "ph_ean": "8721022433066",
-      "rating": 4.7,
-      "synced": "2026-12-01"
+      "rating": 4.4,
+      "synced": "2026-12-02",
+      "prev_price": 27.95,
+      "prev_date": "2026-12-01"
     },
     {
       "brand": "Giftmas",
@@ -138,12 +142,13 @@
       "url": "https://www.bol.com/nl/nl/p/giftmas-kerstboomverlichting-ring-280leds/9300000186862454/",
       "image": "https://media.s-bol.com/xMZ9kPV4LVGr/Y6934Jn/550x536.jpg",
       "ph": {
-        "2026-12-01": 33.95
+        "2026-12-01": 33.95,
+        "2026-12-02": 33.95
       },
       "low_price": 33.95,
       "ph_ean": "8720986032940",
       "rating": 4.6,
-      "synced": "2026-12-01"
+      "synced": "2026-12-02"
     },
     {
       "brand": "Lighto",
@@ -176,12 +181,13 @@
       "url": "https://www.bol.com/nl/nl/p/lighto-kerstverlichting-ring-240-led-kerstlampjes-voor-kerstboom-van-2m-kerstboomverlichting-binnen-warm-wit/9300000448499978/",
       "image": "https://media.s-bol.com/3MQQ2M2GMr3p/6WJzZv9/550x523.jpg",
       "ph": {
-        "2026-12-01": 24.95
+        "2026-12-01": 24.95,
+        "2026-12-02": 24.95
       },
       "low_price": 24.95,
       "ph_ean": "8721649100358",
       "rating": 5.0,
-      "synced": "2026-12-01"
+      "synced": "2026-12-02"
     },
     {
       "brand": "Kerstkroon",
@@ -215,12 +221,13 @@
       "url": "https://www.bol.com/nl/nl/p/kerstkroon-kerstverlichting-2000-led-xl-45-meter-cluster-warm-wit-8-lichtfuncties-en-timer-ip44-clusterverlichting-grote-bomen-buiten-en-binnen/9300000434484215/",
       "image": "https://media.s-bol.com/mvJzYGYXOAlp/28NoQVj/550x550.jpg",
       "ph": {
-        "2026-12-01": 59.95
+        "2026-12-01": 59.95,
+        "2026-12-02": 59.95
       },
       "low_price": 59.95,
       "ph_ean": "8721516338525",
       "rating": 5.0,
-      "synced": "2026-12-01"
+      "synced": "2026-12-02"
     },
     {
       "brand": "Lumineo",
@@ -254,12 +261,13 @@
       "url": "https://www.bol.com/nl/nl/p/basic-rice-lights-180led-13-5m-classic-warm-lumineo-494335/9200000050466414/",
       "image": "https://media.s-bol.com/gWmB59KZQQq9/n5JmARD/550x342.jpg",
       "ph": {
-        "2026-12-01": 12.22
+        "2026-12-01": 12.22,
+        "2026-12-02": 12.22
       },
       "low_price": 12.22,
       "ph_ean": "8718532500913",
       "rating": 4.5,
-      "synced": "2026-12-01"
+      "synced": "2026-12-02"
     },
     {
       "brand": "Nedis",
@@ -267,7 +275,7 @@
       "price": 11.83,
       "score": 8.4,
       "label": null,
-      "reviews": "bol-score 4,2 van 5",
+      "reviews": "bol-score 4,3 van 5",
       "oneliner": "Goedkoopste lichtsnoer met stekker voor een kleine boom.",
       "specs": {
         "Type": "Lichtsnoer",
@@ -292,12 +300,13 @@
       "url": "https://www.bol.com/nl/nl/p/nedis-kerstboomverlichting-13-5-meter-180-led-s-warm-wit-binnen-buiten/9200000083567085/",
       "image": "https://media.s-bol.com/qpGwp17W6P97/rpDPWK/550x547.jpg",
       "ph": {
-        "2026-12-01": 11.83
+        "2026-12-01": 11.83,
+        "2026-12-02": 11.83
       },
       "low_price": 11.83,
       "ph_ean": "8719202259124",
-      "rating": 4.2,
-      "synced": "2026-12-01"
+      "rating": 4.3,
+      "synced": "2026-12-02"
     },
     {
       "brand": "Springos",
@@ -330,12 +339,13 @@
       "url": "https://www.bol.com/nl/nl/p/springos-lichtslang-lichtsnoer-binnen-en-buiten-10-m-warm-wit-240-led/9300000190398336/",
       "image": "https://media.s-bol.com/w6wG5nJ9VLJJ/DkWRv06/550x556.jpg",
       "ph": {
-        "2026-12-01": 22.95
+        "2026-12-01": 22.95,
+        "2026-12-02": 22.95
       },
       "low_price": 22.95,
       "ph_ean": "5907719465173",
       "rating": 4.4,
-      "synced": "2026-12-01"
+      "synced": "2026-12-02"
     },
     {
       "brand": "Giftmas",
@@ -368,12 +378,13 @@
       "url": "https://www.bol.com/nl/nl/p/giftmas-led-kerstverlichting-slinger-figuurtjes-2-5m/9300000186862737/",
       "image": "https://media.s-bol.com/YL338BjzLlDW/k5NYPrv/550x550.jpg",
       "ph": {
-        "2026-12-01": 15.95
+        "2026-12-01": 15.95,
+        "2026-12-02": 15.95
       },
       "low_price": 15.95,
       "ph_ean": "8720986032957",
       "rating": 4.0,
-      "synced": "2026-12-01"
+      "synced": "2026-12-02"
     },
     {
       "brand": "Merkloos",
@@ -406,12 +417,13 @@
       "url": "https://www.bol.com/nl/nl/p/duurzame-led-slinger-20-lampjes-3-meter-warm-wit-inclusief-batterijen-sfeer-lampen-feestverlichting-led-bolletjes-led-lichten-kamer-buiten-led-s-camping-led-lichtsnoer-lichtsnoeren-kleine-lampjes/9300000027952368/",
       "image": "https://media.s-bol.com/mJQDYQKnkN5G/KZ0LPJG/550x440.jpg",
       "ph": {
-        "2026-12-01": 16.95
+        "2026-12-01": 16.95,
+        "2026-12-02": 16.95
       },
       "low_price": 16.95,
       "ph_ean": "8720261031842",
       "rating": 4.3,
-      "synced": "2026-12-01"
+      "synced": "2026-12-02"
     }
   ],
   "guide": [

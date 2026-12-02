@@ -110,17 +110,18 @@
       "url": "https://www.bol.com/nl/nl/p/excellent-trees-led-stavanger-kunstkerstboom-groen-120-cm-160-leds/9200000082600509/",
       "image": "https://media.s-bol.com/kxOMBXWRJAPE/jRMMRNl/550x824.jpg",
       "ph": {
-        "2026-12-01": 109.5
+        "2026-12-01": 109.5,
+        "2026-12-02": 109.5
       },
       "low_price": 109.5,
       "ph_ean": "8719323084254",
       "rating": 4.3,
-      "synced": "2026-12-01"
+      "synced": "2026-12-02"
     },
     {
       "brand": "Black Box Trees",
       "name": "Charlton met LED 120 cm",
-      "price": 49.95,
+      "price": 38.99,
       "score": 8.8,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,0 van 5",
@@ -149,12 +150,15 @@
       "url": "https://www.bol.com/nl/nl/p/black-box-trees-charlton-kunstkerstboom-met-led-verlichting-h120-cm-groen/9200000083860120/",
       "image": "https://media.s-bol.com/Lp4nDqgRpkRj/5yg0NG8/453x840.jpg",
       "ph": {
-        "2026-12-01": 49.95
+        "2026-12-01": 49.95,
+        "2026-12-02": 38.99
       },
-      "low_price": 49.95,
+      "low_price": 38.99,
       "ph_ean": "8718861279375",
       "rating": 4.0,
-      "synced": "2026-12-01"
+      "synced": "2026-12-02",
+      "prev_price": 49.95,
+      "prev_date": "2026-12-01"
     },
     {
       "brand": "HOOMstyle",
@@ -162,7 +166,7 @@
       "price": 97.5,
       "score": 8.7,
       "label": "Beste premium",
-      "reviews": "",
+      "reviews": "bol-score 5,0 van 5",
       "oneliner": "Smalle boom met mix van PE en PVC naalden.",
       "specs": {
         "Hoogte": "120 cm",
@@ -188,11 +192,13 @@
       "url": "https://www.bol.com/nl/nl/p/kunstkerstboom-excellent-slim-led-120-kerstboom-smal-met-led-verlichting-h120-x-o55-cm-groen-mix-pvc-pe/9300000189678643/",
       "image": "https://media.s-bol.com/xK6joj8AEJmJ/28kqRWj/550x687.jpg",
       "ph": {
-        "2026-12-01": 97.5
+        "2026-12-01": 97.5,
+        "2026-12-02": 97.5
       },
       "low_price": 97.5,
       "ph_ean": "8720955641579",
-      "synced": "2026-12-01"
+      "synced": "2026-12-02",
+      "rating": 5.0
     },
     {
       "brand": "Costway",
@@ -226,16 +232,17 @@
       "url": "https://www.bol.com/nl/nl/p/costway-kunstkerstboom-120-cm-met-verlichting-in-pot-pe-pvc-376-takken-100-warmwitte-led-lampjes-groen/9300000426436334/",
       "image": "https://media.s-bol.com/1JAQwKzDWk2q/NOnnwM2/550x655.jpg",
       "ph": {
-        "2026-12-01": 74.99
+        "2026-12-01": 74.99,
+        "2026-12-02": 74.99
       },
       "low_price": 74.99,
       "ph_ean": "0602226108883",
-      "synced": "2026-12-01"
+      "synced": "2026-12-02"
     },
     {
       "brand": "Black Box Trees",
       "name": "Grimshaw met LED 120 cm op batterijen",
-      "price": 46.09,
+      "price": 39.99,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,2 van 5",
@@ -264,12 +271,15 @@
       "url": "https://www.bol.com/nl/nl/p/black-box-trees-grimshaw-kunstkerstboom-met-led-verlichting-op-batterijen-en-timerfunctie-h120-x-o60-cm-groen/9300000233061439/",
       "image": "https://media.s-bol.com/rOl0wGMlK2vk/BNvL7xk/462x840.jpg",
       "ph": {
-        "2026-12-01": 46.09
+        "2026-12-01": 46.09,
+        "2026-12-02": 39.99
       },
-      "low_price": 46.09,
+      "low_price": 39.99,
       "ph_ean": "8720983307294",
       "rating": 4.2,
-      "synced": "2026-12-01"
+      "synced": "2026-12-02",
+      "prev_price": 46.09,
+      "prev_date": "2026-12-01"
     },
     {
       "brand": "Black Box Trees",
@@ -303,11 +313,12 @@
       "url": "https://www.bol.com/nl/nl/p/black-box-trees-vandans-kunstkerstboom-met-led-verlichting-en-timerfunctie-h120-x-o60cm-groen/9300000240789657/",
       "image": "https://media.s-bol.com/74rXJ2z7Z91A/lxPXm36/416x840.jpg",
       "ph": {
-        "2026-12-01": 75.95
+        "2026-12-01": 75.95,
+        "2026-12-02": 75.95
       },
       "low_price": 75.95,
       "ph_ean": "8720983307256",
-      "synced": "2026-12-01"
+      "synced": "2026-12-02"
     },
     {
       "brand": "Mira",
@@ -341,17 +352,18 @@
       "url": "https://www.bol.com/nl/nl/p/mira-kunstkerstboom-met-verlichting-120-cm-100-leds-8-lichtfuncties/9300000440327026/",
       "image": "https://media.s-bol.com/gmz6pK0voBrY/r2oB7EK/550x550.jpg",
       "ph": {
-        "2026-12-01": 79.99
+        "2026-12-01": 79.99,
+        "2026-12-02": 79.99
       },
       "low_price": 79.99,
       "ph_ean": "8720387612352",
       "rating": 5.0,
-      "synced": "2026-12-01"
+      "synced": "2026-12-02"
     },
     {
       "brand": "Black Box Trees",
       "name": "Gerlos met verlichting 120 cm in jute zak",
-      "price": 37.1,
+      "price": 37.99,
       "score": 8.0,
       "label": null,
       "reviews": "bol-score 3,7 van 5",
@@ -380,12 +392,15 @@
       "url": "https://www.bol.com/nl/nl/p/black-box-trees-gerlos-smalle-kunstkerstboom-in-pot-met-warm-witte-led-verlichting-h120-x-o51-cm-groen/9300000189494350/",
       "image": "https://media.s-bol.com/xX4zq1A0lOYE/jZKAq5P/329x840.jpg",
       "ph": {
-        "2026-12-01": 37.1
+        "2026-12-01": 37.1,
+        "2026-12-02": 37.99
       },
       "low_price": 37.1,
       "ph_ean": "8720967812325",
       "rating": 3.7,
-      "synced": "2026-12-01"
+      "synced": "2026-12-02",
+      "prev_price": 37.1,
+      "prev_date": "2026-12-01"
     },
     {
       "brand": "vidaXL",
@@ -419,12 +434,13 @@
       "url": "https://www.bol.com/nl/nl/p/vidaxl-kunstkerstboom-pop-up-met-sneeuw-50-led-s-120-cm/9300000164063844/",
       "image": "https://media.s-bol.com/yD147NmAVG46/4A3B00/550x550.jpg",
       "ph": {
-        "2026-12-01": 39.75
+        "2026-12-01": 39.75,
+        "2026-12-02": 39.75
       },
       "low_price": 39.75,
       "ph_ean": "8720845472481",
       "rating": 4.6,
-      "synced": "2026-12-01"
+      "synced": "2026-12-02"
     },
     {
       "brand": "Aufun",
@@ -458,12 +474,13 @@
       "url": "https://www.bol.com/nl/nl/p/aufun-kunstkerstboom-met-led-verlichting-automatisch-uitklapbaar-groen-120cm-inclusief-metalen-standaard-brandwerend-pvc-herbruikbaar-breng-de-magie-van-kerstmis-naar-uw-huis-en-creeer-een-sfeervolle-kerst-met-warme-lichten/9300000441040149/",
       "image": "https://media.s-bol.com/N34N8rL90z2K/pZm0qxQ/550x550.jpg",
       "ph": {
-        "2026-12-01": 33.99
+        "2026-12-01": 33.99,
+        "2026-12-02": 33.99
       },
       "low_price": 33.99,
       "ph_ean": "0795964257002",
       "rating": 3.0,
-      "synced": "2026-12-01"
+      "synced": "2026-12-02"
     }
   ]
 }

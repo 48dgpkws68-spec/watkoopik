@@ -72,11 +72,12 @@
         "2026-11-28": 49.46,
         "2026-11-29": 49.46,
         "2026-11-30": 49.46,
-        "2026-12-01": 54.95
+        "2026-12-01": 54.95,
+        "2026-12-02": 54.95
       },
       "low_price": 49.46,
       "ph_ean": "8720892793416",
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "prev_price": 49.46,
       "prev_date": "2026-11-30"
     },
@@ -118,11 +119,12 @@
         "2026-11-28": 189.0,
         "2026-11-29": 189.0,
         "2026-11-30": 189.0,
-        "2026-12-01": 189.0
+        "2026-12-01": 189.0,
+        "2026-12-02": 189.0
       },
       "low_price": 189.0,
       "ph_ean": "5705940926643",
-      "synced": "2026-12-01"
+      "synced": "2026-12-02"
     },
     {
       "brand": "Best Life",
@@ -162,11 +164,12 @@
         "2026-11-28": 39.99,
         "2026-11-29": 39.99,
         "2026-11-30": 39.99,
-        "2026-12-01": 39.99
+        "2026-12-01": 39.99,
+        "2026-12-02": 39.99
       },
       "low_price": 39.99,
       "ph_ean": "8719326847696",
-      "synced": "2026-12-01"
+      "synced": "2026-12-02"
     },
     {
       "brand": "OnePillow",
@@ -206,21 +209,22 @@
         "2026-11-28": 48.95,
         "2026-11-29": 48.95,
         "2026-11-30": 48.95,
-        "2026-12-01": 78.95
+        "2026-12-01": 78.95,
+        "2026-12-02": 78.95
       },
       "low_price": 48.95,
       "ph_ean": "8720892346209",
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "prev_price": 48.95,
       "prev_date": "2026-11-30"
     },
     {
       "brand": "TEMPUR",
       "name": "Original Queen Large Hoofdkussen",
-      "price": 169.0,
+      "price": 88.95,
       "score": 8.7,
       "label": null,
-      "reviews": "bol-score 4,6 van 5",
+      "reviews": "bol-score 4,5 van 5",
       "oneliner": "Stevig golfkussen met een rand van 11,5 cm onder je nek.",
       "specs": {
         "Vulling": "Traagschuim, één blok",
@@ -242,7 +246,7 @@
       "ideal": "Zijslapers met smalle tot gemiddelde schouders die een stevig, vormvast kussen willen.",
       "text": "De Original is het bekende golfkussen van Tempur: een smal blok traagschuim met een hoge en een lage rand. In maat Queen Large is het 61 bij 31 cm, met een hoge kant van 11,5 cm en een lage van 8,5 cm. Tempur ontwierp de vorm voor rug- en zijslapers. Als zijslaper leg je de hoge rand onder je nek, zodat de holte tussen schouder en hoofd gevuld is. Bol noemt de stevigheid stevig. Het kussen weegt 2 kg.\n\nDe hoes is afritsbaar en mag tot 60 graden in de was. Je krijgt 3 jaar garantie en een jaar extra als je het kussen binnen twee maanden bij Tempur registreert. Bol is slordig met de gegevens: de specificaties noemen 31 cm als lengte én als breedte. De tekst spreekt van hoogtes van 8, 10 of 11,5 cm. Ga uit van de titel. De prijs van 89 euro is opvallend laag naast de doorgestreepte prijs van 169 euro die bol erbij toont. De levering duurt een paar dagen. Bij bol staat het op een 4,6 van 5.",
       "ean": "5705940618111",
-      "rating": 4.6,
+      "rating": 4.5,
       "bol_title": "TEMPUR Original Queen hoofdkussen traagschuim - Stevig - Large 61 x 31 x 11.5/8.5 cm - Zijslaper, rugslaper kussen",
       "url": "https://www.bol.com/nl/nl/p/tempur-original-queen-hoofdkussen-large-61x31x11-5-8-5-cm/9200000021959195/",
       "image": "https://media.s-bol.com/OAPoM558Ox0Y/mq41mZr/550x286.jpg",
@@ -250,13 +254,15 @@
         "2026-11-27": 88.95,
         "2026-11-28": 88.95,
         "2026-11-29": 88.95,
-        "2026-11-30": 169.0
+        "2026-11-30": 169.0,
+        "2026-12-01": 169.0,
+        "2026-12-02": 88.95
       },
       "low_price": 88.95,
       "ph_ean": "5705940618111",
-      "synced": "2026-12-01",
-      "prev_price": 88.95,
-      "prev_date": "2026-11-29"
+      "synced": "2026-12-02",
+      "prev_price": 169.0,
+      "prev_date": "2026-12-01"
     },
     {
       "brand": "Zelrivo",
@@ -296,11 +302,12 @@
         "2026-11-28": 49.95,
         "2026-11-29": 49.95,
         "2026-11-30": 49.95,
-        "2026-12-01": 49.95
+        "2026-12-01": 49.95,
+        "2026-12-02": 49.95
       },
       "low_price": 49.95,
       "ph_ean": "8721593948013",
-      "synced": "2026-12-01"
+      "synced": "2026-12-02"
     },
     {
       "brand": "Mahoton",
@@ -340,11 +347,12 @@
         "2026-11-28": 129.0,
         "2026-11-29": 129.0,
         "2026-11-30": 129.0,
-        "2026-12-01": 129.0
+        "2026-12-01": 129.0,
+        "2026-12-02": 129.0
       },
       "low_price": 129.0,
       "ph_ean": "7439654176114",
-      "synced": "2026-12-01"
+      "synced": "2026-12-02"
     },
     {
       "brand": "Tuur",
@@ -383,11 +391,12 @@
         "2026-11-28": 74.25,
         "2026-11-29": 74.25,
         "2026-11-30": 74.25,
-        "2026-12-01": 99.0
+        "2026-12-01": 99.0,
+        "2026-12-02": 99.0
       },
       "low_price": 74.25,
       "ph_ean": "5413181051863",
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "prev_price": 74.25,
       "prev_date": "2026-11-30"
     },
@@ -429,18 +438,19 @@
         "2026-11-28": 34.99,
         "2026-11-29": 34.99,
         "2026-11-30": 34.99,
-        "2026-12-01": 44.99
+        "2026-12-01": 44.99,
+        "2026-12-02": 44.99
       },
       "low_price": 34.99,
       "ph_ean": "8721515470028",
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "prev_price": 34.99,
       "prev_date": "2026-11-30"
     },
     {
       "brand": "Snoozing",
       "name": "Latex Spaghetti Hoofdkussen 60x70 Stevig",
-      "price": 33.95,
+      "price": 39.95,
       "score": 8.0,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -475,11 +485,14 @@
         "2026-11-28": 33.95,
         "2026-11-29": 33.95,
         "2026-11-30": 33.95,
-        "2026-12-01": 33.95
+        "2026-12-01": 33.95,
+        "2026-12-02": 39.95
       },
       "low_price": 33.95,
       "ph_ean": "8719151062035",
-      "synced": "2026-12-01"
+      "synced": "2026-12-02",
+      "prev_price": 33.95,
+      "prev_date": "2026-12-01"
     }
   ],
   "guide": [

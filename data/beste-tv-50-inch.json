@@ -89,7 +89,7 @@
         "2026-12-01": 615.11
       },
       "low_price": 499.0,
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "prev_price": 652.32,
       "prev_date": "2026-11-30",
       "ph_ean": "6942351434391",
@@ -160,10 +160,11 @@
         "2026-11-28": 479.0,
         "2026-11-29": 479.0,
         "2026-11-30": 479.0,
-        "2026-12-01": 549.0
+        "2026-12-01": 549.0,
+        "2026-12-02": 549.0
       },
       "low_price": 479.0,
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "prev_price": 479.0,
       "prev_date": "2026-11-30",
       "ph_ean": "6942351432977",
@@ -172,7 +173,7 @@
     {
       "brand": "Philips",
       "name": "Ambilight 50PQS8601/12",
-      "price": 539.0,
+      "price": 549.0,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -207,16 +208,19 @@
         "2026-11-28": 539.0,
         "2026-11-29": 539.0,
         "2026-11-30": 539.0,
-        "2026-12-01": 539.0
+        "2026-12-01": 539.0,
+        "2026-12-02": 549.0
       },
       "low_price": 539.0,
       "ph_ean": "8718863052754",
-      "synced": "2026-12-01"
+      "synced": "2026-12-02",
+      "prev_price": 539.0,
+      "prev_date": "2026-12-01"
     },
     {
       "brand": "Samsung",
       "name": "QE50QN73H",
-      "price": 569.0,
+      "price": 599.0,
       "score": 8.8,
       "label": "Beste premium",
       "reviews": "bol-score 4,0 van 5",
@@ -258,13 +262,14 @@
         "2026-11-28": 579.0,
         "2026-11-29": 579.0,
         "2026-11-30": 599.0,
-        "2026-12-01": 569.0
+        "2026-12-01": 569.0,
+        "2026-12-02": 599.0
       },
       "low_price": 565.0,
       "ph_ean": "8806099124434",
-      "synced": "2026-12-01",
-      "prev_price": 599.0,
-      "prev_date": "2026-11-30",
+      "synced": "2026-12-02",
+      "prev_price": 569.0,
+      "prev_date": "2026-12-01",
       "rating": 4.0
     },
     {
@@ -273,7 +278,7 @@
       "price": 533.0,
       "score": 8.7,
       "label": null,
-      "reviews": "bol-score 4,2 van 5",
+      "reviews": "bol-score 4,4 van 5",
       "oneliner": "LG QNED evo met Mini-LED, 120 Hz en webOS 25.",
       "specs": {
         "Paneel": "QNED evo (Mini-LED)",
@@ -308,8 +313,8 @@
       },
       "low_price": 533.0,
       "ph_ean": "8806096396520",
-      "rating": 4.2,
-      "synced": "2026-12-01"
+      "rating": 4.4,
+      "synced": "2026-12-02"
     },
     {
       "brand": "Hisense",
@@ -373,10 +378,11 @@
         "2026-11-28": 339.0,
         "2026-11-29": 339.0,
         "2026-11-30": 440.0,
-        "2026-12-01": 440.0
+        "2026-12-01": 440.0,
+        "2026-12-02": 440.0
       },
       "low_price": 330.0,
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "prev_price": 339.0,
       "prev_date": "2026-11-29",
       "ph_ean": "6942351431161",
@@ -433,7 +439,7 @@
       "low_price": 549.0,
       "ph_ean": "4548736180055",
       "rating": 4.5,
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "prev_price": 549.0,
       "prev_date": "2026-11-30"
     },
@@ -484,12 +490,13 @@
         "2026-11-28": 329.0,
         "2026-11-29": 329.0,
         "2026-11-30": 329.0,
-        "2026-12-01": 329.0
+        "2026-12-01": 329.0,
+        "2026-12-02": 329.0
       },
       "low_price": 329.0,
       "ph_ean": "5901292528683",
       "rating": 4.4,
-      "synced": "2026-12-01"
+      "synced": "2026-12-02"
     },
     {
       "brand": "CHiQ",
@@ -529,18 +536,19 @@
         "2026-11-28": 339.0,
         "2026-11-29": 339.0,
         "2026-11-30": 339.0,
-        "2026-12-01": 369.0
+        "2026-12-01": 369.0,
+        "2026-12-02": 369.0
       },
       "low_price": 339.0,
       "ph_ean": "8592344206108",
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "prev_price": 339.0,
       "prev_date": "2026-11-30"
     },
     {
       "brand": "Philips",
       "name": "50PQS7801/12",
-      "price": 405.0,
+      "price": 479.0,
       "score": 8.0,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -575,13 +583,14 @@
         "2026-11-28": 349.0,
         "2026-11-29": 349.0,
         "2026-11-30": 349.0,
-        "2026-12-01": 405.0
+        "2026-12-01": 405.0,
+        "2026-12-02": 479.0
       },
       "low_price": 349.0,
       "ph_ean": "8718863051665",
-      "synced": "2026-12-01",
-      "prev_price": 349.0,
-      "prev_date": "2026-11-30"
+      "synced": "2026-12-02",
+      "prev_price": 405.0,
+      "prev_date": "2026-12-01"
     }
   ],
   "guide": [
@@ -680,7 +689,7 @@
       },
       {
         "rank": 3,
-        "p": "De Philips 50PQS8601/12 (€ 539) is ruim € 110 goedkoper dan nr. 1 en past beter als je vooral 's avonds films en series kijkt. Ambilight aan drie kanten laat het scherm groter lijken, wat op 50 inch helpt. Hij heeft Dolby Vision en HDR10+. Minpunten: Titan OS heeft minder apps en 120 Hz voor consoles ontbreekt."
+        "p": "De Philips 50PQS8601/12 (€ 549) is ruim € 110 goedkoper dan nr. 1 en past beter als je vooral 's avonds films en series kijkt. Ambilight aan drie kanten laat het scherm groter lijken, wat op 50 inch helpt. Hij heeft Dolby Vision en HDR10+. Minpunten: Titan OS heeft minder apps en 120 Hz voor consoles ontbreekt."
       }
     ]
   },

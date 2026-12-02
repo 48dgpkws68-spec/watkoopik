@@ -546,3 +546,12 @@ Elke avond kiest de verbeterronde 1 tot 3 verbeteringen op basis van Umami, Sear
 - Checks: bol_sync 60 bijgewerkt, claim_check --fix (nog 1 open in sinterklaas-schoencadeautjes, niet van deze ronde), kies_prijs 0, check_guide OK op alle 7 gidsen, prijsgrens 0 in deze 7 gidsen (totaal nog 82 in 39 andere), check_links 0 fout (2.828), build 332 gidsen.
 - Idee voor later: tv 65 inch onder 600 heeft nu 4 producten boven de grens (Hisense 65E7S 699 op plek 1, Philips 65PUS8001 604, 65PUS7001 799, TCL 65P6L 640) en de Philips 65PQS7801 kost daar ook 610,92. Prijsgrens totaal 82: na Black Friday zijn veel tv's en laptops gestegen, volgende ronde eerst de druk bezochte tv-gidsen.
 - Voor Nick: niets.
+
+## 2026-12-01 (avond, verbeterronde)
+- Signalen: Umami 24 uur 88 bezoekers (-4%), 167 weergaven, bounce 27%, bezoekduur 49 s; top: homepage 21, tv 85 inch 8, winterdekbed 4, smartphone onder 200, dweilrobot onder 200 en gaming stoel onder 200 elk 3; bronnen watkoopik.com 18, duckduckgo 2.
+- Signalen: Search Console niet bekeken (tijd naar prijsgrens); bol-cijfers: niet automatisch beschikbaar. check_links 0 fout (2.828), 0 zonder foto, prijsgrens 82 in 39 gidsen bij start, check_stock gaf deze ronde geen uitvoer.
+- Signalen: social 8/8 top 5 (1 WORDT VERNIEUWD, geen herplan nodig), blad matras 180x200 ok; tweede blad overgeslagen (gisteren al gecontroleerd).
+- Gedaan: dweilrobot onder 200 (dagtop): 5 producten boven 200 opgelost: Q10 PF+ (199,99), Q7 M5 Set (139,99) en Q7 BF+ (179,99) via goedkopere uitvoering, Q10 S5+ door Dreame D9 Max Gen 2, Tapo RV30 Max Plus Gen2 door Xiaomi S40; premium nu Xiaomi H40.
+- Gedaan: gaming stoel onder 200: Ruya Fabric door SENSE7 Spellcaster, Corsair TC100 door Huzaro Combat 7.0 (premium). Tv 50 inch onder 400 (ChatGPT-toppagina): Hisense 50E7S, LG 50NU850B6LA en Philips 50PQS7801 door Samsung UE50U8072F, UE50U8072H en UE50CU7172; TCL 50P61K nu nr. 1. Wissels gelogd. Prijsgrens nu 72 in 36 gidsen. Verwacht: geen misleidende "onder X"-lijsten op druk bezochte pagina's.
+- Idee voor later: Q10 PF+ (199,99) en UE50U7090H (399) zitten op de grens; Ruya-tekst noemt 149 bij data 198 nalopen; check_stock draaien (gaf nu niets); resterende 72 prijsgrensbreuken, tv-gidsen eerst; 3 reviewclaims in sinterklaas-schoencadeautjes en cadeau thuiswerkers.
+- Voor Nick: niets.

@@ -64,19 +64,20 @@
       "image": "https://media.s-bol.com/yLowOL1wmLWw/PjmnKWA/550x350.jpg",
       "ph": {
         "2026-11-30": 549.0,
-        "2026-12-01": 629.0
+        "2026-12-01": 629.0,
+        "2026-12-02": 629.0
       },
       "low_price": 549.0,
       "ph_ean": "6942351434582",
       "rating": 4.6,
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "prev_price": 549.0,
       "prev_date": "2026-11-30"
     },
     {
       "brand": "Hisense",
       "name": "55E7S PRO",
-      "price": 549.0,
+      "price": 599.0,
       "score": 8.9,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,7 van 5",
@@ -106,14 +107,15 @@
       "image": "https://media.s-bol.com/mv623VM2zKQG/k26vrgY/550x369.jpg",
       "ph": {
         "2026-11-30": 499.0,
-        "2026-12-01": 549.0
+        "2026-12-01": 549.0,
+        "2026-12-02": 599.0
       },
       "low_price": 499.0,
       "ph_ean": "6942351432779",
       "rating": 4.7,
-      "synced": "2026-12-01",
-      "prev_price": 499.0,
-      "prev_date": "2026-11-30"
+      "synced": "2026-12-02",
+      "prev_price": 549.0,
+      "prev_date": "2026-12-01"
     },
     {
       "brand": "Philips",
@@ -154,7 +156,7 @@
       "low_price": 591.0,
       "ph_ean": "8718863046333",
       "rating": 4.8,
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "prev_price": 591.0,
       "prev_date": "2026-11-30"
     },
@@ -195,12 +197,12 @@
       "low_price": 549.8,
       "ph_ean": "6941948703667",
       "rating": 5.0,
-      "synced": "2026-12-01"
+      "synced": "2026-12-02"
     },
     {
       "brand": "Philips",
       "name": "Ambilight 55PQS8601/12",
-      "price": 589.0,
+      "price": 599.0,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -230,12 +232,15 @@
       "image": "https://media.s-bol.com/655xxOWpKmpn/YvAoqOY/550x247.jpg",
       "ph": {
         "2026-11-30": 589.0,
-        "2026-12-01": 589.0
+        "2026-12-01": 589.0,
+        "2026-12-02": 599.0
       },
       "low_price": 589.0,
       "ph_ean": "8718863052761",
       "rating": 5.0,
-      "synced": "2026-12-01"
+      "synced": "2026-12-02",
+      "prev_price": 589.0,
+      "prev_date": "2026-12-01"
     },
     {
       "brand": "Samsung",
@@ -243,7 +248,7 @@
       "price": 579.0,
       "score": 8.5,
       "label": null,
-      "reviews": "bol-score 4,6 van 5",
+      "reviews": "bol-score 4,7 van 5",
       "oneliner": "Mini LED van Samsung voor 499 euro.",
       "specs": {
         "Paneel": "Mini LED",
@@ -270,19 +275,20 @@
       "image": "https://media.s-bol.com/R9MJzoXloMmK/oVRMzrA/550x358.jpg",
       "ph": {
         "2026-11-30": 499.0,
-        "2026-12-01": 579.0
+        "2026-12-01": 579.0,
+        "2026-12-02": 579.0
       },
       "low_price": 499.0,
       "ph_ean": "8806099134334",
-      "rating": 4.6,
-      "synced": "2026-12-01",
+      "rating": 4.7,
+      "synced": "2026-12-02",
       "prev_price": 499.0,
       "prev_date": "2026-11-30"
     },
     {
       "brand": "LG",
       "name": "55QNED87A6B",
-      "price": 579.0,
+      "price": 530.95,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,0 van 5",
@@ -312,17 +318,20 @@
       "image": "https://media.s-bol.com/2mGkVQMvOBPJ/xkAgzjq/550x335.jpg",
       "ph": {
         "2026-11-30": 579.0,
-        "2026-12-01": 579.0
+        "2026-12-01": 579.0,
+        "2026-12-02": 530.95
       },
-      "low_price": 579.0,
+      "low_price": 530.95,
       "ph_ean": "8806096317914",
       "rating": 4.0,
-      "synced": "2026-12-01"
+      "synced": "2026-12-02",
+      "prev_price": 579.0,
+      "prev_date": "2026-12-01"
     },
     {
       "brand": "LG",
       "name": "55QNED84A6C",
-      "price": 444.85,
+      "price": 445.95,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -351,14 +360,15 @@
       "image": "https://media.s-bol.com/rDv0ypOvr194/mwXyWPO/550x337.jpg",
       "ph": {
         "2026-11-30": 445.95,
-        "2026-12-01": 444.85
+        "2026-12-01": 444.85,
+        "2026-12-02": 445.95
       },
       "low_price": 444.85,
       "ph_ean": "8806096353134",
       "rating": 5.0,
-      "synced": "2026-12-01",
-      "prev_price": 445.95,
-      "prev_date": "2026-11-30"
+      "synced": "2026-12-02",
+      "prev_price": 444.85,
+      "prev_date": "2026-12-01"
     },
     {
       "brand": "Sony",
@@ -393,12 +403,13 @@
       "image": "https://media.s-bol.com/JmKAqgNKLOvo/kZDj3mK/550x346.jpg",
       "ph": {
         "2026-11-30": 599.0,
-        "2026-12-01": 651.0
+        "2026-12-01": 651.0,
+        "2026-12-02": 651.0
       },
       "low_price": 599.0,
       "ph_ean": "4548736180048",
       "rating": 4.5,
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "prev_price": 599.0,
       "prev_date": "2026-11-30"
     },
@@ -435,12 +446,13 @@
       "image": "https://media.s-bol.com/Dn3Ek0PjJVkA/983gy8J/550x342.jpg",
       "ph": {
         "2026-11-30": 449.0,
-        "2026-12-01": 449.0
+        "2026-12-01": 449.0,
+        "2026-12-02": 449.0
       },
       "low_price": 449.0,
       "ph_ean": "5905683272896",
       "rating": 5.0,
-      "synced": "2026-12-01"
+      "synced": "2026-12-02"
     }
   ],
   "guide": [

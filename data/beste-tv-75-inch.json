@@ -74,17 +74,18 @@
         "2026-11-28": 1338.0,
         "2026-11-29": 1338.0,
         "2026-11-30": 1338.0,
-        "2026-12-01": 1338.0
+        "2026-12-01": 1338.0,
+        "2026-12-02": 1338.0
       },
       "low_price": 1338.0,
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "ph_ean": "6942351416250",
       "rating": 4.4
     },
     {
       "brand": "TCL",
       "name": "75Q6C",
-      "price": 1098.0,
+      "price": 1122.0,
       "score": 9.0,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,8 van 5",
@@ -113,7 +114,7 @@
       "bol_title": "TCL 75Q6C - 75 inch - 4K QD-MiniLED - 2025 - Smart TV",
       "url": "https://www.bol.com/nl/nl/p/tcl-75q6c-75-inch-4k-qd-miniled-2025/9300000227512980/",
       "image": "https://media.s-bol.com/5pnmvGY6w0Kq/v2MGgW8/550x338.jpg",
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "ph": {
         "2026-10-20": 1120.0,
         "2026-10-21": 1122.0,
@@ -155,18 +156,19 @@
         "2026-11-28": 974.0,
         "2026-11-29": 974.0,
         "2026-11-30": 974.0,
-        "2026-12-01": 1098.0
+        "2026-12-01": 1098.0,
+        "2026-12-02": 1122.0
       },
       "low_price": 974.0,
-      "prev_price": 974.0,
-      "prev_date": "2026-11-30",
+      "prev_price": 1098.0,
+      "prev_date": "2026-12-01",
       "ph_ean": "5901292526658",
       "rating": 4.8
     },
     {
       "brand": "Hisense",
       "name": "75E8S",
-      "price": 1027.21,
+      "price": 1374.65,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -196,17 +198,20 @@
       "url": "https://www.bol.com/nl/nl/p/hisense-75e8s-smarttv-75-inch-4k-hi-qled-miniled-2026-600-nits-native-144hz-game-mode-built-in-subwoofer-hi-view-ai-engine-hi-qled-colour-dolby-vision-atmos/9300000269685090/",
       "image": "https://media.s-bol.com/A3N67X2VwJEl/jYQXgvY/550x350.jpg",
       "ph": {
-        "2026-12-01": 1027.21
+        "2026-12-01": 1027.21,
+        "2026-12-02": 1374.65
       },
       "low_price": 1027.21,
       "ph_ean": "6942351433967",
       "rating": 4.6,
-      "synced": "2026-12-01"
+      "synced": "2026-12-02",
+      "prev_price": 1027.21,
+      "prev_date": "2026-12-01"
     },
     {
       "brand": "Samsung",
       "name": "QE75QN82H",
-      "price": 1377.0,
+      "price": 1399.0,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 4,8 van 5",
@@ -235,7 +240,7 @@
       "bol_title": "Samsung QE75QN82H - 75 inch - 4K Neo QLED - 2026 + 3 jaar extra garantie - Gaming TV - Smart TV",
       "url": "https://www.bol.com/nl/nl/p/samsung-qe75qn82h-75-inch-4k-neo-qled-2026-smart-tv/9300000284690227/",
       "image": "https://media.s-bol.com/1Rp3O6zWx9mV/E8P7RBN/550x334.jpg",
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "ph": {
         "2026-10-20": 1399.0,
         "2026-10-21": 1399.0,
@@ -277,11 +282,12 @@
         "2026-11-28": 1229.0,
         "2026-11-29": 1299.0,
         "2026-11-30": 1229.0,
-        "2026-12-01": 1377.0
+        "2026-12-01": 1377.0,
+        "2026-12-02": 1399.0
       },
       "low_price": 1229.0,
-      "prev_price": 1229.0,
-      "prev_date": "2026-11-30",
+      "prev_price": 1377.0,
+      "prev_date": "2026-12-01",
       "ph_ean": "8806099129620",
       "rating": 4.8
     },
@@ -323,11 +329,12 @@
         "2026-11-28": 948.99,
         "2026-11-29": 948.99,
         "2026-11-30": 948.99,
-        "2026-12-01": 948.99
+        "2026-12-01": 948.99,
+        "2026-12-02": 948.99
       },
       "low_price": 948.99,
       "ph_ean": "6941948709300",
-      "synced": "2026-12-01"
+      "synced": "2026-12-02"
     },
     {
       "brand": "Samsung",
@@ -362,12 +369,13 @@
       "url": "https://www.bol.com/nl/nl/p/samsung-mre75r86hauxxn-tv-190-5-cm-4k-ultra-hd-smart-tv-wifi-zwart/9300000331086485/",
       "image": "https://media.s-bol.com/3LvL0yXmGpRR/x67Gon3/550x333.jpg",
       "ph": {
-        "2026-12-01": 1649.0
+        "2026-12-01": 1649.0,
+        "2026-12-02": 1649.0
       },
       "low_price": 1649.0,
       "ph_ean": "8806099136147",
       "rating": 5.0,
-      "synced": "2026-12-01"
+      "synced": "2026-12-02"
     },
     {
       "brand": "Hisense",
@@ -401,7 +409,7 @@
       "bol_title": "Hisense 75E7S PRO SmartTV - 75 inch - 4K Hi-QLED - 2026 - Native 144Hz Game Mode - Hi-QLED Colour - Built-in Subwoofer - AI Picture - AI Smooth Motion - AMD FreeSync Premium - Dolby Vision Atmos",
       "url": "https://www.bol.com/nl/nl/p/hisense-75e7s-pro-smarttv-75-inch-4k-hi-qled-2026-native-144hz-game-mode-hi-qled-colour-built-in-subwoofer-ai-picture-ai-smooth-motion-amd-freesync-premium-dolby-vision-atmos/9300000269685087/",
       "image": "https://media.s-bol.com/N3jEVgY0Xrl6/OgJxEmB/550x369.jpg",
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "ph": {
         "2026-10-24": 1035.0,
         "2026-10-25": 1035.0,
@@ -451,7 +459,7 @@
     {
       "brand": "Hisense",
       "name": "75E7S",
-      "price": 699.0,
+      "price": 899.0,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,8 van 5",
@@ -488,14 +496,15 @@
         "2026-11-28": 698.0,
         "2026-11-29": 698.0,
         "2026-11-30": 698.0,
-        "2026-12-01": 699.0
+        "2026-12-01": 699.0,
+        "2026-12-02": 899.0
       },
       "low_price": 698.0,
       "ph_ean": "6942351431901",
       "rating": 4.8,
-      "synced": "2026-12-01",
-      "prev_price": 698.0,
-      "prev_date": "2026-11-30"
+      "synced": "2026-12-02",
+      "prev_price": 699.0,
+      "prev_date": "2026-12-01"
     },
     {
       "brand": "Xiaomi",
@@ -560,17 +569,18 @@
         "2026-11-28": 749.0,
         "2026-11-29": 749.0,
         "2026-11-30": 749.0,
-        "2026-12-01": 749.0
+        "2026-12-01": 749.0,
+        "2026-12-02": 749.0
       },
       "low_price": 749.0,
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "ph_ean": "6941948705043",
       "rating": 4.3
     },
     {
       "brand": "Philips",
       "name": "75PQS7801/12",
-      "price": 749.0,
+      "price": 649.0,
       "score": 8.0,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -606,13 +616,14 @@
         "2026-11-28": 679.0,
         "2026-11-29": 679.0,
         "2026-11-30": 679.0,
-        "2026-12-01": 749.0
+        "2026-12-01": 749.0,
+        "2026-12-02": 649.0
       },
-      "low_price": 679.0,
+      "low_price": 649.0,
       "ph_ean": "8718863051696",
-      "synced": "2026-12-01",
-      "prev_price": 679.0,
-      "prev_date": "2026-11-30"
+      "synced": "2026-12-02",
+      "prev_price": 749.0,
+      "prev_date": "2026-12-01"
     }
   ],
   "guide": [
@@ -687,7 +698,7 @@
     "keuzes": [
       {
         "h": "Wil je onder de 1.000 euro blijven?",
-        "p": "Dan kies je tussen eenvoudiger panelen. Nr. 10, de Philips 75PQS7801/12 (€ 749), is de goedkoopste voor tv-kijken en streamen. Wil je toch Mini-LED onder de 1.000 euro, dan kies je nr. 5, de Xiaomi TV S Mini LED 2026 (€ 949), met Google TV. Net boven de 1.000 euro zit nr. 3, de Hisense 75E8S (€ 1.027), met 144 Hz. Ook nr. 2, de TCL 75Q6C (€ 1.098), haalt 144 Hz."
+        "p": "Dan kies je tussen eenvoudiger panelen. Nr. 10, de Philips 75PQS7801/12 (€ 649), is de goedkoopste voor tv-kijken en streamen. Wil je toch Mini-LED onder de 1.000 euro, dan kies je nr. 5, de Xiaomi TV S Mini LED 2026 (€ 949), met Google TV. Net boven de 1.000 euro zit nr. 3, de Hisense 75E8S (€ 1.375), met 144 Hz. Ook nr. 2, de TCL 75Q6C (€ 1.122), haalt 144 Hz."
       },
       {
         "h": "Speel je op een PS5, Xbox of pc?",
@@ -705,11 +716,11 @@
     "wanneer": [
       {
         "rank": 2,
-        "p": "De TCL 75Q6C (€ 1.098) is € 240 goedkoper dan de Hisense op nr. 1 en past beter als je Google TV wilt met 144 Hz. Je krijgt QD-MiniLED, 144 Hz met VRR en Google TV met alle Nederlandse apps, waar VIDAA er minder heeft. Kopers op bol geven hem een 4,8. Hij heeft wel minder dimzones en matige speakers."
+        "p": "De TCL 75Q6C (€ 1.122) is € 240 goedkoper dan de Hisense op nr. 1 en past beter als je Google TV wilt met 144 Hz. Je krijgt QD-MiniLED, 144 Hz met VRR en Google TV met alle Nederlandse apps, waar VIDAA er minder heeft. Kopers op bol geven hem een 4,8. Hij heeft wel minder dimzones en matige speakers."
       },
       {
         "rank": 3,
-        "p": "De Hisense 75E8S (€ 1.027) is ruim € 300 goedkoper dan nr. 1 en past als je Mini LED en 144 Hz wilt voor ongeveer 1.000 euro. Je krijgt Dolby Vision, HDR10+ en een ingebouwde subwoofer. Kopers op bol geven hem een 4,6. Hij is wel minder fel dan nr. 1 en VIDAA heeft minder apps dan Google TV."
+        "p": "De Hisense 75E8S (€ 1.375) is ruim € 300 goedkoper dan nr. 1 en past als je Mini LED en 144 Hz wilt voor ongeveer 1.000 euro. Je krijgt Dolby Vision, HDR10+ en een ingebouwde subwoofer. Kopers op bol geven hem een 4,6. Hij is wel minder fel dan nr. 1 en VIDAA heeft minder apps dan Google TV."
       }
     ]
   },

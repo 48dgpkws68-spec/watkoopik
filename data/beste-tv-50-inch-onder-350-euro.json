@@ -117,12 +117,13 @@
       "url": "https://www.bol.com/nl/nl/p/tcl-50p61k-50-inch-4k-led-2025/9300000228002731/",
       "image": "https://media.s-bol.com/gjZlvJmJyPGY/L9OPW0g/550x341.jpg",
       "ph": {
-        "2026-12-01": 329.0
+        "2026-12-01": 329.0,
+        "2026-12-02": 329.0
       },
       "low_price": 329.0,
       "ph_ean": "5901292528683",
       "rating": 4.4,
-      "synced": "2026-12-01"
+      "synced": "2026-12-02"
     },
     {
       "brand": "MEDION",
@@ -161,7 +162,7 @@
       "low_price": 329.95,
       "ph_ean": "4061275250893",
       "rating": 5.0,
-      "synced": "2026-12-01"
+      "synced": "2026-12-02"
     },
     {
       "brand": "Samsung",
@@ -196,12 +197,13 @@
       "url": "https://www.bol.com/nl/nl/p/samsung-ue50du7172-50-inch-smart-tv-4k-led-2024/9300000240321082/",
       "image": "https://media.s-bol.com/Nm42mJgQ4oW8/r0R0E12/550x366.jpg",
       "ph": {
-        "2026-12-01": 349.99
+        "2026-12-01": 349.99,
+        "2026-12-02": 349.99
       },
       "low_price": 349.99,
       "ph_ean": "8806095478357",
       "rating": 4.4,
-      "synced": "2026-12-01"
+      "synced": "2026-12-02"
     },
     {
       "brand": "ANTTEQ",
@@ -236,12 +238,13 @@
       "url": "https://www.bol.com/nl/nl/p/antteq-q50-agu1-q1-50-inch-4k-uhd-qled-smart-tv-android-tv-dolby-atmos/9300000277947891/",
       "image": "https://media.s-bol.com/Rx5xz3EmprOz/XoYyAAW/550x350.jpg",
       "ph": {
-        "2026-12-01": 299.99
+        "2026-12-01": 299.99,
+        "2026-12-02": 299.99
       },
       "low_price": 299.99,
       "ph_ean": "6940017309007",
       "rating": 5.0,
-      "synced": "2026-12-01"
+      "synced": "2026-12-02"
     },
     {
       "brand": "TCL",
@@ -249,7 +252,7 @@
       "price": 319.0,
       "score": 8.3,
       "label": null,
-      "reviews": "",
+      "reviews": "bol-score 5,0 van 5",
       "oneliner": "Goedkoopste Google TV op 50 inch, met VRR voor consoles.",
       "specs": {
         "Paneel": "Led (direct-led)",
@@ -275,11 +278,13 @@
       "url": "https://www.bol.com/nl/nl/p/tcl-50p6k-50-4k-uhd-led-tv-hdr10-google-tv/9300000227599391/",
       "image": "https://media.s-bol.com/n02yLq8164XW/31qKJpr/550x432.jpg",
       "ph": {
-        "2026-12-01": 319.0
+        "2026-12-01": 319.0,
+        "2026-12-02": 319.0
       },
       "low_price": 319.0,
       "ph_ean": "5901292528935",
-      "synced": "2026-12-01"
+      "synced": "2026-12-02",
+      "rating": 5.0
     },
     {
       "brand": "Q.2",
@@ -314,12 +319,13 @@
       "url": "https://www.bol.com/nl/nl/p/q-2-50tzg3hn4kv1-50-inch-smart-tv-4k-ultra-hd-tizen-os-8-0-hdr10-wi-fi-bluetooth/9300000408592681/",
       "image": "https://media.s-bol.com/glL1B4OJpLq9/QkEAo9q/550x550.jpg",
       "ph": {
-        "2026-12-01": 349.95
+        "2026-12-01": 349.95,
+        "2026-12-02": 349.95
       },
       "low_price": 349.95,
       "ph_ean": "8720844109296",
       "rating": 5.0,
-      "synced": "2026-12-01"
+      "synced": "2026-12-02"
     },
     {
       "brand": "Salora",
@@ -354,17 +360,18 @@
       "url": "https://www.bol.com/nl/nl/p/salora-50qledtv-50-inch-4k-qled-smart-tv-2022/9300000072825996/",
       "image": "https://media.s-bol.com/JADWjAlrw9KD/ElZnyj0/550x343.jpg",
       "ph": {
-        "2026-12-01": 349.0
+        "2026-12-01": 349.0,
+        "2026-12-02": 349.0
       },
       "low_price": 349.0,
       "ph_ean": "8720085001779",
       "rating": 4.5,
-      "synced": "2026-12-01"
+      "synced": "2026-12-02"
     },
     {
       "brand": "MEDION",
       "name": "MD 850602",
-      "price": 349.95,
+      "price": 389.95,
       "score": 8.0,
       "label": null,
       "reviews": "",
@@ -394,11 +401,14 @@
       "url": "https://www.bol.com/nl/nl/p/medion-125-7-cm-50-qled-ultra-hd-tv-smart-tv-dolby-vision-hdr-dolby-atmos-vida-store-prime-video-disney-dazn-hbbtv-pvr-bluetooth-hd-md850602/9300000287771390/",
       "image": "https://media.s-bol.com/B5mm3928y9nN/59ggMDA/550x332.jpg",
       "ph": {
-        "2026-12-01": 349.95
+        "2026-12-01": 349.95,
+        "2026-12-02": 389.95
       },
       "low_price": 349.95,
       "ph_ean": "4061275250688",
-      "synced": "2026-12-01"
+      "synced": "2026-12-02",
+      "prev_price": 349.95,
+      "prev_date": "2026-12-01"
     },
     {
       "brand": "Salora",
@@ -432,17 +442,18 @@
       "url": "https://www.bol.com/nl/nl/p/salora-smart50tv-50-inch-smart-tv-4k-ultra-hd-2023/9300000146151109/",
       "image": "https://media.s-bol.com/JAlzMr5lnDZJ/7R8L3O/550x348.jpg",
       "ph": {
-        "2026-12-01": 329.0
+        "2026-12-01": 329.0,
+        "2026-12-02": 329.0
       },
       "low_price": 329.0,
       "ph_ean": "8720085002493",
       "rating": 4.8,
-      "synced": "2026-12-01"
+      "synced": "2026-12-02"
     },
     {
       "brand": "MEDION",
       "name": "MD 850401",
-      "price": 319.95,
+      "price": 349.95,
       "score": 7.8,
       "label": null,
       "reviews": "bol-score 3,0 van 5",
@@ -469,14 +480,17 @@
       "ean": "4061275250817",
       "bol_title": "MEDION 4K Smart TV 125,7 cm (50 inch) - MD 850401 | Dolby Vision HDR, Prime Video, Disney+, compatibel met Google TV, PVR, Bluetooth",
       "url": "https://www.bol.com/nl/nl/p/medion-125-7-cm-50-ultra-hd-tv-smart-tv-4k-dolby-vision-hdr-prime-video-disney-compatibel-met-google-tv-pvr-bluetooth-md850401-dolby-vision-hdr-prime-video-disney-kompatibel-mit-google-tv-pv/9300000336405206/",
-      "image": "https://media.s-bol.com/qNp80o1PpXy3/YWMxlXp/550x349.jpg",
+      "image": "https://media.s-bol.com/B4kxGAqgEwvN/1WKYOg0/550x447.jpg",
       "ph": {
-        "2026-12-01": 319.95
+        "2026-12-01": 319.95,
+        "2026-12-02": 349.95
       },
       "low_price": 319.95,
       "ph_ean": "4061275250817",
       "rating": 3.0,
-      "synced": "2026-12-01"
+      "synced": "2026-12-02",
+      "prev_price": 319.95,
+      "prev_date": "2026-12-01"
     }
   ]
 }

@@ -27,7 +27,7 @@
       "price": 59.99,
       "score": 9.2,
       "label": "Beste keuze",
-      "reviews": "bol-score 4,4 van 5",
+      "reviews": "bol-score 4,5 van 5",
       "oneliner": "Groot fleece warmtekussen met zes standen voor rug en buik.",
       "specs": {
         "Formaat": "60 x 40 cm",
@@ -89,14 +89,15 @@
         "2026-11-28": 55.04,
         "2026-11-29": 55.04,
         "2026-11-30": 55.04,
-        "2026-12-01": 59.99
+        "2026-12-01": 59.99,
+        "2026-12-02": 59.99
       },
       "low_price": 45.99,
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "prev_price": 55.04,
       "prev_date": "2026-11-30",
       "ph_ean": "4211125274139",
-      "rating": 4.4
+      "rating": 4.5
     },
     {
       "brand": "Medisana",
@@ -144,19 +145,20 @@
         "2026-11-28": 24.95,
         "2026-11-29": 24.95,
         "2026-11-30": 24.95,
-        "2026-12-01": 24.95
+        "2026-12-01": 24.95,
+        "2026-12-02": 24.95
       },
       "low_price": 24.95,
       "ph_ean": "4015588611308",
       "rating": 4.4,
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "prev_price": 29.9,
       "prev_date": "2026-11-22"
     },
     {
       "brand": "Beurer",
       "name": "Heaty Velvet",
-      "price": 64.0,
+      "price": 87.99,
       "score": 9.0,
       "label": "Beste premium",
       "reviews": "bol-score 4,5 van 5",
@@ -222,12 +224,13 @@
         "2026-11-28": 62.9,
         "2026-11-29": 62.9,
         "2026-11-30": 62.9,
-        "2026-12-01": 64.0
+        "2026-12-01": 64.0,
+        "2026-12-02": 87.99
       },
       "low_price": 60.12,
-      "synced": "2026-12-01",
-      "prev_price": 62.9,
-      "prev_date": "2026-11-30",
+      "synced": "2026-12-02",
+      "prev_price": 64.0,
+      "prev_date": "2026-12-01",
       "ph_ean": "4211125200770",
       "rating": 4.5
     },
@@ -299,10 +302,11 @@
         "2026-11-28": 49.95,
         "2026-11-29": 49.95,
         "2026-11-30": 49.95,
-        "2026-12-01": 59.95
+        "2026-12-01": 59.95,
+        "2026-12-02": 59.95
       },
       "low_price": 49.95,
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "prev_price": 49.95,
       "prev_date": "2026-11-30",
       "ph_ean": "8720387216154",
@@ -339,7 +343,7 @@
       "bol_title": "Inventum HNK182G Elektrisch Warmtekussen 44x33 cm - Verwarmingskussen - 3 Warmtestanden - Automatische Uitschakeling - Wasbaar - Heating Pad - Grijs",
       "url": "https://www.bol.com/nl/nl/p/inventum-hnk182g-elektrisch-warmtekussen-automatische-uitschakeling-44x33-cm-fleece-grijs/9300000160488403/",
       "image": "https://media.s-bol.com/YL1vvVv1jOKp/qjnDorG/550x540.jpg",
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "ph_ean": "8712876021004",
       "rating": 4.4,
       "ph": {
@@ -347,7 +351,8 @@
         "2026-11-28": 29.9,
         "2026-11-29": 29.9,
         "2026-11-30": 29.9,
-        "2026-12-01": 34.0
+        "2026-12-01": 34.0,
+        "2026-12-02": 34.0
       },
       "low_price": 29.9,
       "prev_price": 29.9,
@@ -356,7 +361,7 @@
     {
       "brand": "Beurer",
       "name": "HK 48 Cosy",
-      "price": 49.95,
+      "price": 39.0,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -421,12 +426,13 @@
         "2026-11-28": 49.95,
         "2026-11-29": 49.95,
         "2026-11-30": 49.95,
-        "2026-12-01": 49.95
+        "2026-12-01": 49.95,
+        "2026-12-02": 39.0
       },
       "low_price": 38.8,
-      "synced": "2026-12-01",
-      "prev_price": 44.99,
-      "prev_date": "2026-11-28",
+      "synced": "2026-12-02",
+      "prev_price": 49.95,
+      "prev_date": "2026-12-01",
       "ph_ean": "4211125275013",
       "rating": 4.7
     },
@@ -436,7 +442,7 @@
       "price": 34.95,
       "score": 8.3,
       "label": null,
-      "reviews": "bol-score 4,2 van 5",
+      "reviews": "bol-score 4,1 van 5",
       "oneliner": "Schoudermodel met klittenband dat om nek en schouders sluit.",
       "specs": {
         "Formaat": "Schoudermodel",
@@ -498,14 +504,15 @@
         "2026-11-28": 30.0,
         "2026-11-29": 30.0,
         "2026-11-30": 34.95,
-        "2026-12-01": 34.95
+        "2026-12-01": 34.95,
+        "2026-12-02": 34.95
       },
       "low_price": 26.99,
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "prev_price": 30.0,
       "prev_date": "2026-11-29",
       "ph_ean": "4015588611568",
-      "rating": 4.2
+      "rating": 4.1
     },
     {
       "brand": "Tomado",
@@ -574,17 +581,18 @@
         "2026-11-28": 22.99,
         "2026-11-29": 22.99,
         "2026-11-30": 22.99,
-        "2026-12-01": 22.99
+        "2026-12-01": 22.99,
+        "2026-12-02": 22.99
       },
       "low_price": 22.99,
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "ph_ean": "8712876502718",
       "rating": 4.4
     },
     {
       "brand": "Nedis",
       "name": "Verwarmingskussen buik en rug",
-      "price": 30.25,
+      "price": 29.92,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 4,4 van 5",
@@ -649,13 +657,14 @@
         "2026-11-28": 27.99,
         "2026-11-29": 27.99,
         "2026-11-30": 27.99,
-        "2026-12-01": 30.25
+        "2026-12-01": 30.25,
+        "2026-12-02": 29.92
       },
       "low_price": 27.99,
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "ph_ean": "5412810290208",
-      "prev_price": 27.99,
-      "prev_date": "2026-11-30",
+      "prev_price": 30.25,
+      "prev_date": "2026-12-01",
       "rating": 4.4
     },
     {
@@ -726,10 +735,11 @@
         "2026-11-28": 39.95,
         "2026-11-29": 39.95,
         "2026-11-30": 39.95,
-        "2026-12-01": 39.95
+        "2026-12-01": 39.95,
+        "2026-12-02": 39.95
       },
       "low_price": 39.95,
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "ph_ean": "8720929477586",
       "rating": 4.5
     }

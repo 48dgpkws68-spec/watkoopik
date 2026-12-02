@@ -33,7 +33,7 @@
     {
       "brand": "Royal Christmas",
       "name": "Bergen Premium 180 cm met 300 LED",
-      "price": 169.0,
+      "price": 160.55,
       "score": 9.4,
       "label": "Beste keuze",
       "reviews": "bol-score 4,8 van 5",
@@ -72,18 +72,19 @@
         "2026-11-28": 149.0,
         "2026-11-29": 149.0,
         "2026-11-30": 149.0,
-        "2026-12-01": 169.0
+        "2026-12-01": 169.0,
+        "2026-12-02": 160.55
       },
       "low_price": 149.0,
       "ph_ean": "8717591889298",
-      "synced": "2026-12-01",
-      "prev_price": 149.0,
-      "prev_date": "2026-11-30"
+      "synced": "2026-12-02",
+      "prev_price": 169.0,
+      "prev_date": "2026-12-01"
     },
     {
       "brand": "Royal Christmas",
       "name": "Royal Vermont Spruce 180 cm met 350 LED",
-      "price": 229.0,
+      "price": 223.28,
       "score": 9.2,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -112,12 +113,15 @@
       "url": "https://www.bol.com/nl/nl/p/royal-christmas-kunstkerstbomen-royal-vermont-spruce-prelit-180-cm-pe-pvc-350-led-lampjes-1070-takken/9300000241430864/",
       "image": "https://media.s-bol.com/ZMJnQ1PxOgE2/762Bqvy/550x540.jpg",
       "ph": {
-        "2026-12-01": 229.0
+        "2026-12-01": 229.0,
+        "2026-12-02": 223.28
       },
-      "low_price": 229.0,
+      "low_price": 223.28,
       "ph_ean": "8717591888642",
       "rating": 5.0,
-      "synced": "2026-12-01"
+      "synced": "2026-12-02",
+      "prev_price": 229.0,
+      "prev_date": "2026-12-01"
     },
     {
       "brand": "Maison Noelle",
@@ -125,7 +129,7 @@
       "price": 89.95,
       "score": 9.1,
       "label": "Beste prijs-kwaliteit",
-      "reviews": "bol-score 5,0 van 5",
+      "reviews": "bol-score 4,3 van 5",
       "oneliner": "Volle verlichte boom met 350 LED en 920 takken onder 90 euro.",
       "specs": {
         "Hoogte": "180 cm",
@@ -150,12 +154,13 @@
       "url": "https://www.bol.com/nl/nl/p/maison-noelle-kunstkerstboom-met-verlichting-180-cm-kerstboom-920-tips-350-led-lichtpunten-8-lichtfuncties-luxe-volle-kerstboom-met-led-verlichting-groen/9300000446371569/",
       "image": "https://media.s-bol.com/xJqpMVB0Em93/GROxpo3/550x687.jpg",
       "ph": {
-        "2026-12-01": 89.95
+        "2026-12-01": 89.95,
+        "2026-12-02": 89.95
       },
       "low_price": 89.95,
       "ph_ean": "8721569480417",
-      "rating": 5.0,
-      "synced": "2026-12-01"
+      "rating": 4.3,
+      "synced": "2026-12-02"
     },
     {
       "brand": "Black Box Trees",
@@ -199,11 +204,12 @@
         "2026-11-28": 242.81,
         "2026-11-29": 252.99,
         "2026-11-30": 252.99,
-        "2026-12-01": 252.99
+        "2026-12-01": 252.99,
+        "2026-12-02": 252.99
       },
       "low_price": 242.81,
       "ph_ean": "8711473764000",
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "prev_price": 242.81,
       "prev_date": "2026-11-28"
     },
@@ -249,16 +255,17 @@
         "2026-11-28": 169.95,
         "2026-11-29": 169.95,
         "2026-11-30": 169.95,
-        "2026-12-01": 169.95
+        "2026-12-01": 169.95,
+        "2026-12-02": 169.95
       },
       "low_price": 169.95,
       "ph_ean": "8720929477647",
-      "synced": "2026-12-01"
+      "synced": "2026-12-02"
     },
     {
       "brand": "Royal Christmas",
       "name": "Washington 180 cm met 250 LED",
-      "price": 99.99,
+      "price": 99.9,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -294,10 +301,13 @@
         "2026-11-28": 99.99,
         "2026-11-29": 99.99,
         "2026-11-30": 99.99,
-        "2026-12-01": 99.99
+        "2026-12-01": 99.99,
+        "2026-12-02": 99.9
       },
-      "low_price": 99.99,
-      "synced": "2026-12-01"
+      "low_price": 99.9,
+      "synced": "2026-12-02",
+      "prev_price": 99.99,
+      "prev_date": "2026-12-01"
     },
     {
       "brand": "Everlands",
@@ -340,11 +350,12 @@
         "2026-11-28": 89.0,
         "2026-11-29": 89.0,
         "2026-11-30": 89.0,
-        "2026-12-01": 89.0
+        "2026-12-01": 89.0,
+        "2026-12-02": 89.0
       },
       "low_price": 85.7,
       "ph_ean": "8720725113220",
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "prev_price": 85.7,
       "prev_date": "2026-11-26"
     },
@@ -389,11 +400,12 @@
         "2026-11-28": 76.99,
         "2026-11-29": 87.63,
         "2026-11-30": 106.0,
-        "2026-12-01": 116.95
+        "2026-12-01": 116.95,
+        "2026-12-02": 116.95
       },
       "low_price": 66.98,
       "ph_ean": "8720983084676",
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "prev_price": 106.0,
       "prev_date": "2026-11-30"
     },
@@ -438,11 +450,12 @@
         "2026-11-28": 69.99,
         "2026-11-29": 69.99,
         "2026-11-30": 69.99,
-        "2026-12-01": 69.99
+        "2026-12-01": 69.99,
+        "2026-12-02": 69.99
       },
       "low_price": 69.99,
       "ph_ean": "8720701734838",
-      "synced": "2026-12-01"
+      "synced": "2026-12-02"
     },
     {
       "brand": "Black Box Trees",
@@ -486,11 +499,12 @@
         "2026-11-28": 57.99,
         "2026-11-29": 57.99,
         "2026-11-30": 57.99,
-        "2026-12-01": 57.99
+        "2026-12-01": 57.99,
+        "2026-12-02": 57.99
       },
       "low_price": 57.99,
       "ph_ean": "8718861279399",
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "prev_price": 68.1,
       "prev_date": "2026-11-30"
     }

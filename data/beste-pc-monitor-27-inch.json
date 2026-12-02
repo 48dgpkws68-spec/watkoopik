@@ -53,17 +53,18 @@
         "2026-11-28": 309.0,
         "2026-11-29": 309.0,
         "2026-11-30": 309.0,
-        "2026-12-01": 308.99
+        "2026-12-01": 308.99,
+        "2026-12-02": 308.99
       },
       "low_price": 308.99,
       "ph_ean": "5397184962350",
       "rating": 5.0,
-      "synced": "2026-12-01"
+      "synced": "2026-12-02"
     },
     {
       "brand": "iiyama",
       "name": "ProLite XB2797QSU-B1",
-      "price": 169.0,
+      "price": 168.99,
       "score": 8.8,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,0 van 5",
@@ -126,10 +127,11 @@
         "2026-11-28": 171.6,
         "2026-11-29": 171.6,
         "2026-11-30": 169.0,
-        "2026-12-01": 169.0
+        "2026-12-01": 169.0,
+        "2026-12-02": 168.99
       },
-      "low_price": 169.0,
-      "synced": "2026-12-01",
+      "low_price": 168.99,
+      "synced": "2026-12-02",
       "prev_price": 171.6,
       "prev_date": "2026-11-29",
       "ph_ean": "4948570125876",
@@ -138,7 +140,7 @@
     {
       "brand": "Dell",
       "name": "UltraSharp U2724DE",
-      "price": 444.57,
+      "price": 450.0,
       "score": 9.2,
       "label": "Beste premium",
       "reviews": "bol-score 4,6 van 5",
@@ -166,7 +168,7 @@
       "bol_title": "Dell UltraSharp U2724DE - QHD IPS-Black Monitor - 98% DCI-P3 - RJ45 - Thunderbolt 4 - 120hz - 27 inch",
       "url": "https://www.bol.com/nl/nl/p/dell-ultrasharp-u2724de-computer-monitor-68-6-cm-2560-x-1440-pixels-quad-hd-lcd-zwart-zilver/9300000168154030/",
       "image": "https://media.s-bol.com/xx600xyA2zBz/VOAXlzz/550x428.jpg",
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "ph": {
         "2026-10-23": 456.0,
         "2026-10-24": 456.0,
@@ -206,18 +208,19 @@
         "2026-11-28": 443.01,
         "2026-11-29": 443.01,
         "2026-11-30": 443.01,
-        "2026-12-01": 444.57
+        "2026-12-01": 444.57,
+        "2026-12-02": 450.0
       },
       "low_price": 389.95,
-      "prev_price": 443.01,
-      "prev_date": "2026-11-30",
+      "prev_price": 444.57,
+      "prev_date": "2026-12-01",
       "ph_ean": "5397184821480",
       "rating": 4.6
     },
     {
       "brand": "Samsung",
       "name": "ViewFinity S6 LS27D600UAUXEN",
-      "price": 225.0,
+      "price": 168.0,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -245,7 +248,7 @@
       "bol_title": "Samsung Viewfinity S6� LS27D600UAUXEN - QHD - IPS-paneel - 100 Hz - in hoogte verstelbaar - 27 inch",
       "url": "https://www.bol.com/nl/nl/p/samsung-viewfinity-s6-ls27d600uauxen-qhd-ips-paneel-100-hz-in-hoogte-verstelbaar-27-inch/9300000178118149/",
       "image": "https://media.s-bol.com/rOL049xWNZr4/p8xXM81/550x426.jpg",
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "ph": {
         "2026-10-23": 257.6,
         "2026-10-24": 257.6,
@@ -285,11 +288,12 @@
         "2026-11-28": 250.4,
         "2026-11-29": 250.4,
         "2026-11-30": 225.0,
-        "2026-12-01": 225.0
+        "2026-12-01": 225.0,
+        "2026-12-02": 168.0
       },
-      "low_price": 209.99,
-      "prev_price": 250.4,
-      "prev_date": "2026-11-29",
+      "low_price": 168.0,
+      "prev_price": 225.0,
+      "prev_date": "2026-12-01",
       "ph_ean": "8806095524658",
       "rating": 4.7
     },
@@ -324,7 +328,7 @@
       "bol_title": "Dell S2725DS",
       "url": "https://www.bol.com/nl/nl/p/dell-s2725ds-27-inch-quad-hd-monitor-2560x1440-100hz-ips-4ms-2x-5w-speakers-dp-1-2-hdmi-2-1/9300000176849931/",
       "image": "https://media.s-bol.com/4jrB8QPAW3r0/PNV31j6/550x421.jpg",
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "ph": {
         "2026-10-23": 289.0,
         "2026-10-24": 289.0,
@@ -364,7 +368,8 @@
         "2026-11-28": 289.0,
         "2026-11-29": 289.0,
         "2026-11-30": 289.0,
-        "2026-12-01": 289.0
+        "2026-12-01": 289.0,
+        "2026-12-02": 289.0
       },
       "low_price": 289.0,
       "ph_ean": "5397184821633",
@@ -373,7 +378,7 @@
     {
       "brand": "LG",
       "name": "UltraFine 27UP850K",
-      "price": 252.0,
+      "price": 277.0,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -401,7 +406,7 @@
       "bol_title": "LG UltraFine 27UP850K - 4K IPS Monitor - USB-C 90w - 27 inch",
       "url": "https://www.bol.com/nl/nl/p/lg-27up850k-4k-ips-monitor-geschikt-voor-apple-macbook-usb-c-90w-27-inch/9300000220429352/",
       "image": "https://media.s-bol.com/RyZrWOr2YmqY/Z6R7WmE/550x514.jpg",
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "ph": {
         "2026-10-15": 279.0,
         "2026-10-16": 279.0,
@@ -448,18 +453,19 @@
         "2026-11-28": 209.0,
         "2026-11-29": 209.0,
         "2026-11-30": 209.0,
-        "2026-12-01": 252.0
+        "2026-12-01": 252.0,
+        "2026-12-02": 277.0
       },
       "low_price": 209.0,
-      "prev_price": 209.0,
-      "prev_date": "2026-11-30",
+      "prev_price": 252.0,
+      "prev_date": "2026-12-01",
       "ph_ean": "8806096296233",
       "rating": 4.5
     },
     {
       "brand": "ASUS",
       "name": "ProArt Display PA278CV",
-      "price": 284.42,
+      "price": 314.0,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -487,7 +493,7 @@
       "bol_title": "ASUS ProArt Display PA278CV - 2K IPS Designer Monitor - Calman Gecertificeerd - USB-C 65W - 27 Inch",
       "url": "https://www.bol.com/nl/nl/p/monitor-asus-pa278cv-27-2k-ips-led/9300000025381233/",
       "image": "https://media.s-bol.com/xXLGXWyyz19q/vllor1m/550x426.jpg",
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "ph": {
         "2026-10-23": 298.7,
         "2026-10-24": 298.7,
@@ -527,18 +533,19 @@
         "2026-11-28": 279.0,
         "2026-11-29": 279.0,
         "2026-11-30": 300.0,
-        "2026-12-01": 284.42
+        "2026-12-01": 284.42,
+        "2026-12-02": 314.0
       },
       "low_price": 270.0,
-      "prev_price": 300.0,
-      "prev_date": "2026-11-30",
+      "prev_price": 284.42,
+      "prev_date": "2026-12-01",
       "ph_ean": "4718017910040",
       "rating": 4.5
     },
     {
       "brand": "iiyama",
       "name": "G-Master GB2771UHSU-B1 Red Eagle",
-      "price": 237.8,
+      "price": 249.99,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,8 van 5",
@@ -566,7 +573,7 @@
       "bol_title": "iiyama G-Master GB2771UHSU-B1 Red Eagle - 27 inch - 4K - IPS - 144 Hz - Verstelbaar - HDR 400 - G-Sync Compatible",
       "url": "https://www.bol.com/nl/nl/p/iiyama-g-master-gb2771uhsu-b1-red-eagle-27-inch-4k-ips-144-hz-verstelbaar-hdr-400-g-sync-compatible/9300000245749907/",
       "image": "https://media.s-bol.com/RNg73mkLYnDV/GZNJxOr/550x597.jpg",
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "ph": {
         "2026-10-23": 239.0,
         "2026-10-24": 239.0,
@@ -606,18 +613,19 @@
         "2026-11-28": 239.0,
         "2026-11-29": 239.0,
         "2026-11-30": 239.0,
-        "2026-12-01": 237.8
+        "2026-12-01": 237.8,
+        "2026-12-02": 249.99
       },
       "low_price": 233.0,
       "ph_ean": "4948570127139",
       "rating": 4.8,
-      "prev_price": 239.0,
-      "prev_date": "2026-11-30"
+      "prev_price": 237.8,
+      "prev_date": "2026-12-01"
     },
     {
       "brand": "Philips",
       "name": "27E2N1500L",
-      "price": 99.0,
+      "price": 123.95,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -674,19 +682,20 @@
         "2026-11-28": 89.0,
         "2026-11-29": 89.0,
         "2026-11-30": 89.0,
-        "2026-12-01": 99.0
+        "2026-12-01": 99.0,
+        "2026-12-02": 123.95
       },
       "low_price": 89.0,
-      "synced": "2026-12-01",
-      "prev_price": 89.0,
-      "prev_date": "2026-11-30",
+      "synced": "2026-12-02",
+      "prev_price": 99.0,
+      "prev_date": "2026-12-01",
       "ph_ean": "8721038005455",
       "rating": 4.7
     },
     {
       "brand": "BenQ",
       "name": "GW2790",
-      "price": 119.1,
+      "price": 109.99,
       "score": 8.0,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -713,7 +722,7 @@
       "bol_title": "BenQ Full HD 27 inch Monitor GW2790 - 100Hz - IPS Beeldscherm Computer- 1920x1080p PC Scherm - 99% sRGB - EyeCare - 2 x HDMDI - 1 x DP port - 2 x 2W Speakers",
       "url": "https://www.bol.com/nl/nl/p/benq-full-hd-monitor-gw2790-100hz-ips-1920x1080p-eyecare-27-inch/9300000171261397/",
       "image": "https://media.s-bol.com/JBN9kky3Qk4J/zm8A1B2/550x426.jpg",
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "ph": {
         "2026-10-23": 109.99,
         "2026-10-24": 109.99,
@@ -753,13 +762,14 @@
         "2026-11-28": 119.1,
         "2026-11-29": 119.1,
         "2026-11-30": 119.1,
-        "2026-12-01": 119.1
+        "2026-12-01": 119.1,
+        "2026-12-02": 109.99
       },
       "low_price": 109.99,
       "ph_ean": "4718755093050",
       "rating": 4.7,
-      "prev_price": 109.99,
-      "prev_date": "2026-11-25"
+      "prev_price": 119.1,
+      "prev_date": "2026-12-01"
     }
   ],
   "guide": [

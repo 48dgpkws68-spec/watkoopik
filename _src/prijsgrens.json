@@ -1,6 +1,42 @@
 {
- "datum": "2026-12-01",
+ "datum": "2026-12-02",
  "overtreders": [
+  {
+   "slug": "beste-cadeau-voor-hem-onder-25-euro",
+   "grens": 25,
+   "plek": 8,
+   "product": "Contigo West Loop Autoseal thermosbeker 470 ml",
+   "prijs": 27.29,
+   "ean": "0840276161049",
+   "laagste_30d": 22.8,
+   "dagen_boven": 1,
+   "dagen_gemeten": 2,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-cadeau-voor-hem-onder-25-euro",
+   "grens": 25,
+   "plek": 9,
+   "product": "Weber Digitale thermometer",
+   "prijs": 27.5,
+   "ean": "0077924048395",
+   "laagste_30d": 22.99,
+   "dagen_boven": 1,
+   "dagen_gemeten": 28,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-cadeau-voor-hem-onder-50-euro",
+   "grens": 50,
+   "plek": 5,
+   "product": "LEGO Technic Ferrari FXX K 42212",
+   "prijs": 61.08,
+   "ean": "5702017816357",
+   "laagste_30d": 35.99,
+   "dagen_boven": 1,
+   "dagen_gemeten": 3,
+   "reden": "boven grens"
+  },
   {
    "slug": "beste-dashcam-onder-100-euro",
    "grens": 100,
@@ -9,8 +45,8 @@
    "prijs": 104.95,
    "ean": "6972147070502",
    "laagste_30d": 94.95,
-   "dagen_boven": 1,
-   "dagen_gemeten": 6,
+   "dagen_boven": 2,
+   "dagen_gemeten": 7,
    "reden": "boven grens"
   },
   {
@@ -21,8 +57,8 @@
    "prijs": 219.95,
    "ean": "8718719726372",
    "laagste_30d": 179.99,
-   "dagen_boven": 1,
-   "dagen_gemeten": 7,
+   "dagen_boven": 2,
+   "dagen_gemeten": 8,
    "reden": "boven grens"
   },
   {
@@ -33,8 +69,8 @@
    "prijs": 219.0,
    "ean": "8721073218452",
    "laagste_30d": 164.25,
-   "dagen_boven": 1,
-   "dagen_gemeten": 7,
+   "dagen_boven": 2,
+   "dagen_gemeten": 8,
    "reden": "boven grens"
   },
   {
@@ -45,8 +81,8 @@
    "prijs": 210.0,
    "ean": "3800235191149",
    "laagste_30d": 199.5,
-   "dagen_boven": 1,
-   "dagen_gemeten": 7,
+   "dagen_boven": 2,
+   "dagen_gemeten": 8,
    "reden": "boven grens"
   },
   {
@@ -57,8 +93,8 @@
    "prijs": 319.0,
    "ean": "5011139089786",
    "laagste_30d": 245.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 10,
+   "dagen_boven": 2,
+   "dagen_gemeten": 11,
    "reden": "boven grens"
   },
   {
@@ -69,8 +105,8 @@
    "prijs": 549.0,
    "ean": "6942351432977",
    "laagste_30d": 479.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 6,
+   "dagen_boven": 2,
+   "dagen_gemeten": 7,
    "reden": "boven grens"
   },
   {
@@ -78,11 +114,11 @@
    "grens": 500,
    "plek": 2,
    "product": "Hisense 55E7S PRO",
-   "prijs": 549.0,
+   "prijs": 599.0,
    "ean": "6942351432779",
    "laagste_30d": 499.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 6,
+   "dagen_boven": 2,
+   "dagen_gemeten": 7,
    "reden": "boven grens"
   },
   {
@@ -93,20 +129,8 @@
    "prijs": 549.0,
    "ean": "6942351431352",
    "laagste_30d": 399.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 6,
-   "reden": "boven grens"
-  },
-  {
-   "slug": "beste-kerstcadeau-onder-50-euro",
-   "grens": 50,
-   "plek": 3,
-   "product": "LEGO Icons Kerstster Poinsettia 10370",
-   "prijs": 51.95,
-   "ean": "5702017747682",
-   "laagste_30d": 36.99,
-   "dagen_boven": 1,
-   "dagen_gemeten": 30,
+   "dagen_boven": 2,
+   "dagen_gemeten": 7,
    "reden": "boven grens"
   },
   {
@@ -117,8 +141,8 @@
    "prijs": 139.0,
    "ean": "8717591881148",
    "laagste_30d": 99.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 3,
+   "dagen_boven": 2,
+   "dagen_gemeten": 4,
    "reden": "boven grens"
   },
   {
@@ -136,25 +160,13 @@
   {
    "slug": "beste-kunstkerstboom-onder-200-euro",
    "grens": 200,
-   "plek": 2,
-   "product": "Triumph Tree Forest Frosted 215 x 140 cm",
-   "prijs": 222.99,
-   "ean": "0756770520346",
-   "laagste_30d": 179.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 2,
-   "reden": "boven grens"
-  },
-  {
-   "slug": "beste-kunstkerstboom-onder-200-euro",
-   "grens": 200,
    "plek": 8,
    "product": "Royal Christmas Cypress Prelit slim 180 cm met 300 LED",
    "prijs": 300.0,
    "ean": "8717931858038",
    "laagste_30d": 149.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 2,
+   "dagen_boven": 2,
+   "dagen_gemeten": 3,
    "reden": "boven grens"
   },
   {
@@ -165,8 +177,8 @@
    "prijs": 949.0,
    "ean": "0828132035208",
    "laagste_30d": 649.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 7,
+   "dagen_boven": 2,
+   "dagen_gemeten": 8,
    "reden": "boven grens"
   },
   {
@@ -174,11 +186,11 @@
    "grens": 750,
    "plek": 6,
    "product": "HP OmniBook 5 14-fp0730ndx 2-in-1",
-   "prijs": 839.0,
+   "prijs": 829.0,
    "ean": "0821844657485",
    "laagste_30d": 619.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 15,
+   "dagen_boven": 2,
+   "dagen_gemeten": 16,
    "reden": "boven grens"
   },
   {
@@ -186,11 +198,11 @@
    "grens": 750,
    "plek": 7,
    "product": "Lenovo IdeaPad Slim 3 15Q8X10 Snapdragon X 16 GB 512 GB",
-   "prijs": 849.0,
+   "prijs": 799.0,
    "ean": "0199276063144",
    "laagste_30d": 549.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 15,
+   "dagen_boven": 2,
+   "dagen_gemeten": 16,
    "reden": "boven grens"
   },
   {
@@ -201,8 +213,20 @@
    "prijs": 124.99,
    "ean": "8809825508829",
    "laagste_30d": 83.99,
+   "dagen_boven": 2,
+   "dagen_gemeten": 6,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-oled-tv-onder-1000-euro",
+   "grens": 1000,
+   "plek": 4,
+   "product": "Philips 55OLED761/12 55 inch",
+   "prijs": 1099.0,
+   "ean": "8718863052037",
+   "laagste_30d": 899.0,
    "dagen_boven": 1,
-   "dagen_gemeten": 5,
+   "dagen_gemeten": 9,
    "reden": "boven grens"
   },
   {
@@ -210,11 +234,11 @@
    "grens": 1000,
    "plek": 10,
    "product": "Philips 42OLED811 42 inch",
-   "prijs": 1095.0,
+   "prijs": 1114.65,
    "ean": "8718863051948",
    "laagste_30d": 879.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 8,
+   "dagen_boven": 2,
+   "dagen_gemeten": 9,
    "reden": "boven grens"
   },
   {
@@ -222,11 +246,11 @@
    "grens": 500,
    "plek": 1,
    "product": "Hisense 55E7S PRO",
-   "prijs": 549.0,
+   "prijs": 599.0,
    "ean": "6942351432779",
    "laagste_30d": 499.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 7,
+   "dagen_boven": 2,
+   "dagen_gemeten": 8,
    "reden": "boven grens"
   },
   {
@@ -237,8 +261,8 @@
    "prijs": 549.0,
    "ean": "6942351431352",
    "laagste_30d": 399.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 7,
+   "dagen_boven": 2,
+   "dagen_gemeten": 8,
    "reden": "boven grens"
   },
   {
@@ -249,8 +273,8 @@
    "prijs": 549.0,
    "ean": "6942351432977",
    "laagste_30d": 479.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 7,
+   "dagen_boven": 2,
+   "dagen_gemeten": 8,
    "reden": "boven grens"
   },
   {
@@ -261,8 +285,8 @@
    "prijs": 339.99,
    "ean": "6936905902177",
    "laagste_30d": 179.99,
-   "dagen_boven": 1,
-   "dagen_gemeten": 10,
+   "dagen_boven": 2,
+   "dagen_gemeten": 11,
    "reden": "boven grens"
   },
   {
@@ -273,8 +297,8 @@
    "prijs": 599.0,
    "ean": "0783296427743",
    "laagste_30d": 369.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 2,
+   "dagen_boven": 2,
+   "dagen_gemeten": 3,
    "reden": "boven grens"
   },
   {
@@ -285,8 +309,8 @@
    "prijs": 499.99,
    "ean": "6936905906410",
    "laagste_30d": 329.99,
-   "dagen_boven": 1,
-   "dagen_gemeten": 2,
+   "dagen_boven": 2,
+   "dagen_gemeten": 3,
    "reden": "boven grens"
   },
   {
@@ -294,11 +318,11 @@
    "grens": 400,
    "plek": 3,
    "product": "Ecovacs Deebot T90 Omni",
-   "prijs": 467.58,
+   "prijs": 469.99,
    "ean": "6970135039425",
    "laagste_30d": 399.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 2,
+   "dagen_boven": 2,
+   "dagen_gemeten": 3,
    "reden": "boven grens"
   },
   {
@@ -309,8 +333,8 @@
    "prijs": 699.99,
    "ean": "6936905906991",
    "laagste_30d": 399.99,
-   "dagen_boven": 1,
-   "dagen_gemeten": 2,
+   "dagen_boven": 2,
+   "dagen_gemeten": 3,
    "reden": "boven grens"
   },
   {
@@ -321,8 +345,20 @@
    "prijs": 499.0,
    "ean": "0194644178093",
    "laagste_30d": 359.0,
+   "dagen_boven": 2,
+   "dagen_gemeten": 3,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-robotstofzuiger-met-dweilfunctie-onder-400-euro",
+   "grens": 400,
+   "plek": 10,
+   "product": "eufy Omni C20",
+   "prijs": 489.0,
+   "ean": "0194644209216",
+   "laagste_30d": 299.0,
    "dagen_boven": 1,
-   "dagen_gemeten": 2,
+   "dagen_gemeten": 3,
    "reden": "boven grens"
   },
   {
@@ -333,8 +369,8 @@
    "prijs": 699.99,
    "ean": "6936905906991",
    "laagste_30d": 399.99,
-   "dagen_boven": 1,
-   "dagen_gemeten": 7,
+   "dagen_boven": 2,
+   "dagen_gemeten": 8,
    "reden": "boven grens"
   },
   {
@@ -345,8 +381,32 @@
    "prijs": 889.99,
    "ean": "6936905906601",
    "laagste_30d": 489.99,
+   "dagen_boven": 2,
+   "dagen_gemeten": 8,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-smartphone-onder-200-euro",
+   "grens": 200,
+   "plek": 1,
+   "product": "Samsung Galaxy A17 5G 128GB",
+   "prijs": 218.5,
+   "ean": "8806097642671",
+   "laagste_30d": 185.99,
    "dagen_boven": 1,
-   "dagen_gemeten": 7,
+   "dagen_gemeten": 9,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-smartphone-onder-200-euro",
+   "grens": 200,
+   "plek": 2,
+   "product": "Samsung Galaxy A17 4G 128GB",
+   "prijs": 204.0,
+   "ean": "8806097651147",
+   "laagste_30d": 189.89,
+   "dagen_boven": 1,
+   "dagen_gemeten": 2,
    "reden": "boven grens"
   },
   {
@@ -357,8 +417,8 @@
    "prijs": 409.0,
    "ean": "6974434224438",
    "laagste_30d": 388.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 6,
+   "dagen_boven": 2,
+   "dagen_gemeten": 7,
    "reden": "boven grens"
   },
   {
@@ -369,32 +429,44 @@
    "prijs": 439.0,
    "ean": "6932554492533",
    "laagste_30d": 369.9,
+   "dagen_boven": 2,
+   "dagen_gemeten": 5,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-smartphone-onder-400-euro",
+   "grens": 400,
+   "plek": 6,
+   "product": "Honor 600 5G 8/256GB",
+   "prijs": 459.0,
+   "ean": "6936520895175",
+   "laagste_30d": 389.09,
+   "dagen_boven": 1,
+   "dagen_gemeten": 7,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-smartphone-onder-500-euro",
+   "grens": 500,
+   "plek": 4,
+   "product": "POCO F8 Pro 12/512GB",
+   "prijs": 509.0,
+   "ean": "6932554472207",
+   "laagste_30d": 489.09,
+   "dagen_boven": 1,
+   "dagen_gemeten": 5,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-smartphone-onder-500-euro",
+   "grens": 500,
+   "plek": 10,
+   "product": "Fairphone (Gen. 6) 8/256GB",
+   "prijs": 562.68,
+   "ean": "8718819372561",
+   "laagste_30d": 499.0,
    "dagen_boven": 1,
    "dagen_gemeten": 4,
-   "reden": "boven grens"
-  },
-  {
-   "slug": "beste-stoomreiniger-onder-100-euro",
-   "grens": 100,
-   "plek": 3,
-   "product": "Techweise TS1",
-   "prijs": 139.95,
-   "ean": "8721008952079",
-   "laagste_30d": 79.95,
-   "dagen_boven": 1,
-   "dagen_gemeten": 5,
-   "reden": "boven grens"
-  },
-  {
-   "slug": "beste-tech-cadeau-onder-100-euro",
-   "grens": 100,
-   "plek": 9,
-   "product": "Polaroid Go Gen 3",
-   "prijs": 160.98,
-   "ean": "9120134285843",
-   "laagste_30d": 77.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 5,
    "reden": "boven grens"
   },
   {
@@ -405,8 +477,8 @@
    "prijs": 119.99,
    "ean": "8720618853882",
    "laagste_30d": 89.99,
-   "dagen_boven": 1,
-   "dagen_gemeten": 5,
+   "dagen_boven": 2,
+   "dagen_gemeten": 6,
    "reden": "boven grens"
   },
   {
@@ -417,8 +489,8 @@
    "prijs": 169.95,
    "ean": "8721516578006",
    "laagste_30d": 69.95,
-   "dagen_boven": 1,
-   "dagen_gemeten": 5,
+   "dagen_boven": 2,
+   "dagen_gemeten": 6,
    "reden": "boven grens"
   },
   {
@@ -426,11 +498,11 @@
    "grens": 200,
    "plek": 3,
    "product": "Philips 32PFS6050/12",
-   "prijs": 207.0,
+   "prijs": 216.0,
    "ean": "8718863051542",
    "laagste_30d": 187.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 6,
+   "dagen_boven": 2,
+   "dagen_gemeten": 7,
    "reden": "boven grens"
   },
   {
@@ -438,11 +510,11 @@
    "grens": 300,
    "plek": 2,
    "product": "Philips 43PUS7001/12",
-   "prijs": 313.0,
+   "prijs": 309.0,
    "ean": "8718863051603",
    "laagste_30d": 279.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 11,
+   "dagen_boven": 2,
+   "dagen_gemeten": 12,
    "reden": "boven grens"
   },
   {
@@ -450,11 +522,11 @@
    "grens": 300,
    "plek": 3,
    "product": "Hisense 43E7S",
-   "prijs": 328.0,
+   "prijs": 348.88,
    "ean": "6942351430973",
    "laagste_30d": 299.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 4,
+   "dagen_boven": 2,
+   "dagen_gemeten": 5,
    "reden": "boven grens"
   },
   {
@@ -465,8 +537,20 @@
    "prijs": 339.99,
    "ean": "8592344206092",
    "laagste_30d": 279.99,
+   "dagen_boven": 2,
+   "dagen_gemeten": 12,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-tv-43-inch-onder-400-euro",
+   "grens": 400,
+   "plek": 3,
+   "product": "Philips Ambilight 43PQS8501/12",
+   "prijs": 438.4,
+   "ean": "8718863051740",
+   "laagste_30d": 379.0,
    "dagen_boven": 1,
-   "dagen_gemeten": 11,
+   "dagen_gemeten": 7,
    "reden": "boven grens"
   },
   {
@@ -477,8 +561,8 @@
    "prijs": 429.0,
    "ean": "8806099134440",
    "laagste_30d": 399.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 6,
+   "dagen_boven": 2,
+   "dagen_gemeten": 7,
    "reden": "boven grens"
   },
   {
@@ -489,8 +573,20 @@
    "prijs": 449.0,
    "ean": "8718863051702",
    "laagste_30d": 344.0,
+   "dagen_boven": 2,
+   "dagen_gemeten": 7,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-tv-50-inch-onder-350-euro",
+   "grens": 350,
+   "plek": 8,
+   "product": "MEDION MD 850602",
+   "prijs": 389.95,
+   "ean": "4061275250688",
+   "laagste_30d": 349.95,
    "dagen_boven": 1,
-   "dagen_gemeten": 6,
+   "dagen_gemeten": 2,
    "reden": "boven grens"
   },
   {
@@ -501,8 +597,20 @@
    "prijs": 549.0,
    "ean": "6942351432977",
    "laagste_30d": 479.0,
+   "dagen_boven": 2,
+   "dagen_gemeten": 7,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-tv-55-inch-onder-1000-euro",
+   "grens": 1000,
+   "plek": 4,
+   "product": "Philips 55OLED761/12",
+   "prijs": 1099.0,
+   "ean": "8718863052037",
+   "laagste_30d": 899.0,
    "dagen_boven": 1,
-   "dagen_gemeten": 6,
+   "dagen_gemeten": 11,
    "reden": "boven grens"
   },
   {
@@ -513,8 +621,8 @@
    "prijs": 549.0,
    "ean": "6942351431352",
    "laagste_30d": 399.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 4,
+   "dagen_boven": 2,
+   "dagen_gemeten": 5,
    "reden": "boven grens"
   },
   {
@@ -525,8 +633,8 @@
    "prijs": 449.0,
    "ean": "8592344206115",
    "laagste_30d": 399.99,
-   "dagen_boven": 1,
-   "dagen_gemeten": 4,
+   "dagen_boven": 2,
+   "dagen_gemeten": 5,
    "reden": "boven grens"
   },
   {
@@ -537,8 +645,8 @@
    "prijs": 419.0,
    "ean": "5949494026354",
    "laagste_30d": 393.98,
-   "dagen_boven": 1,
-   "dagen_gemeten": 4,
+   "dagen_boven": 2,
+   "dagen_gemeten": 5,
    "reden": "boven grens"
   },
   {
@@ -549,8 +657,8 @@
    "prijs": 409.0,
    "ean": "5949494026316",
    "laagste_30d": 379.28,
-   "dagen_boven": 1,
-   "dagen_gemeten": 4,
+   "dagen_boven": 2,
+   "dagen_gemeten": 5,
    "reden": "boven grens"
   },
   {
@@ -561,8 +669,8 @@
    "prijs": 549.0,
    "ean": "6942351431352",
    "laagste_30d": 399.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 11,
+   "dagen_boven": 2,
+   "dagen_gemeten": 12,
    "reden": "boven grens"
   },
   {
@@ -570,11 +678,11 @@
    "grens": 500,
    "plek": 3,
    "product": "Hisense 55E7S PRO",
-   "prijs": 549.0,
+   "prijs": 599.0,
    "ean": "6942351432779",
    "laagste_30d": 499.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 11,
+   "dagen_boven": 2,
+   "dagen_gemeten": 12,
    "reden": "boven grens"
   },
   {
@@ -585,8 +693,32 @@
    "prijs": 579.0,
    "ean": "8806099134334",
    "laagste_30d": 479.0,
+   "dagen_boven": 2,
+   "dagen_gemeten": 12,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-tv-55-inch-onder-500-euro",
+   "grens": 500,
+   "plek": 8,
+   "product": "Philips 55PUS8001/12",
+   "prijs": 549.0,
+   "ean": "8718863051726",
+   "laagste_30d": 419.0,
    "dagen_boven": 1,
-   "dagen_gemeten": 11,
+   "dagen_gemeten": 12,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-tv-55-inch-onder-500-euro",
+   "grens": 500,
+   "plek": 10,
+   "product": "Philips 55PQS7801/12",
+   "prijs": 549.0,
+   "ean": "8718863051672",
+   "laagste_30d": 452.54,
+   "dagen_boven": 1,
+   "dagen_gemeten": 3,
    "reden": "boven grens"
   },
   {
@@ -597,8 +729,8 @@
    "prijs": 629.0,
    "ean": "6942351434582",
    "laagste_30d": 549.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 2,
+   "dagen_boven": 2,
+   "dagen_gemeten": 3,
    "reden": "boven grens"
   },
   {
@@ -609,32 +741,8 @@
    "prijs": 651.0,
    "ean": "4548736180048",
    "laagste_30d": 599.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 2,
-   "reden": "boven grens"
-  },
-  {
-   "slug": "beste-tv-55-inch-onder-750-euro",
-   "grens": 750,
-   "plek": 1,
-   "product": "Hisense 55U7S PRO",
-   "prijs": 759.0,
-   "ean": "6942351437149",
-   "laagste_30d": 699.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 7,
-   "reden": "boven grens"
-  },
-  {
-   "slug": "beste-tv-55-inch-onder-750-euro",
-   "grens": 750,
-   "plek": 8,
-   "product": "Philips 55MLED910",
-   "prijs": 797.0,
-   "ean": "8718863048658",
-   "laagste_30d": 689.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 7,
+   "dagen_boven": 2,
+   "dagen_gemeten": 3,
    "reden": "boven grens"
   },
   {
@@ -642,23 +750,11 @@
    "grens": 1000,
    "plek": 2,
    "product": "TCL 65Q7D Pro",
-   "prijs": 1109.0,
+   "prijs": 1399.0,
    "ean": "5901292531775",
    "laagste_30d": 929.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 11,
-   "reden": "boven grens"
-  },
-  {
-   "slug": "beste-tv-65-inch-onder-600-euro",
-   "grens": 600,
-   "plek": 1,
-   "product": "Hisense 65E7S",
-   "prijs": 699.0,
-   "ean": "6942351431710",
-   "laagste_30d": 488.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 8,
+   "dagen_boven": 2,
+   "dagen_gemeten": 12,
    "reden": "boven grens"
   },
   {
@@ -666,11 +762,11 @@
    "grens": 600,
    "plek": 7,
    "product": "Philips 65PUS8001/12",
-   "prijs": 604.0,
+   "prijs": 675.0,
    "ean": "8718863051733",
    "laagste_30d": 549.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 8,
+   "dagen_boven": 2,
+   "dagen_gemeten": 9,
    "reden": "boven grens"
   },
   {
@@ -681,8 +777,8 @@
    "prijs": 799.0,
    "ean": "8718863051634",
    "laagste_30d": 499.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 6,
+   "dagen_boven": 2,
+   "dagen_gemeten": 7,
    "reden": "boven grens"
   },
   {
@@ -690,11 +786,11 @@
    "grens": 600,
    "plek": 9,
    "product": "TCL 65P6L",
-   "prijs": 640.0,
+   "prijs": 699.0,
    "ean": "5901292531966",
    "laagste_30d": 519.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 8,
+   "dagen_boven": 2,
+   "dagen_gemeten": 9,
    "reden": "boven grens"
   },
   {
@@ -710,15 +806,27 @@
    "reden": "boven grens"
   },
   {
-   "slug": "beste-tv-onder-1500-euro",
-   "grens": 1500,
-   "plek": 7,
-   "product": "LG C6 OLED55C64LA",
-   "prijs": 1899.0,
-   "ean": "8806096685815",
-   "laagste_30d": 1099.0,
+   "slug": "beste-tv-75-inch-onder-750-euro",
+   "grens": 750,
+   "plek": 1,
+   "product": "Hisense 75E7S",
+   "prijs": 899.0,
+   "ean": "6942351431901",
+   "laagste_30d": 698.0,
    "dagen_boven": 1,
-   "dagen_gemeten": 5,
+   "dagen_gemeten": 9,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-tv-onder-1000-euro",
+   "grens": 1000,
+   "plek": 3,
+   "product": "Philips 55OLED761",
+   "prijs": 1099.0,
+   "ean": "8718863052037",
+   "laagste_30d": 899.0,
+   "dagen_boven": 1,
+   "dagen_gemeten": 9,
    "reden": "boven grens"
   },
   {
@@ -729,8 +837,8 @@
    "prijs": 209.99,
    "ean": "8592344206566",
    "laagste_30d": 179.99,
-   "dagen_boven": 1,
-   "dagen_gemeten": 22,
+   "dagen_boven": 2,
+   "dagen_gemeten": 23,
    "reden": "boven grens"
   },
   {
@@ -741,8 +849,8 @@
    "prijs": 339.99,
    "ean": "8592344206092",
    "laagste_30d": 279.99,
-   "dagen_boven": 1,
-   "dagen_gemeten": 29,
+   "dagen_boven": 2,
+   "dagen_gemeten": 30,
    "reden": "boven grens"
   },
   {
@@ -750,11 +858,11 @@
    "grens": 300,
    "plek": 3,
    "product": "Philips 43PUS7001/12",
-   "prijs": 313.0,
+   "prijs": 309.0,
    "ean": "8718863051603",
    "laagste_30d": 279.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 11,
+   "dagen_boven": 2,
+   "dagen_gemeten": 12,
    "reden": "boven grens"
   },
   {
@@ -765,8 +873,8 @@
    "prijs": 549.0,
    "ean": "6942351431352",
    "laagste_30d": 399.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 16,
+   "dagen_boven": 2,
+   "dagen_gemeten": 17,
    "reden": "boven grens"
   },
   {
@@ -777,8 +885,8 @@
    "prijs": 440.0,
    "ean": "6942351431161",
    "laagste_30d": 339.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 16,
+   "dagen_boven": 2,
+   "dagen_gemeten": 17,
    "reden": "boven grens"
   },
   {
@@ -786,11 +894,11 @@
    "grens": 400,
    "plek": 6,
    "product": "Philips 50PQS7801/12",
-   "prijs": 405.0,
+   "prijs": 479.0,
    "ean": "8718863051665",
    "laagste_30d": 349.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 4,
+   "dagen_boven": 2,
+   "dagen_gemeten": 5,
    "reden": "boven grens"
   },
   {
@@ -801,8 +909,20 @@
    "prijs": 549.0,
    "ean": "6942351431352",
    "laagste_30d": 399.0,
+   "dagen_boven": 2,
+   "dagen_gemeten": 42,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-tv-onder-500-euro",
+   "grens": 500,
+   "plek": 6,
+   "product": "Philips 55PUS8001/12",
+   "prijs": 549.0,
+   "ean": "8718863051726",
+   "laagste_30d": 419.0,
    "dagen_boven": 1,
-   "dagen_gemeten": 41,
+   "dagen_gemeten": 23,
    "reden": "boven grens"
   },
   {
@@ -813,8 +933,8 @@
    "prijs": 579.0,
    "ean": "8806099134334",
    "laagste_30d": 479.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 21,
+   "dagen_boven": 2,
+   "dagen_gemeten": 22,
    "reden": "boven grens"
   },
   {
@@ -822,11 +942,11 @@
    "grens": 500,
    "plek": 10,
    "product": "Hisense 65A6S",
-   "prijs": 512.0,
+   "prijs": 549.0,
    "ean": "6942351430751",
    "laagste_30d": 449.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 26,
+   "dagen_boven": 2,
+   "dagen_gemeten": 27,
    "reden": "boven grens"
   },
   {
@@ -837,8 +957,20 @@
    "prijs": 59.99,
    "ean": "6941545607450",
    "laagste_30d": 49.99,
+   "dagen_boven": 2,
+   "dagen_gemeten": 11,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-videodeurbel-onder-50-euro",
+   "grens": 50,
+   "plek": 4,
+   "product": "Ring Battery Video Doorbell 2K",
+   "prijs": 72.95,
+   "ean": "0840414681798",
+   "laagste_30d": 49.99,
    "dagen_boven": 1,
-   "dagen_gemeten": 10,
+   "dagen_gemeten": 11,
    "reden": "boven grens"
   },
   {
@@ -849,8 +981,8 @@
    "prijs": 119.0,
    "ean": "8720256479901",
    "laagste_30d": 99.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 8,
+   "dagen_boven": 2,
+   "dagen_gemeten": 9,
    "reden": "boven grens"
   },
   {
@@ -861,8 +993,8 @@
    "prijs": 119.0,
    "ean": "8721184353158",
    "laagste_30d": 99.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 8,
+   "dagen_boven": 2,
+   "dagen_gemeten": 9,
    "reden": "boven grens"
   }
  ]

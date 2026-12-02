@@ -118,11 +118,12 @@
       "ph": {
         "2026-11-29": 92.9,
         "2026-11-30": 92.9,
-        "2026-12-01": 92.9
+        "2026-12-01": 92.9,
+        "2026-12-02": 92.9
       },
       "low_price": 92.9,
       "ph_ean": "8718532572071",
-      "synced": "2026-12-01"
+      "synced": "2026-12-02"
     },
     {
       "brand": "Royal Christmas",
@@ -159,12 +160,13 @@
       "ph": {
         "2026-11-29": 99.0,
         "2026-11-30": 99.0,
-        "2026-12-01": 139.0
+        "2026-12-01": 139.0,
+        "2026-12-02": 139.0
       },
       "low_price": 99.0,
       "ph_ean": "8717591881148",
       "rating": 4.5,
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "prev_price": 99.0,
       "prev_date": "2026-11-30"
     },
@@ -202,17 +204,18 @@
       "ph": {
         "2026-11-29": 99.0,
         "2026-11-30": 99.0,
-        "2026-12-01": 99.0
+        "2026-12-01": 99.0,
+        "2026-12-02": 99.0
       },
       "low_price": 99.0,
       "ph_ean": "8718861355482",
       "rating": 5.0,
-      "synced": "2026-12-01"
+      "synced": "2026-12-02"
     },
     {
       "brand": "Black Box Trees",
       "name": "Charlton 215 x 127 cm",
-      "price": 55.99,
+      "price": 45.99,
       "score": 8.9,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,1 van 5",
@@ -244,19 +247,20 @@
       "ph": {
         "2026-11-29": 45.99,
         "2026-11-30": 45.99,
-        "2026-12-01": 55.99
+        "2026-12-01": 55.99,
+        "2026-12-02": 45.99
       },
       "low_price": 45.99,
       "ph_ean": "8718861279368",
       "rating": 4.1,
-      "synced": "2026-12-01",
-      "prev_price": 45.99,
-      "prev_date": "2026-11-30"
+      "synced": "2026-12-02",
+      "prev_price": 55.99,
+      "prev_date": "2026-12-01"
     },
     {
       "brand": "Everlands",
       "name": "Pencil Pine 210 cm met 280 lampjes",
-      "price": 89.99,
+      "price": 90.68,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -286,12 +290,16 @@
       "url": "https://www.bol.com/nl/nl/p/pencil-boom-prelit-d60h210c-grn-wwt/9300000187893278/",
       "image": "https://media.s-bol.com/8QrVLYwx3rmj/Z8rl8jw/250x200.jpg",
       "ph": {
-        "2026-11-29": 89.99
+        "2026-11-29": 89.99,
+        "2026-12-01": 89.99,
+        "2026-12-02": 90.68
       },
       "low_price": 89.99,
       "ph_ean": "8720194550793",
       "rating": 5.0,
-      "synced": "2026-12-01"
+      "synced": "2026-12-02",
+      "prev_price": 89.99,
+      "prev_date": "2026-12-01"
     },
     {
       "brand": "Triumph Tree",
@@ -333,14 +341,14 @@
       "low_price": 95.95,
       "ph_ean": "8718861510645",
       "rating": 3.7,
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "prev_price": 95.95,
       "prev_date": "2026-11-30"
     },
     {
       "brand": "Black Box Trees",
       "name": "Charlton 215 x 127 cm met LED",
-      "price": 92.95,
+      "price": 69.99,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,0 van 5",
@@ -371,14 +379,15 @@
       "ph": {
         "2026-11-29": 69.99,
         "2026-11-30": 69.99,
-        "2026-12-01": 92.95
+        "2026-12-01": 92.95,
+        "2026-12-02": 69.99
       },
       "low_price": 69.99,
       "ph_ean": "8718861279405",
       "rating": 4.0,
-      "synced": "2026-12-01",
-      "prev_price": 69.99,
-      "prev_date": "2026-11-30"
+      "synced": "2026-12-02",
+      "prev_price": 92.95,
+      "prev_date": "2026-12-01"
     },
     {
       "brand": "Everlands",
@@ -414,20 +423,21 @@
       "ph": {
         "2026-11-29": 71.0,
         "2026-11-30": 71.0,
-        "2026-12-01": 71.0
+        "2026-12-01": 71.0,
+        "2026-12-02": 71.0
       },
       "low_price": 71.0,
       "ph_ean": "8720194654019",
       "rating": 3.7,
-      "synced": "2026-12-01"
+      "synced": "2026-12-02"
     },
     {
       "brand": "Black Box Trees",
       "name": "Charlton smal 215 x 56 cm",
-      "price": 38.15,
+      "price": 31.59,
       "score": 8.2,
       "label": null,
-      "reviews": "bol-score 4,8 van 5",
+      "reviews": "bol-score 4,7 van 5",
       "oneliner": "Pilaarboom van 56 cm breed voor ruim 30 euro.",
       "specs": {
         "Hoogte": "215 cm",
@@ -456,14 +466,15 @@
       "ph": {
         "2026-11-29": 31.59,
         "2026-11-30": 31.59,
-        "2026-12-01": 38.15
+        "2026-12-01": 38.15,
+        "2026-12-02": 31.59
       },
       "low_price": 31.59,
       "ph_ean": "8720967840229",
-      "rating": 4.8,
-      "synced": "2026-12-01",
-      "prev_price": 31.59,
-      "prev_date": "2026-11-30"
+      "rating": 4.7,
+      "synced": "2026-12-02",
+      "prev_price": 38.15,
+      "prev_date": "2026-12-01"
     },
     {
       "brand": "Everlands",
@@ -499,12 +510,13 @@
       "ph": {
         "2026-11-29": 49.99,
         "2026-11-30": 49.99,
-        "2026-12-01": 49.99
+        "2026-12-01": 49.99,
+        "2026-12-02": 49.99
       },
       "low_price": 49.99,
       "ph_ean": "8718533661392",
       "rating": 4.6,
-      "synced": "2026-12-01"
+      "synced": "2026-12-02"
     }
   ]
 }

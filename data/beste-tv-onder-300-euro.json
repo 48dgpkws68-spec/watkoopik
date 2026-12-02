@@ -84,10 +84,11 @@
         "2026-11-28": 299.0,
         "2026-11-29": 299.0,
         "2026-11-30": 299.0,
-        "2026-12-01": 299.0
+        "2026-12-01": 299.0,
+        "2026-12-02": 299.0
       },
       "low_price": 299.0,
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "ph_ean": "6942351420189",
       "rating": 5.0
     },
@@ -152,10 +153,11 @@
         "2026-11-28": 282.74,
         "2026-11-29": 282.74,
         "2026-11-30": 279.99,
-        "2026-12-01": 339.99
+        "2026-12-01": 339.99,
+        "2026-12-02": 339.99
       },
       "low_price": 279.99,
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "ph_ean": "8592344206092",
       "rating": 4.3,
       "prev_price": 279.99,
@@ -164,7 +166,7 @@
     {
       "brand": "Philips",
       "name": "43PUS7001/12",
-      "price": 313.0,
+      "price": 309.0,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -204,14 +206,15 @@
         "2026-11-28": 279.0,
         "2026-11-29": 299.0,
         "2026-11-30": 299.0,
-        "2026-12-01": 313.0
+        "2026-12-01": 313.0,
+        "2026-12-02": 309.0
       },
       "low_price": 279.0,
       "ph_ean": "8718863051603",
       "rating": 5.0,
-      "synced": "2026-12-01",
-      "prev_price": 299.0,
-      "prev_date": "2026-11-30"
+      "synced": "2026-12-02",
+      "prev_price": 313.0,
+      "prev_date": "2026-12-01"
     },
     {
       "brand": "CHiQ",
@@ -253,12 +256,13 @@
         "2026-11-28": 249.0,
         "2026-11-29": 249.0,
         "2026-11-30": 249.0,
-        "2026-12-01": 249.0
+        "2026-12-01": 249.0,
+        "2026-12-02": 249.0
       },
       "low_price": 249.0,
       "ph_ean": "8592344205651",
       "rating": 4.6,
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "label": null
     },
     {
@@ -322,10 +326,11 @@
         "2026-11-28": 224.9,
         "2026-11-29": 224.9,
         "2026-11-30": 224.9,
-        "2026-12-01": 241.0
+        "2026-12-01": 241.0,
+        "2026-12-02": 241.0
       },
       "low_price": 224.9,
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "prev_price": 224.9,
       "prev_date": "2026-11-30",
       "ph_ean": "8806091636959",
@@ -392,10 +397,11 @@
         "2026-11-28": 159.0,
         "2026-11-29": 159.0,
         "2026-11-30": 159.0,
-        "2026-12-01": 159.0
+        "2026-12-01": 159.0,
+        "2026-12-02": 159.0
       },
       "low_price": 159.0,
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "ph_ean": "6941948705524",
       "rating": 4.3,
       "prev_price": 174.0,
@@ -404,7 +410,7 @@
     {
       "brand": "Philips",
       "name": "32PFS6050/12",
-      "price": 207.0,
+      "price": 216.0,
       "reviews": "bol-score 4,2 van 5",
       "oneliner": "Full HD Philips uit 2026 met Titan OS voor een scherpe prijs.",
       "pros": [
@@ -431,7 +437,7 @@
       },
       "bol_title": "Philips 32PFS6050/12 - 32 inch - Full HD LED - 2026 - Smart TV",
       "url": "https://www.bol.com/nl/nl/p/philips-32pfs6050-12-32-inch-full-hd-led-2026-smart-tv/9300000275294532/",
-      "image": "https://media.s-bol.com/35xKLwGYR1V9/KZyZZpG/550x344.jpg",
+      "image": "https://media.s-bol.com/ggPxJlr4RBpZ/mQn9XG0/550x348.jpg",
       "ph": {
         "2026-11-09": 187.0,
         "2026-11-10": 187.0,
@@ -454,14 +460,15 @@
         "2026-11-28": 187.0,
         "2026-11-29": 187.0,
         "2026-11-30": 187.0,
-        "2026-12-01": 207.0
+        "2026-12-01": 207.0,
+        "2026-12-02": 216.0
       },
       "low_price": 187.0,
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "ph_ean": "8718863051542",
       "rating": 4.2,
-      "prev_price": 187.0,
-      "prev_date": "2026-11-30"
+      "prev_price": 207.0,
+      "prev_date": "2026-12-01"
     },
     {
       "brand": "CHiQ",
@@ -524,10 +531,11 @@
         "2026-11-28": 219.99,
         "2026-11-29": 219.99,
         "2026-11-30": 219.99,
-        "2026-12-01": 239.99
+        "2026-12-01": 239.99,
+        "2026-12-02": 239.99
       },
       "low_price": 209.99,
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "prev_price": 219.99,
       "prev_date": "2026-11-30",
       "ph_ean": "8592344206023",
@@ -593,17 +601,18 @@
         "2026-11-28": 199.0,
         "2026-11-29": 199.0,
         "2026-11-30": 199.0,
-        "2026-12-01": 199.0
+        "2026-12-01": 199.0,
+        "2026-12-02": 199.0
       },
       "low_price": 199.0,
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "ph_ean": "8806095917429",
       "rating": 4.4
     },
     {
       "brand": "Philips",
       "name": "32PQS6901/12",
-      "price": 274.0,
+      "price": 265.0,
       "score": 7.9,
       "label": null,
       "reviews": "bol-score 4,8 van 5",
@@ -660,14 +669,15 @@
         "2026-11-28": 249.0,
         "2026-11-29": 249.0,
         "2026-11-30": 249.0,
-        "2026-12-01": 274.0
+        "2026-12-01": 274.0,
+        "2026-12-02": 265.0
       },
       "low_price": 249.0,
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "ph_ean": "8718863051580",
       "rating": 4.8,
-      "prev_price": 249.0,
-      "prev_date": "2026-11-30"
+      "prev_price": 274.0,
+      "prev_date": "2026-12-01"
     }
   ],
   "guide": [
@@ -747,7 +757,7 @@
       },
       {
         "h": "Heb je 4K nodig?",
-        "p": "4K haal je onder € 300 alleen op 43 inch: de nr. 1 Hisense 43A7Q (€ 299), de nr. 2 CHiQ U43QST (€ 340) en de nr. 3 Philips 43PUS7001/12 (€ 313). Kijk je vooral tv-zenders op meer dan twee meter afstand, dan zie je het verschil met Full HD nauwelijks. Dan bespaar je € 30 tot € 50 met de nr. 4 CHiQ L43QM10V (€ 249)."
+        "p": "4K haal je onder € 300 alleen op 43 inch: de nr. 1 Hisense 43A7Q (€ 299), de nr. 2 CHiQ U43QST (€ 340) en de nr. 3 Philips 43PUS7001/12 (€ 309). Kijk je vooral tv-zenders op meer dan twee meter afstand, dan zie je het verschil met Full HD nauwelijks. Dan bespaar je € 30 tot € 50 met de nr. 4 CHiQ L43QM10V (€ 249)."
       },
       {
         "h": "Welk smart-tv-systeem wil je?",

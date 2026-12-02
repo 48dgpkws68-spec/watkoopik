@@ -62,12 +62,13 @@
       "image": "https://media.s-bol.com/gzBgGLVpmozk/0Y4Wm17/550x580.jpg",
       "ph": {
         "2026-11-30": 369.0,
-        "2026-12-01": 599.0
+        "2026-12-01": 599.0,
+        "2026-12-02": 599.0
       },
       "low_price": 369.0,
       "ph_ean": "0783296427743",
       "rating": 5.0,
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "prev_price": 369.0,
       "prev_date": "2026-11-30"
     },
@@ -104,19 +105,20 @@
       "image": "https://media.s-bol.com/gmqVQ7Y9yM06/EqQ2oz0/550x581.jpg",
       "ph": {
         "2026-11-30": 329.99,
-        "2026-12-01": 499.99
+        "2026-12-01": 499.99,
+        "2026-12-02": 499.99
       },
       "low_price": 329.99,
       "ph_ean": "6936905906410",
       "rating": 4.5,
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "prev_price": 329.99,
       "prev_date": "2026-11-30"
     },
     {
       "brand": "Ecovacs",
       "name": "Deebot T90 Omni",
-      "price": 467.58,
+      "price": 469.99,
       "score": 8.9,
       "label": "Beste premium",
       "reviews": "bol-score 5,0 van 5",
@@ -145,14 +147,15 @@
       "image": "https://media.s-bol.com/3LjVpJr5p01M/z6K520y/550x561.jpg",
       "ph": {
         "2026-11-30": 399.0,
-        "2026-12-01": 467.58
+        "2026-12-01": 467.58,
+        "2026-12-02": 469.99
       },
       "low_price": 399.0,
       "ph_ean": "6970135039425",
       "rating": 5.0,
-      "synced": "2026-12-01",
-      "prev_price": 399.0,
-      "prev_date": "2026-11-30"
+      "synced": "2026-12-02",
+      "prev_price": 467.58,
+      "prev_date": "2026-12-01"
     },
     {
       "brand": "Roborock",
@@ -186,12 +189,13 @@
       "image": "https://media.s-bol.com/R3yr0qZv7V8L/z6lELVO/550x443.jpg",
       "ph": {
         "2026-11-30": 399.99,
-        "2026-12-01": 699.99
+        "2026-12-01": 699.99,
+        "2026-12-02": 699.99
       },
       "low_price": 399.99,
       "ph_ean": "6936905906991",
       "rating": 4.5,
-      "synced": "2026-12-01",
+      "synced": "2026-12-02",
       "prev_price": 399.99,
       "prev_date": "2026-11-30"
     },
@@ -227,12 +231,13 @@
       "image": "https://media.s-bol.com/jD8wrm3ZWlPP/MQOmWyR/550x599.jpg",
       "ph": {
         "2026-11-30": 399.0,
-        "2026-12-01": 399.0
+        "2026-12-01": 399.0,
+        "2026-12-02": 399.0
       },
       "low_price": 399.0,
       "ph_ean": "6979181922231",
       "rating": 4.6,
-      "synced": "2026-12-01"
+      "synced": "2026-12-02"
     },
     {
       "brand": "eufy",
@@ -240,7 +245,7 @@
       "price": 499.0,
       "score": 8.5,
       "label": null,
-      "reviews": "bol-score 4,2 van 5",
+      "reviews": "bol-score 4,3 van 5",
       "oneliner": "Pads met 1 kg druk en 12 mm lift op tapijt.",
       "specs": {
         "Dweil": "2 draaiende pads, 180 tpm, 1 kg druk",
@@ -266,12 +271,13 @@
       "image": "https://media.s-bol.com/gzGqx6vOAQq9/P7Wg5m2/550x515.jpg",
       "ph": {
         "2026-11-30": 359.0,
-        "2026-12-01": 499.0
+        "2026-12-01": 499.0,
+        "2026-12-02": 499.0
       },
       "low_price": 359.0,
       "ph_ean": "0194644178093",
-      "rating": 4.2,
-      "synced": "2026-12-01",
+      "rating": 4.3,
+      "synced": "2026-12-02",
       "prev_price": 359.0,
       "prev_date": "2026-11-30"
     },
@@ -307,17 +313,18 @@
       "image": "https://media.s-bol.com/Y9YjorNoMBk9/1wYW0go/550x708.jpg",
       "ph": {
         "2026-11-30": 379.99,
-        "2026-12-01": 379.99
+        "2026-12-01": 379.99,
+        "2026-12-02": 379.99
       },
       "low_price": 379.99,
       "ph_ean": "6941812768556",
       "rating": 4.3,
-      "synced": "2026-12-01"
+      "synced": "2026-12-02"
     },
     {
       "brand": "Roborock",
       "name": "QV 35A",
-      "price": 399.0,
+      "price": 389.0,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -346,14 +353,15 @@
       "image": "https://media.s-bol.com/3n3DLL4lMMrR/rkxV5NL/550x643.jpg",
       "ph": {
         "2026-11-30": 329.99,
-        "2026-12-01": 399.0
+        "2026-12-01": 399.0,
+        "2026-12-02": 389.0
       },
       "low_price": 329.99,
       "ph_ean": "6936905901033",
       "rating": 4.5,
-      "synced": "2026-12-01",
-      "prev_price": 329.99,
-      "prev_date": "2026-11-30"
+      "synced": "2026-12-02",
+      "prev_price": 399.0,
+      "prev_date": "2026-12-01"
     },
     {
       "brand": "Dreame",
@@ -387,20 +395,21 @@
       "image": "https://media.s-bol.com/Qr1JlAzGjYr7/2kOZkPJ/550x685.jpg",
       "ph": {
         "2026-11-30": 289.0,
-        "2026-12-01": 289.0
+        "2026-12-01": 289.0,
+        "2026-12-02": 289.0
       },
       "low_price": 289.0,
       "ph_ean": "6976233677033",
       "rating": 4.6,
-      "synced": "2026-12-01"
+      "synced": "2026-12-02"
     },
     {
       "brand": "eufy",
       "name": "Omni C20",
-      "price": 362.0,
+      "price": 489.0,
       "score": 8.0,
       "label": null,
-      "reviews": "bol-score 4,2 van 5",
+      "reviews": "bol-score 4,3 van 5",
       "oneliner": "Maar 8,5 cm hoog met een station dat alles doet.",
       "specs": {
         "Dweil": "2 draaiende pads, 180 tpm",
@@ -426,14 +435,15 @@
       "image": "https://media.s-bol.com/gqXwkAwg2mnk/Z6oV458/550x615.jpg",
       "ph": {
         "2026-11-30": 299.0,
-        "2026-12-01": 362.0
+        "2026-12-01": 362.0,
+        "2026-12-02": 489.0
       },
       "low_price": 299.0,
       "ph_ean": "0194644209216",
-      "rating": 4.2,
-      "synced": "2026-12-01",
-      "prev_price": 299.0,
-      "prev_date": "2026-11-30"
+      "rating": 4.3,
+      "synced": "2026-12-02",
+      "prev_price": 362.0,
+      "prev_date": "2026-12-01"
     }
   ],
   "guide": [
