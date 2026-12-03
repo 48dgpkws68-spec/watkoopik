@@ -585,3 +585,15 @@ Elke avond kiest de verbeterronde 1 tot 3 verbeteringen op basis van Umami, Sear
 - Checks: bol_sync 14, claim_check --fix, prijsgrens site-breed 51 naar 37 (23 gidsen), check_links 0 fout, build 340 gidsen.
 - Idee voor later: Xiaomi A Pro 65 levert pas 15 december; Horizon 55HQ8560U/D (399) en IdeaPad 15ABR8 (729) zitten tegen de grens; tv 55 onder 400 terug naar 10 als grote merken zakken.
 - Voor Nick: niets.
+
+## 2026-12-03 (groeimotor C1 vierde ronde, prijsgrens ChatGPT-gidsen)
+- Gemeten: alle wissels en kandidaten live via de bol API (prijs, aanbod, levertijd, specs). Gekozen op ChatGPT-bezoek uit groeimotor/chatgpt.json: kunstkerstboom 210 onder 100 (9), donzen dekbed onder 200 (5), luchtreiniger onder 100 (5), dashcam onder 100 (5), tv 43 inch onder 400 (4), smartphone onder 200 (4), videodeurbel onder 50 (3).
+- Kunstkerstboom 210 onder 100: Royal Christmas Dakota (139) vervangen door Nordlandia 210 cm (63,95, 770 takken); takken-alinea in de gids aangepast.
+- Donzen dekbed onder 200: Ten Cate 90/10 (219,95), Linolux Nature Canada (219) en Nordic Paradise Comfort 240x220 (210) vervangen door Apollo 4-seizoenen 70% (179), Eleganzzz All Year 90% (159) en Nordic Paradise Comfort 140x200 (145). Emperor nu Beste keuze, sleepling prijs-kwaliteit; verdict, FAQ, NOMITE-, was- en warmteklasse-teksten herschreven.
+- Luchtreiniger onder 100: Coway Airmega 100 (124,99) vervangen door Coway Airmega 50 (79,99). Philips PureProtect 700 nu Beste keuze, Dynter AirPure Plus Beste premium; verdict, FAQ, CADR- en filterkosten-tekst bijgewerkt.
+- Dashcam onder 100: VIOFO A119 V3 (104,95, ook andere EAN 100,46) vervangen door 70mai A500S (94,10, nu nr. 1); gps-, parkeer- en sd-kaartteksten en Mio-tekst aangepast.
+- Tv 43 inch onder 400: Philips 43PQS8501 (438), Samsung UE43M74H (429) en Philips 43PUS8001 (449) vervangen door Hisense 43E7Q PRO (399,95, 144 Hz, Beste premium), Samsung UE43U8070F (399) en LG 43UA73006LA (376). Ambilight-, Mini LED- en 144 Hz-teksten herschreven: Ambilight zit op 43 inch nu boven 400.
+- Smartphone onder 200: Galaxy A17 4G naar leverbare EAN van 189 (zwart, 1 jaar extra garantie; lichtblauw was 204). Videodeurbel onder 50: Nedis-prijs ververst naar 49,30.
+- Checks: bol_sync 11, check_guide OK (7 gidsen), claim_check --fix, prijsgrens site-breed 37 naar 26 (17 gidsen), check_links 0 fout.
+- Idee voor later: videodeurbel onder 50 (EZVIZ DB2 Pro 59,99, Ring 69,99: onder 50 alleen onbekende merken), Hisense 43E7Q PRO staat op 399,95 en levert in 1 tot 2 weken, Nedis 49,30 tegen de grens; topper en winterdekbed onder 100 (elk 2 breuken) zijn de volgende ChatGPT-gidsen.
+- Voor Nick: niets.
