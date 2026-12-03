@@ -564,3 +564,13 @@ Elke avond kiest de verbeterronde 1 tot 3 verbeteringen op basis van Umami, Sear
 - Gedaan: dweilrobot onder 400: 5 van 6 te dure robots vervangen (Deebot T50 Omni Gen3 nu nr. 1, MOVA E40/E30 Ultra, Deebot X9 Pro Omni, T30e Omni), eufy C20 nu 299; onder 300: Q10 PF+ naar EAN van 199,99. Prijsgrens nu 70 in 35 gidsen.
 - Idee voor later: beste-tv-onder-500-euro (4 breuken, zusgids), laptop onder 750 (plek 1 949), luchtreiniger onder 100 (plek 1 124,99), dashcam onder 100 plek 1; check_stock in achtergrond draaien; Deebot X9 Pro Omni heeft bol 3,8.
 - Voor Nick: niets.
+
+## 2026-12-03 (groeimotor C1 vervolg, prijsgrens ChatGPT-gidsen)
+- Gemeten: alle producten en kandidaten in cadeau voor hem onder 50, tv 65 inch onder 1000, tv onder 1000, tv onder 400 en tv onder 300 live via de bol API (prijs, aanbod, levertijd). Let op: bol_sync laat de oude prijs staan als er geen aanbod is, dus leverbaarheid altijd met een losse offer-check meten.
+- Tv onder 400: Hisense 55E7S (549), 50E7S (440) en Philips 50PQS7801 (429) vervangen door Hisense 43E7S (359, nu Beste keuze), Hyundai QLED 55 inch (379,99) en Samsung UE50U8072F (369). TCL 50P61K nu prijs-kwaliteit. Verdict, keuzehulp, gids en FAQ herschreven.
+- Tv onder 1000: LG B6 OLED55B6ELC (Beste keuze, geen aanbod), Philips 55OLED761 (1.099) en Hisense 65E7S PRO (geen aanbod) vervangen door LG C5 OLED48C56LB (799), LG 55QNED86B6B (799) en Philips 65PUS8001 (699). Samsung UE65M82H (849) nu nr. 1, Samsung 55R86H Beste premium.
+- Tv 65 inch onder 1000: TCL 65Q7D Pro (1.399), Hisense 65E7S PRO en Philips 65PQS8501 (beide geen aanbod) vervangen door TCL 65P79L (799), Philips 65PUS8001 (699) en Sharp 65JP7265E (579). Philips 65PQS8601 nu Beste premium.
+- Cadeau voor hem onder 50: alles leverbaar en onder 50, geen wissel. Black Friday-teksten vervangen door Sinterklaas-levering; OneBlade 360 levert pas 15 december (in tekst en FAQ). Tv onder 300: FAQ over 4K en 50 inch op prijzen van vandaag gezet.
+- Checks: check_guide OK (5 gidsen), claim_check --fix (43 scores gelijkgezet), prijsgrens site-breed 56 naar 51 (28 gidsen), check_links 0 fout, build 340 gidsen.
+- Idee voor later: tv 55 inch onder 400 (4 breuken), tv 65 onder 600 (3), laptop onder 750 (3), smartphone onder 400/500; LG C5 55 inch staat op 999 en kan zo boven 1000 schieten.
+- Voor Nick: niets.
