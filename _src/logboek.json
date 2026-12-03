@@ -1874,14 +1874,44 @@
     "paar": true,
     "waarom": "niet meer leverbaar bij bol",
     "bron": "data"
+   },
+   {
+    "d": "2026-12-03",
+    "t": "vervangen",
+    "uit": "LG B6 OLED55B6ELC",
+    "in": "LG C5 OLED48C56LB 48 inch",
+    "plek": 4,
+    "paar": false,
+    "waarom": "niet meer leverbaar bij bol",
+    "bron": "data"
+   },
+   {
+    "d": "2026-12-03",
+    "t": "vervangen",
+    "uit": "Philips 55OLED761",
+    "in": "LG 55QNED86B6B",
+    "plek": 5,
+    "paar": false,
+    "waarom": "kost bij bol nu 1.099 euro, boven de grens van 1000",
+    "bron": "data"
+   },
+   {
+    "d": "2026-12-03",
+    "t": "vervangen",
+    "uit": "Hisense 65E7S PRO",
+    "in": "Philips 65PUS8001/12",
+    "plek": 7,
+    "paar": true,
+    "waarom": "niet meer leverbaar bij bol",
+    "bron": "data"
    }
   ],
-  "_tot": "7fee6658f9a904836c9552c50ae4f570baee3aae",
+  "_tot": "9ea982b3f99dd2089670e0b19c63b756d4a8fe07",
   "_ps": [
    {
-    "brand": "LG",
-    "name": "B6 OLED55B6ELC",
-    "ean": "8806096768433"
+    "brand": "Samsung",
+    "name": "UE65M82H",
+    "ean": "8806099134341"
    },
    {
     "brand": "Hisense",
@@ -1889,19 +1919,19 @@
     "ean": "6942351434582"
    },
    {
-    "brand": "Philips",
-    "name": "55OLED761",
-    "ean": "8718863052037"
-   },
-   {
     "brand": "Samsung",
     "name": "55R86H",
     "ean": "8806099136161"
    },
    {
-    "brand": "Samsung",
-    "name": "UE65M82H",
-    "ean": "8806099134341"
+    "brand": "LG",
+    "name": "C5 OLED48C56LB 48 inch",
+    "ean": "8806096353936"
+   },
+   {
+    "brand": "LG",
+    "name": "55QNED86B6B",
+    "ean": "8806096694138"
    },
    {
     "brand": "LG",
@@ -1909,9 +1939,9 @@
     "ean": "8806096361948"
    },
    {
-    "brand": "Hisense",
-    "name": "65E7S PRO",
-    "ean": "6942351432595"
+    "brand": "Philips",
+    "name": "65PUS8001/12",
+    "ean": "8718863051733"
    },
    {
     "brand": "TCL",
@@ -2608,7 +2638,7 @@
     "bron": "data"
    }
   ],
-  "_tot": "7fee6658f9a904836c9552c50ae4f570baee3aae",
+  "_tot": "9ea982b3f99dd2089670e0b19c63b756d4a8fe07",
   "_ps": [
    {
     "brand": "Hisense",
@@ -2715,7 +2745,7 @@
     "bron": "data"
    }
   ],
-  "_tot": "7fee6658f9a904836c9552c50ae4f570baee3aae",
+  "_tot": "9ea982b3f99dd2089670e0b19c63b756d4a8fe07",
   "_ps": [
    {
     "brand": "Royal Christmas",
