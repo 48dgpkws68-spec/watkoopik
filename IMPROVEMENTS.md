@@ -555,3 +555,12 @@ Elke avond kiest de verbeterronde 1 tot 3 verbeteringen op basis van Umami, Sear
 - Gedaan: gaming stoel onder 200: Ruya Fabric door SENSE7 Spellcaster, Corsair TC100 door Huzaro Combat 7.0 (premium). Tv 50 inch onder 400 (ChatGPT-toppagina): Hisense 50E7S, LG 50NU850B6LA en Philips 50PQS7801 door Samsung UE50U8072F, UE50U8072H en UE50CU7172; TCL 50P61K nu nr. 1. Wissels gelogd. Prijsgrens nu 72 in 36 gidsen. Verwacht: geen misleidende "onder X"-lijsten op druk bezochte pagina's.
 - Idee voor later: Q10 PF+ (199,99) en UE50U7090H (399) zitten op de grens; Ruya-tekst noemt 149 bij data 198 nalopen; check_stock draaien (gaf nu niets); resterende 72 prijsgrensbreuken, tv-gidsen eerst; 3 reviewclaims in sinterklaas-schoencadeautjes en cadeau thuiswerkers.
 - Voor Nick: niets.
+
+## 2026-12-02 (avond, verbeterronde)
+- Signalen: Umami 7 dagen 711 bezoekers, 1.313 weergaven, bounce 43%; top homepage 64, kunstkerstboom 210 cm 26, smartphone onder 300 14; bronnen watkoopik.com 39, chatgpt.com 11, google 4. bol-klik 444 (podium 296, tabel 121; plek 1 220), amazon-klik 38; meest geklikt kerstbomen en LG 55QNED84A6C.
+- Signalen: Search Console niet bekeken; bol-cijfers: niet automatisch beschikbaar. build OK 340 gidsen, check_links 0 fout (2.905), prijsgrens 83 in 39 gidsen bij start, reviewclaims 64 (na fixes 12). check_stock (achteraf klaar): 25 kapotte koopknoppen, o.a. tv onder 1500 plek 2 (LG B6 65), TCL 65P71K in 2 gidsen; volgende ronde eerst.
+- Signalen: social 8/8 top 5 maar 5x WORDT VERNIEUWD, dus herplan 8 (nu 8/8 klopt, vooral kerstbomen); contactbladen overgeslagen.
+- Gedaan: gaming-tv onder 500 en qled-tv onder 500: Hisense 50E7S PRO, 55E7S PRO en 55E7S (549 tot 599) vervangen door Hisense 50E7S, Xiaomi TV A Pro 43 en Philips 50PQS7801; teksten en labels herschreven, wissels gelogd. Verwacht: eerlijke lijsten op gidsen met bol-kliks.
+- Gedaan: dweilrobot onder 400: 5 van 6 te dure robots vervangen (Deebot T50 Omni Gen3 nu nr. 1, MOVA E40/E30 Ultra, Deebot X9 Pro Omni, T30e Omni), eufy C20 nu 299; onder 300: Q10 PF+ naar EAN van 199,99. Prijsgrens nu 70 in 35 gidsen.
+- Idee voor later: beste-tv-onder-500-euro (4 breuken, zusgids), laptop onder 750 (plek 1 949), luchtreiniger onder 100 (plek 1 124,99), dashcam onder 100 plek 1; check_stock in achtergrond draaien; Deebot X9 Pro Omni heeft bol 3,8.
+- Voor Nick: niets.

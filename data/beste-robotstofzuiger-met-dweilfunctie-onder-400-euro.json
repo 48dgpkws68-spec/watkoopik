@@ -33,7 +33,7 @@
     {
       "brand": "Ecovacs",
       "name": "Deebot T50 Omni Gen3",
-      "price": 326.99,
+      "price": 314.99,
       "score": 9.2,
       "label": "Beste keuze",
       "ean": "6979463770543",
@@ -62,12 +62,15 @@
       "url": "https://www.bol.com/nl/nl/p/ecovacs-deebot-t50-omni-gen3-0-26-l-wit/9300000318342723/",
       "image": "https://media.s-bol.com/jDQP7xPKqYYW/l5ZWjWr/550x537.jpg",
       "ph": {
-        "2026-12-02": 326.99
+        "2026-12-02": 326.99,
+        "2026-12-03": 314.99
       },
-      "low_price": 326.99,
+      "low_price": 314.99,
       "ph_ean": "6979463770543",
       "rating": 5.0,
-      "synced": "2026-12-02"
+      "synced": "2026-12-03",
+      "prev_price": 326.99,
+      "prev_date": "2026-12-02"
     },
     {
       "brand": "Dreame",
@@ -102,10 +105,11 @@
       "ph_ean": "6979181922231",
       "rating": 4.6,
       "ph": {
-        "2026-12-02": 399.0
+        "2026-12-02": 399.0,
+        "2026-12-03": 399.0
       },
       "low_price": 399.0,
-      "synced": "2026-12-02"
+      "synced": "2026-12-03"
     },
     {
       "brand": "MOVA",
@@ -138,12 +142,13 @@
       "url": "https://www.bol.com/nl/nl/p/mova-e40-ultra-robotstofzuiger-en-dweil-19-000-pa-zuigkracht-automatisch-leegstation-met-hete-lucht-drogen-slimme-navigatie-tapijtherkenning/9300000237327319/",
       "image": "https://media.s-bol.com/RG3Zon6kNj8R/xGoVA4q/550x635.jpg",
       "ph": {
-        "2026-12-02": 309.0
+        "2026-12-02": 309.0,
+        "2026-12-03": 309.0
       },
       "low_price": 309.0,
       "ph_ean": "6977728945088",
       "rating": 4.8,
-      "synced": "2026-12-02"
+      "synced": "2026-12-03"
     },
     {
       "brand": "Ecovacs",
@@ -176,12 +181,13 @@
       "url": "https://www.bol.com/nl/nl/p/deebot-x9-pro-omni-black-eu/9300000229889617/",
       "image": "https://media.s-bol.com/NmVNl3WMqJy8/Elqwn4Y/550x652.jpg",
       "ph": {
-        "2026-12-02": 348.0
+        "2026-12-02": 348.0,
+        "2026-12-03": 348.0
       },
       "low_price": 348.0,
       "ph_ean": "6970135036400",
       "rating": 3.8,
-      "synced": "2026-12-02"
+      "synced": "2026-12-03"
     },
     {
       "brand": "Xiaomi",
@@ -216,10 +222,11 @@
       "ph_ean": "6941812768556",
       "rating": 4.3,
       "ph": {
-        "2026-12-02": 379.99
+        "2026-12-02": 379.99,
+        "2026-12-03": 379.99
       },
       "low_price": 379.99,
-      "synced": "2026-12-02"
+      "synced": "2026-12-03"
     },
     {
       "brand": "Roborock",
@@ -254,10 +261,11 @@
       "ph_ean": "6936905901033",
       "rating": 4.5,
       "ph": {
-        "2026-12-02": 389.0
+        "2026-12-02": 389.0,
+        "2026-12-03": 389.0
       },
       "low_price": 389.0,
-      "synced": "2026-12-02"
+      "synced": "2026-12-03"
     },
     {
       "brand": "Dreame",
@@ -292,15 +300,16 @@
       "ph_ean": "6976233677033",
       "rating": 4.6,
       "ph": {
-        "2026-12-02": 289.0
+        "2026-12-02": 289.0,
+        "2026-12-03": 289.0
       },
       "low_price": 289.0,
-      "synced": "2026-12-02"
+      "synced": "2026-12-03"
     },
     {
       "brand": "Ecovacs",
       "name": "Deebot T30e Omni",
-      "price": 271.99,
+      "price": 243.99,
       "score": 8.3,
       "label": null,
       "ean": "6979463770871",
@@ -327,11 +336,14 @@
       "url": "https://www.bol.com/nl/nl/p/ecovacs-deebot-t30e-omni-black/9300000269457540/",
       "image": "https://media.s-bol.com/1JLVDDVy4JJ3/79xmMyj/550x645.jpg",
       "ph": {
-        "2026-12-02": 271.99
+        "2026-12-02": 271.99,
+        "2026-12-03": 243.99
       },
-      "low_price": 271.99,
+      "low_price": 243.99,
       "ph_ean": "6979463770871",
-      "synced": "2026-12-02"
+      "synced": "2026-12-03",
+      "prev_price": 271.99,
+      "prev_date": "2026-12-02"
     },
     {
       "brand": "eufy",
@@ -366,10 +378,11 @@
       "ph_ean": "0194644209216",
       "rating": 4.3,
       "ph": {
-        "2026-12-02": 299.0
+        "2026-12-02": 299.0,
+        "2026-12-03": 299.0
       },
       "low_price": 299.0,
-      "synced": "2026-12-02"
+      "synced": "2026-12-03"
     },
     {
       "brand": "MOVA",
@@ -401,12 +414,13 @@
       "url": "https://www.bol.com/nl/nl/p/mova-e30-ultra-robotstofzuiger-met-dweilfunctie-automatisch-ledigen-zelfreinigende-dweil/9300000186828644/",
       "image": "https://media.s-bol.com/mz0q2v5m5JzA/Dk2111x/550x781.jpg",
       "ph": {
-        "2026-12-02": 249.0
+        "2026-12-02": 249.0,
+        "2026-12-03": 249.0
       },
       "low_price": 249.0,
       "ph_ean": "6976233679983",
       "rating": 4.7,
-      "synced": "2026-12-02"
+      "synced": "2026-12-03"
     }
   ],
   "guide": [

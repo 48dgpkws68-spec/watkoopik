@@ -33,7 +33,7 @@
     {
       "brand": "Leifheit",
       "name": "CleanTenso Power",
-      "price": 74.99,
+      "price": 76.99,
       "score": 9.0,
       "label": "Beste keuze",
       "reviews": "bol-score 4,5 van 5",
@@ -69,18 +69,19 @@
         "2026-11-29": 85.0,
         "2026-11-30": 85.0,
         "2026-12-01": 85.0,
-        "2026-12-02": 74.99
+        "2026-12-02": 74.99,
+        "2026-12-03": 76.99
       },
       "low_price": 74.99,
       "ph_ean": "4006501119407",
-      "synced": "2026-12-02",
-      "prev_price": 85.0,
-      "prev_date": "2026-12-01"
+      "synced": "2026-12-03",
+      "prev_price": 74.99,
+      "prev_date": "2026-12-02"
     },
     {
       "brand": "Vileda",
       "name": "Steam",
-      "price": 85.0,
+      "price": 86.0,
       "score": 8.8,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,6 van 5",
@@ -116,13 +117,14 @@
         "2026-11-29": 59.59,
         "2026-11-30": 59.59,
         "2026-12-01": 85.0,
-        "2026-12-02": 85.0
+        "2026-12-02": 85.0,
+        "2026-12-03": 86.0
       },
       "low_price": 59.59,
       "ph_ean": "4023103181267",
-      "synced": "2026-12-02",
-      "prev_price": 59.59,
-      "prev_date": "2026-11-30"
+      "synced": "2026-12-03",
+      "prev_price": 85.0,
+      "prev_date": "2026-12-02"
     },
     {
       "brand": "Techweise",
@@ -162,18 +164,19 @@
         "2026-11-29": 79.95,
         "2026-11-30": 79.95,
         "2026-12-01": 139.95,
-        "2026-12-02": 89.95
+        "2026-12-02": 89.95,
+        "2026-12-03": 89.95
       },
       "low_price": 79.95,
       "ph_ean": "8721008952079",
-      "synced": "2026-12-02",
+      "synced": "2026-12-03",
       "prev_price": 139.95,
       "prev_date": "2026-12-01"
     },
     {
       "brand": "Kymo",
       "name": "9 in 1 Stoomreiniger en Handstomer",
-      "price": 77.88,
+      "price": 74.95,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -209,18 +212,19 @@
         "2026-11-29": 79.95,
         "2026-11-30": 79.95,
         "2026-12-01": 79.95,
-        "2026-12-02": 77.88
+        "2026-12-02": 77.88,
+        "2026-12-03": 74.95
       },
-      "low_price": 77.88,
+      "low_price": 74.95,
       "ph_ean": "8720892148391",
-      "synced": "2026-12-02",
-      "prev_price": 79.95,
-      "prev_date": "2026-12-01"
+      "synced": "2026-12-03",
+      "prev_price": 77.88,
+      "prev_date": "2026-12-02"
     },
     {
       "brand": "Vileda",
       "name": "Steam Plus",
-      "price": 71.99,
+      "price": 70.28,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -256,13 +260,14 @@
         "2026-11-29": 68.0,
         "2026-11-30": 68.0,
         "2026-12-01": 68.0,
-        "2026-12-02": 71.99
+        "2026-12-02": 71.99,
+        "2026-12-03": 70.28
       },
       "low_price": 68.0,
       "ph_ean": "4023103229716",
-      "synced": "2026-12-02",
-      "prev_price": 68.0,
-      "prev_date": "2026-12-01"
+      "synced": "2026-12-03",
+      "prev_price": 71.99,
+      "prev_date": "2026-12-02"
     },
     {
       "brand": "Kymo",
@@ -302,11 +307,12 @@
         "2026-11-29": 79.95,
         "2026-11-30": 79.95,
         "2026-12-01": 79.95,
-        "2026-12-02": 79.95
+        "2026-12-02": 79.95,
+        "2026-12-03": 79.95
       },
       "low_price": 79.95,
       "ph_ean": "8721161662082",
-      "synced": "2026-12-02",
+      "synced": "2026-12-03",
       "prev_price": 89.95,
       "prev_date": "2026-11-27"
     },
@@ -349,11 +355,12 @@
         "2026-11-29": 49.95,
         "2026-11-30": 49.95,
         "2026-12-01": 49.95,
-        "2026-12-02": 49.95
+        "2026-12-02": 49.95,
+        "2026-12-03": 49.95
       },
       "low_price": 49.95,
       "ph_ean": "8720892148353",
-      "synced": "2026-12-02"
+      "synced": "2026-12-03"
     },
     {
       "brand": "ProfiCare",
@@ -391,12 +398,13 @@
         "2026-11-29": 39.95,
         "2026-11-30": 39.95,
         "2026-12-01": 39.95,
-        "2026-12-02": 39.95
+        "2026-12-02": 39.95,
+        "2026-12-03": 39.95
       },
       "low_price": 39.95,
       "ph_ean": "4006160309300",
       "rating": 5.0,
-      "synced": "2026-12-02"
+      "synced": "2026-12-03"
     },
     {
       "brand": "Ariete",
@@ -404,7 +412,7 @@
       "price": 46.91,
       "score": 8.1,
       "label": null,
-      "reviews": "bol-score 5,0 van 5",
+      "reviews": "bol-score 4,5 van 5",
       "oneliner": "Goedkoopste stoommop hier: 1.300 watt en 2,1 kg.",
       "specs": {
         "Type": "Stoommop",
@@ -427,7 +435,7 @@
       "ideal": "Wie een klein appartement met harde vloeren heeft en zo min mogelijk wil uitgeven.",
       "text": "De Ariete Easy Steam 4179/01 is de goedkoopste stoommop in deze lijst. Hij heeft 1.300 watt en een afneembaar reservoir van 0,35 liter. Volgens Ariete is de stoom na 25 seconden klaar en stoom je ongeveer 18 minuten door. Een lampje kleurt rood tijdens het opwarmen en blauw als hij klaar is. De behuizing kantelt 180 graden, zodat je onder de bank en het bed komt. Hij weegt 2,1 kg en een opzetstuk voor tapijt zit erbij.\n\nVoor 50,33 euro lever je wel wat in. Het snoer is 4 meter, het kortste van de stoommops hier, dus in een grote kamer wissel je van stopcontact. Er zit één doek bij en geen reserve. Een stoomregeling noemt Ariete niet en een stoomdruk ook niet. De opwarmtijd in de tabel van bol (0,25 seconde) is een invulfout: bedoeld is 25 seconden. Ariete zegt dat stoom tot 99,9 procent van de ziektekiemen verwijdert. Dat is een claim van de fabrikant. Bij bol staat hij op een 5,0. Bol toont niet hoeveel kopers daarvoor hebben gestemd.",
       "ean": "8003705124431",
-      "rating": 5.0,
+      "rating": 4.5,
       "bol_title": "Ariete 4179/01 Easy Steam - Steam Mop - elektrische dweil - stoomreiniger - voor harde vloeren en tapijt",
       "url": "https://www.bol.com/nl/nl/p/ariete-4179-01-easy-steam-steam-mop-elektrische-dweil-stoomreiniger-voor-harde-vloeren-en-tapijt/9300000240559430/",
       "image": "https://media.s-bol.com/goX724D3vxnr/GZWXpxL/359x840.jpg",
@@ -437,18 +445,19 @@
         "2026-11-29": 50.33,
         "2026-11-30": 50.33,
         "2026-12-01": 46.91,
-        "2026-12-02": 46.91
+        "2026-12-02": 46.91,
+        "2026-12-03": 46.91
       },
       "low_price": 46.91,
       "ph_ean": "8003705124431",
-      "synced": "2026-12-02",
+      "synced": "2026-12-03",
       "prev_price": 50.33,
       "prev_date": "2026-11-30"
     },
     {
       "brand": "Kärcher",
       "name": "SC 1 EasyFix",
-      "price": 92.0,
+      "price": 92.99,
       "score": 8.0,
       "label": null,
       "reviews": "bol-score 3,4 van 5",
@@ -483,13 +492,14 @@
         "2026-11-29": 89.99,
         "2026-11-30": 89.99,
         "2026-12-01": 92.0,
-        "2026-12-02": 92.0
+        "2026-12-02": 92.0,
+        "2026-12-03": 92.99
       },
       "low_price": 89.99,
       "ph_ean": "4054278975733",
-      "synced": "2026-12-02",
-      "prev_price": 89.99,
-      "prev_date": "2026-11-30"
+      "synced": "2026-12-03",
+      "prev_price": 92.0,
+      "prev_date": "2026-12-02"
     }
   ],
   "guide": [

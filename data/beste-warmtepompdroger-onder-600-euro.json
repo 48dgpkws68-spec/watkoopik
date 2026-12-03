@@ -25,7 +25,7 @@
     {
       "brand": "Bosch",
       "name": "Serie 4 WTH8300LNL",
-      "price": 479.0,
+      "price": 529.0,
       "score": 9.2,
       "label": "Beste keuze",
       "reviews": "bol-score 4,9 van 5",
@@ -53,12 +53,15 @@
       "url": "https://www.bol.com/nl/nl/p/bosch-wth8300lnl-serie-4-warmtepompdroger-8-kg-energielabel-a/9300000184850328/",
       "image": "https://media.s-bol.com/mW8JmgXLWkXp/J6zXyVJ/550x769.jpg",
       "ph": {
-        "2026-12-02": 479.0
+        "2026-12-02": 479.0,
+        "2026-12-03": 529.0
       },
       "low_price": 479.0,
       "ph_ean": "4242005471188",
       "rating": 4.9,
-      "synced": "2026-12-02"
+      "synced": "2026-12-03",
+      "prev_price": 479.0,
+      "prev_date": "2026-12-02"
     },
     {
       "brand": "Beko",
@@ -91,17 +94,18 @@
       "url": "https://www.bol.com/nl/nl/p/beko-bm3t3824w-steamcure-warmtepompdroger-8-kg/9300000226669751/",
       "image": "https://media.s-bol.com/qBNYGL9MRJo7/X62zWwk/550x826.jpg",
       "ph": {
-        "2026-12-02": 479.0
+        "2026-12-02": 479.0,
+        "2026-12-03": 479.0
       },
       "low_price": 479.0,
       "ph_ean": "8690842722936",
       "rating": 4.8,
-      "synced": "2026-12-02"
+      "synced": "2026-12-03"
     },
     {
       "brand": "AEG",
       "name": "7000 Serie TR7386T4B",
-      "price": 599.0,
+      "price": 649.0,
       "score": 9.1,
       "label": "Beste premium",
       "reviews": "bol-score 4,5 van 5",
@@ -129,12 +133,15 @@
       "url": "https://www.bol.com/nl/nl/p/aeg-tr7386t4b-7000-serie-sensidry-wasdroger-warmtepompdroger-8-kg/9300000165390038/",
       "image": "https://media.s-bol.com/JRW1wZpkzgoD/rPLZRB/550x772.jpg",
       "ph": {
-        "2026-12-02": 599.0
+        "2026-12-02": 599.0,
+        "2026-12-03": 649.0
       },
       "low_price": 599.0,
       "ph_ean": "7333394037080",
       "rating": 4.5,
-      "synced": "2026-12-02"
+      "synced": "2026-12-03",
+      "prev_price": 599.0,
+      "prev_date": "2026-12-02"
     },
     {
       "brand": "Samsung",
@@ -167,12 +174,13 @@
       "url": "https://www.bol.com/nl/nl/p/samsung-dv9udg52a0ahen-wasdroger-warmtepompdroger-9kg-wit/9300000223703074/",
       "image": "https://media.s-bol.com/n0WmBp7jGWzl/ADYEGn3/550x773.jpg",
       "ph": {
-        "2026-12-02": 597.99
+        "2026-12-02": 597.99,
+        "2026-12-03": 597.99
       },
       "low_price": 597.99,
       "ph_ean": "8806097064763",
       "rating": 4.7,
-      "synced": "2026-12-02"
+      "synced": "2026-12-03"
     },
     {
       "brand": "Hisense",
@@ -205,12 +213,13 @@
       "url": "https://www.bol.com/nl/nl/p/hisense-3s-serie-dh3s802bw2-wasdroger-met-a-energielabel-warmtepompdroger-8kg-connectlife-trommelverlichting-autodry-allergy-care/9300000182888258/",
       "image": "https://media.s-bol.com/BG114YAWqxON/ER10m6K/550x770.jpg",
       "ph": {
-        "2026-12-02": 529.0
+        "2026-12-02": 529.0,
+        "2026-12-03": 529.0
       },
       "low_price": 529.0,
       "ph_ean": "6901101829634",
       "rating": 4.9,
-      "synced": "2026-12-02"
+      "synced": "2026-12-03"
     },
     {
       "brand": "Samsung",
@@ -243,12 +252,13 @@
       "url": "https://www.bol.com/nl/nl/p/samsung-dv8udg52b0ae-quickdry-35min-warmtepompdroger-8-kg/9300000301608913/",
       "image": "https://media.s-bol.com/qvv9pBKoJ3yp/0Vzq7Dv/550x771.jpg",
       "ph": {
-        "2026-12-02": 549.0
+        "2026-12-02": 549.0,
+        "2026-12-03": 549.0
       },
       "low_price": 549.0,
       "ph_ean": "8806099109899",
       "rating": 5.0,
-      "synced": "2026-12-02"
+      "synced": "2026-12-03"
     },
     {
       "brand": "Bosch",
@@ -281,11 +291,12 @@
       "url": "https://www.bol.com/nl/nl/p/bosch-wth8520cnl-serie-4-wasdroger-warmtepompdroger-8-kg-wit/9300000398635968/",
       "image": "https://media.s-bol.com/mvkw7pQwwVO3/gpx16Pl/550x768.jpg",
       "ph": {
-        "2026-12-02": 537.77
+        "2026-12-02": 537.77,
+        "2026-12-03": 537.77
       },
       "low_price": 537.77,
       "ph_ean": "4242005469161",
-      "synced": "2026-12-02"
+      "synced": "2026-12-03"
     },
     {
       "brand": "Inventum",
@@ -318,12 +329,13 @@
       "url": "https://www.bol.com/nl/nl/p/inventum-vdw8030b-warmtepompdroger-8kg-14-programma-s-uv-licht-energieklasse-a-66-db-wasdroger-zwart/9300000159437531/",
       "image": "https://media.s-bol.com/mjZZJPX2jm2O/lYx9xx5/550x778.jpg",
       "ph": {
-        "2026-12-02": 555.0
+        "2026-12-02": 555.0,
+        "2026-12-03": 555.0
       },
       "low_price": 555.0,
       "ph_ean": "8712876130126",
       "rating": 4.3,
-      "synced": "2026-12-02"
+      "synced": "2026-12-03"
     },
     {
       "brand": "Everglades",
@@ -356,12 +368,13 @@
       "url": "https://www.bol.com/nl/nl/p/everglades-evhp7056dg-warmtepompdroger-titanium-gray-d-klasse-109kwh-7kg-15-programma-s-einduitstel-5-jaar-garantie/9300000256584347/",
       "image": "https://media.s-bol.com/o5rOExJY01QX/oQRJqjk/550x752.jpg",
       "ph": {
-        "2026-12-02": 429.0
+        "2026-12-02": 429.0,
+        "2026-12-03": 429.0
       },
       "low_price": 429.0,
       "ph_ean": "8717458509550",
       "rating": 4.8,
-      "synced": "2026-12-02"
+      "synced": "2026-12-03"
     },
     {
       "brand": "Sharp",
@@ -390,16 +403,17 @@
       "ideal": "Wie voor zo weinig mogelijk geld een warmtepompdroger van 8 kilo wil.",
       "text": "De Sharp KDNHA8S6PWEBX is met minder dan 380 euro de goedkoopste manier om een warmtepompdroger van 8 kilo in huis te halen. Je krijgt 15 programma's, een vochtsensor en LED-verlichting in de trommel. Dat laatste zie je in deze prijsklasse zelden. Voor wie van een oude condens- of luchtafvoerdroger overstapt, is ook deze goedkoopste warmtepompdroger al flink zuiniger.\n\nHet energielabel is wel E, het laagste in deze lijst. Ten opzichte van de Beko met label C verbruikt hij per jaar merkbaar meer stroom. Bij een paar beurten per week loopt dat over tien jaar op tot een bedrag dat het prijsverschil van ruim 100 euro grotendeels opeet. Droog je weinig, dan maakt dat minder uit. Kopers op bol geven hem een hoge score en zijn tevreden over de droogkwaliteit. Als budgetkeuze voor een klein gebruik is hij prima. Droog je dagelijks, dan is de Beko op termijn voordeliger.",
       "ean": "4550556199124",
-      "bol_title": "Sharp KDNHA8S6PWEBX- warmtepomp droger - 8 kg - energie label E - 15 programma’s - LED binnenverlichting - wit",
+      "bol_title": "Sharp KDNHA8S6PWEBX- warmtepomp droger – 8 kg – energie label E – 15 programma’s – LED binnenverlichting – wit",
       "url": "https://www.bol.com/nl/nl/p/sharp-kdnha8s6pwebx-warmtepomp-droger-8-kg-energie-label-e-15-programma-s-led-binnenverlichting-wit/9300000262510115/",
       "image": "https://media.s-bol.com/KpyXLpjPNLkx/lOBoJDV/550x781.jpg",
       "ph": {
-        "2026-12-02": 376.77
+        "2026-12-02": 376.77,
+        "2026-12-03": 376.77
       },
       "low_price": 376.77,
       "ph_ean": "4550556199124",
       "rating": 5.0,
-      "synced": "2026-12-02"
+      "synced": "2026-12-03"
     }
   ],
   "guide": [

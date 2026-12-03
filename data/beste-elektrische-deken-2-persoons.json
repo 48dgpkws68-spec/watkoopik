@@ -110,17 +110,18 @@
       "image": "https://media.s-bol.com/vGN57GN396nX/r2r0W5L/550x550.jpg",
       "ph": {
         "2026-12-01": 109.98,
-        "2026-12-02": 109.98
+        "2026-12-02": 109.98,
+        "2026-12-03": 109.98
       },
       "low_price": 109.98,
       "ph_ean": "8721161762737",
       "rating": 4.5,
-      "synced": "2026-12-02"
+      "synced": "2026-12-03"
     },
     {
       "brand": "Inventum",
       "name": "HN297V 2-persoons onderdeken 160 x 160 cm",
-      "price": 129.0,
+      "price": 135.0,
       "score": 9.0,
       "label": "Beste premium",
       "reviews": "bol-score 4,0 van 5",
@@ -150,14 +151,15 @@
       "image": "https://media.s-bol.com/mxDwLAyLoQ1E/j2KLgkW/550x550.jpg",
       "ph": {
         "2026-12-01": 135.0,
-        "2026-12-02": 129.0
+        "2026-12-02": 129.0,
+        "2026-12-03": 135.0
       },
       "low_price": 129.0,
       "ph_ean": "8712876021011",
       "rating": 4.0,
-      "synced": "2026-12-02",
-      "prev_price": 135.0,
-      "prev_date": "2026-12-01"
+      "synced": "2026-12-03",
+      "prev_price": 129.0,
+      "prev_date": "2026-12-02"
     },
     {
       "brand": "Tomado",
@@ -165,7 +167,7 @@
       "price": 39.99,
       "score": 8.8,
       "label": "Beste prijs-kwaliteit",
-      "reviews": "bol-score 4,1 van 5",
+      "reviews": "bol-score 4,2 van 5",
       "oneliner": "Twee schakelaars en automatische uitschakeling voor onder 40 euro.",
       "specs": {
         "Formaat": "160 x 140 cm",
@@ -192,12 +194,13 @@
       "image": "https://media.s-bol.com/gz3m47n3N6Oj/6XqW8AL/550x577.jpg",
       "ph": {
         "2026-12-01": 39.99,
-        "2026-12-02": 39.99
+        "2026-12-02": 39.99,
+        "2026-12-03": 39.99
       },
       "low_price": 39.99,
       "ph_ean": "8712876502701",
-      "rating": 4.1,
-      "synced": "2026-12-02"
+      "rating": 4.2,
+      "synced": "2026-12-03"
     },
     {
       "brand": "Inventum",
@@ -205,7 +208,7 @@
       "price": 79.99,
       "score": 8.7,
       "label": null,
-      "reviews": "bol-score 4,4 van 5",
+      "reviews": "bol-score 4,3 van 5",
       "oneliner": "Twee schakelaars met extra warme voetenzone per kant.",
       "specs": {
         "Formaat": "150 x 150 cm",
@@ -232,19 +235,20 @@
       "image": "https://media.s-bol.com/x30Qqx1Wrnzq/APqN8VB/550x542.jpg",
       "ph": {
         "2026-12-01": 74.99,
-        "2026-12-02": 79.99
+        "2026-12-02": 79.99,
+        "2026-12-03": 79.99
       },
       "low_price": 74.99,
       "ph_ean": "8712876020830",
-      "rating": 4.4,
-      "synced": "2026-12-02",
+      "rating": 4.3,
+      "synced": "2026-12-03",
       "prev_price": 74.99,
       "prev_date": "2026-12-01"
     },
     {
       "brand": "Inventum",
       "name": "HNL4212Z zwakstroom onderdeken 160 x 140 cm",
-      "price": 159.0,
+      "price": 152.74,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -274,12 +278,15 @@
       "image": "https://media.s-bol.com/gow5vklg9mWZ/nZk8mQY/550x543.jpg",
       "ph": {
         "2026-12-01": 159.0,
-        "2026-12-02": 159.0
+        "2026-12-02": 159.0,
+        "2026-12-03": 152.74
       },
-      "low_price": 159.0,
+      "low_price": 152.74,
       "ph_ean": "8712876020861",
       "rating": 4.3,
-      "synced": "2026-12-02"
+      "synced": "2026-12-03",
+      "prev_price": 159.0,
+      "prev_date": "2026-12-02"
     },
     {
       "brand": "DistinQ",
@@ -314,12 +321,13 @@
       "image": "https://media.s-bol.com/JBYx74PoQg12/JZnOLmK/550x405.jpg",
       "ph": {
         "2026-12-01": 69.95,
-        "2026-12-02": 69.95
+        "2026-12-02": 69.95,
+        "2026-12-03": 69.95
       },
       "low_price": 69.95,
       "ph_ean": "8720256690795",
       "rating": 4.5,
-      "synced": "2026-12-02"
+      "synced": "2026-12-03"
     },
     {
       "brand": "Auronic",
@@ -354,12 +362,13 @@
       "image": "https://media.s-bol.com/N2KzrpgWkpMz/gwZ4BG/550x559.jpg",
       "ph": {
         "2026-12-01": 42.99,
-        "2026-12-02": 42.99
+        "2026-12-02": 42.99,
+        "2026-12-03": 42.99
       },
       "low_price": 42.99,
       "ph_ean": "8720195258513",
       "rating": 4.3,
-      "synced": "2026-12-02"
+      "synced": "2026-12-03"
     },
     {
       "brand": "Tristar",
@@ -394,12 +403,13 @@
       "image": "https://media.s-bol.com/N1NQXg1OK3X2/PMNWlw/550x407.jpg",
       "ph": {
         "2026-12-01": 35.99,
-        "2026-12-02": 35.99
+        "2026-12-02": 35.99,
+        "2026-12-03": 35.99
       },
       "low_price": 35.99,
       "ph_ean": "8713016073716",
       "rating": 4.2,
-      "synced": "2026-12-02"
+      "synced": "2026-12-03"
     },
     {
       "brand": "Auronic",
@@ -434,12 +444,13 @@
       "image": "https://media.s-bol.com/Y8rWnYnRlMrW/wjzGP2M/550x430.jpg",
       "ph": {
         "2026-12-01": 99.99,
-        "2026-12-02": 99.99
+        "2026-12-02": 99.99,
+        "2026-12-03": 99.99
       },
       "low_price": 99.99,
       "ph_ean": "8721055567738",
       "rating": 4.2,
-      "synced": "2026-12-02"
+      "synced": "2026-12-03"
     },
     {
       "brand": "CoolHome",
@@ -474,12 +485,13 @@
       "image": "https://media.s-bol.com/RAK7Jg2wA4DV/oYXoo7L/550x501.jpg",
       "ph": {
         "2026-12-01": 99.0,
-        "2026-12-02": 99.0
+        "2026-12-02": 99.0,
+        "2026-12-03": 99.0
       },
       "low_price": 99.0,
       "ph_ean": "8720828479360",
       "rating": 4.6,
-      "synced": "2026-12-02"
+      "synced": "2026-12-03"
     }
   ]
 }
