@@ -456,5 +456,13 @@
     "cat": "slapen",
     "main": "beste-elektrische-deken",
     "match": "^elektrische-deken.*$"
+  },
+  {
+    "key": "weegschaal",
+    "enkel": "weegschaal",
+    "meervoud": "weegschalen",
+    "cat": "verzorging",
+    "main": "beste-weegschaal",
+    "match": "^(.*weegschaal.*)$"
   }
 ]

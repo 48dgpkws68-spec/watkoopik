@@ -417,3 +417,7 @@ Formaat: slug | cat | query | titel | emoji
 [x] Beste kerstverlichting op batterij (chatgpt-spoor 2 dec)
 [x] Beste hoofdkussen voor buikslapers (chatgpt-spoor 2 dec)
 [x] Beste matras 120x200 (chatgpt-spoor 2 dec)
+[x] beste-kunstkerstboom-met-verlichting-smal | kerst | smalle kunstkerstboom met verlichting | Beste smalle kunstkerstboom met verlichting 2026 | 🎄
+[x] beste-hoofdkussen-allergie | slapen | hoofdkussen anti allergie | Beste hoofdkussen bij allergie 2026 | 🛏️
+[x] beste-hometrainer-onder-300-euro | sport | hometrainer | Beste hometrainer onder 300 euro 2026 | 🚴
+[x] beste-slimme-weegschaal | verzorging | slimme weegschaal | Beste slimme weegschaal met lichaamsanalyse 2026 | ⚖️
