@@ -88,10 +88,11 @@
         "2026-11-30": 23.76,
         "2026-12-01": 23.76,
         "2026-12-02": 23.76,
-        "2026-12-03": 23.76
+        "2026-12-03": 23.76,
+        "2026-12-04": 23.76
       },
       "low_price": 23.76,
-      "synced": "2026-12-03",
+      "synced": "2026-12-04",
       "ph_ean": "7611160100092",
       "rating": 4.8
     },
@@ -154,10 +155,11 @@
         "2026-11-30": 16.95,
         "2026-12-01": 16.95,
         "2026-12-02": 16.95,
-        "2026-12-03": 16.95
+        "2026-12-03": 16.95,
+        "2026-12-04": 16.95
       },
       "low_price": 16.95,
-      "synced": "2026-12-03",
+      "synced": "2026-12-04",
       "ph_ean": "6941812758663",
       "rating": 4.2
     },
@@ -212,10 +214,11 @@
         "2026-11-30": 22.0,
         "2026-12-01": 22.0,
         "2026-12-02": 22.0,
-        "2026-12-03": 22.0
+        "2026-12-03": 22.0,
+        "2026-12-04": 22.0
       },
       "low_price": 18.7,
-      "synced": "2026-12-03",
+      "synced": "2026-12-04",
       "ph_ean": "0793661519881",
       "prev_price": 22.65,
       "prev_date": "2026-11-27",
@@ -280,10 +283,11 @@
         "2026-11-30": 19.99,
         "2026-12-01": 19.99,
         "2026-12-02": 19.99,
-        "2026-12-03": 19.99
+        "2026-12-03": 19.99,
+        "2026-12-04": 19.99
       },
       "low_price": 18.89,
-      "synced": "2026-12-03",
+      "synced": "2026-12-04",
       "prev_price": 18.99,
       "prev_date": "2026-11-29",
       "ph_ean": "0810083040387",
@@ -341,17 +345,18 @@
         "2026-11-30": 23.95,
         "2026-12-01": 23.95,
         "2026-12-02": 23.95,
-        "2026-12-03": 23.95
+        "2026-12-03": 23.95,
+        "2026-12-04": 23.95
       },
       "low_price": 23.95,
-      "synced": "2026-12-03",
+      "synced": "2026-12-04",
       "ph_ean": "8006363011686",
       "rating": 4.6
     },
     {
       "brand": "Jumbo",
       "name": "Hitster Original muziekspel",
-      "price": 18.19,
+      "price": 19.0,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -381,17 +386,20 @@
       "ph": {
         "2026-12-01": 18.19,
         "2026-12-02": 18.19,
-        "2026-12-03": 18.19
+        "2026-12-03": 18.19,
+        "2026-12-04": 19.0
       },
       "low_price": 18.19,
       "ph_ean": "4060539123942",
       "rating": 4.6,
-      "synced": "2026-12-03"
+      "synced": "2026-12-04",
+      "prev_price": 18.19,
+      "prev_date": "2026-12-03"
     },
     {
       "brand": "LEGO",
       "name": "Technic Monster Jam DIGatron pull-back truck 42199",
-      "price": 23.79,
+      "price": 24.99,
       "score": 8.6,
       "label": null,
       "oneliner": "Stoere Technic-monstertruck met pull-back functie, laadschop en enorme banden.",
@@ -428,18 +436,19 @@
         "2026-11-30": 24.99,
         "2026-12-01": 24.99,
         "2026-12-02": 23.79,
-        "2026-12-03": 23.79
+        "2026-12-03": 23.79,
+        "2026-12-04": 24.99
       },
       "low_price": 19.99,
       "ph_ean": "5702017816227",
-      "synced": "2026-12-03",
-      "prev_price": 24.99,
-      "prev_date": "2026-12-01"
+      "synced": "2026-12-04",
+      "prev_price": 23.79,
+      "prev_date": "2026-12-03"
     },
     {
       "brand": "Contigo",
-      "name": "West Loop Autoseal thermosbeker 470 ml",
-      "price": 27.69,
+      "name": "West Loop Autoseal thermosbeker 470 ml Matte Black",
+      "price": 24.99,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,4 van 5",
@@ -462,26 +471,22 @@
       ],
       "ideal": "Mannen die elke dag met de fiets, trein of auto naar het werk gaan.",
       "text": "De Contigo West Loop is een thermosbeker van roestvrij staal met een inhoud van 470 milliliter. Het bekendste onderdeel is de Autoseal-deksel: je drukt op een knop om te drinken en zodra je loslaat sluit de beker zich weer. Daardoor lekt hij niet als hij in een tas omvalt. Volgens Contigo blijft koffie urenlang warm en blijft een koud drankje nog langer koel.\n\nDe beker past in de meeste bekerhouders in de auto en is met één hand te bedienen. Dat maakt hem geschikt voor de man die elke ochtend zijn koffie meeneemt naar kantoor of de bouwplaats. Kopers op bol geven hem een 4,4 van 5. Een minpunt dat vaak genoemd wordt is het schoonmaken van de deksel, die je af en toe goed moet uitspoelen. De romp was je met de hand. Voor 22,80 euro is het een praktisch cadeau dat hij dagelijks gebruikt.",
-      "ean": "0840276161049",
-      "bol_title": "Contigo West Loop Autoseal thermosbeker, roestvrijstalen isoleerbeker, koffiebeker-to-go, BPA-vrij, lekvrije beker-to-go met Easy-Clean-deksel, houdt tot 5 uur warm, 470 ml | Biscay Bay",
-      "url": "https://www.bol.com/nl/nl/p/contigo-west-loop-autoseal-thermo-mok-roestvrij-staal-geisoleerde-mok-koffie-mok-voor-onderweg-bpa-vrij-lekvrije-reis-mok-met-eenvoudig-te-reinigen-deksel-houdt-je-warm-tot-5-uur-470-ml/9300000033683679/",
-      "image": "https://media.s-bol.com/q9Nnmz4GoBj2/X3r0ml/341x840.jpg",
+      "ean": "0840276159916",
+      "bol_title": "Contigo West Loop Autoseal Thermosbeker, Isoleerbeker, 470 ml | Matte Black",
+      "url": "https://www.bol.com/nl/nl/p/contigo-westloop-drinkfles-matte-black-470ml-zwart/9200000033389508/",
+      "image": "https://media.s-bol.com/mPJj6zlLWYJE/4gzqPk/341x840.jpg",
       "ph": {
-        "2026-12-01": 22.8,
-        "2026-12-02": 27.29,
-        "2026-12-03": 27.69
+        "2026-12-04": 24.99
       },
-      "low_price": 22.8,
-      "ph_ean": "0840276161049",
+      "low_price": 24.99,
+      "ph_ean": "0840276159916",
       "rating": 4.4,
-      "synced": "2026-12-03",
-      "prev_price": 27.29,
-      "prev_date": "2026-12-02"
+      "synced": "2026-12-04"
     },
     {
       "brand": "Weber",
       "name": "Digitale thermometer",
-      "price": 27.5,
+      "price": 19.99,
       "score": 8.4,
       "label": null,
       "oneliner": "Snelle vleesthermometer om kip en steak precies goed te garen.",
@@ -537,12 +542,13 @@
         "2026-11-30": 22.99,
         "2026-12-01": 22.99,
         "2026-12-02": 27.5,
-        "2026-12-03": 27.5
+        "2026-12-03": 27.5,
+        "2026-12-04": 19.99
       },
       "low_price": 19.99,
-      "synced": "2026-12-03",
-      "prev_price": 22.99,
-      "prev_date": "2026-12-01",
+      "synced": "2026-12-04",
+      "prev_price": 27.5,
+      "prev_date": "2026-12-03",
       "ph_ean": "0077924048395",
       "rating": 4.3
     },
@@ -605,10 +611,11 @@
         "2026-11-30": 15.99,
         "2026-12-01": 15.99,
         "2026-12-02": 15.99,
-        "2026-12-03": 15.99
+        "2026-12-03": 15.99,
+        "2026-12-04": 15.99
       },
       "low_price": 15.99,
-      "synced": "2026-12-03",
+      "synced": "2026-12-04",
       "ph_ean": "8720174772405",
       "rating": 4.6
     }
@@ -666,6 +673,12 @@
     }
   ],
   "wissels": [
+    {
+      "d": "2026-12-04",
+      "uit": "Contigo West Loop Autoseal thermosbeker 470 ml",
+      "in": "Contigo West Loop Autoseal thermosbeker 470 ml Matte Black",
+      "waarom": "andere kleur kwam met 27,69 euro boven de prijsgrens van deze gids"
+    },
     {
       "d": "2026-12-01",
       "uit": "White Goblin Games Codenames partyspel",

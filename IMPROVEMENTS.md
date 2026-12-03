@@ -597,3 +597,22 @@ Elke avond kiest de verbeterronde 1 tot 3 verbeteringen op basis van Umami, Sear
 - Checks: bol_sync 11, check_guide OK (7 gidsen), claim_check --fix, prijsgrens site-breed 37 naar 26 (17 gidsen), check_links 0 fout.
 - Idee voor later: videodeurbel onder 50 (EZVIZ DB2 Pro 59,99, Ring 69,99: onder 50 alleen onbekende merken), Hisense 43E7Q PRO staat op 399,95 en levert in 1 tot 2 weken, Nedis 49,30 tegen de grens; topper en winterdekbed onder 100 (elk 2 breuken) zijn de volgende ChatGPT-gidsen.
 - Voor Nick: niets.
+
+## 2026-12-03 (avond, verbeterronde)
+- Signalen: Umami en Search Console niet bekeken (geen browser nodig, tijd naar prijsgrens); bol-cijfers: niet automatisch beschikbaar.
+- Signalen: build OK 348 gidsen, check_links 0 fout (2.967), 0 zonder foto, prijsgrens 26 in 17 gidsen bij start, reviewclaims 13. check_stock liep bij afsluiten nog (duurt >10 min), uitslag niet verwerkt.
+- Signalen: social 8/8 top 5 (2x WORDT VERNIEUWD, geen herplan nodig); contactbladen overgeslagen.
+- Gedaan: tv 55 inch onder 600: Hisense 55E8S (plek 1, nu 629) en Sony BRAVIA 2 II (659) vervangen door Hisense 55E7S (549, Beste keuze) en CHiQ M55QN9G (479, Mini LED, prijs-kwaliteit). Verdict, gids, FAQ en verouderde prijzen in teksten (55E7S PRO 599, UE55M74H 579) rechtgezet, wissels gelogd. Prijsgrens nu 24 in 16 gidsen. Verwacht: eerlijke nr. 1 op een gids met koopintentie.
+- Idee voor later: tv 50 inch onder 500 (plek 1 Hisense 50E7S PRO 549: 50E7S 440 naar nr. 1), tv 75 onder 750/1000 (plek 1 boven grens), robotstofzuiger zelflegend onder 500 (2 breuken); check_stock in de achtergrond starten aan begin van de ronde.
+- Voor Nick: niets.
+- Nagekomen: check_stock klaar: 190 kapotte koopknoppen, 67 op plek 1 tot 3 (lijst in _src/stock_top3.txt). Volgende ronde eerst plek 1 (o.a. beste-blender Ninja CB100EU).
+
+## 2026-12-04 (groeimotor C1 vijfde ronde, prijsgrens nachtrun)
+- Gemeten via de bol API (prijs, aanbod, levertijd, specs). Volgorde: topper en winterdekbed onder 100, daarna overige ChatGPT-gidsen met breuken.
+- Topper onder 100: Ella Soft 180x200 (119,99) vervangen door Coldfoam Classic koudschuim 7 cm 180x200 (67); Qualy Living Latex (169,95) door Topdek Hybride Deluxe 9 cm 160x200 (74,95). Beste premium naar Toros Bedden 9 cm; verdict, gids en FAQ over latex en 180x200 herschreven.
+- Winterdekbed onder 100: Fabiola halfdons en Terschellinger All Year van 200x200 (beide 119) naar 140x200 (89 en 79); vulgewichten, verdict, gids en FAQ aangepast.
+- Elektrische openhaard onder 300: Dimplex Emberly (319) vervangen door Dimplex Oakridge (199,99, driezijdig glas, wifi-app, Beste premium).
+- Kunstkerstboom onder 200: Nagoya 210 cm (224,95) naar Nagoya 180 cm (120). Cadeau hem onder 25: Contigo West Loop naar Matte Black (24,99). Weber thermometer (19,99) en Royal Christmas Cypress (159) zakten via bol_sync onder de grens.
+- Checks: gerichte bol_sync 50, check_guide OK (5 gidsen), claim_check --fix, prijsgrens site-breed 24 naar 15 (11 gidsen), check_links 0 fout, build 348 gidsen.
+- Idee voor later: tv 50 inch onder 500 (50E7S PRO 549 op nr. 1), tv 32 onder 200 (Philips 216, geen merkvervanger onder 200), tv 75 onder 750/1000, robotstofzuiger zelflegend onder 500 (2), videodeurbel onder 50 (2, alleen onbekende merken).
+- Voor Nick: niets.

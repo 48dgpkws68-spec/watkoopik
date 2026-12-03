@@ -1,66 +1,6 @@
 {
- "datum": "2026-12-03",
+ "datum": "2026-12-04",
  "overtreders": [
-  {
-   "slug": "beste-cadeau-voor-hem-onder-25-euro",
-   "grens": 25,
-   "plek": 8,
-   "product": "Contigo West Loop Autoseal thermosbeker 470 ml",
-   "prijs": 27.69,
-   "ean": "0840276161049",
-   "laagste_30d": 22.8,
-   "dagen_boven": 2,
-   "dagen_gemeten": 3,
-   "reden": "boven grens"
-  },
-  {
-   "slug": "beste-cadeau-voor-hem-onder-25-euro",
-   "grens": 25,
-   "plek": 9,
-   "product": "Weber Digitale thermometer",
-   "prijs": 27.5,
-   "ean": "0077924048395",
-   "laagste_30d": 22.99,
-   "dagen_boven": 2,
-   "dagen_gemeten": 29,
-   "reden": "boven grens"
-  },
-  {
-   "slug": "beste-elektrische-openhaard-onder-300-euro",
-   "grens": 300,
-   "plek": 2,
-   "product": "Dimplex Emberly",
-   "prijs": 319.0,
-   "ean": "5011139089786",
-   "laagste_30d": 245.0,
-   "dagen_boven": 3,
-   "dagen_gemeten": 12,
-   "reden": "boven grens"
-  },
-  {
-   "slug": "beste-kunstkerstboom-onder-200-euro",
-   "grens": 200,
-   "plek": 8,
-   "product": "Royal Christmas Cypress Prelit slim 180 cm met 300 LED",
-   "prijs": 300.0,
-   "ean": "8717931858038",
-   "laagste_30d": 149.0,
-   "dagen_boven": 3,
-   "dagen_gemeten": 4,
-   "reden": "boven grens"
-  },
-  {
-   "slug": "beste-kunstkerstboom-onder-200-euro",
-   "grens": 200,
-   "plek": 10,
-   "product": "Black Box Trees Nagoya 210 x 115 cm met 200 LED",
-   "prijs": 224.95,
-   "ean": "8720362914129",
-   "laagste_30d": 170.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 4,
-   "reden": "boven grens"
-  },
   {
    "slug": "beste-oled-tv-onder-1000-euro",
    "grens": 1000,
@@ -107,30 +47,6 @@
    "laagste_30d": 489.99,
    "dagen_boven": 3,
    "dagen_gemeten": 9,
-   "reden": "boven grens"
-  },
-  {
-   "slug": "beste-topper-onder-100-euro",
-   "grens": 100,
-   "plek": 3,
-   "product": "Ella Soft Topper 5 cm 180x200",
-   "prijs": 119.99,
-   "ean": "8720618853882",
-   "laagste_30d": 89.99,
-   "dagen_boven": 3,
-   "dagen_gemeten": 7,
-   "reden": "boven grens"
-  },
-  {
-   "slug": "beste-topper-onder-100-euro",
-   "grens": 100,
-   "plek": 8,
-   "product": "Qualy Living Latex Topper 5 cm 180x200",
-   "prijs": 169.95,
-   "ean": "8721516578006",
-   "laagste_30d": 69.95,
-   "dagen_boven": 3,
-   "dagen_gemeten": 7,
    "reden": "boven grens"
   },
   {
@@ -263,30 +179,6 @@
    "laagste_30d": 599.0,
    "dagen_boven": 1,
    "dagen_gemeten": 2,
-   "reden": "boven grens"
-  },
-  {
-   "slug": "beste-winterdekbed-onder-100-euro",
-   "grens": 100,
-   "plek": 3,
-   "product": "Fabiola Oostenrijks Dons Winterdekbed Halfdons 200x200",
-   "prijs": 119.0,
-   "ean": "8720256479901",
-   "laagste_30d": 99.0,
-   "dagen_boven": 3,
-   "dagen_gemeten": 10,
-   "reden": "boven grens"
-  },
-  {
-   "slug": "beste-winterdekbed-onder-100-euro",
-   "grens": 100,
-   "plek": 9,
-   "product": "Terschellinger All Year Wollen Dekbed 100% Scheerwol 200x200",
-   "prijs": 119.0,
-   "ean": "8721184353158",
-   "laagste_30d": 99.0,
-   "dagen_boven": 3,
-   "dagen_gemeten": 10,
    "reden": "boven grens"
   }
  ]
