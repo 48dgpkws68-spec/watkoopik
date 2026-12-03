@@ -574,3 +574,14 @@ Elke avond kiest de verbeterronde 1 tot 3 verbeteringen op basis van Umami, Sear
 - Checks: check_guide OK (5 gidsen), claim_check --fix (43 scores gelijkgezet), prijsgrens site-breed 56 naar 51 (28 gidsen), check_links 0 fout, build 340 gidsen.
 - Idee voor later: tv 55 inch onder 400 (4 breuken), tv 65 onder 600 (3), laptop onder 750 (3), smartphone onder 400/500; LG C5 55 inch staat op 999 en kan zo boven 1000 schieten.
 - Voor Nick: niets.
+
+## 2026-12-03 (groeimotor C1 derde ronde, prijsgrens ChatGPT-gidsen)
+- Gemeten: alle producten en kandidaten in tv 55 inch onder 400, tv 65 inch onder 600, laptop onder 750 en smartphone onder 400/500 live via de bol API (prijs, aanbod, levertijd).
+- Tv 55 inch onder 400: Hisense 55E7S (549), CHiQ U55QST (449), Horizon 55HQ8590U/D (419) en 55HL7590U/D (409) boven de grens, TCL 55P61K en LG 55UR78006LK zonder aanbod. Bol levert op 55 inch geen groot merk meer onder 400 euro, dus de gids telt nu 6 tv's: Hyundai (nr. 1), Horizon 55HQ8560U/D, Koorui K55Q1UQ-T8 (nieuw), Salora SMART55TV (nieuw), Horizon Diamant, TuTu. Titel, intro, verdict, gids en FAQ herschreven. check_guide meldt "moet 10 zijn", build loopt wel.
+- Tv 65 inch onder 600: Philips 65PUS8001 (699), 65PUS7001 (799) en TCL 65P6L (699) vervangen door Xiaomi TV A Pro 65 (548,99), Koorui K65N3UQ-T8 (498) en TeeView TV65QQG-EU (469). FAQ over onder 500, Mini LED en gamen rechtgezet.
+- Laptop onder 750: IdeaPad Slim 3 15ABR8 naar EAN van 729 (oude 949), 14IRH10 (geen aanbod), HP OmniBook 5 (839) en IdeaPad 15Q8X10 (799) vervangen door IdeaPad Slim 3 15ARP10 (699), MSI Modern 15 F13MG (699) en Acer Aspire Go 16 (599).
+- Smartphone onder 400: Nothing Phone (3a) Pro (409) en POCO X8 Pro 12/512 (439) vervangen door Galaxy A36 256GB (349) en Nothing Phone (3a) Lite (269); Pixel 9a nu prijs-kwaliteit, Nord 5 premium.
+- Smartphone onder 500: Galaxy S25 FE (geen aanbod onder 500), POCO F8 Pro (509) en Fairphone 6 (599,95) vervangen door Nothing Phone (3a) Pro (409), POCO X8 Pro 8/512 (479,99) en Pixel 9a (349); Pixel 10a nu nr. 1.
+- Checks: bol_sync 14, claim_check --fix, prijsgrens site-breed 51 naar 37 (23 gidsen), check_links 0 fout, build 340 gidsen.
+- Idee voor later: Xiaomi A Pro 65 levert pas 15 december; Horizon 55HQ8560U/D (399) en IdeaPad 15ABR8 (729) zitten tegen de grens; tv 55 onder 400 terug naar 10 als grote merken zakken.
+- Voor Nick: niets.
