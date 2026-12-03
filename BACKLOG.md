@@ -421,3 +421,8 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-hoofdkussen-allergie | slapen | hoofdkussen anti allergie | Beste hoofdkussen bij allergie 2026 | 🛏️
 [x] beste-hometrainer-onder-300-euro | sport | hometrainer | Beste hometrainer onder 300 euro 2026 | 🚴
 [x] beste-slimme-weegschaal | verzorging | slimme weegschaal | Beste slimme weegschaal met lichaamsanalyse 2026 | ⚖️
+# ChatGPT-spoor 3 dec 2026 middag
+[x] beste-kunstkerstboom-210-cm-onder-200-euro | wonen | kunstkerstboom 210 cm | De 10 beste kunstkerstbomen van 210 cm onder 200 euro van 2026 | 🎄 (google_wacht)
+[x] beste-kunstkerstboom-240-cm-onder-200-euro | wonen | kunstkerstboom 240 cm | De 10 beste kunstkerstbomen van 240 cm onder 200 euro van 2026 | 🎄 (google_wacht)
+[x] beste-dekbed-200x220 | slapen | dekbed 200x220 | De 10 beste dekbedden van 200x220 van 2026 | 🛏️ (google_wacht)
+[x] beste-roeitrainer-onder-500-euro | sport | roeitrainer | De 10 beste roeitrainers onder 500 euro van 2026 | 🚣 (google_wacht)
