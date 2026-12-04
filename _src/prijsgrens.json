@@ -2,66 +2,6 @@
  "datum": "2026-12-04",
  "overtreders": [
   {
-   "slug": "beste-oled-tv-onder-1000-euro",
-   "grens": 1000,
-   "plek": 4,
-   "product": "Philips 55OLED761/12 55 inch",
-   "prijs": 1099.0,
-   "ean": "8718863052037",
-   "laagste_30d": 899.0,
-   "dagen_boven": 2,
-   "dagen_gemeten": 10,
-   "reden": "boven grens"
-  },
-  {
-   "slug": "beste-oled-tv-onder-1000-euro",
-   "grens": 1000,
-   "plek": 10,
-   "product": "Philips 42OLED811 42 inch",
-   "prijs": 1149.0,
-   "ean": "8718863051948",
-   "laagste_30d": 879.0,
-   "dagen_boven": 3,
-   "dagen_gemeten": 10,
-   "reden": "boven grens"
-  },
-  {
-   "slug": "beste-robotstofzuiger-met-zelflegend-station-onder-500-euro",
-   "grens": 500,
-   "plek": 2,
-   "product": "Roborock Qrevo 2 Pro Set",
-   "prijs": 699.99,
-   "ean": "6936905906991",
-   "laagste_30d": 399.99,
-   "dagen_boven": 3,
-   "dagen_gemeten": 9,
-   "reden": "boven grens"
-  },
-  {
-   "slug": "beste-robotstofzuiger-met-zelflegend-station-onder-500-euro",
-   "grens": 500,
-   "plek": 3,
-   "product": "Roborock Qrevo Edge 2",
-   "prijs": 889.99,
-   "ean": "6936905906601",
-   "laagste_30d": 489.99,
-   "dagen_boven": 3,
-   "dagen_gemeten": 9,
-   "reden": "boven grens"
-  },
-  {
-   "slug": "beste-tv-32-inch-onder-200-euro",
-   "grens": 200,
-   "plek": 3,
-   "product": "Philips 32PFS6050/12",
-   "prijs": 216.0,
-   "ean": "8718863051542",
-   "laagste_30d": 187.0,
-   "dagen_boven": 3,
-   "dagen_gemeten": 8,
-   "reden": "boven grens"
-  },
-  {
    "slug": "beste-tv-50-inch-onder-350-euro",
    "grens": 350,
    "plek": 8,
@@ -71,66 +11,6 @@
    "laagste_30d": 349.95,
    "dagen_boven": 1,
    "dagen_gemeten": 2,
-   "reden": "boven grens"
-  },
-  {
-   "slug": "beste-tv-50-inch-onder-500-euro",
-   "grens": 500,
-   "plek": 1,
-   "product": "Hisense 50E7S PRO",
-   "prijs": 549.0,
-   "ean": "6942351432977",
-   "laagste_30d": 479.0,
-   "dagen_boven": 3,
-   "dagen_gemeten": 8,
-   "reden": "boven grens"
-  },
-  {
-   "slug": "beste-tv-55-inch-onder-1000-euro",
-   "grens": 1000,
-   "plek": 4,
-   "product": "Philips 55OLED761/12",
-   "prijs": 1099.0,
-   "ean": "8718863052037",
-   "laagste_30d": 899.0,
-   "dagen_boven": 2,
-   "dagen_gemeten": 12,
-   "reden": "boven grens"
-  },
-  {
-   "slug": "beste-tv-55-inch-onder-1000-euro",
-   "grens": 1000,
-   "plek": 6,
-   "product": "TCL 55Q7D Pro",
-   "prijs": 1099.0,
-   "ean": "5901292531782",
-   "laagste_30d": 799.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 10,
-   "reden": "boven grens"
-  },
-  {
-   "slug": "beste-tv-75-inch-onder-1000-euro",
-   "grens": 1000,
-   "plek": 1,
-   "product": "Hisense 75E7S PRO",
-   "prijs": 1035.0,
-   "ean": "6942351433165",
-   "laagste_30d": 899.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 10,
-   "reden": "boven grens"
-  },
-  {
-   "slug": "beste-tv-75-inch-onder-750-euro",
-   "grens": 750,
-   "plek": 1,
-   "product": "Hisense 75E7S",
-   "prijs": 899.0,
-   "ean": "6942351431901",
-   "laagste_30d": 698.0,
-   "dagen_boven": 2,
-   "dagen_gemeten": 10,
    "reden": "boven grens"
   },
   {
@@ -148,37 +28,13 @@
   {
    "slug": "beste-videodeurbel-onder-50-euro",
    "grens": 50,
-   "plek": 2,
-   "product": "EZVIZ DB2 Pro 5MP met gong",
-   "prijs": 59.99,
-   "ean": "6941545607450",
-   "laagste_30d": 49.99,
-   "dagen_boven": 3,
-   "dagen_gemeten": 12,
-   "reden": "boven grens"
-  },
-  {
-   "slug": "beste-videodeurbel-onder-50-euro",
-   "grens": 50,
-   "plek": 4,
+   "plek": 3,
    "product": "Ring Battery Video Doorbell 2K",
-   "prijs": 72.95,
+   "prijs": 69.99,
    "ean": "0840414681798",
    "laagste_30d": 49.99,
-   "dagen_boven": 2,
-   "dagen_gemeten": 12,
-   "reden": "boven grens"
-  },
-  {
-   "slug": "beste-warmtepompdroger-onder-600-euro",
-   "grens": 600,
-   "plek": 3,
-   "product": "AEG 7000 Serie TR7386T4B",
-   "prijs": 649.0,
-   "ean": "7333394037080",
-   "laagste_30d": 599.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 2,
+   "dagen_boven": 3,
+   "dagen_gemeten": 13,
    "reden": "boven grens"
   }
  ]

@@ -616,3 +616,16 @@ Elke avond kiest de verbeterronde 1 tot 3 verbeteringen op basis van Umami, Sear
 - Checks: gerichte bol_sync 50, check_guide OK (5 gidsen), claim_check --fix, prijsgrens site-breed 24 naar 15 (11 gidsen), check_links 0 fout, build 348 gidsen.
 - Idee voor later: tv 50 inch onder 500 (50E7S PRO 549 op nr. 1), tv 32 onder 200 (Philips 216, geen merkvervanger onder 200), tv 75 onder 750/1000, robotstofzuiger zelflegend onder 500 (2), videodeurbel onder 50 (2, alleen onbekende merken).
 - Voor Nick: niets.
+
+## 2026-12-04 (groeimotor C1 zesde ronde, prijsgrens)
+- Gemeten via de bol API (prijs, aanbod, levertijd). Gerichte bol_sync op 9 gidsen: AEG TR7386T4B zakte naar 599 (warmtepompdroger onder 600 opgelost zonder wissel). Veel tv's zonder aanbod gevonden (o.a. LG B5/B6 OLED, TCL 55C89L, Hisense 50E7S).
+- tv 50 onder 500 (3): 50E7S PRO (549), 50E7S en 50PUS8510 (geen aanbod) eruit; Samsung UE50U7090H, Hisense 50A6S, TCL 50P6K erin. Nieuwe nr. 1 Philips 50PQS7801/12.
+- tv 32 onder 200 (2): Philips 32PFS6050 (216) en CHiQ L32FM10V (259) eruit; Sharp 32JF2255E (199) en Hyundai 32 inch HD (129,99, geen smart-tv) erin.
+- tv 75 onder 750 (2 eruit): Hisense 75E7S (899) en Philips 75PQS7801 (819); geen leverbare vervangers onder 750, lijst nu 5. Nr. 1 Xiaomi TV A Pro 2026 75.
+- tv 75 onder 1000 (1): 75E7S PRO (1099) eruit, Samsung UE75M74H (849, Mini LED) erin als premium.
+- robotstofzuiger zelflegend onder 500 (2): Qrevo 2 Pro en Qrevo Edge 2 eruit; Dreame L10s Ultra Gen 3 (443, premium) en Roborock QV 35S Set (309,99) erin.
+- videodeurbel onder 50 (1): EZVIZ DB2 Pro (59,99) eruit, alpina Smart Home Full HD (42,99) erin; premium naar EZVIZ DB2 3MP.
+- tv 55 onder 1000 (4): LG B5 en TCL 55C89L (geen aanbod), Philips 55OLED761 en TCL 55Q7D Pro (1099) eruit; Hisense 55E7S PRO, LG 55QNED86B6B, LG 55QNED84A6C, Hisense 55E7S erin. Nr. 1 Hisense 55E8S.
+- OLED onder 1000 (4): Philips 55OLED761, 42OLED811, LG B6 55 en Samsung QE55S83H eruit; LG B4 55 (899, nr. 1), LG C6 42, Philips 42OLED808 (599), Samsung QE42S93H erin.
+- Verdicts, intro's en FAQ's op gemeten prijzen gezet. Checks: check_guide OK (7 van 8, tv 75 onder 750 heeft 5 producten), claim_check 0 in deze gidsen, check_links 0 fout, build 348. Prijsgrens 15 naar 3.
+- Open: Ring 2K (69,99) in videodeurbel onder 50 (geen merkvervanger), tv 75 onder 750 te weinig leverbare modellen, nog producten zonder aanbod in tv 50 onder 500 (4), tv 75 (TCL 75T69C, 75T8D, Philips 75PUS7001), OLED (LG B6 48).
