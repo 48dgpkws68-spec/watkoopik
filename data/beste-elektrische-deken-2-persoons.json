@@ -111,17 +111,18 @@
       "ph": {
         "2026-12-01": 109.98,
         "2026-12-02": 109.98,
-        "2026-12-03": 109.98
+        "2026-12-03": 109.98,
+        "2026-12-04": 109.98
       },
       "low_price": 109.98,
       "ph_ean": "8721161762737",
       "rating": 4.5,
-      "synced": "2026-12-03"
+      "synced": "2026-12-04"
     },
     {
       "brand": "Inventum",
       "name": "HN297V 2-persoons onderdeken 160 x 160 cm",
-      "price": 135.0,
+      "price": 134.0,
       "score": 9.0,
       "label": "Beste premium",
       "reviews": "bol-score 4,0 van 5",
@@ -152,14 +153,15 @@
       "ph": {
         "2026-12-01": 135.0,
         "2026-12-02": 129.0,
-        "2026-12-03": 135.0
+        "2026-12-03": 135.0,
+        "2026-12-04": 134.0
       },
       "low_price": 129.0,
       "ph_ean": "8712876021011",
       "rating": 4.0,
-      "synced": "2026-12-03",
-      "prev_price": 129.0,
-      "prev_date": "2026-12-02"
+      "synced": "2026-12-04",
+      "prev_price": 135.0,
+      "prev_date": "2026-12-03"
     },
     {
       "brand": "Tomado",
@@ -167,7 +169,7 @@
       "price": 39.99,
       "score": 8.8,
       "label": "Beste prijs-kwaliteit",
-      "reviews": "bol-score 4,2 van 5",
+      "reviews": "bol-score 4,1 van 5",
       "oneliner": "Twee schakelaars en automatische uitschakeling voor onder 40 euro.",
       "specs": {
         "Formaat": "160 x 140 cm",
@@ -195,12 +197,13 @@
       "ph": {
         "2026-12-01": 39.99,
         "2026-12-02": 39.99,
-        "2026-12-03": 39.99
+        "2026-12-03": 39.99,
+        "2026-12-04": 39.99
       },
       "low_price": 39.99,
       "ph_ean": "8712876502701",
-      "rating": 4.2,
-      "synced": "2026-12-03"
+      "rating": 4.1,
+      "synced": "2026-12-04"
     },
     {
       "brand": "Inventum",
@@ -236,19 +239,20 @@
       "ph": {
         "2026-12-01": 74.99,
         "2026-12-02": 79.99,
-        "2026-12-03": 79.99
+        "2026-12-03": 79.99,
+        "2026-12-04": 79.99
       },
       "low_price": 74.99,
       "ph_ean": "8712876020830",
       "rating": 4.3,
-      "synced": "2026-12-03",
+      "synced": "2026-12-04",
       "prev_price": 74.99,
       "prev_date": "2026-12-01"
     },
     {
       "brand": "Inventum",
       "name": "HNL4212Z zwakstroom onderdeken 160 x 140 cm",
-      "price": 152.74,
+      "price": 159.0,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -279,14 +283,15 @@
       "ph": {
         "2026-12-01": 159.0,
         "2026-12-02": 159.0,
-        "2026-12-03": 152.74
+        "2026-12-03": 152.74,
+        "2026-12-04": 159.0
       },
       "low_price": 152.74,
       "ph_ean": "8712876020861",
       "rating": 4.3,
-      "synced": "2026-12-03",
-      "prev_price": 159.0,
-      "prev_date": "2026-12-02"
+      "synced": "2026-12-04",
+      "prev_price": 152.74,
+      "prev_date": "2026-12-03"
     },
     {
       "brand": "DistinQ",
@@ -322,17 +327,18 @@
       "ph": {
         "2026-12-01": 69.95,
         "2026-12-02": 69.95,
-        "2026-12-03": 69.95
+        "2026-12-03": 69.95,
+        "2026-12-04": 69.95
       },
       "low_price": 69.95,
       "ph_ean": "8720256690795",
       "rating": 4.5,
-      "synced": "2026-12-03"
+      "synced": "2026-12-04"
     },
     {
       "brand": "Auronic",
       "name": "Elektrische onderdeken 2 persoons 160 x 140 cm",
-      "price": 42.99,
+      "price": 39.99,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -363,12 +369,15 @@
       "ph": {
         "2026-12-01": 42.99,
         "2026-12-02": 42.99,
-        "2026-12-03": 42.99
+        "2026-12-03": 42.99,
+        "2026-12-04": 39.99
       },
-      "low_price": 42.99,
+      "low_price": 39.99,
       "ph_ean": "8720195258513",
       "rating": 4.3,
-      "synced": "2026-12-03"
+      "synced": "2026-12-04",
+      "prev_price": 42.99,
+      "prev_date": "2026-12-03"
     },
     {
       "brand": "Tristar",
@@ -404,12 +413,13 @@
       "ph": {
         "2026-12-01": 35.99,
         "2026-12-02": 35.99,
-        "2026-12-03": 35.99
+        "2026-12-03": 35.99,
+        "2026-12-04": 35.99
       },
       "low_price": 35.99,
       "ph_ean": "8713016073716",
       "rating": 4.2,
-      "synced": "2026-12-03"
+      "synced": "2026-12-04"
     },
     {
       "brand": "Auronic",
@@ -417,7 +427,7 @@
       "price": 99.99,
       "score": 8.0,
       "label": null,
-      "reviews": "bol-score 4,2 van 5",
+      "reviews": "bol-score 4,4 van 5",
       "oneliner": "Groot formaat met 6 standen en aparte voetenwarmte.",
       "specs": {
         "Formaat": "190 x 160 cm",
@@ -439,18 +449,19 @@
       "ideal": "Stellen die hetzelfde willen en vooral een groot formaat zoeken.",
       "text": "De Auronic XL is net zo groot als de Comfeur: 190 x 160 cm. Op een matras van 160 x 200 cm dekt hij bijna het hele bed. Volgens Auronic is het bed binnen 10 minuten warm. Er zijn 6 warmtestanden en de voetenzone stel je apart in. Een timer schakelt de deken automatisch uit.\n\nLet op het verschil met de Comfeur. Bol noemt bij deze Auronic 2 warmtezones, maar uit de omschrijving blijkt dat dit lichaam en voeten zijn. Een aparte bediening voor elke kant van het bed staat er niet bij. Willen jullie allebei hetzelfde, dan is dat geen probleem. Heeft een van jullie het snel warm, dan is de Comfeur voor 10 euro meer de betere keuze. Hij staat in deze lijst voor wie het grote formaat wil met een aparte voetenzone.",
       "ean": "8721055567738",
-      "bol_title": "Auronic Elektrische Onderdeken XL - 190x160cm - 2 Persoons - Verwarmingsdeken - 2 Warmtezones - Met Automatische Uitschakeling - Wit",
+      "bol_title": "Auronic Elektrische Onderdeken XL - 190x160cm - 2 Persoons - Verwarmingsdeken - 2 Warmtezones - Met Automatische Uitschakeling - Wasbaar - Wit",
       "url": "https://www.bol.com/nl/nl/p/auronic-elektrische-onderdeken-xl-2-persoons-190x160cm-2-warmtezones/9300000237294147/",
       "image": "https://media.s-bol.com/Y8rWnYnRlMrW/wjzGP2M/550x430.jpg",
       "ph": {
         "2026-12-01": 99.99,
         "2026-12-02": 99.99,
-        "2026-12-03": 99.99
+        "2026-12-03": 99.99,
+        "2026-12-04": 99.99
       },
       "low_price": 99.99,
       "ph_ean": "8721055567738",
-      "rating": 4.2,
-      "synced": "2026-12-03"
+      "rating": 4.4,
+      "synced": "2026-12-04"
     },
     {
       "brand": "CoolHome",
@@ -486,12 +497,13 @@
       "ph": {
         "2026-12-01": 99.0,
         "2026-12-02": 99.0,
-        "2026-12-03": 99.0
+        "2026-12-03": 99.0,
+        "2026-12-04": 99.0
       },
       "low_price": 99.0,
       "ph_ean": "8720828479360",
       "rating": 4.6,
-      "synced": "2026-12-03"
+      "synced": "2026-12-04"
     }
   ]
 }

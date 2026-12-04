@@ -33,7 +33,7 @@
     {
       "brand": "Google",
       "name": "Pixel 10a 8GB/128GB",
-      "price": 467.0,
+      "price": 449.0,
       "score": 9.3,
       "label": "Beste keuze",
       "reviews": "bol-score 4,9 van 5",
@@ -68,19 +68,20 @@
         "2026-11-30": 429.0,
         "2026-12-01": 479.0,
         "2026-12-02": 468.0,
-        "2026-12-03": 467.0
+        "2026-12-03": 467.0,
+        "2026-12-04": 449.0
       },
       "low_price": 429.0,
       "ph_ean": "0840353949737",
       "rating": 4.9,
-      "synced": "2026-12-03",
-      "prev_price": 468.0,
-      "prev_date": "2026-12-02"
+      "synced": "2026-12-04",
+      "prev_price": 467.0,
+      "prev_date": "2026-12-03"
     },
     {
       "brand": "OnePlus",
       "name": "Nord 6 5G 8/256GB",
-      "price": 469.0,
+      "price": 475.0,
       "score": 9.1,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -115,22 +116,23 @@
         "2026-11-30": 453.0,
         "2026-12-01": 469.0,
         "2026-12-02": 469.0,
-        "2026-12-03": 469.0
+        "2026-12-03": 469.0,
+        "2026-12-04": 475.0
       },
       "low_price": 453.0,
       "ph_ean": "6921815631422",
       "rating": 4.7,
-      "synced": "2026-12-03",
-      "prev_price": 453.0,
-      "prev_date": "2026-11-30"
+      "synced": "2026-12-04",
+      "prev_price": 469.0,
+      "prev_date": "2026-12-03"
     },
     {
       "brand": "Nothing",
       "name": "Phone (3a) Pro 12/256GB",
-      "price": 409.0,
+      "price": 419.0,
       "score": 9.0,
       "label": "Beste premium",
-      "reviews": "bol-score 4,9 van 5",
+      "reviews": "bol-score 4,7 van 5",
       "oneliner": "Telelens met 3x optische zoom en 12 GB werkgeheugen.",
       "specs": {
         "Scherm": "6,77 inch AMOLED, 120 Hz",
@@ -157,17 +159,20 @@
       "url": "https://www.bol.com/nl/nl/p/nothing-phone-pro-12-256gb-grijs/9300000225807762/",
       "image": "https://media.s-bol.com/gOl4DWP2Vm6Y/W6AZzY4/550x652.jpg",
       "ph": {
-        "2026-12-03": 409.0
+        "2026-12-03": 409.0,
+        "2026-12-04": 419.0
       },
       "low_price": 409.0,
       "ph_ean": "6974434224438",
-      "rating": 4.9,
-      "synced": "2026-12-03"
+      "rating": 4.7,
+      "synced": "2026-12-04",
+      "prev_price": 409.0,
+      "prev_date": "2026-12-03"
     },
     {
       "brand": "Samsung",
       "name": "Galaxy A57 5G 256GB",
-      "price": 459.0,
+      "price": 499.0,
       "score": 8.9,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,7 van 5",
@@ -202,14 +207,15 @@
         "2026-11-30": 405.99,
         "2026-12-01": 439.95,
         "2026-12-02": 444.95,
-        "2026-12-03": 459.0
+        "2026-12-03": 459.0,
+        "2026-12-04": 499.0
       },
       "low_price": 405.99,
       "ph_ean": "8806099025885",
       "rating": 4.7,
-      "synced": "2026-12-03",
-      "prev_price": 444.95,
-      "prev_date": "2026-12-02"
+      "synced": "2026-12-04",
+      "prev_price": 459.0,
+      "prev_date": "2026-12-03"
     },
     {
       "brand": "POCO",
@@ -244,12 +250,13 @@
       "url": "https://www.bol.com/nl/nl/p/xiaomi-poco-x8-pro-8gb-512gb-zwart-6500mah-100w-hypercharge-dimensity-8500-ultra-ip68-120hz-amoled/9300000266610823/",
       "image": "https://media.s-bol.com/VBVy9O6NkMBv/N9BE2op/550x655.jpg",
       "ph": {
-        "2026-12-03": 479.99
+        "2026-12-03": 479.99,
+        "2026-12-04": 479.99
       },
       "low_price": 479.99,
       "ph_ean": "6932554412470",
       "rating": 4.6,
-      "synced": "2026-12-03"
+      "synced": "2026-12-04"
     },
     {
       "brand": "Motorola",
@@ -289,12 +296,13 @@
         "2026-11-30": 394.99,
         "2026-12-01": 394.99,
         "2026-12-02": 394.99,
-        "2026-12-03": 394.99
+        "2026-12-03": 394.99,
+        "2026-12-04": 394.99
       },
       "low_price": 394.99,
       "ph_ean": "0840493614144",
       "rating": 4.5,
-      "synced": "2026-12-03"
+      "synced": "2026-12-04"
     },
     {
       "brand": "Google",
@@ -334,12 +342,13 @@
         "2026-11-30": 400.9,
         "2026-12-01": 400.9,
         "2026-12-02": 384.9,
-        "2026-12-03": 384.9
+        "2026-12-03": 384.9,
+        "2026-12-04": 384.9
       },
       "low_price": 384.9,
       "ph_ean": "0840353919808",
       "rating": 4.2,
-      "synced": "2026-12-03",
+      "synced": "2026-12-04",
       "prev_price": 400.9,
       "prev_date": "2026-12-01"
     },
@@ -381,12 +390,13 @@
         "2026-11-30": 429.99,
         "2026-12-01": 429.99,
         "2026-12-02": 429.99,
-        "2026-12-03": 429.99
+        "2026-12-03": 429.99,
+        "2026-12-04": 429.99
       },
       "low_price": 410.19,
       "ph_ean": "0840493608020",
       "rating": 5.0,
-      "synced": "2026-12-03",
+      "synced": "2026-12-04",
       "prev_price": 410.19,
       "prev_date": "2026-11-28"
     },
@@ -428,12 +438,13 @@
         "2026-11-30": 399.0,
         "2026-12-01": 377.93,
         "2026-12-02": 377.93,
-        "2026-12-03": 377.93
+        "2026-12-03": 377.93,
+        "2026-12-04": 377.93
       },
       "low_price": 377.93,
       "ph_ean": "8806095726236",
       "rating": 4.7,
-      "synced": "2026-12-03",
+      "synced": "2026-12-04",
       "prev_price": 399.0,
       "prev_date": "2026-11-30"
     },
@@ -470,12 +481,13 @@
       "url": "https://www.bol.com/nl/nl/p/google-pixel-9a-128gb-paars/9300000229786987/",
       "image": "https://media.s-bol.com/M32Nqz7KKLVA/DqJBo0x/394x840.jpg",
       "ph": {
-        "2026-12-03": 349.0
+        "2026-12-03": 349.0,
+        "2026-12-04": 349.0
       },
       "low_price": 349.0,
       "ph_ean": "0840353922372",
       "rating": 4.2,
-      "synced": "2026-12-03"
+      "synced": "2026-12-04"
     }
   ],
   "guide": [

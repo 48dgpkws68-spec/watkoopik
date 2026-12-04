@@ -46,7 +46,7 @@
     },
     {
       "h": "Google TV, Android TV, VIDAA of Tizen",
-      "p": "Bij een goedkope tv bepaalt het smart-systeem hoe prettig je hem dagelijks gebruikt. Google TV bij TCL heeft de meeste apps, ingebouwde Chromecast en een overzichtelijk startscherm. Android TV bij ANTTEQ en Salora heeft dezelfde Play Store, maar een ouder menu. VIDAA bij de MEDION MD 850602 start snel, al ontbreken kleinere apps soms. Tizen bij Samsung en Q.2 is vlot en heeft alle grote diensten. Mist er iets, dan lost een streamingstick van 40 tot 70 euro dat op."
+      "p": "Bij een goedkope tv bepaalt het smart-systeem hoe prettig je hem dagelijks gebruikt. Google TV bij TCL heeft de meeste apps, ingebouwde Chromecast en een overzichtelijk startscherm. Android TV bij ANTTEQ en Salora heeft dezelfde Play Store, maar een ouder menu. Tizen bij Samsung en Q.2 is vlot en heeft alle grote diensten. Mist er iets, dan lost een streamingstick van 40 tot 70 euro dat op."
     },
     {
       "h": "QLED of gewone led op een krap budget",
@@ -68,7 +68,7 @@
     },
     {
       "q": "Kun je een 50 inch QLED kopen onder 350 euro?",
-      "a": "Ja. De ANTTEQ Q50-AGU1.Q1 is een QLED voor 299,99 euro. De MEDION MD 850701 met Dolby Vision kost 329,95 euro. De Salora 50QLEDTV en de MEDION MD 850602 zitten net onder 350 euro."
+      "a": "Ja. De ANTTEQ Q50-AGU1.Q1 is een QLED voor 299,99 euro. De MEDION MD 850701 met Dolby Vision kost 329,95 euro. De Salora 50QLEDTV kost 349 euro."
     },
     {
       "q": "Zijn ANTTEQ, Salora, Q.2 en MEDION goede merken?",
@@ -124,7 +124,7 @@
       "low_price": 329.0,
       "ph_ean": "5901292528683",
       "rating": 4.4,
-      "synced": "2026-12-03"
+      "synced": "2026-12-04"
     },
     {
       "brand": "MEDION",
@@ -163,7 +163,7 @@
       "low_price": 329.95,
       "ph_ean": "4061275250893",
       "rating": 5.0,
-      "synced": "2026-12-03"
+      "synced": "2026-12-04"
     },
     {
       "brand": "Samsung",
@@ -200,12 +200,13 @@
       "ph": {
         "2026-12-01": 349.99,
         "2026-12-02": 349.99,
-        "2026-12-03": 349.99
+        "2026-12-03": 349.99,
+        "2026-12-04": 349.99
       },
       "low_price": 349.99,
       "ph_ean": "8806095478357",
       "rating": 4.4,
-      "synced": "2026-12-03"
+      "synced": "2026-12-04"
     },
     {
       "brand": "ANTTEQ",
@@ -242,12 +243,13 @@
       "ph": {
         "2026-12-01": 299.99,
         "2026-12-02": 299.99,
-        "2026-12-03": 299.99
+        "2026-12-03": 299.99,
+        "2026-12-04": 299.99
       },
       "low_price": 299.99,
       "ph_ean": "6940017309007",
       "rating": 5.0,
-      "synced": "2026-12-03"
+      "synced": "2026-12-04"
     },
     {
       "brand": "TCL",
@@ -283,11 +285,12 @@
       "ph": {
         "2026-12-01": 319.0,
         "2026-12-02": 319.0,
-        "2026-12-03": 319.0
+        "2026-12-03": 319.0,
+        "2026-12-04": 319.0
       },
       "low_price": 319.0,
       "ph_ean": "5901292528935",
-      "synced": "2026-12-03",
+      "synced": "2026-12-04",
       "rating": 5.0
     },
     {
@@ -325,12 +328,13 @@
       "ph": {
         "2026-12-01": 349.95,
         "2026-12-02": 349.95,
-        "2026-12-03": 349.95
+        "2026-12-03": 349.95,
+        "2026-12-04": 349.95
       },
       "low_price": 349.95,
       "ph_ean": "8720844109296",
       "rating": 5.0,
-      "synced": "2026-12-03"
+      "synced": "2026-12-04"
     },
     {
       "brand": "Salora",
@@ -367,54 +371,52 @@
       "ph": {
         "2026-12-01": 349.0,
         "2026-12-02": 349.0,
-        "2026-12-03": 349.0
+        "2026-12-03": 349.0,
+        "2026-12-04": 349.0
       },
       "low_price": 349.0,
       "ph_ean": "8720085001779",
       "rating": 4.5,
-      "synced": "2026-12-03"
+      "synced": "2026-12-04"
     },
     {
-      "brand": "MEDION",
-      "name": "MD 850602",
-      "price": 389.95,
+      "brand": "Samsung",
+      "name": "UE50CU7172",
+      "price": 349.99,
       "score": 8.0,
       "label": null,
-      "reviews": "",
-      "oneliner": "QLED met Dolby Vision en Dolby Atmos op VIDAA.",
+      "reviews": "bol-score 4,0 van 5",
+      "oneliner": "Samsung met Tizen en HDR10+ precies onder de grens.",
       "specs": {
-        "Paneel": "QLED",
-        "HDR": "Dolby Vision, HDR",
-        "Smart-tv": "VIDAA",
+        "Paneel": "Led (edge-lit)",
+        "HDR": "HDR10+",
+        "Smart-tv": "Tizen",
         "HDMI": "3x HDMI",
-        "Jaar": "Niet opgegeven"
+        "Jaar": "2023"
       },
       "pros": [
-        "QLED met Dolby Vision",
-        "Dolby Atmos genoemd",
-        "PVR en triple tuner",
-        "HbbTV voor de rode knop"
+        "Tizen met de grote streamingdiensten",
+        "HDR10+ volgens bol",
+        "Lage input lag van 9,8 ms volgens bol"
       ],
       "cons": [
-        "20 euro duurder dan de MD 850701",
-        "VIDAA mist soms kleinere apps",
-        "Nog geen score bij bol"
+        "Model uit 2023 en bij bol een buitenlands model",
+        "Geen VRR en geen game mode volgens bol",
+        "Ziggo GO ontbreekt"
       ],
-      "ideal": "Wie een QLED met Dolby Vision wil en VIDAA prettig vindt.",
-      "text": "De MEDION MD 850602 is net als de MD 850701 op plek 2 een 50 inch QLED met Dolby Vision. Hij kost 349,95 euro, 20 euro meer. In de titel noemt MEDION hier ook Dolby Atmos. Het grootste verschil is het smart-systeem: deze MEDION draait op VIDAA, hetzelfde systeem als bij Hisense. VIDAA start snel en heeft Netflix, Prime Video, Disney+ en DAZN, maar minder kleinere apps dan Google TV.\n\nHet paneel is 4K met quantum dots en MEMC voor vloeiender beeld bij sport. Er zijn drie HDMI-poorten, een triple tuner en Bluetooth. Met de PVR-functie neem je programma's op naar een usb-schijf. HbbTV werkt voor de rode knop van de publieke omroep. Bol heeft voor dit model nog geen score. Twijfel je tussen de twee MEDION-tv's, kies dan de MD 850701: die is goedkoper en heeft bij bol al een score. Deze is er vooral voor wie VIDAA al kent van een eerdere tv en dat systeem wil houden.",
-      "ean": "4061275250688",
-      "bol_title": "MEDION 125.7 cm 50\" QLED Ultra HD TV Smart TV Dolby Vision HDR Dolby Atmos VIDA Store Prime Video Disney+ DAZN HbbTV PVR Bluetooth HD+, MD850602 | Dolby Atmos, HBO Max, Prime Video, Disney+, DAZN, Par",
-      "url": "https://www.bol.com/nl/nl/p/medion-125-7-cm-50-qled-ultra-hd-tv-smart-tv-dolby-vision-hdr-dolby-atmos-vida-store-prime-video-disney-dazn-hbbtv-pvr-bluetooth-hd-md850602/9300000287771390/",
-      "image": "https://media.s-bol.com/B5mm3928y9nN/59ggMDA/550x332.jpg",
+      "ideal": "Wie een bekend merk wil voor maximaal 350 euro en vooral streamt.",
+      "text": "De Samsung UE50CU7172 is een 50 inch tv uit 2023 die bol voert als buitenlands model, gemaakt voor een ander Europees land. In Nederland werkt hij gewoon, maar Ziggo GO staat volgens bol niet in de appwinkel. Netflix, Disney+, Videoland en YouTube zijn er wel. Voor 349,99 euro zit hij net onder de grens van deze gids.\n\nJe krijgt een 4K led-paneel met verlichting aan de rand. Voor HDR noemt bol HDR10+, Dolby Vision ontbreekt. De input lag is volgens bol 9,8 milliseconde, maar VRR en een aparte game mode ontbreken. Voor af en toe gamen is dat genoeg, voor een PS5 met 120 Hz niet. Het voordeel van een ouder model is dat de software uitontwikkeld is. Wil je een nieuwer jaar, dan is de Samsung UE50DU7172 uit 2024 voor dezelfde prijs de betere keuze.",
+      "ean": "8806094853438",
+      "bol_title": "Samsung UE50CU7172 - 50 inch - 4K LED - 2024 - Buitenlands model",
+      "url": "https://www.bol.com/nl/nl/p/samsung-ue50du7172-50-inch-smart-tv-4k-led-2024/9300000147400407/",
+      "image": "https://media.s-bol.com/xA0qkvZPy6lz/o2gr1wB/550x356.jpg",
       "ph": {
-        "2026-12-01": 349.95,
-        "2026-12-02": 389.95
+        "2026-12-04": 349.99
       },
-      "low_price": 349.95,
-      "ph_ean": "4061275250688",
-      "synced": "2026-12-03",
-      "prev_price": 349.95,
-      "prev_date": "2026-12-01"
+      "low_price": 349.99,
+      "ph_ean": "8806094853438",
+      "rating": 4.0,
+      "synced": "2026-12-04"
     },
     {
       "brand": "Salora",
@@ -450,12 +452,13 @@
       "ph": {
         "2026-12-01": 329.0,
         "2026-12-02": 329.0,
-        "2026-12-03": 329.0
+        "2026-12-03": 329.0,
+        "2026-12-04": 329.0
       },
       "low_price": 329.0,
       "ph_ean": "8720085002493",
       "rating": 4.8,
-      "synced": "2026-12-03"
+      "synced": "2026-12-04"
     },
     {
       "brand": "MEDION",
@@ -491,12 +494,13 @@
       "ph": {
         "2026-12-01": 319.95,
         "2026-12-02": 349.95,
-        "2026-12-03": 349.95
+        "2026-12-03": 349.95,
+        "2026-12-04": 349.95
       },
       "low_price": 319.95,
       "ph_ean": "4061275250817",
       "rating": 3.0,
-      "synced": "2026-12-03",
+      "synced": "2026-12-04",
       "prev_price": 319.95,
       "prev_date": "2026-12-01"
     }

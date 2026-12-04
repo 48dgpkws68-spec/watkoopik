@@ -76,10 +76,11 @@
         "2026-11-30": 1338.0,
         "2026-12-01": 1338.0,
         "2026-12-02": 1338.0,
-        "2026-12-03": 1338.0
+        "2026-12-03": 1338.0,
+        "2026-12-04": 1338.0
       },
       "low_price": 1338.0,
-      "synced": "2026-12-03",
+      "synced": "2026-12-04",
       "ph_ean": "6942351416250",
       "rating": 4.4
     },
@@ -115,7 +116,7 @@
       "bol_title": "TCL 75Q6C - 75 inch - 4K QD-MiniLED - 2025 - Smart TV",
       "url": "https://www.bol.com/nl/nl/p/tcl-75q6c-75-inch-4k-qd-miniled-2025/9300000227512980/",
       "image": "https://media.s-bol.com/5pnmvGY6w0Kq/v2MGgW8/550x338.jpg",
-      "synced": "2026-12-03",
+      "synced": "2026-12-04",
       "ph": {
         "2026-10-20": 1120.0,
         "2026-10-21": 1122.0,
@@ -159,7 +160,8 @@
         "2026-11-30": 974.0,
         "2026-12-01": 1098.0,
         "2026-12-02": 1122.0,
-        "2026-12-03": 1123.0
+        "2026-12-03": 1123.0,
+        "2026-12-04": 1123.0
       },
       "low_price": 974.0,
       "prev_price": 1122.0,
@@ -170,7 +172,7 @@
     {
       "brand": "Hisense",
       "name": "75E8S",
-      "price": 1374.65,
+      "price": 1114.55,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -202,22 +204,23 @@
       "ph": {
         "2026-12-01": 1027.21,
         "2026-12-02": 1374.65,
-        "2026-12-03": 1374.65
+        "2026-12-03": 1374.65,
+        "2026-12-04": 1114.55
       },
       "low_price": 1027.21,
       "ph_ean": "6942351433967",
       "rating": 4.5,
-      "synced": "2026-12-03",
-      "prev_price": 1027.21,
-      "prev_date": "2026-12-01"
+      "synced": "2026-12-04",
+      "prev_price": 1374.65,
+      "prev_date": "2026-12-03"
     },
     {
       "brand": "Samsung",
       "name": "QE75QN82H",
-      "price": 1399.0,
+      "price": 1377.0,
       "score": 8.9,
       "label": null,
-      "reviews": "bol-score 4,8 van 5",
+      "reviews": "bol-score 4,9 van 5",
       "oneliner": "Neo QLED uit 2026 met sterke helderheid en Tizen.",
       "specs": {
         "Paneel": "Neo QLED (Mini-LED)",
@@ -243,7 +246,7 @@
       "bol_title": "Samsung QE75QN82H - 75 inch - 4K Neo QLED - 2026 + 3 jaar extra garantie - Gaming TV - Smart TV",
       "url": "https://www.bol.com/nl/nl/p/samsung-qe75qn82h-75-inch-4k-neo-qled-2026-smart-tv/9300000284690227/",
       "image": "https://media.s-bol.com/1Rp3O6zWx9mV/E8P7RBN/550x334.jpg",
-      "synced": "2026-12-03",
+      "synced": "2026-12-04",
       "ph": {
         "2026-10-20": 1399.0,
         "2026-10-21": 1399.0,
@@ -287,13 +290,14 @@
         "2026-11-30": 1229.0,
         "2026-12-01": 1377.0,
         "2026-12-02": 1399.0,
-        "2026-12-03": 1399.0
+        "2026-12-03": 1399.0,
+        "2026-12-04": 1377.0
       },
       "low_price": 1229.0,
-      "prev_price": 1377.0,
-      "prev_date": "2026-12-01",
+      "prev_price": 1399.0,
+      "prev_date": "2026-12-03",
       "ph_ean": "8806099129620",
-      "rating": 4.8
+      "rating": 4.9
     },
     {
       "brand": "Xiaomi",
@@ -335,11 +339,12 @@
         "2026-11-30": 948.99,
         "2026-12-01": 948.99,
         "2026-12-02": 948.99,
-        "2026-12-03": 948.99
+        "2026-12-03": 948.99,
+        "2026-12-04": 948.99
       },
       "low_price": 948.99,
       "ph_ean": "6941948709300",
-      "synced": "2026-12-03"
+      "synced": "2026-12-04"
     },
     {
       "brand": "Samsung",
@@ -376,17 +381,18 @@
       "ph": {
         "2026-12-01": 1649.0,
         "2026-12-02": 1649.0,
-        "2026-12-03": 1649.0
+        "2026-12-03": 1649.0,
+        "2026-12-04": 1649.0
       },
       "low_price": 1649.0,
       "ph_ean": "8806099136147",
       "rating": 5.0,
-      "synced": "2026-12-03"
+      "synced": "2026-12-04"
     },
     {
       "brand": "Hisense",
       "name": "75E7S PRO",
-      "price": 1035.0,
+      "price": 1099.0,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -415,7 +421,7 @@
       "bol_title": "Hisense 75E7S PRO SmartTV - 75 inch - 4K Hi-QLED - 2026 - Native 144Hz Game Mode - Hi-QLED Colour - Built-in Subwoofer - AI Picture - AI Smooth Motion - AMD FreeSync Premium - Dolby Vision Atmos",
       "url": "https://www.bol.com/nl/nl/p/hisense-75e7s-pro-smarttv-75-inch-4k-hi-qled-2026-native-144hz-game-mode-hi-qled-colour-built-in-subwoofer-ai-picture-ai-smooth-motion-amd-freesync-premium-dolby-vision-atmos/9300000269685087/",
       "image": "https://media.s-bol.com/N3jEVgY0Xrl6/OgJxEmB/550x369.jpg",
-      "synced": "2026-12-03",
+      "synced": "2026-12-04",
       "ph": {
         "2026-10-24": 1035.0,
         "2026-10-25": 1035.0,
@@ -454,11 +460,13 @@
         "2026-11-28": 899.0,
         "2026-11-29": 899.0,
         "2026-11-30": 899.0,
-        "2026-12-01": 1035.0
+        "2026-12-01": 1035.0,
+        "2026-12-03": 1035.0,
+        "2026-12-04": 1099.0
       },
       "low_price": 899.0,
-      "prev_price": 899.0,
-      "prev_date": "2026-11-30",
+      "prev_price": 1035.0,
+      "prev_date": "2026-12-03",
       "ph_ean": "6942351433165",
       "rating": 4.7
     },
@@ -504,12 +512,13 @@
         "2026-11-30": 698.0,
         "2026-12-01": 699.0,
         "2026-12-02": 899.0,
-        "2026-12-03": 899.0
+        "2026-12-03": 899.0,
+        "2026-12-04": 899.0
       },
       "low_price": 698.0,
       "ph_ean": "6942351431901",
       "rating": 4.8,
-      "synced": "2026-12-03",
+      "synced": "2026-12-04",
       "prev_price": 699.0,
       "prev_date": "2026-12-01"
     },
@@ -578,17 +587,18 @@
         "2026-11-30": 749.0,
         "2026-12-01": 749.0,
         "2026-12-02": 749.0,
-        "2026-12-03": 749.0
+        "2026-12-03": 749.0,
+        "2026-12-04": 749.0
       },
       "low_price": 749.0,
-      "synced": "2026-12-03",
+      "synced": "2026-12-04",
       "ph_ean": "6941948705043",
       "rating": 4.3
     },
     {
       "brand": "Philips",
       "name": "75PQS7801/12",
-      "price": 649.0,
+      "price": 819.0,
       "score": 8.0,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -626,13 +636,14 @@
         "2026-11-30": 679.0,
         "2026-12-01": 749.0,
         "2026-12-02": 649.0,
-        "2026-12-03": 649.0
+        "2026-12-03": 649.0,
+        "2026-12-04": 819.0
       },
       "low_price": 649.0,
       "ph_ean": "8718863051696",
-      "synced": "2026-12-03",
-      "prev_price": 749.0,
-      "prev_date": "2026-12-01"
+      "synced": "2026-12-04",
+      "prev_price": 649.0,
+      "prev_date": "2026-12-03"
     }
   ],
   "guide": [

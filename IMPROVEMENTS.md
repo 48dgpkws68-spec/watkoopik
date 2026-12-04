@@ -629,3 +629,8 @@ Elke avond kiest de verbeterronde 1 tot 3 verbeteringen op basis van Umami, Sear
 - OLED onder 1000 (4): Philips 55OLED761, 42OLED811, LG B6 55 en Samsung QE55S83H eruit; LG B4 55 (899, nr. 1), LG C6 42, Philips 42OLED808 (599), Samsung QE42S93H erin.
 - Verdicts, intro's en FAQ's op gemeten prijzen gezet. Checks: check_guide OK (7 van 8, tv 75 onder 750 heeft 5 producten), claim_check 0 in deze gidsen, check_links 0 fout, build 348. Prijsgrens 15 naar 3.
 - Open: Ring 2K (69,99) in videodeurbel onder 50 (geen merkvervanger), tv 75 onder 750 te weinig leverbare modellen, nog producten zonder aanbod in tv 50 onder 500 (4), tv 75 (TCL 75T69C, 75T8D, Philips 75PUS7001), OLED (LG B6 48).
+
+## 2026-12-04 (groeimotor C1 zevende ronde, prijsgrens)
+- Gemeten via de bol API. Videodeurbel onder 50: Ring 2K (69,99) eruit, accu-deurbel met 64GB-kaart (39,87) erin. tv 50 onder 350: MEDION MD 850602 (389,95) naar Samsung UE50CU7172. tv onder 1500: Philips 65OLED801 (1599) naar LG B4 65 (1399), LG B6 65 (geen aanbod) naar TCL 75Q6C.
+- tv 50 onder 500 (4 zonder aanbod) naar Samsung UE50DU7172, Salora 50QLEDTV, Philips 50PUS7608, Samsung UE50CU7172. tv 75 onder 1000: TCL 75T8D en 75T69C naar Xiaomi TV S Mini LED 75 en TCL 75P6L. tv 75 onder 750: TCL 75T69C en Philips 75PUS7001 naar Koorui K75D5UQ-T8 en Xiaomi A Pro 75 (2024). OLED onder 1000: LG B6 48 eruit zonder vervanger (9 producten).
+- Gidsteksten en FAQ's bijgewerkt. Volledige bol_sync (3.343): 9 nieuwe prijsgrens-meldingen in andere gidsen (dagprijzen).

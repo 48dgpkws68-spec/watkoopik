@@ -49,7 +49,7 @@
       "ideal": "Wie per kamer wil gaan verwarmen en één systeem zoekt dat later meegroeit met een slimme thermostaat.",
       "text": "De tado Slimme Radiatorknop X is de nieuwste generatie van het merk dat in Nederland de markt voor slim stoken groot maakte. In deze starterskit zit één knop met de Bridge X, die je in je router steekt. Daarna koppel je elke extra knop via Thread. Op de knop zelf zie je op een klein touchscreen de gewenste temperatuur, zodat ook huisgenoten zonder app eenvoudig bijregelen.\n\nIn het stookseizoen zit de winst vooral in schema's per kamer. Je zet de logeerkamer op 15 graden en de woonkamer pas warm vlak voordat je thuiskomt. Tado noemt een besparing tot 22 procent op de stookkosten, wat in de praktijk sterk afhangt van hoe je nu stookt. Gebruikers op bol noemen de app overzichtelijk en de montage eenvoudig dankzij meegeleverde adapters. Kritiek gaat over het Auto-Assist-abonnement: zonder abonnement regel je geofencing en raam-open-meldingen zelf via een melding.",
       "ean": "4260328612118",
-      "bol_title": "tado° Slimme Radiatorknop X - Starterskit - Slimme Thermostaatknop - incl. Matter Bridge - werkt met Google Home, Alexa & Apple Homekit - Draadloos",
+      "bol_title": "Tado Slimme Radiatorknop X - Starterskit - Slimme Thermostaatknop incl. Matter Bridge",
       "url": "https://www.bol.com/nl/nl/p/tado-slimme-radiatorknop-x-starterskit-incl-matter-bridge-zwart-wit/9300000179714552/",
       "image": "https://media.s-bol.com/olDxop72LjRL/4xLkqPg/550x376.jpg",
       "ph": {
@@ -89,7 +89,7 @@
         "2026-12-03": 139.0
       },
       "low_price": 89.9,
-      "synced": "2026-12-03",
+      "synced": "2026-12-04",
       "prev_price": 124.95,
       "prev_date": "2026-12-02",
       "ph_ean": "4260328612118",
@@ -155,10 +155,11 @@
         "2026-11-30": 55.99,
         "2026-12-01": 55.99,
         "2026-12-02": 66.0,
-        "2026-12-03": 55.94
+        "2026-12-03": 55.94,
+        "2026-12-04": 55.94
       },
       "low_price": 51.97,
-      "synced": "2026-12-03",
+      "synced": "2026-12-04",
       "prev_price": 66.0,
       "prev_date": "2026-12-02",
       "ph_ean": "5702425245329",
@@ -229,10 +230,11 @@
         "2026-11-30": 96.99,
         "2026-12-01": 96.99,
         "2026-12-02": 96.99,
-        "2026-12-03": 96.99
+        "2026-12-03": 96.99,
+        "2026-12-04": 96.99
       },
       "low_price": 96.99,
-      "synced": "2026-12-03",
+      "synced": "2026-12-04",
       "ph_ean": "5059085004187",
       "rating": 3.0
     },
@@ -301,17 +303,18 @@
         "2026-11-30": 199.99,
         "2026-12-01": 199.99,
         "2026-12-02": 199.99,
-        "2026-12-03": 199.99
+        "2026-12-03": 199.99,
+        "2026-12-04": 199.99
       },
       "low_price": 199.99,
-      "synced": "2026-12-03",
+      "synced": "2026-12-04",
       "ph_ean": "3700730501941",
       "rating": 3.6
     },
     {
       "brand": "brennenstuhl",
       "name": "Connect Zigbee Radiatorknop HT CZ 01",
-      "price": 33.15,
+      "price": 46.0,
       "score": 8.5,
       "label": null,
       "reviews": "",
@@ -357,13 +360,14 @@
         "2026-11-30": 46.0,
         "2026-12-01": 46.0,
         "2026-12-02": 33.15,
-        "2026-12-03": 33.15
+        "2026-12-03": 33.15,
+        "2026-12-04": 46.0
       },
       "low_price": 33.15,
       "ph_ean": "4007123672066",
-      "synced": "2026-12-03",
-      "prev_price": 46.0,
-      "prev_date": "2026-12-01"
+      "synced": "2026-12-04",
+      "prev_price": 33.15,
+      "prev_date": "2026-12-03"
     },
     {
       "brand": "Quality Heating",
@@ -403,12 +407,13 @@
         "2026-11-30": 38.0,
         "2026-12-01": 38.0,
         "2026-12-02": 38.0,
-        "2026-12-03": 38.0
+        "2026-12-03": 38.0,
+        "2026-12-04": 38.0
       },
       "low_price": 38.0,
       "ph_ean": "8721184313961",
       "rating": 4.0,
-      "synced": "2026-12-03"
+      "synced": "2026-12-04"
     },
     {
       "brand": "Meross",
@@ -464,10 +469,11 @@
         "2026-11-30": 72.95,
         "2026-12-01": 72.95,
         "2026-12-02": 72.95,
-        "2026-12-03": 72.95
+        "2026-12-03": 72.95,
+        "2026-12-04": 72.95
       },
       "low_price": 72.95,
-      "synced": "2026-12-03",
+      "synced": "2026-12-04",
       "ph_ean": "6973696562654",
       "prev_price": 77.95,
       "prev_date": "2026-11-24"
@@ -475,7 +481,7 @@
     {
       "brand": "Shelly",
       "name": "BLU TRV & Gateway",
-      "price": 106.99,
+      "price": 109.26,
       "score": 8.2,
       "label": null,
       "reviews": "",
@@ -536,12 +542,13 @@
         "2026-11-30": 109.29,
         "2026-12-01": 105.99,
         "2026-12-02": 105.99,
-        "2026-12-03": 106.99
+        "2026-12-03": 106.99,
+        "2026-12-04": 109.26
       },
       "low_price": 104.99,
-      "synced": "2026-12-03",
-      "prev_price": 105.99,
-      "prev_date": "2026-12-02",
+      "synced": "2026-12-04",
+      "prev_price": 106.99,
+      "prev_date": "2026-12-03",
       "ph_ean": "3800235268322"
     },
     {
@@ -608,17 +615,18 @@
         "2026-11-30": 119.95,
         "2026-12-01": 119.95,
         "2026-12-02": 119.95,
-        "2026-12-03": 119.95
+        "2026-12-03": 119.95,
+        "2026-12-04": 119.95
       },
       "low_price": 119.95,
-      "synced": "2026-12-03",
+      "synced": "2026-12-04",
       "ph_ean": "5419980322166",
       "rating": 4.2
     },
     {
       "brand": "Hombli",
       "name": "Slimme Radiatorknop Uitbreidingsset 3 stuks",
-      "price": 139.95,
+      "price": 134.99,
       "score": 7.9,
       "label": null,
       "reviews": "bol-score 3,7 van 5",
@@ -644,7 +652,7 @@
       "ean": "8719323919785",
       "bol_title": "Hombli Slimme Radiatorknop - Thermostaatkraan - Thermostatisch - Uitbreidingsset 3 stuks - Verbruiksmeter - Incl. Koppelstukken",
       "url": "https://www.bol.com/nl/nl/p/hombli-smart-radiator-thermostat-expansion-pack-slimme-radiatorknop-thermostaatkraan-bluetooth-bediening-via-app-open-raam-detectie-verbruiksoverzicht-spraakbesturing-met-google-alexa-en-siri/9300000127630256/",
-      "image": "https://media.s-bol.com/gVm3LY4WAwQ6/woQ0Yg/550x518.jpg",
+      "image": "https://media.s-bol.com/gVm3LY4vW2B9/woQ0Yg/550x574.jpg",
       "ph": {
         "2026-11-07": 134.99,
         "2026-11-08": 134.99,
@@ -671,12 +679,13 @@
         "2026-11-30": 134.99,
         "2026-12-01": 134.99,
         "2026-12-02": 139.95,
-        "2026-12-03": 139.95
+        "2026-12-03": 139.95,
+        "2026-12-04": 134.99
       },
       "low_price": 134.99,
-      "synced": "2026-12-03",
-      "prev_price": 134.99,
-      "prev_date": "2026-12-01",
+      "synced": "2026-12-04",
+      "prev_price": 139.95,
+      "prev_date": "2026-12-03",
       "ph_ean": "8719323919785",
       "rating": 3.7
     }
