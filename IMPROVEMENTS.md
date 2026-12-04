@@ -634,3 +634,10 @@ Elke avond kiest de verbeterronde 1 tot 3 verbeteringen op basis van Umami, Sear
 - Gemeten via de bol API. Videodeurbel onder 50: Ring 2K (69,99) eruit, accu-deurbel met 64GB-kaart (39,87) erin. tv 50 onder 350: MEDION MD 850602 (389,95) naar Samsung UE50CU7172. tv onder 1500: Philips 65OLED801 (1599) naar LG B4 65 (1399), LG B6 65 (geen aanbod) naar TCL 75Q6C.
 - tv 50 onder 500 (4 zonder aanbod) naar Samsung UE50DU7172, Salora 50QLEDTV, Philips 50PUS7608, Samsung UE50CU7172. tv 75 onder 1000: TCL 75T8D en 75T69C naar Xiaomi TV S Mini LED 75 en TCL 75P6L. tv 75 onder 750: TCL 75T69C en Philips 75PUS7001 naar Koorui K75D5UQ-T8 en Xiaomi A Pro 75 (2024). OLED onder 1000: LG B6 48 eruit zonder vervanger (9 producten).
 - Gidsteksten en FAQ's bijgewerkt. Volledige bol_sync (3.343): 9 nieuwe prijsgrens-meldingen in andere gidsen (dagprijzen).
+
+## 2026-12-04 (groeimotor C1 achtste ronde, prijsgrens)
+- Gemeten via de bol API (prijs, aanbod, levertijd). Prijsgrens 9 naar 0.
+- Gaming stoel onder 200: Trust Ruya zwart (249) naar Ruya wit (199). Dweilrobot onder 400: eufy Omni C20 (493) naar Roborock Q10 S5+ (329). Camera-smartphone onder 300: Motorola edge 50 fusion (303) naar moto g84 256GB (259,95). tv 55 onder 600: Philips 55PQS8601 (609) naar TCL 55C61KS (549). tv onder 300: TCL 43S51K (356) naar Hisense 43A6S (297).
+- Zonder vervanger eruit: AZDome M300S 2CH uit dashcam onder 100 (premium naar M350 4CH), TCL 43S51K uit tv 43 onder 300 (premium naar Hisense 43A6S), TCL 50P61K en MEDION MD 850701 (geen aanbod) uit tv 50 onder 350 (nr. 1 nu TCL 50P6K).
+- Kunstkerstbomen onder 100: Everlands Grandis Fir zakte naar 83,74, opgelost via bol_sync.
+- Open: dashcam en tv 43 hebben 9 producten, tv 50 onder 350 heeft er 8 (geen leverbare A-merk 50 inch onder 350 gevonden).

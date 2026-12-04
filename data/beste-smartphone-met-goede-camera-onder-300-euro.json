@@ -36,7 +36,7 @@
     },
     {
       "h": "Waarom optische stabilisatie het belangrijkst is",
-      "p": "Optische beeldstabilisatie (OIS) laat de lens of sensor meebewegen met je hand. Daardoor kan de camera langer belichten zonder bewogen foto's, wat in weinig licht het grootste verschil maakt. Ook video wordt rustiger. Onder 300 euro hebben de Pixel 8a, de Honor 400, de Redmi Note 17 Pro, de Samsung A17, A26 en A36 en de Motorola g86 en edge 50 fusion OIS. De Honor 400 Lite heeft het niet."
+      "p": "Optische beeldstabilisatie (OIS) laat de lens of sensor meebewegen met je hand. Daardoor kan de camera langer belichten zonder bewogen foto's, wat in weinig licht het grootste verschil maakt. Ook video wordt rustiger. Onder 300 euro hebben de Pixel 8a, de Honor 400, de Redmi Note 17 Pro, de Samsung A17, A26 en A36 en de Motorola g86 en g84 OIS. De Honor 400 Lite heeft het niet."
     },
     {
       "h": "Software maakt de foto af",
@@ -44,7 +44,7 @@
     },
     {
       "h": "Groothoek, macro en zoom",
-      "p": "Alle tien hebben een groothoekcamera voor groepsfoto's, landschappen en kleine kamers. Die is bijna altijd zwakker dan de hoofdcamera: 5 tot 8 megapixel bij de meeste, 12 en 13 megapixel bij de Honor 400, de Pixel 8a en de edge 50 fusion. Een macrocamera van 2 megapixel voegt weinig toe. Een echte telelens heeft geen enkel toestel in deze lijst: zoomen gaat door uit te snijden uit de hoofdcamera, wat bij 108 en 200 MP sensoren tot 2x of 3x goed werkt."
+      "p": "Alle tien hebben een groothoekcamera voor groepsfoto's, landschappen en kleine kamers. Die is bijna altijd zwakker dan de hoofdcamera: 5 tot 8 megapixel bij de meeste, 12 en 13 megapixel bij de Honor 400 en de Pixel 8a. Een macrocamera van 2 megapixel voegt weinig toe. Een echte telelens heeft geen enkel toestel in deze lijst: zoomen gaat door uit te snijden uit de hoofdcamera, wat bij 108 en 200 MP sensoren tot 2x of 3x goed werkt."
     },
     {
       "h": "Selfies en videobellen",
@@ -78,7 +78,7 @@
     },
     {
       "q": "Welke goedkope telefoon heeft de beste selfiecamera?",
-      "a": "De Honor 400 heeft een selfiecamera van 50 megapixel voor 281,70 euro. De Motorola edge 50 fusion en moto g86 hebben 32 megapixel."
+      "a": "De Honor 400 heeft een selfiecamera van 50 megapixel voor 281,70 euro. De Motorola moto g86 heeft 32 megapixel."
     }
   ],
   "products": [
@@ -271,53 +271,43 @@
     },
     {
       "brand": "Motorola",
-      "name": "edge 50 fusion 5G 8/256GB",
-      "price": 303.26,
-      "score": 8.7,
+      "name": "moto g84 5G 12/256GB",
       "label": null,
-      "ean": "0840493605777",
-      "oneliner": "Sony-sensor met OIS en een groothoek die ook macro doet.",
+      "oneliner": "50 megapixel met optische stabilisatie, een pOLED-scherm en 256 GB opslag voor rond 260 euro.",
       "specs": {
-        "Hoofdcamera": "50 MP, f/1.8, Sony LYTIA 700C",
-        "Sensor": "1/1,56 inch",
+        "Hoofdcamera": "50 MP",
+        "Sensor": "Niet opgegeven",
         "Stabilisatie": "Optisch (OIS)",
-        "Extra camera's": "13 MP groothoek met macro",
-        "Selfiecamera": "32 MP"
+        "Extra camera's": "8 MP groothoek",
+        "Selfiecamera": "16 MP"
       },
       "pros": [
-        "Sony LYTIA 700C sensor met optische stabilisatie",
-        "Groothoek van 13 MP met autofocus voor macro",
-        "Selfiecamera van 32 MP",
-        "Gebogen OLED-scherm van 6,7 inch"
+        "Optische beeldstabilisatie op de hoofdcamera",
+        "Scherp pOLED-scherm met 120 Hz",
+        "Ruime opslag van 256 GB",
+        "Bijna kale Android"
       ],
       "cons": [
-        "Prijs ligt dicht tegen de 300 euro",
-        "Bol vermeldt updates tot april 2028"
+        "Groothoek van 8 megapixel is zwak bij weinig licht",
+        "Ouder model, minder lang updates dan nieuwe toestellen"
       ],
-      "ideal": "Wie een veelzijdige camera wil met een goede groothoek en close-ups.",
-      "text": "De Motorola edge 50 fusion kost bij bol rond 294 euro. De hoofdcamera gebruikt een Sony LYTIA 700C sensor van 50 megapixel met een diafragma van f/1.8 en optische beeldstabilisatie. Met minder megapixels dan de 200 MP toestellen maar grote pixels richt Motorola zich op scherpe foto's met weinig ruis, ook binnen.\n\nDe groothoek van 13 megapixel is hier sterker dan bij de meeste concurrenten en doet ook dienst als macrocamera, dus je hebt geen aparte 2 MP macro nodig. De selfiecamera heeft 32 megapixel. Het OLED-scherm van 6,7 inch loopt aan de zijkanten iets rond, wat hem een duurder uiterlijk geeft. Volgens bol komt de laatste beveiligingsupdate in april 2028, korter dan bij de Pixel 8a en de Samsungs. Hij is in deze lijst de duurste, dus vergelijk de dagprijs: bij een prijsstijging boven 300 euro valt hij buiten dit budget.",
-      "reviews": "bol-score 4,6 van 5",
-      "bol_title": "Motorola edge 50 Fusion 5G - 256 GB - Groen",
-      "url": "https://www.bol.com/nl/nl/p/smartphone-motorola-edge-50-fusion-5g-xt2429-2-6-7-octa-core-8-gb-ram-256-gb-green/9300000240859063/",
-      "image": "https://media.s-bol.com/oxKx8mgnX7nj/k2ORmAx/550x693.jpg",
+      "ideal": "Wie rond 260 euro een telefoon wil met stabiele foto's en veel opslag.",
+      "text": "De Motorola moto g84 kost bij bol rond 260 euro en heeft wat je onder 300 euro het meest nodig hebt voor betere foto's: een hoofdcamera van 50 megapixel met optische beeldstabilisatie. Daardoor worden foto's binnen en in de avond minder snel wazig en loopt video rustiger. De groothoek van 8 megapixel is duidelijk zwakker, dus gebruik die vooral overdag.\n\nHet pOLED-scherm van 6,55 inch ververst met 120 Hz en toont foto's met diep zwart. Met 256 GB opslag hoef je niet snel foto's te wissen. Motorola houdt de software dicht bij gewone Android. Het is een ouder model, dus reken op minder jaren updates dan bij de Pixel 8a of de Samsungs in deze lijst. Wil je de nieuwere Motorola, kijk dan naar de moto g86 op plek 7.",
+      "ean": "0840023249549",
+      "ph_ean": "0840023249549",
+      "bol_title": "Motorola Moto G84 5G 256GB Lichtblauw",
+      "url": "https://www.bol.com/nl/nl/p/motorola-moto-g84-5g-256gb-lichtblauw/9300000198779976/",
+      "image": "https://media.s-bol.com/VDr44p2n6Aov/qxrW403/392x840.jpg",
+      "price": 259.95,
       "ph": {
-        "2026-11-25": 294.35,
-        "2026-11-26": 294.66,
-        "2026-11-27": 294.66,
-        "2026-11-28": 294.66,
-        "2026-11-29": 294.66,
-        "2026-11-30": 294.66,
-        "2026-12-01": 294.66,
-        "2026-12-02": 294.35,
-        "2026-12-03": 294.66,
-        "2026-12-04": 303.26
+        "2026-12-04": 259.95
       },
-      "low_price": 294.35,
-      "ph_ean": "0840493605777",
-      "rating": 4.6,
+      "low_price": 259.95,
       "synced": "2026-12-04",
-      "prev_price": 294.66,
-      "prev_date": "2026-12-03"
+      "rating": 4.7,
+      "reviews": "bol-score 4,7 van 5",
+      "search": "Motorola moto g84 5G 256GB",
+      "score": 8.6
     },
     {
       "brand": "Samsung",
@@ -395,7 +385,7 @@
         "Groothoek van 8 MP"
       ],
       "ideal": "Wie een stevige allrounder wil met een stabiele hoofdcamera.",
-      "text": "De Motorola moto g86 5G kost bij bol 299 euro. Motorola gebruikt een hoofdcamera van 50 megapixel met een Sony LYTIA 600 sensor, een diafragma van f/1.88 en optische beeldstabilisatie. Daarnaast heeft hij een groothoek van 8 megapixel. Een telelens ontbreekt: zoomen naar 2x of meer gaat door uitsnijden uit de 50 MP foto.\n\nDe selfiecamera heeft 32 megapixel, dus ook videobellen en selfies zijn scherp. Het OLED-scherm van 6,67 inch heeft een resolutie van 2712 bij 1220 pixels, fijn om je foto's direct te bekijken. Er zit 8 GB werkgeheugen en 256 GB opslag in. De accu heeft 5.200 mAh. Volgens bol komt de laatste beveiligingsupdate in augustus 2029. Tegenover de edge 50 fusion heeft hij een zwakkere groothoek. Tegenover de Pixel 8a mist hij de fotoverwerking van Google. Een goede keuze als je een groot scherm en een stabiele hoofdcamera wilt.",
+      "text": "De Motorola moto g86 5G kost bij bol 299 euro. Motorola gebruikt een hoofdcamera van 50 megapixel met een Sony LYTIA 600 sensor, een diafragma van f/1.88 en optische beeldstabilisatie. Daarnaast heeft hij een groothoek van 8 megapixel. Een telelens ontbreekt: zoomen naar 2x of meer gaat door uitsnijden uit de 50 MP foto.\n\nDe selfiecamera heeft 32 megapixel, dus ook videobellen en selfies zijn scherp. Het OLED-scherm van 6,67 inch heeft een resolutie van 2712 bij 1220 pixels, fijn om je foto's direct te bekijken. Er zit 8 GB werkgeheugen en 256 GB opslag in. De accu heeft 5.200 mAh. Volgens bol komt de laatste beveiligingsupdate in augustus 2029. Tegenover de Pixel 8a mist hij de fotoverwerking van Google. Een goede keuze als je een groot scherm en een stabiele hoofdcamera wilt.",
       "reviews": "bol-score 4,5 van 5",
       "bol_title": "Motorola moto g86 5G - 8/256GB - Pantone Spellbound (Donkergrijs)",
       "url": "https://www.bol.com/nl/nl/p/motorola-moto-g86-5g-8-256gb-pantone-spellbound/9300000232342833/",
@@ -563,6 +553,12 @@
     }
   ],
   "wissels": [
+    {
+      "d": "2026-12-04",
+      "uit": "Motorola edge 50 fusion 5G 8/256GB",
+      "in": "Motorola moto g84 5G 12/256GB",
+      "waarom": "kwam boven de prijsgrens van deze gids"
+    },
     {
       "d": "2026-11-30",
       "uit": "Xiaomi Redmi Note 14 Pro 5G 8/256GB",
