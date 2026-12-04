@@ -648,3 +648,10 @@ Elke avond kiest de verbeterronde 1 tot 3 verbeteringen op basis van Umami, Sear
 - tv onder 400: Beste prijs-kwaliteit van 50P61K naar Hisense 50A6S (355), Sharp zonder label. Verdicts, FAQ's, kieshulp en onafhankelijk-noot bijgewerkt, wissels en changelog gelogd.
 - Checks: check_guide OK (5), check_links 0 fout, build 356 gidsen. 50P61K staat live alleen nog in changelog-regels (geschiedenis).
 - Open: tv 50 onder 400 heeft nu een nr. 1 precies op de grens (399), let op prijsstijging; Sharp-score rust op weinig reviews.
+
+## 2026-12-04 (avondronde)
+- Signalen: Umami en Search Console niet opgehaald deze ronde (lokaal gewerkt, geen browser); bol-cijfers: niet automatisch beschikbaar. check_links 0 fout (3027 links), prijsgrens 0, check_stock 15 producten zonder aanbod, waarvan 3 op plek 1 tot 3. Reviewclaims 21 (claim_check --fix zette 10 gelijk, telling bleef 21: nalopen).
+- Gedaan: wasdroger #3 Samsung DV90DB8845GBU3 (geen aanbod) naar zelfde model GHU3 (919), koopknop werkt weer. Winterdekbed onder 100 #2 iSleep 200x200 en winterdekbed 2 persoons #3 Ducky Dons Nordic eruit (geen leverbare uitvoering), teksten en FAQ's aangepast, wissels gelogd; beide gidsen nu 9 producten. Verwacht: geen dode knoppen meer in top 3 van seizoensgidsen.
+- Social: 8/8 top 5, 4 keer WORDT VERNIEUWD (grens), geen herplan; contactbladen niet gemaakt.
+- Idee voor later: 12 overige producten zonder aanbod op plek 4+ (o.a. tv 65 Philips 65PQS8501, tv onder 200 MEDION en Koorui, ventilator Duux Whisper 3, ultrawide AOC); winterdekbedden terug naar 10 producten; reviewclaims-telling uitzoeken.
+- Voor Nick: niets.
