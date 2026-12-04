@@ -20,7 +20,7 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-kunstkerstboom-met-verlichting-240-cm | wonen | kunstkerstboom met verlichting 240 cm | De 10 beste kunstkerstbomen met verlichting van 240 cm van 2026 | 🎄 (google_wacht, ChatGPT-spoor 1 dec)
 [x] beste-tv-50-inch-onder-350-euro | elektronica | 50 inch tv | De 10 beste tv's van 50 inch onder 350 euro van 2026 | 📺 (google_wacht, ChatGPT-spoor 1 dec)
 [ ] beste-elektrische-openhaard-vrijstaand | wonen | elektrische sfeerhaard vrijstaand | De 10 beste vrijstaande elektrische sfeerhaarden van 2026 | 🔥
-[ ] beste-oliegevulde-radiator-met-thermostaat | wonen | oliegevulde radiator met thermostaat | De 10 beste oliegevulde radiatoren met thermostaat van 2026 | 🔥
+[x] beste-oliegevulde-radiator-met-thermostaat | wonen | oliegevulde radiator met thermostaat | De 10 beste oliegevulde radiatoren met thermostaat van 2026 | 🔥
 
 # weekrapport 22 nov 2026 (Black Friday-week, geen goedkope cadeaus): boxspring (24 bol-kliks), kerstbomen (41 kliks + 2 Everlands-orders), tv-cluster (~75 kliks), luchtreiniger (Philips-order + Search Console), dekbedden (21 kliks). Boxspring-regels hierheen verplaatst, niets verwijderd.
 [ ] beste-elektrische-boxspring | slapen | elektrische boxspring | De 10 beste elektrische boxsprings van 2026 | 🛏️
@@ -426,3 +426,7 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-kunstkerstboom-240-cm-onder-200-euro | wonen | kunstkerstboom 240 cm | De 10 beste kunstkerstbomen van 240 cm onder 200 euro van 2026 | 🎄 (google_wacht)
 [x] beste-dekbed-200x220 | slapen | dekbed 200x220 | De 10 beste dekbedden van 200x220 van 2026 | 🛏️ (google_wacht)
 [x] beste-roeitrainer-onder-500-euro | sport | roeitrainer | De 10 beste roeitrainers onder 500 euro van 2026 | 🚣 (google_wacht)
+
+[x] beste-kunstkerstboom-met-verlichting-onder-200-euro | kerst | kunstkerstboom met verlichting | Beste kunstkerstboom met verlichting onder 200 euro 2026 | 🎄
+[x] beste-dekbed-warme-slaper | slapen | dekbed warme slaper | Beste dekbed voor warme slapers 2026 | 🛏️
+[x] beste-crosstrainer-onder-500-euro | sport | crosstrainer | Beste crosstrainer onder 500 euro 2026 | 🏃
