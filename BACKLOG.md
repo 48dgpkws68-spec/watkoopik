@@ -430,3 +430,7 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-kunstkerstboom-met-verlichting-onder-200-euro | kerst | kunstkerstboom met verlichting | Beste kunstkerstboom met verlichting onder 200 euro 2026 | 🎄
 [x] beste-dekbed-warme-slaper | slapen | dekbed warme slaper | Beste dekbed voor warme slapers 2026 | 🛏️
 [x] beste-crosstrainer-onder-500-euro | sport | crosstrainer | Beste crosstrainer onder 500 euro 2026 | 🏃
+[x] beste-kunstkerstboom-met-verlichting-180-cm-onder-150-euro | kerst | kunstkerstboom met verlichting 180 cm | Beste kunstkerstboom met verlichting 180 cm onder 150 euro 2026 | 🎄
+[x] beste-kerstverlichting-buiten-met-timer | kerst | kerstverlichting buiten timer | Beste kerstverlichting buiten met timer 2026 | 🎄
+[x] beste-dekbed-140x200 | slapen | dekbed 140x200 | Beste dekbed 140x200 2026 | 🛏️
+[x] beste-smartwatch-onder-100-euro | tech | smartwatch | Beste smartwatch onder 100 euro 2026 | ⌚
