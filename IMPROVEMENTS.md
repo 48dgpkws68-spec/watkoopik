@@ -641,3 +641,10 @@ Elke avond kiest de verbeterronde 1 tot 3 verbeteringen op basis van Umami, Sear
 - Zonder vervanger eruit: AZDome M300S 2CH uit dashcam onder 100 (premium naar M350 4CH), TCL 43S51K uit tv 43 onder 300 (premium naar Hisense 43A6S), TCL 50P61K en MEDION MD 850701 (geen aanbod) uit tv 50 onder 350 (nr. 1 nu TCL 50P6K).
 - Kunstkerstbomen onder 100: Everlands Grandis Fir zakte naar 83,74, opgelost via bol_sync.
 - Open: dashcam en tv 43 hebben 9 producten, tv 50 onder 350 heeft er 8 (geen leverbare A-merk 50 inch onder 350 gevonden).
+
+## 2026-12-04 (groeimotor C1 negende ronde, TCL 50P61K)
+- Gemeten via de bol API: TCL 50P61K heeft geen aanbod meer. Stond nog in 4 gidsen als product (tv 50 onder 400 nr. 1, tv onder 400 nr. 2, tv onder 500 nr. 9, tv 50 inch nr. 8); tv 50 onder 500 had hem alleen in de wissels. tv 55 onder 400 en tv 43 onder 400 bestaan niet als gids.
+- Vervanger overal: Sharp 50JP7265 (399, QLED mini-led, Dolby Vision, Google TV, Harman/Kardon, levering binnen 4 dagen, bol-score 5,0 met weinig reviews). Andere A-merk 50 inch onder 400 stonden al in de lijsten.
+- tv onder 400: Beste prijs-kwaliteit van 50P61K naar Hisense 50A6S (355), Sharp zonder label. Verdicts, FAQ's, kieshulp en onafhankelijk-noot bijgewerkt, wissels en changelog gelogd.
+- Checks: check_guide OK (5), check_links 0 fout, build 356 gidsen. 50P61K staat live alleen nog in changelog-regels (geschiedenis).
+- Open: tv 50 onder 400 heeft nu een nr. 1 precies op de grens (399), let op prijsstijging; Sharp-score rust op weinig reviews.
