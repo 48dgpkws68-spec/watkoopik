@@ -54,12 +54,13 @@
       "url": "https://www.bol.com/nl/nl/p/amazfit-bip-6-black/9300000228791152/",
       "image": "https://media.s-bol.com/mpYW98Z61NPO/0RNyvXv/520x840.jpg",
       "ph": {
-        "2026-12-04": 78.95
+        "2026-12-04": 78.95,
+        "2026-12-05": 78.95
       },
       "low_price": 78.95,
       "ph_ean": "6970100377842",
       "rating": 4.9,
-      "synced": "2026-12-04"
+      "synced": "2026-12-05"
     },
     {
       "brand": "REDMI",
@@ -93,12 +94,13 @@
       "url": "https://www.bol.com/nl/nl/p/redmi-watch-6-active-midnight-black/9300000344003965/",
       "image": "https://media.s-bol.com/gmJgNyDzoWMk/gZ13wPG/550x505.jpg",
       "ph": {
-        "2026-12-04": 44.99
+        "2026-12-04": 44.99,
+        "2026-12-05": 44.99
       },
       "low_price": 44.99,
       "ph_ean": "6932554406103",
       "rating": 5.0,
-      "synced": "2026-12-04"
+      "synced": "2026-12-05"
     },
     {
       "brand": "Amazfit",
@@ -132,12 +134,13 @@
       "url": "https://www.bol.com/nl/nl/p/amazfit-bip-max-43mm-smartwatch-zilver/9300000292270924/",
       "image": "https://media.s-bol.com/qv0jVWD0KmN2/ZVE1p5R/550x601.jpg",
       "ph": {
-        "2026-12-04": 94.95
+        "2026-12-04": 94.95,
+        "2026-12-05": 94.95
       },
       "low_price": 94.95,
       "ph_ean": "6978099570077",
       "rating": 5.0,
-      "synced": "2026-12-04"
+      "synced": "2026-12-05"
     },
     {
       "brand": "REDMI",
@@ -171,12 +174,13 @@
       "url": "https://www.bol.com/nl/nl/p/xiaomi-redmi-watch-6-smartwatch-met-2-07-inch-amoled-display-batterijduur-tot-24-dagen-ingebouwde-gps-ondersteuning-voor-150-sportmodi-hartslag-en-spo2-meting/9300000274089225/",
       "image": "https://media.s-bol.com/WDyJK3Gl1Gqo/D9O99lA/550x640.jpg",
       "ph": {
-        "2026-12-04": 87.95
+        "2026-12-04": 87.95,
+        "2026-12-05": 87.95
       },
       "low_price": 87.95,
       "ph_ean": "6932554452667",
       "rating": 4.1,
-      "synced": "2026-12-04"
+      "synced": "2026-12-05"
     },
     {
       "brand": "Redmi",
@@ -210,17 +214,18 @@
       "url": "https://www.bol.com/nl/nl/p/redmi-watch-5-zilver-grijs/9300000220352967/",
       "image": "https://media.s-bol.com/qNpP6jGZJrG3/WL84AN4/550x476.jpg",
       "ph": {
-        "2026-12-04": 89.99
+        "2026-12-04": 89.99,
+        "2026-12-05": 89.99
       },
       "low_price": 89.99,
       "ph_ean": "6941812725115",
       "rating": 4.9,
-      "synced": "2026-12-04"
+      "synced": "2026-12-05"
     },
     {
       "brand": "Xiaomi",
       "name": "Smart Band 10 Pro",
-      "price": 72.9,
+      "price": 75.99,
       "ean": "6932554487522",
       "score": 8.8,
       "label": null,
@@ -248,17 +253,20 @@
       "url": "https://www.bol.com/nl/nl/p/xiaomi-smart-band-10-pro-fitnesstracker-1-74-inch-amoled-150-sportmodi-gnss-zwart/9300000274089222/",
       "image": "https://media.s-bol.com/B5JZx6gBkz4Y/l5yOrvM/371x840.jpg",
       "ph": {
-        "2026-12-04": 72.9
+        "2026-12-04": 72.9,
+        "2026-12-05": 75.99
       },
       "low_price": 72.9,
       "ph_ean": "6932554487522",
       "rating": 4.9,
-      "synced": "2026-12-04"
+      "synced": "2026-12-05",
+      "prev_price": 72.9,
+      "prev_date": "2026-12-04"
     },
     {
       "brand": "Amazfit",
       "name": "Cheetah Round Speedster",
-      "price": 85.0,
+      "price": 95.0,
       "ean": "6972596106708",
       "score": 8.7,
       "label": null,
@@ -286,17 +294,20 @@
       "url": "https://www.bol.com/nl/nl/p/amazfit-cheetah-round-speedster-grey/9300000158730240/",
       "image": "https://media.s-bol.com/gOBAQR3Rx3o9/xnvBZy3/550x809.jpg",
       "ph": {
-        "2026-12-04": 85.0
+        "2026-12-04": 85.0,
+        "2026-12-05": 95.0
       },
       "low_price": 85.0,
       "ph_ean": "6972596106708",
       "rating": 4.7,
-      "synced": "2026-12-04"
+      "synced": "2026-12-05",
+      "prev_price": 85.0,
+      "prev_date": "2026-12-04"
     },
     {
       "brand": "REDMI",
       "name": "Watch 6 Lite",
-      "price": 69.99,
+      "price": 69.95,
       "ean": "6932554406042",
       "score": 8.6,
       "label": null,
@@ -324,12 +335,15 @@
       "url": "https://www.bol.com/nl/nl/p/redmi-watch-6-lite-1-96-amoled-150-sportmodischerm-black/9300000344003966/",
       "image": "https://media.s-bol.com/J363JK9vgjV9/JyG519K/550x602.jpg",
       "ph": {
-        "2026-12-04": 69.99
+        "2026-12-04": 69.99,
+        "2026-12-05": 69.95
       },
-      "low_price": 69.99,
+      "low_price": 69.95,
       "ph_ean": "6932554406042",
       "rating": 5.0,
-      "synced": "2026-12-04"
+      "synced": "2026-12-05",
+      "prev_price": 69.99,
+      "prev_date": "2026-12-04"
     },
     {
       "brand": "HUAWEI",
@@ -362,12 +376,13 @@
       "url": "https://www.bol.com/nl/nl/p/huawei-watch-fit-se-black-silicone-strap-stia-b39/9300000156425169/",
       "image": "https://media.s-bol.com/30oyrk7JljBO/qzzpR3/378x840.jpg",
       "ph": {
-        "2026-12-04": 61.26
+        "2026-12-04": 61.26,
+        "2026-12-05": 61.26
       },
       "low_price": 61.26,
       "ph_ean": "6941487294800",
       "rating": 4.1,
-      "synced": "2026-12-04"
+      "synced": "2026-12-05"
     },
     {
       "brand": "Samsung",
@@ -400,12 +415,13 @@
       "url": "https://www.bol.com/nl/nl/p/samsung-galaxy-fit-3-sm-r390-zwart/9300000187587530/",
       "image": "https://media.s-bol.com/Vz761jgqAMZM/J6lVr7J/550x681.jpg",
       "ph": {
-        "2026-12-04": 50.99
+        "2026-12-04": 50.99,
+        "2026-12-05": 50.99
       },
       "low_price": 50.99,
       "ph_ean": "8806095362175",
       "rating": 4.3,
-      "synced": "2026-12-04"
+      "synced": "2026-12-05"
     }
   ],
   "guide": [

@@ -74,11 +74,12 @@
         "2026-12-01": 39.99,
         "2026-12-02": 43.79,
         "2026-12-03": 43.89,
-        "2026-12-04": 43.89
+        "2026-12-04": 43.89,
+        "2026-12-05": 43.89
       },
       "low_price": 38.9,
       "ph_ean": "1210002607810",
-      "synced": "2026-12-04",
+      "synced": "2026-12-05",
       "prev_price": 43.79,
       "prev_date": "2026-12-02"
     },
@@ -127,11 +128,12 @@
         "2026-12-01": 36.99,
         "2026-12-02": 41.99,
         "2026-12-03": 49.95,
-        "2026-12-04": 49.95
+        "2026-12-04": 49.95,
+        "2026-12-05": 49.95
       },
       "low_price": 36.99,
       "ph_ean": "8713439713879",
-      "synced": "2026-12-04",
+      "synced": "2026-12-05",
       "prev_price": 41.99,
       "prev_date": "2026-12-02"
     },
@@ -141,7 +143,7 @@
       "price": 39.99,
       "score": 8.6,
       "label": null,
-      "reviews": "bol-score 3,7 van 5",
+      "reviews": "bol-score 3,8 van 5",
       "oneliner": "Bedrade 1080p-deurbel die je bestaande gong blijft gebruiken.",
       "specs": {
         "Resolutie": "1080p",
@@ -163,7 +165,7 @@
       "ideal": "Wie al een bedrade deurbel met trafo heeft en nooit meer een accu wil opladen.",
       "text": "De EZVIZ DB1C is een bedrade videodeurbel en daarmee een goede keuze als je nu al een gewone deurbel met beltrafo hebt. Je vervangt de oude drukknop, gebruikt de bestaande bedrading en je vertrouwde gong blijft gewoon klinken. Opladen is dan nooit meer nodig. Voor 39,99 euro is dit de goedkoopste bedrade deurbel van een bekend merk in deze lijst.\n\nDe camera filmt in 1080p, wat minder scherp is dan de 2K van Tapo of Trust. Daar staat een verticale kijkhoek van 170 graden tegenover, zodat je ook een pakketje op de mat ziet. Persoonsdetectie zorgt dat je geen melding krijgt van elke voorbijrijdende auto. De DB1C werkt op 2,4 en op 5 GHz wifi, handig als je router verder weg staat of je 2,4 GHz-netwerk druk is. Met IP65 kan hij tegen regen en sneeuw. Opnames bewaar je op een microSD-kaart of via het optionele EZVIZ CloudPlay. De bol-score is 3,7 van 5.",
       "ean": "6941545603131",
-      "rating": 3.7,
+      "rating": 3.8,
       "bol_title": "Ezviz DB1C Wifi Videodeurbel - werkt met Google Assistent - Zonder Abonnement - Wit",
       "url": "https://www.bol.com/nl/nl/p/ezviz-db1c-wifi-videodeurbel-werkt-met-google-assistent-zonder-abonnement-wit/9300000021642774/",
       "image": "https://media.s-bol.com/mEVzM8GJn5z9/304x840.jpg",
@@ -180,11 +182,12 @@
         "2026-12-01": 39.99,
         "2026-12-02": 39.99,
         "2026-12-03": 39.99,
-        "2026-12-04": 39.99
+        "2026-12-04": 39.99,
+        "2026-12-05": 39.99
       },
       "low_price": 39.99,
       "ph_ean": "6941545603131",
-      "synced": "2026-12-04"
+      "synced": "2026-12-05"
     },
     {
       "brand": "alpina",
@@ -218,12 +221,13 @@
       "url": "https://www.bol.com/nl/nl/p/alpina-smart-home-draadloze-video-deurbel-met-camera-en-wifi-full-hd-intercom-werkt-op-interne-oplaadbare-batterijen-nachtzicht-bewegingssensor-ip65-wit/9300000070883671/",
       "image": "https://media.s-bol.com/Jpxo8w0qvD5J/VmZY7rW/550x521.jpg",
       "ph": {
-        "2026-12-04": 42.99
+        "2026-12-04": 42.99,
+        "2026-12-05": 42.99
       },
       "low_price": 42.99,
       "ph_ean": "8711252265568",
       "rating": 4.0,
-      "synced": "2026-12-04"
+      "synced": "2026-12-05"
     },
     {
       "brand": "EZVIZ",
@@ -268,11 +272,12 @@
         "2026-12-01": 49.99,
         "2026-12-02": 49.99,
         "2026-12-03": 49.99,
-        "2026-12-04": 49.99
+        "2026-12-04": 49.99,
+        "2026-12-05": 49.99
       },
       "low_price": 49.99,
       "ph_ean": "6941545607498",
-      "synced": "2026-12-04"
+      "synced": "2026-12-05"
     },
     {
       "brand": "Calex",
@@ -318,16 +323,17 @@
         "2026-12-01": 49.99,
         "2026-12-02": 49.99,
         "2026-12-03": 49.99,
-        "2026-12-04": 49.99
+        "2026-12-04": 49.99,
+        "2026-12-05": 49.99
       },
       "low_price": 49.99,
       "ph_ean": "8712879164890",
-      "synced": "2026-12-04"
+      "synced": "2026-12-05"
     },
     {
       "brand": "Nedis",
       "name": "SmartLife Video Deurbel Full HD",
-      "price": 49.3,
+      "price": 52.27,
       "score": 8.1,
       "label": null,
       "reviews": "bol-score 3,2 van 5",
@@ -358,10 +364,13 @@
       "ph_ean": "5412810470006",
       "ph": {
         "2026-12-03": 49.3,
-        "2026-12-04": 49.3
+        "2026-12-04": 49.3,
+        "2026-12-05": 52.27
       },
       "low_price": 49.3,
-      "synced": "2026-12-04"
+      "synced": "2026-12-05",
+      "prev_price": 49.3,
+      "prev_date": "2026-12-04"
     },
     {
       "brand": "Steen",
@@ -407,11 +416,12 @@
         "2026-12-01": 23.0,
         "2026-12-02": 23.0,
         "2026-12-03": 23.0,
-        "2026-12-04": 23.0
+        "2026-12-04": 23.0,
+        "2026-12-05": 23.0
       },
       "low_price": 23.0,
       "ph_ean": "6152737318348",
-      "synced": "2026-12-04",
+      "synced": "2026-12-05",
       "prev_price": 23.75,
       "prev_date": "2026-11-29"
     },
@@ -459,11 +469,12 @@
         "2026-12-01": 29.95,
         "2026-12-02": 29.95,
         "2026-12-03": 29.95,
-        "2026-12-04": 29.95
+        "2026-12-04": 29.95,
+        "2026-12-05": 29.95
       },
       "low_price": 29.95,
       "ph_ean": "8720812876403",
-      "synced": "2026-12-04"
+      "synced": "2026-12-05"
     },
     {
       "brand": "Huismerk",
@@ -495,12 +506,13 @@
       "url": "https://www.bol.com/nl/nl/p/lorvettenl-nachtlampje-kinderen-nachtlamp-nachtlampje-babykamer-draadloos-sfeerlamp-tafellamp-veilig-voor-kinderen-timer-voor-kinderen/9300000187901513/",
       "image": "https://media.s-bol.com/q42X8gxOpnoy/JZQ6XZo/550x637.jpg",
       "ph": {
-        "2026-12-04": 39.87
+        "2026-12-04": 39.87,
+        "2026-12-05": 39.87
       },
       "low_price": 39.87,
       "ph_ean": "6152932096089",
       "rating": 4.0,
-      "synced": "2026-12-04"
+      "synced": "2026-12-05"
     }
   ],
   "guide": [

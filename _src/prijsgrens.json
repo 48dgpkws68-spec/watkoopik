@@ -1,4 +1,77 @@
 {
  "datum": "2026-12-05",
- "overtreders": []
+ "overtreders": [
+  {
+   "slug": "beste-cadeau-voor-hem-onder-25-euro",
+   "grens": 25,
+   "plek": 9,
+   "product": "Weber Digitale thermometer",
+   "prijs": 33.0,
+   "ean": "0077924048395",
+   "laagste_30d": 19.99,
+   "dagen_boven": 3,
+   "dagen_gemeten": 31,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-donzen-dekbed-onder-200-euro",
+   "grens": 200,
+   "plek": 8,
+   "product": "Polydaun Huisselectie Donzen Dekbed 90% Dons 140x220",
+   "prijs": 219.95,
+   "ean": "8714736513339",
+   "laagste_30d": 174.95,
+   "dagen_boven": 1,
+   "dagen_gemeten": 11,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-kunstkerstboom-onder-200-euro",
+   "grens": 200,
+   "plek": 2,
+   "product": "Triumph Tree Forest Frosted 215 x 140 cm",
+   "prijs": 210.0,
+   "ean": "0756770520346",
+   "laagste_30d": 177.65,
+   "dagen_boven": 2,
+   "dagen_gemeten": 6,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-smartphone-onder-200-euro",
+   "grens": 200,
+   "plek": 4,
+   "product": "Motorola moto g35 5G 128GB",
+   "prijs": 248.06,
+   "ean": "0840023269271",
+   "laagste_30d": 181.92,
+   "dagen_boven": 1,
+   "dagen_gemeten": 11,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-videodeurbel-onder-50-euro",
+   "grens": 50,
+   "plek": 7,
+   "product": "Nedis SmartLife Video Deurbel Full HD",
+   "prijs": 52.27,
+   "ean": "5412810470006",
+   "laagste_30d": 49.3,
+   "dagen_boven": 1,
+   "dagen_gemeten": 3,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-warmtepompdroger-onder-600-euro",
+   "grens": 600,
+   "plek": 1,
+   "product": "Bosch Serie 4 WTH8300LNL",
+   "prijs": 615.0,
+   "ean": "4242005471188",
+   "laagste_30d": 479.0,
+   "dagen_boven": 1,
+   "dagen_gemeten": 4,
+   "reden": "boven grens"
+  }
+ ]
 }

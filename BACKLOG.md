@@ -439,3 +439,7 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-kerstverlichting-buiten-met-timer | kerst | kerstverlichting buiten timer | Beste kerstverlichting buiten met timer 2026 | 🎄
 [x] beste-dekbed-140x200 | slapen | dekbed 140x200 | Beste dekbed 140x200 2026 | 🛏️
 [x] beste-smartwatch-onder-100-euro | tech | smartwatch | Beste smartwatch onder 100 euro 2026 | ⌚
+[x] beste-kunstkerstboom-met-verlichting-210-cm-onder-150-euro | toegevoegd 5 dec (ChatGPT-spoor, google_wacht)
+[x] beste-kunstkerstboom-120-cm-onder-50-euro | toegevoegd 5 dec (ChatGPT-spoor, google_wacht)
+[x] beste-topper-90x200 | toegevoegd 5 dec (ChatGPT-spoor, google_wacht)
+[x] beste-loopband-onder-500-euro | toegevoegd 5 dec (ChatGPT-spoor, google_wacht)

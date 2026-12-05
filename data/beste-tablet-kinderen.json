@@ -22,7 +22,7 @@
     {
       "brand": "Apple",
       "name": "iPad 11 (2025) Wi-Fi 128 GB",
-      "price": 449.99,
+      "price": 439.0,
       "score": 9.2,
       "label": "Beste keuze",
       "reviews": "bol-score 4,8 van 5",
@@ -50,7 +50,7 @@
       "bol_title": "Apple iPad (2025) - 11 inch - Wi-Fi - 128GB - Silver - 11e generatie",
       "url": "https://www.bol.com/nl/nl/p/apple-ipad-a16-11-inch-wi-fi-128gb-silver/9300000226757635/",
       "image": "https://media.s-bol.com/Wyw9mNzNqMGn/M8PzZo1/550x624.jpg",
-      "synced": "2026-12-04",
+      "synced": "2026-12-05",
       "ph": {
         "2026-10-15": 455.0,
         "2026-10-16": 458.0,
@@ -100,18 +100,19 @@
         "2026-12-01": 469.0,
         "2026-12-02": 454.0,
         "2026-12-03": 446.99,
-        "2026-12-04": 449.99
+        "2026-12-04": 449.99,
+        "2026-12-05": 439.0
       },
       "low_price": 429.0,
-      "prev_price": 446.99,
-      "prev_date": "2026-12-03",
+      "prev_price": 449.99,
+      "prev_date": "2026-12-04",
       "ph_ean": "0195950086317",
       "rating": 4.8
     },
     {
       "brand": "Samsung",
       "name": "Galaxy Tab A11 Wi-Fi 64 GB",
-      "price": 142.0,
+      "price": 149.9,
       "score": 8.7,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,3 van 5",
@@ -172,12 +173,13 @@
         "2026-12-01": 142.0,
         "2026-12-02": 142.0,
         "2026-12-03": 142.0,
-        "2026-12-04": 142.0
+        "2026-12-04": 142.0,
+        "2026-12-05": 149.9
       },
       "low_price": 136.99,
-      "synced": "2026-12-04",
-      "prev_price": 148.0,
-      "prev_date": "2026-11-27",
+      "synced": "2026-12-05",
+      "prev_price": 142.0,
+      "prev_date": "2026-12-04",
       "ph_ean": "8806097781943",
       "rating": 4.3
     },
@@ -212,7 +214,7 @@
       "bol_title": "Samsung Galaxy Tab S10 Lite - WiFi - 128GB - Gray",
       "url": "https://www.bol.com/nl/nl/p/samsung-galaxy-tab-s10-lite-wifi-128gb-grijs/9300000238954392/",
       "image": "https://media.s-bol.com/OxgLyW93zPkE/76OWwoB/550x381.jpg",
-      "synced": "2026-12-04",
+      "synced": "2026-12-05",
       "ph": {
         "2026-10-19": 359.0,
         "2026-10-20": 359.0,
@@ -258,7 +260,8 @@
         "2026-12-01": 377.0,
         "2026-12-02": 377.0,
         "2026-12-03": 377.0,
-        "2026-12-04": 377.0
+        "2026-12-04": 377.0,
+        "2026-12-05": 377.0
       },
       "low_price": 349.0,
       "prev_price": 359.0,
@@ -269,7 +272,7 @@
     {
       "brand": "Samsung",
       "name": "Galaxy Tab A8 kindertablet 64 GB met Lion Cover",
-      "price": 229.99,
+      "price": 239.99,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -334,17 +337,20 @@
         "2026-12-01": 229.99,
         "2026-12-02": 229.99,
         "2026-12-03": 229.99,
-        "2026-12-04": 229.99
+        "2026-12-04": 229.99,
+        "2026-12-05": 239.99
       },
       "low_price": 229.99,
-      "synced": "2026-12-04",
+      "synced": "2026-12-05",
       "ph_ean": "8806095426389",
-      "rating": 4.3
+      "rating": 4.3,
+      "prev_price": 229.99,
+      "prev_date": "2026-12-04"
     },
     {
       "brand": "Samsung",
       "name": "Galaxy Tab A11+ Wi-Fi 128 GB",
-      "price": 318.0,
+      "price": 279.0,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -379,13 +385,15 @@
         "2026-11-29": 207.95,
         "2026-11-30": 207.95,
         "2026-12-01": 249.0,
-        "2026-12-02": 318.0
+        "2026-12-02": 318.0,
+        "2026-12-04": 318.0,
+        "2026-12-05": 279.0
       },
       "low_price": 207.95,
       "ph_ean": "8806097952510",
-      "synced": "2026-12-04",
-      "prev_price": 249.0,
-      "prev_date": "2026-12-01"
+      "synced": "2026-12-05",
+      "prev_price": 318.0,
+      "prev_date": "2026-12-04"
     },
     {
       "brand": "Lenovo",
@@ -393,7 +401,7 @@
       "price": 199.0,
       "score": 8.4,
       "label": null,
-      "reviews": "bol-score 4,0 van 5",
+      "reviews": "bol-score 4,1 van 5",
       "oneliner": "Complete set met kinderbumper en pen voor een scherpe prijs.",
       "specs": {
         "Scherm": "10,1 inch",
@@ -417,7 +425,7 @@
       "bol_title": "Lenovo Tab – 4GB RAM – 64GB opslag – Inclusief Kids bumper & Pen – WiFi – 10.1 inch – Grijs",
       "url": "https://www.bol.com/nl/nl/p/lenovo-tab-10-1-inch-64-gb-wi-fi-grijs/9300000222618444/",
       "image": "https://media.s-bol.com/gOQR9264Rmgl/82Nz525/550x436.jpg",
-      "synced": "2026-12-04",
+      "synced": "2026-12-05",
       "ph": {
         "2026-10-19": 197.37,
         "2026-10-20": 201.99,
@@ -463,13 +471,14 @@
         "2026-12-01": 164.3,
         "2026-12-02": 166.7,
         "2026-12-03": 193.8,
-        "2026-12-04": 199.0
+        "2026-12-04": 199.0,
+        "2026-12-05": 199.0
       },
       "low_price": 159.0,
       "prev_price": 193.8,
       "prev_date": "2026-12-03",
       "ph_ean": "0198154669201",
-      "rating": 4.0
+      "rating": 4.1
     },
     {
       "label": null,
@@ -526,7 +535,7 @@
         "2026-11-29": 179.01,
         "2026-11-30": 179.01
       },
-      "synced": "2026-12-04",
+      "synced": "2026-12-05",
       "low_price": 169.86,
       "prev_price": 169.86,
       "prev_date": "2026-11-09",
@@ -536,10 +545,10 @@
     {
       "brand": "Xiaomi",
       "name": "Redmi Pad 2 4 GB 128 GB",
-      "price": 183.0,
+      "price": 179.99,
       "score": 8.2,
       "label": null,
-      "reviews": "bol-score 3,9 van 5",
+      "reviews": "bol-score 4,0 van 5",
       "oneliner": "Groot 2,5K-scherm en lange accuduur voor weinig geld.",
       "specs": {
         "Scherm": "11 inch 2,5K",
@@ -584,13 +593,14 @@
         "2026-11-30": 185.0,
         "2026-12-02": 185.0,
         "2026-12-03": 199.99,
-        "2026-12-04": 183.0
+        "2026-12-04": 183.0,
+        "2026-12-05": 179.99
       },
       "low_price": 176.99,
-      "synced": "2026-12-04",
-      "prev_price": 199.99,
-      "prev_date": "2026-12-03",
-      "rating": 3.9
+      "synced": "2026-12-05",
+      "prev_price": 183.0,
+      "prev_date": "2026-12-04",
+      "rating": 4.0
     },
     {
       "brand": "WiseQ",
@@ -650,10 +660,11 @@
         "2026-12-01": 124.95,
         "2026-12-02": 124.95,
         "2026-12-03": 124.95,
-        "2026-12-04": 124.95
+        "2026-12-04": 124.95,
+        "2026-12-05": 124.95
       },
       "low_price": 124.95,
-      "synced": "2026-12-04",
+      "synced": "2026-12-05",
       "ph_ean": "8721154761396",
       "rating": 4.4
     },
@@ -688,7 +699,7 @@
       "bol_title": "AngelTech Kindertablet PRO MAX - Android 16 - 4+4GB RAM - 64GB - Snelle 8 Inch Kindertablet - Vanaf 3 Jaar - Perfect Voor School - Ouderlijk Toezicht - Ook Voor Volwassenen - 360° Fidgy Beschermhoes - Blauw",
       "url": "https://www.bol.com/nl/nl/p/angeltech-kindertablet-pro-max-snelste-8-inch-kindertablet-op-de-markt-4gb-ram-64-128-gb-opslag-perfect-voor-school-ouderlijk-toezicht-ook-voor-volwassenen-360-fidgy-beschermhoes-blauw-of-roze/9300000156261315/",
       "image": "https://media.s-bol.com/vAykN98GDG75/Q08GwOG/550x547.jpg",
-      "synced": "2026-12-04",
+      "synced": "2026-12-05",
       "ph": {
         "2026-10-19": 138.0,
         "2026-10-20": 138.0,
@@ -734,7 +745,8 @@
         "2026-12-01": 118.0,
         "2026-12-02": 118.0,
         "2026-12-03": 118.0,
-        "2026-12-04": 118.0
+        "2026-12-04": 118.0,
+        "2026-12-05": 118.0
       },
       "low_price": 118.0,
       "prev_price": 124.8,

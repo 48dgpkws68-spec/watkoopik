@@ -123,17 +123,18 @@
         "2026-12-01": 749.0,
         "2026-12-02": 749.0,
         "2026-12-03": 749.0,
-        "2026-12-04": 749.0
+        "2026-12-04": 749.0,
+        "2026-12-05": 749.0
       },
       "low_price": 749.0,
       "ph_ean": "6941948705043",
       "rating": 4.3,
-      "synced": "2026-12-04"
+      "synced": "2026-12-05"
     },
     {
       "brand": "LG",
       "name": "75NU850B6LA",
-      "price": 689.3,
+      "price": 702.75,
       "score": 8.8,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 5,0 van 5",
@@ -171,13 +172,14 @@
         "2026-12-01": 649.0,
         "2026-12-02": 649.0,
         "2026-12-03": 728.8,
-        "2026-12-04": 689.3
+        "2026-12-04": 689.3,
+        "2026-12-05": 702.75
       },
       "low_price": 619.0,
       "ph_ean": "8806096703243",
-      "synced": "2026-12-04",
-      "prev_price": 728.8,
-      "prev_date": "2026-12-03",
+      "synced": "2026-12-05",
+      "prev_price": 689.3,
+      "prev_date": "2026-12-04",
       "rating": 5.0
     },
     {
@@ -221,11 +223,12 @@
         "2026-12-01": 749.0,
         "2026-12-02": 749.0,
         "2026-12-03": 739.0,
-        "2026-12-04": 739.0
+        "2026-12-04": 739.0,
+        "2026-12-05": 739.0
       },
       "low_price": 669.0,
       "ph_ean": "8806096716168",
-      "synced": "2026-12-04",
+      "synced": "2026-12-05",
       "prev_price": 749.0,
       "prev_date": "2026-12-02"
     },
@@ -260,12 +263,13 @@
       "url": "https://www.bol.com/nl/nl/p/koorui-tizen-by-samsung-smart-tv-qled-4k-ultra-hd-75-inch-191-cm-voice-controle-streaming-apps-airplay-hotelmodus-hdmi-x3-usb-x2-ci-tripple-tuner-dvb-t-t2-s-s2-c-frameless-design-geassembleerd-in-eindhoven-k75d5uq-t8/9300000303186572/",
       "image": "https://media.s-bol.com/xXkgKDZjGGGl/gLRGgXr/550x346.jpg",
       "ph": {
-        "2026-12-04": 629.0
+        "2026-12-04": 629.0,
+        "2026-12-05": 629.0
       },
       "low_price": 629.0,
       "ph_ean": "6940017328824",
       "rating": 3.8,
-      "synced": "2026-12-04"
+      "synced": "2026-12-05"
     },
     {
       "brand": "Xiaomi",
@@ -297,12 +301,13 @@
       "url": "https://www.bol.com/nl/nl/p/xiaomi-tv-a-pro-2025-75-smart-tv-75-inch-zwart-qled-tv/9300000179402399/",
       "image": "https://media.s-bol.com/N6w5oGKQyOlN/9rLGWxD/550x345.jpg",
       "ph": {
-        "2026-12-04": 749.0
+        "2026-12-04": 749.0,
+        "2026-12-05": 749.0
       },
       "low_price": 749.0,
       "ph_ean": "6941948702417",
       "rating": 3.4,
-      "synced": "2026-12-04"
+      "synced": "2026-12-05"
     }
   ],
   "wissels": [
