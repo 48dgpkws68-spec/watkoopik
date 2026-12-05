@@ -4,8 +4,8 @@ Formaat: slug | cat | query | titel | emoji
 
 # groeimotor 4 dec 2026 (S34): januari-opvolgers kerstboomfamilie, ChatGPT-spoor; gaan voor de open regels hieronder
 [ ] beste-kerstboom-opbergtas | wonen | kerstboom opbergtas | De 10 beste kerstboomopbergtassen van 2026 | 🎄 (google_wacht, S34)
-[ ] beste-luchtontvochtiger-onder-100-euro | wonen | luchtontvochtiger onder 100 euro | De 10 beste luchtontvochtigers onder 100 euro van 2026 | 💧 (google_wacht, S34)
-[ ] beste-airfryer-onder-100-euro | keuken | airfryer onder 100 euro | De 10 beste airfryers onder 100 euro van 2026 | 🍟 (google_wacht, S34)
+[x] beste-luchtontvochtiger-onder-100-euro | wonen | luchtontvochtiger onder 100 euro | De 10 beste luchtontvochtigers onder 100 euro van 2026 | 💧 (google_wacht, S34)
+[x] beste-airfryer-onder-100-euro | keuken | airfryer onder 100 euro | De 10 beste airfryers onder 100 euro van 2026 | 🍟 (google_wacht, S34)
 
 # SEIZOEN cadeaufase 9 nov 2026 (Nick: nu vooral speelgoed en veelgegeven cadeaus, Sinterklaas + kerst; kalender in ../groeimotor/seizoen.py)
 # Tot en met 18 nov: van elke 3 gidsen 2 uit dit blok en 1 dure Black Friday-gids uit het blok 'groeimotor 5 nov 2026 (D1)' (gemiddelde prijs vanaf 250 euro), zodat die vóór 27 nov geïndexeerd zijn.
@@ -443,3 +443,5 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-kunstkerstboom-120-cm-onder-50-euro | toegevoegd 5 dec (ChatGPT-spoor, google_wacht)
 [x] beste-topper-90x200 | toegevoegd 5 dec (ChatGPT-spoor, google_wacht)
 [x] beste-loopband-onder-500-euro | toegevoegd 5 dec (ChatGPT-spoor, google_wacht)
+[x] beste-kunstkerstboom-240-cm-smal | wonen | kunstkerstboom 240 cm smal | De 10 beste smalle kunstkerstbomen van 240 cm van 2026 | 🎄 (google_wacht, ChatGPT-spoor 5 dec)
+[x] beste-topper-200x200 | slapen | topper 200x200 | De 10 beste toppers van 200x200 van 2026 | 🛏️ (google_wacht, ChatGPT-spoor 5 dec)
