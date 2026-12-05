@@ -64,7 +64,7 @@ def fix():
     Alleen als de zin geen vergelijking bevat; die worden getoond en blijven handwerk."""
     gedaan, hand = 0, []
     for f in sorted(glob.glob(os.path.join(ROOT, 'data', '*.json'))):
-        raw = open(f).read(); d = json.loads(raw); nieuw = raw
+        raw = open(f).read(); d = json.loads(raw); veranderd = False
         for pi, p in enumerate(d.get('products', [])):
             r = p.get('rating')
             if r is None: continue
@@ -86,13 +86,16 @@ def fix():
                 t = s
                 for a in sorted(spans, reverse=True):
                     t = t[:a] + f'{float(r):.1f}'.replace('.', ',') + t[spans[a]:]
-                oud = json.dumps(s, ensure_ascii=False)[1:-1]; nw = json.dumps(t, ensure_ascii=False)[1:-1]
-                if nieuw.count(oud) >= 1:
-                    nieuw = nieuw.replace(oud, nw, 1); gedaan += len(spans)
+                # 5 dec 2026: direct in het product schrijven. De oude tekst-vervanging op het ruwe
+                # bestand (replace(.., 1)) raakte bij gelijke zinnen het eerste exemplaar, waardoor
+                # verwisselde scores (p7 4,7->5,0 en p8 5,0->4,7) elkaar terugdraaiden: netto 0.
+                if veld == 'text': p['text'] = t
                 else:
-                    hand.append(f'{os.path.basename(f)[:-5]} p{pi} {veld}: niet terug te vinden in het bestand')
-        if nieuw != raw:
-            json.loads(nieuw); open(f, 'w').write(nieuw)
+                    k, i = veld[:-1].split('['); p[k][int(i)] = t
+                veranderd = True; gedaan += len(spans)
+        if veranderd:
+            uit = json.dumps(d, ensure_ascii=False, indent=2) + ('\n' if raw.endswith('\n') else '')
+            open(f, 'w').write(uit)
     print(f'claim_check --fix: {gedaan} score(s) gelijkgezet, {len(hand)} met de hand')
     for h in hand: print('  HAND', h)
 
