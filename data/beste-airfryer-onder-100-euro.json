@@ -187,7 +187,7 @@
     {
       "brand": "Philips",
       "name": "1000 Series Airfryer NA120/00",
-      "price": 77.3,
+      "price": 75.83,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -216,12 +216,14 @@
       "image": "https://media.s-bol.com/Nm1WxmpXjg0v/PNoY5V4/550x525.jpg",
       "ph": {
         "2026-12-05": 77.3,
-        "2026-12-06": 77.3
+        "2026-12-06": 75.83
       },
-      "low_price": 77.3,
+      "low_price": 75.83,
       "ph_ean": "8720389033827",
       "rating": 4.6,
-      "synced": "2026-12-06"
+      "synced": "2026-12-06",
+      "prev_price": 77.3,
+      "prev_date": "2026-12-06"
     },
     {
       "brand": "Philips",

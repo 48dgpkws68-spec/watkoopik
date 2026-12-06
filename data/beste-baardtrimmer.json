@@ -248,7 +248,7 @@
     {
       "brand": "Panasonic",
       "name": "Baardtrimmer ER-SB40",
-      "price": 127.99,
+      "price": 119.99,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,0 van 5",
@@ -296,13 +296,13 @@
         "2026-12-03": 102.99,
         "2026-12-04": 107.99,
         "2026-12-05": 127.99,
-        "2026-12-06": 127.99
+        "2026-12-06": 119.99
       },
       "low_price": 102.99,
       "ph_ean": "5025232867356",
       "synced": "2026-12-06",
-      "prev_price": 107.99,
-      "prev_date": "2026-12-04"
+      "prev_price": 127.99,
+      "prev_date": "2026-12-06"
     },
     {
       "brand": "Philips",
@@ -672,7 +672,7 @@
     {
       "brand": "Philips",
       "name": "Beard Trimmer Series 3000 BT3206/14",
-      "price": 36.3,
+      "price": 36.2,
       "score": 8.0,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -753,18 +753,18 @@
         "2026-12-03": 36.4,
         "2026-12-04": 36.3,
         "2026-12-05": 36.3,
-        "2026-12-06": 36.3
+        "2026-12-06": 36.2
       },
       "low_price": 27.99,
-      "prev_price": 36.4,
-      "prev_date": "2026-12-03",
+      "prev_price": 36.3,
+      "prev_date": "2026-12-06",
       "ph_ean": "8710103842538",
       "rating": 4.3
     },
     {
       "brand": "Braun",
       "name": "All-in-One Style Kit Series 7 AIO7560",
-      "price": 89.99,
+      "price": 84.95,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,4 van 5",
@@ -844,11 +844,11 @@
         "2026-12-03": 84.95,
         "2026-12-04": 89.99,
         "2026-12-05": 89.99,
-        "2026-12-06": 89.99
+        "2026-12-06": 84.95
       },
       "low_price": 64.99,
-      "prev_price": 84.95,
-      "prev_date": "2026-12-03",
+      "prev_price": 89.99,
+      "prev_date": "2026-12-06",
       "ph_ean": "7500435245081",
       "rating": 4.4
     }

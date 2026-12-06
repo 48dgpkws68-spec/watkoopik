@@ -250,7 +250,7 @@
     {
       "brand": "Scoot & Ride",
       "name": "Highwaykick 5 LED",
-      "price": 98.9,
+      "price": 109.0,
       "score": 8.9,
       "label": "Beste premium",
       "reviews": "bol-score 5,0 van 5",
@@ -288,12 +288,14 @@
         "2026-12-03": 98.9,
         "2026-12-04": 98.9,
         "2026-12-05": 98.9,
-        "2026-12-06": 98.9
+        "2026-12-06": 109.0
       },
       "low_price": 98.9,
       "ph_ean": "4897033964401",
       "rating": 5.0,
-      "synced": "2026-12-06"
+      "synced": "2026-12-06",
+      "prev_price": 98.9,
+      "prev_date": "2026-12-06"
     },
     {
       "brand": "999 Games",
