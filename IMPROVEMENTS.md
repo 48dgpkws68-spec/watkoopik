@@ -668,3 +668,8 @@ Elke avond kiest de verbeterronde 1 tot 3 verbeteringen op basis van Umami, Sear
 - Airfryer: Instant Vortex Plus ClearCook (geen aanbod) eruit, Philips 2000 Series NA230/00 (kijkvenster, 6,2 l) erin op plek 7.
 - Blender: Ninja Foodi HB150EU (geen aanbod) eruit, DOMO Soepmaker DO716BL (2,2 l) erin op plek 6.
 - Kort antwoord van alle 4 klopt nog (nr. 1 tot 3 leverbaar). bol_sync volledig, check_guide OK, check_links 0 fout.
+
+## 2026-12-06 NACHT N65 C1 januari-gidsen (ronde 2)
+- Weegschaal en massagepistool: alle 10 producten leverbaar bij bol, niets gewisseld; Withings Body Comp naar 159,49 (updated 6 dec).
+- Sporthorloge en smartwatch: Garmin fenix 8 Pro 51 mm (geen aanbod) vervangen door dezelfde fenix 8 Pro in 47 mm (829, bol-score 5,0); accuduur in specs en tekst naar tot 15 dagen, smartwatch-FAQ langste accuduur nu Huawei Watch GT 6.
+- Kort antwoord van alle 4 klopt (nr. 1 tot 3 leverbaar). kies_prijs 8 haakjesprijzen bijgewerkt, check_guide OK, claim_check 0 afwijkingen in deze 4 gidsen.
