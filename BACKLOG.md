@@ -455,3 +455,7 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-loopband-onder-500-euro | toegevoegd 5 dec (ChatGPT-spoor, google_wacht)
 [x] beste-kunstkerstboom-240-cm-smal | wonen | kunstkerstboom 240 cm smal | De 10 beste smalle kunstkerstbomen van 240 cm van 2026 | 🎄 (google_wacht, ChatGPT-spoor 5 dec)
 [x] beste-topper-200x200 | slapen | topper 200x200 | De 10 beste toppers van 200x200 van 2026 | 🛏️ (google_wacht, ChatGPT-spoor 5 dec)
+[x] beste-kerstverlichting-buiten-onder-50-euro | Kerstverlichting buiten onder 50 euro (ChatGPT, 6 dec)
+[x] beste-loopband-inklapbaar | Inklapbare loopband (ChatGPT januari, 6 dec)
+[x] beste-hometrainer-onder-500-euro | Hometrainer onder 500 euro (ChatGPT januari, 6 dec)
+[x] beste-matras-140x200-onder-300-euro | Matras 140x200 onder 300 euro (ChatGPT slapen, 6 dec)
