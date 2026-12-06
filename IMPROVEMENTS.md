@@ -655,3 +655,16 @@ Elke avond kiest de verbeterronde 1 tot 3 verbeteringen op basis van Umami, Sear
 - Social: 8/8 top 5, 4 keer WORDT VERNIEUWD (grens), geen herplan; contactbladen niet gemaakt.
 - Idee voor later: 12 overige producten zonder aanbod op plek 4+ (o.a. tv 65 Philips 65PQS8501, tv onder 200 MEDION en Koorui, ventilator Duux Whisper 3, ultrawide AOC); winterdekbedden terug naar 10 producten; reviewclaims-telling uitzoeken.
 - Voor Nick: niets.
+
+## 2026-12-05
+- Signalen: Umami en Search Console niet opgehaald (lokaal gewerkt, geen browser); bol-cijfers: niet automatisch beschikbaar. check_links 0 fout (3091 links). check_stock 25 producten zonder aanbod, 7 op plek 1 tot 3 (vooral tv's: LG C6 65, LG B5 55, LG B6 48, Philips 65OLED810, 55PUS9000, Koorui K55Q1UQ).
+- Gedaan: tv 50 onder 400 nr. 1 Samsung UE50U8072F (geen aanbod) eruit, opvolger UE50U8072H (367) nr. 1; verdict, FAQ en wissel bijgewerkt. Verwacht: werkende koopknop op plek 1.
+- Social: 8 van 8 top 5, maar alle 8 WORDT VERNIEUWD, dus herplan 8 gedraaid (8 vers gerenderd); contactbladen niet gemaakt.
+- Idee voor later: tv 65 inch nr. 1 LG C6 65 en nr. 3 Philips 65OLED810 vervangen; overige 18 producten zonder aanbod op plek 4 of lager.
+- Voor Nick: niets.
+
+## 2026-12-06 NACHT N65 C1 januari-gidsen
+- Hometrainer en loopband: alle 10 producten leverbaar bij bol, prijzen gelijk, niets gewisseld (updated 6 dec).
+- Airfryer: Instant Vortex Plus ClearCook (geen aanbod) eruit, Philips 2000 Series NA230/00 (kijkvenster, 6,2 l) erin op plek 7.
+- Blender: Ninja Foodi HB150EU (geen aanbod) eruit, DOMO Soepmaker DO716BL (2,2 l) erin op plek 6.
+- Kort antwoord van alle 4 klopt nog (nr. 1 tot 3 leverbaar). bol_sync volledig, check_guide OK, check_links 0 fout.

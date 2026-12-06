@@ -65,12 +65,13 @@
         "2026-12-02": 326.99,
         "2026-12-03": 314.99,
         "2026-12-04": 399.95,
-        "2026-12-05": 399.95
+        "2026-12-05": 399.95,
+        "2026-12-06": 399.95
       },
       "low_price": 314.99,
       "ph_ean": "6979463770543",
       "rating": 5.0,
-      "synced": "2026-12-05",
+      "synced": "2026-12-06",
       "prev_price": 314.99,
       "prev_date": "2026-12-03"
     },
@@ -110,10 +111,11 @@
         "2026-12-02": 399.0,
         "2026-12-03": 399.0,
         "2026-12-04": 399.0,
-        "2026-12-05": 399.0
+        "2026-12-05": 399.0,
+        "2026-12-06": 399.0
       },
       "low_price": 399.0,
-      "synced": "2026-12-05"
+      "synced": "2026-12-06"
     },
     {
       "brand": "MOVA",
@@ -149,12 +151,13 @@
         "2026-12-02": 309.0,
         "2026-12-03": 309.0,
         "2026-12-04": 309.0,
-        "2026-12-05": 309.0
+        "2026-12-05": 309.0,
+        "2026-12-06": 309.0
       },
       "low_price": 309.0,
       "ph_ean": "6977728945088",
       "rating": 4.7,
-      "synced": "2026-12-05"
+      "synced": "2026-12-06"
     },
     {
       "brand": "Ecovacs",
@@ -190,17 +193,18 @@
         "2026-12-02": 348.0,
         "2026-12-03": 348.0,
         "2026-12-04": 348.0,
-        "2026-12-05": 348.0
+        "2026-12-05": 348.0,
+        "2026-12-06": 348.0
       },
       "low_price": 348.0,
       "ph_ean": "6970135036400",
       "rating": 3.8,
-      "synced": "2026-12-05"
+      "synced": "2026-12-06"
     },
     {
       "brand": "Xiaomi",
       "name": "Robot Vacuum X20+",
-      "price": 379.95,
+      "price": 379.99,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -233,12 +237,13 @@
         "2026-12-02": 379.99,
         "2026-12-03": 379.99,
         "2026-12-04": 379.99,
-        "2026-12-05": 379.95
+        "2026-12-05": 379.95,
+        "2026-12-06": 379.99
       },
       "low_price": 379.95,
-      "synced": "2026-12-05",
-      "prev_price": 379.99,
-      "prev_date": "2026-12-04"
+      "synced": "2026-12-06",
+      "prev_price": 379.95,
+      "prev_date": "2026-12-05"
     },
     {
       "brand": "Roborock",
@@ -276,10 +281,11 @@
         "2026-12-02": 389.0,
         "2026-12-03": 389.0,
         "2026-12-04": 389.0,
-        "2026-12-05": 389.0
+        "2026-12-05": 389.0,
+        "2026-12-06": 389.0
       },
       "low_price": 389.0,
-      "synced": "2026-12-05"
+      "synced": "2026-12-06"
     },
     {
       "brand": "Dreame",
@@ -317,10 +323,11 @@
         "2026-12-02": 289.0,
         "2026-12-03": 289.0,
         "2026-12-04": 289.0,
-        "2026-12-05": 289.0
+        "2026-12-05": 289.0,
+        "2026-12-06": 289.0
       },
       "low_price": 289.0,
-      "synced": "2026-12-05"
+      "synced": "2026-12-06"
     },
     {
       "brand": "Ecovacs",
@@ -359,7 +366,7 @@
       },
       "low_price": 243.99,
       "ph_ean": "6979463770871",
-      "synced": "2026-12-05",
+      "synced": "2026-12-06",
       "prev_price": 243.99,
       "prev_date": "2026-12-04"
     },
@@ -391,17 +398,20 @@
       "bol_title": "Roborock Q10 S5+ Set Robotstofzuiger en Dweil met Zelflediging-Zuigkracht van 10000 Pa-Vibrerende dweilpads-Handsfree Reinigen tot 7 Weken-Dubbel Anti-klitontwerp-Automatisch dweilen-Obstakelvermijding-Zwart-S8 Plus Upgrade-2 stofzakken",
       "url": "https://www.bol.com/nl/nl/p/roborock-q10-s5-robotstofzuiger-en-dweil-met-zelflediging-zuigkracht-van-10000-pa-handsfree-reinigen-tot-7-weken-dubbel-anti-klitontwerp-automatisch-dweilen-obstakelvermijding-zwart-s8-plus-upgrade-2-stofzakken/9300000240363959/",
       "image": "https://media.s-bol.com/J3njzMV714gK/79JwGAj/550x435.jpg",
-      "price": 329.0,
+      "price": 309.0,
       "ph": {
         "2026-12-04": 329.0,
-        "2026-12-05": 329.0
+        "2026-12-05": 329.0,
+        "2026-12-06": 309.0
       },
-      "low_price": 329.0,
-      "synced": "2026-12-05",
+      "low_price": 309.0,
+      "synced": "2026-12-06",
       "rating": 4.3,
       "reviews": "bol-score 4,3 van 5",
       "search": "Roborock Q10 S5+",
-      "score": 8.1
+      "score": 8.1,
+      "prev_price": 329.0,
+      "prev_date": "2026-12-05"
     },
     {
       "brand": "MOVA",
@@ -436,12 +446,13 @@
         "2026-12-02": 249.0,
         "2026-12-03": 249.0,
         "2026-12-04": 249.0,
-        "2026-12-05": 249.0
+        "2026-12-05": 249.0,
+        "2026-12-06": 249.0
       },
       "low_price": 249.0,
       "ph_ean": "6976233679983",
       "rating": 4.7,
-      "synced": "2026-12-05"
+      "synced": "2026-12-06"
     }
   ],
   "guide": [

@@ -58,11 +58,12 @@
       "image": "https://media.s-bol.com/R7P1yo4QAEVz/rP923w/479x840.jpg",
       "ph": {
         "2026-12-04": 199.0,
-        "2026-12-05": 199.0
+        "2026-12-05": 199.0,
+        "2026-12-06": 199.0
       },
       "low_price": 199.0,
       "ph_ean": "8713439250657",
-      "synced": "2026-12-05"
+      "synced": "2026-12-06"
     },
     {
       "brand": "Diablo Chairs",
@@ -104,11 +105,12 @@
         "2026-12-01": 154.65,
         "2026-12-02": 166.27,
         "2026-12-04": 166.27,
-        "2026-12-05": 169.37
+        "2026-12-05": 169.37,
+        "2026-12-06": 169.37
       },
       "low_price": 154.42,
       "ph_ean": "5902560337495",
-      "synced": "2026-12-05",
+      "synced": "2026-12-06",
       "prev_price": 166.27,
       "prev_date": "2026-12-04"
     },
@@ -149,12 +151,13 @@
         "2026-12-02": 142.99,
         "2026-12-03": 142.99,
         "2026-12-04": 142.99,
-        "2026-12-05": 142.99
+        "2026-12-05": 142.99,
+        "2026-12-06": 142.99
       },
       "low_price": 142.99,
       "ph_ean": "5902659841537",
       "rating": 5.0,
-      "synced": "2026-12-05"
+      "synced": "2026-12-06"
     },
     {
       "brand": "Huzaro",
@@ -193,11 +196,12 @@
         "2026-12-02": 160.99,
         "2026-12-03": 160.99,
         "2026-12-04": 160.99,
-        "2026-12-05": 160.99
+        "2026-12-05": 160.99,
+        "2026-12-06": 160.99
       },
       "low_price": 160.99,
       "ph_ean": "5903796011524",
-      "synced": "2026-12-05"
+      "synced": "2026-12-06"
     },
     {
       "brand": "Huzaro",
@@ -242,18 +246,19 @@
         "2026-12-02": 127.84,
         "2026-12-03": 127.84,
         "2026-12-04": 127.84,
-        "2026-12-05": 127.84
+        "2026-12-05": 127.84,
+        "2026-12-06": 127.84
       },
       "low_price": 127.84,
       "ph_ean": "5900415031314",
-      "synced": "2026-12-05",
+      "synced": "2026-12-06",
       "prev_price": 165.99,
       "prev_date": "2026-12-01"
     },
     {
       "brand": "Genesis",
       "name": "Nitro 660",
-      "price": 198.08,
+      "price": 200.1,
       "score": 8.5,
       "label": null,
       "reviews": "",
@@ -293,18 +298,19 @@
         "2026-12-02": 195.64,
         "2026-12-03": 196.53,
         "2026-12-04": 198.4,
-        "2026-12-05": 198.08
+        "2026-12-05": 198.08,
+        "2026-12-06": 200.1
       },
       "low_price": 177.73,
       "ph_ean": "5901969445596",
-      "synced": "2026-12-05",
-      "prev_price": 198.4,
-      "prev_date": "2026-12-04"
+      "synced": "2026-12-06",
+      "prev_price": 198.08,
+      "prev_date": "2026-12-05"
     },
     {
       "brand": "Trust",
       "name": "GXT 708 Resto",
-      "price": 194.85,
+      "price": 190.75,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 4,2 van 5",
@@ -345,18 +351,19 @@
         "2026-12-02": 186.35,
         "2026-12-03": 190.75,
         "2026-12-04": 190.75,
-        "2026-12-05": 194.85
+        "2026-12-05": 194.85,
+        "2026-12-06": 190.75
       },
       "low_price": 144.95,
       "ph_ean": "8713439244366",
-      "synced": "2026-12-05",
-      "prev_price": 190.75,
-      "prev_date": "2026-12-04"
+      "synced": "2026-12-06",
+      "prev_price": 194.85,
+      "prev_date": "2026-12-05"
     },
     {
       "brand": "GTPLAYER",
       "name": "Ergonomische Gamingstoel met voetensteun",
-      "price": 106.99,
+      "price": 104.0,
       "score": 8.2,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,7 van 5",
@@ -397,19 +404,22 @@
         "2026-12-02": 106.99,
         "2026-12-03": 106.99,
         "2026-12-04": 106.99,
-        "2026-12-05": 106.99
+        "2026-12-05": 106.99,
+        "2026-12-06": 104.0
       },
-      "low_price": 106.99,
+      "low_price": 104.0,
       "ph_ean": "4255764504011",
-      "synced": "2026-12-05"
+      "synced": "2026-12-06",
+      "prev_price": 106.99,
+      "prev_date": "2026-12-05"
     },
     {
       "brand": "COMHOMA",
       "name": "XXL Gaming Stoel 180 kg",
-      "price": 116.99,
+      "price": 113.99,
       "score": 8.1,
       "label": null,
-      "reviews": "bol-score 4,7 van 5",
+      "reviews": "bol-score 4,8 van 5",
       "oneliner": "Extra brede stoel voor zware gebruikers, met voetensteun.",
       "specs": {
         "Max. gewicht": "tot 180 kg",
@@ -431,7 +441,7 @@
       "ideal": "Grote en zware gebruikers die een stevige stoel willen voor onder 120 euro.",
       "text": "De COMHOMA XXL is gebouwd voor mensen die op een gewone gamingstoel net niet goed passen. Het draagvermogen is 180 kilo, het hoogste in deze lijst. De zitting is extra breed en de rugleuning hoog, zodat ook brede schouders steun krijgen. Bij bol kost hij 116,99 euro, wat voor een stoel met deze capaciteit weinig is.\n\nDe bekleding combineert kunstleer op de slijtplekken met ademend mesh. In de onderrug zit een verstelbare lendensteun met pocketvering. De rugleuning kantelt van 90 tot 150 graden en met de uitschuifbare voetensteun maak je er een soort relaxfauteuil van. De gaslift is van klasse 4. De armleuningen zijn niet verstelbaar en COMHOMA is een minder bekend merk dan Trust of Huzaro. De bol-score is 4,8 van 5. Weeg je meer dan 150 kilo, dan is dit een van de weinige gaming stoelen onder 200 euro die daar echt op zijn gebouwd.",
       "ean": "4255764513754",
-      "rating": 4.7,
+      "rating": 4.8,
       "bol_title": "COMHOMA - Gaming Stoel - Ergonomisch met Lendensteun en Voetensteun 180 kg - Zwart",
       "url": "https://www.bol.com/nl/nl/p/comhoma-gaming-stoel-ergonomisch-met-lendensteun-en-voetensteun-180-kg-zwart/9300000269393606/",
       "image": "https://media.s-bol.com/mrYM4wn7vMz9/EqonL9l/550x688.jpg",
@@ -447,11 +457,14 @@
         "2026-12-02": 116.99,
         "2026-12-03": 116.99,
         "2026-12-04": 116.99,
-        "2026-12-05": 116.99
+        "2026-12-05": 116.99,
+        "2026-12-06": 113.99
       },
-      "low_price": 116.99,
+      "low_price": 113.99,
       "ph_ean": "4255764513754",
-      "synced": "2026-12-05"
+      "synced": "2026-12-06",
+      "prev_price": 116.99,
+      "prev_date": "2026-12-05"
     },
     {
       "brand": "Huzaro",
@@ -493,11 +506,12 @@
         "2026-12-02": 102.59,
         "2026-12-03": 102.59,
         "2026-12-04": 102.59,
-        "2026-12-05": 102.59
+        "2026-12-05": 102.59,
+        "2026-12-06": 102.59
       },
       "low_price": 102.59,
       "ph_ean": "5903796019018",
-      "synced": "2026-12-05",
+      "synced": "2026-12-06",
       "prev_price": 107.99,
       "prev_date": "2026-12-01"
     }

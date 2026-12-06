@@ -1,5 +1,25 @@
 [
  {
+  "gids": "beste-droogrek",
+  "p": 7,
+  "naam": "Elektrisch Droogrek 230W",
+  "veld": "text",
+  "soort": "score",
+  "claim": 3.7,
+  "bol": 3.6,
+  "zin": "l: 6,33 euro per meter drooglengte (prijs gedeeld door meters). De bol-score is 3,7 van 5 en de garantie 2 jaar."
+ },
+ {
+  "gids": "beste-droogrek",
+  "p": 7,
+  "naam": "Elektrisch Droogrek 230W",
+  "veld": "cons[2]",
+  "soort": "score",
+  "claim": 3.7,
+  "bol": 3.6,
+  "zin": "Bol-score 3,7 van 5"
+ },
+ {
   "gids": "beste-e-reader",
   "p": 5,
   "naam": "Go Color 7 Gen II",
@@ -20,16 +40,6 @@
   "zin": "tingsbeveiliging in. Ook heeft hij het KEMA-keur en Oeko-Tex 100. Kopers op bol geven hem gemiddeld 4,3. Hij is 150 centimeter breed, dus bij e"
  },
  {
-  "gids": "beste-elektrische-deken",
-  "p": 4,
-  "naam": "TEB1802G bovendeken",
-  "veld": "text",
-  "soort": "score",
-  "claim": 4.1,
-  "bol": 4.2,
-  "zin": "ening los, dan mag de deken in de wasmachine. Kopers op bol geven hem gemiddeld 4,1 sterren. Wil je juist in bed warm liggen, kies "
- },
- {
   "gids": "beste-elektrische-kachel-badkamer",
   "p": 8,
   "naam": "Convectorkachel 2000W IP24",
@@ -40,6 +50,16 @@
   "zin": " in, waarna hij zelf aan en uit schakelt. Kopers op bol geven hem gemiddeld een 4,4 van 5 en noemen vooral de prijs en de nette a"
  },
  {
+  "gids": "beste-elektrische-kachel-onder-100-euro",
+  "p": 2,
+  "naam": "Smart Glass Panel Heater 2000W 348920",
+  "veld": "text",
+  "soort": "score",
+  "claim": 4.3,
+  "bol": 4.1,
+  "zin": " muur. Het model staat sinds september 2026 bij bol en heeft daar een score van 4,3 van 5. Reken op vol vermogen op ruim 50 cent "
+ },
+ {
   "gids": "beste-elektrische-kachel-slaapkamer",
   "p": 4,
   "naam": "CO1200WIFI3 convector",
@@ -48,6 +68,16 @@
   "claim": 4.5,
   "bol": 4.7,
   "zin": " volgens de omschrijving met Homey. Mill geeft 5 jaar garantie. De bol-score is 4,5 van 5."
+ },
+ {
+  "gids": "beste-elektrische-kachel-slaapkamer",
+  "p": 5,
+  "naam": "Smart Glass Panel Heater 1500W+",
+  "veld": "text",
+  "soort": "score",
+  "claim": 4.3,
+  "bol": 4.1,
+  "zin": "Princess niet op. Bol vult bij ventilatie ja in, zonder uitleg. De bol-score is 4,3 van 5."
  },
  {
   "gids": "beste-elektrische-openhaard-onder-300-euro",
@@ -90,6 +120,56 @@
   "zin": " brede schouders hebben meer aan een voller kussen. Bij bol staat de set op een 4,6 van 5."
  },
  {
+  "gids": "beste-kerstcadeau-onder-50-euro",
+  "p": 5,
+  "naam": "HK 48 Cosy warmtekussen",
+  "veld": "text",
+  "soort": "score",
+  "claim": 4.7,
+  "bol": 4.6,
+  "zin": "oes haal je eraf en was je gewoon in de machine.\n\nOp bol geven kopers gemiddeld 4,7 sterren. Ze gebruiken hem op de buik, in de nek"
+ },
+ {
+  "gids": "beste-kerstcadeau-onder-50-euro",
+  "p": 7,
+  "naam": "Gourmetset RA-2746 8 personen",
+  "veld": "text",
+  "soort": "score",
+  "claim": 3.9,
+  "bol": 4.0,
+  "zin": "ersleten laag vervang je hiermee voor weinig geld.\n\nOp bol scoort hij gemiddeld 3,9 sterren. Kopers zijn tevreden over hoe snel de "
+ },
+ {
+  "gids": "beste-kerstcadeau-voor-kinderen",
+  "p": 2,
+  "naam": "Switch 2 spelcomputer zwart",
+  "veld": "text",
+  "soort": "score",
+  "claim": 5.0,
+  "bol": 4.8,
+  "zin": "j, die zijn vaak iets voordeliger. Kopers op bol geven de console gemiddeld een 5,0 van 5. Met ouderlijk toezicht via de gratis a"
+ },
+ {
+  "gids": "beste-kerstverlichting-binnen",
+  "p": 3,
+  "naam": "Kerstverlichting ring 240 LED voor boom van 2 m",
+  "veld": "text",
+  "soort": "score",
+  "claim": 5.0,
+  "bol": 3.0,
+  "zin": "le boom merk je dat nauwelijks. Bij bol kost hij 24,95 euro en staat hij op een 5,0 van 5, al is dat op basis van weinig beoordel"
+ },
+ {
+  "gids": "beste-kerstverlichting-binnen",
+  "p": 3,
+  "naam": "Kerstverlichting ring 240 LED voor boom van 2 m",
+  "veld": "pros[2]",
+  "soort": "score",
+  "claim": 5.0,
+  "bol": 3.0,
+  "zin": "Bol-score 5,0 van 5"
+ },
+ {
   "gids": "beste-kinderwagen",
   "p": 3,
   "naam": "Leona²",
@@ -98,6 +178,36 @@
   "claim": 4.3,
   "bol": 4.4,
   "zin": "rp won de iF Design Award en de Red Dot Award. Reviewers op bol geven gemiddeld 4,3 sterren en prijzen vooral het gemak bij het in-"
+ },
+ {
+  "gids": "beste-kunstkerstboom-180-cm-smal",
+  "p": 1,
+  "naam": "Excellent Slim 180 cm",
+  "veld": "text",
+  "soort": "score",
+  "claim": 4.4,
+  "bol": 4.2,
+  "zin": "oor de boom vol oogt terwijl hij slank blijft.\n\nOp bol scoort de Excellent Slim 4,4 van 5. Kopers zijn tevreden over hoe vol de b"
+ },
+ {
+  "gids": "beste-kunstkerstboom-180-cm",
+  "p": 7,
+  "naam": "Kunstkerstboom 180 cm met 350 LED",
+  "veld": "text",
+  "soort": "score",
+  "claim": 4.4,
+  "bol": 4.3,
+  "zin": "nds Allison Fir die bij bol niet meer te bestellen is. Bij bol staat hij op een 4,4 van 5."
+ },
+ {
+  "gids": "beste-kunstkerstboom-180-cm",
+  "p": 7,
+  "naam": "Kunstkerstboom 180 cm met 350 LED",
+  "veld": "pros[3]",
+  "soort": "score",
+  "claim": 4.4,
+  "bol": 4.3,
+  "zin": "Bol-score 4,4 van 5"
  },
  {
   "gids": "beste-kunstkerstboom-210-cm-onder-100-euro",
@@ -110,6 +220,106 @@
   "zin": " en 96 euro. Vergelijk de dagprijs dus even voor je bestelt. Zijn bol-score van 3,7 van 5 is de reden dat hij hier niet hoger sta"
  },
  {
+  "gids": "beste-kunstkerstboom-210-cm-onder-200-euro",
+  "p": 2,
+  "naam": "Excellent Slim 210 cm",
+  "veld": "text",
+  "soort": "score",
+  "claim": 4.4,
+  "bol": 4.2,
+  "zin": "oom van 210 cm met deze breedte vraagt 400 tot 500 lampjes. De score bij bol is 4,4 van 5. Wil je een vergelijkbare uitstraling v"
+ },
+ {
+  "gids": "beste-kunstkerstboom-210-cm-onder-200-euro",
+  "p": 6,
+  "naam": "Kunstkerstboom 210 cm met 450 LED",
+  "veld": "text",
+  "soort": "score",
+  "claim": 4.4,
+  "bol": 4.3,
+  "zin": " euro blijft er bijna 90 euro over voor ballen en een piek. De score bij bol is 4,4 van 5. Een prima keuze als je verlichting bel"
+ },
+ {
+  "gids": "beste-kunstkerstboom-210-cm-onder-200-euro",
+  "p": 9,
+  "naam": "Grandis Fir 210 cm met 550 LED",
+  "veld": "text",
+  "soort": "score",
+  "claim": 4.4,
+  "bol": 4.3,
+  "zin": "geveer 140 euro. Je betaalt hier dus vooral voor het gemak. De score bij bol is 4,4 van 5. Kies hem als je geen zin hebt in lampj"
+ },
+ {
+  "gids": "beste-kunstkerstboom-met-verlichting-180-cm",
+  "p": 2,
+  "naam": "Kunstkerstboom 180 cm met 350 LED",
+  "veld": "text",
+  "soort": "score",
+  "claim": 4.4,
+  "bol": 4.3,
+  "zin": "l lampjes geven wij hem het label beste prijs-kwaliteit. Bij bol krijgt hij een 4,4 van 5."
+ },
+ {
+  "gids": "beste-kunstkerstboom-met-verlichting-210-cm",
+  "p": 7,
+  "naam": "Grandis Fir 210 cm met 550 LED",
+  "veld": "text",
+  "soort": "score",
+  "claim": 4.4,
+  "bol": 4.3,
+  "zin": "dle, maar welk materiaal dat precies is staat niet bij bol. De score bij bol is 4,4 van 5. Meet goed of 150 cm breed echt in je k"
+ },
+ {
+  "gids": "beste-kunstkerstboom-met-verlichting-onder-200-euro",
+  "p": 3,
+  "naam": "Kunstkerstboom 210 cm met 450 LED",
+  "veld": "text",
+  "soort": "score",
+  "claim": 4.4,
+  "bol": 4.3,
+  "zin": "est uit. De takken zijn van PVC en de boom is breed en vol. De score bij bol is 4,4 van 5. Kopers noemen de prijs en de hoeveelhe"
+ },
+ {
+  "gids": "beste-kunstkerstboom-met-verlichting-onder-200-euro",
+  "p": 9,
+  "naam": "Grandis Fir 210 cm met 550 LED",
+  "veld": "text",
+  "soort": "score",
+  "claim": 4.4,
+  "bol": 4.3,
+  "zin": "n een nordmann en scharniertakken. De naalden zijn van PVC. De score bij bol is 4,4 van 5. Kopers noemen de hoeveelheid licht en "
+ },
+ {
+  "gids": "beste-kunstkerstboom-met-verlichting",
+  "p": 2,
+  "naam": "Grandis Fir 180 cm met 400 LED",
+  "veld": "text",
+  "soort": "score",
+  "claim": 4.4,
+  "bol": 4.3,
+  "zin": " Met een diameter van 132 centimeter is hij vrij breed voor zijn hoogte. Kopers geven hem gemiddeld een 4,4 en noemen vooral de verhouding tussen p"
+ },
+ {
+  "gids": "beste-kunstkerstboom-onder-200-euro",
+  "p": 4,
+  "naam": "Grandis Fir 180 cm met 400 LED",
+  "veld": "text",
+  "soort": "score",
+  "claim": 4.4,
+  "bol": 4.3,
+  "zin": "ampjes kost 199 euro en zit precies op de grens. Bij bol staat deze boom op een 4,4 van 5, lager dan de Grandis Fir zonder verlic"
+ },
+ {
+  "gids": "beste-kunstkerstboom",
+  "p": 4,
+  "naam": "Grandis Fir 180 cm met 400 LED",
+  "veld": "text",
+  "soort": "score",
+  "claim": 4.4,
+  "bol": 4.3,
+  "zin": " van 500 cm, 12 kg verpakt en 2 jaar fabrieksgarantie. Bij bol staat hij op een 4,4 van 5, de laagste score in deze lijst. De ver"
+ },
+ {
   "gids": "beste-luchtreiniger-allergie",
   "p": 6,
   "naam": "Smart Air Purifier 4 Lite",
@@ -120,6 +330,16 @@
   "zin": "n draait hij rond de 33 dB, wat iets luider is dan de Philips of Levoit. Op bol staat hij op een 4,0. Kopers zijn tevreden over de prestatie"
  },
  {
+  "gids": "beste-nintendo-switch",
+  "p": 0,
+  "naam": "Switch 2 Zwart",
+  "veld": "text",
+  "soort": "score",
+  "claim": 5.0,
+  "bol": 4.8,
+  "zin": "de eerste Switch werken gewoon, dus een bestaande collectie neem je mee. Kopers geven hem een 5,0 en noemen vooral het grotere scherm en "
+ },
+ {
   "gids": "beste-oled-tv-55-inch",
   "p": 3,
   "naam": "QE55S95H",
@@ -128,6 +348,16 @@
   "claim": 4.7,
   "bol": 4.5,
   "zin": "sion, dan weegt dat mee. Tizen heeft de grote Nederlandse apps. De bol-score is 4,7 van 5 en bol toont 2199 euro als doorgestreep"
+ },
+ {
+  "gids": "beste-pc-monitor-27-inch",
+  "p": 7,
+  "naam": "G-Master GB2771UHSU-B1 Red Eagle",
+  "veld": "text",
+  "soort": "score",
+  "claim": 4.8,
+  "bol": 4.9,
+  "zin": "p de doos, maar echte HDR-beelden zie je pas op OLED of mini-led. Kopers op bol geven hem een 4,8. Als allrounder voor werk en spel is hi"
  },
  {
   "gids": "beste-qled-tv-65-inch",
@@ -226,7 +456,7 @@
   "veld": "text",
   "soort": "score",
   "claim": 4.0,
-  "bol": 4.2,
+  "bol": 4.3,
   "zin": "top. Op het schermpje zie je hoeveel procent er nog in zit. Kopers op bol geven gemiddeld een 4,0 en noemen vooral de kabel en de snelhei"
  },
  {
@@ -236,7 +466,7 @@
   "veld": "pros[0]",
   "soort": "score",
   "claim": 4.0,
-  "bol": 4.2,
+  "bol": 4.3,
   "zin": "Kopers op bol geven gemiddeld een 4,0"
  },
  {
@@ -250,6 +480,16 @@
   "zin": "gebruikers moeten aan het eind van de dag soms toch aan de lader. Kopers op bol geven hem een 4,4 en noemen het formaat en de software al"
  },
  {
+  "gids": "beste-staafmixer",
+  "p": 3,
+  "naam": "ErgoMaster Serie 6 MSM6M633",
+  "veld": "text",
+  "soort": "score",
+  "claim": 4.4,
+  "bol": 4.2,
+  "zin": " met 1,6 kilo is hij zwaarder dan eenvoudige modellen. Bij bol staat hij op een 4,4 van 5. Met 97 euro is hij duurder dan de Brau"
+ },
+ {
   "gids": "beste-steelstofzuiger",
   "p": 9,
   "naam": "Clean 5000 AP51AH18SW",
@@ -258,6 +498,16 @@
   "claim": 4.3,
   "bol": 4.4,
   "zin": "s, zodat je hem ook als kruimeldief voor de auto of de bank gebruikt. Gemiddeld 4,3 sterren bij kopers op bol laat zien dat hij doe"
+ },
+ {
+  "gids": "beste-stofzuiger-huisdieren",
+  "p": 5,
+  "naam": "Serie 8 BGB8PET0L",
+  "veld": "text",
+  "soort": "score",
+  "claim": 4.3,
+  "bol": 4.4,
+  "zin": "doos zitten ook een parketborstel en een meubelzuigmond. Kopers geven gemiddeld 4,3 sterren. Een slede blijft wel onhandig op de tr"
  },
  {
   "gids": "beste-tablet-kinderen",
@@ -538,5 +788,45 @@
   "claim": 4.6,
   "bol": 4.7,
   "zin": " zijn er ALLM en VRR, maar het paneel blijft 60 Hz. Kopers op bol geven hem een 4,6 van 5. Kies hem als merk en garantie voor jou"
+ },
+ {
+  "gids": "beste-videodeurbel-onder-50-euro",
+  "p": 1,
+  "naam": "DOORCAM-3000",
+  "veld": "text",
+  "soort": "score",
+  "claim": 3.8,
+  "bol": 3.9,
+  "zin": "n, dus voor wie een brede entree heeft is de EZVIZ duidelijker. De bol-score is 3,8 van 5."
+ },
+ {
+  "gids": "beste-videodeurbel-op-accu",
+  "p": 9,
+  "naam": "DOORCAM-3000",
+  "veld": "text",
+  "soort": "score",
+  "claim": 3.8,
+  "bol": 3.9,
+  "zin": "gingsdetectie is eenvoudiger dan de AI van Tapo of eufy. Bij bol scoort hij een 3,8 van 5. Voor een tweede deur of een budgetkeuz"
+ },
+ {
+  "gids": "beste-warmtekussen",
+  "p": 0,
+  "naam": "HK 125 XXL Cosy",
+  "veld": "text",
+  "soort": "score",
+  "claim": 4.5,
+  "bol": 4.2,
+  "zin": "n de bediening in de wasmachine op 30 graden. Kopers op bol geven hem gemiddeld 4,5 sterren en noemen vooral het formaat en de zach"
+ },
+ {
+  "gids": "beste-warmtekussen",
+  "p": 5,
+  "naam": "HK 48 Cosy",
+  "veld": "text",
+  "soort": "score",
+  "claim": 4.7,
+  "bol": 4.6,
+  "zin": "elen van de bediening in de wasmachine op 30 graden. Op bol heeft hij gemiddeld 4,7 sterren. Kopers waarderen de zachte hoes en de "
  }
 ]

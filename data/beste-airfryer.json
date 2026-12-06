@@ -13,7 +13,7 @@
     "ninja airfryer"
   ],
   "ico": "🍟",
-  "updated": "2026-10-13",
+  "updated": "2026-12-06",
   "reviews_total": "21.600",
   "intro": "Een airfryer staat in meer dan de helft van de Nederlandse keukens en de keuze is in 2026 groter dan ooit. Wij vergeleken modellen op inhoud, vermogen, gelijkmatigheid van bakken, bediening, geluid en de score bij bol. Het resultaat zijn tien airfryers die echt het verschil maken, van een compacte lade voor één of twee personen tot een dubbele airfryer waarmee je een compleet gezinsmaal in één keer klaarmaakt.",
   "verdict": "De Philips Airfryer 5000 Series XXL Connected is de beste airfryer van 2026: hij bakt het gelijkmatigst, is zuinig in stroom en de app met honderden recepten werkt echt. De Cosori Airfryer XL is de beste prijs-kwaliteit dankzij een ruime mand van 5,5 liter en een handige app. Wie het gezin in één keer wil bedienen kiest de Ninja FlexDrawer, de beste premium airfryer met 10,4 liter.",
@@ -21,7 +21,7 @@
     {
       "brand": "Philips",
       "name": "Airfryer 5000 Series XXL Connected NA555/00",
-      "price": 197.0,
+      "price": 199.0,
       "score": 9.3,
       "label": "Beste keuze",
       "reviews": "bol-score 4,5 van 5",
@@ -50,7 +50,7 @@
       "bol_title": "Philips 5000 series - Dubbele airfryer - 9L - 2750W - NA555/00",
       "url": "https://www.bol.com/nl/nl/p/philips-5000-series-5000-serie/9300000193442139/",
       "image": "https://media.s-bol.com/BGw4MZAWAk2X/qx8m3L0/550x466.jpg",
-      "synced": "2026-12-05",
+      "synced": "2026-12-06",
       "ph": {
         "2026-10-13": 193.0,
         "2026-10-14": 193.0,
@@ -103,11 +103,12 @@
         "2026-12-02": 200.0,
         "2026-12-03": 200.0,
         "2026-12-04": 199.0,
-        "2026-12-05": 197.0
+        "2026-12-05": 197.0,
+        "2026-12-06": 199.0
       },
       "low_price": 178.0,
-      "prev_price": 199.0,
-      "prev_date": "2026-12-04",
+      "prev_price": 197.0,
+      "prev_date": "2026-12-05",
       "ph_ean": "8720389047558",
       "rating": 4.5
     },
@@ -143,7 +144,7 @@
       "bol_title": "Cosori – Airfryer XL – 5.5L – 11 Programma’s – Inclusief Spiezenrek",
       "url": "https://www.bol.com/nl/nl/p/cosori-airfryer-xl-5-5l-inclusief-spiezenrek-en-5-spiesjes-zwart/9300000165064547/",
       "image": "https://media.s-bol.com/ro6756ZRK4Jp/rkmYRLk/550x451.jpg",
-      "synced": "2026-12-05",
+      "synced": "2026-12-06",
       "ph": {
         "2026-10-24": 141.0,
         "2026-10-25": 141.0,
@@ -186,7 +187,8 @@
         "2026-12-02": 119.99,
         "2026-12-03": 119.99,
         "2026-12-04": 119.99,
-        "2026-12-05": 119.99
+        "2026-12-05": 119.99,
+        "2026-12-06": 119.99
       },
       "low_price": 100.0,
       "prev_price": 100.0,
@@ -197,7 +199,7 @@
     {
       "brand": "Ninja",
       "name": "Foodi FlexDrawer AF500EU",
-      "price": 221.8,
+      "price": 223.99,
       "score": 9.1,
       "label": "Beste premium",
       "reviews": "bol-score 4,7 van 5",
@@ -225,7 +227,7 @@
       "ean": "0622356270373",
       "url": "https://www.bol.com/nl/nl/p/ninja-foodi-af500eu-mega-dubbele-airfryer-xxl-10-4-liter-twee-kookvakken-of-een-megazone-heteluchtfriteuse/9300000165307796/",
       "image": "https://media.s-bol.com/YggnoyN452kM/wVB4X41/550x384.jpg",
-      "synced": "2026-12-05",
+      "synced": "2026-12-06",
       "bol_title": "Ninja Foodi FlexDrawer Airfryer - DualZone met verwijderbaar tussenschot - grote lade van 10,4 l - vaatwasserbestendige onderdelen met antiaanbaklaag - Zwart - AF500EU",
       "ph": {
         "2026-10-13": 183.0,
@@ -279,18 +281,19 @@
         "2026-12-02": 224.0,
         "2026-12-03": 224.0,
         "2026-12-04": 224.0,
-        "2026-12-05": 221.8
+        "2026-12-05": 221.8,
+        "2026-12-06": 223.99
       },
       "low_price": 159.0,
-      "prev_price": 224.0,
-      "prev_date": "2026-12-04",
+      "prev_price": 221.8,
+      "prev_date": "2026-12-05",
       "ph_ean": "0622356270373",
       "rating": 4.7
     },
     {
       "brand": "Ninja",
       "name": "Foodi 4-in-1 DualZone AF200EU 7,6 l",
-      "price": 149.0,
+      "price": 133.58,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -346,19 +349,20 @@
         "2026-12-02": 149.0,
         "2026-12-03": 142.99,
         "2026-12-04": 142.99,
-        "2026-12-05": 149.0
+        "2026-12-05": 149.0,
+        "2026-12-06": 133.58
       },
       "low_price": 132.88,
-      "synced": "2026-12-05",
-      "prev_price": 142.99,
-      "prev_date": "2026-12-04",
+      "synced": "2026-12-06",
+      "prev_price": 149.0,
+      "prev_date": "2026-12-05",
       "ph_ean": "0622356320450",
       "rating": 4.7
     },
     {
       "brand": "Tefal",
       "name": "Easy Fry Dual XXL EY9018",
-      "price": 101.07,
+      "price": 131.99,
       "score": 8.6,
       "label": null,
       "reviews": "",
@@ -386,7 +390,7 @@
       "ean": "3045380024533",
       "url": "https://www.bol.com/nl/nl/p/tefal-dual-easy-fry-grill-ey9018-heteluchtfriteuse-2700w-8-3l/9300000172049110/",
       "image": "https://media.s-bol.com/Qrv8RDr6XN6Z/5yV3JEx/550x443.jpg",
-      "synced": "2026-12-05",
+      "synced": "2026-12-06",
       "bol_title": "Tefal Dual Easy Fry & Grill Easy Fry Dual EY9018 XXL heteluchtfriteuse met dubbele lades zwart",
       "ph": {
         "2026-10-13": 123.0,
@@ -440,11 +444,12 @@
         "2026-12-02": 106.39,
         "2026-12-03": 106.39,
         "2026-12-04": 101.07,
-        "2026-12-05": 101.07
+        "2026-12-05": 101.07,
+        "2026-12-06": 131.99
       },
       "low_price": 101.07,
-      "prev_price": 106.39,
-      "prev_date": "2026-12-03",
+      "prev_price": 101.07,
+      "prev_date": "2026-12-05",
       "ph_ean": "3045380024533"
     },
     {
@@ -479,7 +484,7 @@
       "bol_title": "Philips 3000 Series Airfryer - NA321/00 - Kijkvenster - RapidAir Plus - 4.2L - Tot 4 Personen - Zwart",
       "url": "https://www.bol.com/nl/nl/p/philips-3000-series-na321-00-heteluchtfriteuse-4-2-l-kijkvenster/9300000186182162/",
       "image": "https://media.s-bol.com/gjJMlnzmX5R9/VODXp11/550x679.jpg",
-      "synced": "2026-12-05",
+      "synced": "2026-12-06",
       "ph": {
         "2026-10-15": 108.89,
         "2026-10-16": 124.0,
@@ -530,7 +535,8 @@
         "2026-12-02": 119.99,
         "2026-12-03": 125.0,
         "2026-12-04": 125.0,
-        "2026-12-05": 125.0
+        "2026-12-05": 125.0,
+        "2026-12-06": 125.0
       },
       "low_price": 108.89,
       "prev_price": 119.99,
@@ -539,96 +545,44 @@
       "rating": 4.5
     },
     {
-      "brand": "Instant",
-      "name": "Vortex Plus ClearCook 5,7 l",
-      "price": 101.99,
-      "score": 8.4,
+      "brand": "Philips",
+      "name": "2000 Series Airfryer NA230/00 6,2 l",
+      "price": 88.61,
+      "score": 8.3,
       "label": null,
-      "reviews": "bol-score 3,0 van 5",
-      "oneliner": "Groot raam en OdourErase-filters tegen etensgeuren in huis.",
+      "reviews": "bol-score 4,6 van 5",
+      "oneliner": "Kijkvenster en 6,2 liter voor weinig geld.",
       "specs": {
-        "Inhoud": "5,7 l",
+        "Inhoud": "6,2 l",
         "Vermogen": "1.700 W",
         "Zones": "1",
-        "App": "Nee",
+        "App": "HomeID-recepten",
         "Vaatwasser": "Ja"
       },
       "pros": [
-        "Groot raam met verlichting, je ziet het eten tijdens het bakken",
-        "OdourErase-koolstoffilters beperken de baklucht",
-        "Zes functies waaronder drogen en heropwarmen",
-        "Mand met antiaanbaklaag die makkelijk schoon gaat"
+        "Kijkvenster, je ziet het eten zonder de lade open te trekken",
+        "Ruime mand van 6,2 liter voor tot vijf personen",
+        "13 bereidingsmethoden en 9 snelkeuzes op het touchscreen",
+        "StarPlate met antiaanbaklaag kan in de vaatwasser"
       ],
       "cons": [
-        "Filters moet je om de paar maanden vervangen",
-        "Vierkante mand is minder hoog dan bij Philips XXL",
-        "Iets lawaaieriger dan de Cosori"
+        "Derde Philips in deze lijst, minder variatie in merk",
+        "Geen tweede lade voor twee gerechten tegelijk",
+        "Geen geurfilter zoals bij sommige concurrenten"
       ],
-      "ideal": "Wie in een open keuken woont en de airfryerlucht niet door het hele huis wil ruiken.",
-      "text": "Instant is bekend van de Instant Pot en brengt die ervaring mee in de Vortex Plus. Het meest opvallende is het grote raam met ledlicht. Je ziet precies wanneer de kipnuggets kleur krijgen en hoeft de lade niet open te trekken. Het tweede bijzondere kenmerk zijn de OdourErase-filters: twee koolstoffilters in het deksel die de typische airfryergeur merkbaar verminderen. Voor een open keuken is dat volgens gebruikers een echt voordeel.\n\nDe mand van 5,7 liter is genoeg voor drie tot vier personen en het vermogen van 1.700 watt zorgt voor een normale baktijd. Zes functies dekken de meeste bereidingen, van frituren tot drogen. In reviews scoort hij hoog op het schoonmaken en de bediening. Nadelen zijn de filters die je periodiek vervangt en een geluidsniveau dat iets hoger ligt dan bij de Cosori. Voor wie ziet en ruikt als belangrijkste wens heeft, is dit de meest comfortabele airfryer in zijn prijsklasse.",
-      "ean": "0810102267603",
-      "bol_title": "Instant Pot Vortex Plus 5L Airfryer – 4-in-1 – ClearCook Kijkvenster – OdourErase Geurfilter – EvenCrisp – Vaatwasserbestendig",
-      "url": "https://www.bol.com/nl/nl/p/instant-vortex-5qt-clearcook-odorerase-airfryer-eu/9300000233705132/",
-      "image": "https://media.s-bol.com/v4BR09XozVB5/AnQ3zY3/550x634.jpg",
-      "synced": "2026-12-05",
+      "ideal": "Wie een ruime airfryer met kijkvenster wil voor minder dan 100 euro.",
+      "text": "De Philips NA230/00 uit de 2000-serie is de goedkoopste manier om een Philips met kijkvenster te krijgen. Door het raam in de lade zie je wanneer de friet of kip goudbruin is, zonder dat je de lade hoeft open te trekken en warmte verliest. De mand van 6,2 liter biedt volgens Philips ruimte voor 800 gram friet of acht kipdrumsticks, genoeg voor een gezin tot vijf personen.\n\nHet vermogen is 1.700 watt en de temperatuur gaat tot 200 graden. Op het touchscreen kies je uit negen snelkeuzes, van bevroren friet tot cake. In totaal kent hij 13 bereidingsmethoden, waaronder ontdooien en warmhouden. Via de HomeID-app vind je recepten met ingestelde tijden. De StarPlate met antiaanbaklaag mag in de vaatwasser. Er is geen tweede lade en geen geurfilter. Op bol heeft hij een score van 4,6 van 5. Voor wie het gemak van een kijkvenster zoekt zonder veel uit te geven, is dit een logische keuze.",
+      "ean": "8720389035173",
+      "bol_title": "Philips 2000 Series Airfryer - NA230/00 - Kijkvenster - 6.2L - Tot 5 Personen - Zwart",
+      "url": "https://www.bol.com/nl/nl/p/philips-2000-series-airfryer-na230-00-kookvenster-6-2-l-zwart/9300000173172033/",
+      "image": "https://media.s-bol.com/BAYVG0gnn602/68ANNYz/550x511.jpg",
       "ph": {
-        "2026-10-13": 79.99,
-        "2026-10-14": 79.99,
-        "2026-10-15": 79.99,
-        "2026-10-16": 79.99,
-        "2026-10-17": 79.99,
-        "2026-10-18": 79.99,
-        "2026-10-19": 79.99,
-        "2026-10-20": 119.99,
-        "2026-10-21": 77.99,
-        "2026-10-23": 77.99,
-        "2026-10-24": 77.99,
-        "2026-10-25": 77.99,
-        "2026-10-26": 77.99,
-        "2026-10-27": 77.99,
-        "2026-10-28": 77.99,
-        "2026-10-29": 77.99,
-        "2026-10-30": 77.99,
-        "2026-10-31": 77.99,
-        "2026-11-01": 77.99,
-        "2026-11-02": 77.99,
-        "2026-11-03": 119.99,
-        "2026-11-04": 119.99,
-        "2026-11-05": 119.99,
-        "2026-11-06": 119.99,
-        "2026-11-07": 119.99,
-        "2026-11-08": 119.99,
-        "2026-11-09": 119.99,
-        "2026-11-10": 119.99,
-        "2026-11-11": 119.99,
-        "2026-11-12": 119.99,
-        "2026-11-13": 119.99,
-        "2026-11-14": 119.99,
-        "2026-11-16": 119.99,
-        "2026-11-17": 119.99,
-        "2026-11-18": 119.99,
-        "2026-11-19": 119.99,
-        "2026-11-20": 119.99,
-        "2026-11-21": 119.99,
-        "2026-11-22": 119.99,
-        "2026-11-23": 119.99,
-        "2026-11-24": 119.99,
-        "2026-11-25": 119.99,
-        "2026-11-26": 119.99,
-        "2026-11-27": 119.99,
-        "2026-11-28": 101.99,
-        "2026-11-29": 119.99,
-        "2026-11-30": 119.99,
-        "2026-12-01": 101.99,
-        "2026-12-02": 119.99,
-        "2026-12-03": 101.99,
-        "2026-12-04": 101.99
+        "2026-12-06": 88.61
       },
-      "low_price": 77.99,
-      "prev_price": 119.99,
-      "prev_date": "2026-12-02",
-      "ph_ean": "0810102267603",
-      "rating": 3.0
+      "low_price": 88.61,
+      "ph_ean": "8720389035173",
+      "rating": 4.6,
+      "synced": "2026-12-06"
     },
     {
       "brand": "Xiaomi",
@@ -662,7 +616,7 @@
       "bol_title": "Xiaomi Smart Air Fryer 6,5L – XL Airfryer met 40–220°C en slimme bediening",
       "url": "https://www.bol.com/nl/nl/p/xiaomi-smart-air-fryer-pro-6-5l-eu-1800w-6-5l-binnenste-mand-diameter-226-x-226-x-135mm/9300000165416137/",
       "image": "https://media.s-bol.com/B4vjvJknwGpY/MwE5J1B/550x577.jpg",
-      "synced": "2026-12-05",
+      "synced": "2026-12-06",
       "ph": {
         "2026-10-13": 89.95,
         "2026-10-14": 102.47,
@@ -715,7 +669,8 @@
         "2026-12-02": 54.99,
         "2026-12-03": 54.99,
         "2026-12-04": 54.99,
-        "2026-12-05": 99.25
+        "2026-12-05": 99.25,
+        "2026-12-06": 99.25
       },
       "low_price": 54.99,
       "prev_price": 54.99,
@@ -794,10 +749,11 @@
         "2026-12-02": 54.99,
         "2026-12-03": 54.99,
         "2026-12-04": 54.99,
-        "2026-12-05": 54.99
+        "2026-12-05": 54.99,
+        "2026-12-06": 54.99
       },
       "low_price": 40.99,
-      "synced": "2026-12-05",
+      "synced": "2026-12-06",
       "prev_price": 40.99,
       "prev_date": "2026-11-30",
       "ph_ean": "8713016099549",
@@ -835,7 +791,7 @@
       "bol_title": "Tefal Easy Fry Multifunction FW556D - Airfryer & Oven 15L - 1800W - 9 Programma's - Rotisserie - RVS",
       "url": "https://www.bol.com/nl/nl/p/tefal-easy-fry-multifunction-fw556d-airfryer-en-oven-15l/9300000225502203/",
       "image": "https://media.s-bol.com/JMnq3lQNyxw2/YE9Pnxp/550x534.jpg",
-      "synced": "2026-12-05",
+      "synced": "2026-12-06",
       "ph": {
         "2026-10-15": 202.37,
         "2026-10-16": 202.37,
@@ -886,7 +842,8 @@
         "2026-12-02": 202.37,
         "2026-12-03": 202.37,
         "2026-12-04": 202.37,
-        "2026-12-05": 202.37
+        "2026-12-05": 202.37,
+        "2026-12-06": 202.37
       },
       "low_price": 202.37,
       "ph_ean": "3045380027862",
@@ -945,5 +902,13 @@
       "a": "Reken op vijf tot acht jaar bij dagelijks gebruik voor een merkmodel. Het eerste wat slijt is de antiaanbaklaag van de mand; bij Philips, Ninja en Tefal kun je die los nabestellen zodat het apparaat zelf langer meegaat."
     }
   ],
-  "published": "2026-10-13"
+  "published": "2026-10-13",
+  "wissels": [
+    {
+      "d": "2026-12-06",
+      "uit": "Instant Vortex Plus ClearCook 5,7 l",
+      "in": "Philips 2000 Series Airfryer NA230/00",
+      "waarom": "niet meer leverbaar bij bol"
+    }
+  ]
 }
