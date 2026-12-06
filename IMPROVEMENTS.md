@@ -680,3 +680,6 @@ Elke avond kiest de verbeterronde 1 tot 3 verbeteringen op basis van Umami, Sear
 - Infraroodpaneel: DVHS 360 W (geen aanbod) eruit, Tristar PD-3850E 550 W 80 x 60 cm (79,99) erin op plek 10.
 - Verzwaringsdeken: Tuckzy Classic 8 kg (geen aanbod) eruit, HappyBed Rib 7 kg (47,95) erin op plek 8.
 - Kort antwoord en FAQ van alle 4 kloppen nog (nr. 1 tot 3 leverbaar). bol_sync, check_guide OK, check_links 0 fout.
+
+## 2026-12-06 S36 dekbed-varianten
+- Nieuw (google_wacht): beste-winterdekbed-240x220 en beste-dekbed-onder-100-euro, 10 leverbare producten elk, prijzen via bol API gecheckt. Rel vanuit winterdekbed, 4-seizoenen-dekbed en dekbed. check_guide OK. Experiment S36 meet 16 dec.
