@@ -673,3 +673,10 @@ Elke avond kiest de verbeterronde 1 tot 3 verbeteringen op basis van Umami, Sear
 - Weegschaal en massagepistool: alle 10 producten leverbaar bij bol, niets gewisseld; Withings Body Comp naar 159,49 (updated 6 dec).
 - Sporthorloge en smartwatch: Garmin fenix 8 Pro 51 mm (geen aanbod) vervangen door dezelfde fenix 8 Pro in 47 mm (829, bol-score 5,0); accuduur in specs en tekst naar tot 15 dagen, smartwatch-FAQ langste accuduur nu Huawei Watch GT 6.
 - Kort antwoord van alle 4 klopt (nr. 1 tot 3 leverbaar). kies_prijs 8 haakjesprijzen bijgewerkt, check_guide OK, claim_check 0 afwijkingen in deze 4 gidsen.
+
+## 2026-12-06 C1 brede wintergidsen
+- Daglichtlamp: alle 10 leverbaar bij bol, prijzen gelijk, niets gewisseld (updated 6 dec).
+- Elektrische deken: Tomado TEB1802G (geen aanbod) eruit, zustermodel Tomado TEB1803G (52,10) erin op plek 5; verdict bijgewerkt.
+- Infraroodpaneel: DVHS 360 W (geen aanbod) eruit, Tristar PD-3850E 550 W 80 x 60 cm (79,99) erin op plek 10.
+- Verzwaringsdeken: Tuckzy Classic 8 kg (geen aanbod) eruit, HappyBed Rib 7 kg (47,95) erin op plek 8.
+- Kort antwoord en FAQ van alle 4 kloppen nog (nr. 1 tot 3 leverbaar). bol_sync, check_guide OK, check_links 0 fout.
