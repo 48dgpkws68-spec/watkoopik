@@ -8,6 +8,10 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-roeitrainer | sport | roeitrainer | De 10 beste roeitrainers van 2026 | 🚣 (google_wacht)
 [x] beste-halterset | sport | halterset | De 10 beste haltersets van 2026 | 🏋️ (google_wacht)
 
+# weekrapport 6 dec 2026 (Search Console: luchtreiniger allergie-cluster ~100 vertoningen op positie 30-50; bol 27 orders · 131,91 euro; december = cadeaus). huisstofmijt-regel staat verderop open (regel beste-luchtreiniger-huisstofmijt), die eerst pakken.
+[ ] beste-luchtreiniger-pollen | wonen | beste luchtreiniger pollen | De 10 beste luchtreinigers tegen pollen van 2026 | 🌼 (Search Console 12 vertoningen)
+[ ] beste-cadeau-voor-haar-onder-50-euro | cadeaus | cadeau voor haar onder 50 euro | De 10 beste cadeaus voor haar onder 50 euro van 2026 | 🎁
+
 # groeimotor 4 dec 2026 (S34): januari-opvolgers kerstboomfamilie, ChatGPT-spoor; gaan voor de open regels hieronder
 [ ] beste-kerstboom-opbergtas | wonen | kerstboom opbergtas | De 10 beste kerstboomopbergtassen van 2026 | 🎄 (google_wacht, S34)
 [x] beste-luchtontvochtiger-onder-100-euro | wonen | luchtontvochtiger onder 100 euro | De 10 beste luchtontvochtigers onder 100 euro van 2026 | 💧 (google_wacht, S34)
