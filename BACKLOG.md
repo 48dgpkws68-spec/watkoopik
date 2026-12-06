@@ -2,6 +2,12 @@
 
 Formaat: slug | cat | query | titel | emoji
 
+# ChatGPT-spoor 6 dec 2026 ochtend (kerst + januari)
+[x] beste-kunstkerstboom-150-cm-onder-50-euro | wonen | kunstkerstboom 150 cm | De 10 beste kunstkerstbomen van 150 cm onder 50 euro van 2026 | 🎄 (google_wacht)
+[x] beste-kunstkerstboom-met-verlichting-240-cm-onder-200-euro | wonen | kunstkerstboom met verlichting 240 cm | De 10 beste kunstkerstbomen met verlichting van 240 cm onder 200 euro van 2026 | 🎄 (google_wacht)
+[x] beste-roeitrainer | sport | roeitrainer | De 10 beste roeitrainers van 2026 | 🚣 (google_wacht)
+[x] beste-halterset | sport | halterset | De 10 beste haltersets van 2026 | 🏋️ (google_wacht)
+
 # groeimotor 4 dec 2026 (S34): januari-opvolgers kerstboomfamilie, ChatGPT-spoor; gaan voor de open regels hieronder
 [ ] beste-kerstboom-opbergtas | wonen | kerstboom opbergtas | De 10 beste kerstboomopbergtassen van 2026 | 🎄 (google_wacht, S34)
 [x] beste-luchtontvochtiger-onder-100-euro | wonen | luchtontvochtiger onder 100 euro | De 10 beste luchtontvochtigers onder 100 euro van 2026 | 💧 (google_wacht, S34)
