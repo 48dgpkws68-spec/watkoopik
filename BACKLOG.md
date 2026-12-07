@@ -13,7 +13,7 @@ Formaat: slug | cat | query | titel | emoji
 [ ] beste-cadeau-voor-haar-onder-50-euro | cadeaus | cadeau voor haar onder 50 euro | De 10 beste cadeaus voor haar onder 50 euro van 2026 | 🎁
 
 # groeimotor 4 dec 2026 (S34): januari-opvolgers kerstboomfamilie, ChatGPT-spoor; gaan voor de open regels hieronder
-[ ] beste-kerstboom-opbergtas | wonen | kerstboom opbergtas | De 10 beste kerstboomopbergtassen van 2026 | 🎄 (google_wacht, S34)
+[x] beste-kerstboom-opbergtas | wonen | kerstboom opbergtas | De 10 beste kerstboomopbergtassen van 2026 | 🎄 (google_wacht, S34)
 [x] beste-luchtontvochtiger-onder-100-euro | wonen | luchtontvochtiger onder 100 euro | De 10 beste luchtontvochtigers onder 100 euro van 2026 | 💧 (google_wacht, S34)
 [x] beste-airfryer-onder-100-euro | keuken | airfryer onder 100 euro | De 10 beste airfryers onder 100 euro van 2026 | 🍟 (google_wacht, S34)
 
@@ -43,7 +43,7 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-qled-tv-onder-500-euro | elektronica | qled tv | De 10 beste QLED-tv's onder 500 euro van 2026 | 📺
 [x] beste-qled-tv-55-inch | elektronica | qled tv 55 inch | De 10 beste QLED-tv's van 55 inch van 2026 | 📺
 [x] beste-qled-tv-65-inch | elektronica | qled tv 65 inch | De 10 beste QLED-tv's van 65 inch van 2026 | 📺 (google_wacht)
-[ ] beste-boxspring-onder-500-euro | slapen | boxspring onder 500 euro | De 10 beste boxsprings onder 500 euro van 2026 | 🛏️
+[x] beste-boxspring-onder-500-euro | slapen | boxspring onder 500 euro | De 10 beste boxsprings onder 500 euro van 2026 | 🛏️
 [x] beste-kerstverlichting-binnen | wonen | kerstverlichting binnen | De 10 beste kerstlampjes voor binnen van 2026 | 💡
 [x] beste-kunstkerstboom-met-verlichting-210-cm | wonen | kunstkerstboom met verlichting 210 cm | De 10 beste kunstkerstbomen met verlichting van 210 cm van 2026 | 🎄
 [ ] beste-luchtreiniger-huisstofmijt | wonen | luchtreiniger huisstofmijt | De 10 beste luchtreinigers tegen huisstofmijt van 2026 | 🌬️
@@ -459,3 +459,7 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-loopband-inklapbaar | Inklapbare loopband (ChatGPT januari, 6 dec)
 [x] beste-hometrainer-onder-500-euro | Hometrainer onder 500 euro (ChatGPT januari, 6 dec)
 [x] beste-matras-140x200-onder-300-euro | Matras 140x200 onder 300 euro (ChatGPT slapen, 6 dec)
+
+# ChatGPT-spoor 7 dec 2026 (januari)
+[x] beste-crosstrainer | sport | crosstrainer | De 10 beste crosstrainers van 2026 | 🏃 (google_wacht)
+[x] beste-steelstofzuiger-onder-200-euro | huishouden | steelstofzuiger onder 200 euro | De 10 beste steelstofzuigers onder 200 euro van 2026 | 🧹 (google_wacht)

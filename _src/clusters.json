@@ -23,7 +23,7 @@
     "meervoud": "stofzuigers",
     "cat": "huishouden",
     "main": "beste-stofzuiger",
-    "match": "^(stofzuiger.*|stille-stofzuiger|steelstofzuiger|robotstofzuiger.*|kruimeldief|nat-droogzuiger)$",
+    "match": "^(stofzuiger.*|stille-stofzuiger|steelstofzuiger.*|robotstofzuiger.*|kruimeldief|nat-droogzuiger)$",
     "intro": "De juiste stofzuiger hangt af van je huis. Met veel tapijt of een hond werkt een sterke sledestofzuiger vaak beter, voor snel tussendoor is een steelstofzuiger handiger en een robotstofzuiger houdt de vloer dagelijks bij zonder dat jij iets doet. Hieronder vind je al onze stofzuigergidsen naast elkaar, van stil tot extra krachtig. Per gids zie je meteen de nummer 1 en de slimste koop met de prijs van vandaag."
   },
   {
@@ -426,7 +426,7 @@
     "meervoud": "kunstkerstbomen",
     "cat": "wonen",
     "main": "beste-kunstkerstboom",
-    "match": "^(kleine-)?kunstkerstboom.*$",
+    "match": "^((kleine-)?kunstkerstboom.*|kerstboom-opbergtas)$",
     "intro": "Een kunstkerstboom gaat jaren mee, dus kies hem met zorg. Wil je zelf lampjes ophangen, dan kijk je vooral naar volle takken en een stevige voet. Wil je geen gedoe met snoeren, dan is een boom met ingebouwde verlichting handiger. Hieronder staan onze kerstboomgidsen met per gids de beste keuze. Alle prijzen controleren we elke dag bij bol."
   },
   {
