@@ -3189,9 +3189,19 @@
     "t": "nr1",
     "van": "Xiaomi Redmi Note 17 Pro 5G 6/256GB",
     "naar": "Honor 400 5G 8/256GB"
+   },
+   {
+    "d": "2026-12-07",
+    "t": "vervangen",
+    "uit": "Samsung Galaxy A36 5G 128GB",
+    "in": "Samsung Galaxy A27 5G 128GB",
+    "plek": 4,
+    "paar": true,
+    "waarom": "kwam structureel boven de prijsgrens van deze gids",
+    "bron": "data"
    }
   ],
-  "_tot": "4747c3606dabf472ecd5db70dff7836328a5f259",
+  "_tot": "a03d7bc18302754dfc443a1d2f787571a028b79c",
   "_ps": [
    {
     "brand": "Honor",
@@ -3210,8 +3220,8 @@
    },
    {
     "brand": "Samsung",
-    "name": "Galaxy A36 5G 128GB",
-    "ean": "8806095984438"
+    "name": "Galaxy A27 5G 128GB",
+    "ean": "8806099353476"
    },
    {
     "brand": "Motorola",
