@@ -117,12 +117,13 @@
         "2026-12-03": 145.27,
         "2026-12-04": 159.0,
         "2026-12-05": 155.7,
-        "2026-12-06": 155.7
+        "2026-12-06": 155.7,
+        "2026-12-07": 155.7
       },
       "low_price": 145.27,
       "ph_ean": "8718532241533",
       "rating": 4.7,
-      "synced": "2026-12-06",
+      "synced": "2026-12-07",
       "prev_price": 159.0,
       "prev_date": "2026-12-04"
     },
@@ -160,12 +161,13 @@
         "2026-12-03": 100.69,
         "2026-12-04": 100.69,
         "2026-12-05": 100.69,
-        "2026-12-06": 100.69
+        "2026-12-06": 100.69,
+        "2026-12-07": 100.69
       },
       "low_price": 100.69,
       "ph_ean": "0785396531849",
       "rating": 4.7,
-      "synced": "2026-12-06"
+      "synced": "2026-12-07"
     },
     {
       "brand": "COSTWAY",
@@ -201,11 +203,12 @@
         "2026-12-03": 167.99,
         "2026-12-04": 167.99,
         "2026-12-05": 167.99,
-        "2026-12-06": 167.99
+        "2026-12-06": 167.99,
+        "2026-12-07": 167.99
       },
       "low_price": 167.99,
       "ph_ean": "0602226065797",
-      "synced": "2026-12-06"
+      "synced": "2026-12-07"
     },
     {
       "brand": "Nordlandia",
@@ -245,7 +248,7 @@
       "low_price": 119.95,
       "ph_ean": "8721022430003",
       "rating": 4.2,
-      "synced": "2026-12-06",
+      "synced": "2026-12-07",
       "prev_price": 119.95,
       "prev_date": "2026-12-04"
     },
@@ -282,11 +285,12 @@
         "2026-12-03": 149.99,
         "2026-12-04": 149.99,
         "2026-12-05": 149.99,
-        "2026-12-06": 149.99
+        "2026-12-06": 149.99,
+        "2026-12-07": 149.99
       },
       "low_price": 149.99,
       "ph_ean": "8720725972476",
-      "synced": "2026-12-06"
+      "synced": "2026-12-07"
     },
     {
       "brand": "COSTWAY",
@@ -321,12 +325,13 @@
         "2026-12-03": 167.99,
         "2026-12-04": 167.99,
         "2026-12-05": 167.99,
-        "2026-12-06": 167.99
+        "2026-12-06": 167.99,
+        "2026-12-07": 167.99
       },
       "low_price": 167.99,
       "ph_ean": "0672669080596",
       "rating": 3.0,
-      "synced": "2026-12-06"
+      "synced": "2026-12-07"
     },
     {
       "brand": "vidaXL",
@@ -354,7 +359,7 @@
       "ideal": "Wie een eenvoudige verlichte scharnierboom zoekt.",
       "text": "De vidaXL-boom heeft scharniertakken en 300 warmwitte leds. Opzetten gaat snel: delen op elkaar zetten, takken laten vallen en uitbuigen. De naalden zijn van PVC en de boom staat op een standaard die bij de levering zit.\n\n300 lampjes is weinig voor een boom van 240 cm, de richtlijn is 600 tot 800. Je hebt dus waarschijnlijk een extra snoer nodig, wat bij een prijs van 191 euro het budget overschrijdt. Daarom staat hij laag. Een goede keuze alleen als je deze boom met korting vindt. Doe voordat je hem neerzet even de lampjes aan op de grond, dan zie je meteen of alles werkt. Buig de takken van binnen naar buiten uit om de stam te verbergen. Bewaar de boom na de feestdagen in een stevige zak, zodat de lampjes niet beschadigen. Zet hem niet direct naast een kachel of radiator.",
       "ean": "8721567860327",
-      "bol_title": "vidaXL - Artificial - Hinged - Christmas - Tree - 240 - cm - 300 - LED's - Warmwit - PVC",
+      "bol_title": "vidaXL Artificial Hinged Christmas Tree 240 cm 300 LED's Warmwit PVC",
       "url": "https://www.bol.com/nl/nl/p/vidaxl-kunstmatige-hinged-kerstboom-240-cm-300-led-s-warmwit/9300000396049963/",
       "image": "https://media.s-bol.com/yLMEOl3wRlPW/r2mr1Aw/550x550.jpg",
       "ph": {
@@ -363,12 +368,12 @@
       },
       "low_price": 190.99,
       "ph_ean": "8721567860327",
-      "synced": "2026-12-06"
+      "synced": "2026-12-07"
     },
     {
       "brand": "Everlands",
       "name": "Imperial Pine 240 cm",
-      "price": 89.47,
+      "price": 18.0,
       "score": 8.1,
       "label": null,
       "reviews": "bol-score 3,7 van 5",
@@ -398,12 +403,15 @@
         "2026-12-03": 89.47,
         "2026-12-04": 89.47,
         "2026-12-05": 89.47,
-        "2026-12-06": 89.47
+        "2026-12-06": 89.47,
+        "2026-12-07": 18.0
       },
-      "low_price": 89.47,
+      "low_price": 18.0,
       "ph_ean": "8717427613875",
       "rating": 3.7,
-      "synced": "2026-12-06"
+      "synced": "2026-12-07",
+      "prev_price": 89.47,
+      "prev_date": "2026-12-06"
     },
     {
       "brand": "Everlands",
@@ -411,7 +419,7 @@
       "price": 50.99,
       "score": 7.9,
       "label": null,
-      "reviews": "bol-score 4,6 van 5",
+      "reviews": "bol-score 4,8 van 5",
       "oneliner": "Smalle besneeuwde potloodboom van 240 cm voor 51 euro.",
       "specs": {
         "Hoogte": "240 cm",
@@ -438,12 +446,13 @@
         "2026-12-03": 50.99,
         "2026-12-04": 50.99,
         "2026-12-05": 50.99,
-        "2026-12-06": 50.99
+        "2026-12-06": 50.99,
+        "2026-12-07": 50.99
       },
       "low_price": 50.99,
       "ph_ean": "8718533661408",
-      "rating": 4.6,
-      "synced": "2026-12-06"
+      "rating": 4.8,
+      "synced": "2026-12-07"
     },
     {
       "brand": "Everlands",
@@ -478,12 +487,13 @@
         "2026-12-03": 87.0,
         "2026-12-04": 87.0,
         "2026-12-05": 87.0,
-        "2026-12-06": 87.0
+        "2026-12-06": 87.0,
+        "2026-12-07": 87.0
       },
       "low_price": 87.0,
       "ph_ean": "8720194655085",
       "rating": 3.0,
-      "synced": "2026-12-06"
+      "synced": "2026-12-07"
     }
   ]
 }

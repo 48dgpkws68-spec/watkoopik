@@ -58,12 +58,13 @@
       "image": "https://media.s-bol.com/BAYVG0gnn602/68ANNYz/550x511.jpg",
       "ph": {
         "2026-12-05": 88.61,
-        "2026-12-06": 88.61
+        "2026-12-06": 88.61,
+        "2026-12-07": 88.61
       },
       "low_price": 88.61,
       "ph_ean": "8720389035173",
       "rating": 4.6,
-      "synced": "2026-12-06"
+      "synced": "2026-12-07"
     },
     {
       "brand": "Xiaomi",
@@ -98,12 +99,13 @@
       "image": "https://media.s-bol.com/qNowjR8POox7/QnNErqY/550x577.jpg",
       "ph": {
         "2026-12-05": 99.95,
-        "2026-12-06": 99.95
+        "2026-12-06": 99.95,
+        "2026-12-07": 99.95
       },
       "low_price": 99.95,
       "ph_ean": "6941812729304",
       "rating": 5.0,
-      "synced": "2026-12-06"
+      "synced": "2026-12-07"
     },
     {
       "brand": "Inventum",
@@ -138,17 +140,18 @@
       "image": "https://media.s-bol.com/JBk4xXM2Vjyo/6611koV/550x503.jpg",
       "ph": {
         "2026-12-05": 58.0,
-        "2026-12-06": 58.0
+        "2026-12-06": 58.0,
+        "2026-12-07": 58.0
       },
       "low_price": 58.0,
       "ph_ean": "8712876094428",
       "rating": 4.6,
-      "synced": "2026-12-06"
+      "synced": "2026-12-07"
     },
     {
       "brand": "KitchenBrothers",
       "name": "Dubbele Airfryer 9 l",
-      "price": 89.99,
+      "price": 79.99,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -177,12 +180,15 @@
       "image": "https://media.s-bol.com/7ZgqkoEwZMrG/X6lwXXv/550x482.jpg",
       "ph": {
         "2026-12-05": 89.99,
-        "2026-12-06": 89.99
+        "2026-12-06": 89.99,
+        "2026-12-07": 79.99
       },
-      "low_price": 89.99,
+      "low_price": 79.99,
       "ph_ean": "8720195257110",
       "rating": 4.5,
-      "synced": "2026-12-06"
+      "synced": "2026-12-07",
+      "prev_price": 89.99,
+      "prev_date": "2026-12-06"
     },
     {
       "brand": "Philips",
@@ -216,12 +222,13 @@
       "image": "https://media.s-bol.com/Nm1WxmpXjg0v/PNoY5V4/550x525.jpg",
       "ph": {
         "2026-12-05": 77.3,
-        "2026-12-06": 75.83
+        "2026-12-06": 75.83,
+        "2026-12-07": 75.83
       },
       "low_price": 75.83,
       "ph_ean": "8720389033827",
       "rating": 4.6,
-      "synced": "2026-12-06",
+      "synced": "2026-12-07",
       "prev_price": 77.3,
       "prev_date": "2026-12-06"
     },
@@ -257,17 +264,18 @@
       "image": "https://media.s-bol.com/75q9jWoJWABG/2vN0O9P/550x516.jpg",
       "ph": {
         "2026-12-05": 75.39,
-        "2026-12-06": 75.39
+        "2026-12-06": 75.39,
+        "2026-12-07": 75.39
       },
       "low_price": 75.39,
       "ph_ean": "8720389034770",
       "rating": 4.6,
-      "synced": "2026-12-06"
+      "synced": "2026-12-07"
     },
     {
       "brand": "Princess",
       "name": "Airfryer XXL 8 liter",
-      "price": 59.99,
+      "price": 44.99,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -296,17 +304,20 @@
       "image": "https://media.s-bol.com/xDgD4L4gP19q/9Qow9wY/550x699.jpg",
       "ph": {
         "2026-12-05": 59.99,
-        "2026-12-06": 59.99
+        "2026-12-06": 59.99,
+        "2026-12-07": 44.99
       },
-      "low_price": 59.99,
+      "low_price": 44.99,
       "ph_ean": "8712836998773",
       "rating": 4.5,
-      "synced": "2026-12-06"
+      "synced": "2026-12-07",
+      "prev_price": 59.99,
+      "prev_date": "2026-12-06"
     },
     {
       "brand": "Princess",
       "name": "Airfryer 5,2 liter 183014",
-      "price": 54.99,
+      "price": 42.99,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -335,17 +346,20 @@
       "image": "https://media.s-bol.com/qqp1lY6JggJr/kRLm9jE/550x660.jpg",
       "ph": {
         "2026-12-05": 54.99,
-        "2026-12-06": 54.99
+        "2026-12-06": 54.99,
+        "2026-12-07": 42.99
       },
-      "low_price": 54.99,
+      "low_price": 42.99,
       "ph_ean": "8713016099549",
       "rating": 4.5,
-      "synced": "2026-12-06"
+      "synced": "2026-12-07",
+      "prev_price": 54.99,
+      "prev_date": "2026-12-06"
     },
     {
       "brand": "Tristar",
       "name": "FR-9418 Airfryer XXL 8 l",
-      "price": 54.99,
+      "price": 43.99,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -374,17 +388,20 @@
       "image": "https://media.s-bol.com/qvXoJ1MwWoVy/APrL479/550x550.jpg",
       "ph": {
         "2026-12-05": 54.99,
-        "2026-12-06": 54.99
+        "2026-12-06": 54.99,
+        "2026-12-07": 43.99
       },
-      "low_price": 54.99,
+      "low_price": 43.99,
       "ph_ean": "8711387998416",
       "rating": 4.5,
-      "synced": "2026-12-06"
+      "synced": "2026-12-07",
+      "prev_price": 54.99,
+      "prev_date": "2026-12-06"
     },
     {
       "brand": "Tomado",
       "name": "TAF3010B Airfryer 3 liter",
-      "price": 39.99,
+      "price": 33.99,
       "score": 8.0,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -413,12 +430,15 @@
       "image": "https://media.s-bol.com/j402BP3A369R/0g0z5lK/550x486.jpg",
       "ph": {
         "2026-12-05": 39.99,
-        "2026-12-06": 39.99
+        "2026-12-06": 39.99,
+        "2026-12-07": 33.99
       },
-      "low_price": 39.99,
+      "low_price": 33.99,
       "ph_ean": "8712876502428",
       "rating": 4.5,
-      "synced": "2026-12-06"
+      "synced": "2026-12-07",
+      "prev_price": 39.99,
+      "prev_date": "2026-12-06"
     }
   ],
   "guide": [

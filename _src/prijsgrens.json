@@ -1,5 +1,5 @@
 {
- "datum": "2026-12-06",
+ "datum": "2026-12-07",
  "overtreders": [
   {
    "slug": "beste-cadeau-voor-hem-onder-25-euro",
@@ -9,8 +9,8 @@
    "prijs": 34.0,
    "ean": "0077924048395",
    "laagste_30d": 19.99,
-   "dagen_boven": 4,
-   "dagen_gemeten": 32,
+   "dagen_boven": 5,
+   "dagen_gemeten": 33,
    "reden": "boven grens"
   },
   {
@@ -21,8 +21,8 @@
    "prijs": 219.95,
    "ean": "8714736513339",
    "laagste_30d": 174.95,
-   "dagen_boven": 2,
-   "dagen_gemeten": 12,
+   "dagen_boven": 3,
+   "dagen_gemeten": 13,
    "reden": "boven grens"
   },
   {
@@ -33,32 +33,56 @@
    "prijs": 200.1,
    "ean": "5901969445596",
    "laagste_30d": 177.73,
-   "dagen_boven": 1,
-   "dagen_gemeten": 13,
+   "dagen_boven": 2,
+   "dagen_gemeten": 14,
    "reden": "boven grens"
   },
   {
-   "slug": "beste-kunstkerstboom-onder-200-euro",
+   "slug": "beste-robotstofzuiger-met-dweilfunctie-onder-200-euro",
    "grens": 200,
-   "plek": 2,
-   "product": "Triumph Tree Forest Frosted 215 x 140 cm",
-   "prijs": 210.0,
-   "ean": "0756770520346",
-   "laagste_30d": 177.65,
-   "dagen_boven": 3,
+   "plek": 1,
+   "product": "Roborock Q10 PF+",
+   "prijs": 339.99,
+   "ean": "6936905902184",
+   "laagste_30d": 199.99,
+   "dagen_boven": 1,
    "dagen_gemeten": 7,
    "reden": "boven grens"
   },
   {
-   "slug": "beste-laptop-onder-750-euro",
-   "grens": 750,
-   "plek": 4,
-   "product": "Apple MacBook Neo 13 inch 256 GB",
-   "prijs": 758.0,
-   "ean": "0195950851823",
-   "laagste_30d": 695.0,
+   "slug": "beste-robotstofzuiger-met-dweilfunctie-onder-200-euro",
+   "grens": 200,
+   "plek": 6,
+   "product": "Roborock Q7 BF+",
+   "prijs": 249.99,
+   "ean": "6936905901934",
+   "laagste_30d": 179.99,
    "dagen_boven": 1,
-   "dagen_gemeten": 20,
+   "dagen_gemeten": 7,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-robotstofzuiger-met-dweilfunctie-onder-300-euro",
+   "grens": 300,
+   "plek": 2,
+   "product": "Roborock Q10 PF+",
+   "prijs": 339.99,
+   "ean": "6936905902184",
+   "laagste_30d": 199.99,
+   "dagen_boven": 1,
+   "dagen_gemeten": 6,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-robotstofzuiger-met-zelflegend-station-onder-500-euro",
+   "grens": 500,
+   "plek": 9,
+   "product": "Roborock QV 35S Set",
+   "prijs": 549.99,
+   "ean": "6936905901644",
+   "laagste_30d": 309.99,
+   "dagen_boven": 1,
+   "dagen_gemeten": 4,
    "reden": "boven grens"
   },
   {
@@ -66,11 +90,23 @@
    "grens": 300,
    "plek": 6,
    "product": "Samsung Galaxy A36 5G 128GB",
-   "prijs": 329.95,
+   "prijs": 329.0,
    "ean": "8806095984438",
    "laagste_30d": 275.99,
-   "dagen_boven": 1,
-   "dagen_gemeten": 12,
+   "dagen_boven": 2,
+   "dagen_gemeten": 13,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-smartphone-onder-200-euro",
+   "grens": 200,
+   "plek": 1,
+   "product": "Samsung Galaxy A17 5G 128GB",
+   "prijs": 207.0,
+   "ean": "8806097642671",
+   "laagste_30d": 185.99,
+   "dagen_boven": 2,
+   "dagen_gemeten": 14,
    "reden": "boven grens"
   },
   {
@@ -78,11 +114,11 @@
    "grens": 200,
    "plek": 4,
    "product": "Motorola moto g35 5G 128GB",
-   "prijs": 248.06,
+   "prijs": 241.72,
    "ean": "0840023269271",
    "laagste_30d": 181.92,
-   "dagen_boven": 2,
-   "dagen_gemeten": 12,
+   "dagen_boven": 3,
+   "dagen_gemeten": 13,
    "reden": "boven grens"
   },
   {
@@ -90,23 +126,11 @@
    "grens": 300,
    "plek": 4,
    "product": "Samsung Galaxy A36 5G 128GB",
-   "prijs": 329.95,
+   "prijs": 329.0,
    "ean": "8806095984438",
    "laagste_30d": 275.99,
-   "dagen_boven": 1,
-   "dagen_gemeten": 26,
-   "reden": "boven grens"
-  },
-  {
-   "slug": "beste-smartphone-onder-400-euro",
-   "grens": 400,
-   "plek": 1,
-   "product": "Samsung Galaxy A57 5G 128GB",
-   "prijs": 404.95,
-   "ean": "8806099028305",
-   "laagste_30d": 352.99,
-   "dagen_boven": 1,
-   "dagen_gemeten": 11,
+   "dagen_boven": 2,
+   "dagen_gemeten": 27,
    "reden": "boven grens"
   },
   {
@@ -117,20 +141,8 @@
    "prijs": 121.44,
    "ean": "0810073610071",
    "laagste_30d": 64.49,
-   "dagen_boven": 1,
-   "dagen_gemeten": 17,
-   "reden": "boven grens"
-  },
-  {
-   "slug": "beste-videodeurbel-onder-50-euro",
-   "grens": 50,
-   "plek": 7,
-   "product": "Nedis SmartLife Video Deurbel Full HD",
-   "prijs": 52.27,
-   "ean": "5412810470006",
-   "laagste_30d": 49.3,
    "dagen_boven": 2,
-   "dagen_gemeten": 4,
+   "dagen_gemeten": 18,
    "reden": "boven grens"
   },
   {
@@ -141,8 +153,8 @@
    "prijs": 615.0,
    "ean": "4242005471188",
    "laagste_30d": 479.0,
-   "dagen_boven": 2,
-   "dagen_gemeten": 5,
+   "dagen_boven": 3,
+   "dagen_gemeten": 6,
    "reden": "boven grens"
   }
  ]

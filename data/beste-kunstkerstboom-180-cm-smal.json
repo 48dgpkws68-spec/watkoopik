@@ -58,19 +58,20 @@
         "2026-12-03": 149.0,
         "2026-12-04": 139.0,
         "2026-12-05": 139.0,
-        "2026-12-06": 139.0
+        "2026-12-06": 139.0,
+        "2026-12-07": 139.0
       },
       "low_price": 139.0,
       "ph_ean": "8717591884897",
       "rating": 4.4,
-      "synced": "2026-12-06",
+      "synced": "2026-12-07",
       "prev_price": 149.0,
       "prev_date": "2026-12-03"
     },
     {
       "brand": "HOOMstyle",
       "name": "Excellent Slim 180 cm",
-      "price": 118.0,
+      "price": 139.0,
       "score": 9.0,
       "label": null,
       "reviews": "bol-score 4,2 van 5",
@@ -102,14 +103,15 @@
         "2026-12-03": 139.0,
         "2026-12-04": 139.0,
         "2026-12-05": 139.0,
-        "2026-12-06": 118.0
+        "2026-12-06": 118.0,
+        "2026-12-07": 139.0
       },
       "low_price": 118.0,
       "ph_ean": "8720955640947",
       "rating": 4.2,
-      "synced": "2026-12-06",
-      "prev_price": 139.0,
-      "prev_date": "2026-12-05"
+      "synced": "2026-12-07",
+      "prev_price": 118.0,
+      "prev_date": "2026-12-06"
     },
     {
       "brand": "Royal Christmas",
@@ -146,12 +148,13 @@
         "2026-12-03": 159.0,
         "2026-12-04": 159.0,
         "2026-12-05": 159.0,
-        "2026-12-06": 159.0
+        "2026-12-06": 159.0,
+        "2026-12-07": 159.0
       },
       "low_price": 159.0,
       "ph_ean": "8717591880431",
       "rating": 5.0,
-      "synced": "2026-12-06"
+      "synced": "2026-12-07"
     },
     {
       "brand": "ChristmasGoodz",
@@ -187,12 +190,13 @@
         "2026-12-02": 39.99,
         "2026-12-04": 39.99,
         "2026-12-05": 39.99,
-        "2026-12-06": 39.99
+        "2026-12-06": 39.99,
+        "2026-12-07": 39.99
       },
       "low_price": 39.99,
       "ph_ean": "8720648410178",
       "rating": 4.7,
-      "synced": "2026-12-06"
+      "synced": "2026-12-07"
     },
     {
       "brand": "XMS-Trees",
@@ -200,7 +204,7 @@
       "price": 160.95,
       "score": 8.7,
       "label": null,
-      "reviews": "bol-score 4,0 van 5",
+      "reviews": "",
       "oneliner": "Slank model met leds en brandvertragende takken.",
       "specs": {
         "Hoogte": "180 cm",
@@ -229,17 +233,17 @@
         "2026-12-03": 160.95,
         "2026-12-04": 160.95,
         "2026-12-05": 160.95,
-        "2026-12-06": 160.95
+        "2026-12-06": 160.95,
+        "2026-12-07": 160.95
       },
       "low_price": 160.95,
       "ph_ean": "8721325475091",
-      "rating": 4.0,
-      "synced": "2026-12-06"
+      "synced": "2026-12-07"
     },
     {
       "brand": "Excellent Trees",
       "name": "Oppdal 180 cm",
-      "price": 61.5,
+      "price": 69.95,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,2 van 5",
@@ -271,19 +275,20 @@
         "2026-12-03": 69.95,
         "2026-12-04": 61.5,
         "2026-12-05": 61.5,
-        "2026-12-06": 61.5
+        "2026-12-06": 61.5,
+        "2026-12-07": 69.95
       },
       "low_price": 61.5,
       "ph_ean": "8720629443324",
       "rating": 4.2,
-      "synced": "2026-12-06",
-      "prev_price": 69.95,
-      "prev_date": "2026-12-03"
+      "synced": "2026-12-07",
+      "prev_price": 61.5,
+      "prev_date": "2026-12-06"
     },
     {
       "brand": "COSTWAY",
       "name": "Kunstkerstboom smal 180 cm met 180 LED",
-      "price": 52.99,
+      "price": 47.69,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 3,6 van 5",
@@ -315,12 +320,15 @@
         "2026-12-03": 52.99,
         "2026-12-04": 52.99,
         "2026-12-05": 52.99,
-        "2026-12-06": 52.99
+        "2026-12-06": 52.99,
+        "2026-12-07": 47.69
       },
-      "low_price": 52.99,
+      "low_price": 47.69,
       "ph_ean": "0602226066244",
       "rating": 3.6,
-      "synced": "2026-12-06"
+      "synced": "2026-12-07",
+      "prev_price": 52.99,
+      "prev_date": "2026-12-06"
     },
     {
       "brand": "COSTWAY",
@@ -357,12 +365,13 @@
         "2026-12-03": 84.99,
         "2026-12-04": 84.99,
         "2026-12-05": 84.99,
-        "2026-12-06": 76.14
+        "2026-12-06": 76.14,
+        "2026-12-07": 76.14
       },
       "low_price": 76.14,
       "ph_ean": "0602226110022",
       "rating": 3.6,
-      "synced": "2026-12-06",
+      "synced": "2026-12-07",
       "prev_price": 84.99,
       "prev_date": "2026-12-05"
     },
@@ -401,12 +410,13 @@
         "2026-12-03": 153.99,
         "2026-12-04": 153.99,
         "2026-12-05": 153.99,
-        "2026-12-06": 153.99
+        "2026-12-06": 153.99,
+        "2026-12-07": 153.99
       },
       "low_price": 153.99,
       "ph_ean": "8718861279825",
       "rating": 4.0,
-      "synced": "2026-12-06"
+      "synced": "2026-12-07"
     },
     {
       "brand": "vidaXL",
@@ -435,7 +445,7 @@
       "ideal": "Wie voor weinig geld zoveel mogelijk licht in een smalle boom wil.",
       "text": "De slanke kerstboom van vidaXL valt op door het aantal leds: 300 warmwitte lampjes op een boom van 180 cm. Dat is meer dan bij de Royal Christmas-bomen en dat voor 64,99 euro. Wie een boom zoekt die vooral 's avonds veel sfeer geeft, krijgt hier veel licht voor weinig geld.\n\nVoor deze uitvoering staat bij bol nog geen score. vidaXL is een grote webwinkel met een breed assortiment, maar geen specialist in kerstbomen. De PVC-takken zijn functioneel en de boom oogt van dichtbij minder vol dan een PE-boom. Met kerstballen en een slinger maak je dat grotendeels goed. Dit is een logische keuze als je budget rond de 65 euro ligt en je verlichting belangrijker vindt dan de echtheid van de takken. Controleer wel even of de stekker en adapter goed passen.",
       "ean": "8721567800828",
-      "bol_title": "vidaXL - Kunstmatige - slanke - kerstboom - 180 - cm - 300 - LED's - Warmwit",
+      "bol_title": "vidaXL Kunstmatige slanke kerstboom 180 cm 300 LED's Warmwit",
       "url": "https://www.bol.com/nl/nl/p/vidaxl-kunstmatige-slanke-kerstboom-180-cm-300-led-s-warmwit/9300000396047508/",
       "image": "https://media.s-bol.com/B3Q5vqK9l73Q/46zjnP6/550x550.jpg",
       "ph": {
@@ -446,7 +456,7 @@
       },
       "low_price": 64.99,
       "ph_ean": "8721567800828",
-      "synced": "2026-12-06",
+      "synced": "2026-12-07",
       "prev_price": 64.99,
       "prev_date": "2026-12-04"
     }

@@ -63,11 +63,12 @@
         "2026-12-03": 999.0,
         "2026-12-04": 999.0,
         "2026-12-05": 999.0,
-        "2026-12-06": 999.0
+        "2026-12-06": 999.0,
+        "2026-12-07": 999.0
       },
       "low_price": 999.0,
       "ph_ean": "8806096361924",
-      "synced": "2026-12-06"
+      "synced": "2026-12-07"
     },
     {
       "brand": "LG",
@@ -100,7 +101,7 @@
       "ean": "8806096360576",
       "url": "https://www.bol.com/nl/nl/p/lg-b5-oled55b56la-55-inch-4k-oled-2025/9300000229178469/",
       "image": "https://media.s-bol.com/oryjWjxALw2k/jRjPLg4/550x349.jpg",
-      "synced": "2026-12-06",
+      "synced": "2026-12-07",
       "bol_title": "LG B5 OLED55B56LA - 55 inch - 4K OLED - 2025 - Smart TV",
       "ph": {
         "2026-10-13": 849.0,
@@ -189,7 +190,7 @@
       "bol_title": "Samsung QE65S95H - 65 inch - 4K QD-OLED - 2026 - Smart TV",
       "url": "https://www.bol.com/nl/nl/p/samsung-qe65s95hftxxn-qd-oled-65-inch/9300000278246901/",
       "image": "https://media.s-bol.com/R3lkYEER70GO/J86WLy2/550x344.jpg",
-      "synced": "2026-12-06",
+      "synced": "2026-12-07",
       "ph": {
         "2026-10-15": 2233.3,
         "2026-10-16": 2210.97,
@@ -241,7 +242,8 @@
         "2026-12-03": 1995.0,
         "2026-12-04": 1995.0,
         "2026-12-05": 1995.0,
-        "2026-12-06": 1995.0
+        "2026-12-06": 1995.0,
+        "2026-12-07": 1995.0
       },
       "low_price": 1879.0,
       "prev_price": 1979.0,
@@ -281,7 +283,7 @@
       "bol_title": "Samsung QE65QN83H - 65 inch - 4K Neo QLED - 2026 - Smart TV",
       "url": "https://www.bol.com/nl/nl/p/samsung-qe65qn83hauxxn-neo-qled-65-inch/9300000294982187/",
       "image": "https://media.s-bol.com/JmBMkZ4rwVXl/mQm9pLG/550x334.jpg",
-      "synced": "2026-12-06",
+      "synced": "2026-12-07",
       "ph": {
         "2026-10-15": 1299.0,
         "2026-10-16": 1299.0,
@@ -333,7 +335,8 @@
         "2026-12-03": 1049.0,
         "2026-12-04": 1049.0,
         "2026-12-05": 1049.0,
-        "2026-12-06": 1049.0
+        "2026-12-06": 1049.0,
+        "2026-12-07": 1049.0
       },
       "low_price": 1019.0,
       "prev_price": 1019.0,
@@ -343,7 +346,7 @@
     {
       "brand": "Sony",
       "name": "Bravia 7 65 inch",
-      "price": 2089.0,
+      "price": 1999.0,
       "score": 9.0,
       "label": null,
       "reviews": "",
@@ -371,7 +374,7 @@
       "ean": "4548736178335",
       "url": "https://www.bol.com/nl/nl/p/sony-bravia-7-ii-65-inch-4k-rgb-miniled-2026-smart-tv/9300000301594038/",
       "image": "https://media.s-bol.com/mr76KxAlrvyp/GR08vN3/550x346.jpg",
-      "synced": "2026-12-06",
+      "synced": "2026-12-07",
       "bol_title": "Sony BRAVIA 7 II - 65 inch - 4K RGB-LED TV - 2026 - Smart TV - True RGB",
       "ph": {
         "2026-10-13": 2299.0,
@@ -426,17 +429,18 @@
         "2026-12-03": 2119.0,
         "2026-12-04": 2119.0,
         "2026-12-05": 2089.0,
-        "2026-12-06": 2089.0
+        "2026-12-06": 2089.0,
+        "2026-12-07": 1999.0
       },
       "low_price": 1899.0,
-      "prev_price": 2119.0,
-      "prev_date": "2026-12-04",
+      "prev_price": 2089.0,
+      "prev_date": "2026-12-06",
       "ph_ean": "4548736178335"
     },
     {
       "brand": "Philips",
       "name": "55OLED761",
-      "price": 1099.0,
+      "price": 999.0,
       "score": 8.8,
       "reviews": "",
       "oneliner": "Betaalbare OLED uit 2026 met Ambilight.",
@@ -475,18 +479,19 @@
         "2026-12-03": 1099.0,
         "2026-12-04": 1099.0,
         "2026-12-05": 1099.0,
-        "2026-12-06": 1099.0
+        "2026-12-06": 1099.0,
+        "2026-12-07": 999.0
       },
       "low_price": 899.0,
       "ph_ean": "8718863052037",
-      "synced": "2026-12-06",
-      "prev_price": 899.0,
-      "prev_date": "2026-12-01"
+      "synced": "2026-12-07",
+      "prev_price": 1099.0,
+      "prev_date": "2026-12-06"
     },
     {
       "brand": "Philips",
       "name": "65PQS7801/12",
-      "price": 559.0,
+      "price": 575.93,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 3,8 van 5",
@@ -536,14 +541,15 @@
         "2026-12-03": 549.0,
         "2026-12-04": 549.0,
         "2026-12-05": 559.0,
-        "2026-12-06": 559.0
+        "2026-12-06": 559.0,
+        "2026-12-07": 575.93
       },
       "low_price": 549.0,
       "ph_ean": "8718863051689",
-      "synced": "2026-12-06",
+      "synced": "2026-12-07",
       "rating": 3.8,
-      "prev_price": 549.0,
-      "prev_date": "2026-12-04"
+      "prev_price": 559.0,
+      "prev_date": "2026-12-06"
     },
     {
       "brand": "TCL",
@@ -589,12 +595,13 @@
         "2026-12-03": 509.0,
         "2026-12-04": 509.0,
         "2026-12-05": 509.0,
-        "2026-12-06": 509.0
+        "2026-12-06": 509.0,
+        "2026-12-07": 509.0
       },
       "low_price": 509.0,
       "ph_ean": "5901292526986",
       "rating": 4.4,
-      "synced": "2026-12-06"
+      "synced": "2026-12-07"
     },
     {
       "brand": "Samsung",
@@ -628,7 +635,7 @@
       "bol_title": "Samsung UE55M74H - 55 inch - 4K MiniLED - 2026 + 3 jaar extra garantie - Smart TV",
       "url": "https://www.bol.com/nl/nl/p/samsung-55m74h-55-inch-4k-miniled-2026-smart-tv/9300000284690212/",
       "image": "https://media.s-bol.com/R9MJzoXloMmK/oVRMzrA/550x358.jpg",
-      "synced": "2026-12-06",
+      "synced": "2026-12-07",
       "ph": {
         "2026-10-15": 579.0,
         "2026-10-16": 579.0,
@@ -680,7 +687,8 @@
         "2026-12-03": 579.0,
         "2026-12-04": 579.0,
         "2026-12-05": 519.0,
-        "2026-12-06": 579.0
+        "2026-12-06": 579.0,
+        "2026-12-07": 579.0
       },
       "low_price": 479.0,
       "prev_price": 519.0,
@@ -691,7 +699,7 @@
     {
       "brand": "Hisense",
       "name": "55E7S PRO",
-      "price": 599.0,
+      "price": 569.0,
       "score": 8.0,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -753,12 +761,13 @@
         "2026-12-03": 599.0,
         "2026-12-04": 599.0,
         "2026-12-05": 599.0,
-        "2026-12-06": 599.0
+        "2026-12-06": 599.0,
+        "2026-12-07": 569.0
       },
       "low_price": 499.0,
-      "synced": "2026-12-06",
-      "prev_price": 549.0,
-      "prev_date": "2026-12-01",
+      "synced": "2026-12-07",
+      "prev_price": 599.0,
+      "prev_date": "2026-12-06",
       "ph_ean": "6942351432779",
       "rating": 4.7
     }

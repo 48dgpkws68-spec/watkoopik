@@ -683,3 +683,10 @@ Elke avond kiest de verbeterronde 1 tot 3 verbeteringen op basis van Umami, Sear
 
 ## 2026-12-06 S36 dekbed-varianten
 - Nieuw (google_wacht): beste-winterdekbed-240x220 en beste-dekbed-onder-100-euro, 10 leverbare producten elk, prijzen via bol API gecheckt. Rel vanuit winterdekbed, 4-seizoenen-dekbed en dekbed. check_guide OK. Experiment S36 meet 16 dec.
+
+## 2026-12-06 (avondronde)
+- Signalen: Umami en Search Console niet opgehaald (lokaal gewerkt, geen browser); bol-cijfers: niet automatisch beschikbaar. check_links 0 fout (3170 links). check_stock 30 producten zonder aanbod, LG 55QNED84A6C stond op nr. 1 in 3 gidsen.
+- Gedaan: LG 55QNED84A6C uit 5 tv-gidsen. Nieuwe nr. 1: 55 inch onder 500 Samsung UE55U7090H, tv onder 500 CHiQ U55QST, 55 inch onder 750 Hisense 55E7S PRO; verdicts, FAQ's, kieshulp, onafhankelijk-blok en wissels bijgewerkt. Verwacht: werkende koopknop op plek 1 in drie best renderende tv-gidsen.
+- Social: 8 van 8 top 5, 4 keer WORDT VERNIEUWD (grens), geen herplan; contactbladen niet gemaakt.
+- Idee voor later: tv 65 inch nr. 1 LG C6 en nr. 3 Philips 65OLED810; tv 55 inch nr. 2 LG B5; Reviewclaims staat op 85 afwijkingen, claim_check --fix draaien; gaming-tv onder 500 en qled 55 noemen 55QNED84 nog in tekst.
+- Voor Nick: niets.

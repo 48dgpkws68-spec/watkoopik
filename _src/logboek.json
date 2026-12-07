@@ -535,7 +535,7 @@
  },
  "beste-tv-onder-500-euro": {
   "start": "2026-10-20",
-  "n": 10,
+  "n": 9,
   "events": [
    {
     "d": "2026-10-24",
@@ -733,15 +733,15 @@
     "paar": true,
     "waarom": "niet meer leverbaar bij bol",
     "bron": "data"
+   },
+   {
+    "d": "2026-12-06",
+    "t": "weg",
+    "uit": "LG 55QNED84A6C"
    }
   ],
-  "_tot": "7179bf008effdc345930a9b8a6f4c03da1f64a40",
+  "_tot": "8d3540c709aea35c2baeac428f329ee2765178ee",
   "_ps": [
-   {
-    "brand": "LG",
-    "name": "55QNED84A6C",
-    "ean": "8806096353134"
-   },
    {
     "brand": "CHiQ",
     "name": "U55QST",
