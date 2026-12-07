@@ -2,6 +2,12 @@
 
 Formaat: slug | cat | query | titel | emoji
 
+# ChatGPT-spoor 7 dec 2026 (kerst + slapen + januari)
+[x] beste-kunstkerstboom-met-verlichting-180-cm-onder-100-euro | wonen | kunstkerstboom met verlichting 180 cm | De 10 beste kunstkerstbomen met verlichting van 180 cm onder 100 euro van 2026 | 🎄 (google_wacht)
+[x] beste-kunstkerstboom-met-verlichting-150-cm-onder-100-euro | wonen | kunstkerstboom met verlichting 150 cm | De 10 beste kunstkerstbomen met verlichting van 150 cm onder 100 euro van 2026 | 🎄 (google_wacht)
+[x] beste-elektrische-deken-onder-50-euro | wonen | elektrische deken | De 10 beste elektrische dekens onder 50 euro van 2026 | 🛏️ (google_wacht)
+[x] beste-airfryer-dubbele-lade | keuken | airfryer dubbele lade | De 10 beste airfryers met dubbele lade van 2026 | 🍟 (google_wacht)
+
 # ChatGPT-spoor 6 dec 2026 ochtend (kerst + januari)
 [x] beste-kunstkerstboom-150-cm-onder-50-euro | wonen | kunstkerstboom 150 cm | De 10 beste kunstkerstbomen van 150 cm onder 50 euro van 2026 | 🎄 (google_wacht)
 [x] beste-kunstkerstboom-met-verlichting-240-cm-onder-200-euro | wonen | kunstkerstboom met verlichting 240 cm | De 10 beste kunstkerstbomen met verlichting van 240 cm onder 200 euro van 2026 | 🎄 (google_wacht)
