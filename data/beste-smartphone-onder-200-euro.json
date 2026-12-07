@@ -40,7 +40,7 @@
     },
     {
       "h": "AMOLED of LCD?",
-      "p": "Een AMOLED-scherm geeft diepere zwarttinten, meer contrast en is buiten beter leesbaar. Onder 200 euro vind je dat bij de Samsung Galaxy A17 en de Galaxy A16. De overige telefoons hebben een LCD-scherm. Let daarbij op de resolutie: een Full HD-scherm zoals bij de Motorola g17 en g35 is duidelijk scherper dan HD+ met 1600 bij 720 pixels. Een verversing van 90 of 120 Hz maakt scrollen soepeler, maar kost iets meer stroom."
+      "p": "Een AMOLED-scherm geeft diepere zwarttinten, meer contrast en is buiten beter leesbaar. Onder 200 euro vind je dat bij de Samsung Galaxy A17, de Galaxy A16 en de Xiaomi Redmi Note 17. De overige telefoons hebben een LCD-scherm. Let daarbij op de resolutie: een Full HD-scherm zoals bij de Motorola g17 is duidelijk scherper dan HD+ met 1600 bij 720 pixels. Een verversing van 90 of 120 Hz maakt scrollen soepeler, maar kost iets meer stroom."
     },
     {
       "h": "Heb je 5G nodig?",
@@ -52,7 +52,7 @@
     },
     {
       "h": "Voor wie is welke telefoon?",
-      "p": "Voor een ouder of als eerste telefoon voor een kind is de Samsung Galaxy A07 de veilige keuze: eenvoudig, betrouwbaar en lang updates. Kijk je veel video, kies dan een groot Full HD-scherm zoals de moto g35. Maak je veel selfies of videobel je vaak, dan is de moto g17 met een selfiecamera van 32 megapixel het meest geschikt."
+      "p": "Voor een ouder of als eerste telefoon voor een kind is de Samsung Galaxy A07 de veilige keuze: eenvoudig, betrouwbaar en lang updates. Kijk je veel video, kies dan het grote AMOLED-scherm van de Xiaomi Redmi Note 17. Maak je veel selfies of videobel je vaak, dan is de moto g17 met een selfiecamera van 32 megapixel het meest geschikt."
     }
   ],
   "faq": [
@@ -78,7 +78,7 @@
     },
     {
       "q": "Moet ik een telefoon onder 200 euro met 5G kopen?",
-      "a": "Dat hoeft niet. 4G is in Nederland snel genoeg voor bijna alles. Houd je de telefoon langer dan vier jaar, dan is 5G wel een plus. De Samsung Galaxy A17 5G en moto g35 hebben 5G."
+      "a": "Dat hoeft niet. 4G is in Nederland snel genoeg voor bijna alles. Houd je de telefoon langer dan vier jaar, dan is 5G wel een plus. De Samsung Galaxy A17 5G heeft 5G."
     }
   ],
   "products": [
@@ -229,58 +229,44 @@
       "synced": "2026-12-07"
     },
     {
-      "brand": "Motorola",
-      "name": "moto g35 5G 128GB",
-      "price": 241.72,
+      "brand": "Xiaomi",
+      "name": "Redmi Note 17 4/128GB",
+      "price": 198.99,
       "score": 8.4,
       "label": null,
-      "reviews": "bol-score 3,8 van 5",
-      "oneliner": "Full HD-scherm van 120 Hz, 5G en NFC voor weinig geld.",
+      "reviews": "bol-score 5,0 van 5",
+      "oneliner": "AMOLED-scherm van 6,99 inch en een accu van 7.700 mAh.",
       "specs": {
-        "Scherm": "6,72 inch LCD, 120 Hz",
-        "Accu": "5.000 mAh",
+        "Scherm": "6,99 inch AMOLED",
+        "Accu": "7.700 mAh",
         "Geheugen": "4 GB / 128 GB",
         "Hoofdcamera": "50 MP",
-        "Netwerk": "5G"
+        "Bescherming": "IP65"
       },
       "pros": [
-        "Scherp Full HD-scherm met 120 Hz",
-        "Stereoluidsprekers met Dolby Atmos",
-        "5G en NFC",
-        "Spatwaterdicht volgens IP54"
+        "Groot AMOLED-scherm van 6,99 inch",
+        "Accu van 7.700 mAh",
+        "NFC voor contactloos betalen",
+        "Stofdicht en bestand tegen waterstralen (IP65)"
       ],
       "cons": [
         "Maar 4 GB werkgeheugen",
-        "LCD in plaats van AMOLED",
-        "Bol vermeldt 36 maanden updates"
+        "Bol noemt minimaal 24 maanden updates",
+        "Bol spreekt zich tegen over 5G en laadvermogen"
       ],
-      "ideal": "Wie veel video kijkt en een groot, scherp scherm met goed geluid wil.",
-      "text": "De moto g35 5G kost bij bol rond 182 euro. Het scherm van 6,72 inch heeft een Full HD-resolutie, ververst met 120 Hz en haalt volgens Motorola een piekhelderheid van 1000 nits. Dat is scherper dan de HD+-schermen van de Honor 400 Smart en Xiaomi in deze lijst. Samen met de stereoluidsprekers met Dolby Atmos is dit een prettig toestel voor series en YouTube. Binnenin zit een Unisoc T760 met 4 GB werkgeheugen en 128 GB opslag.\n\nAchterop zit een hoofdcamera van 50 megapixel met Quad Pixel-technologie en een groothoeklens. Je betaalt contactloos via NFC en surft via 5G. De behuizing is dun en spatwaterdicht volgens IP54. Kopers op bol geven hem een 3,8 van 5, lager dan de Samsungs in deze lijst. Met 4 GB werkgeheugen is hij prima voor dagelijks gebruik, maar niet bedoeld voor zware games. Bol vermeldt minimaal 36 maanden updates. Dat is korter dan bij Samsung, maar langer dan bij Honor.",
-      "ean": "0840023269271",
-      "bol_title": "motorola moto g35 5G - 128GB - Midnight Black",
-      "url": "https://www.bol.com/nl/nl/p/motorola-moto-g35-5g-8-128gb-midnight-black/9300000187480220/",
-      "image": "https://media.s-bol.com/Mn74oNwG4GzA/gJ8kk9Y/550x686.jpg",
+      "ideal": "Wie veel video kijkt en een groot scherm met een grote accu wil.",
+      "text": "De Xiaomi Redmi Note 17 kost bij bol rond 199 euro met 4 GB werkgeheugen en 128 GB opslag. Het AMOLED-scherm is 6,99 inch groot met 2778 bij 1284 pixels. De accu is 7.700 mAh. Over het laden spreekt bol zichzelf tegen: 45 watt in de titel en 67 watt in de specificaties. Ook bij het netwerk: de titel noemt 4G, de specificaties 5G.\n\nAchterop zit een hoofdcamera van 50 megapixel, voorop een selfiecamera van 8 megapixel. Je betaalt contactloos via NFC. De behuizing is IP65: stofdicht en bestand tegen waterstralen. Bol noemt minimaal 24 maanden updates na introductie met maandelijkse beveiligingsupdates. Dat is korter dan bij Samsung. Met 4 GB werkgeheugen is hij prima voor WhatsApp, video en bankieren, niet voor zware games. Kopers op bol geven hem een 5,0 van 5.",
+      "ean": "6939093006696",
+      "bol_title": "REDMI Note 17 - Black - 4G RAM - 128GB - 7700 mAh-batterij met 45 W turboladen - 6,99\" FHD+ oogvriendelijk AMOLED-display - IP65 stof- en waterbestendigheid",
+      "url": "https://www.bol.com/nl/nl/p/redmi-note-17-black-4g-ram-128gb-7700-mah-batterij-met-45-w-turboladen-6-99-fhd-oogvriendelijk-amoled-display-ip65-stof-en-waterbestendigheid/9300000346209688/",
+      "image": "https://media.s-bol.com/J3A3ADXnymBo/Qk51kJ0/550x618.jpg",
       "ph": {
-        "2026-11-24": 188.85,
-        "2026-11-25": 181.92,
-        "2026-11-26": 181.92,
-        "2026-11-27": 181.92,
-        "2026-11-28": 181.92,
-        "2026-11-29": 181.92,
-        "2026-11-30": 181.92,
-        "2026-12-01": 181.92,
-        "2026-12-02": 188.85,
-        "2026-12-04": 188.85,
-        "2026-12-05": 248.06,
-        "2026-12-06": 248.06,
-        "2026-12-07": 241.72
+        "2026-12-07": 198.99
       },
-      "low_price": 181.92,
-      "ph_ean": "0840023269271",
-      "rating": 3.8,
-      "synced": "2026-12-07",
-      "prev_price": 248.06,
-      "prev_date": "2026-12-06"
+      "low_price": 198.99,
+      "ph_ean": "6939093006696",
+      "rating": 5.0,
+      "synced": "2026-12-07"
     },
     {
       "brand": "Samsung",
@@ -617,6 +603,12 @@
       "uit": "Samsung Galaxy A17 4G 128GB (lichtblauw, 204 euro)",
       "in": "Samsung Galaxy A17 4G 128GB (zwart, met 1 jaar extra garantie)",
       "waarom": "kwam boven de prijsgrens van deze gids"
+    },
+    {
+      "d": "2026-12-07",
+      "uit": "Motorola moto g35 5G 128GB (241,72 euro)",
+      "in": "Xiaomi Redmi Note 17 4/128GB",
+      "waarom": "kwam structureel boven de prijsgrens van deze gids"
     }
   ]
 }

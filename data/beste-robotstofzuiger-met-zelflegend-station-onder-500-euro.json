@@ -498,17 +498,17 @@
     },
     {
       "brand": "Roborock",
-      "name": "QV 35S Set",
-      "price": 549.99,
+      "name": "QV 35S",
+      "price": 429.0,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
-      "oneliner": "Roborock met handsfree legen en draaiende dweilen voor rond 310 euro.",
+      "oneliner": "Roborock met handsfree legen en draaiende dweilen voor rond 430 euro.",
       "specs": {
         "Zuigkracht": "10.000 Pa",
         "Dweilen": "2 draaiende pads, lift bij tapijt",
         "Station": "Legen, dweilen drogen",
-        "Stofzak station": "2 zakken meegeleverd",
+        "Stofzak station": "Niet opgegeven",
         "Accuduur": "Niet opgegeven"
       },
       "pros": [
@@ -523,23 +523,18 @@
         "Geen heetwaterwas van de dweil"
       ],
       "ideal": "Wie een Roborock met zelflegend station wil en ruim onder 500 euro wil blijven.",
-      "text": "De Roborock QV 35S Set is een middenklasser met een station dat de robot handsfree leegt. In de set zitten twee stofzakken en een extra filter. Volgens bol zuigt hij met 10.000 Pa. Dat is minder dan de 25.000 Pa van de duurste modellen in deze lijst, maar genoeg voor harde vloeren en laagpolig tapijt.\n\nDweilen doet hij met twee draaiende pads die omhoog gaan zodra hij op tapijt rijdt. De titel bij bol noemt automatisch dweilen en zelfdrogen. Dubbele anti-klitborstels houden lange haren tegen. De robot navigeert met een laser, herkent vuil en vermijdt obstakels. In de app stel je zones en kamers in. Een accuduur geeft bol niet op. Met rond de 310 euro is hij een stuk goedkoper dan de alles-in-één stations, terwijl je het legen wel uit handen geeft. Kopers op bol geven hem een 4,6 van 5.",
-      "ean": "6936905901644",
-      "bol_title": "Roborock QV 35S Set-Robotstofzuiger–10000 Pa zuigkracht–Dubbele anti-klitborstels–Slimme obstakelvermijding–Dubbele opklapbare–Draaiende dweilen–Automatisch dweilen–Zelfdrogend–twee stofzuigerzakken en één filter-Wit–Qrevo plus Upgrade",
-      "url": "https://www.bol.com/nl/nl/p/roborock-qv-35s-set-robotstofzuiger-10000-pa-zuigkracht-dubbele-anti-klitborstels-slimme-obstakelvermijding-dubbele-opklapbare-draaiende-dweilen-automatisch-dweilen-zelfdrogend-twee-stofzuigerzakken-en-een-filter-wit-qrevo-plus-upgrade/9300000285328691/",
-      "image": "https://media.s-bol.com/J3njKNOmEw6y/WPBl4zJ/550x589.jpg",
+      "text": "De Roborock QV 35S is een middenklasser met een station dat de robot handsfree leegt. Volgens bol zuigt hij met 10.000 Pa. Dat is minder dan de 25.000 Pa van de duurste modellen in deze lijst, maar genoeg voor harde vloeren en laagpolig tapijt.\n\nDweilen doet hij met twee draaiende pads die omhoog gaan zodra hij op tapijt rijdt. De titel bij bol noemt automatisch dweilen en zelfdrogen. Dubbele anti-klitborstels houden lange haren tegen. De robot navigeert met een laser, herkent vuil en vermijdt obstakels. In de app stel je zones en kamers in. Een accuduur geeft bol niet op. Met rond de 430 euro is hij een stuk goedkoper dan de alles-in-één stations, terwijl je het legen wel uit handen geeft. Kopers op bol geven hem een 4,6 van 5.",
+      "ean": "6936905901675",
+      "bol_title": "Roborock QV 35S Robotstofzuiger– 10000 Pa zuigkracht– Dubbele anti-klitborstels– Slimme obstakelvermijding– Dubbele opklapbare– Draaiende dweilen– Automatisch dweilen– Zelfdrogend– Zwart–Qrevo plus Upgrade",
+      "url": "https://www.bol.com/nl/nl/p/roborock-qv-35s-robotstofzuiger-10000-pa-zuigkracht-dubbele-anti-klitborstels-slimme-obstakelvermijding-dubbele-opklapbare-draaiende-dweilen-automatisch-dweilen-zelfdrogend-zwart-qrevo-plus-upgrade-versie/9300000231311048/",
+      "image": "https://media.s-bol.com/mv6ygg1R9x6E/Pj6o0k1/550x643.jpg",
       "ph": {
-        "2026-12-04": 309.99,
-        "2026-12-05": 309.99,
-        "2026-12-06": 309.99,
-        "2026-12-07": 549.99
+        "2026-12-07": 429.0
       },
-      "low_price": 309.99,
-      "ph_ean": "6936905901644",
+      "low_price": 429.0,
+      "ph_ean": "6936905901675",
       "rating": 4.6,
-      "synced": "2026-12-07",
-      "prev_price": 309.99,
-      "prev_date": "2026-12-06"
+      "synced": "2026-12-07"
     },
     {
       "brand": "Roborock",
@@ -598,6 +593,12 @@
       "uit": "Dreame L10s Ultra Gen 3 Set",
       "in": "Roborock Qrevo S Pro Set",
       "waarom": "niet meer leverbaar bij bol"
+    },
+    {
+      "d": "2026-12-07",
+      "uit": "Roborock QV 35S Set (549,99 euro)",
+      "in": "Roborock QV 35S (zonder set)",
+      "waarom": "kwam structureel boven de prijsgrens van deze gids"
     }
   ]
 }
