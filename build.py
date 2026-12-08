@@ -262,9 +262,13 @@ def shop_a(p, g, cls="btn btn-buy magnet", plek="kaart"):
 
 # Amazon als tweede winkel (sinds 30 okt 2026): amazon.com-zoeklink met tag watkoopik-20; Amazon Global Earning stuurt
 # Nederlandse bezoekers automatisch door naar amazon.nl met dezelfde tag. Bol blijft de hoofdknop.
+# 8 dec 2026: eigen Amazon.nl-partneraccount van Nick (tag watkoopik-21). In december telde Amazon 0 kliks op watkoopik-20 via amazon.com,
+# dus de tekstlink gaat nu rechtstreeks naar de zoekpagina op amazon.nl. Terugdraaien: AMZ_NL_TAG = "".
 AMZ_TAG = "watkoopik-20"
+AMZ_NL_TAG = "watkoopik-21"
 def amazon_link(p):
     q = p.get("search") or "%s %s" % (p["brand"], p["name"])
+    if AMZ_NL_TAG: return "https://www.amazon.nl/s?k=%s&tag=%s" % (urllib.parse.quote_plus(q), AMZ_NL_TAG)
     return "https://www.amazon.com/s?k=%s&tag=%s" % (urllib.parse.quote_plus(q), AMZ_TAG)
 # Coolblue als extra winkel via Awin (8 dec 2026, aanmelding Coolblue NL mid 85161 verstuurd met promotieruimte watkoopik.nl 3659420).
 # COOLBLUE_MODUS: "uit" (tot Coolblue de aanmelding goedkeurt), "uitverkocht" (tekstlink alleen als bol volgens eigen meting geen
