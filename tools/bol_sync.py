@@ -24,12 +24,15 @@ def get(tok, path, params):
     for attempt in range(4):
         req = urllib.request.Request(url, headers={"Accept": "application/json", "Accept-Language": "nl-NL", "Authorization": "Bearer " + _FRESH.get("tok", tok)})
         try:
-            return json.load(urllib.request.urlopen(req))
+            return json.load(urllib.request.urlopen(req, timeout=25))
         except urllib.error.HTTPError as e:
             if e.code == 401: _FRESH["tok"] = token(); continue
             if e.code == 429: time.sleep(2 + attempt * 3); continue
             if e.code == 404: return None
             raise
+        except (urllib.error.URLError, OSError):
+            # time-out of poorten op (Errno 49): even wachten en opnieuw
+            time.sleep(5 + attempt * 10); continue
     return None
 
 def search(tok, term):
