@@ -55,12 +55,13 @@
       "image": "https://media.s-bol.com/mJR4OoZ3Glor/pQxJJ26/550x756.jpg",
       "ph": {
         "2026-12-06": 395.0,
-        "2026-12-07": 395.0
+        "2026-12-07": 395.0,
+        "2026-12-08": 395.0
       },
       "low_price": 395.0,
       "ph_ean": "8719497597314",
       "rating": 4.4,
-      "synced": "2026-12-07"
+      "synced": "2026-12-08"
     },
     {
       "brand": "Tunturi",
@@ -95,12 +96,13 @@
       "image": "https://media.s-bol.com/nP6on6yKApRP/xYRlVB/550x797.jpg",
       "ph": {
         "2026-12-06": 339.99,
-        "2026-12-07": 339.99
+        "2026-12-07": 339.99,
+        "2026-12-08": 339.99
       },
       "low_price": 339.99,
       "ph_ean": "8717842033845",
       "rating": 4.0,
-      "synced": "2026-12-07"
+      "synced": "2026-12-08"
     },
     {
       "brand": "Flow Fitness",
@@ -135,12 +137,13 @@
       "image": "https://media.s-bol.com/3QZ9M1VK5p6M/550x777.jpg",
       "ph": {
         "2026-12-06": 499.0,
-        "2026-12-07": 499.0
+        "2026-12-07": 499.0,
+        "2026-12-08": 499.0
       },
       "low_price": 499.0,
       "ph_ean": "8718591682131",
       "rating": 4.2,
-      "synced": "2026-12-07"
+      "synced": "2026-12-08"
     },
     {
       "brand": "VirtuFit",
@@ -175,12 +178,13 @@
       "image": "https://media.s-bol.com/xXq4vLlk9rGP/Jqv00No/550x673.jpg",
       "ph": {
         "2026-12-06": 425.0,
-        "2026-12-07": 425.0
+        "2026-12-07": 425.0,
+        "2026-12-08": 425.0
       },
       "low_price": 425.0,
       "ph_ean": "8719325459548",
       "rating": 4.4,
-      "synced": "2026-12-07"
+      "synced": "2026-12-08"
     },
     {
       "brand": "FitFirst",
@@ -215,12 +219,13 @@
       "image": "https://media.s-bol.com/pMq8kxZAB6QV/BNO1Bxk/550x550.jpg",
       "ph": {
         "2026-12-06": 327.0,
-        "2026-12-07": 327.0
+        "2026-12-07": 327.0,
+        "2026-12-08": 327.0
       },
       "low_price": 327.0,
       "ph_ean": "8721082449724",
       "rating": 4.3,
-      "synced": "2026-12-07"
+      "synced": "2026-12-08"
     },
     {
       "brand": "FitBike",
@@ -255,12 +260,13 @@
       "image": "https://media.s-bol.com/xJkKWLm72BMr/Z8Bx86J/550x550.jpg",
       "ph": {
         "2026-12-06": 349.0,
-        "2026-12-07": 349.0
+        "2026-12-07": 349.0,
+        "2026-12-08": 349.0
       },
       "low_price": 349.0,
       "ph_ean": "8718627092095",
       "rating": 4.4,
-      "synced": "2026-12-07"
+      "synced": "2026-12-08"
     },
     {
       "brand": "Kettler",
@@ -295,12 +301,13 @@
       "image": "https://media.s-bol.com/55YLwj59NYlX/PZDl6Pn/493x840.jpg",
       "ph": {
         "2026-12-06": 499.0,
-        "2026-12-07": 499.0
+        "2026-12-07": 499.0,
+        "2026-12-08": 499.0
       },
       "low_price": 499.0,
       "ph_ean": "4251294120158",
       "rating": 4.0,
-      "synced": "2026-12-07"
+      "synced": "2026-12-08"
     },
     {
       "brand": "VirtuFit",
@@ -335,17 +342,18 @@
       "image": "https://media.s-bol.com/NvYo8XXmEl48/lOGZpjV/550x639.jpg",
       "ph": {
         "2026-12-06": 449.0,
-        "2026-12-07": 449.0
+        "2026-12-07": 449.0,
+        "2026-12-08": 449.0
       },
       "low_price": 449.0,
       "ph_ean": "8719128729992",
       "rating": 4.1,
-      "synced": "2026-12-07"
+      "synced": "2026-12-08"
     },
     {
       "brand": "Tunturi",
       "name": "Signature F20",
-      "price": 459.0,
+      "price": 499.0,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -375,12 +383,15 @@
       "image": "https://media.s-bol.com/7Z97M5P9MKM1/8qOOADL/550x764.jpg",
       "ph": {
         "2026-12-06": 459.0,
-        "2026-12-07": 459.0
+        "2026-12-07": 459.0,
+        "2026-12-08": 499.0
       },
       "low_price": 459.0,
       "ph_ean": "8717842036679",
       "rating": 4.3,
-      "synced": "2026-12-07"
+      "synced": "2026-12-08",
+      "prev_price": 459.0,
+      "prev_date": "2026-12-07"
     },
     {
       "brand": "FitBike",
@@ -415,12 +426,13 @@
       "image": "https://media.s-bol.com/7Q6jVKvlpmQG/PjoRLDw/550x550.jpg",
       "ph": {
         "2026-12-06": 329.0,
-        "2026-12-07": 329.0
+        "2026-12-07": 329.0,
+        "2026-12-08": 329.0
       },
       "low_price": 329.0,
       "ph_ean": "8718627097540",
       "rating": 4.4,
-      "synced": "2026-12-07"
+      "synced": "2026-12-08"
     }
   ],
   "guide": [

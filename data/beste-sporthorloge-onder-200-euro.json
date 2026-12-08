@@ -59,12 +59,13 @@
       "image": "https://media.s-bol.com/MxG2qKgZ7r93/1wwnvyG/542x840.jpg",
       "ph": {
         "2026-12-06": 179.0,
-        "2026-12-07": 179.0
+        "2026-12-07": 179.0,
+        "2026-12-08": 179.0
       },
       "low_price": 179.0,
       "ph_ean": "0753759326609",
       "rating": 4.6,
-      "synced": "2026-12-07"
+      "synced": "2026-12-08"
     },
     {
       "brand": "Huawei",
@@ -98,12 +99,13 @@
       "image": "https://media.s-bol.com/gWyR4XAxMD1j/gJ8OA2l/514x840.jpg",
       "ph": {
         "2026-12-06": 144.0,
-        "2026-12-07": 144.0
+        "2026-12-07": 144.0,
+        "2026-12-08": 144.0
       },
       "low_price": 144.0,
       "ph_ean": "6942103132001",
       "rating": 4.6,
-      "synced": "2026-12-07"
+      "synced": "2026-12-08"
     },
     {
       "brand": "Garmin",
@@ -137,17 +139,18 @@
       "image": "https://media.s-bol.com/jk41rAkZGo9l/9kwqYB/550x709.jpg",
       "ph": {
         "2026-12-06": 179.0,
-        "2026-12-07": 179.0
+        "2026-12-07": 179.0,
+        "2026-12-08": 179.0
       },
       "low_price": 179.0,
       "ph_ean": "0753759324919",
       "rating": 4.4,
-      "synced": "2026-12-07"
+      "synced": "2026-12-08"
     },
     {
       "brand": "Polar",
       "name": "Pacer",
-      "price": 158.0,
+      "price": 143.0,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,1 van 5",
@@ -175,17 +178,21 @@
       "url": "https://www.bol.com/nl/nl/p/polar-pacer-gps-hardloophorloge-night-black-maten-s-l/9300000087598550/",
       "image": "https://media.s-bol.com/NXrB8YNG3qPz/NOk4oym/550x767.jpg",
       "ph": {
-        "2026-12-06": 158.0
+        "2026-12-06": 158.0,
+        "2026-12-07": 158.0,
+        "2026-12-08": 143.0
       },
-      "low_price": 158.0,
+      "low_price": 143.0,
       "ph_ean": "0725882060446",
       "rating": 4.1,
-      "synced": "2026-12-07"
+      "synced": "2026-12-08",
+      "prev_price": 158.0,
+      "prev_date": "2026-12-07"
     },
     {
       "brand": "Polar",
       "name": "Ignite 3",
-      "price": 169.15,
+      "price": 174.31,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,1 van 5",
@@ -214,14 +221,15 @@
       "image": "https://media.s-bol.com/3rwDjN4YGqAA/WWNW7g/550x760.jpg",
       "ph": {
         "2026-12-06": 178.54,
-        "2026-12-07": 169.15
+        "2026-12-07": 169.15,
+        "2026-12-08": 174.31
       },
       "low_price": 169.15,
       "ph_ean": "0725882062488",
       "rating": 4.1,
-      "synced": "2026-12-07",
-      "prev_price": 178.54,
-      "prev_date": "2026-12-06"
+      "synced": "2026-12-08",
+      "prev_price": 169.15,
+      "prev_date": "2026-12-07"
     },
     {
       "brand": "Garmin",
@@ -255,12 +263,13 @@
       "image": "https://media.s-bol.com/BZkML7ZpqjG2/Z4n8JV2/550x559.jpg",
       "ph": {
         "2026-12-06": 175.0,
-        "2026-12-07": 175.0
+        "2026-12-07": 175.0,
+        "2026-12-08": 175.0
       },
       "low_price": 175.0,
       "ph_ean": "0753759279660",
       "rating": 4.6,
-      "synced": "2026-12-07"
+      "synced": "2026-12-08"
     },
     {
       "brand": "Amazfit",
@@ -294,12 +303,13 @@
       "image": "https://media.s-bol.com/B3QzM7YJZOpY/Eq05wz0/550x589.jpg",
       "ph": {
         "2026-12-06": 169.0,
-        "2026-12-07": 169.0
+        "2026-12-07": 169.0,
+        "2026-12-08": 169.0
       },
       "low_price": 169.0,
       "ph_ean": "6972596107446",
       "rating": 4.6,
-      "synced": "2026-12-07"
+      "synced": "2026-12-08"
     },
     {
       "brand": "Huawei",
@@ -333,12 +343,13 @@
       "image": "https://media.s-bol.com/q3gN0yVEn7gR/Q0nO0gq/508x840.jpg",
       "ph": {
         "2026-12-06": 159.0,
-        "2026-12-07": 159.0
+        "2026-12-07": 159.0,
+        "2026-12-08": 159.0
       },
       "low_price": 159.0,
       "ph_ean": "6942103155048",
       "rating": 4.4,
-      "synced": "2026-12-07"
+      "synced": "2026-12-08"
     },
     {
       "brand": "Huawei",
@@ -372,12 +383,13 @@
       "image": "https://media.s-bol.com/B5n3WzqgGBy2/2vgNnyP/482x840.jpg",
       "ph": {
         "2026-12-06": 155.95,
-        "2026-12-07": 155.95
+        "2026-12-07": 155.95,
+        "2026-12-08": 155.95
       },
       "low_price": 155.95,
       "ph_ean": "6942103189685",
       "rating": 4.7,
-      "synced": "2026-12-07"
+      "synced": "2026-12-08"
     },
     {
       "brand": "Polar",
@@ -411,12 +423,13 @@
       "image": "https://media.s-bol.com/3OQMV2QKkK2O/gLl24ok/550x765.jpg",
       "ph": {
         "2026-12-06": 165.0,
-        "2026-12-07": 165.0
+        "2026-12-07": 165.0,
+        "2026-12-08": 165.0
       },
       "low_price": 165.0,
       "ph_ean": "0725882058153",
       "rating": 4.1,
-      "synced": "2026-12-07"
+      "synced": "2026-12-08"
     }
   ],
   "guide": [

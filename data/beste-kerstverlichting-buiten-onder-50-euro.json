@@ -57,22 +57,23 @@
       "image": "https://media.s-bol.com/3KXlvGYWEMRR/yr55XvV/550x514.jpg",
       "ph": {
         "2026-12-06": 47.95,
-        "2026-12-07": 28.95
+        "2026-12-07": 28.95,
+        "2026-12-08": 28.95
       },
       "low_price": 28.95,
       "ph_ean": "5907719425665",
       "rating": 4.4,
-      "synced": "2026-12-07",
+      "synced": "2026-12-08",
       "prev_price": 47.95,
       "prev_date": "2026-12-06"
     },
     {
       "brand": "Nordlandia",
       "name": "Clusterverlichting 1000 LED 20 m warm wit",
-      "price": 29.95,
+      "price": 34.95,
       "score": 8.9,
       "label": "Beste prijs-kwaliteit",
-      "reviews": "bol-score 4,4 van 5",
+      "reviews": "bol-score 4,3 van 5",
       "oneliner": "Dichte clusterverlichting met 1000 lampjes voor ongeveer 30 euro.",
       "specs": {
         "LED's": "1000",
@@ -98,12 +99,15 @@
       "image": "https://media.s-bol.com/D3plR5WLNlg5/r2x0Rwp/550x550.jpg",
       "ph": {
         "2026-12-06": 29.95,
-        "2026-12-07": 29.95
+        "2026-12-07": 29.95,
+        "2026-12-08": 34.95
       },
       "low_price": 29.95,
       "ph_ean": "8721022433066",
-      "rating": 4.4,
-      "synced": "2026-12-07"
+      "rating": 4.3,
+      "synced": "2026-12-08",
+      "prev_price": 29.95,
+      "prev_date": "2026-12-07"
     },
     {
       "brand": "Konstsmide",
@@ -137,19 +141,20 @@
       "image": "https://media.s-bol.com/zx0rDZW37L2q/G6QE1Qr/531x840.jpg",
       "ph": {
         "2026-12-06": 37.11,
-        "2026-12-07": 41.95
+        "2026-12-07": 41.95,
+        "2026-12-08": 41.95
       },
       "low_price": 37.11,
       "ph_ean": "7318302388126",
       "rating": 5.0,
-      "synced": "2026-12-07",
+      "synced": "2026-12-08",
       "prev_price": 37.11,
       "prev_date": "2026-12-06"
     },
     {
       "brand": "Springos",
       "name": "Lichtslang 10 m 240 LED warm wit",
-      "price": 22.95,
+      "price": 27.95,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,4 van 5",
@@ -178,12 +183,15 @@
       "image": "https://media.s-bol.com/w6wG5nJ9VLJJ/DkWRv06/550x556.jpg",
       "ph": {
         "2026-12-06": 22.95,
-        "2026-12-07": 22.95
+        "2026-12-07": 22.95,
+        "2026-12-08": 27.95
       },
       "low_price": 22.95,
       "ph_ean": "5907719465173",
       "rating": 4.4,
-      "synced": "2026-12-07"
+      "synced": "2026-12-08",
+      "prev_price": 22.95,
+      "prev_date": "2026-12-07"
     },
     {
       "brand": "Anna's Collection",
@@ -217,11 +225,12 @@
       "image": "https://media.s-bol.com/61vA4j1WPzqR/1j771Nq/550x341.jpg",
       "ph": {
         "2026-12-06": 30.02,
-        "2026-12-07": 30.02
+        "2026-12-07": 30.02,
+        "2026-12-08": 30.02
       },
       "low_price": 30.02,
       "ph_ean": "8713619426513",
-      "synced": "2026-12-07"
+      "synced": "2026-12-08"
     },
     {
       "brand": "Anna's Collection",
@@ -255,12 +264,13 @@
       "image": "https://media.s-bol.com/ELNrKMqwjzkv/wpyrv0X/550x442.jpg",
       "ph": {
         "2026-12-06": 37.49,
-        "2026-12-07": 37.49
+        "2026-12-07": 37.49,
+        "2026-12-08": 37.49
       },
       "low_price": 37.49,
       "ph_ean": "8713619432873",
       "rating": 3.7,
-      "synced": "2026-12-07"
+      "synced": "2026-12-08"
     },
     {
       "brand": "Lumineo",
@@ -294,12 +304,13 @@
       "image": "https://media.s-bol.com/X8vK04XRZ695/16pgRG3/550x453.jpg",
       "ph": {
         "2026-12-06": 18.45,
-        "2026-12-07": 18.45
+        "2026-12-07": 18.45,
+        "2026-12-08": 18.45
       },
       "low_price": 18.45,
       "ph_ean": "8718532500944",
       "rating": 3.9,
-      "synced": "2026-12-07"
+      "synced": "2026-12-08"
     },
     {
       "brand": "Lumineo",
@@ -333,12 +344,13 @@
       "image": "https://media.s-bol.com/qWOEKvZvLwXD/5y0pMlK/550x474.jpg",
       "ph": {
         "2026-12-06": 15.49,
-        "2026-12-07": 15.49
+        "2026-12-07": 15.49,
+        "2026-12-08": 15.49
       },
       "low_price": 15.49,
       "ph_ean": "8711277339527",
       "rating": 4.1,
-      "synced": "2026-12-07"
+      "synced": "2026-12-08"
     },
     {
       "brand": "Levano",
@@ -376,7 +388,7 @@
       },
       "low_price": 19.99,
       "ph_ean": "4745010993039",
-      "synced": "2026-12-07"
+      "synced": "2026-12-08"
     },
     {
       "brand": "Konstsmide",
@@ -410,12 +422,13 @@
       "image": "https://media.s-bol.com/R5WpmwoPlgW0/n5JrGE5/501x840.jpg",
       "ph": {
         "2026-12-06": 29.95,
-        "2026-12-07": 29.95
+        "2026-12-07": 29.95,
+        "2026-12-08": 29.95
       },
       "low_price": 29.95,
       "ph_ean": "7318304162502",
       "rating": 5.0,
-      "synced": "2026-12-07"
+      "synced": "2026-12-08"
     }
   ],
   "guide": [

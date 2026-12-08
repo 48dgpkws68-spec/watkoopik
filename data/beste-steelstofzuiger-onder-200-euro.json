@@ -21,7 +21,7 @@
     {
       "brand": "Rowenta",
       "name": "X-Force 8.80 Allergy RH1832",
-      "price": 176.75,
+      "price": 173.21,
       "score": 9.0,
       "label": "Beste keuze",
       "reviews": "bol-score 4,5 van 5",
@@ -50,12 +50,15 @@
       "url": "https://www.bol.com/nl/nl/p/rowenta-x-force-8-80-allergy-rh1832-steelstofzuiger/9300000301425244/",
       "image": "https://media.s-bol.com/75GPYnKm6j9Q/VPx99X9/550x526.jpg",
       "ph": {
-        "2026-12-07": 176.75
+        "2026-12-07": 176.75,
+        "2026-12-08": 173.21
       },
-      "low_price": 176.75,
+      "low_price": 173.21,
       "ph_ean": "3221616176508",
       "rating": 4.5,
-      "synced": "2026-12-07"
+      "synced": "2026-12-08",
+      "prev_price": 176.75,
+      "prev_date": "2026-12-07"
     },
     {
       "brand": "Dreame",
@@ -88,12 +91,13 @@
       "url": "https://www.bol.com/nl/nl/p/dreame-r20-se-steelstofzuiger-snoerloos-150aw-zuigkracht-tot-90-min-autonomie-met-led-verlichting-hepa-filter-lichtgewicht-compleet-met-accessoires-voor-huisdieren-alle-vloertypes/9300000241760157/",
       "image": "https://media.s-bol.com/BqBRwMQz8kmQ/y8WzXg6/550x782.jpg",
       "ph": {
-        "2026-12-07": 139.0
+        "2026-12-07": 139.0,
+        "2026-12-08": 139.0
       },
       "low_price": 139.0,
       "ph_ean": "6978515257568",
       "rating": 3.8,
-      "synced": "2026-12-07"
+      "synced": "2026-12-08"
     },
     {
       "brand": "Philips",
@@ -124,19 +128,20 @@
       "ean": "8720389029868",
       "bol_title": "Philips Aqua Cordless 3000 Series XC3133/01 - Steelstofzuiger Draadloos met Dweilfunctie - Ochtendmist - + 3 Extra Mondstukken",
       "url": "https://www.bol.com/nl/nl/p/philips-steelstofzuiger-met-dweilfunctie-xc3133-01-draadloos-zuigmond-met-led-verlichting-zonder-zak-handstofzuiger-alle-vloertypen-matzwart/9300000166819056/",
-      "image": "https://media.s-bol.com/1kpkGB06QoL3/o28BQEB/550x576.jpg",
+      "image": "https://media.s-bol.com/95KJ01XYrlA8/PZoqzP4/550x579.jpg",
       "ph": {
-        "2026-12-07": 195.0
+        "2026-12-07": 195.0,
+        "2026-12-08": 195.0
       },
       "low_price": 195.0,
       "ph_ean": "8720389029868",
       "rating": 3.7,
-      "synced": "2026-12-07"
+      "synced": "2026-12-08"
     },
     {
       "brand": "AEG",
       "name": "Clean 5000 AP51AH18SW",
-      "price": 170.0,
+      "price": 174.0,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,4 van 5",
@@ -164,12 +169,15 @@
       "url": "https://www.bol.com/nl/nl/p/aeg-ap51ah18sw-5000-draadloze-steelstofzuiger/9300000269915345/",
       "image": "https://media.s-bol.com/pM0oP6rgLvPN/yojVJNz/550x569.jpg",
       "ph": {
-        "2026-12-07": 170.0
+        "2026-12-07": 170.0,
+        "2026-12-08": 174.0
       },
       "low_price": 170.0,
       "ph_ean": "7333394097145",
       "rating": 4.4,
-      "synced": "2026-12-07"
+      "synced": "2026-12-08",
+      "prev_price": 170.0,
+      "prev_date": "2026-12-07"
     },
     {
       "brand": "Xiaomi",
@@ -202,12 +210,13 @@
       "url": "https://www.bol.com/nl/nl/p/xiaomi-g20-handstofzuiger-beige-wit-zakloos/9300000189820287/",
       "image": "https://media.s-bol.com/mJkgJG1B0Omp/NLE5WX8/550x634.jpg",
       "ph": {
-        "2026-12-07": 159.99
+        "2026-12-07": 159.99,
+        "2026-12-08": 159.99
       },
       "low_price": 159.99,
       "ph_ean": "6941812791936",
       "rating": 3.9,
-      "synced": "2026-12-07"
+      "synced": "2026-12-08"
     },
     {
       "brand": "Samsung",
@@ -240,17 +249,18 @@
       "url": "https://www.bol.com/nl/nl/p/samsung-jet-60-turbo-steelstofzuiger-vs15a6031r1/9300000022253438/",
       "image": "https://media.s-bol.com/JP94wgPrxvnP/288x840.jpg",
       "ph": {
-        "2026-12-07": 153.0
+        "2026-12-07": 153.0,
+        "2026-12-08": 153.0
       },
       "low_price": 153.0,
       "ph_ean": "8806092158788",
       "rating": 4.4,
-      "synced": "2026-12-07"
+      "synced": "2026-12-08"
     },
     {
       "brand": "Dreame",
       "name": "G10 Pro",
-      "price": 179.99,
+      "price": 176.99,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -278,12 +288,15 @@
       "url": "https://www.bol.com/nl/nl/p/dreame-g10-pro-2-in-1-nat-en-droog-steelstofzuiger-met-dweilfunctie-16-000-pa-zuigkracht-900-ml-watertank-en-zelfreinigend-borstelsysteem/9300000237285460/",
       "image": "https://media.s-bol.com/KpOG6OxJB8RR/j2DOBP4/400x840.jpg",
       "ph": {
-        "2026-12-07": 179.99
+        "2026-12-07": 179.99,
+        "2026-12-08": 176.99
       },
-      "low_price": 179.99,
+      "low_price": 176.99,
       "ph_ean": "6977328069108",
       "rating": 4.6,
-      "synced": "2026-12-07"
+      "synced": "2026-12-08",
+      "prev_price": 179.99,
+      "prev_date": "2026-12-07"
     },
     {
       "brand": "Bosch",
@@ -316,12 +329,13 @@
       "url": "https://www.bol.com/nl/nl/p/bosch-bbh3all28-flexxo-4-steelstofzuiger-wit/9300000070411002/",
       "image": "https://media.s-bol.com/r7RM5DZ0JYvp/JZRDqyK/550x799.jpg",
       "ph": {
-        "2026-12-07": 183.09
+        "2026-12-07": 183.09,
+        "2026-12-08": 183.09
       },
       "low_price": 183.09,
       "ph_ean": "4242005278473",
       "rating": 3.8,
-      "synced": "2026-12-07"
+      "synced": "2026-12-08"
     },
     {
       "brand": "Rowenta",
@@ -354,12 +368,13 @@
       "url": "https://www.bol.com/nl/nl/p/rowenta-x-pert-7-60-rh6a35-steelstofzuiger-inclusief-kruimelzuiger-steelstofzuiger-draadloos-stofzuiger-zonder-zak/9300000174641518/",
       "image": "https://media.s-bol.com/mgKQVNj1KAr0/XD6YQyl/550x574.jpg",
       "ph": {
-        "2026-12-07": 129.99
+        "2026-12-07": 129.99,
+        "2026-12-08": 129.99
       },
       "low_price": 129.99,
       "ph_ean": "3221616113428",
       "rating": 4.4,
-      "synced": "2026-12-07"
+      "synced": "2026-12-08"
     },
     {
       "brand": "Bosch",
@@ -392,12 +407,13 @@
       "url": "https://www.bol.com/nl/nl/p/bosch-serie-2-bbhf214g-steelstofzuiger-elektrische-bezem-zakloos-grijs/9200000120891273/",
       "image": "https://media.s-bol.com/Z7zDLWPRyMXg/XQ6o2rk/250x200.jpg",
       "ph": {
-        "2026-12-07": 128.0
+        "2026-12-07": 128.0,
+        "2026-12-08": 128.0
       },
       "low_price": 128.0,
       "ph_ean": "4242005183128",
       "rating": 4.2,
-      "synced": "2026-12-07"
+      "synced": "2026-12-08"
     }
   ],
   "guide": [

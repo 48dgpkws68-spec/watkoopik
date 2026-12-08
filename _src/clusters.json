@@ -464,5 +464,14 @@
     "cat": "verzorging",
     "main": "beste-weegschaal",
     "match": "^(.*weegschaal.*)$"
+  },
+  {
+    "key": "massagepistool",
+    "enkel": "massagepistool",
+    "meervoud": "massagepistolen",
+    "cat": "sport",
+    "main": "beste-massagepistool",
+    "match": "^massagepistool.*$",
+    "welk": true
   }
 ]

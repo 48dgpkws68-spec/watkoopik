@@ -34,7 +34,7 @@
     {
       "brand": "Triumph Tree",
       "name": "Tuscan 120 cm",
-      "price": 34.99,
+      "price": 32.99,
       "score": 9.2,
       "label": "Beste keuze",
       "reviews": "bol-score 4,5 van 5",
@@ -65,14 +65,15 @@
       "ph": {
         "2026-12-05": 39.99,
         "2026-12-06": 39.99,
-        "2026-12-07": 34.99
+        "2026-12-07": 34.99,
+        "2026-12-08": 32.99
       },
-      "low_price": 34.99,
+      "low_price": 32.99,
       "ph_ean": "0756770889153",
       "rating": 4.5,
-      "synced": "2026-12-07",
-      "prev_price": 39.99,
-      "prev_date": "2026-12-06"
+      "synced": "2026-12-08",
+      "prev_price": 34.99,
+      "prev_date": "2026-12-07"
     },
     {
       "brand": "Black Box Trees",
@@ -80,7 +81,7 @@
       "price": 24.94,
       "score": 9.0,
       "label": "Beste prijs-kwaliteit",
-      "reviews": "bol-score 4,6 van 5",
+      "reviews": "bol-score 4,5 van 5",
       "oneliner": "Besneeuwde boom van 76 cm breed voor rond de 30 euro.",
       "specs": {
         "Hoogte": "120 cm",
@@ -112,15 +113,15 @@
       },
       "low_price": 24.94,
       "ph_ean": "8720967839629",
-      "rating": 4.6,
-      "synced": "2026-12-07",
+      "rating": 4.5,
+      "synced": "2026-12-08",
       "prev_price": 29.99,
       "prev_date": "2026-12-06"
     },
     {
       "brand": "Excellent Trees",
       "name": "Oppdal 120 cm slank",
-      "price": 42.45,
+      "price": 36.99,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 4,2 van 5",
@@ -151,19 +152,20 @@
       "ph": {
         "2026-12-05": 39.0,
         "2026-12-06": 39.0,
-        "2026-12-07": 42.45
+        "2026-12-07": 42.45,
+        "2026-12-08": 36.99
       },
-      "low_price": 39.0,
+      "low_price": 36.99,
       "ph_ean": "8720629443300",
       "rating": 4.2,
-      "synced": "2026-12-07",
-      "prev_price": 39.0,
-      "prev_date": "2026-12-06"
+      "synced": "2026-12-08",
+      "prev_price": 42.45,
+      "prev_date": "2026-12-07"
     },
     {
       "brand": "Black Box Trees",
       "name": "Charlton 120 cm met LED",
-      "price": 36.99,
+      "price": 35.99,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 4,0 van 5",
@@ -194,14 +196,15 @@
       "ph": {
         "2026-12-05": 39.99,
         "2026-12-06": 38.99,
-        "2026-12-07": 36.99
+        "2026-12-07": 36.99,
+        "2026-12-08": 35.99
       },
-      "low_price": 36.99,
+      "low_price": 35.99,
       "ph_ean": "8718861279375",
       "rating": 4.0,
-      "synced": "2026-12-07",
-      "prev_price": 38.99,
-      "prev_date": "2026-12-06"
+      "synced": "2026-12-08",
+      "prev_price": 36.99,
+      "prev_date": "2026-12-07"
     },
     {
       "brand": "vidaXL",
@@ -237,12 +240,13 @@
       "ph": {
         "2026-12-05": 37.11,
         "2026-12-06": 37.11,
-        "2026-12-07": 37.11
+        "2026-12-07": 37.11,
+        "2026-12-08": 37.11
       },
       "low_price": 37.11,
       "ph_ean": "8720845472481",
       "rating": 4.6,
-      "synced": "2026-12-07"
+      "synced": "2026-12-08"
     },
     {
       "brand": "COSTWAY",
@@ -278,11 +282,12 @@
       "ph": {
         "2026-12-05": 49.99,
         "2026-12-06": 48.74,
-        "2026-12-07": 48.74
+        "2026-12-07": 48.74,
+        "2026-12-08": 48.74
       },
       "low_price": 48.74,
       "ph_ean": "0602226066237",
-      "synced": "2026-12-07",
+      "synced": "2026-12-08",
       "prev_price": 49.99,
       "prev_date": "2026-12-05"
     },
@@ -320,11 +325,12 @@
       "ph": {
         "2026-12-05": 45.68,
         "2026-12-06": 45.68,
-        "2026-12-07": 45.68
+        "2026-12-07": 45.68,
+        "2026-12-08": 45.68
       },
       "low_price": 45.68,
       "ph_ean": "8721567938507",
-      "synced": "2026-12-07"
+      "synced": "2026-12-08"
     },
     {
       "brand": "COSTWAY",
@@ -360,11 +366,12 @@
       "ph": {
         "2026-12-05": 42.99,
         "2026-12-06": 41.92,
-        "2026-12-07": 41.92
+        "2026-12-07": 41.92,
+        "2026-12-08": 41.92
       },
       "low_price": 41.92,
       "ph_ean": "0672669081173",
-      "synced": "2026-12-07",
+      "synced": "2026-12-08",
       "prev_price": 42.99,
       "prev_date": "2026-12-05"
     },
@@ -374,7 +381,7 @@
       "price": 37.99,
       "score": 8.1,
       "label": null,
-      "reviews": "bol-score 3,7 van 5",
+      "reviews": "bol-score 3,6 van 5",
       "oneliner": "Besneeuwde boom met dennenappels en 120 lampjes voor 38 euro.",
       "specs": {
         "Hoogte": "120 cm",
@@ -402,17 +409,18 @@
       "ph": {
         "2026-12-05": 37.99,
         "2026-12-06": 37.99,
-        "2026-12-07": 37.99
+        "2026-12-07": 37.99,
+        "2026-12-08": 37.99
       },
       "low_price": 37.99,
       "ph_ean": "0751203549833",
-      "rating": 3.7,
-      "synced": "2026-12-07"
+      "rating": 3.6,
+      "synced": "2026-12-08"
     },
     {
       "brand": "Black Box Trees",
       "name": "Gerlos smal 120 cm met sneeuw in jute",
-      "price": 28.95,
+      "price": 28.23,
       "score": 7.9,
       "label": null,
       "reviews": "bol-score 3,7 van 5",
@@ -443,12 +451,15 @@
       "ph": {
         "2026-12-05": 28.95,
         "2026-12-06": 28.95,
-        "2026-12-07": 28.95
+        "2026-12-07": 28.95,
+        "2026-12-08": 28.23
       },
-      "low_price": 28.95,
+      "low_price": 28.23,
       "ph_ean": "8720967812356",
       "rating": 3.7,
-      "synced": "2026-12-07"
+      "synced": "2026-12-08",
+      "prev_price": 28.95,
+      "prev_date": "2026-12-07"
     }
   ],
   "guide": [

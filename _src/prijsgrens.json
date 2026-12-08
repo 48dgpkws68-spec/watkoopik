@@ -1,16 +1,64 @@
 {
- "datum": "2026-12-07",
+ "datum": "2026-12-08",
  "overtreders": [
+  {
+   "slug": "beste-cadeau-voor-haar-onder-50-euro",
+   "grens": 50,
+   "plek": 2,
+   "product": "LEGO Botanicals Roze boeket 10342",
+   "prijs": 53.09,
+   "ean": "5702017812540",
+   "laagste_30d": 35.99,
+   "dagen_boven": 1,
+   "dagen_gemeten": 45,
+   "reden": "boven grens"
+  },
   {
    "slug": "beste-gaming-stoel-onder-200-euro",
    "grens": 200,
    "plek": 6,
    "product": "Genesis Nitro 660",
-   "prijs": 200.1,
+   "prijs": 200.52,
    "ean": "5901969445596",
    "laagste_30d": 177.73,
+   "dagen_boven": 3,
+   "dagen_gemeten": 15,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-laptop-onder-750-euro",
+   "grens": 750,
+   "plek": 4,
+   "product": "Apple MacBook Neo 13 inch 256 GB",
+   "prijs": 758.0,
+   "ean": "0195950851823",
+   "laagste_30d": 695.0,
    "dagen_boven": 2,
-   "dagen_gemeten": 14,
+   "dagen_gemeten": 22,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-oled-tv-onder-1000-euro",
+   "grens": 1000,
+   "plek": 6,
+   "product": "Samsung QE48S83H 48 inch",
+   "prijs": 1099.0,
+   "ean": "8806097979586",
+   "laagste_30d": 749.0,
+   "dagen_boven": 1,
+   "dagen_gemeten": 15,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-robotstofzuiger-met-dweilfunctie-onder-200-euro",
+   "grens": 200,
+   "plek": 2,
+   "product": "Roborock Q7 M5",
+   "prijs": 219.99,
+   "ean": "6936905901163",
+   "laagste_30d": 139.99,
+   "dagen_boven": 1,
+   "dagen_gemeten": 8,
    "reden": "boven grens"
   },
   {
@@ -18,11 +66,59 @@
    "grens": 200,
    "plek": 1,
    "product": "Samsung Galaxy A17 5G 128GB",
-   "prijs": 207.0,
+   "prijs": 209.89,
    "ean": "8806097642671",
    "laagste_30d": 185.99,
-   "dagen_boven": 2,
-   "dagen_gemeten": 14,
+   "dagen_boven": 3,
+   "dagen_gemeten": 15,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-smartphone-onder-500-euro",
+   "grens": 500,
+   "plek": 4,
+   "product": "Samsung Galaxy A57 5G 256GB",
+   "prijs": 529.0,
+   "ean": "8806099025885",
+   "laagste_30d": 405.99,
+   "dagen_boven": 1,
+   "dagen_gemeten": 11,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-tv-55-inch-onder-600-euro",
+   "grens": 600,
+   "plek": 3,
+   "product": "Philips Ambilight 55PUS9000/12",
+   "prijs": 718.08,
+   "ean": "8718863046333",
+   "laagste_30d": 591.0,
+   "dagen_boven": 1,
+   "dagen_gemeten": 4,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-videodeurbel-onder-50-euro",
+   "grens": 50,
+   "plek": 2,
+   "product": "Trust DOORCAM-3000",
+   "prijs": 56.99,
+   "ean": "8713439713879",
+   "laagste_30d": 36.99,
+   "dagen_boven": 1,
+   "dagen_gemeten": 17,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-videodeurbel-onder-50-euro",
+   "grens": 50,
+   "plek": 7,
+   "product": "Nedis SmartLife Video Deurbel Full HD",
+   "prijs": 53.35,
+   "ean": "5412810470006",
+   "laagste_30d": 49.3,
+   "dagen_boven": 3,
+   "dagen_gemeten": 6,
    "reden": "boven grens"
   },
   {
@@ -33,8 +129,8 @@
    "prijs": 615.0,
    "ean": "4242005471188",
    "laagste_30d": 479.0,
-   "dagen_boven": 3,
-   "dagen_gemeten": 6,
+   "dagen_boven": 4,
+   "dagen_gemeten": 7,
    "reden": "boven grens"
   }
  ]

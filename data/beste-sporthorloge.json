@@ -69,11 +69,12 @@
         "2026-12-04": 309.59,
         "2026-12-05": 309.59,
         "2026-12-06": 309.59,
-        "2026-12-07": 301.85
+        "2026-12-07": 301.85,
+        "2026-12-08": 301.85
       },
       "low_price": 279.0,
       "ph_ean": "7694642609788",
-      "synced": "2026-12-07",
+      "synced": "2026-12-08",
       "prev_price": 309.59,
       "prev_date": "2026-12-06"
     },
@@ -113,10 +114,11 @@
       "ph_ean": "0753759350949",
       "ph": {
         "2026-12-06": 829.0,
-        "2026-12-07": 829.0
+        "2026-12-07": 829.0,
+        "2026-12-08": 829.0
       },
       "low_price": 829.0,
-      "synced": "2026-12-07"
+      "synced": "2026-12-08"
     },
     {
       "brand": "COROS",
@@ -148,7 +150,7 @@
       "bol_title": "COROS Sporthorloge - Pace 4 - Silicone - Black - 43mm",
       "url": "https://www.bol.com/nl/nl/p/coros-sporthorloge-pace-4-silicone-black/9300000250504564/",
       "image": "https://media.s-bol.com/6QMOqGPkwJ89/3lDyxxx/550x733.jpg",
-      "synced": "2026-12-07",
+      "synced": "2026-12-08",
       "ph": {
         "2026-10-15": 269.0,
         "2026-10-16": 269.0,
@@ -201,7 +203,8 @@
         "2026-12-04": 269.0,
         "2026-12-05": 269.0,
         "2026-12-06": 269.0,
-        "2026-12-07": 269.0
+        "2026-12-07": 269.0,
+        "2026-12-08": 269.0
       },
       "low_price": 269.0,
       "ph_ean": "0810005785013",
@@ -251,10 +254,11 @@
         "2026-12-04": 179.0,
         "2026-12-05": 179.0,
         "2026-12-06": 179.0,
-        "2026-12-07": 179.0
+        "2026-12-07": 179.0,
+        "2026-12-08": 179.0
       },
       "low_price": 179.0,
-      "synced": "2026-12-07"
+      "synced": "2026-12-08"
     },
     {
       "brand": "Garmin",
@@ -286,7 +290,7 @@
       "bol_title": "Garmin Venu 4 - Multisport smartwach - 41 mm - AMOLED - Slate Grijs/Zwart",
       "url": "https://www.bol.com/nl/nl/p/garmin-venu-4-multisport-smartwach-41-mm-amoled-slate-grijs-zwart/9300000240775275/",
       "image": "https://media.s-bol.com/7ZyBRP2yo8oO/Bg9JnRo/522x840.jpg",
-      "synced": "2026-12-07",
+      "synced": "2026-12-08",
       "ph": {
         "2026-10-15": 433.0,
         "2026-10-16": 433.0,
@@ -339,7 +343,8 @@
         "2026-12-04": 399.0,
         "2026-12-05": 399.0,
         "2026-12-06": 399.0,
-        "2026-12-07": 399.0
+        "2026-12-07": 399.0,
+        "2026-12-08": 399.0
       },
       "low_price": 399.0,
       "prev_price": 429.0,
@@ -350,7 +355,7 @@
     {
       "brand": "Polar",
       "name": "Vantage M3",
-      "price": 309.0,
+      "price": 289.0,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 4,2 van 5",
@@ -377,7 +382,7 @@
       "bol_title": "Polar Vantage M3 Multisport Smartwatch - Greige/goud - S en M/L",
       "url": "https://www.bol.com/nl/nl/p/polar-vantage-m3-multisport-smartwatch-greige-goud-s-en-m-l/9300000189591659/",
       "image": "https://media.s-bol.com/Nogq4OM9mM6K/DkW7Y8A/550x791.jpg",
-      "synced": "2026-12-07",
+      "synced": "2026-12-08",
       "ph": {
         "2026-10-15": 315.95,
         "2026-10-16": 315.95,
@@ -430,18 +435,19 @@
         "2026-12-04": 318.0,
         "2026-12-05": 318.0,
         "2026-12-06": 309.0,
-        "2026-12-07": 309.0
+        "2026-12-07": 309.0,
+        "2026-12-08": 289.0
       },
-      "low_price": 292.95,
-      "prev_price": 318.0,
-      "prev_date": "2026-12-05",
+      "low_price": 289.0,
+      "prev_price": 309.0,
+      "prev_date": "2026-12-07",
       "ph_ean": "0725882066752",
       "rating": 4.2
     },
     {
       "brand": "Garmin",
       "name": "Vivoactive 5",
-      "price": 179.0,
+      "price": 170.0,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,4 van 5",
@@ -468,7 +474,7 @@
       "bol_title": "Garmin Vivoactive 5 - Sporthorloge - AMOLED-Scherm - Zwart",
       "url": "https://www.bol.com/nl/nl/p/garmin-vivoactive-5-music-smartwatch-sporthorloge-amoled-scherm-11-dagen-batterij-sportapps-30-meditatie-garmin-pay-slaapcoaching-zwart/9300000160618623/",
       "image": "https://media.s-bol.com/D2ngRN8zRpjB/Y1A270/550x745.jpg",
-      "synced": "2026-12-07",
+      "synced": "2026-12-08",
       "ph": {
         "2026-10-15": 181.95,
         "2026-10-16": 181.95,
@@ -521,11 +527,12 @@
         "2026-12-04": 179.0,
         "2026-12-05": 179.0,
         "2026-12-06": 179.0,
-        "2026-12-07": 179.0
+        "2026-12-07": 179.0,
+        "2026-12-08": 170.0
       },
       "low_price": 169.0,
-      "prev_price": 177.95,
-      "prev_date": "2026-12-01",
+      "prev_price": 179.0,
+      "prev_date": "2026-12-07",
       "ph_ean": "0753759324902",
       "rating": 4.4
     },
@@ -588,10 +595,11 @@
         "2026-12-04": 161.99,
         "2026-12-05": 161.99,
         "2026-12-06": 160.99,
-        "2026-12-07": 161.99
+        "2026-12-07": 161.99,
+        "2026-12-08": 161.99
       },
       "low_price": 155.9,
-      "synced": "2026-12-07",
+      "synced": "2026-12-08",
       "prev_price": 160.99,
       "prev_date": "2026-12-06",
       "ph_ean": "0725882060453",
@@ -627,7 +635,7 @@
       "bol_title": "Garmin Forerunner 55 - Sporthorloge met GPS Tracker - Geschikt voor Hardlopen - 42mm - Zwart",
       "url": "https://www.bol.com/nl/nl/p/garmin-forerunner-55-hardloophorloge-sporthorloge-met-gps-tracker-geschikt-voor-hardlopen-train-met-garmin-coach-zwart/9300000033849261/",
       "image": "https://media.s-bol.com/xjQwOBXvg7pl/6mxB6l/550x679.jpg",
-      "synced": "2026-12-07",
+      "synced": "2026-12-08",
       "ph": {
         "2026-10-15": 157.99,
         "2026-10-16": 158.0,
@@ -680,7 +688,8 @@
         "2026-12-04": 139.0,
         "2026-12-05": 139.0,
         "2026-12-06": 139.0,
-        "2026-12-07": 139.0
+        "2026-12-07": 139.0,
+        "2026-12-08": 139.0
       },
       "low_price": 134.67,
       "prev_price": 158.99,
@@ -718,7 +727,7 @@
       "bol_title": "Polar Ignite 2 Smartwatch Sportwatch Activity Tracker Black/Pearl S-L",
       "url": "https://www.bol.com/nl/nl/p/polar-ignite-2-smartwatch-sportwatch-activity-tracker-black-pearl-s-l/9300000033034677/",
       "image": "https://media.s-bol.com/xlKNAxLXY0q3/550x765.jpg",
-      "synced": "2026-12-07",
+      "synced": "2026-12-08",
       "ph": {
         "2026-10-15": 123.95,
         "2026-10-16": 123.95,

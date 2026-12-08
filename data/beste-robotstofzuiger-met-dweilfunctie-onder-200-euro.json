@@ -63,17 +63,18 @@
       "url": "https://www.bol.com/nl/nl/p/dreame-d20-pro-plus-robotstofzuiger-met-dweilfunctie-13-000pa-zuigkracht-slimme-navigatie-huisdiervriendelijk/9300000230657746/",
       "image": "https://media.s-bol.com/wLokpYVjGzXJ/AnlzYJl/550x668.jpg",
       "ph": {
-        "2026-12-07": 199.0
+        "2026-12-07": 199.0,
+        "2026-12-08": 199.0
       },
       "low_price": 199.0,
       "ph_ean": "6977328068606",
       "rating": 4.4,
-      "synced": "2026-12-07"
+      "synced": "2026-12-08"
     },
     {
       "brand": "Roborock",
       "name": "Q7 M5",
-      "price": 139.99,
+      "price": 219.99,
       "score": 8.8,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,4 van 5",
@@ -110,10 +111,14 @@
         "2026-12-03": 139.99,
         "2026-12-04": 139.99,
         "2026-12-05": 139.99,
-        "2026-12-06": 139.99
+        "2026-12-06": 139.99,
+        "2026-12-07": 139.99,
+        "2026-12-08": 219.99
       },
       "low_price": 139.99,
-      "synced": "2026-12-07"
+      "synced": "2026-12-08",
+      "prev_price": 139.99,
+      "prev_date": "2026-12-07"
     },
     {
       "brand": "Xiaomi",
@@ -156,12 +161,13 @@
         "2026-12-04": 189.0,
         "2026-12-05": 189.0,
         "2026-12-06": 189.0,
-        "2026-12-07": 189.0
+        "2026-12-07": 189.0,
+        "2026-12-08": 189.0
       },
       "low_price": 189.0,
       "ph_ean": "6932554432416",
       "rating": 4.5,
-      "synced": "2026-12-07"
+      "synced": "2026-12-08"
     },
     {
       "brand": "Dreame",
@@ -204,12 +210,13 @@
         "2026-12-04": 159.0,
         "2026-12-05": 159.0,
         "2026-12-06": 159.0,
-        "2026-12-07": 159.0
+        "2026-12-07": 159.0,
+        "2026-12-08": 159.0
       },
       "low_price": 159.0,
       "ph_ean": "6979181921494",
       "rating": 4.4,
-      "synced": "2026-12-07",
+      "synced": "2026-12-08",
       "prev_price": 199.0,
       "prev_date": "2026-11-30"
     },
@@ -251,12 +258,13 @@
         "2026-12-04": 149.99,
         "2026-12-05": 166.0,
         "2026-12-06": 165.0,
-        "2026-12-07": 166.0
+        "2026-12-07": 166.0,
+        "2026-12-08": 166.0
       },
       "low_price": 149.99,
       "ph_ean": "6932554440893",
       "rating": 5.0,
-      "synced": "2026-12-07",
+      "synced": "2026-12-08",
       "prev_price": 165.0,
       "prev_date": "2026-12-06"
     },
@@ -293,11 +301,12 @@
       "url": "https://www.bol.com/nl/nl/p/narwal-freo-s-robotstofzuiger-met-dweilfunctie-8-000-pa-zelflegend-station-lidar/9300000383505220/",
       "image": "https://media.s-bol.com/mvZoQqqm05NA/ZYqLR22/550x650.jpg",
       "ph": {
-        "2026-12-07": 164.99
+        "2026-12-07": 164.99,
+        "2026-12-08": 164.99
       },
       "low_price": 164.99,
       "ph_ean": "7611210910053",
-      "synced": "2026-12-07"
+      "synced": "2026-12-08"
     },
     {
       "brand": "Dreame",
@@ -337,15 +346,15 @@
       },
       "low_price": 179.0,
       "ph_ean": "6976233676388",
-      "synced": "2026-12-07"
+      "synced": "2026-12-08"
     },
     {
       "brand": "iRobot",
       "name": "Roomba 105 Combo + AutoEmpty Dock",
-      "price": 189.95,
+      "price": 189.34,
       "score": 8.2,
       "label": null,
-      "reviews": "bol-score 4,1 van 5",
+      "reviews": "bol-score 4,2 van 5",
       "oneliner": "Dweilt geen vloerkleden en leegt zichzelf tot 75 dagen.",
       "specs": {
         "Dweil en watertank": "Microvezelpad met pomp, 250 ml",
@@ -380,14 +389,15 @@
         "2026-12-04": 188.05,
         "2026-12-05": 182.47,
         "2026-12-06": 188.05,
-        "2026-12-07": 189.95
+        "2026-12-07": 189.95,
+        "2026-12-08": 189.34
       },
       "low_price": 161.66,
       "ph_ean": "5061042263162",
-      "rating": 4.1,
-      "synced": "2026-12-07",
-      "prev_price": 188.05,
-      "prev_date": "2026-12-06"
+      "rating": 4.2,
+      "synced": "2026-12-08",
+      "prev_price": 189.95,
+      "prev_date": "2026-12-07"
     },
     {
       "brand": "Tapo",
@@ -430,19 +440,20 @@
         "2026-12-04": 133.0,
         "2026-12-05": 129.0,
         "2026-12-06": 133.0,
-        "2026-12-07": 133.0
+        "2026-12-07": 133.0,
+        "2026-12-08": 133.0
       },
       "low_price": 129.0,
       "ph_ean": "8885020625165",
       "rating": 4.1,
-      "synced": "2026-12-07",
+      "synced": "2026-12-08",
       "prev_price": 129.0,
       "prev_date": "2026-12-05"
     },
     {
       "brand": "Rowenta",
       "name": "X-Plorer Serie 85 RR87C5",
-      "price": 181.0,
+      "price": 175.31,
       "score": 7.8,
       "label": null,
       "reviews": "bol-score 4,1 van 5",
@@ -479,14 +490,15 @@
         "2026-12-04": 181.0,
         "2026-12-05": 181.0,
         "2026-12-06": 181.0,
-        "2026-12-07": 181.0
+        "2026-12-07": 181.0,
+        "2026-12-08": 175.31
       },
-      "low_price": 181.0,
+      "low_price": 175.31,
       "ph_ean": "3221616143661",
       "rating": 4.1,
-      "synced": "2026-12-07",
-      "prev_price": 184.83,
-      "prev_date": "2026-12-01"
+      "synced": "2026-12-08",
+      "prev_price": 181.0,
+      "prev_date": "2026-12-07"
     }
   ],
   "guide": [
