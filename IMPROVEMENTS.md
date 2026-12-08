@@ -690,3 +690,10 @@ Elke avond kiest de verbeterronde 1 tot 3 verbeteringen op basis van Umami, Sear
 - Social: 8 van 8 top 5, 4 keer WORDT VERNIEUWD (grens), geen herplan; contactbladen niet gemaakt.
 - Idee voor later: tv 65 inch nr. 1 LG C6 en nr. 3 Philips 65OLED810; tv 55 inch nr. 2 LG B5; Reviewclaims staat op 85 afwijkingen, claim_check --fix draaien; gaming-tv onder 500 en qled 55 noemen 55QNED84 nog in tekst.
 - Voor Nick: niets.
+
+## 2026-12-07
+- Signalen: Umami en Search Console niet opgehaald (lokaal gewerkt, geen browser); bol-cijfers: niet automatisch beschikbaar. check_links 0 fout (3263 links). check_stock afgebroken door time-out op bol-API, geen voorraadcijfers deze ronde.
+- Gedaan: reviewscores in 4 kerstboom- en videodeurbelteksten gelijk gezet aan bol (3 getallen aangepast, 1 te hoge score 4,7 weggehaald, bol zegt 3,0). Verwacht: geen onjuiste claims in seizoensgidsen die nu piekbezoek hebben.
+- Social: niet gecontroleerd deze ronde.
+- Idee voor later: check_stock opnieuw draaien (tv 65 nr. 1 LG C6, nr. 3 Philips 65OLED810); 4 verlopen vergelijkingen vernieuwen of laten staan als doorverwijzing.
+- Voor Nick: niets.

@@ -308,7 +308,7 @@ Formaat: slug | cat | query | titel | emoji
 [ ] beste-koffiecupmachine | keuken | nespresso machine | De 10 beste cupmachines van 2026 | ☕
 [ ] beste-afvalscheidingsbak | huishouden | afvalscheiding prullenbak | De 10 beste afvalscheidingsbakken van 2026 | ♻️
 [ ] beste-toetsenbord | computer | toetsenbord | De 10 beste toetsenborden van 2026 | ⌨️
-[ ] beste-smartwatch-onder-100-euro | telefoon | smartwatch goedkoop | De 10 beste smartwatches onder 100 euro van 2026 | ⌚
+[x] beste-smartwatch-onder-100-euro | telefoon | smartwatch goedkoop | De 10 beste smartwatches onder 100 euro van 2026 | ⌚
 [ ] beste-universele-afstandsbediening | elektronica | universele afstandsbediening | De 10 beste universele afstandsbedieningen van 2026 | 🎛️
 [ ] beste-senseo | keuken | senseo | De 10 beste Senseo-apparaten van 2026 | ☕
 [ ] beste-wasmand | huishouden | wasmand | De 10 beste wasmanden van 2026 | 🧺
@@ -469,3 +469,7 @@ Formaat: slug | cat | query | titel | emoji
 # ChatGPT-spoor 7 dec 2026 (januari)
 [x] beste-crosstrainer | sport | crosstrainer | De 10 beste crosstrainers van 2026 | 🏃 (google_wacht)
 [x] beste-steelstofzuiger-onder-200-euro | huishouden | steelstofzuiger onder 200 euro | De 10 beste steelstofzuigers onder 200 euro van 2026 | 🧹 (google_wacht)
+[x] beste-kunstkerstboom-150-cm-smal | wonen | smalle kunstkerstboom 150 cm | Beste smalle kunstkerstboom 150 cm 2026 | 🎄 (google_wacht)
+[x] beste-topper-zijslaper | slapen | topper zijslaper | Beste topper voor zijslapers 2026 | 🛏️ (google_wacht)
+[x] beste-roeitrainer-onder-300-euro | sport | roeitrainer | Beste roeitrainer onder 300 euro 2026 | 🚣 (google_wacht)
+[x] beste-smartwatch-onder-200-euro | telefoon | smartwatch | Beste smartwatch onder 200 euro 2026 | ⌚ (google_wacht)
