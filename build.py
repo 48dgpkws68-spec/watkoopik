@@ -266,8 +266,22 @@ AMZ_TAG = "watkoopik-20"
 def amazon_link(p):
     q = p.get("search") or "%s %s" % (p["brand"], p["name"])
     return "https://www.amazon.com/s?k=%s&tag=%s" % (urllib.parse.quote_plus(q), AMZ_TAG)
+# Coolblue als extra winkel via Awin (8 dec 2026, aanmelding Coolblue NL mid 85161 verstuurd met promotieruimte watkoopik.nl 3659420).
+# COOLBLUE_MODUS: "uit" (tot Coolblue de aanmelding goedkeurt), "uitverkocht" (tekstlink alleen als bol volgens eigen meting geen
+# aanbod heeft, zie beschikbaar()), "overal" (tekstlink onder elke bol-knop; alleen als experiment, bol mag niet dalen).
+COOLBLUE_MODUS = "uit"
+AWIN_AFF, COOLBLUE_MID = "3179969", "85161"
+def coolblue_link(p, g):
+    q = p.get("search") or "%s %s" % (p["brand"], p["name"])
+    ued = "https://www.coolblue.nl/zoeken?query=" + urllib.parse.quote_plus(q)
+    return "https://www.awin1.com/cread.php?awinmid=%s&awinaffid=%s&clickref=%s&ued=%s" % (COOLBLUE_MID, AWIN_AFF, urllib.parse.quote_plus(g["slug"][:50]), urllib.parse.quote(ued, safe=""))
+def coolblue_a(p, g, plek="kaart"):
+    if COOLBLUE_MODUS == "uit": return ""
+    if COOLBLUE_MODUS == "uitverkocht" and beschikbaar(p) != "https://schema.org/OutOfStock": return ""
+    return ' <a class="amz-link" href="%s" rel="sponsored nofollow noopener" target="_blank" data-umami-event="coolblue-klik" data-umami-event-gids="%s" data-umami-event-product="%s" data-umami-event-positie="%s" data-umami-event-plek="%s">of bij Coolblue</a>' % (
+        e(coolblue_link(p, g)), g["slug"], e("%s %s" % (p["brand"], p["name"])), p.get("rank", ""), plek)
 def amazon_a(p, g, plek="kaart"):
-    return '<a class="amz-link" href="%s" rel="sponsored nofollow noopener" target="_blank" data-umami-event="amazon-klik" data-umami-event-gids="%s" data-umami-event-product="%s" data-umami-event-positie="%s" data-umami-event-plek="%s">of bekijk bij Amazon</a>' % (
+    return coolblue_a(p, g, plek) + '<a class="amz-link" href="%s" rel="sponsored nofollow noopener" target="_blank" data-umami-event="amazon-klik" data-umami-event-gids="%s" data-umami-event-product="%s" data-umami-event-positie="%s" data-umami-event-plek="%s">of bekijk bij Amazon</a>' % (
         e(amazon_link(p)), g["slug"], e("%s %s" % (p["brand"], p["name"])), p.get("rank", ""), plek)
 
 STAR = '<svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.7.8-4.9 4.6 1.3 6.6L12 17.3l-6 3.3 1.3-6.6L2.4 9.4l6.7-.8z" fill="%s"/></svg>'
