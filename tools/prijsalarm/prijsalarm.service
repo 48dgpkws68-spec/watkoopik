@@ -1,0 +1,24 @@
+[Unit]
+Description=Prijsalarm watkoopik.nl (aanmelden, bevestigen, afmelden), sinds 8 dec 2026
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+ExecStart=/usr/bin/python3 /opt/prijsalarm/app.py
+EnvironmentFile=/etc/prijsalarm.env
+User=prijsalarm
+Group=prijsalarm
+StateDirectory=prijsalarm
+LogsDirectory=prijsalarm
+StateDirectoryMode=0700
+LogsDirectoryMode=0700
+UMask=0077
+Restart=always
+RestartSec=3
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+
+[Install]
+WantedBy=multi-user.target

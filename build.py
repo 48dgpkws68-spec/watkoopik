@@ -246,6 +246,7 @@ def shop_link(p):
 # Verdeling vast op slug (md5 even = "prijs", oneven = "controle"); alleen op gidspagina-plekken, Umami-eigenschap "variant".
 AB_PLEKKEN = ("kaart", "podium", "tabel", "eindoordeel", "sticky")
 # 19 nov 2026: E10 verloren (prijs 0,486 tegen controle 0,564 kliks per gidsbezoeker), alle gidsen terug naar de controleknop.
+PODIUM_PRIJS_AAN = True
 def ab_variant(slug):
     return "controle"
 def shop_a(p, g, cls="btn btn-buy magnet", plek="kaart"):
@@ -257,8 +258,13 @@ def shop_a(p, g, cls="btn btn-buy magnet", plek="kaart"):
         pr = p.get("price")
         if var == "prijs" and isinstance(pr, (int, float)) and pr > 0:
             label = "Bekijk bij bol · %s" % eur(pr)
+    tekst = "prijs" if plek == "kaart" else "standaard"
+    # S38/E59 (8 dec 2026): podiumknop van nr. 1 toont de eigen gemeten dagprijs + datum. Terugdraaien: PODIUM_PRIJS_AAN = False.
+    if PODIUM_PRIJS_AAN and plek == "podium" and str(p.get("rank", "")) == "1" and isinstance(p.get("price"), (int, float)) and p["price"] > 0:
+        label = "Bekijk bij bol · %s <small style=\"opacity:.8;font-weight:400\">(gemeten %s)</small>" % (eur(p["price"]), e(" ".join(chk_date(p, g).split()[:2])))
+        tekst = "dagprijs"
     return '<a class="%s" href="%s" rel="sponsored nofollow noopener" target="_blank" data-umami-event="bol-klik" data-umami-event-gids="%s" data-umami-event-product="%s" data-umami-event-positie="%s" data-umami-event-plek="%s" data-umami-event-tekst="%s"%s>%s <span class="arr">→</span></a>' % (
-        cls, shop_link(p), g["slug"], e("%s %s" % (p["brand"], p["name"])), p.get("rank", ""), plek, "prijs" if plek == "kaart" else "standaard", var_attr, label)
+        cls, shop_link(p), g["slug"], e("%s %s" % (p["brand"], p["name"])), p.get("rank", ""), plek, tekst, var_attr, label)
 
 # Amazon als tweede winkel (sinds 30 okt 2026): amazon.com-zoeklink met tag watkoopik-20; Amazon Global Earning stuurt
 # Nederlandse bezoekers automatisch door naar amazon.nl met dezelfde tag. Bol blijft de hoofdknop.
@@ -287,6 +293,39 @@ def coolblue_a(p, g, plek="kaart"):
 def amazon_a(p, g, plek="kaart"):
     return coolblue_a(p, g, plek) + '<a class="amz-link" href="%s" rel="sponsored nofollow noopener" target="_blank" data-umami-event="amazon-klik" data-umami-event-gids="%s" data-umami-event-product="%s" data-umami-event-positie="%s" data-umami-event-plek="%s">of bekijk bij Amazon</a>' % (
         e(amazon_link(p)), g["slug"], e("%s %s" % (p["brand"], p["name"])), p.get("rank", ""), plek)
+
+# Prijsalarm (8 dec 2026): bij elk product een klein formulier "mail mij als deze prijs daalt". De dienst draait op de VPS
+# (/opt/prijsalarm, formulier.1v1battles.com/pa/*): dubbele opt-in, dagelijkse controle op de bol-prijs uit data/<slug>.json,
+# mail alleen bij minstens 5% EN 5 euro daling, hooguit 1 mail per alarm per 7 dagen. Alles in PRIJSALARM.md.
+# Blijft False tot Nick een Brevo-SMTP-sleutel heeft gemaakt en AAN=1 op de server staat. Met False is de uitvoer gelijk aan voorheen.
+PRIJSALARM_AAN = False
+PA_POST = "https://formulier.1v1battles.com/pa/aanmelden"
+PA_CSS = ('<style>.pa{margin-top:12px;padding:12px 14px;border:1px solid var(--line);border-radius:14px;font-size:.9rem;position:relative}'
+          '.pa label{display:block;margin-bottom:8px}.pa-rij{display:flex;flex-wrap:wrap;gap:8px}'
+          '.pa-rij input{flex:1 1 190px;min-width:0;padding:9px 14px;border:1.5px solid var(--line2);border-radius:999px;font:inherit;background:#fff;color:#16122b}'
+          '.pa .btn{margin-top:0;align-self:auto}.pa small{display:block;margin-top:7px;color:var(--ink2);font-size:.8rem}'
+          '.pa-hp{position:absolute!important;left:-9999px;width:1px;height:1px;opacity:0}'
+          '.pa-msg{margin:7px 0 0;font-weight:700;color:var(--purple)}.pa-msg:empty{display:none}.pa.ok .pa-rij{display:none}</style>')
+PA_JS = ('<script>document.addEventListener("submit",function(v){var f=v.target;if(!f.classList||!f.classList.contains("pa"))return;v.preventDefault();'
+         'var m=f.querySelector(".pa-msg"),b=f.querySelector("button"),fout="Dat lukte niet. Probeer het later opnieuw.";b.disabled=true;m.textContent="";'
+         'fetch(f.action,{method:"POST",headers:{"Accept":"application/json"},body:new URLSearchParams(new FormData(f))})'
+         '.then(function(r){return r.json().catch(function(){return{}}).then(function(j){return[r.status,j]})})'
+         '.then(function(x){if(x[0]==200){m.textContent=x[1].bericht||"Check je mail om je prijsalarm te bevestigen.";f.classList.add("ok");'
+         'try{window.umami&&umami.track("prijsalarm-aanmelding",{gids:f.dataset.gids,product:f.dataset.product})}catch(_){}}'
+         'else{m.textContent=x[1].bericht||fout;b.disabled=false}})'
+         '.catch(function(){m.textContent=fout;b.disabled=false})});</script>')
+def pa_html(p, g):
+    """Prijsalarm-formulier onder de koopknop van een productkaart (alleen als PRIJSALARM_AAN)."""
+    if not PRIJSALARM_AAN or not p.get("ean") or not p.get("price"): return ""
+    naam = "%s %s" % (p["brand"], p["name"]); i = "pa-%s" % p["rank"]
+    return ('<form class="pa" action="%s" method="post" data-gids="%s" data-product="%s"><label for="%s"><b>Prijsalarm:</b> mail mij als deze prijs daalt</label>'
+            '<div class="pa-rij"><input type="email" id="%s" name="email" placeholder="Je e-mailadres" autocomplete="email" maxlength="254" required>'
+            '<button class="btn btn-purple btn-sm" type="submit">Zet alarm aan</button></div>'
+            '<input type="text" name="website" class="pa-hp" tabindex="-1" autocomplete="off" aria-hidden="true">'
+            '<input type="hidden" name="ean" value="%s"><input type="hidden" name="slug" value="%s"><input type="hidden" name="naam" value="%s"><input type="hidden" name="prijs" value="%.2f">'
+            '<small>Je bevestigt eerst via een mail. Hooguit één mail per week, afmelden kan altijd. <a href="../privacy.html#prijsalarm">Privacy</a></small>'
+            '<p class="pa-msg" role="status" aria-live="polite"></p></form>') % (
+        PA_POST, e(g["slug"]), e(naam), i, i, e(str(p["ean"])), e(g["slug"]), e(naam), p["price"])
 
 STAR = '<svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.7.8-4.9 4.6 1.3 6.6L12 17.3l-6 3.3 1.3-6.6L2.4 9.4l6.7-.8z" fill="%s"/></svg>'
 def own_block(g):
@@ -1180,11 +1219,11 @@ for g in guides:
     cards = "".join('''<article class="pr-card%s rv" id="p%d"><div class="pr-head"><div class="pr-img"><span class="n">%d</span>%s</div><div>%s<h2>%s %s</h2>
 <div class="pr-meta"><span class="price">%s</span><span>%s <b>%s</b>/10</span>%s</div>%s<div class="specs">%s</div></div></div>
 <div class="pr-txt">%s</div><div class="pc"><div class="pros"><h4>Pluspunten</h4><ul>%s</ul></div><div class="cons"><h4>Minpunten</h4><ul>%s</ul></div></div>
-%s<div class="ideal"><b>Ideaal voor:</b> %s</div><div class="buy">%s%s<small>Prijs gecontroleerd op %s</small></div>%s</article>''' % (
+%s<div class="ideal"><b>Ideaal voor:</b> %s</div><div class="buy">%s%s<small>Prijs gecontroleerd op %s</small></div>%s%s</article>''' % (
         " top" if p["rank"] == 1 else "", p["rank"], p["rank"], img_of(p), ('<span class="pr-lbl">%s</span>' % e(p["label"])) if p.get("label") else "", e(p["brand"]), e(p["name"]),
         eur(p["price"]), stars(p["score"]), p["score"], ('<span>%s</span>' % e(rev_txt(p))) if rev_txt(p) else "", bars(p, g), "".join("<span><b>%s:</b> %s</span>" % (e(k), e(str(v))) for k, v in p["specs"].items()),
         "".join("<p>%s</p>" % e(t) for t in p["text"].split("\n\n")), "".join("<li>%s</li>" % e(x) for x in p["pros"]), "".join("<li>%s</li>" % e(x) for x in p["cons"]),
-        hist_box(p), e(p["ideal"]), shop_a(p, g), amazon_a(p, g), e(chk_date(p, g)), upgrade_tip(g) if p["rank"] == 1 else "") for p in ps)
+        hist_box(p), e(p["ideal"]), shop_a(p, g), amazon_a(p, g), e(chk_date(p, g)), pa_html(p, g), upgrade_tip(g) if p["rank"] == 1 else "") for p in ps)
     guide_html = "".join("<h3>%s</h3>%s" % (e(s["h"]), "".join("<p>%s</p>" % e(t) for t in s["p"].split("\n\n"))) for s in g["guide"]) + cl_more(g)
     # optioneel veld "kies" (groeimotor N6, 6 nov 2026): beslispunten + wanneer nr. 2 of 3, met eigen koopknop
     kq = g.get("kies") or {}
@@ -1250,6 +1289,7 @@ for g in guides:
               ([{"@type": "ListItem", "position": 3, "name": cap1(hubc["meervoud"]), "item": SITE + "/" + hubc["hub"]}] if hubc else []) +
               [{"@type": "ListItem", "position": 4 if hubc else 3, "name": g["title"], "item": url_abs}]}]
     extra = "".join('<script type="application/ld+json">%s</script>' % json.dumps(x, ensure_ascii=False) for x in ld)
+    if PRIJSALARM_AAN: extra += PA_CSS + PA_JS
     body = '''<div class="wrap"><nav class="crumbs"><a href="../">Home</a> › <a href="../categorie/%s.html">%s</a> › %s</nav>%s
 <div class="ghero"><span class="kick">Top 10 · %s</span><h1 class="split">%s</h1>%s<p class="intro">%s</p>
 <div class="meta-line"><span>Bijgewerkt <b>%s</b></span><span><b>%d</b> modellen</span>%s<span>Door <a href="../over-ons.html#nick"><b>Nick van Straaten</b></a></span></div>
@@ -1776,7 +1816,7 @@ prose("contact.html", "Contact", "Vraag, tip of fout gezien in een van onze top 
 <form action="https://formsubmit.co/nick@4neon.nl" method="POST" style="display:grid;gap:12px;max-width:520px;margin-top:16px"><input type="hidden" name="_subject" value="Contact via watkoopik.nl"><input type="text" name="_honey" style="display:none">
 <input name="naam" placeholder="Je naam" required style="padding:13px 16px;border:1.5px solid var(--line);border-radius:14px;font:inherit"><input type="email" name="email" placeholder="Je e-mailadres" required style="padding:13px 16px;border:1.5px solid var(--line);border-radius:14px;font:inherit"><textarea name="bericht" rows="6" placeholder="Je bericht" required style="padding:13px 16px;border:1.5px solid var(--line);border-radius:14px;font:inherit"></textarea><button class="btn btn-purple" type="submit">Versturen</button></form>''')
 prose("disclaimer.html", "Affiliate-disclaimer", "Hoe watkoopik geld verdient.", '''<h1 style="font-size:2rem">Affiliate-disclaimer</h1><p>watkoopik neemt deel aan het bol Partnerprogramma en aan het Amazon Associates-programma. Als Amazon-partner verdienen wij aan kwalificerende aankopen. Koop je via een link op onze site, dan kunnen wij een vergoeding ontvangen. De prijs die jij betaalt verandert niet. Deze vergoeding heeft geen invloed op de volgorde van onze lijsten. Prijzen zijn indicatief; de actuele winkelprijs is leidend.</p>''')
-prose("privacy.html", "Privacy", "Privacybeleid van watkoopik.", '''<h1 style="font-size:2rem">Privacy en cookies</h1><p>Wij plaatsen geen volgcookies. Bezoekersstatistieken meten we anoniem en zonder cookies. Gegevens uit het contactformulier gebruiken we alleen om te reageren. Klik je door naar een winkel, dan geldt het privacybeleid van die winkel. Vragen: <a href="mailto:nick@4neon.nl">nick@4neon.nl</a>.</p>''')
+prose("privacy.html", "Privacy", "Privacybeleid van watkoopik.", '''<h1 style="font-size:2rem">Privacy en cookies</h1><p>Wij plaatsen geen volgcookies. Bezoekersstatistieken meten we anoniem en zonder cookies. Gegevens uit het contactformulier gebruiken we alleen om te reageren. Klik je door naar een winkel, dan geldt het privacybeleid van die winkel. Vragen: <a href="mailto:nick@4neon.nl">nick@4neon.nl</a>.</p>''' + ('''<h2 id="prijsalarm">Prijsalarm</h2><p>Zet je bij een product een prijsalarm aan, dan bewaren we je e-mailadres, het product en de prijs op dat moment. Je krijgt eerst een mail om het alarm te bevestigen. Bevestig je niet, dan wissen we je adres binnen 7 dagen. Na bevestiging mailen we je alleen als de bol-prijs van dat product echt daalt (minstens 5 procent en minstens 5 euro), hooguit één keer per week per alarm. We gebruiken je adres nergens anders voor en verkopen het nooit. De gegevens staan op onze eigen server in Duitsland (Hetzner). De mails gaan via Brevo, een Europese maildienst die ze alleen voor ons verstuurt. Elke mail heeft een afmeldlink: afmelden wist je gegevens meteen. Wil je inzage of alles laten wissen? Mail <a href="mailto:nick@4neon.nl">nick@4neon.nl</a>.</p>''' if PRIJSALARM_AAN else ""))
 page("404.html", "Niet gevonden | watkoopik", "Pagina niet gevonden.", '<section style="padding-top:34px"><div class="wrap prose"><h1 style="font-size:2rem">Deze pagina bestaat niet</h1><p>Zoek hieronder of bekijk <a href="/gidsen.html">alle gidsen</a>.</p>' + searchbox() + '</div></section>', root="/")
 
 prose("bedankt.html", "Bedankt", "Bedankt voor je bericht.", '<h1 style="font-size:2rem">Bedankt!</h1><p>We hebben je bericht ontvangen en reageren binnen twee werkdagen. <a href="./">Terug naar home</a>.</p>')

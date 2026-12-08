@@ -1,0 +1,10 @@
+[Unit]
+Description=Prijsalarm watkoopik.nl: elke dag om 08:30 Nederlandse tijd
+
+[Timer]
+OnCalendar=*-*-* 08:30:00 Europe/Amsterdam
+Persistent=true
+RandomizedDelaySec=120
+
+[Install]
+WantedBy=timers.target
