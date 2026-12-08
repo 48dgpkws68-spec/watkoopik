@@ -403,7 +403,7 @@ class Handler(BaseHTTPRequestHandler):
             return self.antwoord(400, "Er ging iets mis met het formulier. Probeer het opnieuw.")
         if (f.get("website") or "").strip():
             log("honeypot gevuld, genegeerd")
-            return self.antwoord(200, "Check je mail om je prijsalarm te bevestigen.")
+            return self.antwoord(200, "Check je mail om je prijsalarm te bevestigen. Niets gezien? Kijk ook bij je ongewenste mail.")
         email = (f.get("email") or "").strip().lower()
         ean = re.sub(r"\D", "", f.get("ean") or "")
         slug = (f.get("slug") or "").strip()
@@ -455,7 +455,7 @@ class Handler(BaseHTTPRequestHandler):
                     c.execute("UPDATE alarm SET bevestigmails = bevestigmails + 1, laatste_bevestigmail = ? WHERE id = ?", (nu().isoformat(timespec="seconds"), a["id"]))
             else:
                 return self.antwoord(503, "We konden nu geen bevestigingsmail sturen. Probeer het later opnieuw.")
-        return self.antwoord(200, "Check je mail om je prijsalarm te bevestigen.")
+        return self.antwoord(200, "Check je mail om je prijsalarm te bevestigen. Niets gezien? Kijk ook bij je ongewenste mail.")
 
 
 # ---------- dagelijkse controle ----------

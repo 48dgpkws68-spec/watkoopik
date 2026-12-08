@@ -298,7 +298,7 @@ def amazon_a(p, g, plek="kaart"):
 # (/opt/prijsalarm, formulier.1v1battles.com/pa/*): dubbele opt-in, dagelijkse controle op de bol-prijs uit data/<slug>.json,
 # mail alleen bij minstens 5% EN 5 euro daling, hooguit 1 mail per alarm per 7 dagen. Alles in PRIJSALARM.md.
 # Blijft False tot Nick een Brevo-SMTP-sleutel heeft gemaakt en AAN=1 op de server staat. Met False is de uitvoer gelijk aan voorheen.
-PRIJSALARM_AAN = False
+PRIJSALARM_AAN = True
 PA_POST = "https://formulier.1v1battles.com/pa/aanmelden"
 PA_CSS = ('<style>.pa{margin-top:12px;padding:12px 14px;border:1px solid var(--line);border-radius:14px;font-size:.9rem;position:relative}'
           '.pa label{display:block;margin-bottom:8px}.pa-rij{display:flex;flex-wrap:wrap;gap:8px}'
@@ -310,7 +310,7 @@ PA_JS = ('<script>document.addEventListener("submit",function(v){var f=v.target;
          'var m=f.querySelector(".pa-msg"),b=f.querySelector("button"),fout="Dat lukte niet. Probeer het later opnieuw.";b.disabled=true;m.textContent="";'
          'fetch(f.action,{method:"POST",headers:{"Accept":"application/json"},body:new URLSearchParams(new FormData(f))})'
          '.then(function(r){return r.json().catch(function(){return{}}).then(function(j){return[r.status,j]})})'
-         '.then(function(x){if(x[0]==200){m.textContent=x[1].bericht||"Check je mail om je prijsalarm te bevestigen.";f.classList.add("ok");'
+         '.then(function(x){if(x[0]==200){m.textContent=x[1].bericht||"Check je mail om je prijsalarm te bevestigen. Niets gezien? Kijk ook bij je ongewenste mail.";f.classList.add("ok");'
          'try{window.umami&&umami.track("prijsalarm-aanmelding",{gids:f.dataset.gids,product:f.dataset.product})}catch(_){}}'
          'else{m.textContent=x[1].bericht||fout;b.disabled=false}})'
          '.catch(function(){m.textContent=fout;b.disabled=false})});</script>')
