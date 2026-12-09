@@ -485,3 +485,9 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-kerstboomverlichting-180-cm-boom | wonen | kerstboomverlichting | De 10 beste kerstboomverlichtingen voor een boom van 180 cm van 2026 | ✨ (google_wacht)
 [x] beste-droogkast | wonen | droogkast | De 10 beste droogkasten van 2026 | 👕 (google_wacht)
 [x] beste-hometrainer-ouderen | sport | hometrainer ouderen | De 10 beste hometrainers voor ouderen van 2026 | 🚲 (google_wacht)
+
+# ChatGPT-spoor 9 dec 2026 (kerst + slapen + winter + januari)
+[x] beste-kunstkerstboom-met-verlichting-210-cm-onder-200-euro | wonen | kunstkerstboom met verlichting 210 cm | De 10 beste kunstkerstbomen met verlichting van 210 cm onder 200 euro van 2026 | 🎄 (google_wacht)
+[x] beste-matras-160x200-onder-400-euro | wonen | matras 160x200 | De 10 beste matrassen 160x200 onder 400 euro van 2026 | 🛏️ (google_wacht)
+[x] beste-oliegevulde-radiator-onder-100-euro | wonen | oliegevulde radiator | De 10 beste oliegevulde radiatoren onder 100 euro van 2026 | 🔥 (google_wacht)
+[x] beste-airfryer-onder-50-euro | keuken | airfryer | De 10 beste airfryers onder 50 euro van 2026 | 🍟 (google_wacht)
