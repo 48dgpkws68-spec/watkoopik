@@ -61,7 +61,7 @@
     },
     {
       "q": "Hoeveel lampjes heeft een kunstkerstboom met verlichting van 210 cm nodig?",
-      "a": "Voor een volle boom van 120 tot 140 cm breed is 350 tot 450 lampjes een goede richtlijn. Een smalle boom van rond de 60 cm heeft genoeg aan 160 tot 200 lampjes. De Everlands Grandis Fir heeft er 550 omdat hij 150 cm breed is."
+      "a": "Voor een volle boom van 120 tot 140 cm breed is 350 tot 450 lampjes een goede richtlijn. Een smalle boom van rond de 60 cm heeft genoeg aan 160 tot 200 lampjes. De Everlands Grandis Fir Snowy heeft er 550 omdat hij 152 cm breed is."
     },
     {
       "q": "Welke plafondhoogte heb je nodig voor een kerstboom van 210 cm?",
@@ -122,12 +122,13 @@
         "2026-12-05": 189.0,
         "2026-12-06": 189.0,
         "2026-12-07": 189.0,
-        "2026-12-08": 189.0
+        "2026-12-08": 189.0,
+        "2026-12-09": 189.0
       },
       "low_price": 189.0,
       "ph_ean": "8717591887034",
       "rating": 3.3,
-      "synced": "2026-12-08"
+      "synced": "2026-12-09"
     },
     {
       "brand": "PristinePine",
@@ -176,12 +177,13 @@
         "2026-12-05": 189.95,
         "2026-12-06": 189.95,
         "2026-12-07": 189.95,
-        "2026-12-08": 189.95
+        "2026-12-08": 189.95,
+        "2026-12-09": 189.95
       },
       "low_price": 189.95,
       "ph_ean": "8720929477654",
       "rating": 4.9,
-      "synced": "2026-12-08"
+      "synced": "2026-12-09"
     },
     {
       "brand": "Royal Christmas",
@@ -229,12 +231,13 @@
         "2026-12-05": 199.0,
         "2026-12-06": 199.0,
         "2026-12-07": 194.03,
-        "2026-12-08": 194.03
+        "2026-12-08": 194.03,
+        "2026-12-09": 194.03
       },
       "low_price": 194.03,
       "ph_ean": "8717931858052",
       "rating": 5.0,
-      "synced": "2026-12-08",
+      "synced": "2026-12-09",
       "prev_price": 199.0,
       "prev_date": "2026-12-06"
     },
@@ -284,12 +287,13 @@
         "2026-12-05": 107.95,
         "2026-12-06": 107.95,
         "2026-12-07": 107.95,
-        "2026-12-08": 107.95
+        "2026-12-08": 107.95,
+        "2026-12-09": 107.95
       },
       "low_price": 104.95,
       "ph_ean": "8721569480424",
       "rating": 4.4,
-      "synced": "2026-12-08",
+      "synced": "2026-12-09",
       "prev_price": 104.95,
       "prev_date": "2026-11-30"
     },
@@ -339,19 +343,20 @@
         "2026-12-05": 169.0,
         "2026-12-06": 169.0,
         "2026-12-07": 169.0,
-        "2026-12-08": 169.0
+        "2026-12-08": 169.0,
+        "2026-12-09": 169.0
       },
       "low_price": 146.73,
       "ph_ean": "8720194655191",
       "rating": 5.0,
-      "synced": "2026-12-08",
+      "synced": "2026-12-09",
       "prev_price": 146.73,
       "prev_date": "2026-11-28"
     },
     {
       "brand": "Royal Christmas",
       "name": "Washington 210 cm met 350 LED",
-      "price": 129.0,
+      "price": 125.0,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -390,14 +395,15 @@
         "2026-12-05": 129.0,
         "2026-12-06": 129.0,
         "2026-12-07": 129.0,
-        "2026-12-08": 129.0
+        "2026-12-08": 129.0,
+        "2026-12-09": 125.0
       },
-      "low_price": 129.0,
+      "low_price": 125.0,
       "ph_ean": "8717591889571",
       "rating": 4.3,
-      "synced": "2026-12-08",
-      "prev_price": 139.0,
-      "prev_date": "2026-12-04"
+      "synced": "2026-12-09",
+      "prev_price": 129.0,
+      "prev_date": "2026-12-08"
     },
     {
       "brand": "VANKEL",
@@ -445,68 +451,53 @@
         "2026-12-05": 126.92,
         "2026-12-06": 126.92,
         "2026-12-07": 126.92,
-        "2026-12-08": 104.49
+        "2026-12-08": 104.49,
+        "2026-12-09": 104.49
       },
       "low_price": 104.49,
       "ph_ean": "0716627128309",
       "rating": 4.0,
-      "synced": "2026-12-08",
+      "synced": "2026-12-09",
       "prev_price": 126.92,
       "prev_date": "2026-12-07"
     },
     {
       "brand": "Everlands",
-      "name": "Grandis Fir 210 cm met 550 LED",
-      "price": 199.0,
+      "name": "Grandis Fir Snowy 210 cm met 550 LED",
+      "price": 179.99,
       "score": 8.5,
       "label": null,
-      "reviews": "bol-score 4,3 van 5",
-      "oneliner": "Extra brede boom met 550 micro-led, twinkel en timer.",
+      "reviews": "bol-score 5,0 van 5",
+      "oneliner": "Besneeuwde nordmann-vorm met 550 lampjes en afstandsbediening.",
       "specs": {
         "Hoogte": "210 cm",
         "Lampjes": "550 LED",
         "Lichtkleur": "Warm wit",
-        "Takken": "Niet vermeld bij bol",
-        "Diameter": "Ø 150 cm"
+        "Takken": "Niet opgegeven",
+        "Diameter": "Ø 152 cm"
       },
       "pros": [
-        "Meeste lampjes in deze lijst",
-        "8 lichtfuncties en timer van 8 uur",
-        "Aanloopsnoer van 5 meter"
+        "550 lampjes, de meeste in deze lijst",
+        "Besneeuwde takken",
+        "Afstandsbediening en aanloopsnoer van 5 meter"
       ],
       "cons": [
-        "150 cm breed, vraagt een grote kamer",
-        "Lagere bol-score dan de rest"
+        "Met 152 cm doorsnede vraagt hij veel ruimte",
+        "1 jaar fabrieksgarantie"
       ],
-      "ideal": "Wie een grote woonkamer heeft en een boom vol licht wil.",
-      "text": "De Grandis Fir is de breedste boom in deze lijst. Met 210 cm hoog en 150 cm breed vult hij een hoek van een ruime woonkamer. Er zitten 550 micro-ledlampjes in, het hoogste aantal in deze vergelijking. Je kiest uit 8 functies met onder meer een twinkeleffect. Een timer zet de lampjes na 8 uur weer uit.\n\nDe boom bestaat uit drie delen met scharniertakken die als een paraplu uit elkaar vallen. Hij staat op een metalen voet met vier poten, wat stevig is bij zoveel takken en versiering. Het aanloopsnoer is 5 meter lang, dus je hebt meer vrijheid in waar je de boom neerzet. Everlands noemt de naalden real needle, maar welk materiaal dat precies is staat niet bij bol. De score bij bol is 4,3 van 5. Meet goed of 150 cm breed echt in je kamer past.",
-      "ean": "8720093398502",
-      "bol_title": "Everlands Grandis Fir Kunstkerstboom - Kerstboom - 210 cm - 550 LED",
-      "url": "https://www.bol.com/nl/nl/p/everlands-grandis-fir-kunstkerstboom-210-cm-550-led-2326-takken/9300000015272642/",
-      "image": "https://media.s-bol.com/6O49xv0nBWDL/5732qMq/550x784.jpg",
+      "ideal": "Wie een grote, besneeuwde boom wil met zo veel mogelijk licht.",
+      "text": "De Everlands Grandis Fir Snowy is de besneeuwde versie van de bekende Grandis Fir. Hij is 210 cm hoog en 152 cm breed, de volle vorm van een nordmann met witte sneeuw op de takken. Met 550 lampjes is de boom echt gevuld met licht, zonder dat je een snoer hoeft bij te hangen.\n\nDe verlichting bedien je met een afstandsbediening en het aanloopsnoer is 5 meter. De boom wordt geleverd met een metalen voet. Op bol heeft hij een score van 5,0 van 5. Kaemingk, de maker achter Everlands, geeft 1 jaar fabrieksgarantie. Reken op een plafond vanaf 240 cm en een vrije plek van ruim anderhalve meter breed.",
+      "ean": "8720093398526",
+      "bol_title": "Everlands Grandis Fir Prelit Snowy Groen - Kerstboom - Ø152xH210 cm 550 Led",
+      "url": "https://www.bol.com/nl/nl/p/everlands-grandis-fir-prelit-snowy-groen-kerstboom-o152xh210-cm-550-led/9300000125590462/",
+      "ph_ean": "8720093398526",
+      "image": "https://media.s-bol.com/qpRqwVZw8RA2/zB39MZ/550x774.jpg",
       "ph": {
-        "2026-11-23": 182.0,
-        "2026-11-24": 182.0,
-        "2026-11-25": 179.99,
-        "2026-11-26": 179.99,
-        "2026-11-27": 182.0,
-        "2026-11-28": 182.0,
-        "2026-11-29": 182.0,
-        "2026-11-30": 199.0,
-        "2026-12-01": 199.0,
-        "2026-12-02": 199.0,
-        "2026-12-03": 199.0,
-        "2026-12-04": 199.0,
-        "2026-12-05": 199.0,
-        "2026-12-06": 186.19,
-        "2026-12-07": 199.0
+        "2026-12-09": 179.99
       },
       "low_price": 179.99,
-      "ph_ean": "8720093398502",
-      "rating": 4.3,
-      "synced": "2026-12-08",
-      "prev_price": 186.19,
-      "prev_date": "2026-12-06"
+      "rating": 5.0,
+      "synced": "2026-12-09"
     },
     {
       "brand": "Black Box Trees",
@@ -554,11 +545,12 @@
         "2026-12-05": 154.0,
         "2026-12-06": 154.0,
         "2026-12-07": 149.0,
-        "2026-12-08": 149.0
+        "2026-12-08": 149.0,
+        "2026-12-09": 149.0
       },
       "low_price": 145.35,
       "ph_ean": "8720983308956",
-      "synced": "2026-12-08",
+      "synced": "2026-12-09",
       "prev_price": 154.0,
       "prev_date": "2026-12-06"
     },
@@ -608,12 +600,13 @@
         "2026-12-05": 70.5,
         "2026-12-06": 78.0,
         "2026-12-07": 73.97,
-        "2026-12-08": 73.97
+        "2026-12-08": 73.97,
+        "2026-12-09": 73.97
       },
       "low_price": 68.0,
       "ph_ean": "8720967840274",
       "rating": 4.3,
-      "synced": "2026-12-08",
+      "synced": "2026-12-09",
       "prev_price": 78.0,
       "prev_date": "2026-12-06"
     }
@@ -635,6 +628,12 @@
       "d": "2026-11-28",
       "uit": "Triumph Tree Bristlecone 215 cm met 240 LED",
       "in": "Royal Christmas Vermont Spruce 210 cm met 450 LED",
+      "waarom": "niet meer leverbaar bij bol"
+    },
+    {
+      "d": "2026-12-09",
+      "uit": "Everlands Grandis Fir 210 cm met 550 LED",
+      "in": "Everlands Grandis Fir Snowy 210 cm met 550 LED",
       "waarom": "niet meer leverbaar bij bol"
     }
   ],

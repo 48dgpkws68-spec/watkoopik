@@ -697,3 +697,11 @@ Elke avond kiest de verbeterronde 1 tot 3 verbeteringen op basis van Umami, Sear
 - Social: niet gecontroleerd deze ronde.
 - Idee voor later: check_stock opnieuw draaien (tv 65 nr. 1 LG C6, nr. 3 Philips 65OLED810); 4 verlopen vergelijkingen vernieuwen of laten staan als doorverwijzing.
 - Voor Nick: niets.
+
+## 2026-12-08
+- Signalen: Umami en Search Console niet opgehaald (lokaal gewerkt, geen browser); bol-cijfers: niet automatisch beschikbaar. check_links 0 fout (3333 links). check_stock 287 van 3105 producten zonder aanbod (steekproef via bol-zoek bevestigd: echt weg, kerstuitverkoop), tientallen op plek 1 tot 3.
+- Gedaan: check_stock brak twee rondes af op Errno 49/time-out: bol_sync.get heeft nu timeout 25 s en wacht/herhaalt bij netwerkfouten, check_stock vraagt elke EAN maar één keer op. Verwacht: voorraadcheck draait weer elke ronde door.
+- Gedaan: kunstkerstboom onder 100 (seizoenspiek): nr. 1 Everlands Grandis Fir 180 en nr. 2 Triumph Matterhorn (geen aanbod) en Washington met 250 LED (109, boven grens) eruit; nieuwe nr. 1 Royal Christmas Washington 180 (89), verdict, FAQ, garantietekst en wissels bijgewerkt. Gids nu 7 producten.
+- Social: 8 van 8 top 5 maar 6 keer WORDT VERNIEUWD, herplan 8 gedraaid; contactbladen niet gemaakt.
+- Idee voor later: overige dode top 3 in kerstboomgidsen (180 cm, smal, 240 cm, met verlichting 240 onder 200), smartphone onder 300 (alle top 3 weg), tv 65 inch, blender nr. 1, laptop studenten; kunstkerstboom onder 100 terug naar 10.
+- Voor Nick: niets.

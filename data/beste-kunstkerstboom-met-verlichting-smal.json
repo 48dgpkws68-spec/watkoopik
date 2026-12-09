@@ -58,12 +58,13 @@
         "2026-12-05": 139.0,
         "2026-12-06": 139.0,
         "2026-12-07": 139.0,
-        "2026-12-08": 139.0
+        "2026-12-08": 139.0,
+        "2026-12-09": 139.0
       },
       "low_price": 139.0,
       "ph_ean": "8717591884897",
       "rating": 4.4,
-      "synced": "2026-12-08",
+      "synced": "2026-12-09",
       "prev_price": 149.0,
       "prev_date": "2026-12-03"
     },
@@ -103,12 +104,13 @@
         "2026-12-05": 70.5,
         "2026-12-06": 78.0,
         "2026-12-07": 73.97,
-        "2026-12-08": 73.97
+        "2026-12-08": 73.97,
+        "2026-12-09": 73.97
       },
       "low_price": 68.0,
       "ph_ean": "8720967840274",
       "rating": 4.3,
-      "synced": "2026-12-08",
+      "synced": "2026-12-09",
       "prev_price": 78.0,
       "prev_date": "2026-12-06"
     },
@@ -148,19 +150,20 @@
         "2026-12-05": 199.0,
         "2026-12-06": 199.0,
         "2026-12-07": 194.03,
-        "2026-12-08": 194.03
+        "2026-12-08": 194.03,
+        "2026-12-09": 194.03
       },
       "low_price": 194.03,
       "ph_ean": "8717931858052",
       "rating": 5.0,
-      "synced": "2026-12-08",
+      "synced": "2026-12-09",
       "prev_price": 199.0,
       "prev_date": "2026-12-06"
     },
     {
       "brand": "Royal Christmas",
       "name": "White Frosted smal 180 cm met 250 LED",
-      "price": 159.0,
+      "price": 99.0,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -193,12 +196,15 @@
         "2026-12-05": 159.0,
         "2026-12-06": 159.0,
         "2026-12-07": 159.0,
-        "2026-12-08": 159.0
+        "2026-12-08": 159.0,
+        "2026-12-09": 99.0
       },
-      "low_price": 159.0,
+      "low_price": 99.0,
       "ph_ean": "8717591880431",
       "rating": 5.0,
-      "synced": "2026-12-08"
+      "synced": "2026-12-09",
+      "prev_price": 159.0,
+      "prev_date": "2026-12-08"
     },
     {
       "brand": "Black Box Trees",
@@ -236,12 +242,13 @@
         "2026-12-05": 116.95,
         "2026-12-06": 116.95,
         "2026-12-07": 116.95,
-        "2026-12-08": 116.95
+        "2026-12-08": 116.95,
+        "2026-12-09": 116.95
       },
       "low_price": 116.95,
       "ph_ean": "8720983084676",
       "rating": 4.1,
-      "synced": "2026-12-08"
+      "synced": "2026-12-09"
     },
     {
       "brand": "Black Box Trees",
@@ -279,12 +286,13 @@
         "2026-12-05": 153.99,
         "2026-12-06": 153.99,
         "2026-12-07": 153.99,
-        "2026-12-08": 153.99
+        "2026-12-08": 153.99,
+        "2026-12-09": 153.99
       },
       "low_price": 153.99,
       "ph_ean": "8718861279825",
       "rating": 4.0,
-      "synced": "2026-12-08"
+      "synced": "2026-12-09"
     },
     {
       "brand": "Costway",
@@ -322,52 +330,53 @@
         "2026-12-05": 52.99,
         "2026-12-06": 52.99,
         "2026-12-07": 47.69,
-        "2026-12-08": 47.69
+        "2026-12-08": 47.69,
+        "2026-12-09": 47.69
       },
       "low_price": 47.69,
       "ph_ean": "0602226066244",
       "rating": 3.6,
-      "synced": "2026-12-08",
+      "synced": "2026-12-09",
       "prev_price": 52.99,
       "prev_date": "2026-12-06"
     },
     {
       "brand": "Costway",
-      "name": "Kunstkerstboom smal 210 cm met 200 LED",
-      "price": 66.99,
-      "score": 8.2,
+      "name": "Kunstkerstboom smal 210 cm met 250 LED en sneeuw",
+      "price": 70.46,
+      "score": 8.0,
       "label": null,
       "reviews": "bol-score 3,6 van 5",
-      "oneliner": "Hoge slanke boom met 592 takken en 200 lampjes.",
+      "oneliner": "Besneeuwde potloodboom van 210 cm en 58 cm breed met 250 led.",
       "specs": {
         "Hoogte": "210 cm",
-        "Lampjes": "200 LED",
+        "Lampjes": "250 LED",
         "Lichtkleur": "warmwit",
-        "Extra": "metalen standaard",
-        "Diameter": "smal model"
+        "Extra": "sneeuw, metalen standaard",
+        "Diameter": "Ø 58 cm"
       },
       "pros": [
-        "210 cm hoog voor onder de 70 euro",
-        "592 takken voor een smal model",
-        "Verlichting zit al in de boom"
+        "210 cm hoog en maar 58 cm breed",
+        "250 warmwitte lampjes al in de takken",
+        "Besneeuwde takken en een buigzame top"
       ],
       "cons": [
-        "Geen timer of dimmer",
-        "Bol-score bescheiden"
+        "423 takpunten, dus niet heel vol",
+        "Bol-score van 3,6 van 5"
       ],
-      "ideal": "Een hoog plafond en een klein budget.",
-      "text": "Deze Costway van 210 cm is een alternatief voor de Charlton als je meer takken wilt. Hij heeft 592 PVC-takken en 200 warmwitte ledlampjes, wat net meer licht geeft dan de Charlton. Ook hier zet je de boom op een metalen standaard en klik je de delen in elkaar. De vorm is smal genoeg voor een hoek, al geeft Costway geen exacte diameter op.\n\nBol geeft hem een score van 3,6 van 5. Kopers noemen de prijs en de hoogte als pluspunten. Een timer of dimmer zit er niet bij en de takken vragen wat buigwerk voordat ze mooi staan. Dat laatste geldt voor bijna elke kunstboom in deze prijsklasse. Wie het verschil met de Charlton weegt: de Black Box Trees heeft een hogere score en een timer, deze Costway heeft meer takken.",
-      "ean": "0602226109446",
-      "bol_title": "COSTWAY Kunstkerstboom 210 cm Smal met LED-verlichting - 200 Warmwitte LED's - 592 PVC Takken - Kerstdecoratie",
-      "url": "https://www.bol.com/nl/nl/p/costway-kunstkerstboom-210-cm-smal-met-led-verlichting-200-warmwitte-led-s-592-pvc-takken-kerstdecoratie/9300000438252867/",
-      "image": "https://media.s-bol.com/J3mAY6vRNkPK/Brjj1gW/409x840.jpg",
+      "ideal": "Wie een hoog plafond heeft en een smalle, besneeuwde boom met veel licht wil voor weinig geld.",
+      "text": "De Costway smal van 210 cm is een potloodboom: 210 cm hoog en volgens bol 58 cm breed. Daarmee past hij in een hoek of naast een kast waar een gewone boom van deze hoogte ruim een meter vloer zou pakken. De 423 takpunten zijn besneeuwd en de top is buigzaam, zodat je een piek makkelijk recht zet. Hij staat op een metalen standaard.\n\nDe 250 warmwitte ledlampjes zitten al verdeeld over de takken en werken op een stekker met een aanloopsnoer van 150 cm. Op een smalle boom van 58 cm geeft dat een volle gloed van onder tot boven. De bol-score is 3,6 van 5. Voor ongeveer 70 euro is het een van de voordeligste manieren om een boom van 210 cm met licht in een smalle ruimte te zetten.",
+      "ean": "0602226110053",
+      "bol_title": "COSTWAY Kunstkerstboom smal 210 cm met verlichting en sneeuw, Potlood dennenboom met 250 warmwitte leds, 423 punten, flexibele bovenkant en metalen standaard, snelle opbouw, wit",
+      "url": "https://www.bol.com/nl/nl/p/costway-kunstkerstboom-smal-210-cm-met-verlichting-en-sneeuw-potlood-dennenboom-met-250-warmwitte-leds-423-punten-flexibele-bovenkant-en-metalen-standaard-snelle-opbouw-wit/9300000444981306/",
+      "ph_ean": "0602226110053",
+      "image": "https://media.s-bol.com/N3MQZQ2yQm5z/vQ6nyKr/250x200.jpg",
       "ph": {
-        "2026-12-03": 66.99
+        "2026-12-09": 70.46
       },
-      "low_price": 66.99,
-      "ph_ean": "0602226109446",
+      "low_price": 70.46,
       "rating": 3.6,
-      "synced": "2026-12-08"
+      "synced": "2026-12-09"
     },
     {
       "brand": "Costway",
@@ -405,12 +414,13 @@
         "2026-12-05": 87.99,
         "2026-12-06": 80.0,
         "2026-12-07": 80.0,
-        "2026-12-08": 80.0
+        "2026-12-08": 80.0,
+        "2026-12-09": 80.0
       },
       "low_price": 80.0,
       "ph_ean": "0015706651173",
       "rating": 3.6,
-      "synced": "2026-12-08",
+      "synced": "2026-12-09",
       "prev_price": 87.99,
       "prev_date": "2026-12-05"
     },
@@ -450,12 +460,13 @@
         "2026-12-05": 49.99,
         "2026-12-06": 49.99,
         "2026-12-07": 49.99,
-        "2026-12-08": 49.99
+        "2026-12-08": 49.99,
+        "2026-12-09": 49.99
       },
       "low_price": 49.99,
       "ph_ean": "0015706651159",
       "rating": 3.6,
-      "synced": "2026-12-08"
+      "synced": "2026-12-09"
     }
   ],
   "guide": [
@@ -509,5 +520,13 @@
   "rel": [
     "beste-kunstkerstboom-smal",
     "beste-kunstkerstboom-met-verlichting"
+  ],
+  "wissels": [
+    {
+      "d": "2026-12-09",
+      "uit": "Costway Kunstkerstboom smal 210 cm met 200 LED",
+      "in": "Costway Kunstkerstboom smal 210 cm met 250 LED en sneeuw",
+      "waarom": "niet meer leverbaar bij bol"
+    }
   ]
 }

@@ -63,7 +63,7 @@
     },
     {
       "q": "Welke kunstkerstboom van 210 cm onder 200 euro heeft verlichting?",
-      "a": "De Maison Noelle met 450 leds voor ongeveer 108 euro, de Royal Christmas Nevada met 350 leds voor 119 euro en de Everlands Grandis Fir met 550 leds voor 199 euro."
+      "a": "De Maison Noelle met 450 leds voor ongeveer 108 euro, de Royal Christmas Nevada met 350 leds voor 119 euro en de besneeuwde Everlands Grandis Fir Prelit Snowy met 550 leds voor ongeveer 180 euro."
     },
     {
       "q": "Hoe hoog moet mijn plafond zijn voor een boom van 210 cm?",
@@ -119,12 +119,13 @@
         "2026-12-05": 159.0,
         "2026-12-06": 159.0,
         "2026-12-07": 159.0,
-        "2026-12-08": 159.0
+        "2026-12-08": 159.0,
+        "2026-12-09": 159.0
       },
       "low_price": 139.0,
       "ph_ean": "8717591888970",
       "rating": 5.0,
-      "synced": "2026-12-08",
+      "synced": "2026-12-09",
       "prev_price": 139.0,
       "prev_date": "2026-12-03"
     },
@@ -164,12 +165,13 @@
         "2026-12-05": 134.63,
         "2026-12-06": 135.95,
         "2026-12-07": 139.99,
-        "2026-12-08": 139.99
+        "2026-12-08": 139.99,
+        "2026-12-09": 139.99
       },
       "low_price": 121.32,
       "ph_ean": "8718532241526",
       "rating": 4.7,
-      "synced": "2026-12-08",
+      "synced": "2026-12-09",
       "prev_price": 135.95,
       "prev_date": "2026-12-06"
     },
@@ -208,12 +210,13 @@
         "2026-12-05": 189.0,
         "2026-12-06": 160.0,
         "2026-12-07": 189.0,
-        "2026-12-08": 189.0
+        "2026-12-08": 189.0,
+        "2026-12-09": 189.0
       },
       "low_price": 160.0,
       "ph_ean": "8720955640954",
       "rating": 4.2,
-      "synced": "2026-12-08",
+      "synced": "2026-12-09",
       "prev_price": 160.0,
       "prev_date": "2026-12-06"
     },
@@ -252,12 +255,13 @@
         "2026-12-05": 169.0,
         "2026-12-06": 169.0,
         "2026-12-07": 169.0,
-        "2026-12-08": 169.0
+        "2026-12-08": 169.0,
+        "2026-12-09": 169.0
       },
       "low_price": 169.0,
       "ph_ean": "8717931856553",
       "rating": 4.7,
-      "synced": "2026-12-08"
+      "synced": "2026-12-09"
     },
     {
       "brand": "Royal Christmas",
@@ -294,12 +298,13 @@
         "2026-12-05": 129.0,
         "2026-12-06": 129.0,
         "2026-12-07": 129.0,
-        "2026-12-08": 129.0
+        "2026-12-08": 129.0,
+        "2026-12-09": 129.0
       },
       "low_price": 129.0,
       "ph_ean": "8717931853668",
       "rating": 4.3,
-      "synced": "2026-12-08"
+      "synced": "2026-12-09"
     },
     {
       "brand": "Royal Christmas",
@@ -336,12 +341,13 @@
         "2026-12-05": 119.0,
         "2026-12-06": 119.0,
         "2026-12-07": 113.05,
-        "2026-12-08": 113.05
+        "2026-12-08": 113.05,
+        "2026-12-09": 113.05
       },
       "low_price": 113.05,
       "ph_ean": "8717931856461",
       "rating": 4.0,
-      "synced": "2026-12-08",
+      "synced": "2026-12-09",
       "prev_price": 119.0,
       "prev_date": "2026-12-06"
     },
@@ -381,12 +387,13 @@
         "2026-12-05": 107.95,
         "2026-12-06": 107.95,
         "2026-12-07": 107.95,
-        "2026-12-08": 107.95
+        "2026-12-08": 107.95,
+        "2026-12-09": 107.95
       },
       "low_price": 107.95,
       "ph_ean": "8721569480424",
       "rating": 4.4,
-      "synced": "2026-12-08"
+      "synced": "2026-12-09"
     },
     {
       "brand": "Merry Tree",
@@ -423,17 +430,18 @@
         "2026-12-05": 159.99,
         "2026-12-06": 159.99,
         "2026-12-07": 159.99,
-        "2026-12-08": 159.99
+        "2026-12-08": 159.99,
+        "2026-12-09": 159.99
       },
       "low_price": 159.99,
       "ph_ean": "4251897590655",
       "rating": 4.0,
-      "synced": "2026-12-08"
+      "synced": "2026-12-09"
     },
     {
       "brand": "Royal Christmas",
       "name": "Washington 210 cm",
-      "price": 99.0,
+      "price": 119.0,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -465,57 +473,60 @@
         "2026-12-05": 99.0,
         "2026-12-06": 99.0,
         "2026-12-07": 99.0,
-        "2026-12-08": 99.0
+        "2026-12-08": 99.0,
+        "2026-12-09": 119.0
       },
       "low_price": 99.0,
       "ph_ean": "8717931854382",
       "rating": 4.5,
-      "synced": "2026-12-08",
-      "prev_price": 129.0,
-      "prev_date": "2026-12-03"
+      "synced": "2026-12-09",
+      "prev_price": 99.0,
+      "prev_date": "2026-12-08"
     },
     {
       "brand": "Everlands",
-      "name": "Grandis Fir 210 cm met 550 LED",
-      "price": 199.0,
+      "name": "Grandis Fir Prelit Snowy 210 cm met 550 LED",
+      "price": 179.99,
       "score": 8.3,
       "label": null,
-      "reviews": "bol-score 4,3 van 5",
-      "oneliner": "De volle Grandis Fir met 550 lampjes voor 199 euro.",
+      "reviews": "bol-score 5,0 van 5",
+      "oneliner": "Brede besneeuwde Grandis Fir met 550 LED voor rond 180 euro.",
       "specs": {
         "Hoogte": "210 cm",
-        "Materiaal": "PVC",
+        "Materiaal": "Kunststof met sneeuw",
         "Verlichting": "550 LED",
-        "Model": "Breed, vol"
+        "Model": "Breed, Ø 152 cm"
       },
       "pros": [
         "550 lampjes ingebouwd",
-        "Zelfde volle vorm als de gewone Grandis Fir",
-        "Genoeg licht voor 210 cm"
+        "Afstandsbediening en aanloopsnoer van 5 meter",
+        "Besneeuwde takken"
       ],
       "cons": [
-        "Precies op het budget",
-        "Naalden van PVC"
+        "152 cm breed, alleen voor een ruime kamer",
+        "1 jaar fabrieksgarantie"
       ],
-      "ideal": "Wie de Grandis Fir wil met verlichting en geen los snoer.",
-      "text": "Dit is de verlichte versie van de Grandis Fir die ook op plek 2 staat. Hij heeft dezelfde brede, volle vorm met 550 ingebouwde lampjes. Dat is precies de hoeveelheid die je voor een brede boom van 210 cm nodig hebt. De lampjes zijn netjes over de takken verdeeld en het snoer is weggewerkt.\n\nMet 199 euro zit je wel op de grens van het budget, er blijft niets over voor ballen. De gewone Grandis Fir plus een los snoer kost samen ongeveer 140 euro. Je betaalt hier dus vooral voor het gemak. De score bij bol is 4,3 van 5. Kies hem als je geen zin hebt in lampjes winden.",
-      "ean": "8720093398502",
-      "bol_title": "Everlands Grandis Fir Kunstkerstboom - Kerstboom - 210 cm - 550 LED",
-      "url": "https://www.bol.com/nl/nl/p/everlands-grandis-fir-kunstkerstboom-210-cm-550-led-2326-takken/9300000015272642/",
-      "image": "https://media.s-bol.com/6O49xv0nBWDL/5732qMq/550x784.jpg",
+      "ideal": "Wie een brede besneeuwde boom met veel licht wil zonder lampjes te winden.",
+      "text": "Dit is de besneeuwde versie van de Grandis Fir met verlichting. Volgens bol is hij 210 cm hoog en 152 cm breed, met 550 ingebouwde lampjes en een laag sneeuw op de takken. Dat is genoeg licht voor een brede boom van deze hoogte. Reken op een plafond van minstens 240 cm en flink wat vrije vloer.\n\nJe bedient de lampjes met een afstandsbediening of door de stekker in het stopcontact te steken. Het aanloopsnoer is 5 meter, dus het stopcontact hoeft niet vlak achter de boom te zitten. De boom staat op een metalen voet. De fabrieksgarantie is 1 jaar, korter dan bij de meeste bomen in deze lijst. Met 179,99 euro blijft er onder 200 euro weinig over voor ballen. Hij staat sinds 9 december op plek 10, in de plaats van de groene Grandis Fir met 550 LED, die bij bol niet meer te bestellen is.",
+      "ean": "8720093398526",
+      "bol_title": "Everlands Grandis Fir Prelit Snowy Groen - Kerstboom - Ø152xH210 cm 550 Led",
+      "url": "https://www.bol.com/nl/nl/p/everlands-grandis-fir-prelit-snowy-groen-kerstboom-o152xh210-cm-550-led/9300000125590462/",
+      "ph_ean": "8720093398526",
+      "image": "https://media.s-bol.com/qpRqwVZw8RA2/zB39MZ/550x774.jpg",
       "ph": {
-        "2026-12-03": 199.0,
-        "2026-12-04": 199.0,
-        "2026-12-05": 199.0,
-        "2026-12-06": 186.19,
-        "2026-12-07": 199.0
+        "2026-12-09": 179.99
       },
-      "low_price": 186.19,
-      "ph_ean": "8720093398502",
-      "rating": 4.3,
-      "synced": "2026-12-08",
-      "prev_price": 186.19,
-      "prev_date": "2026-12-06"
+      "low_price": 179.99,
+      "rating": 5.0,
+      "synced": "2026-12-09"
+    }
+  ],
+  "wissels": [
+    {
+      "d": "2026-12-09",
+      "uit": "Everlands Grandis Fir 210 cm met 550 LED",
+      "in": "Everlands Grandis Fir Prelit Snowy 210 cm met 550 LED",
+      "waarom": "niet meer leverbaar bij bol"
     }
   ]
 }

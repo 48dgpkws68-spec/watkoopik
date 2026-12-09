@@ -63,11 +63,12 @@
       "image": "https://media.s-bol.com/7PP9BDj55nQ8/jYKz7RB/550x794.jpg",
       "ph": {
         "2026-12-07": 72.99,
-        "2026-12-08": 72.99
+        "2026-12-08": 72.99,
+        "2026-12-09": 72.99
       },
       "low_price": 72.99,
       "ph_ean": "0795964256975",
-      "synced": "2026-12-08"
+      "synced": "2026-12-09"
     },
     {
       "brand": "Aufun",
@@ -101,12 +102,13 @@
       "image": "https://media.s-bol.com/7P4Bn1QPPwNr/pZm6KMp/550x561.jpg",
       "ph": {
         "2026-12-07": 45.12,
-        "2026-12-08": 45.12
+        "2026-12-08": 45.12,
+        "2026-12-09": 45.12
       },
       "low_price": 45.12,
       "ph_ean": "0785396531795",
       "rating": 4.7,
-      "synced": "2026-12-08"
+      "synced": "2026-12-09"
     },
     {
       "brand": "Black Box Trees",
@@ -141,16 +143,17 @@
       "image": "https://media.s-bol.com/oLgYqBjLgJJY/nxlrVYp/550x766.jpg",
       "ph": {
         "2026-12-07": 87.49,
-        "2026-12-08": 87.49
+        "2026-12-08": 87.49,
+        "2026-12-09": 87.49
       },
       "low_price": 87.49,
       "ph_ean": "8720967839728",
-      "synced": "2026-12-08"
+      "synced": "2026-12-09"
     },
     {
       "brand": "Ozocozy",
       "name": "Kunstkerstboom 150 cm met sneeuw, 240 LED en opbergtas",
-      "price": 64.99,
+      "price": 74.99,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -179,12 +182,15 @@
       "image": "https://media.s-bol.com/pAmKvwjWQOKX/r07jRzW/550x643.jpg",
       "ph": {
         "2026-12-07": 64.99,
-        "2026-12-08": 64.99
+        "2026-12-08": 64.99,
+        "2026-12-09": 74.99
       },
       "low_price": 64.99,
       "ph_ean": "8721008069357",
       "rating": 4.5,
-      "synced": "2026-12-08"
+      "synced": "2026-12-09",
+      "prev_price": 64.99,
+      "prev_date": "2026-12-08"
     },
     {
       "brand": "COSTWAY",
@@ -218,12 +224,13 @@
       "image": "https://media.s-bol.com/lrn0AyrKzw2l/WPXKnNQ/550x608.jpg",
       "ph": {
         "2026-12-07": 70.87,
-        "2026-12-08": 70.87
+        "2026-12-08": 70.87,
+        "2026-12-09": 70.87
       },
       "low_price": 70.87,
       "ph_ean": "0602226109422",
       "rating": 5.0,
-      "synced": "2026-12-08"
+      "synced": "2026-12-09"
     },
     {
       "brand": "Black Box Trees",
@@ -257,11 +264,12 @@
       "image": "https://media.s-bol.com/38PyRwB3Q3Bp/3lJDqVQ/550x665.jpg",
       "ph": {
         "2026-12-07": 89.99,
-        "2026-12-08": 79.99
+        "2026-12-08": 79.99,
+        "2026-12-09": 79.99
       },
       "low_price": 79.99,
       "ph_ean": "8720983308932",
-      "synced": "2026-12-08",
+      "synced": "2026-12-09",
       "prev_price": 89.99,
       "prev_date": "2026-12-07"
     },
@@ -297,12 +305,13 @@
       "image": "https://media.s-bol.com/gEw6xvj480DD/4xL8O10/453x840.jpg",
       "ph": {
         "2026-12-07": 47.99,
-        "2026-12-08": 46.99
+        "2026-12-08": 46.99,
+        "2026-12-09": 46.99
       },
       "low_price": 46.99,
       "ph_ean": "8718861279382",
       "rating": 4.0,
-      "synced": "2026-12-08",
+      "synced": "2026-12-09",
       "prev_price": 47.99,
       "prev_date": "2026-12-07"
     },
@@ -338,11 +347,12 @@
       "image": "https://media.s-bol.com/4M0BzDoOgrkJ/QkqpEWZ/550x550.jpg",
       "ph": {
         "2026-12-07": 64.99,
-        "2026-12-08": 64.99
+        "2026-12-08": 64.99,
+        "2026-12-09": 64.99
       },
       "low_price": 64.99,
       "ph_ean": "8721458035360",
-      "synced": "2026-12-08"
+      "synced": "2026-12-09"
     },
     {
       "brand": "vidaXL",
@@ -376,16 +386,17 @@
       "image": "https://media.s-bol.com/Q9vwK4W8y3P7/r2mrvvw/550x550.jpg",
       "ph": {
         "2026-12-07": 46.47,
-        "2026-12-08": 46.47
+        "2026-12-08": 46.47,
+        "2026-12-09": 46.47
       },
       "low_price": 46.47,
       "ph_ean": "8721567801368",
-      "synced": "2026-12-08"
+      "synced": "2026-12-09"
     },
     {
       "brand": "vidaXL",
       "name": "Pop-up kunstkerstboom 150 cm met sneeuw en 100 LED",
-      "price": 41.0,
+      "price": 40.99,
       "score": 8.0,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -414,12 +425,13 @@
       "image": "https://media.s-bol.com/YRWZOGo4yNpK/oMYNJk/550x550.jpg",
       "ph": {
         "2026-12-07": 41.0,
-        "2026-12-08": 41.0
+        "2026-12-08": 41.0,
+        "2026-12-09": 40.99
       },
-      "low_price": 41.0,
+      "low_price": 40.99,
       "ph_ean": "8720845472498",
       "rating": 4.6,
-      "synced": "2026-12-08"
+      "synced": "2026-12-09"
     }
   ],
   "guide": [
