@@ -479,3 +479,9 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-topper-zijslaper | slapen | topper zijslaper | Beste topper voor zijslapers 2026 | 🛏️ (google_wacht)
 [x] beste-roeitrainer-onder-300-euro | sport | roeitrainer | Beste roeitrainer onder 300 euro 2026 | 🚣 (google_wacht)
 [x] beste-smartwatch-onder-200-euro | telefoon | smartwatch | Beste smartwatch onder 200 euro 2026 | ⌚ (google_wacht)
+
+# ChatGPT-spoor 9 dec 2026 middag (kerst + winter + januari)
+[x] beste-kunstkerstboom-met-verlichting-210-cm-onder-100-euro | wonen | kunstkerstboom met verlichting 210 cm | De 10 beste kunstkerstbomen met verlichting van 210 cm onder 100 euro van 2026 | 🎄 (google_wacht)
+[x] beste-kerstboomverlichting-180-cm-boom | wonen | kerstboomverlichting | De 10 beste kerstboomverlichtingen voor een boom van 180 cm van 2026 | ✨ (google_wacht)
+[x] beste-droogkast | wonen | droogkast | De 10 beste droogkasten van 2026 | 👕 (google_wacht)
+[x] beste-hometrainer-ouderen | sport | hometrainer ouderen | De 10 beste hometrainers voor ouderen van 2026 | 🚲 (google_wacht)

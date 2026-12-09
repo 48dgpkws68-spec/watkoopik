@@ -447,7 +447,7 @@
     "meervoud": "kerstverlichting",
     "cat": "wonen",
     "main": "beste-kerstverlichting-buiten",
-    "match": "^(kerstverlichting.*|kerstboomverlichting)$"
+    "match": "^(kerstverlichting.*|kerstboomverlichting.*)$"
   },
   {
     "key": "elektrische-deken",
