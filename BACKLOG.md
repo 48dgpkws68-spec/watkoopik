@@ -2,6 +2,12 @@
 
 Formaat: slug | cat | query | titel | emoji
 
+# ChatGPT-spoor nachtrun 10 dec 2026
+[x] beste-kunstkerstboom-180-cm-onder-200-euro | wonen | kunstkerstboom 180 cm | De 10 beste kunstkerstbomen van 180 cm onder 200 euro van 2026 | 🎄 (google_wacht)
+[x] beste-hoofdkussen-traagschuim | wonen | traagschuim hoofdkussen | De 10 beste traagschuim hoofdkussens van 2026 | 🛏️ (google_wacht)
+[x] beste-elektrische-kachel-onder-50-euro | wonen | elektrische kachel | De 10 beste elektrische kachels onder 50 euro van 2026 | 🔥 (google_wacht)
+[x] beste-steelstofzuiger-huisdieren | huishouden | steelstofzuiger huisdieren | De 10 beste steelstofzuigers voor huisdieren van 2026 | 🐾 (google_wacht)
+
 # ChatGPT-spoor 8 dec 2026 (kerst + winter + slapen + januari)
 [x] beste-kunstkerstboom-met-verlichting-120-cm-onder-50-euro | wonen | kunstkerstboom met verlichting 120 cm | De 10 beste kunstkerstbomen met verlichting van 120 cm onder 50 euro van 2026 | 🎄 (google_wacht)
 [x] beste-elektrische-kachel-met-thermostaat | wonen | elektrische kachel met thermostaat | De 10 beste elektrische kachels met thermostaat van 2026 | 🔥 (google_wacht)

@@ -22,7 +22,7 @@
     {
       "brand": "Apple",
       "name": "iPad 11 (2025) Wi-Fi 128 GB",
-      "price": 455.8,
+      "price": 453.0,
       "score": 9.2,
       "label": "Beste keuze",
       "reviews": "bol-score 4,8 van 5",
@@ -50,7 +50,7 @@
       "bol_title": "Apple iPad (2025) - 11 inch - Wi-Fi - 128GB - Silver - 11e generatie",
       "url": "https://www.bol.com/nl/nl/p/apple-ipad-a16-11-inch-wi-fi-128gb-silver/9300000226757635/",
       "image": "https://media.s-bol.com/Wyw9mNzNqMGn/M8PzZo1/550x624.jpg",
-      "synced": "2026-12-09",
+      "synced": "2026-12-10",
       "ph": {
         "2026-10-15": 455.0,
         "2026-10-16": 458.0,
@@ -105,11 +105,12 @@
         "2026-12-06": 448.99,
         "2026-12-07": 447.99,
         "2026-12-08": 469.0,
-        "2026-12-09": 455.8
+        "2026-12-09": 455.8,
+        "2026-12-10": 453.0
       },
       "low_price": 429.0,
-      "prev_price": 469.0,
-      "prev_date": "2026-12-08",
+      "prev_price": 455.8,
+      "prev_date": "2026-12-09",
       "ph_ean": "0195950086317",
       "rating": 4.8
     },
@@ -182,10 +183,11 @@
         "2026-12-06": 151.0,
         "2026-12-07": 150.9,
         "2026-12-08": 151.0,
-        "2026-12-09": 150.9
+        "2026-12-09": 150.9,
+        "2026-12-10": 150.9
       },
       "low_price": 136.99,
-      "synced": "2026-12-09",
+      "synced": "2026-12-10",
       "prev_price": 151.0,
       "prev_date": "2026-12-08",
       "ph_ean": "8806097781943",
@@ -222,7 +224,7 @@
       "bol_title": "Samsung Galaxy Tab S10 Lite - WiFi - 128GB - Gray",
       "url": "https://www.bol.com/nl/nl/p/samsung-galaxy-tab-s10-lite-wifi-128gb-grijs/9300000238954392/",
       "image": "https://media.s-bol.com/OxgLyW93zPkE/76OWwoB/550x381.jpg",
-      "synced": "2026-12-09",
+      "synced": "2026-12-10",
       "ph": {
         "2026-10-19": 359.0,
         "2026-10-20": 359.0,
@@ -273,7 +275,8 @@
         "2026-12-06": 377.0,
         "2026-12-07": 377.0,
         "2026-12-08": 377.0,
-        "2026-12-09": 377.0
+        "2026-12-09": 377.0,
+        "2026-12-10": 377.0
       },
       "low_price": 349.0,
       "prev_price": 359.0,
@@ -354,10 +357,11 @@
         "2026-12-06": 239.99,
         "2026-12-07": 239.99,
         "2026-12-08": 239.99,
-        "2026-12-09": 239.99
+        "2026-12-09": 239.99,
+        "2026-12-10": 239.99
       },
       "low_price": 229.99,
-      "synced": "2026-12-09",
+      "synced": "2026-12-10",
       "ph_ean": "8806095426389",
       "rating": 4.3,
       "prev_price": 229.99,
@@ -407,11 +411,12 @@
         "2026-12-06": 279.0,
         "2026-12-07": 280.0,
         "2026-12-08": 280.0,
-        "2026-12-09": 280.0
+        "2026-12-09": 280.0,
+        "2026-12-10": 280.0
       },
       "low_price": 207.95,
       "ph_ean": "8806097952510",
-      "synced": "2026-12-09",
+      "synced": "2026-12-10",
       "prev_price": 279.0,
       "prev_date": "2026-12-06"
     },
@@ -445,7 +450,7 @@
       "bol_title": "Lenovo Tab – 4GB RAM – 64GB opslag – Inclusief Kids bumper & Pen – WiFi – 10.1 inch – Grijs",
       "url": "https://www.bol.com/nl/nl/p/lenovo-tab-10-1-inch-64-gb-wi-fi-grijs/9300000222618444/",
       "image": "https://media.s-bol.com/gOQR9264Rmgl/82Nz525/550x436.jpg",
-      "synced": "2026-12-09",
+      "synced": "2026-12-10",
       "ph": {
         "2026-10-19": 197.37,
         "2026-10-20": 201.99,
@@ -496,7 +501,8 @@
         "2026-12-06": 199.0,
         "2026-12-07": 199.0,
         "2026-12-08": 199.0,
-        "2026-12-09": 199.0
+        "2026-12-09": 199.0,
+        "2026-12-10": 199.0
       },
       "low_price": 159.0,
       "prev_price": 193.8,
@@ -508,7 +514,7 @@
       "label": null,
       "brand": "Lenovo",
       "name": "Tab 10.1 inch 4 GB 64 GB Wi-Fi",
-      "price": 179.01,
+      "price": 257.0,
       "score": 8.0,
       "reviews": "bol-score 3,5 van 5",
       "oneliner": "Groter 10,1-inch scherm voor tekenfilms en schoolapps, zonder dure bundel.",
@@ -557,12 +563,14 @@
         "2026-11-27": 179.01,
         "2026-11-28": 179.01,
         "2026-11-29": 179.01,
-        "2026-11-30": 179.01
+        "2026-11-30": 179.01,
+        "2026-12-09": 179.01,
+        "2026-12-10": 257.0
       },
-      "synced": "2026-12-09",
+      "synced": "2026-12-10",
       "low_price": 169.86,
-      "prev_price": 169.86,
-      "prev_date": "2026-11-09",
+      "prev_price": 179.01,
+      "prev_date": "2026-12-09",
       "ph_ean": "0198155876653",
       "rating": 3.5
     },
@@ -624,7 +632,7 @@
         "2026-12-08": 179.99
       },
       "low_price": 176.99,
-      "synced": "2026-12-09",
+      "synced": "2026-12-10",
       "prev_price": 183.0,
       "prev_date": "2026-12-04",
       "rating": 4.0
@@ -692,10 +700,11 @@
         "2026-12-06": 134.95,
         "2026-12-07": 134.95,
         "2026-12-08": 134.95,
-        "2026-12-09": 134.95
+        "2026-12-09": 134.95,
+        "2026-12-10": 134.95
       },
       "low_price": 124.95,
-      "synced": "2026-12-09",
+      "synced": "2026-12-10",
       "ph_ean": "8721154761396",
       "rating": 4.0,
       "prev_price": 124.95,
@@ -704,7 +713,7 @@
     {
       "brand": "AngelTech",
       "name": "Kindertablet PRO MAX 8 inch 64 GB",
-      "price": 138.0,
+      "price": 128.0,
       "score": 7.8,
       "label": null,
       "reviews": "bol-score 4,1 van 5",
@@ -732,7 +741,7 @@
       "bol_title": "AngelTech Kindertablet PRO MAX - Android 16 - 4+4GB RAM - 64GB - Snelle 8 Inch Kindertablet - Vanaf 3 Jaar - Perfect Voor School - Ouderlijk Toezicht - Ook Voor Volwassenen - 360° Fidgy Beschermhoes - Blauw",
       "url": "https://www.bol.com/nl/nl/p/angeltech-kindertablet-pro-max-snelste-8-inch-kindertablet-op-de-markt-4gb-ram-64-128-gb-opslag-perfect-voor-school-ouderlijk-toezicht-ook-voor-volwassenen-360-fidgy-beschermhoes-blauw-of-roze/9300000156261315/",
       "image": "https://media.s-bol.com/vAykN98GDG75/Q08GwOG/550x547.jpg",
-      "synced": "2026-12-09",
+      "synced": "2026-12-10",
       "ph": {
         "2026-10-19": 138.0,
         "2026-10-20": 138.0,
@@ -783,11 +792,12 @@
         "2026-12-06": 118.0,
         "2026-12-07": 138.0,
         "2026-12-08": 138.0,
-        "2026-12-09": 138.0
+        "2026-12-09": 138.0,
+        "2026-12-10": 128.0
       },
       "low_price": 118.0,
-      "prev_price": 118.0,
-      "prev_date": "2026-12-06",
+      "prev_price": 138.0,
+      "prev_date": "2026-12-09",
       "ph_ean": "8720938060052",
       "rating": 4.1
     }

@@ -24,10 +24,10 @@
     {
       "brand": "Jan van Haasteren",
       "name": "Adventskalender 2026",
-      "price": 19.99,
+      "price": 35.63,
       "score": 9.3,
       "label": "Beste keuze",
-      "reviews": "bol-score 5,0 van 5",
+      "reviews": "bol-score 4,9 van 5",
       "oneliner": "24 kleine puzzels die samen één kerstverhaal vertellen.",
       "specs": {
         "Voor wie": "Puzzelaars en gezinnen",
@@ -88,14 +88,15 @@
         "2026-12-06": 25.0,
         "2026-12-07": 37.9,
         "2026-12-08": 19.99,
-        "2026-12-09": 19.99
+        "2026-12-09": 19.99,
+        "2026-12-10": 35.63
       },
       "low_price": 19.99,
-      "synced": "2026-12-09",
+      "synced": "2026-12-10",
       "ph_ean": "8721017608868",
-      "prev_price": 37.9,
-      "prev_date": "2026-12-07",
-      "rating": 5.0
+      "prev_price": 19.99,
+      "prev_date": "2026-12-09",
+      "rating": 4.9
     },
     {
       "brand": "LEGO",
@@ -167,7 +168,7 @@
         "2026-12-09": 21.09
       },
       "low_price": 16.99,
-      "synced": "2026-12-09",
+      "synced": "2026-12-10",
       "prev_price": 20.98,
       "prev_date": "2026-12-08",
       "ph_ean": "5702018054697",
@@ -212,11 +213,12 @@
         "2026-12-06": 35.94,
         "2026-12-07": 35.94,
         "2026-12-08": 35.94,
-        "2026-12-09": 24.99
+        "2026-12-09": 24.99,
+        "2026-12-10": 24.99
       },
       "low_price": 23.99,
       "ph_ean": "5702018068670",
-      "synced": "2026-12-09",
+      "synced": "2026-12-10",
       "prev_price": 35.94,
       "prev_date": "2026-12-08"
     },
@@ -285,7 +287,7 @@
         "2026-12-04": 51.99
       },
       "low_price": 46.99,
-      "synced": "2026-12-09",
+      "synced": "2026-12-10",
       "ph_ean": "3660005424958",
       "rating": 4.9,
       "prev_price": 52.99,
@@ -294,7 +296,7 @@
     {
       "brand": "NIVEA",
       "name": "Adventskalender Vrouwen 2026",
-      "price": 89.9,
+      "price": 74.99,
       "score": 8.8,
       "label": "Beste premium",
       "reviews": "bol-score 4,5 van 5",
@@ -350,25 +352,27 @@
         "2026-12-01": 61.39,
         "2026-12-02": 63.0,
         "2026-12-07": 63.0,
-        "2026-12-08": 89.9
+        "2026-12-08": 89.9,
+        "2026-12-09": 89.9,
+        "2026-12-10": 74.99
       },
       "low_price": 61.39,
-      "synced": "2026-12-09",
+      "synced": "2026-12-10",
       "bol_title": "NIVEA Adventskalender Vrouwen 2026 – Geschenkset met 24 Verzorgende NIVEA Mini’s en Accessoires - Giftset - Aftelkalender - Kerstkalender",
       "url": "https://www.bol.com/nl/nl/p/nivea-adventskalender-vrouwen-2025-kerst-en-sinterklaas-geschenkset-met-24-verzorgende-nivea-mini-s-en-accessoires-kerstcadeau/9300000239540729/",
       "image": "https://media.s-bol.com/BZKvVNWQxvqJ/y8vVvn6/550x363.jpg",
       "ph_ean": "4006000209623",
       "rating": 4.5,
-      "prev_price": 63.0,
-      "prev_date": "2026-12-07"
+      "prev_price": 89.9,
+      "prev_date": "2026-12-09"
     },
     {
       "brand": "999 Games",
       "name": "EXIT Adventskalender: De Magie van Kerst",
-      "price": 49.99,
+      "price": 48.0,
       "score": 8.6,
       "label": null,
-      "reviews": "bol-score 4,0 van 5",
+      "reviews": "bol-score 4,1 van 5",
       "oneliner": "Escape room in 24 delen met een doorlopend verhaal.",
       "specs": {
         "Voor wie": "Puzzelaars en stellen",
@@ -426,19 +430,21 @@
         "2026-12-03": 49.99,
         "2026-12-04": 49.99,
         "2026-12-05": 49.99,
-        "2026-12-06": 49.99
+        "2026-12-06": 49.99,
+        "2026-12-09": 49.99,
+        "2026-12-10": 48.0
       },
       "low_price": 32.99,
-      "synced": "2026-12-09",
-      "prev_price": 32.99,
-      "prev_date": "2026-12-02",
+      "synced": "2026-12-10",
+      "prev_price": 49.99,
+      "prev_date": "2026-12-09",
       "ph_ean": "8721184285022",
-      "rating": 4.0
+      "rating": 4.1
     },
     {
       "brand": "Pukka",
       "name": "Adventskalender 2026",
-      "price": 13.17,
+      "price": 18.49,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -502,12 +508,13 @@
         "2026-12-06": 8.49,
         "2026-12-07": 8.49,
         "2026-12-08": 8.49,
-        "2026-12-09": 13.17
+        "2026-12-09": 13.17,
+        "2026-12-10": 18.49
       },
       "low_price": 8.49,
-      "synced": "2026-12-09",
-      "prev_price": 8.49,
-      "prev_date": "2026-12-08",
+      "synced": "2026-12-10",
+      "prev_price": 13.17,
+      "prev_date": "2026-12-09",
       "ph_ean": "5063270119464",
       "rating": 4.6
     },
@@ -575,10 +582,11 @@
         "2026-12-06": 39.99,
         "2026-12-07": 39.99,
         "2026-12-08": 38.73,
-        "2026-12-09": 38.73
+        "2026-12-09": 38.73,
+        "2026-12-10": 38.73
       },
       "low_price": 26.32,
-      "synced": "2026-12-09",
+      "synced": "2026-12-10",
       "prev_price": 39.99,
       "prev_date": "2026-12-07",
       "ph_ean": "4008789722263",
@@ -590,7 +598,7 @@
       "price": 15.45,
       "score": 8.2,
       "label": null,
-      "reviews": "bol-score 5,0 van 5",
+      "reviews": "bol-score 4,5 van 5",
       "oneliner": "Elke dag een andere biologische thee in plaats van chocolade.",
       "specs": {
         "Voor wie": "Theeliefhebbers en wie minder suiker wil",
@@ -630,12 +638,13 @@
         "2026-12-06": 16.4,
         "2026-12-07": 16.4,
         "2026-12-08": 15.45,
-        "2026-12-09": 15.45
+        "2026-12-09": 15.45,
+        "2026-12-10": 15.45
       },
       "low_price": 14.55,
       "ph_ean": "4012824724136",
-      "rating": 5.0,
-      "synced": "2026-12-09",
+      "rating": 4.5,
+      "synced": "2026-12-10",
       "prev_price": 16.4,
       "prev_date": "2026-12-07"
     },
@@ -706,10 +715,11 @@
         "2026-12-06": 13.99,
         "2026-12-07": 13.99,
         "2026-12-08": 13.99,
-        "2026-12-09": 13.99
+        "2026-12-09": 13.99,
+        "2026-12-10": 13.99
       },
       "low_price": 10.49,
-      "synced": "2026-12-09",
+      "synced": "2026-12-10",
       "ph_ean": "8720701146723",
       "prev_price": 10.99,
       "prev_date": "2026-12-03",

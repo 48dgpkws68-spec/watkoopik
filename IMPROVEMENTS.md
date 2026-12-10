@@ -705,3 +705,10 @@ Elke avond kiest de verbeterronde 1 tot 3 verbeteringen op basis van Umami, Sear
 - Social: 8 van 8 top 5 maar 6 keer WORDT VERNIEUWD, herplan 8 gedraaid; contactbladen niet gemaakt.
 - Idee voor later: overige dode top 3 in kerstboomgidsen (180 cm, smal, 240 cm, met verlichting 240 onder 200), smartphone onder 300 (alle top 3 weg), tv 65 inch, blender nr. 1, laptop studenten; kunstkerstboom onder 100 terug naar 10.
 - Voor Nick: niets.
+
+## 2026-12-09
+- Signalen: Umami en Search Console niet opgehaald (lokaal gewerkt, geen browser); bol-cijfers: niet automatisch beschikbaar. check_links 0 fout (3393 links). check_stock 247 van 3137 zonder aanbod, 21 daarvan op plek 1.
+- Gedaan: LEGO Botanicals Mini orchidee (geen aanbod) op nr. 1 in cadeau voor haar onder 25 en sinterklaascadeau onder 25 vervangen door LEGO Botanicals Japanse abrikoos 10369 (22,49, bol-score 4,8); tekst, verdict en wissels bijgewerkt. Verwacht: werkende koopknop op plek 1 in de kerstcadeau-piek.
+- Social: 8 van 8 top 5, 3 keer WORDT VERNIEUWD, geen herplan; contactbladen niet gemaakt.
+- Idee voor later: overige 19 dode nr. 1's (o.a. elektrische deken, fleece plaid, kerstverlichting op batterij, lego, luchtbevochtiger, tv 65, stijltang, smartphones onder 300); Reviewclaims 99, claim_check --fix.
+- Voor Nick: niets.
