@@ -497,3 +497,6 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-matras-160x200-onder-400-euro | wonen | matras 160x200 | De 10 beste matrassen 160x200 onder 400 euro van 2026 | 🛏️ (google_wacht)
 [x] beste-oliegevulde-radiator-onder-100-euro | wonen | oliegevulde radiator | De 10 beste oliegevulde radiatoren onder 100 euro van 2026 | 🔥 (google_wacht)
 [x] beste-airfryer-onder-50-euro | keuken | airfryer | De 10 beste airfryers onder 50 euro van 2026 | 🍟 (google_wacht)
+[x] beste-kunstkerstboom-met-verlichting-240-cm-onder-300-euro | kerst | kunstkerstboom met verlichting 240 cm | Beste kunstkerstboom met verlichting 240 cm onder 300 euro 2026 | 🎄 (google_wacht)
+[x] beste-elektrische-deken-1-persoons | slapen | elektrische deken 1 persoons | Beste elektrische deken 1 persoons 2026 | 🛏️ (google_wacht)
+[x] beste-verstelbare-halterset | sport | verstelbare halterset | Beste verstelbare halterset 2026 | 🏋️ (google_wacht)

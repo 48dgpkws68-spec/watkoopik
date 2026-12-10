@@ -473,5 +473,14 @@
     "main": "beste-massagepistool",
     "match": "^massagepistool.*$",
     "welk": true
+  },
+  {
+    "key": "halterset",
+    "enkel": "halterset",
+    "meervoud": "haltersets",
+    "cat": "sport",
+    "main": "beste-halterset",
+    "match": "^(verstelbare-)?halterset.*$",
+    "welk": false
   }
 ]
