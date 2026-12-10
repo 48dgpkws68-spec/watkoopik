@@ -279,7 +279,7 @@ def amazon_link(p):
 # Coolblue als extra winkel via Awin (8 dec 2026, aanmelding Coolblue NL mid 85161 verstuurd met promotieruimte watkoopik.nl 3659420).
 # COOLBLUE_MODUS: "uit" (tot Coolblue de aanmelding goedkeurt), "uitverkocht" (tekstlink alleen als bol volgens eigen meting geen
 # aanbod heeft, zie beschikbaar()), "overal" (tekstlink onder elke bol-knop; alleen als experiment, bol mag niet dalen).
-COOLBLUE_MODUS = "uit"
+COOLBLUE_MODUS = "overal"   # 10 dec 2026: Coolblue NL goedgekeurd (Nick), tracking getest (awc gezet). Meten t/m 24 dec: bol-kliks per bezoeker mogen niet dalen, anders terug naar "uitverkocht"
 AWIN_AFF, COOLBLUE_MID = "3179969", "85161"
 def coolblue_link(p, g):
     q = p.get("search") or "%s %s" % (p["brand"], p["name"])
