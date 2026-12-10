@@ -712,3 +712,10 @@ Elke avond kiest de verbeterronde 1 tot 3 verbeteringen op basis van Umami, Sear
 - Social: 8 van 8 top 5, 3 keer WORDT VERNIEUWD, geen herplan; contactbladen niet gemaakt.
 - Idee voor later: overige 19 dode nr. 1's (o.a. elektrische deken, fleece plaid, kerstverlichting op batterij, lego, luchtbevochtiger, tv 65, stijltang, smartphones onder 300); Reviewclaims 99, claim_check --fix.
 - Voor Nick: niets.
+
+## 2026-12-10
+- Signalen: Umami en Search Console niet opgehaald (lokaal gewerkt, geen browser); bol-cijfers: niet automatisch beschikbaar. check_links 0 fout (3485 links). check_stock 252 producten zonder aanbod, 19 op plek 1.
+- Gedaan: Hisense 43A7Q (geen aanbod) op nr. 1 in tv onder 300 euro en 43 inch tv onder 300 euro eruit; Hisense 43A6S (297) naar nr. 1, verdict, FAQ, kieshulp, gidsblokken, onafhankelijk-blok en wissels bijgewerkt. Verwacht: werkende koopknop op plek 1 in twee budget-tv-gidsen in de kerstpiek.
+- Social: 8 van 8 top 5, 3 keer WORDT VERNIEUWD, geen herplan; contactbladen niet gemaakt.
+- Idee voor later: overige 17 dode nr. 1's (tv 65 inch LG C6, tv 50 inch onder 350 TCL 50P6K); Reviewclaims nu 126, claim_check --fix draaien.
+- Voor Nick: niets.
