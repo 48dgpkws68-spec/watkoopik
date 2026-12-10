@@ -2,6 +2,12 @@
 
 Formaat: slug | cat | query | titel | emoji
 
+# ChatGPT-spoor middag 10 dec 2026
+[x] beste-kunstkerstboom-met-verlichting-150-cm-onder-50-euro | wonen | kunstkerstboom met verlichting 150 cm | De 10 beste kunstkerstbomen met verlichting van 150 cm onder 50 euro van 2026 | 🎄 (google_wacht)
+[x] beste-matras-koudschuim | wonen | koudschuim matras | De 10 beste koudschuimmatrassen van 2026 | 🛏️ (google_wacht)
+[x] beste-oliegevulde-radiator-slaapkamer | wonen | oliegevulde radiator | De 10 beste oliegevulde radiatoren voor de slaapkamer van 2026 | 🔥 (google_wacht)
+[x] beste-loopband-onder-1000-euro | sport | loopband | De 10 beste loopbanden onder 1000 euro van 2026 | 🏃 (google_wacht)
+
 # ChatGPT-spoor nachtrun 10 dec 2026
 [x] beste-kunstkerstboom-180-cm-onder-200-euro | wonen | kunstkerstboom 180 cm | De 10 beste kunstkerstbomen van 180 cm onder 200 euro van 2026 | 🎄 (google_wacht)
 [x] beste-hoofdkussen-traagschuim | wonen | traagschuim hoofdkussen | De 10 beste traagschuim hoofdkussens van 2026 | 🛏️ (google_wacht)
