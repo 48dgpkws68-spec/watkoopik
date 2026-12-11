@@ -240,6 +240,9 @@ def nldate(iso):
 def shop_link(p):
     q = p.get("search") or "%s %s" % (p["brand"], p["name"])
     target = p.get("url") or "https://www.bol.com/nl/nl/s/?searchtext=" + urllib.parse.quote_plus(q)
+    # 11 dec 2026 (Nick: niet-leverbare producten mogen nooit meer naar een dode pagina): bol levert niet -> zoekpagina met partnercode
+    if p.get("url") and beschikbaar(p) == "https://schema.org/OutOfStock":
+        target = "https://www.bol.com/nl/nl/s/?searchtext=" + urllib.parse.quote_plus(q)
     name = re.sub(r"[^A-Za-z0-9 ]", "", "%s %s" % (p["brand"], p["name"]))[:60]
     return "https://partner.bol.com/click/click?p=2&t=url&s=%s&f=TXL&url=%s&name=%s" % (BOL_SITE_ID, urllib.parse.quote(target, safe=""), urllib.parse.quote_plus(name))
 # A/B-test N5 (hefboom C1, sinds 5 nov 2026): op de helft van de gidsen staat de actuele prijs in de bol-knop.
