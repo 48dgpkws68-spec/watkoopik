@@ -86,7 +86,7 @@
     {
       "brand": "Everlands",
       "name": "Grandis Fir 240 cm",
-      "price": 158.9,
+      "price": 145.8,
       "score": 9.3,
       "label": "Beste keuze",
       "reviews": "bol-score 4,7 van 5",
@@ -121,14 +121,15 @@
         "2026-12-07": 155.7,
         "2026-12-08": 155.7,
         "2026-12-09": 161.3,
-        "2026-12-10": 158.9
+        "2026-12-10": 158.9,
+        "2026-12-11": 145.8
       },
       "low_price": 145.27,
       "ph_ean": "8718532241533",
       "rating": 4.7,
-      "synced": "2026-12-10",
-      "prev_price": 161.3,
-      "prev_date": "2026-12-09"
+      "synced": "2026-12-11",
+      "prev_price": 158.9,
+      "prev_date": "2026-12-10"
     },
     {
       "brand": "Aufun",
@@ -168,17 +169,18 @@
         "2026-12-07": 100.69,
         "2026-12-08": 100.69,
         "2026-12-09": 100.69,
-        "2026-12-10": 100.69
+        "2026-12-10": 100.69,
+        "2026-12-11": 100.69
       },
       "low_price": 100.69,
       "ph_ean": "0785396531849",
       "rating": 4.8,
-      "synced": "2026-12-10"
+      "synced": "2026-12-11"
     },
     {
       "brand": "vidaXL",
       "name": "Kerstboom met ledverlichting 240 cm 300 LED's",
-      "price": 149.95,
+      "price": 127.46,
       "score": 8.8,
       "label": "Beste premium",
       "reviews": "bol-score 5,0 van 5",
@@ -208,16 +210,19 @@
       "image": "https://media.s-bol.com/mxoK2xnZ6Mr3/k5NkDrN/550x606.jpg",
       "ph": {
         "2026-12-09": 149.95,
-        "2026-12-10": 149.95
+        "2026-12-10": 149.95,
+        "2026-12-11": 127.46
       },
-      "low_price": 149.95,
+      "low_price": 127.46,
       "rating": 5.0,
-      "synced": "2026-12-10"
+      "synced": "2026-12-11",
+      "prev_price": 149.95,
+      "prev_date": "2026-12-10"
     },
     {
       "brand": "Everlands",
       "name": "Bromont Fir 240 cm",
-      "price": 169.43,
+      "price": 166.95,
       "score": 8.7,
       "label": null,
       "reviews": "",
@@ -246,10 +251,13 @@
       "image": "https://media.s-bol.com/M33EyQ0wXZ9A/6WNk7rO/497x840.jpg",
       "ph": {
         "2026-12-09": 169.43,
-        "2026-12-10": 169.43
+        "2026-12-10": 169.43,
+        "2026-12-11": 166.95
       },
-      "low_price": 169.43,
-      "synced": "2026-12-10"
+      "low_price": 166.95,
+      "synced": "2026-12-11",
+      "prev_price": 169.43,
+      "prev_date": "2026-12-10"
     },
     {
       "brand": "Everlands",
@@ -288,11 +296,12 @@
         "2026-12-07": 149.99,
         "2026-12-08": 149.99,
         "2026-12-09": 149.99,
-        "2026-12-10": 149.99
+        "2026-12-10": 149.99,
+        "2026-12-11": 149.99
       },
       "low_price": 149.99,
       "ph_ean": "8720725972476",
-      "synced": "2026-12-10"
+      "synced": "2026-12-11"
     },
     {
       "brand": "NAIZY",
@@ -300,7 +309,7 @@
       "price": 100.69,
       "score": 8.4,
       "label": null,
-      "reviews": "bol-score 4,3 van 5",
+      "reviews": "bol-score 4,0 van 5",
       "oneliner": "Besneeuwde boom met 440 lampjes en dennenappels voor rond 100 euro.",
       "specs": {
         "Hoogte": "240 cm",
@@ -327,11 +336,12 @@
       "image": "https://media.s-bol.com/qzjgQy2B3w0R/838Xq92/550x584.jpg",
       "ph": {
         "2026-12-09": 100.69,
-        "2026-12-10": 100.69
+        "2026-12-10": 100.69,
+        "2026-12-11": 100.69
       },
       "low_price": 100.69,
-      "rating": 4.3,
-      "synced": "2026-12-10"
+      "rating": 4.0,
+      "synced": "2026-12-11"
     },
     {
       "brand": "Aufun",
@@ -365,10 +375,11 @@
       "image": "https://media.s-bol.com/NzEJxLzRQlZN/16ZKGD3/460x840.jpg",
       "ph": {
         "2026-12-09": 82.99,
-        "2026-12-10": 82.99
+        "2026-12-10": 82.99,
+        "2026-12-11": 82.99
       },
       "low_price": 82.99,
-      "synced": "2026-12-10"
+      "synced": "2026-12-11"
     },
     {
       "brand": "Everlands",
@@ -407,22 +418,23 @@
         "2026-12-07": 18.0,
         "2026-12-08": 87.23,
         "2026-12-09": 87.23,
-        "2026-12-10": 87.23
+        "2026-12-10": 87.23,
+        "2026-12-11": 87.23
       },
       "low_price": 18.0,
       "ph_ean": "8717427613875",
       "rating": 3.7,
-      "synced": "2026-12-10",
+      "synced": "2026-12-11",
       "prev_price": 18.0,
       "prev_date": "2026-12-07"
     },
     {
       "brand": "Everlands",
       "name": "Pencil Pine besneeuwd 240 cm",
-      "price": 50.99,
+      "price": 56.99,
       "score": 7.9,
       "label": null,
-      "reviews": "bol-score 4,8 van 5",
+      "reviews": "bol-score 4,9 van 5",
       "oneliner": "Smalle besneeuwde potloodboom van 240 cm voor 51 euro.",
       "specs": {
         "Hoogte": "240 cm",
@@ -453,12 +465,15 @@
         "2026-12-07": 50.99,
         "2026-12-08": 50.99,
         "2026-12-09": 50.99,
-        "2026-12-10": 50.99
+        "2026-12-10": 50.99,
+        "2026-12-11": 56.99
       },
       "low_price": 50.99,
       "ph_ean": "8718533661408",
-      "rating": 4.8,
-      "synced": "2026-12-10"
+      "rating": 4.9,
+      "synced": "2026-12-11",
+      "prev_price": 50.99,
+      "prev_date": "2026-12-10"
     },
     {
       "brand": "Everlands",
@@ -497,12 +512,13 @@
         "2026-12-07": 87.0,
         "2026-12-08": 87.0,
         "2026-12-09": 87.0,
-        "2026-12-10": 87.0
+        "2026-12-10": 87.0,
+        "2026-12-11": 87.0
       },
       "low_price": 87.0,
       "ph_ean": "8720194655085",
       "rating": 3.0,
-      "synced": "2026-12-10"
+      "synced": "2026-12-11"
     }
   ],
   "wissels": [

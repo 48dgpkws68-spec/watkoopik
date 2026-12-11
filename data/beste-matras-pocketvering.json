@@ -37,7 +37,7 @@
       "price": 229.99,
       "score": 9.1,
       "label": "Beste keuze",
-      "reviews": "bol-score 4,7 van 5",
+      "reviews": "bol-score 4,3 van 5",
       "oneliner": "Dik pocketveringmatras met zeven zones en een wasbare hoes.",
       "specs": {
         "Dikte": "25 cm",
@@ -64,12 +64,13 @@
       "ph": {
         "2026-12-08": 229.99,
         "2026-12-09": 229.99,
-        "2026-12-10": 229.99
+        "2026-12-10": 229.99,
+        "2026-12-11": 229.99
       },
       "low_price": 229.99,
       "ph_ean": "4262475031828",
-      "rating": 4.7,
-      "synced": "2026-12-10"
+      "rating": 4.3,
+      "synced": "2026-12-11"
     },
     {
       "brand": "HOMAVO",
@@ -103,12 +104,13 @@
       "ph": {
         "2026-12-08": 164.99,
         "2026-12-09": 164.99,
-        "2026-12-10": 164.99
+        "2026-12-10": 164.99,
+        "2026-12-11": 164.99
       },
       "low_price": 164.99,
       "ph_ean": "8711544715658",
       "rating": 4.6,
-      "synced": "2026-12-10"
+      "synced": "2026-12-11"
     },
     {
       "brand": "BSS Bedding",
@@ -142,12 +144,13 @@
       "ph": {
         "2026-12-08": 340.0,
         "2026-12-09": 340.0,
-        "2026-12-10": 340.0
+        "2026-12-10": 340.0,
+        "2026-12-11": 340.0
       },
       "low_price": 340.0,
       "ph_ean": "5407012530757",
       "rating": 4.9,
-      "synced": "2026-12-10"
+      "synced": "2026-12-11"
     },
     {
       "brand": "EasyBedden",
@@ -181,12 +184,13 @@
       "ph": {
         "2026-12-08": 184.95,
         "2026-12-09": 184.95,
-        "2026-12-10": 184.95
+        "2026-12-10": 184.95,
+        "2026-12-11": 184.95
       },
       "low_price": 184.95,
       "ph_ean": "8721238411759",
       "rating": 4.8,
-      "synced": "2026-12-10"
+      "synced": "2026-12-11"
     },
     {
       "brand": "Aiidoits",
@@ -220,20 +224,21 @@
       "ph": {
         "2026-12-08": 185.99,
         "2026-12-09": 185.99,
-        "2026-12-10": 185.99
+        "2026-12-10": 185.99,
+        "2026-12-11": 185.99
       },
       "low_price": 185.99,
       "ph_ean": "4897156010269",
       "rating": 4.7,
-      "synced": "2026-12-10"
+      "synced": "2026-12-11"
     },
     {
       "brand": "Lexzurn",
       "name": "Koudschuim Pocketvering Matras 140x200 26 cm",
-      "price": 179.99,
+      "price": 174.56,
       "score": 8.5,
       "label": null,
-      "reviews": "bol-score 4,8 van 5",
+      "reviews": "bol-score 4,7 van 5",
       "oneliner": "Koudschuim bovenop veren, koeler dan traagschuim.",
       "specs": {
         "Dikte": "26 cm",
@@ -255,16 +260,19 @@
       "ean": "4262475030876",
       "bol_title": "Matras 140x200 cm - 26cm dik - Koudschuim - Pocketvering Matras - 7-Zones - Afritsbaar en wasbaar hoeslaken",
       "url": "https://www.bol.com/nl/nl/p/lexzurn-matras-140x200-cm/9300000354223501/",
-      "image": "https://media.s-bol.com/qyLwLqg5D2jG/79GRERO/550x550.jpg",
+      "image": "https://media.s-bol.com/mrX3m18Ln5QG/K8pP08J/550x550.jpg",
       "ph": {
         "2026-12-08": 179.99,
         "2026-12-09": 179.99,
-        "2026-12-10": 179.99
+        "2026-12-10": 179.99,
+        "2026-12-11": 174.56
       },
-      "low_price": 179.99,
+      "low_price": 174.56,
       "ph_ean": "4262475030876",
-      "rating": 4.8,
-      "synced": "2026-12-10"
+      "rating": 4.7,
+      "synced": "2026-12-11",
+      "prev_price": 179.99,
+      "prev_date": "2026-12-10"
     },
     {
       "brand": "BestRest",
@@ -298,12 +306,13 @@
       "ph": {
         "2026-12-08": 314.99,
         "2026-12-09": 314.99,
-        "2026-12-10": 314.99
+        "2026-12-10": 314.99,
+        "2026-12-11": 314.99
       },
       "low_price": 314.99,
       "ph_ean": "8720512771633",
       "rating": 4.6,
-      "synced": "2026-12-10"
+      "synced": "2026-12-11"
     },
     {
       "brand": "Best Life",
@@ -337,12 +346,13 @@
       "ph": {
         "2026-12-08": 154.99,
         "2026-12-09": 154.99,
-        "2026-12-10": 154.99
+        "2026-12-10": 154.99,
+        "2026-12-11": 154.99
       },
       "low_price": 154.99,
       "ph_ean": "8720938061493",
       "rating": 4.5,
-      "synced": "2026-12-10"
+      "synced": "2026-12-11"
     },
     {
       "brand": "INRE",
@@ -376,11 +386,12 @@
       "ph": {
         "2026-12-08": 179.99,
         "2026-12-09": 179.99,
-        "2026-12-10": 179.99
+        "2026-12-10": 179.99,
+        "2026-12-11": 179.99
       },
       "low_price": 179.99,
       "ph_ean": "0791137325424",
-      "synced": "2026-12-10"
+      "synced": "2026-12-11"
     },
     {
       "brand": "Lexzurn",
@@ -388,7 +399,7 @@
       "price": 199.99,
       "score": 7.9,
       "label": null,
-      "reviews": "bol-score 4,7 van 5",
+      "reviews": "bol-score 4,3 van 5",
       "oneliner": "Middenweg in dikte met zeven zones en wasbare hoes.",
       "specs": {
         "Dikte": "22 cm",
@@ -414,12 +425,13 @@
       "ph": {
         "2026-12-08": 199.99,
         "2026-12-09": 199.99,
-        "2026-12-10": 199.99
+        "2026-12-10": 199.99,
+        "2026-12-11": 199.99
       },
       "low_price": 199.99,
       "ph_ean": "4262475031842",
-      "rating": 4.7,
-      "synced": "2026-12-10"
+      "rating": 4.3,
+      "synced": "2026-12-11"
     }
   ],
   "guide": [

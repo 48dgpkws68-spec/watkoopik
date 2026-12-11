@@ -63,17 +63,18 @@
       "image": "https://media.s-bol.com/N1QRD44L9Jnp/qVEoL3/550x440.jpg",
       "ph": {
         "2026-12-09": 30.95,
-        "2026-12-10": 30.95
+        "2026-12-10": 30.95,
+        "2026-12-11": 30.95
       },
       "low_price": 30.95,
       "ph_ean": "8718532503792",
       "rating": 4.7,
-      "synced": "2026-12-10"
+      "synced": "2026-12-11"
     },
     {
       "brand": "Giftmas",
       "name": "Clusterverlichting 24 m 1200 LED",
-      "price": 23.7,
+      "price": 29.95,
       "score": 9.0,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,5 van 5",
@@ -103,12 +104,15 @@
       "image": "https://media.s-bol.com/RNjE7ZkZVWqz/ElMX9xm/550x550.jpg",
       "ph": {
         "2026-12-09": 23.7,
-        "2026-12-10": 23.7
+        "2026-12-10": 23.7,
+        "2026-12-11": 29.95
       },
       "low_price": 23.7,
       "ph_ean": "8720986036931",
       "rating": 4.5,
-      "synced": "2026-12-10"
+      "synced": "2026-12-11",
+      "prev_price": 23.7,
+      "prev_date": "2026-12-10"
     },
     {
       "brand": "Cheqo",
@@ -147,12 +151,12 @@
       },
       "low_price": 42.74,
       "ph_ean": "8721458037920",
-      "synced": "2026-12-10"
+      "synced": "2026-12-11"
     },
     {
       "brand": "Nordlandia",
       "name": "Clusterverlichting 1000 LED 20 m",
-      "price": 36.95,
+      "price": 39.95,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -182,14 +186,15 @@
       "image": "https://media.s-bol.com/D3plR5WLNlg5/r2x0Rwp/550x550.jpg",
       "ph": {
         "2026-12-09": 34.95,
-        "2026-12-10": 36.95
+        "2026-12-10": 36.95,
+        "2026-12-11": 39.95
       },
       "low_price": 34.95,
       "ph_ean": "8721022433066",
       "rating": 4.3,
-      "synced": "2026-12-10",
-      "prev_price": 34.95,
-      "prev_date": "2026-12-09"
+      "synced": "2026-12-11",
+      "prev_price": 36.95,
+      "prev_date": "2026-12-10"
     },
     {
       "brand": "Lomera",
@@ -224,11 +229,12 @@
       "image": "https://media.s-bol.com/rDvmDYPMgp26/GZKY9p5/550x550.jpg",
       "ph": {
         "2026-12-09": 28.99,
-        "2026-12-10": 28.99
+        "2026-12-10": 28.99,
+        "2026-12-11": 28.99
       },
       "low_price": 28.99,
       "ph_ean": "8721046094717",
-      "synced": "2026-12-10"
+      "synced": "2026-12-11"
     },
     {
       "brand": "Lomera",
@@ -263,11 +269,12 @@
       "image": "https://media.s-bol.com/zOE7OvzykM9m/48Kk9r6/550x550.jpg",
       "ph": {
         "2026-12-09": 29.99,
-        "2026-12-10": 29.99
+        "2026-12-10": 29.99,
+        "2026-12-11": 29.99
       },
       "low_price": 29.99,
       "ph_ean": "8721046094809",
-      "synced": "2026-12-10"
+      "synced": "2026-12-11"
     },
     {
       "brand": "Levano",
@@ -302,18 +309,19 @@
       "image": "https://media.s-bol.com/oxGk8qlMYq6K/jYWKqnl/550x550.jpg",
       "ph": {
         "2026-12-09": 27.99,
-        "2026-12-10": 28.99
+        "2026-12-10": 28.99,
+        "2026-12-11": 28.99
       },
       "low_price": 27.99,
       "ph_ean": "4743353201002",
-      "synced": "2026-12-10",
+      "synced": "2026-12-11",
       "prev_price": 27.99,
       "prev_date": "2026-12-09"
     },
     {
       "brand": "Luxuriance Lights",
       "name": "Cluster kerstverlichting 1500 LED 30 m",
-      "price": 37.99,
+      "price": 39.5,
       "score": 8.3,
       "label": null,
       "reviews": "",
@@ -343,13 +351,14 @@
       "image": "https://media.s-bol.com/7QXLj9MWPV91/k2v8Y56/550x559.jpg",
       "ph": {
         "2026-12-09": 39.99,
-        "2026-12-10": 37.99
+        "2026-12-10": 37.99,
+        "2026-12-11": 39.5
       },
       "low_price": 37.99,
       "ph_ean": "8721516338815",
-      "synced": "2026-12-10",
-      "prev_price": 39.99,
-      "prev_date": "2026-12-09"
+      "synced": "2026-12-11",
+      "prev_price": 37.99,
+      "prev_date": "2026-12-10"
     },
     {
       "brand": "Springos",
@@ -384,11 +393,12 @@
       "image": "https://media.s-bol.com/wJXXKDwD2DQX/BrMw4YQ/550x550.jpg",
       "ph": {
         "2026-12-09": 39.95,
-        "2026-12-10": 39.95
+        "2026-12-10": 39.95,
+        "2026-12-11": 39.95
       },
       "low_price": 39.95,
       "ph_ean": "5908455317245",
-      "synced": "2026-12-10"
+      "synced": "2026-12-11"
     },
     {
       "brand": "Lomera",
@@ -423,11 +433,12 @@
       "image": "https://media.s-bol.com/1ZOkv0rxmnEG/3lpgJrR/550x550.jpg",
       "ph": {
         "2026-12-09": 44.99,
-        "2026-12-10": 44.99
+        "2026-12-10": 44.99,
+        "2026-12-11": 44.99
       },
       "low_price": 44.99,
       "ph_ean": "8721046097961",
-      "synced": "2026-12-10"
+      "synced": "2026-12-11"
     }
   ],
   "guide": [

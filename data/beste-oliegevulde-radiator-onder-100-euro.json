@@ -55,12 +55,13 @@
       "image": "https://media.s-bol.com/YKNKorjA8rqM/GZBN9GJ/461x840.jpg",
       "ph": {
         "2026-12-09": 99.99,
-        "2026-12-10": 99.99
+        "2026-12-10": 99.99,
+        "2026-12-11": 99.99
       },
       "low_price": 99.99,
       "ph_ean": "8719138877850",
       "rating": 4.6,
-      "synced": "2026-12-10"
+      "synced": "2026-12-11"
     },
     {
       "brand": "ROWI",
@@ -95,12 +96,13 @@
       "image": "https://media.s-bol.com/Y3jYzWOm6W50/lRy4gBJ/550x839.jpg",
       "ph": {
         "2026-12-09": 89.0,
-        "2026-12-10": 89.0
+        "2026-12-10": 89.0,
+        "2026-12-11": 89.0
       },
       "low_price": 89.0,
       "ph_ean": "4903462803300",
       "rating": 4.5,
-      "synced": "2026-12-10"
+      "synced": "2026-12-11"
     },
     {
       "brand": "Auronic",
@@ -135,12 +137,13 @@
       "image": "https://media.s-bol.com/W3WX0rwm28Lv/K81NLAJ/399x840.jpg",
       "ph": {
         "2026-12-09": 84.99,
-        "2026-12-10": 84.99
+        "2026-12-10": 84.99,
+        "2026-12-11": 84.99
       },
       "low_price": 84.99,
       "ph_ean": "8720195253860",
       "rating": 4.3,
-      "synced": "2026-12-10"
+      "synced": "2026-12-11"
     },
     {
       "brand": "Tristar",
@@ -180,12 +183,12 @@
       "low_price": 59.99,
       "ph_ean": "8711658522555",
       "rating": 4.1,
-      "synced": "2026-12-10"
+      "synced": "2026-12-11"
     },
     {
       "brand": "Heinner",
       "name": "HOH-Y09WB",
-      "price": 54.99,
+      "price": 59.99,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -215,12 +218,15 @@
       "image": "https://media.s-bol.com/Jvy5QPWEogzP/16Azynj/534x840.jpg",
       "ph": {
         "2026-12-09": 54.99,
-        "2026-12-10": 54.99
+        "2026-12-10": 54.99,
+        "2026-12-11": 59.99
       },
       "low_price": 54.99,
       "ph_ean": "5949088543762",
       "rating": 4.5,
-      "synced": "2026-12-10"
+      "synced": "2026-12-11",
+      "prev_price": 54.99,
+      "prev_date": "2026-12-10"
     },
     {
       "brand": "Aigostar",
@@ -254,12 +260,13 @@
       "image": "https://media.s-bol.com/xg4omzQXGEAE/vg1plpL/550x689.jpg",
       "ph": {
         "2026-12-09": 79.99,
-        "2026-12-10": 79.99
+        "2026-12-10": 79.99,
+        "2026-12-11": 79.99
       },
       "low_price": 79.99,
       "ph_ean": "8433325385507",
       "rating": 4.0,
-      "synced": "2026-12-10"
+      "synced": "2026-12-11"
     },
     {
       "brand": "Aigostar",
@@ -293,12 +300,13 @@
       "image": "https://media.s-bol.com/3KK6zPJ3J2Dp/ZVmw6Q2/468x840.jpg",
       "ph": {
         "2026-12-09": 79.99,
-        "2026-12-10": 79.99
+        "2026-12-10": 79.99,
+        "2026-12-11": 79.99
       },
       "low_price": 79.99,
       "ph_ean": "8433325215989",
       "rating": 4.0,
-      "synced": "2026-12-10"
+      "synced": "2026-12-11"
     },
     {
       "brand": "Auronic",
@@ -332,12 +340,13 @@
       "image": "https://media.s-bol.com/8QXlJklyVONW/Z8YKDmR/398x840.jpg",
       "ph": {
         "2026-12-09": 74.99,
-        "2026-12-10": 74.99
+        "2026-12-10": 74.99,
+        "2026-12-11": 74.99
       },
       "low_price": 74.99,
       "ph_ean": "8720195258599",
       "rating": 4.3,
-      "synced": "2026-12-10"
+      "synced": "2026-12-11"
     },
     {
       "brand": "Tristar",
@@ -371,12 +380,13 @@
       "image": "https://media.s-bol.com/PyMqQN3WlgB1/RgkXRpE/550x342.jpg",
       "ph": {
         "2026-12-09": 54.99,
-        "2026-12-10": 54.99
+        "2026-12-10": 54.99,
+        "2026-12-11": 54.99
       },
       "low_price": 54.99,
       "ph_ean": "8711658522425",
       "rating": 4.1,
-      "synced": "2026-12-10"
+      "synced": "2026-12-11"
     },
     {
       "brand": "Erikssøn",
@@ -410,12 +420,13 @@
       "image": "https://media.s-bol.com/3LoAo3884vPx/36gM95Q/550x705.jpg",
       "ph": {
         "2026-12-09": 84.99,
-        "2026-12-10": 84.99
+        "2026-12-10": 84.99,
+        "2026-12-11": 84.99
       },
       "low_price": 84.99,
       "ph_ean": "8721325170804",
       "rating": 5.0,
-      "synced": "2026-12-10"
+      "synced": "2026-12-11"
     }
   ],
   "guide": [

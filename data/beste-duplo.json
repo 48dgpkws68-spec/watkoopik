@@ -71,19 +71,20 @@
         "2026-12-07": 56.1,
         "2026-12-08": 56.2,
         "2026-12-09": 56.2,
-        "2026-12-10": 56.2
+        "2026-12-10": 56.2,
+        "2026-12-11": 56.2
       },
       "low_price": 46.99,
       "ph_ean": "5702017583822",
       "rating": 4.9,
-      "synced": "2026-12-10",
+      "synced": "2026-12-11",
       "prev_price": 56.1,
       "prev_date": "2026-12-07"
     },
     {
       "brand": "LEGO",
       "name": "DUPLO Classic Luxe Opbergdoos (10914)",
-      "price": 34.99,
+      "price": 33.74,
       "score": 9.2,
       "label": null,
       "reviews": "bol-score 4,9 van 5",
@@ -130,19 +131,20 @@
         "2026-12-07": 34.99,
         "2026-12-08": 33.99,
         "2026-12-09": 34.99,
-        "2026-12-10": 34.99
+        "2026-12-10": 34.99,
+        "2026-12-11": 33.74
       },
       "low_price": 33.74,
       "ph_ean": "5702016617757",
       "rating": 4.9,
-      "synced": "2026-12-10",
-      "prev_price": 33.99,
-      "prev_date": "2026-12-08"
+      "synced": "2026-12-11",
+      "prev_price": 34.99,
+      "prev_date": "2026-12-10"
     },
     {
       "brand": "LEGO",
       "name": "DUPLO Bijen en bijenkorven (10419)",
-      "price": 36.52,
+      "price": 36.48,
       "score": 9.1,
       "label": null,
       "reviews": "bol-score 4,8 van 5",
@@ -187,13 +189,14 @@
         "2026-12-07": 36.95,
         "2026-12-08": 36.5,
         "2026-12-09": 36.0,
-        "2026-12-10": 36.52
+        "2026-12-10": 36.52,
+        "2026-12-11": 36.48
       },
       "low_price": 31.95,
       "ph_ean": "5702017567457",
-      "synced": "2026-12-10",
-      "prev_price": 36.0,
-      "prev_date": "2026-12-09"
+      "synced": "2026-12-11",
+      "prev_price": 36.52,
+      "prev_date": "2026-12-10"
     },
     {
       "brand": "LEGO",
@@ -245,19 +248,20 @@
         "2026-12-07": 109.99,
         "2026-12-08": 109.99,
         "2026-12-09": 114.95,
-        "2026-12-10": 114.95
+        "2026-12-10": 114.95,
+        "2026-12-11": 114.95
       },
       "low_price": 99.67,
       "ph_ean": "5702017417714",
       "rating": 4.9,
-      "synced": "2026-12-10",
+      "synced": "2026-12-11",
       "prev_price": 109.99,
       "prev_date": "2026-12-08"
     },
     {
       "brand": "LEGO",
       "name": "DUPLO Classic Kleurrijke creatieve doos (10479)",
-      "price": 19.99,
+      "price": 16.38,
       "score": 9.0,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,9 van 5",
@@ -304,14 +308,15 @@
         "2026-12-07": 14.99,
         "2026-12-08": 14.99,
         "2026-12-09": 16.35,
-        "2026-12-10": 19.99
+        "2026-12-10": 19.99,
+        "2026-12-11": 16.38
       },
       "low_price": 14.99,
       "ph_ean": "5702018056578",
       "rating": 4.9,
-      "synced": "2026-12-10",
-      "prev_price": 16.35,
-      "prev_date": "2026-12-09"
+      "synced": "2026-12-11",
+      "prev_price": 19.99,
+      "prev_date": "2026-12-10"
     },
     {
       "brand": "LEGO",
@@ -363,17 +368,18 @@
         "2026-12-07": 44.99,
         "2026-12-08": 44.99,
         "2026-12-09": 44.99,
-        "2026-12-10": 44.99
+        "2026-12-10": 44.99,
+        "2026-12-11": 44.99
       },
       "low_price": 44.99,
       "ph_ean": "5702018056479",
       "rating": 5.0,
-      "synced": "2026-12-10"
+      "synced": "2026-12-11"
     },
     {
       "brand": "LEGO",
       "name": "DUPLO 3-in-1 Bouwvoertuigen (10475)",
-      "price": 20.0,
+      "price": 24.99,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -420,14 +426,15 @@
         "2026-12-07": 17.99,
         "2026-12-08": 17.99,
         "2026-12-09": 20.0,
-        "2026-12-10": 20.0
+        "2026-12-10": 20.0,
+        "2026-12-11": 24.99
       },
       "low_price": 17.64,
       "ph_ean": "5702018032022",
       "rating": 5.0,
-      "synced": "2026-12-10",
-      "prev_price": 17.99,
-      "prev_date": "2026-12-08"
+      "synced": "2026-12-11",
+      "prev_price": 20.0,
+      "prev_date": "2026-12-10"
     },
     {
       "brand": "LEGO",
@@ -479,12 +486,13 @@
         "2026-12-07": 14.99,
         "2026-12-08": 14.99,
         "2026-12-09": 15.99,
-        "2026-12-10": 15.99
+        "2026-12-10": 15.99,
+        "2026-12-11": 15.99
       },
       "low_price": 14.99,
       "ph_ean": "5702016911114",
       "rating": 4.8,
-      "synced": "2026-12-10",
+      "synced": "2026-12-11",
       "prev_price": 14.99,
       "prev_date": "2026-12-08"
     },
@@ -494,7 +502,7 @@
       "price": 22.51,
       "score": 8.5,
       "label": null,
-      "reviews": "bol-score 4,7 van 5",
+      "reviews": "bol-score 4,8 van 5",
       "oneliner": "Brandweerwagen met ladder, slang en afneembare aanhanger.",
       "specs": {
         "Leeftijd fabrikant": "2+",
@@ -539,15 +547,15 @@
       },
       "low_price": 19.99,
       "ph_ean": "5702018056530",
-      "rating": 4.7,
-      "synced": "2026-12-10",
+      "rating": 4.8,
+      "synced": "2026-12-11",
       "prev_price": 22.53,
       "prev_date": "2026-12-05"
     },
     {
       "brand": "LEGO",
       "name": "DUPLO 3-in-1 Bouwplaats en voertuigen (10476)",
-      "price": 67.0,
+      "price": 59.99,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 4,9 van 5",
@@ -588,13 +596,14 @@
         "2026-12-07": 59.99,
         "2026-12-08": 59.99,
         "2026-12-09": 59.99,
-        "2026-12-10": 67.0
+        "2026-12-10": 67.0,
+        "2026-12-11": 59.99
       },
       "low_price": 58.0,
       "ph_ean": "5702018056554",
-      "synced": "2026-12-10",
-      "prev_price": 59.99,
-      "prev_date": "2026-12-09"
+      "synced": "2026-12-11",
+      "prev_price": 67.0,
+      "prev_date": "2026-12-10"
     }
   ],
   "verdict": "De DUPLO Interactieve avonturentrein (10427) is de beste DUPLO-set voor de meeste peuters vanaf 2 jaar: een trein die zelf rijdt en reageert op actiestenen, met 14 railelementen voor ongeveer 56 euro. De Kleurrijke creatieve doos (10479) is de beste prijs-kwaliteit met 80 stenen voor rond de 16 euro, al vanaf anderhalf jaar. Wil je groot uitpakken voor een kleuter vanaf 3 jaar, kies dan de 3in1 Boomhut (10993) met 126 stenen.",

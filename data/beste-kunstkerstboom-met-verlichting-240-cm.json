@@ -126,11 +126,12 @@
         "2026-12-07": 249.0,
         "2026-12-08": 249.0,
         "2026-12-09": 249.0,
-        "2026-12-10": 249.0
+        "2026-12-10": 249.0,
+        "2026-12-11": 249.0
       },
       "low_price": 219.0,
       "ph_ean": "8720093253733",
-      "synced": "2026-12-10",
+      "synced": "2026-12-11",
       "prev_price": 219.0,
       "prev_date": "2026-12-06"
     },
@@ -168,11 +169,12 @@
       "image": "https://media.s-bol.com/4MvZnyM76gZk/jYv4K3l/550x829.jpg",
       "ph": {
         "2026-12-09": 479.0,
-        "2026-12-10": 479.0
+        "2026-12-10": 479.0,
+        "2026-12-11": 479.0
       },
       "low_price": 479.0,
       "rating": 5.0,
-      "synced": "2026-12-10"
+      "synced": "2026-12-11"
     },
     {
       "brand": "Everlands",
@@ -207,11 +209,12 @@
       "image": "https://media.s-bol.com/0GJoXA0qNo53/DqVOXKB/550x837.jpg",
       "ph": {
         "2026-12-09": 396.9,
-        "2026-12-10": 390.9
+        "2026-12-10": 390.9,
+        "2026-12-11": 390.9
       },
       "low_price": 390.9,
       "rating": 5.0,
-      "synced": "2026-12-10",
+      "synced": "2026-12-11",
       "prev_price": 396.9,
       "prev_date": "2026-12-09"
     },
@@ -257,11 +260,12 @@
         "2026-12-07": 100.69,
         "2026-12-08": 100.69,
         "2026-12-09": 100.69,
-        "2026-12-10": 100.69
+        "2026-12-10": 100.69,
+        "2026-12-11": 100.69
       },
       "low_price": 100.69,
       "ph_ean": "0785396531849",
-      "synced": "2026-12-10"
+      "synced": "2026-12-11"
     },
     {
       "brand": "KJ Kunstkerstbomen",
@@ -297,10 +301,11 @@
       "image": "https://media.s-bol.com/R3rX4pNm23Jq/08Xyz0L/473x840.jpg",
       "ph": {
         "2026-12-09": 299.0,
-        "2026-12-10": 299.0
+        "2026-12-10": 299.0,
+        "2026-12-11": 299.0
       },
       "low_price": 299.0,
-      "synced": "2026-12-10"
+      "synced": "2026-12-11"
     },
     {
       "brand": "Excellent Trees",
@@ -336,11 +341,12 @@
       "image": "https://media.s-bol.com/nNvWQPvLPGYP/Z6vnxz2/550x659.jpg",
       "ph": {
         "2026-12-09": 315.0,
-        "2026-12-10": 315.0
+        "2026-12-10": 315.0,
+        "2026-12-11": 315.0
       },
       "low_price": 315.0,
       "rating": 4.3,
-      "synced": "2026-12-10"
+      "synced": "2026-12-11"
     },
     {
       "brand": "KJ Kunstkerstbomen",
@@ -376,15 +382,16 @@
       "image": "https://media.s-bol.com/X8APjygkWkpm/w0R8vrX/543x840.jpg",
       "ph": {
         "2026-12-09": 399.0,
-        "2026-12-10": 399.0
+        "2026-12-10": 399.0,
+        "2026-12-11": 399.0
       },
       "low_price": 399.0,
-      "synced": "2026-12-10"
+      "synced": "2026-12-11"
     },
     {
       "brand": "Sinaopus",
       "name": "Kunstkerstboom 240 cm met 410 LED en dennenappels",
-      "price": 229.98,
+      "price": 210.92,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 3,9 van 5",
@@ -423,13 +430,14 @@
         "2026-12-07": 238.62,
         "2026-12-08": 229.98,
         "2026-12-09": 229.98,
-        "2026-12-10": 229.98
+        "2026-12-10": 229.98,
+        "2026-12-11": 210.92
       },
-      "low_price": 224.24,
+      "low_price": 210.92,
       "ph_ean": "0717931613482",
-      "synced": "2026-12-10",
-      "prev_price": 238.62,
-      "prev_date": "2026-12-07"
+      "synced": "2026-12-11",
+      "prev_price": 229.98,
+      "prev_date": "2026-12-10"
     },
     {
       "brand": "Everlands",
@@ -437,7 +445,7 @@
       "price": 219.99,
       "score": 8.2,
       "label": null,
-      "reviews": "bol-score 3,4 van 5",
+      "reviews": "bol-score 3,5 van 5",
       "oneliner": "Klassieke PVC-boom met 480 lampjes, direct leverbaar.",
       "specs": {
         "Hoogte": "240 cm",
@@ -460,7 +468,7 @@
       "ean": "8717427634184",
       "search": "Everlands Imperial Pine Kunstkerstboom 240 cm LED",
       "bol_title": "Everlands - Imperial Pine - Kunstkerstboom 240 cm hoog - Met energiezuinige LED lampjes",
-      "rating": 3.4,
+      "rating": 3.5,
       "url": "https://www.bol.com/nl/nl/p/everlands-imperial-pine-kunstkerstboom-240-cm-hoog-met-energiezuinige-led-lampjes/9200000051837947/",
       "image": "https://media.s-bol.com/J7gvyDyynMky/QWXDxPl/490x840.jpg",
       "ph": {
@@ -473,11 +481,12 @@
         "2026-12-07": 225.99,
         "2026-12-08": 219.99,
         "2026-12-09": 219.99,
-        "2026-12-10": 219.99
+        "2026-12-10": 219.99,
+        "2026-12-11": 219.99
       },
       "low_price": 219.99,
       "ph_ean": "8717427634184",
-      "synced": "2026-12-10",
+      "synced": "2026-12-11",
       "prev_price": 225.99,
       "prev_date": "2026-12-07"
     },
@@ -522,11 +531,12 @@
         "2026-12-07": 206.1,
         "2026-12-08": 206.1,
         "2026-12-09": 206.1,
-        "2026-12-10": 206.1
+        "2026-12-10": 206.1,
+        "2026-12-11": 206.1
       },
       "low_price": 206.1,
       "ph_ean": "8720983344565",
-      "synced": "2026-12-10"
+      "synced": "2026-12-11"
     }
   ],
   "wissels": [

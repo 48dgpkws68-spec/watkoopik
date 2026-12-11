@@ -62,7 +62,7 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-oliegevulde-radiator-met-thermostaat | wonen | oliegevulde radiator met thermostaat | De 10 beste oliegevulde radiatoren met thermostaat van 2026 | 🔥
 
 # weekrapport 22 nov 2026 (Black Friday-week, geen goedkope cadeaus): boxspring (24 bol-kliks), kerstbomen (41 kliks + 2 Everlands-orders), tv-cluster (~75 kliks), luchtreiniger (Philips-order + Search Console), dekbedden (21 kliks). Boxspring-regels hierheen verplaatst, niets verwijderd.
-[ ] beste-elektrische-boxspring | slapen | elektrische boxspring | De 10 beste elektrische boxsprings van 2026 | 🛏️
+[x] beste-elektrische-boxspring | slapen | elektrische boxspring | De 10 beste elektrische boxsprings van 2026 | 🛏️
 [x] beste-boxspring-180x200 | slapen | boxspring 180x200 | De 10 beste boxsprings van 180x200 van 2026 | 🛏️
 [x] beste-qled-tv-onder-500-euro | elektronica | qled tv | De 10 beste QLED-tv's onder 500 euro van 2026 | 📺
 [x] beste-qled-tv-55-inch | elektronica | qled tv 55 inch | De 10 beste QLED-tv's van 55 inch van 2026 | 📺
@@ -506,3 +506,6 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-kunstkerstboom-met-verlichting-240-cm-onder-300-euro | kerst | kunstkerstboom met verlichting 240 cm | Beste kunstkerstboom met verlichting 240 cm onder 300 euro 2026 | 🎄 (google_wacht)
 [x] beste-elektrische-deken-1-persoons | slapen | elektrische deken 1 persoons | Beste elektrische deken 1 persoons 2026 | 🛏️ (google_wacht)
 [x] beste-verstelbare-halterset | sport | verstelbare halterset | Beste verstelbare halterset 2026 | 🏋️ (google_wacht)
+[x] beste-roeitrainer-inklapbaar | sport | inklapbare roeitrainer | Beste inklapbare roeitrainer 2026 | 🚣
+[x] beste-crosstrainer-klein | sport | kleine crosstrainer | Beste kleine crosstrainer voor thuis 2026 | 🏃
+[x] beste-luchtontvochtiger-kelder | wonen | luchtontvochtiger kelder | Beste luchtontvochtiger voor kelder en kruipruimte 2026 | 💧

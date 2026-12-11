@@ -54,12 +54,13 @@
       "url": "https://www.bol.com/nl/nl/p/duux-snooze-fleece-elektrisch-onderdeken-6-standen-90x200-cm/9300000244513076/",
       "image": "https://media.s-bol.com/m5RmyB1K64ZO/GZNwvMr/550x404.jpg",
       "ph": {
-        "2026-12-10": 97.95
+        "2026-12-10": 97.95,
+        "2026-12-11": 97.95
       },
       "low_price": 97.95,
       "ph_ean": "8716164983913",
       "rating": 4.7,
-      "synced": "2026-12-10"
+      "synced": "2026-12-11"
     },
     {
       "brand": "Duux",
@@ -92,12 +93,13 @@
       "url": "https://www.bol.com/nl/nl/p/duux-snooze-bamboo-elektrisch-onderdeken-6-standen-90x200-cm/9300000244513081/",
       "image": "https://media.s-bol.com/n1Q0ODy4Myr4/Z4EZY8E/550x384.jpg",
       "ph": {
-        "2026-12-10": 119.0
+        "2026-12-10": 119.0,
+        "2026-12-11": 119.0
       },
       "low_price": 119.0,
       "ph_ean": "8716164984033",
       "rating": 4.7,
-      "synced": "2026-12-10"
+      "synced": "2026-12-11"
     },
     {
       "brand": "Inventum",
@@ -130,17 +132,18 @@
       "url": "https://www.bol.com/nl/nl/p/inventum-hn197v-elektrische-onderdeken-160x80-cm-wit/9200000008138180/",
       "image": "https://media.s-bol.com/Jp0Z5OzOgQ1v/zmz9YKY/550x539.jpg",
       "ph": {
-        "2026-12-10": 74.52
+        "2026-12-10": 74.52,
+        "2026-12-11": 74.52
       },
       "low_price": 74.52,
       "ph_ean": "8712876020793",
       "rating": 4.0,
-      "synced": "2026-12-10"
+      "synced": "2026-12-11"
     },
     {
       "brand": "Inventum",
       "name": "HN136i onderdeken 150 x 80 cm met warme voeten",
-      "price": 57.99,
+      "price": 52.14,
       "ean": "8712876020786",
       "score": 8.6,
       "label": null,
@@ -168,12 +171,15 @@
       "url": "https://www.bol.com/nl/nl/p/inventum-hn136i-elektrische-onderdeken-150x80-cm-lichtblauw/9200000008138196/",
       "image": "https://media.s-bol.com/gow53MJkoARk/8qNOWE2/550x540.jpg",
       "ph": {
-        "2026-12-10": 57.99
+        "2026-12-10": 57.99,
+        "2026-12-11": 52.14
       },
-      "low_price": 57.99,
+      "low_price": 52.14,
       "ph_ean": "8712876020786",
       "rating": 4.4,
-      "synced": "2026-12-10"
+      "synced": "2026-12-11",
+      "prev_price": 57.99,
+      "prev_date": "2026-12-10"
     },
     {
       "brand": "Beurer",
@@ -206,12 +212,13 @@
       "url": "https://www.bol.com/nl/nl/p/beurer-electrisch-onderdeken-ub90/9200000010233625/",
       "image": "https://media.s-bol.com/ggXQ37wWvWK9/7LO68oG/550x518.jpg",
       "ph": {
-        "2026-12-10": 69.99
+        "2026-12-10": 69.99,
+        "2026-12-11": 69.99
       },
       "low_price": 69.99,
       "ph_ean": "4211125370008",
       "rating": 3.6,
-      "synced": "2026-12-10"
+      "synced": "2026-12-11"
     },
     {
       "brand": "Inventum",
@@ -244,17 +251,18 @@
       "url": "https://www.bol.com/nl/nl/p/inventum-hn135-elektrische-onderdeken-150x80-cm-lichtblauw/9200000008138144/",
       "image": "https://media.s-bol.com/mxDwVEnQEp6A/66N2YnL/550x540.jpg",
       "ph": {
-        "2026-12-10": 42.35
+        "2026-12-10": 42.35,
+        "2026-12-11": 42.35
       },
       "low_price": 42.35,
       "ph_ean": "8712876020762",
       "rating": 4.5,
-      "synced": "2026-12-10"
+      "synced": "2026-12-11"
     },
     {
       "brand": "Medisana",
       "name": "HU 665 onderdeken 150 x 80 cm",
-      "price": 32.0,
+      "price": 31.4,
       "ean": "4015588602177",
       "score": 8.1,
       "label": null,
@@ -282,17 +290,20 @@
       "url": "https://www.bol.com/nl/nl/p/medisana-hu-665-wasbare-elektrische-onderdeken-okotex/9200000032168001/",
       "image": "https://media.s-bol.com/oW6PY4jBWDVK/1wEVz9Z/550x425.jpg",
       "ph": {
-        "2026-12-10": 32.0
+        "2026-12-10": 32.0,
+        "2026-12-11": 31.4
       },
-      "low_price": 32.0,
+      "low_price": 31.4,
       "ph_ean": "4015588602177",
       "rating": 4.2,
-      "synced": "2026-12-10"
+      "synced": "2026-12-11",
+      "prev_price": 32.0,
+      "prev_date": "2026-12-10"
     },
     {
       "brand": "Auronic",
       "name": "Onderdeken 150 x 80 cm met timer",
-      "price": 24.99,
+      "price": 23.99,
       "ean": "8720195255475",
       "score": 8.3,
       "label": null,
@@ -320,12 +331,15 @@
       "url": "https://www.bol.com/nl/nl/p/auronic-elektrische-onderdeken-1-persoons-150x80cm-met-hoekelastieken-wit/9200000119785013/",
       "image": "https://media.s-bol.com/KGqGroNEoREx/yxxZxW/550x559.jpg",
       "ph": {
-        "2026-12-10": 24.99
+        "2026-12-10": 24.99,
+        "2026-12-11": 23.99
       },
-      "low_price": 24.99,
+      "low_price": 23.99,
       "ph_ean": "8720195255475",
       "rating": 4.3,
-      "synced": "2026-12-10"
+      "synced": "2026-12-11",
+      "prev_price": 24.99,
+      "prev_date": "2026-12-10"
     },
     {
       "brand": "Tomado",
@@ -358,12 +372,13 @@
       "url": "https://www.bol.com/nl/nl/p/tomado-teb1510w-elektrische-deken-warmtedeken-1-persoons-150-x-80-cm/9300000197506708/",
       "image": "https://media.s-bol.com/gz3nP8AnZZOj/91o763B/550x581.jpg",
       "ph": {
-        "2026-12-10": 24.99
+        "2026-12-10": 24.99,
+        "2026-12-11": 24.99
       },
       "low_price": 24.99,
       "ph_ean": "8712876501957",
       "rating": 4.2,
-      "synced": "2026-12-10"
+      "synced": "2026-12-11"
     },
     {
       "brand": "Beurer",
@@ -396,12 +411,13 @@
       "url": "https://www.bol.com/nl/nl/p/beurer-ts-17-elektrische-onderdeken-3-temperatuurstanden-zacht-fleece-wasbaar/9300000193099734/",
       "image": "https://media.s-bol.com/xKQ47x3yBG6n/36g0j2r/550x550.jpg",
       "ph": {
-        "2026-12-10": 21.99
+        "2026-12-10": 21.99,
+        "2026-12-11": 21.99
       },
       "low_price": 21.99,
       "ph_ean": "4211125300838",
       "rating": 4.4,
-      "synced": "2026-12-10"
+      "synced": "2026-12-11"
     }
   ],
   "guide": [

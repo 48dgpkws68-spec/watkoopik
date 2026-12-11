@@ -2599,7 +2599,7 @@
  },
  "beste-tv-onder-300-euro": {
   "start": "2026-11-02",
-  "n": 10,
+  "n": 9,
   "events": [
    {
     "d": "2026-11-03",
@@ -2666,24 +2666,24 @@
     "paar": true,
     "waarom": "kwam boven de prijsgrens van deze gids",
     "bron": "data"
+   },
+   {
+    "d": "2026-12-10",
+    "t": "weg",
+    "uit": "Hisense 43A7Q"
    }
   ],
-  "_tot": "5765275178004783513364a4e6101be5f04d3361",
+  "_tot": "b5d9eb7b6419d974fdcef7f80a436d74ebc68490",
   "_ps": [
    {
     "brand": "Hisense",
-    "name": "43A7Q",
-    "ean": "6942351420189"
+    "name": "43A6S",
+    "ean": "6942351430102"
    },
    {
     "brand": "CHiQ",
     "name": "L43QST",
     "ean": "8592344206047"
-   },
-   {
-    "brand": "Hisense",
-    "name": "43A6S",
-    "ean": "6942351430102"
    },
    {
     "brand": "CHiQ",

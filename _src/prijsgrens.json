@@ -1,18 +1,6 @@
 {
- "datum": "2026-12-10",
+ "datum": "2026-12-11",
  "overtreders": [
-  {
-   "slug": "beste-cadeau-voor-haar-onder-50-euro",
-   "grens": 50,
-   "plek": 8,
-   "product": "Stanley Quencher H2.0 FlowState Tumbler 1,18 l Ash",
-   "prijs": 56.99,
-   "ean": "1210001965416",
-   "laagste_30d": 41.43,
-   "dagen_boven": 2,
-   "dagen_gemeten": 29,
-   "reden": "boven grens"
-  },
   {
    "slug": "beste-hometrainer-onder-300-euro",
    "grens": 300,
@@ -21,8 +9,8 @@
    "prijs": 317.0,
    "ean": "8721082449649",
    "laagste_30d": 297.0,
-   "dagen_boven": 2,
-   "dagen_gemeten": 8,
+   "dagen_boven": 3,
+   "dagen_gemeten": 9,
    "reden": "boven grens"
   },
   {
@@ -33,8 +21,20 @@
    "prijs": 109.0,
    "ean": "8717591881742",
    "laagste_30d": 97.0,
-   "dagen_boven": 2,
-   "dagen_gemeten": 10,
+   "dagen_boven": 3,
+   "dagen_gemeten": 11,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-kunstkerstboom-210-cm-onder-100-euro",
+   "grens": 100,
+   "plek": 5,
+   "product": "Triumph Tree Forrester 215 cm",
+   "prijs": 100.95,
+   "ean": "8718861510645",
+   "laagste_30d": 69.99,
+   "dagen_boven": 3,
+   "dagen_gemeten": 13,
    "reden": "boven grens"
   },
   {
@@ -45,8 +45,8 @@
    "prijs": 109.0,
    "ean": "8717591881742",
    "laagste_30d": 97.0,
-   "dagen_boven": 2,
-   "dagen_gemeten": 4,
+   "dagen_boven": 3,
+   "dagen_gemeten": 5,
    "reden": "boven grens"
   },
   {
@@ -57,8 +57,8 @@
    "prijs": 758.0,
    "ean": "0195950851823",
    "laagste_30d": 695.0,
-   "dagen_boven": 4,
-   "dagen_gemeten": 24,
+   "dagen_boven": 5,
+   "dagen_gemeten": 25,
    "reden": "boven grens"
   },
   {
@@ -69,8 +69,8 @@
    "prijs": 1099.0,
    "ean": "8806097979586",
    "laagste_30d": 749.0,
-   "dagen_boven": 3,
-   "dagen_gemeten": 17,
+   "dagen_boven": 4,
+   "dagen_gemeten": 18,
    "reden": "boven grens"
   },
   {
@@ -81,8 +81,20 @@
    "prijs": 219.99,
    "ean": "6936905901163",
    "laagste_30d": 139.99,
-   "dagen_boven": 3,
-   "dagen_gemeten": 10,
+   "dagen_boven": 4,
+   "dagen_gemeten": 11,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-sinterklaascadeau-onder-50-euro",
+   "grens": 50,
+   "plek": 6,
+   "product": "Rituals The Ritual of Sakura Giftset Medium",
+   "prijs": 55.95,
+   "ean": "8719134202038",
+   "laagste_30d": 34.1,
+   "dagen_boven": 1,
+   "dagen_gemeten": 33,
    "reden": "boven grens"
   },
   {
@@ -93,8 +105,8 @@
    "prijs": 309.99,
    "ean": "8806097072829",
    "laagste_30d": 259.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 16,
+   "dagen_boven": 2,
+   "dagen_gemeten": 17,
    "reden": "boven grens"
   },
   {
@@ -105,8 +117,8 @@
    "prijs": 205.99,
    "ean": "8806097642671",
    "laagste_30d": 185.99,
-   "dagen_boven": 5,
-   "dagen_gemeten": 17,
+   "dagen_boven": 6,
+   "dagen_gemeten": 18,
    "reden": "boven grens"
   },
   {
@@ -117,8 +129,8 @@
    "prijs": 301.09,
    "ean": "0840493617213",
    "laagste_30d": 239.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 27,
+   "dagen_boven": 2,
+   "dagen_gemeten": 28,
    "reden": "boven grens"
   },
   {
@@ -129,8 +141,8 @@
    "prijs": 309.99,
    "ean": "8806097072829",
    "laagste_30d": 233.03,
-   "dagen_boven": 1,
-   "dagen_gemeten": 45,
+   "dagen_boven": 2,
+   "dagen_gemeten": 46,
    "reden": "boven grens"
   },
   {
@@ -138,11 +150,23 @@
    "grens": 400,
    "plek": 1,
    "product": "Samsung Galaxy A57 5G 128GB",
-   "prijs": 409.0,
+   "prijs": 402.0,
    "ean": "8806099028305",
    "laagste_30d": 352.99,
-   "dagen_boven": 3,
-   "dagen_gemeten": 15,
+   "dagen_boven": 4,
+   "dagen_gemeten": 16,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-smartphone-onder-400-euro",
+   "grens": 400,
+   "plek": 6,
+   "product": "Honor 600 5G 8/256GB",
+   "prijs": 408.9,
+   "ean": "6936520895175",
+   "laagste_30d": 386.98,
+   "dagen_boven": 2,
+   "dagen_gemeten": 16,
    "reden": "boven grens"
   },
   {
@@ -162,35 +186,11 @@
    "grens": 200,
    "plek": 8,
    "product": "Bosch Flexxo Serie 4 BBH3ALL28",
-   "prijs": 201.0,
+   "prijs": 202.0,
    "ean": "4242005278473",
    "laagste_30d": 183.09,
-   "dagen_boven": 1,
-   "dagen_gemeten": 4,
-   "reden": "boven grens"
-  },
-  {
-   "slug": "beste-tech-cadeau-onder-100-euro",
-   "grens": 100,
-   "plek": 6,
-   "product": "Fitbit Inspire 3",
-   "prijs": 109.0,
-   "ean": "0810073610088",
-   "laagste_30d": 87.95,
-   "dagen_boven": 1,
-   "dagen_gemeten": 3,
-   "reden": "boven grens"
-  },
-  {
-   "slug": "beste-tv-55-inch-onder-500-euro",
-   "grens": 500,
-   "plek": 9,
-   "product": "Philips 55PQS7801/12",
-   "prijs": 504.14,
-   "ean": "8718863051672",
-   "laagste_30d": 452.54,
    "dagen_boven": 2,
-   "dagen_gemeten": 10,
+   "dagen_gemeten": 5,
    "reden": "boven grens"
   },
   {
@@ -201,8 +201,8 @@
    "prijs": 718.08,
    "ean": "8718863046333",
    "laagste_30d": 591.0,
-   "dagen_boven": 3,
-   "dagen_gemeten": 6,
+   "dagen_boven": 4,
+   "dagen_gemeten": 7,
    "reden": "boven grens"
   },
   {
@@ -213,8 +213,8 @@
    "prijs": 639.0,
    "ean": "8806096340394",
    "laagste_30d": 529.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 16,
+   "dagen_boven": 2,
+   "dagen_gemeten": 17,
    "reden": "boven grens"
   },
   {
@@ -222,11 +222,11 @@
    "grens": 50,
    "plek": 7,
    "product": "Nedis SmartLife Video Deurbel Full HD",
-   "prijs": 50.44,
+   "prijs": 53.35,
    "ean": "5412810470006",
    "laagste_30d": 49.3,
-   "dagen_boven": 5,
-   "dagen_gemeten": 8,
+   "dagen_boven": 6,
+   "dagen_gemeten": 9,
    "reden": "boven grens"
   },
   {
@@ -237,20 +237,8 @@
    "prijs": 615.0,
    "ean": "4242005471188",
    "laagste_30d": 479.0,
-   "dagen_boven": 6,
-   "dagen_gemeten": 9,
-   "reden": "boven grens"
-  },
-  {
-   "slug": "beste-warmtepompdroger-onder-600-euro",
-   "grens": 600,
-   "plek": 4,
-   "product": "Samsung DV9UDG52A0AHEN",
-   "prijs": 626.05,
-   "ean": "8806097064763",
-   "laagste_30d": 577.99,
-   "dagen_boven": 1,
-   "dagen_gemeten": 9,
+   "dagen_boven": 7,
+   "dagen_gemeten": 10,
    "reden": "boven grens"
   }
  ]

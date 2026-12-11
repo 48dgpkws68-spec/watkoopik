@@ -54,17 +54,18 @@
       "url": "https://www.bol.com/nl/nl/p/elektrische-kachel/9300000386418553/",
       "image": "https://media.s-bol.com/7P9oVomzEWYw/k2R1K0N/550x550.jpg",
       "ph": {
-        "2026-12-10": 39.99
+        "2026-12-10": 39.99,
+        "2026-12-11": 39.99
       },
       "low_price": 39.99,
       "ph_ean": "8720989002797",
       "rating": 4.8,
-      "synced": "2026-12-10"
+      "synced": "2026-12-11"
     },
     {
       "brand": "Eurom",
       "name": "VK 2002",
-      "price": 21.29,
+      "price": 22.75,
       "score": 8.3,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,3 van 5",
@@ -94,12 +95,15 @@
       "url": "https://www.bol.com/nl/nl/p/eurom-vk-2002-ventilatorkachel/9200000009584927/",
       "image": "https://media.s-bol.com/q9W1G9OPL5PG/zRONwY/550x715.jpg",
       "ph": {
-        "2026-12-10": 21.29
+        "2026-12-10": 21.29,
+        "2026-12-11": 22.75
       },
       "low_price": 21.29,
       "ph_ean": "8713415350265",
       "rating": 4.3,
-      "synced": "2026-12-10"
+      "synced": "2026-12-11",
+      "prev_price": 21.29,
+      "prev_date": "2026-12-10"
     },
     {
       "brand": "HeatSense",
@@ -133,12 +137,13 @@
       "url": "https://www.bol.com/nl/nl/p/heatsense-heater-elektrische-kachel-en-ventilator-2-in-1-heater-1500w-ventilatorkachel-verstelbare-temperatuur-electrische-keramische-kachel-met-stoffilter-winter-en-zomer-camping-zwart/9300000260080587/",
       "image": "https://media.s-bol.com/YKVpZ52ElKWY/zmM5ZgY/550x550.jpg",
       "ph": {
-        "2026-12-10": 49.95
+        "2026-12-10": 49.95,
+        "2026-12-11": 49.95
       },
       "low_price": 49.95,
       "ph_ean": "8721325067289",
       "rating": 4.5,
-      "synced": "2026-12-10"
+      "synced": "2026-12-11"
     },
     {
       "brand": "Auronic",
@@ -172,12 +177,13 @@
       "url": "https://www.bol.com/nl/nl/p/auronic-elektrische-convectorkachel-750-1250-2000-watt-verstelbare-thermostaat-zwart/9300000116390823/",
       "image": "https://media.s-bol.com/NKWxmjrpXrE2/L5MmlD/550x453.jpg",
       "ph": {
-        "2026-12-10": 32.99
+        "2026-12-10": 32.99,
+        "2026-12-11": 32.99
       },
       "low_price": 32.99,
       "ph_ean": "8720195255628",
       "rating": 4.3,
-      "synced": "2026-12-10"
+      "synced": "2026-12-11"
     },
     {
       "brand": "Tristar",
@@ -211,17 +217,18 @@
       "url": "https://www.bol.com/nl/nl/p/tristar-ka-5911-convector-kachel-1500-watt-ideaal-voor-op-de-camping/9200000008135746/",
       "image": "https://media.s-bol.com/gq1WlAnVkDzr/R6DP8NL/550x410.jpg",
       "ph": {
-        "2026-12-10": 24.99
+        "2026-12-10": 24.99,
+        "2026-12-11": 24.99
       },
       "low_price": 24.99,
       "ph_ean": "8713016059116",
       "rating": 4.2,
-      "synced": "2026-12-10"
+      "synced": "2026-12-11"
     },
     {
       "brand": "VONROC",
       "name": "Straalkachel keramisch 2000W",
-      "price": 37.95,
+      "price": 36.95,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -250,12 +257,15 @@
       "url": "https://www.bol.com/nl/nl/p/vonroc-elektrische-kachel-straalkachel-ventilatorkachel-keramisch-3-standen-1000w-2000w-ventilator-voor-ruimten-tot-20m2-groen/9200000121571402/",
       "image": "https://media.s-bol.com/BBD3LqMBnAJo/550x492.jpg",
       "ph": {
-        "2026-12-10": 37.95
+        "2026-12-10": 37.95,
+        "2026-12-11": 36.95
       },
-      "low_price": 37.95,
+      "low_price": 36.95,
       "ph_ean": "8717479083374",
       "rating": 4.5,
-      "synced": "2026-12-10"
+      "synced": "2026-12-11",
+      "prev_price": 37.95,
+      "prev_date": "2026-12-10"
     },
     {
       "brand": "Ateroll",
@@ -289,17 +299,18 @@
       "url": "https://www.bol.com/nl/nl/p/ateroll-elektrische-kachel-3-standen-1500w-heater-keramische-kachel-ventilatorkachel-elektrische-kachel-met-led-indicatie-roterend-zwart/9300000390689660/",
       "image": "https://media.s-bol.com/vGYAOZZg6xR8/OgyOllY/550x618.jpg",
       "ph": {
-        "2026-12-10": 39.99
+        "2026-12-10": 39.99,
+        "2026-12-11": 39.99
       },
       "low_price": 39.99,
       "ph_ean": "0788856597515",
       "rating": 4.6,
-      "synced": "2026-12-10"
+      "synced": "2026-12-11"
     },
     {
       "brand": "Eurom",
       "name": "Straalkachel badkamer IP24",
-      "price": 37.29,
+      "price": 37.89,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -328,12 +339,15 @@
       "url": "https://www.bol.com/nl/nl/p/eurom-straalkachel-geschikt-voor-badkamer/9200000082705000/",
       "image": "https://media.s-bol.com/YyrrpvB1LQD2/550x186.jpg",
       "ph": {
-        "2026-12-10": 37.29
+        "2026-12-10": 37.29,
+        "2026-12-11": 37.89
       },
       "low_price": 37.29,
       "ph_ean": "8713415351224",
       "rating": 4.6,
-      "synced": "2026-12-10"
+      "synced": "2026-12-11",
+      "prev_price": 37.29,
+      "prev_date": "2026-12-10"
     },
     {
       "brand": "Blokker",
@@ -367,12 +381,13 @@
       "url": "https://www.bol.com/nl/nl/p/blokker-ventilator-kachel-2000w-20-m-2-temperatuur-instellingen-regelbare-thermostaat-indicatielampje-ventilatiefunctie-omvalbeveiliging-ip21-fh-111910-4-wit/9300000252665167/",
       "image": "https://media.s-bol.com/3NmolKk735QR/y8NjY9V/550x681.jpg",
       "ph": {
-        "2026-12-10": 24.99
+        "2026-12-10": 24.99,
+        "2026-12-11": 24.99
       },
       "low_price": 24.99,
       "ph_ean": "8718827397693",
       "rating": 4.5,
-      "synced": "2026-12-10"
+      "synced": "2026-12-11"
     },
     {
       "brand": "Vulpes Goods",
@@ -406,12 +421,13 @@
       "url": "https://www.bol.com/nl/nl/p/vulpes-goods-tech-elektrische-kachel-pro-elektrische-verwarming-voor-binnen-ventilatorkachel-2-standen-1200w-led-indicatie-wit-incl-schoonmaakdoek-e-book/9300000128085951/",
       "image": "https://media.s-bol.com/B03KNr05gBRQ/P1661An/550x546.jpg",
       "ph": {
-        "2026-12-10": 29.95
+        "2026-12-10": 29.95,
+        "2026-12-11": 29.95
       },
       "low_price": 29.95,
       "ph_ean": "8720828099353",
       "rating": 4.2,
-      "synced": "2026-12-10"
+      "synced": "2026-12-11"
     }
   ],
   "guide": [
