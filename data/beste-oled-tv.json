@@ -14,10 +14,10 @@
   ],
   "ico": "📺",
   "color": "#3b4a8c",
-  "updated": "2026-11-27",
+  "updated": "2026-12-11",
   "reviews_total": "4.800",
-  "intro": "Een OLED tv geeft echt zwart, oneindig contrast en kijkhoeken waar een gewone led-tv niet aan kan tippen. Het aanbod is in 2026 groter dan ooit: van betaalbare instapmodellen rond de 700 euro tot heldere QD-OLED toppers voor een lichte woonkamer. Wij vergeleken de modellen die nu bij bol te koop zijn op helderheid, verversingssnelheid, gamefuncties, smart-tv-systeem en wat kopers na maanden kijken melden. Dit zijn de tien beste keuzes.",
-  "verdict": "De LG C5 is de beste OLED tv voor de meeste mensen: helder genoeg voor de woonkamer, 144 Hz met vier HDMI 2.1-poorten voor gamers en een scherpe prijs. Wil je zo voordelig mogelijk OLED kijken, dan is de LG B5 de beste prijs-kwaliteit. Zoek je het allerbeste beeld in een lichte kamer, dan levert de Samsung S95H met zijn matte QD-OLED-scherm de meeste helderheid zonder reflecties.",
+  "intro": "Een OLED tv geeft echt zwart, oneindig contrast en kijkhoeken waar een gewone led-tv niet aan kan tippen. Het aanbod is in 2026 groter dan ooit: van betaalbare instapmodellen rond de 900 euro tot heldere QD-OLED toppers voor een lichte woonkamer. Wij vergeleken de modellen die nu bij bol te koop zijn op helderheid, verversingssnelheid, gamefuncties, smart-tv-systeem en wat kopers na maanden kijken melden. Dit zijn de tien beste keuzes.",
+  "verdict": "De LG C5 is de beste OLED tv voor de meeste mensen: helder genoeg voor de woonkamer, 144 Hz met vier HDMI 2.1-poorten voor gamers en een scherpe prijs. Wil je zo voordelig mogelijk OLED kijken, dan is de Philips 55OLED808 met Ambilight de beste prijs-kwaliteit. Zoek je het allerbeste beeld in een lichte kamer, dan levert de Samsung S95H met zijn matte QD-OLED-scherm de meeste helderheid zonder reflecties.",
   "products": [
     {
       "brand": "LG",
@@ -46,7 +46,7 @@
         "Geen DTS-ondersteuning via de ingebouwde apps"
       ],
       "ideal": "Wie één tv wil voor films, series en gamen zonder topbedrag uit te geven.",
-      "text": "De C-serie van LG is al jaren de OLED waar andere merken zich aan meten en de C5 zet die lijn voort. Het evo-paneel haalt een hogere piekhelderheid dan de goedkopere B-serie, waardoor HDR-films en sport overdag beter overeind blijven. De α9-processor van de achtste generatie schaalt oude zenders en YouTube-video's netjes op naar 4K zonder dat het beeld kunstmatig scherp oogt.\n\nVoor gamers is dit een van de sterkste keuzes in deze lijst. Alle vier HDMI-poorten ondersteunen HDMI 2.1, met 4K tot 144 Hz, VRR en ALLM. Je sluit dus een PlayStation 5, Xbox en gaming-pc tegelijk aan zonder te wisselen. Het webOS-systeem is snel en heeft alle grote apps zoals Netflix, Disney+, Videoland en NPO Start. Kopers op bol noemen vooral het diepe zwart en de vloeiende beweging als pluspunten. Het enige echte minpunt: in een kamer met veel direct zonlicht moet hij het afleggen tegen de duurdere QD-OLED-modellen.",
+      "text": "De C-serie van LG is al jaren de OLED waar andere merken zich aan meten en de C5 zet die lijn voort. Het evo-paneel haalt een hogere piekhelderheid dan een gewoon OLED-paneel, waardoor HDR-films en sport overdag beter overeind blijven. De α9-processor van de achtste generatie schaalt oude zenders en YouTube-video's netjes op naar 4K zonder dat het beeld kunstmatig scherp oogt.\n\nVoor gamers is dit een van de sterkste keuzes in deze lijst. Alle vier HDMI-poorten ondersteunen HDMI 2.1, met 4K tot 144 Hz, VRR en ALLM. Je sluit dus een PlayStation 5, Xbox en gaming-pc tegelijk aan zonder te wisselen. Het webOS-systeem is snel en heeft alle grote apps zoals Netflix, Disney+, Videoland en NPO Start. Kopers op bol noemen vooral het diepe zwart en de vloeiende beweging als pluspunten. Het enige echte minpunt: in een kamer met veel direct zonlicht moet hij het afleggen tegen de duurdere QD-OLED-modellen.",
       "ean": "8806096361924",
       "bol_title": "LG C5 OLED55C56LB - 55 inch - 4K OLED Evo - 2025 - Smart TV",
       "url": "https://www.bol.com/nl/nl/p/lg-c5-oled55c56lb-55-inch-4k-oled-evo-2025/9300000229413535/",
@@ -116,91 +116,43 @@
       "rating": 4.8
     },
     {
-      "brand": "LG",
-      "name": "B5 OLED55B56LA 55 inch",
-      "price": 799.0,
+      "brand": "Philips",
+      "name": "55OLED808 55 inch",
+      "price": 899.0,
       "score": 9.0,
       "label": "Beste prijs-kwaliteit",
-      "reviews": "bol-score 5,0 van 5",
-      "oneliner": "Volwaardige OLED met 120 Hz voor een middenklasseprijs.",
+      "reviews": "bol-score 4,8 van 5",
+      "oneliner": "OLED met Ambilight en Google TV voor een middenklasseprijs.",
       "specs": {
         "Formaat": "55 inch",
-        "Paneel": "WOLED",
+        "Paneel": "OLED",
         "Verversing": "120 Hz",
-        "HDMI 2.1": "2 poorten",
+        "HDMI 2.1": "ja, met VRR",
         "Dolby Vision": "ja",
-        "Stroomverbruik (SDR)": "77 W · klasse F (EU-label)"
+        "Stroomverbruik (SDR)": "83 W · klasse G (EU-label)"
       },
       "pros": [
-        "OLED-contrast voor de prijs van een betere led-tv",
+        "OLED-contrast en Ambilight voor 899 euro",
         "120 Hz met VRR voor PlayStation 5 en Xbox",
-        "Zelfde webOS-systeem als de duurdere modellen"
+        "Google TV met alle grote Nederlandse apps"
       ],
       "cons": [
         "Lagere helderheid dan de C5",
-        "Slechts twee HDMI 2.1-poorten"
+        "Model uit 2023 met energieklasse G"
       ],
       "ideal": "Wie overstapt van een led-tv en voor zo weinig mogelijk geld echt OLED-beeld wil.",
-      "text": "De LG B5 is de goedkoopste manier om een 55 inch OLED van een topmerk in huis te halen. Je krijgt hetzelfde perfecte zwart en dezelfde brede kijkhoek als bij de duurdere modellen. Het verschil zit in de helderheid: het paneel zonder evo-laag is wat minder fel, wat je vooral merkt bij HDR-content overdag. In een normaal verlichte woonkamer of 's avonds is dat verschil klein.\n\nVoor gamen is de B5 prima uitgerust met 4K bij 120 Hz, VRR en een lage inputvertraging. Twee van de vier HDMI-poorten zijn volwaardig HDMI 2.1, genoeg voor een console en een soundbar met eARC. De α8-processor is iets eenvoudiger dan die van de C5, maar schaalt Full HD-zenders netjes op. Op bol krijgt hij hoge waarderingen, waarbij kopers vooral de prijs ten opzichte van het beeld prijzen. Wil je het maximale uit HDR halen, dan is de C5 de moeite van de meerprijs waard.",
-      "ean": "8806096360576",
-      "bol_title": "LG B5 OLED55B56LA - 55 inch - 4K OLED - 2025 - Smart TV",
-      "url": "https://www.bol.com/nl/nl/p/lg-b5-oled55b56la-55-inch-4k-oled-2025/9300000229178469/",
-      "image": "https://media.s-bol.com/oryjWjxALw2k/jRjPLg4/550x349.jpg",
-      "synced": "2026-12-11",
+      "text": "De Philips 55OLED808 is nu de goedkoopste manier om een 55 inch OLED van een topmerk in huis te halen: 899 euro bij bol. Het is een model uit 2023, maar je krijgt hetzelfde perfecte zwart en dezelfde brede kijkhoek als bij de duurdere modellen. Daar komt Ambilight bij: leds achter het scherm laten de muur meekleuren met het beeld, waardoor het scherm groter oogt. Het verschil met de C5 zit in de helderheid. Het paneel is minder fel, wat je vooral merkt bij HDR overdag.\n\nVoor gamen noemt bol HDMI 2.1, 120 Hz en VRR met G-Sync en FreeSync, genoeg voor een PlayStation 5 of Xbox. De P5-processor met AI schaalt gewone zenders netjes op naar 4K. Dolby Vision en Dolby Atmos zijn aanwezig en het geluid komt uit vier speakers van samen 40 watt. Google TV heeft alle grote Nederlandse apps. De bol-score is 4,8 van 5. Wil je het maximale uit HDR halen, dan is de C5 de 100 euro meerprijs waard.",
+      "ean": "8718863037133",
+      "bol_title": "Philips 55OLED808 - 55 inch - 4K OLED - 2023",
+      "url": "https://www.bol.com/nl/nl/p/philips-55oled808-55-inch-4k-oled-2023/9300000151396963/",
+      "image": "https://media.s-bol.com/mVr827JWkXpR/rA5mKp/550x347.jpg",
       "ph": {
-        "2026-10-13": 849.0,
-        "2026-10-14": 849.0,
-        "2026-10-15": 849.0,
-        "2026-10-16": 849.0,
-        "2026-10-17": 849.0,
-        "2026-10-18": 849.0,
-        "2026-10-19": 849.0,
-        "2026-10-20": 849.0,
-        "2026-10-21": 849.0,
-        "2026-10-23": 849.0,
-        "2026-10-24": 849.0,
-        "2026-10-25": 849.0,
-        "2026-10-26": 849.0,
-        "2026-10-27": 849.0,
-        "2026-10-28": 849.0,
-        "2026-10-29": 849.0,
-        "2026-10-30": 849.0,
-        "2026-10-31": 849.0,
-        "2026-11-01": 849.0,
-        "2026-11-02": 849.0,
-        "2026-11-03": 849.0,
-        "2026-11-04": 826.5,
-        "2026-11-05": 799.0,
-        "2026-11-06": 799.0,
-        "2026-11-07": 799.0,
-        "2026-11-08": 799.0,
-        "2026-11-09": 799.0,
-        "2026-11-10": 799.0,
-        "2026-11-11": 799.0,
-        "2026-11-12": 799.0,
-        "2026-11-13": 799.0,
-        "2026-11-14": 799.0,
-        "2026-11-16": 799.0,
-        "2026-11-17": 799.0,
-        "2026-11-18": 799.0,
-        "2026-11-19": 799.0,
-        "2026-11-20": 799.0,
-        "2026-11-21": 799.0,
-        "2026-11-22": 799.0,
-        "2026-11-23": 799.0,
-        "2026-11-24": 799.0,
-        "2026-11-25": 799.0,
-        "2026-11-26": 799.0,
-        "2026-11-27": 799.0,
-        "2026-11-28": 799.0,
-        "2026-11-29": 799.0,
-        "2026-11-30": 799.0
+        "2026-12-11": 899.0
       },
-      "low_price": 799.0,
-      "prev_price": 826.5,
-      "prev_date": "2026-11-04",
-      "ph_ean": "8806096360576",
-      "rating": 5.0
+      "low_price": 899.0,
+      "ph_ean": "8718863037133",
+      "rating": 4.8,
+      "synced": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -639,66 +591,45 @@
       "ph_ean": "8806099124212"
     },
     {
-      "brand": "LG",
-      "name": "C5 OLED42C54LA 42 inch",
-      "price": 749.0,
+      "brand": "Philips",
+      "name": "42OLED811 42 inch",
+      "price": 1099.0,
       "score": 8.6,
-      "reviews": "bol-score 4,8 van 5",
-      "oneliner": "Kleine OLED met 144 Hz, ideaal voor een slaapkamer of als gamescherm.",
+      "reviews": "bol-score 5,0 van 5",
+      "oneliner": "Kleine OLED met Ambilight, voor een slaapkamer of als gamescherm.",
       "specs": {
         "Formaat": "42 inch",
-        "Paneel": "OLED Evo",
-        "Verversing": "144 Hz",
-        "HDMI 2.1": "ja",
-        "Dolby Vision": "ja",
+        "Paneel": "OLED, Ambilight",
+        "Verversing": "tot 165 Hz (opgave bol)",
+        "HDMI 2.1": "ja, met VRR",
+        "Dolby Vision": "ja, ook HDR10+",
         "Stroomverbruik (SDR)": "52 W · klasse G (EU-label)"
       },
       "pros": [
-        "Echt zwart en oneindig contrast",
-        "144 Hz voor vloeiend gamen",
-        "Past op een bureau of in een kleine kamer",
-        "webOS met AirPlay 2 en Chromecast"
+        "Echt zwart en Ambilight op 42 inch",
+        "Dolby Vision én HDR10+",
+        "Volgens bol tot 165 Hz met VRR",
+        "Bol-score van 5,0 van 5"
       ],
       "cons": [
         "Klein scherm voor een woonkamer",
-        "Duurder per inch dan de 55 inch B5"
+        "Titan OS heeft minder apps dan webOS of Google TV",
+        "Duurder per inch dan de 55 inch Philips 55OLED808"
       ],
       "ideal": "Wie OLED-beeld wil op een kleiner formaat, voor een slaapkamer of als gamescherm.",
-      "text": "De LG C5 in 42 inch is de kleinste OLED van LG uit 2025. Hij heeft hetzelfde OLED Evo-paneel als de 55 inch C5 bovenaan deze lijst. Elk pixel geeft zelf licht, dus zwart is echt zwart en het contrast is oneindig. Dat formaat maakt hem geschikt voor plekken waar een grote tv niet past, zoals een slaapkamer, een studentenkamer of een bureau.\n\nVoor gamers is dit een van de interessantste modellen. Hij ondersteunt 4K met 144 Hz via HDMI 2.1 en heeft uitgebreide gamefuncties. Films in Dolby Vision zien er indrukwekkend uit. webOS is overzichtelijk en heeft AirPlay 2, Chromecast en alle grote streamingapps. Per inch betaal je meer dan bij de 55 inch B5. Voor een woonkamer met een bank op drie meter is 42 inch vaak te klein. Kopers op bol geven gemiddeld 4,8 sterren. Zoek je een compacte OLED, dan is dit de beste keuze.",
-      "ean": "8806096361948",
+      "text": "De Philips 42OLED811 is een van de weinige OLED-tv's in 42 inch en een model uit 2026. Elke pixel geeft zelf licht, dus zwart is echt zwart en het contrast is oneindig. Het formaat maakt hem geschikt voor plekken waar een grote tv niet past, zoals een slaapkamer, een studentenkamer of een diep bureau. Ambilight laat de muur achter de tv meekleuren, waardoor het kleine scherm groter oogt en kijken in het donker rustiger is.\n\nDolby Vision en HDR10+ worden allebei ondersteund. Bol noemt vier HDMI-aansluitingen met HDMI 2.1, VRR met FreeSync en een maximum van 165 Hz, interessant als je er een gaming-pc op aansluit. Volgens bol heeft hij een antireflectiescherm en een geluidssysteem van 50 watt met subwoofer. Het systeem is Titan OS, met de grote streamingdiensten maar minder apps dan webOS of Google TV. De bol-score is 5,0 van 5. Voor een woonkamer met een bank op drie meter is 42 inch vaak te klein.",
+      "ean": "8718863051948",
       "label": null,
-      "bol_title": "LG C5 OLED42C54LA - 42 inch - 4K OLED Evo - 2025 - Smart TV",
-      "url": "https://www.bol.com/nl/nl/p/smart-tv-lg-oled42c54la-aeu-4k-ultra-hd-43-hdr-oled/9300000229180519/",
-      "image": "https://media.s-bol.com/YA55pWk9AvD0/jRjP6wB/550x339.jpg",
+      "bol_title": "Philips 42OLED811 - 42 inch - 4K OLED - 2026 - Smart TV",
+      "url": "https://www.bol.com/nl/nl/p/philips-42oled811-12-42-inch-4k-oled-2026-smart-tv/9300000355419448/",
+      "image": "https://media.s-bol.com/B40K0o8rmj7W/p8jRyrr/550x326.jpg",
       "ph": {
-        "2026-11-11": 749.0,
-        "2026-11-12": 749.0,
-        "2026-11-13": 749.0,
-        "2026-11-14": 749.0,
-        "2026-11-16": 749.0,
-        "2026-11-17": 749.0,
-        "2026-11-18": 749.0,
-        "2026-11-19": 749.0,
-        "2026-11-20": 749.0,
-        "2026-11-21": 749.0,
-        "2026-11-22": 749.0,
-        "2026-11-23": 749.0,
-        "2026-11-24": 749.0,
-        "2026-11-25": 749.0,
-        "2026-11-26": 749.0,
-        "2026-11-27": 749.0,
-        "2026-11-28": 749.0,
-        "2026-11-29": 749.0,
-        "2026-11-30": 749.0,
-        "2026-12-01": 749.0,
-        "2026-12-02": 749.0,
-        "2026-12-03": 749.0,
-        "2026-12-04": 749.0
+        "2026-12-11": 1099.0
       },
-      "low_price": 749.0,
-      "synced": "2026-12-11",
-      "ph_ean": "8806096361948",
-      "rating": 4.8
+      "low_price": 1099.0,
+      "ph_ean": "8718863051948",
+      "rating": 5.0,
+      "synced": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -723,10 +654,10 @@
       "cons": [
         "42 inch is klein voor een gemiddelde woonkamer",
         "Geen Dolby Vision",
-        "Duurder dan de LG C5 in 42 inch"
+        "Geen Ambilight zoals de Philips 42OLED811"
       ],
       "ideal": "Gamers en wie een OLED zoekt voor de slaapkamer, het bureau of een kleine kamer.",
-      "text": "Niet iedereen heeft ruimte voor een 55 inch scherm. De Samsung S93H in 42 inch is een van de weinige kleine OLED-tv's en de opvolger van de S92F. Hij is geschikt voor de slaapkamer, een studentenkamer of als groot gamingscherm op een diep bureau. Op die korte kijkafstand zie je het 4K-detail en het diepe zwart optimaal.\n\nGamers krijgen een scherm met een hoge verversing en variabele refresh rate. Samsung levert de Gaming Hub mee voor cloudgaming zonder console. Tizen bevat alle bekende apps. Samsung gebruikt HDR10+ in plaats van Dolby Vision, wat bij Netflix en Disney+ weinig uitmaakt. Het formaat is ook het minpunt: voor een gemiddelde woonkamer op drie meter afstand is 42 inch te klein. Ook de prijs van ongeveer 1.050 euro ligt hoger dan bij de LG C5 in 42 inch hierboven, dus kies deze vooral als je de Samsung-bediening of de gamingfuncties wilt.",
+      "text": "Niet iedereen heeft ruimte voor een 55 inch scherm. De Samsung S93H in 42 inch is een van de weinige kleine OLED-tv's en de opvolger van de S92F. Hij is geschikt voor de slaapkamer, een studentenkamer of als groot gamingscherm op een diep bureau. Op die korte kijkafstand zie je het 4K-detail en het diepe zwart optimaal.\n\nGamers krijgen een scherm met een hoge verversing en variabele refresh rate. Samsung levert de Gaming Hub mee voor cloudgaming zonder console. Tizen bevat alle bekende apps. Samsung gebruikt HDR10+ in plaats van Dolby Vision, wat bij Netflix en Disney+ weinig uitmaakt. Het formaat is ook het minpunt: voor een gemiddelde woonkamer op drie meter afstand is 42 inch te klein. De Philips 42OLED811 hierboven kost 100 euro meer en heeft Ambilight en Dolby Vision. Kies deze Samsung vooral als je de Samsung-bediening of de gamingfuncties wilt.",
       "ean": "8806099127633",
       "bol_title": "Samsung QE42S93H - 42 inch - 4K OLED - 2026 - Smart TV",
       "url": "https://www.bol.com/nl/nl/p/samsung-qe42s93haexxn-oled-42-inch/9300000278281768/",
@@ -798,7 +729,7 @@
         "Nieuw model, nog zonder score bij bol"
       ],
       "ideal": "Wie OLED en Ambilight wil voor een vriendelijke prijs in een gewone woonkamer.",
-      "text": "De Philips 55OLED761 is het nieuwe instapmodel van Philips met OLED en Ambilight uit 2026. Elke pixel geeft zelf licht, dus zwart is echt zwart en de kijkhoek is breed. De leds aan de achterkant kleuren de muur mee met het beeld. Daardoor oogt het scherm groter en is kijken in een donkere kamer rustiger voor je ogen. Net als de 55OLED911 op plek 6 heeft hij Ambilight, maar hij kost een stuk minder.\n\nDolby Vision en HDR10+ worden allebei ondersteund, wat niet elke OLED in deze lijst kan. Het paneel draait op 120 Hz en haalt met VRR tot 144 Hz, prima voor een PS5, Xbox of pc. Er zijn vier HDMI-aansluitingen, waarvan één met eARC voor een soundbar. Het systeem is Titan OS: snel en met de grote streamingdiensten, maar met minder apps dan webOS van LG. Omdat hij net nieuw is, heeft hij bij bol nog geen score. Zoek je de goedkoopste 55 inch OLED, kijk dan naar de LG B5 op nummer 2.",
+      "text": "De Philips 55OLED761 is het nieuwe instapmodel van Philips met OLED en Ambilight uit 2026. Elke pixel geeft zelf licht, dus zwart is echt zwart en de kijkhoek is breed. De leds aan de achterkant kleuren de muur mee met het beeld. Daardoor oogt het scherm groter en is kijken in een donkere kamer rustiger voor je ogen. Net als de 55OLED911 op plek 6 heeft hij Ambilight, maar hij kost een stuk minder.\n\nDolby Vision en HDR10+ worden allebei ondersteund, wat niet elke OLED in deze lijst kan. Het paneel draait op 120 Hz en haalt met VRR tot 144 Hz, prima voor een PS5, Xbox of pc. Er zijn vier HDMI-aansluitingen, waarvan één met eARC voor een soundbar. Het systeem is Titan OS: snel en met de grote streamingdiensten, maar met minder apps dan webOS van LG. Omdat hij net nieuw is, heeft hij bij bol nog geen score. Zoek je de goedkoopste 55 inch OLED, kijk dan naar de Philips 55OLED808 op nummer 2.",
       "ean": "8718863052037",
       "bol_title": "Philips 55OLED761/12 - 55 inch - 4K OLED - 2026 - Smart TV",
       "url": "https://www.bol.com/nl/nl/p/philips-55oled761-12-55-inch-4k-oled-2026-smart-tv/9300000347506271/",
@@ -859,11 +790,11 @@
   "faq": [
     {
       "q": "Wat is de beste OLED tv van 2026?",
-      "a": "Op basis van onze vergelijking is de LG C5 de beste OLED tv voor de meeste mensen. Hij combineert een helder evo-paneel met 144 Hz, vier HDMI 2.1-poorten en Dolby Vision voor een scherpe prijs. Wil je minder uitgeven, kijk dan naar de LG B5."
+      "a": "Op basis van onze vergelijking is de LG C5 de beste OLED tv voor de meeste mensen. Hij combineert een helder evo-paneel met 144 Hz, vier HDMI 2.1-poorten en Dolby Vision voor een scherpe prijs. Wil je minder uitgeven, kijk dan naar de Philips 55OLED808."
     },
     {
-      "q": "Wat is het verschil tussen de LG B5 en C5?",
-      "a": "De C5 heeft een helderder evo-paneel, een snellere processor, 144 Hz in plaats van 120 Hz en vier in plaats van twee HDMI 2.1-poorten. Het zwart en de kijkhoek zijn gelijk. In een donkere kamer is het verschil klein, overdag en bij HDR zie je het wel."
+      "q": "Wat is het verschil tussen de Philips 55OLED808 en de LG C5?",
+      "a": "De C5 heeft een helderder evo-paneel, een nieuwere processor, 144 Hz in plaats van 120 Hz en webOS in plaats van Google TV. De Philips heeft Ambilight en kost 100 euro minder. Het zwart en de kijkhoek zijn gelijk. In een donkere kamer is het verschil klein, overdag en bij HDR zie je het wel."
     },
     {
       "q": "Kan een OLED tv inbranden?",
@@ -912,6 +843,18 @@
     "pauze": "2026-11-14 Halolume uitverkocht sinds 13 nov; weghalen zodra Nick meldt dat er weer voorraad is"
   },
   "wissels": [
+    {
+      "d": "2026-12-11",
+      "uit": "LG C5 OLED42C54LA 42 inch",
+      "in": "Philips 42OLED811 42 inch",
+      "waarom": "niet meer leverbaar bij bol"
+    },
+    {
+      "d": "2026-12-11",
+      "uit": "LG B5 OLED55B56LA 55 inch",
+      "in": "Philips 55OLED808 55 inch",
+      "waarom": "niet meer leverbaar bij bol"
+    },
     {
       "d": "2026-11-24",
       "uit": "Philips 48OLED760 48 inch",

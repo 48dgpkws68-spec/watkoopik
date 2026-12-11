@@ -15,7 +15,7 @@
   ],
   "ico": "📺",
   "color": "#1b3fb3",
-  "updated": "2026-11-25",
+  "updated": "2026-12-11",
   "published": "2026-11-23",
   "google_wacht": true,
   "reviews_total": "",
@@ -229,7 +229,7 @@
         "Titan OS heeft minder apps dan Google TV"
       ],
       "ideal": "Wie een 65 inch QLED van een A-merk wil met rustig beeld.",
-      "text": "De Philips 65PQS7801/12 is de instap-QLED van Philips uit 2026 en kost bij bol 610,92 euro. Quantum dots maken de kleuren voller dan bij een gewone led-tv en Philips houdt de beeldverwerking rustig, zonder overdreven scherpte. HDR10+ en HLG worden ondersteund, Dolby Vision niet.\n\nHet systeem is Titan OS. Dat start snel op en heeft Netflix, YouTube, Prime Video, NPO Start en Videoland, maar de appwinkel is kleiner dan die van Google TV. Het geluid ondersteunt Dolby Atmos en DTS:X, al blijft een soundbar bij 65 inch een goed idee. Local dimming ontbreekt en het paneel draait op 60 Hz. De bol-score is 3,8 van 5. Eerlijk is eerlijk: de TCL 65P71K is ruim 100 euro goedkoper en heeft Dolby Vision erbij. Kies deze Philips als je het merk en de beeldafstemming verkiest.",
+      "text": "De Philips 65PQS7801/12 is de instap-QLED van Philips uit 2026 en kost bij bol 610,92 euro. Quantum dots maken de kleuren voller dan bij een gewone led-tv en Philips houdt de beeldverwerking rustig, zonder overdreven scherpte. HDR10+ en HLG worden ondersteund, Dolby Vision niet.\n\nHet systeem is Titan OS. Dat start snel op en heeft Netflix, YouTube, Prime Video, NPO Start en Videoland, maar de appwinkel is kleiner dan die van Google TV. Het geluid ondersteunt Dolby Atmos en DTS:X, al blijft een soundbar bij 65 inch een goed idee. Local dimming ontbreekt en het paneel draait op 60 Hz. De bol-score is 4,0 van 5. Eerlijk is eerlijk: de TCL 65P71K is ruim 100 euro goedkoper en heeft Dolby Vision erbij. Kies deze Philips als je het merk en de beeldafstemming verkiest.",
       "ean": "8718863051689",
       "bol_title": "Philips 65PQS7801/12 - 65 inch - 4K QLED - 2026",
       "url": "https://www.bol.com/nl/nl/p/philips-65pqs7801-12-65-inch-4k-qled-2026/9300000354155808/",
@@ -366,119 +366,85 @@
       "rating": 5.0
     },
     {
-      "brand": "Xiaomi",
-      "name": "TV A Pro 2026 65 inch",
-      "price": 630.0,
+      "brand": "TCL",
+      "name": "65T69C",
+      "price": 514.65,
       "score": 8.3,
       "label": null,
-      "reviews": "bol-score 4,3 van 5",
-      "oneliner": "QLED met Google TV en metalen behuizing onder 600 euro.",
+      "reviews": "bol-score 4,8 van 5",
+      "oneliner": "QLED met Dolby Vision, Google TV en metalen frame voor 515 euro.",
       "specs": {
         "Paneel": "QLED",
-        "Verversing": "60 Hz (120 Hz op lagere resolutie)",
-        "HDR": "HDR10+, HLG",
-        "HDMI 2.1": "niet vermeld, wel eARC",
+        "Verversing": "60 Hz, VRR",
+        "HDR": "Dolby Vision, HDR10+",
+        "HDMI 2.1": "3 poorten, met VRR",
         "Smart-tv": "Google TV",
-        "Stroomverbruik (SDR)": "100 W · klasse F (EU-label)"
+        "Stroomverbruik (SDR)": "klasse F (EU-label)"
       },
       "pros": [
-        "Volgens Xiaomi 94 procent DCI-P3",
-        "Google TV met Chromecast en AirPlay",
-        "Filmmaker-modus",
-        "Dolby Audio en DTS:X"
+        "Dolby Vision én HDR10+",
+        "Google TV met Chromecast en AirPlay 2",
+        "Onkyo 2.1-geluid met Dolby Atmos",
+        "Bol-score van 4,8 van 5"
       ],
       "cons": [
-        "Geen Dolby Vision",
         "Geen lokale dimming",
-        "120 Hz alleen op lagere resolutie"
+        "Paneel op 60 Hz",
+        "Model uit 2025"
       ],
-      "ideal": "Wie Google TV en rijke kleuren wil zonder over 600 euro te gaan.",
-      "text": "De Xiaomi TV A Pro 2026 is een 65 inch QLED voor 579 euro. Let op de levertijd: bol noemt uiterlijk 11 december. Een laag quantum dots geeft kleuren extra verzadiging en Xiaomi noemt een kleurbereik van 94 procent DCI-P3. Natuurdocumentaires en animatiefilms ogen daardoor voller dan op een gewone led-tv. HDR10+ en een Filmmaker-modus zijn aanwezig, Dolby Vision niet. De metalen behuizing met dunne randen ziet er strakker uit dan je bij deze prijs verwacht.\n\nGoogle TV geeft je alle Nederlandse apps en Google Assistant. Via Chromecast of AirPlay stuur je foto's en video's vanaf je telefoon naar het scherm. Voor games is er een 120 Hz-stand, al werkt die alleen op een lagere resolutie. Het paneel zelf draait op 60 Hz. Het geluid komt met Dolby Audio en DTS:X. Wat je mist is lokale dimming: zwart is minder diep, wat je in een donkere kamer bij nachtscènes ziet. Wil je Google TV met Dolby Vision voor minder geld, dan is de TCL 65P71K de logische tegenhanger.",
-      "ean": "6941948705807",
-      "bol_title": "Xiaomi TV A Pro 2026 65 inch | 4K QLED Google TV | HDR10+ & Filmmaker Mode | 120Hz gaming | Dolby Audio & DTS-X | 94% DCI-P3 | AirPlay, Google Cast & Miracast | Google Assistant",
-      "url": "https://www.bol.com/nl/nl/p/xiaomi-tv-a-pro-2026-65inch-4k-qled-tv/9300000231465623/",
-      "image": "https://media.s-bol.com/q3Y035zYqLGR/0gQ7V65/550x330.jpg",
+      "ideal": "Wie Google TV en volle kleuren wil voor ruim 500 euro.",
+      "text": "De TCL 65T69C is een 65 inch QLED uit 2025 en kost bij bol 515 euro. Een laag quantum dots geeft kleuren extra verzadiging, zodat natuurdocumentaires en animatiefilms voller ogen dan op een gewone led-tv. Dolby Vision en HDR10+ worden allebei ondersteund. TCL noemt een helderheid van 450 nits en een contrast van 5000:1, genoeg voor een normaal verlichte woonkamer. Het frameloze ontwerp met geborstelde metalen afwerking ziet er strakker uit dan je bij deze prijs verwacht.\n\nGoogle TV geeft je alle Nederlandse apps en Google Assistant. Via Chromecast of AirPlay 2 stuur je foto's en video's vanaf je telefoon naar het scherm. Er zijn drie HDMI 2.1-poorten met VRR, al blijft het paneel op 60 Hz. Het geluid komt uit een 2.1-systeem van Onkyo met Dolby Atmos. Wat je mist is lokale dimming: zwart is minder diep, wat je in een donkere kamer bij nachtscènes ziet. De bol-score is 4,8 van 5. Tegenover de TCL 65P71K betaal je een paar euro meer voor het metalen ontwerp en het Onkyo-geluid.",
+      "ean": "5901292528584",
+      "bol_title": "TCL 65T69C - 65 inch - 4K QLED - 2025 - Smart TV",
+      "url": "https://www.bol.com/nl/nl/p/tcl-65t69c-65-inch-4k-qled-2025/9300000237197713/",
+      "image": "https://media.s-bol.com/8JpNMm7X34Mr/zKvABxy/550x343.jpg",
       "ph": {
-        "2026-11-23": 578.97,
-        "2026-11-24": 578.97,
-        "2026-11-25": 578.96,
-        "2026-11-26": 630.0,
-        "2026-11-27": 579.0,
-        "2026-11-28": 579.0,
-        "2026-11-29": 579.0,
-        "2026-11-30": 579.0,
-        "2026-12-01": 579.0,
-        "2026-12-02": 579.0,
-        "2026-12-03": 630.0,
-        "2026-12-04": 630.0,
-        "2026-12-05": 630.0,
-        "2026-12-06": 630.0
+        "2026-12-11": 514.65
       },
-      "low_price": 578.96,
-      "ph_ean": "6941948705807",
-      "rating": 4.3,
-      "synced": "2026-12-11",
-      "prev_price": 579.0,
-      "prev_date": "2026-12-02"
+      "low_price": 514.65,
+      "ph_ean": "5901292528584",
+      "rating": 4.8,
+      "synced": "2026-12-11"
     },
     {
       "brand": "LG",
-      "name": "65UA73006LA",
-      "price": 639.0,
+      "name": "65NU850B6LA",
+      "price": 539.0,
       "score": 8.2,
       "label": null,
-      "reviews": "bol-score 4,4 van 5",
-      "oneliner": "65 inch 4K-tv met webOS en AirPlay 2 voor 529 euro.",
+      "reviews": "",
+      "oneliner": "NanoCell-tv van LG uit 2026 met webOS en AirPlay.",
       "specs": {
-        "Paneel": "LED",
+        "Paneel": "NanoCell (direct-led)",
         "Verversing": "60 Hz, VRR",
         "HDR": "HDR10, HLG",
-        "HDMI 2.1": "VRR volgens bol, eARC",
+        "HDMI 2.1": "3 poorten, VRR en eARC",
         "Smart-tv": "webOS",
-        "Stroomverbruik (SDR)": "102 W · klasse F (EU-label)"
+        "Stroomverbruik (SDR)": "100 W · klasse F (EU-label)"
       },
       "pros": [
         "webOS met alle Nederlandse apps",
-        "AirPlay 2 ingebouwd",
-        "Drie HDMI-poorten met eARC",
-        "Filmmaker Mode"
+        "Google Cast en AirPlay ingebouwd",
+        "Drie HDMI 2.1-poorten met VRR en eARC",
+        "Model uit 2026"
       ],
       "cons": [
         "Geen quantum dots",
         "Geen Dolby Vision",
-        "Energielabel F"
+        "Nog geen score bij bol"
       ],
       "ideal": "Wie een 65 inch van LG met webOS wil.",
-      "text": "De LG 65UA73006LA is de goedkoopste manier om in deze lijst webOS te krijgen. Voor 529 euro koop je een 65 inch 4K-tv uit 2025 met de α5 AI-processor, die beeld en geluid afstemt op wat je kijkt. Het paneel is een gewone led zonder quantum dots. Kleuren zijn daardoor netjes maar minder vol dan bij de QLED-modellen van Hisense en TCL. HDR blijft beperkt tot HDR10 en HLG, Dolby Vision ontbreekt.\n\nZijn kracht is de software. webOS heeft alle apps die je in Nederland gebruikt, zoals Netflix, YouTube, Disney+ en Prime Video. AirPlay 2 is ingebouwd, handig als je een iPhone hebt. De Filmmaker Mode toont films zonder extra beeldbewerking. Voor gamers is er de Game Optimizer en volgens bol ondersteunt hij VRR via HDMI 2.1, al blijft het paneel op 60 Hz. Er zitten drie HDMI-poorten op, met eARC voor een soundbar. Met 102 watt en energielabel F is hij minder zuinig dan de Sharp op nummer 1. Kopers op bol geven hem een 4,4 van 5. Bol levert hem uiterlijk 3 december.",
-      "ean": "8806096340394",
-      "bol_title": "LG 65UA73006LA - 65 inch - 4K LED - 2025 - Smart TV",
-      "url": "https://www.bol.com/nl/nl/p/lg-65ua73006la-65-inch-4k-led-2025/9300000229381094/",
-      "image": "https://media.s-bol.com/yG6NjmwKj3AP/W6rJ1qv/550x352.jpg",
+      "text": "De LG 65NU850B6LA is de goedkoopste manier om in deze lijst webOS te krijgen. Voor 539 euro koop je een 65 inch 4K-tv uit 2026 met een NanoCell-paneel. NanoCell is een gewoon led-paneel met een extra filterlaag die kleuren zuiverder maakt. Quantum dots heeft hij niet, dus kleuren zijn netjes maar minder vol dan bij de QLED-modellen van Hisense en TCL. HDR blijft beperkt tot HDR10 en HLG, Dolby Vision ontbreekt. De AI-processor schaalt gewone zenders en YouTube op richting 4K.\n\nZijn kracht is de software. webOS heeft alle apps die je in Nederland gebruikt, zoals Netflix, YouTube, Disney+ en NPO Start. Google Cast en AirPlay zijn ingebouwd, dus je stuurt foto's en video's zonder stick vanaf elke telefoon naar het scherm. Bol noemt drie HDMI 2.1-poorten met VRR en eARC voor een soundbar, al blijft het paneel op 60 Hz. Met energielabel F is hij minder zuinig dan de Sharp op nummer 1. Bij bol staat nog geen score voor dit model.",
+      "ean": "8806096704592",
+      "bol_title": "LG NANO 4K UHD AI 65NU850B6LA 165,1 cm (65\") 4K Ultra HD Smart TV Wifi Zwart",
+      "url": "https://www.bol.com/nl/nl/p/lg-nano-4k-uhd-ai-65nu850b6la-165-1-cm-4k-ultra-hd-smart-tv-wifi-zwart/9300000284733970/",
+      "image": "https://media.s-bol.com/Nz1WqBYPZXw8/XQJ8jjg/550x365.jpg",
       "ph": {
-        "2026-11-25": 529.0,
-        "2026-11-26": 529.0,
-        "2026-11-27": 529.0,
-        "2026-11-28": 529.0,
-        "2026-11-29": 529.0,
-        "2026-11-30": 529.0,
-        "2026-12-01": 529.0,
-        "2026-12-02": 529.0,
-        "2026-12-03": 529.0,
-        "2026-12-04": 529.0,
-        "2026-12-05": 529.0,
-        "2026-12-06": 529.0,
-        "2026-12-07": 529.0,
-        "2026-12-08": 529.0,
-        "2026-12-09": 529.0,
-        "2026-12-10": 639.0,
-        "2026-12-11": 639.0
+        "2026-12-11": 539.0
       },
-      "low_price": 529.0,
-      "ph_ean": "8806096340394",
-      "rating": 4.4,
-      "synced": "2026-12-11",
-      "prev_price": 529.0,
-      "prev_date": "2026-12-09"
+      "low_price": 539.0,
+      "ph_ean": "8806096704592",
+      "synced": "2026-12-11"
     },
     {
       "brand": "TCL",
@@ -566,7 +532,7 @@
         "Geen VRR"
       ],
       "ideal": "Wie Google TV op 65 inch wil en een minder bekend merk geen bezwaar vindt.",
-      "text": "Horizon is een Roemeens tv-merk dat je in Nederland weinig tegenkomt. De 65HL7590U/D is een 65 inch 4K led-tv uit 2024 en kost 549 euro. Het paneel heeft direct-led verlichting zonder quantum dots of dimzones. Bol geeft een verversing van 50 Hz op en geen VRR, dus dit is een tv voor films, series en gewone televisie en niet voor snel gamen. Dolby Vision staat wel in de specificaties.\n\nZijn sterkste punt is de software. Google TV geeft je de Play Store met Netflix, Disney+, Prime Video en HBO Max, Chromecast ingebouwd en spraakbediening via Google Assistant. Er zitten vier HDMI-poorten op, genoeg voor een decoder, console en soundbar. Bol vermeldt vijf jaar fabrieksgarantie, wat bij een minder bekend merk een prettige zekerheid is. Het verbruik is 101 watt met energielabel F. De beoordeling op bol is 5 van de 5. Hoeveel kopers dat cijfer gaven, weten wij niet, dus hecht er niet te veel waarde aan. Twijfel je, dan zijn de TCL 65P71K en LG 65UA73006LA in deze lijst goedkoper en van bekendere merken.",
+      "text": "Horizon is een Roemeens tv-merk dat je in Nederland weinig tegenkomt. De 65HL7590U/D is een 65 inch 4K led-tv uit 2024 en kost 549 euro. Het paneel heeft direct-led verlichting zonder quantum dots of dimzones. Bol geeft een verversing van 50 Hz op en geen VRR, dus dit is een tv voor films, series en gewone televisie en niet voor snel gamen. Dolby Vision staat wel in de specificaties.\n\nZijn sterkste punt is de software. Google TV geeft je de Play Store met Netflix, Disney+, Prime Video en HBO Max, Chromecast ingebouwd en spraakbediening via Google Assistant. Er zitten vier HDMI-poorten op, genoeg voor een decoder, console en soundbar. Bol vermeldt vijf jaar fabrieksgarantie, wat bij een minder bekend merk een prettige zekerheid is. Het verbruik is 101 watt met energielabel F. De beoordeling op bol is 5 van de 5. Hoeveel kopers dat cijfer gaven, weten wij niet, dus hecht er niet te veel waarde aan. Twijfel je, dan zijn de TCL 65P71K en LG 65NU850B6LA in deze lijst goedkoper en van bekendere merken.",
       "ean": "5949494026323",
       "bol_title": "Horizon XT Line 65HL7590U/D Google TV 65 Inch – 4K Ultra HD LED – Voice Assistant – Google Assistant – 2024",
       "url": "https://www.bol.com/nl/nl/p/horizon-smart-tv-65-inch-4k-ultra-hd-led-xt-line-google-tv-wifi-voice-assistant-frameless-slim-design/9300000197763239/",
@@ -604,7 +570,7 @@
     },
     {
       "h": "LED, QLED of Mini LED?",
-      "p": "Een gewone LED-tv heeft geen quantum dots en geen dimzones, zoals de Samsung UE65U7090H en LG 65UA73006LA. QLED voegt een laag quantum dots toe voor vollere kleuren, zoals bij de TCL 65P71K en Xiaomi TV A Pro. Mini LED gebruikt veel kleinere leds die per zone dimmen. Daardoor blijft zwart dieper en lichten HDR-highlights beter op. Op 65 inch zie je dat verschil sneller dan op een klein scherm, vooral in een donkere kamer."
+      "p": "Een gewone LED-tv heeft geen quantum dots en geen dimzones, zoals de Samsung UE65U7090H en de NanoCell-tv LG 65NU850B6LA. QLED voegt een laag quantum dots toe voor vollere kleuren, zoals bij de TCL 65P71K en 65T69C. Mini LED gebruikt veel kleinere leds die per zone dimmen. Daardoor blijft zwart dieper en lichten HDR-highlights beter op. Op 65 inch zie je dat verschil sneller dan op een klein scherm, vooral in een donkere kamer."
     },
     {
       "h": "50 of 60 Hz tegenover 120 of 144 Hz",
@@ -616,7 +582,7 @@
     },
     {
       "h": "Smart-tv: Google TV, webOS, VIDAA of Titan OS",
-      "p": "Google TV op TCL, CHiQ, Sharp, Xiaomi en Horizon heeft de meeste apps en Chromecast ingebouwd. webOS van LG en Tizen van Samsung zijn snel en hebben alle Nederlandse diensten, ook Ziggo GO en NPO Start. VIDAA van Hisense en Titan OS van Philips hebben de grote apps, maar missen soms een kleinere. Gebruik je al een streamingstick of het kastje van je provider, dan weegt het platform minder zwaar."
+      "p": "Google TV op TCL, CHiQ, Sharp en Horizon heeft de meeste apps en Chromecast ingebouwd. webOS van LG en Tizen van Samsung zijn snel en hebben alle Nederlandse diensten, ook Ziggo GO en NPO Start. VIDAA van Hisense en Titan OS van Philips hebben de grote apps, maar missen soms een kleinere. Gebruik je al een streamingstick of het kastje van je provider, dan weegt het platform minder zwaar."
     },
     {
       "h": "Hoeveel van je 700 euro moet je uitgeven?",
@@ -650,6 +616,18 @@
     }
   ],
   "wissels": [
+    {
+      "d": "2026-12-11",
+      "uit": "Xiaomi TV A Pro 2026 65 inch",
+      "in": "TCL 65T69C",
+      "waarom": "niet meer leverbaar bij bol"
+    },
+    {
+      "d": "2026-12-11",
+      "uit": "LG 65UA73006LA",
+      "in": "LG 65NU850B6LA",
+      "waarom": "niet meer leverbaar bij bol"
+    },
     {
       "d": "2026-12-01",
       "uit": "Hisense 65E7S PRO",

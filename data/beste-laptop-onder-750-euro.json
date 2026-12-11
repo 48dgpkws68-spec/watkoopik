@@ -15,7 +15,7 @@
   ],
   "ico": "💻",
   "color": "#0f4c81",
-  "updated": "2026-12-03",
+  "updated": "2026-12-11",
   "published": "2026-11-17",
   "google_wacht": true,
   "reviews_total": "",
@@ -78,46 +78,42 @@
       "synced": "2026-12-11"
     },
     {
-      "brand": "Lenovo",
-      "name": "IdeaPad Slim 3 15ARP10 Ryzen 7 16 GB 512 GB",
-      "price": 699.0,
+      "brand": "Acer",
+      "name": "Aspire AL16-53P-503B Core Ultra 5 16 GB 512 GB",
+      "price": 659.0,
       "score": 8.9,
       "label": null,
-      "ean": "0199274041403",
-      "reviews": "bol-score 4,0 van 5",
-      "oneliner": "Model uit 2026 met Ryzen 7, 16 GB en een 16:10-scherm.",
+      "reviews": "bol-score 5,0 van 5",
+      "oneliner": "Nieuwe 16 inch laptop met Core Ultra 5 en een 16:10-scherm.",
       "specs": {
-        "Processor": "AMD Ryzen 7 (8 kernen, tot 4,75 GHz)",
+        "Processor": "Intel Core Ultra 5 115U",
         "Werkgeheugen": "16 GB",
         "Opslag": "512 GB SSD",
-        "Scherm": "15,3 inch 1920 x 1200 (16:10)",
+        "Scherm": "16 inch 1920 x 1200 (16:10)",
         "Systeem": "Windows 11 Home"
       },
       "pros": [
-        "Ryzen 7 met 8 kernen uit 2026",
-        "16 GB werkgeheugen, uit te breiden volgens bol",
-        "Mat 16:10-scherm van 300 nits",
-        "Verlicht toetsenbord en 1,59 kg"
+        "Mat 16:10-scherm van 16 inch met 300 nits",
+        "16 GB DDR5, uit te breiden tot 32 GB",
+        "Core Ultra 5 met 8 kernen",
+        "Accu van 58 Wh"
       ],
       "cons": [
-        "Accu van 50 Wh is gemiddeld",
-        "Een HDMI-poort",
-        "Bol-score 4,0 van 5"
+        "Met 1,88 kg niet licht om mee te nemen",
+        "Toetsenbord zonder verlichting"
       ],
-      "ideal": "Wie een nieuw model met veel rekenkracht wil en het scherm hoger dan breed waardeert.",
-      "text": "De Lenovo IdeaPad Slim 3 15ARP10 is de nieuwere opvolger in de Slim 3-reeks. Volgens bol kwam hij in januari 2026 uit. Je krijgt een AMD Ryzen 7 met 8 kernen tot 4,75 GHz, 16 GB werkgeheugen en een SSD van 512 GB. Bol meldt dat het geheugen uit te breiden is, wat bij laptops in deze klasse niet vanzelf spreekt.\n\nHet scherm van 15,3 inch heeft een verhouding van 16:10 en een resolutie van 1920 bij 1200. Je ziet dus meer regels tekst dan op een breedbeeldscherm. Het paneel is mat en haalt 300 nits. Het toetsenbord is verlicht en met 1,59 kg is hij licht voor zijn formaat. De accu is 50 Wh. Kopers op bol geven hem een 4,0 van 5.",
-      "bol_title": "Lenovo IdeaPad Slim 3 15ARP10 - Laptop - 15.3 inch - AMD Ryzen 7 - 16GB/512GB",
-      "url": "https://www.bol.com/nl/nl/p/lenovo-ideapad-slim-3-15arp10-laptop-15-3-inch-amd-ryzen-7-16gb-ram-512gb-ssd/9300000251047021/",
-      "image": "https://media.s-bol.com/BWjxEjVE2Xrk/NxMgP7N/550x446.jpg",
+      "ideal": "Wie vooral thuis of op kantoor werkt en een groot scherm met veel werkruimte wil.",
+      "text": "De Acer Aspire AL16-53P-503B is een 16 inch laptop met een Intel Core Ultra 5 115U. Die processor heeft 8 kernen met een turbo tot 4,2 GHz en is ruim snel genoeg voor Office, Teams, videobellen en een browser vol tabbladen. Je krijgt 16 GB DDR5 en een SSD van 512 GB. Volgens bol is er een tweede geheugenslot vrij, zodat je later kunt uitbreiden tot 32 GB.\n\nHet scherm van 16 inch heeft een verhouding van 16:10 en een resolutie van 1920 bij 1200. Je ziet dus meer regels tekst dan op een breedbeeldscherm, handig voor documenten en spreadsheets. Het paneel is mat en haalt 300 nits. De accu van 58 Wh is groter dan die van de Aspire Go 16 en de MSI Modern 15. Op het gewicht lever je in: met 1,88 kg is hij geen lichtgewicht en het toetsenbord is niet verlicht. Kopers op bol geven hem een 5,0 van 5.",
+      "ean": "4711474976987",
+      "bol_title": "Acer Aspire AL16-53P-503B - Laptop - 16 inch - Core Ultra 5 - 16GB - 512GB SSD - Zilver",
+      "url": "https://www.bol.com/nl/nl/p/acer-aspire-lite-al16-53p-503b-al16-53p-notebook/9300000286502896/",
+      "image": "https://media.s-bol.com/nKZNooyRXWZW/l5JXGGV/550x415.jpg",
       "ph": {
-        "2026-12-03": 699.0,
-        "2026-12-04": 699.0,
-        "2026-12-09": 699.0,
-        "2026-12-10": 699.0
+        "2026-12-11": 659.0
       },
-      "low_price": 699.0,
-      "ph_ean": "0199274041403",
-      "rating": 4.0,
+      "low_price": 659.0,
+      "ph_ean": "4711474976987",
+      "rating": 5.0,
       "synced": "2026-12-11"
     },
     {
@@ -275,7 +271,7 @@
         "Geen Copilot+ functies"
       ],
       "ideal": "Wie de laptop vooral thuis gebruikt en een groot scherm wil zonder losse monitor.",
-      "text": "De ASUS Vivobook 17 X1704VA is de laptop voor wie veel schermruimte wil. Het 17,3 inch Full HD-scherm is het grootste in deze top 10 en geeft een rustig beeld voor spreadsheets, twee vensters naast elkaar of series kijken aan de keukentafel. Voor 729 euro krijg je bovendien een SSD van 1 TB, twee keer zoveel opslag als de meeste laptops onder 750 euro.\n\nBinnenin zit een Intel Core 5 120U met 16 GB werkgeheugen. Dat is een zuinige processor die vlot genoeg is voor Office, internetbankieren, videobellen en fotobeheer. Zware games of videobewerking zijn niet zijn terrein. Het formaat is meteen ook het nadeel: dit is een laptop die op een bureau of tafel blijft staan, niet een die je dagelijks in een tas meeneemt. Copilot+ functies heeft hij niet. Kopers op bol geven hem een 5,0 uit 5. Met 729 euro benut je het budget bijna helemaal.",
+      "text": "De ASUS Vivobook 17 X1704VA is de laptop voor wie veel schermruimte wil. Het 17,3 inch Full HD-scherm is het grootste in deze top 10 en geeft een rustig beeld voor spreadsheets, twee vensters naast elkaar of series kijken aan de keukentafel. Voor 729 euro krijg je bovendien een SSD van 1 TB, twee keer zoveel opslag als de meeste laptops onder 750 euro.\n\nBinnenin zit een Intel Core 5 120U met 16 GB werkgeheugen. Dat is een zuinige processor die vlot genoeg is voor Office, internetbankieren, videobellen en fotobeheer. Zware games of videobewerking zijn niet zijn terrein. Het formaat is meteen ook het nadeel: dit is een laptop die op een bureau of tafel blijft staan, niet een die je dagelijks in een tas meeneemt. Copilot+ functies heeft hij niet. Kopers op bol geven hem een 4,0 uit 5. Met 729 euro benut je het budget bijna helemaal.",
       "ean": "4711636346269",
       "bol_title": "ASUS Vivobook 17 X1704VA-AU1221W - Laptop - Core 5/i5 - 16GB/1000GB - 17.3 inch",
       "url": "https://www.bol.com/nl/nl/p/asus-vivobook-17-x1704va-au1221w-laptop-core-5-i5-16gb-1000gb-17-3-inch/9300000246848042/",
@@ -656,6 +652,12 @@
     }
   ],
   "wissels": [
+    {
+      "d": "2026-12-11",
+      "uit": "Lenovo IdeaPad Slim 3 15ARP10 Ryzen 7 16 GB 512 GB",
+      "in": "Acer Aspire AL16-53P-503B Core Ultra 5 16 GB 512 GB",
+      "waarom": "niet meer leverbaar bij bol"
+    },
     {
       "d": "2026-11-25",
       "uit": "ASUS Vivobook 16 M1607KA Ryzen AI 5 16 GB 512 GB",

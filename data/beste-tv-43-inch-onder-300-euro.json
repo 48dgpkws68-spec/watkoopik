@@ -16,7 +16,7 @@
   ],
   "ico": "📺",
   "color": "#1b3fb3",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "published": "2026-11-21",
   "google_wacht": true,
   "reviews_total": "",
@@ -295,56 +295,44 @@
       "synced": "2026-12-11"
     },
     {
-      "brand": "METZ",
-      "name": "43MQF7500Z",
-      "price": 280.0,
+      "brand": "TCL",
+      "name": "43S51K",
+      "price": 239.0,
       "score": 8.0,
       "label": null,
-      "reviews": "",
-      "oneliner": "QLED met Google TV van het Duitse merk Metz.",
+      "reviews": "bol-score 4,2 van 5",
+      "oneliner": "Full HD QLED van TCL met Android TV en Google Cast.",
       "specs": {
-        "Resolutie": "4K",
+        "Resolutie": "Full HD",
         "Paneel": "QLED",
-        "HDR": "HDR10",
-        "HDMI": "3x",
-        "Smart-tv": "Google TV",
-        "Stroomverbruik (SDR)": "50 W · klasse F (EU-label)"
+        "HDR": "HDR10, HLG",
+        "HDMI": "2x HDMI 1.4, ARC",
+        "Smart-tv": "Android TV",
+        "Stroomverbruik (SDR)": "45 W · klasse F (opgave bol)"
       },
       "pros": [
-        "4K QLED met Google TV",
-        "Ingebouwde tuner voor kabel en antenne",
-        "Google Cast ingebouwd"
+        "QLED-paneel van een groot merk",
+        "Android TV met Google Cast",
+        "Bluetooth en speakers van 20 watt",
+        "Tuner voor kabel, antenne en satelliet"
       ],
       "cons": [
-        "Model uit 2023",
-        "Alleen HDR10"
+        "Full HD, geen 4K",
+        "Maar twee HDMI-poorten",
+        "Alleen HDR10 en HLG"
       ],
-      "ideal": "Wie Google TV wil en televisie kijkt via kabel of antenne zonder kastje.",
-      "text": "Metz is een oorspronkelijk Duits tv-merk dat tegenwoordig onder Skyworth valt. De 43MQF7500Z kost 280 euro en combineert een 4K QLED-paneel met Google TV. Daarmee zit hij qua basis dicht bij de CHiQ U43QST, maar het model is ouder: bol noemt 2023 als introductiejaar. Je mist daardoor HDR10+ en Dolby Vision, alleen HDR10 wordt ondersteund.\n\nGoogle TV geeft je alle Nederlandse apps en met Google Cast stuur je video vanaf je telefoon naar het scherm. Een plus is de ingebouwde tuner: volgens bol kijk je televisie via kabel of antenne (DVB-C en DVB-T2) zonder extra kastje. Er zijn drie HDMI-aansluitingen. Dolby Audio zorgt voor redelijk helder geluid, al blijft het een dunne tv met kleine speakers. Voor 3 euro meer krijg je bij de CHiQ U43QST ook 4K, QLED en Google TV. Kies de Metz vooral als je de tuner voor kabel of antenne nodig hebt.",
-      "ean": "4057313024595",
-      "bol_title": "METZ 43MQF7500Z QLED TV 43 inch – 4K UHD – Smart Google TV – HDR10 – Dolby Audio – WiFi – Triple Tuner",
-      "url": "https://www.bol.com/nl/nl/p/metz-43mqf7500z-qled-tv-43-inch-4k-uhd-smart-google-tv-hdr10-dolby-audio-wifi-triple-tuner/9300000236196224/",
-      "image": "https://media.s-bol.com/YOp77DGZo2En/ywGpyzE/550x360.jpg",
+      "ideal": "Wie een betaalbare 43 inch van een bekend merk zoekt en op meer dan twee meter van het scherm zit.",
+      "text": "De TCL 43S51K kost 239 euro en is daarmee een van de goedkoopste tv's in deze lijst. TCL is een van de grootste tv-fabrikanten ter wereld. Het is een Full HD-tv, geen 4K. Op 43 inch en een kijkafstand van ruim twee meter is dat verschil klein, zeker bij tv-zenders die zelf in HD uitzenden. Bij Netflix of YouTube in 4K zie je dichtbij wel iets minder detail. Wel krijg je een QLED-paneel met quantum dots voor vollere kleuren dan een gewone led-tv.\n\nHet systeem is Android TV met Google Cast, zodat je video vanaf je telefoon naar het scherm stuurt. Voor HDR noemt bol HDR10 en HLG. Er zijn twee HDMI 1.4-poorten met ARC: met een tv-kastje en een console zit je vol. De tuner ontvangt volgens bol kabel, antenne en satelliet (DVB-C, DVB-T2 en DVB-S2). De speakers leveren 20 watt met Dolby Audio. Het model is uit 2025 en bol noemt energieklasse F.",
+      "ean": "5901292527075",
+      "bol_title": "TCL 43S51K - 43 inch - Full HD QLED - 2025 - Smart TV",
+      "url": "https://www.bol.com/nl/nl/p/tcl-43s51k-full-hd-43-qled-smart-tv/9300000250301883/",
+      "image": "https://media.s-bol.com/KD7lAKJ1DyPn/X6zgMPv/550x550.jpg",
       "ph": {
-        "2026-11-21": 280.0,
-        "2026-11-22": 280.0,
-        "2026-11-23": 280.0,
-        "2026-11-24": 280.0,
-        "2026-11-25": 280.0,
-        "2026-11-26": 280.0,
-        "2026-11-27": 280.0,
-        "2026-11-28": 280.0,
-        "2026-11-29": 280.0,
-        "2026-11-30": 280.0,
-        "2026-12-01": 280.0,
-        "2026-12-02": 280.0,
-        "2026-12-03": 280.0,
-        "2026-12-04": 280.0,
-        "2026-12-05": 280.0,
-        "2026-12-06": 280.0
+        "2026-12-11": 239.0
       },
-      "low_price": 280.0,
-      "ph_ean": "4057313024595",
+      "low_price": 239.0,
+      "ph_ean": "5901292527075",
+      "rating": 4.2,
       "synced": "2026-12-11"
     },
     {
@@ -475,7 +463,7 @@
     },
     {
       "h": "Google TV, VIDAA of Titan OS?",
-      "p": "Google TV heeft het grootste app-aanbod en Chromecast ingebouwd: je vindt het op de CHiQ, Salora en Metz. VIDAA van Hisense, MEDION en Horizon start snel op en heeft de grote diensten, maar minder kleine apps. De Koorui draait Tizen en de TCL Android TV. Gebruik je de app van je tv-aanbieder, controleer dan vooraf of die beschikbaar is."
+      "p": "Google TV heeft het grootste app-aanbod en Chromecast ingebouwd: je vindt het op de CHiQ en de Salora. VIDAA van Hisense, MEDION en Horizon start snel op en heeft de grote diensten, maar minder kleine apps. De Koorui draait Tizen en de TCL Android TV. Gebruik je de app van je tv-aanbieder, controleer dan vooraf of die beschikbaar is."
     },
     {
       "h": "Dolby Vision of HDR10+?",
@@ -501,7 +489,7 @@
     },
     {
       "q": "Is een 43 inch tv van een A-merk onder 300 euro te koop?",
-      "a": "Ja. De Hisense 43A6S blijft onder 300 euro. De TCL 43S51K en de Philips 43PUS7001 kosten bij bol nu boven de 300 euro en staan daarom niet meer in deze lijst."
+      "a": "Ja. De Hisense 43A6S blijft onder 300 euro en de TCL 43S51K kost bij bol nu 239 euro. De Philips 43PUS7001 kost bij bol nu boven de 300 euro en staat daarom niet in deze lijst."
     },
     {
       "q": "Wat is de goedkoopste goede 43 inch tv?",
@@ -517,6 +505,12 @@
     }
   ],
   "wissels": [
+    {
+      "d": "2026-12-11",
+      "uit": "METZ 43MQF7500Z",
+      "in": "TCL 43S51K",
+      "waarom": "niet meer leverbaar bij bol"
+    },
     {
       "d": "2026-12-10",
       "uit": "Hisense 43A7Q",
