@@ -437,6 +437,7 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-matras-zijslaper | slapen | matras voor zijslapers | De 10 beste matrassen voor zijslapers van 2026 | 🛏️ (google_wacht, N50 29 nov 04:35)
 [x] beste-robotstofzuiger-met-dweilfunctie-onder-200-euro | huishouden | robotstofzuiger met dweilfunctie onder 200 euro | De 10 beste robotstofzuigers met dweilfunctie onder 200 euro van 2026 | 🤖 (google_wacht, N50 29 nov 04:35: onder-300-variant 15 ChatGPT-bezoekers 7d)
 
+[x] beste-hometrainer-onder-200-euro | sport | hometrainer onder 200 euro | De 10 beste hometrainers onder 200 euro van 2026 | 🚴 (google_wacht, 11 dec)
 # ChatGPT-spoor 26 nov 2026 ochtend (C2: tv en kunstkerstboom)
 [x] beste-oled-tv-55-inch | elektronica | oled tv 55 inch | De 10 beste OLED-tv's van 55 inch van 2026 | 📺
 [x] beste-kunstkerstboom-met-verlichting-150-cm | wonen | kunstkerstboom met verlichting 150 cm | De 10 beste kunstkerstbomen met verlichting van 150 cm van 2026 | 🎄
