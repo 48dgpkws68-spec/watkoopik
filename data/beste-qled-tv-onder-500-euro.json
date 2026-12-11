@@ -15,7 +15,7 @@
   ],
   "ico": "📺",
   "color": "#1b3fb3",
-  "updated": "2026-11-27",
+  "updated": "2026-12-11",
   "published": "2026-11-25",
   "google_wacht": true,
   "reviews_total": "",
@@ -358,45 +358,42 @@
       "prev_date": "2026-12-10"
     },
     {
-      "brand": "Hisense",
-      "name": "50E7Q",
-      "price": 399.0,
+      "brand": "CHiQ",
+      "name": "U50QST",
+      "price": 339.0,
       "score": 8.2,
       "label": null,
-      "reviews": "bol-score 4,2 van 5",
-      "oneliner": "50 inch QLED uit 2025 met Dolby Vision en HDR10+.",
+      "reviews": "bol-score 4,3 van 5",
+      "oneliner": "Goedkoopste 50 inch QLED hier, met Google TV en metalen frame.",
       "specs": {
         "Formaat": "50 inch",
         "Paneel": "QLED",
-        "Verversing": "60 Hz",
-        "HDR": "Dolby Vision IQ, HDR10+",
-        "Smart-tv": "VIDAA"
+        "Verversing": "60 Hz, VRR",
+        "HDR": "HDR10, HLG",
+        "Smart-tv": "Google TV"
       },
       "pros": [
-        "Quantum dots met Dolby Vision IQ en HDR10+",
-        "HDMI 2.1 met eARC",
-        "Speakers van 20 watt",
-        "Energielabel E"
+        "Goedkoopste 50 inch in deze lijst",
+        "Google TV met Chromecast",
+        "VRR en ALLM volgens CHiQ",
+        "Randloze metalen behuizing"
       ],
       "cons": [
-        "Paneel van 60 Hz",
-        "Model uit 2025",
-        "Nieuwere Hisense 50E7S kost ongeveer 40 euro meer"
+        "Geen Dolby Vision en geen HDR10+",
+        "Minder bekend merk"
       ],
-      "ideal": "Wie precies 50 inch zoekt en vooral films en series kijkt.",
-      "text": "De Hisense 50E7Q is de QLED van Hisense uit 2025 en kost 399 euro. Het is de voorganger van de E7S-serie die bovenaan deze lijst staat. De quantum dots geven vollere kleuren dan een gewone led-tv en hij speelt Dolby Vision IQ, HDR10+, HDR10 en HLG af. Bij Netflix, Disney+ en Prime Video krijg je dus steeds de beste HDR-versie. De verlichting is direct-led zonder local dimming, waardoor zwart in het donker wat grijzig oogt.\n\nHet paneel werkt op 60 Hz. Hisense noemt een High Speed Rate van 120 Hz, maar bol geeft 60 Hz op als maximum. Voor een PS5 op 120 beelden per seconde kies je dus een PRO-model. Er zijn drie HDMI-poorten, HDMI 2.1 met eARC en speakers van 20 watt. VIDAA start snel op en heeft de grote Nederlandse apps. De bol-score is 4,2 van 5. Eerlijk is eerlijk: de nieuwere Hisense 50E7S op nummer 1 kost ongeveer 40 euro meer en heeft het modeljaar 2026. Kies de 50E7Q als 50 inch precies de maat is die op je meubel past.",
-      "rating": 4.2,
-      "ean": "6942351418636",
-      "bol_title": "Hisense 50E7Q - 50 inch - 4K QLED - 2025 - Smart TV",
-      "url": "https://www.bol.com/nl/nl/p/50e7q/9300000227859974/",
-      "image": "https://media.s-bol.com/M3wZgkmZ1L43/QkJoLwG/550x339.jpg",
+      "ideal": "Wie 50 inch QLED met Google TV wil en zo weinig mogelijk wil uitgeven.",
+      "text": "De CHiQ U50QST is een 50 inch QLED-tv met Google TV en kost 339 euro. Daarmee is hij de goedkoopste 50 inch in deze lijst. CHiQ is het tv-merk van het Chinese Changhong en in Nederland minder bekend dan Hisense of Philips. Volgens CHiQ dekt het QLED Pro-paneel 93 procent van het DCI-P3-kleurbereik, dus kleuren zijn voller dan bij een gewone led-tv. Voor HDR ondersteunt hij HDR10 en HLG. Dolby Vision en HDR10+ ontbreken, waardoor films op Netflix en Prime Video minder uit de verf komen dan op de Hisense 50E7S op nummer 1.\n\nGoogle TV heeft de grootste appwinkel, Chromecast en spraakbediening via Google Assistant. Voor gamers noemt CHiQ VRR en ALLM, al blijft het paneel op 60 Hz. Het geluid komt met Dolby Audio en DBX-TV. De randloze metalen behuizing oogt strakker dan je bij deze prijs verwacht. Kopers op bol geven hem gemiddeld 4,3 van de 5. Het nadeel is het merk: bij problemen heb je minder zekerheid over service en updates.",
+      "ean": "8592344206108",
+      "bol_title": "CHiQ U50QST - Smart TV 50 Inch - UHD 4K - QLED Pro - Google TV - Randloos Metal Design - Dolby Audio - Nieuw",
+      "url": "https://www.bol.com/nl/nl/p/chiq-u50qst-smart-tv-50-inch-4k-qled-google-tv-uhd-2025-nieuw/9300000237942072/",
+      "image": "https://media.s-bol.com/qzg5OG08V1m2/mqz22vG/550x355.jpg",
       "ph": {
-        "2026-11-27": 399.0,
-        "2026-11-28": 399.0,
-        "2026-11-29": 399.0
+        "2026-12-11": 339.0
       },
-      "low_price": 399.0,
-      "ph_ean": "6942351418636",
+      "low_price": 339.0,
+      "ph_ean": "8592344206108",
+      "rating": 4.3,
       "synced": "2026-12-11"
     },
     {
@@ -615,6 +612,12 @@
     }
   ],
   "wissels": [
+    {
+      "d": "2026-12-11",
+      "uit": "Hisense 50E7Q",
+      "in": "CHiQ U50QST",
+      "waarom": "niet meer leverbaar bij bol"
+    },
     {
       "d": "2026-12-02",
       "uit": "Hisense 55E7S PRO",

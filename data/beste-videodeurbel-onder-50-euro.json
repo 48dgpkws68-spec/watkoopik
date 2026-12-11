@@ -15,7 +15,7 @@
   ],
   "ico": "🔔",
   "color": "#3b4a8c",
-  "updated": "2026-11-22",
+  "updated": "2026-12-11",
   "published": "2026-11-22",
   "google_wacht": true,
   "reviews_total": "",
@@ -27,7 +27,7 @@
     "beste-beveiligingscamera"
   ],
   "intro": "Een videodeurbel hoeft geen 100 euro te kosten. Met een klein budget koop je al een deurbel met 2K-beeld, persoonsdetectie en opslag op een microSD-kaart, zodat je ook geen maandelijkse abonnementskosten hebt. De verschillen zitten in de beeldkwaliteit, de stroomvoorziening en of er een gong bij zit. Wij vergeleken de modellen die nu bij bol te koop zijn op beeld, opslag, gemak en de score bij bol. Alle tien kosten op dit moment minder dan 50 euro.",
-  "verdict": "De Tapo D205 is de beste videodeurbel onder 50 euro: 2K-beeld, een accu tot 180 dagen en opslag op microSD zonder abonnement. De Trust DOORCAM-3000 is de beste prijs-kwaliteit, omdat er een gong bij zit en hij ook bedraad kan. Wil je een draadloze set met gong van een bekend merk, dan is de EZVIZ DB2 3MP de premium keuze. Heb je al een beltrafo, kijk dan naar de EZVIZ DB1C.",
+  "verdict": "De Tapo D205 is de beste videodeurbel onder 50 euro: 2K-beeld, een accu tot 180 dagen en opslag op microSD zonder abonnement. De Trust DOORCAM-3000 is de beste prijs-kwaliteit, omdat er een gong bij zit en hij ook bedraad kan. Wil je zonder app binnen op een eigen scherm zien wie er aanbelt, dan is de videodeurbel met 4,3 inch binnenscherm de premium keuze. Heb je al een beltrafo, kijk dan naar de EZVIZ DB1C.",
   "products": [
     {
       "brand": "Tapo",
@@ -256,56 +256,42 @@
       "synced": "2026-12-11"
     },
     {
-      "brand": "EZVIZ",
-      "name": "DB2 3MP met gong",
-      "price": 49.99,
+      "brand": "Huismerk",
+      "name": "Videodeurbel met 4,3 inch binnenscherm",
+      "price": 35.99,
       "score": 8.4,
       "label": "Beste premium",
-      "reviews": "bol-score 3,8 van 5",
-      "oneliner": "Draadloze 2K-set met gong, broertje van de DB2 Pro.",
+      "reviews": "bol-score 5,0 van 5",
+      "oneliner": "Deurbel met eigen scherm binnen, zonder app of abonnement.",
       "specs": {
-        "Resolutie": "2K (3 MP)",
-        "Voeding": "Accu",
-        "Opslag": "microSD in de gong",
-        "Gong": "Inbegrepen"
+        "Resolutie": "Niet gespecificeerd",
+        "Voeding": "Deurbel op batterij, scherm op stopcontact",
+        "Opslag": "microSD tot 128 GB (los te koop)",
+        "Gong": "Belgeluid via het binnenscherm"
       },
       "pros": [
-        "Gong inbegrepen die ook het wifi-bereik versterkt",
-        "176 graden kijkhoek",
-        "Alarm bij losrukken van de deurbel"
+        "Eigen scherm van 4,3 inch binnen, geen telefoon nodig",
+        "Foto's en video's op een microSD-kaart tot 128 GB",
+        "Geen app en geen abonnement",
+        "Praten met de bezoeker via het scherm"
       ],
       "cons": [
-        "Kost nu hetzelfde als de scherpere DB2 Pro",
-        "Bol-score van 3,8"
+        "Geen melding op je telefoon als je niet thuis bent",
+        "Geen bekend merk en de resolutie is niet opgegeven",
+        "Geheugenkaart zit er niet bij"
       ],
-      "ideal": "Wie de DB2-set zoekt en de Pro niet op voorraad vindt.",
-      "text": "De EZVIZ DB2 is het eenvoudigere broertje van de DB2 Pro. Je krijgt dezelfde opzet: een volledig draadloze deurbel op accu met een wifi-gong voor binnen. De camera filmt in 2K met 3 megapixel en heeft ook een kijkhoek van 176 graden. Met de meegeleverde montageplaatjes richt je de camera een stukje schuin, zodat je de bezoeker van top tot teen ziet. Infrarood nachtzicht reikt tot 5 meter.\n\nOok hier gaan de opnames naar een microSD-kaart in de gong. Wordt de deurbel van de muur getrokken, dan klinkt een alarm en de beelden blijven veilig binnen. Een abonnement op EZVIZ CloudPlay is optioneel. De deurbel combineert persoonsdetectie met een PIR-sensor, zodat huisdieren minder vaak een melding geven. Het probleem is de prijs: op dit moment kost hij net als de DB2 Pro 49,99 euro. Dan is de Pro met scherper 3K-beeld de logischere keuze. Wordt deze DB2 goedkoper, dan is het een prima set. De bol-score is 3,8 van 5.",
-      "ean": "6941545607498",
-      "rating": 3.8,
-      "bol_title": "EZVIZ DB2 3MP - Draadloze Video Deurbel - 2K Resolutie - Persoonsdetectie - 176° Groothoek - Tweeweg Audio - Inclusief Wifi Chime",
-      "url": "https://www.bol.com/nl/nl/p/ezviz-db2-beldrukker-slimme-deurbel-wit-draadloos-176-graden-kijkhoek/9300000060740220/",
-      "image": "https://media.s-bol.com/BR7El5zq0RoX/XoPXmB8/550x591.jpg",
+      "ideal": "Wie binnen wil zien wie er aanbelt zonder app of wifi-gedoe.",
+      "text": "Deze videodeurbel werkt anders dan de rest van deze lijst. In de doos zit een deurbel voor buiten en een binnenunit met een IPS-scherm van 4,3 inch. Die twee praten draadloos met elkaar, zodat je geen kabel van de voordeur naar binnen hoeft te trekken. Belt iemand aan, dan zie je de bezoeker op het scherm. Houd je de gespreksknop ingedrukt, dan praat je met hem via de deurbel. Infrarood nachtzicht laat ook in het donker zien wie er staat.\n\nVolgens de productgegevens bij bol verbindt hij niet zelf met internet en heb je geen app nodig. Dat is meteen het grootste verschil met de andere deurbellen: ben je niet thuis, dan krijg je geen melding. Met een microSD-kaart tot 128 GB, die je los koopt, bewaart hij foto's en video's van bezoekers. Het scherm hoort in het stopcontact, de ingebouwde batterij is alleen voor noodgevallen. De verkoper noemt geen resolutie. Voor ouderen of wie geen app wil, is dit een simpele en betaalbare oplossing.",
+      "ean": "0645749177080",
+      "bol_title": "Draadloze Videodeurbel - Deurbel met 4,3 Inch IPS-Scherm - Infrarood Nachtzicht - Tweerichtingsspraak - Ondersteunt TF-Kaart tot 128GB - Foto- en Video-opname - Voor Voordeur en Bezoekerscontrole",
+      "url": "https://www.bol.com/nl/nl/p/draadloze-videodeurbel-deurbel-met-4-3-inch-ips-scherm-infrarood-nachtzicht-tweerichtingsspraak-ondersteunt-tf-kaart-tot-128gb-foto-en-video-opname-voor-voordeur-en-bezoekerscontrole/9300000371309630/",
+      "image": "https://media.s-bol.com/B4VgEx6QvZG2/Mwyl3O5/550x473.jpg",
       "ph": {
-        "2026-11-22": 49.99,
-        "2026-11-23": 49.99,
-        "2026-11-24": 49.99,
-        "2026-11-25": 49.99,
-        "2026-11-26": 49.99,
-        "2026-11-27": 49.99,
-        "2026-11-28": 49.99,
-        "2026-11-29": 49.99,
-        "2026-11-30": 49.99,
-        "2026-12-01": 49.99,
-        "2026-12-02": 49.99,
-        "2026-12-03": 49.99,
-        "2026-12-04": 49.99,
-        "2026-12-05": 49.99,
-        "2026-12-06": 49.99,
-        "2026-12-07": 49.99,
-        "2026-12-08": 49.99
+        "2026-12-11": 35.99
       },
-      "low_price": 49.99,
-      "ph_ean": "6941545607498",
+      "low_price": 35.99,
+      "ph_ean": "0645749177080",
+      "rating": 5.0,
       "synced": "2026-12-11"
     },
     {
@@ -366,52 +352,42 @@
       "synced": "2026-12-11"
     },
     {
-      "brand": "Nedis",
-      "name": "SmartLife Video Deurbel Full HD",
-      "price": 53.35,
+      "brand": "Huismerk",
+      "name": "Slimme Videodeurbel 1080p met 5.000 mAh-accu",
+      "price": 37.99,
       "score": 8.1,
       "label": null,
-      "reviews": "bol-score 3,3 van 5",
-      "oneliner": "Bedrade 1080p-deurbel met ONVIF-ondersteuning voor bestaande camerasystemen.",
+      "reviews": "bol-score 4,5 van 5",
+      "oneliner": "1080p-deurbel op accu met PIR-sensor, opnames alleen via de cloud.",
       "specs": {
         "Resolutie": "1080p",
-        "Voeding": "Bedraad (12-24 V AC)",
-        "Opslag": "microSD of cloud (optioneel)",
+        "Voeding": "Accu (5.000 mAh)",
+        "Opslag": "Alleen cloud",
         "Gong": "Niet meegeleverd"
       },
       "pros": [
-        "ONVIF, dus te koppelen aan veel opnamesystemen",
-        "Vaste stroom via je beltrafo",
-        "Instelbaar detectiegebied"
+        "Ruime accu van 5.000 mAh",
+        "PIR-sensor plus bewegingsdetectie met melding op je telefoon",
+        "Kijkhoek van 120 graden en nachtzicht tot 10 meter"
       ],
       "cons": [
-        "Laagste bol-score van de merkdeurbellen",
-        "1080p is minder scherp dan 2K",
-        "Geen gong in de doos"
+        "Opnames terugkijken kan alleen met cloudopslag",
+        "Geen microSD-slot",
+        "Geen bekend merk"
       ],
-      "ideal": "Wie de deurbel wil opnemen in een bestaand camerasysteem met een recorder.",
-      "text": "De Nedis SmartLife videodeurbel sluit je aan op een bestaande beltrafo van 12 tot 24 volt wisselstroom. Daarmee is hij net als de EZVIZ DB1C geschikt voor wie al een bedrade bel heeft en nooit meer wil opladen. De camera filmt in Full HD 1080p met nachtzicht. Via de Nedis SmartLife-app krijg je een melding bij aanbellen of beweging en praat je met de bezoeker via 2-weg audio.\n\nHet onderscheidende punt is ONVIF. Daarmee koppel je de deurbel aan veel recorders en camerasoftware, handig als je al beveiligingscamera's rond het huis hebt. Opnames kunnen ook naar een microSD-kaart of naar optionele cloudopslag. Het detectiegebied stel je zelf in en de behuizing is IP54. Een gong staat niet in de lijst met inhoud van de doos. Met een bol-score van 3,3 van 5 scoort hij lager dan de andere merken in deze lijst. Kies hem vooral om de ONVIF-koppeling, anders is de DB1C voor 5 euro minder de betere bedrade keuze.",
-      "ean": "5412810470006",
-      "rating": 3.3,
-      "bol_title": "Nedis SmartLife Video Deurbel - Met Camera - Zonder abonnement - Nachtzicht - Full HD 1080p",
-      "url": "https://www.bol.com/nl/nl/p/nedis-smartlife-videodeurbel-wi-fi-transformator-full-hd-1080p-cloud-opslag-microsd-onvif-ip54-met-bewegingssensor-nachtzicht-zwart/9300000236912175/",
-      "image": "https://media.s-bol.com/RGz5DLB6Bxwz/mw2o0mR/550x506.jpg",
-      "ph_ean": "5412810470006",
+      "ideal": "Wie vooral live wil kijken en praten en geen opnames hoeft te bewaren.",
+      "text": "Deze videodeurbel zonder bekend merk werkt via de Tuya Smart-app op je telefoon. De camera heeft een sensor van 1/2,7 inch en filmt in 1080p met een kijkhoek van 120 graden. Infrarood nachtzicht reikt volgens de verkoper tot 10 meter. Een PIR-sensor en bewegingsdetectie sturen een melding naar je telefoon, ook als er niemand aanbelt. Via de app praat je met de bezoeker. De ingebouwde accu van 5.000 mAh laad je op via USB. In de doos zit een USB-hub voor binnen die de verbinding met je wifi regelt. Hij werkt alleen op 2,4 GHz.\n\nHet grote nadeel staat in de beschrijving: lokale opslag ontbreekt. Wil je opnames terugkijken, dan moet je cloudopslag aanzetten. Zonder cloud kijk je alleen live mee. Dat past minder bij een klein budget zonder abonnement. Kies hem als je vooral wilt zien en spreken wie er voor de deur staat. Wil je opnames bewaren zonder maandkosten, dan is de Tapo D205 bovenaan de betere keuze.",
+      "ean": "4070751560241",
+      "bol_title": "Deurbel draadloos – Deurbellen met camera - Deurbel draadloos met camera voor familie – Veilige slimme videodeurbel met hd nachtzicht en intercomfunctie op afstand – Betrouwbare huisbeveiliging – Zwart",
+      "url": "https://www.bol.com/nl/nl/p/deurbel-draadloos-deurbellen-met-camera-deurbel-draadloos-met-camera-voor-familie-veilige-slimme-videodeurbel-met-hd-nachtzicht-en-intercomfunctie-op-afstand-betrouwbare-huisbeveiliging-zwart/9300000258349107/",
+      "image": "https://media.s-bol.com/m3ZxKRmZxK30/k5EZzxK/550x556.jpg",
       "ph": {
-        "2026-12-03": 49.3,
-        "2026-12-04": 49.3,
-        "2026-12-05": 52.27,
-        "2026-12-06": 52.27,
-        "2026-12-07": 49.65,
-        "2026-12-08": 53.35,
-        "2026-12-09": 51.56,
-        "2026-12-10": 50.44,
-        "2026-12-11": 53.35
+        "2026-12-11": 37.99
       },
-      "low_price": 49.3,
-      "synced": "2026-12-11",
-      "prev_price": 50.44,
-      "prev_date": "2026-12-10"
+      "low_price": 37.99,
+      "ph_ean": "4070751560241",
+      "rating": 4.5,
+      "synced": "2026-12-11"
     },
     {
       "brand": "Steen",
@@ -531,46 +507,39 @@
     },
     {
       "brand": "Huismerk",
-      "name": "Draadloze Video Deurbel met 64GB-kaart",
-      "price": 39.87,
+      "name": "Draadloze Video Intercom 720p met speaker",
+      "price": 39.99,
       "score": 7.7,
       "label": null,
-      "reviews": "bol-score 4,0 van 5",
-      "oneliner": "Simpele accu-deurbel met geheugenkaart erbij, zonder bewegingsdetectie.",
+      "reviews": "",
+      "oneliner": "Eenvoudige accudeurbel met USB-speaker binnen en bediening via een app.",
       "specs": {
-        "Resolutie": "HD (niet gespecificeerd)",
-        "Voeding": "Accu",
-        "Opslag": "microSD (64 GB meegeleverd)",
-        "Gong": "Niet vermeld"
+        "Resolutie": "720p (720 x 1280)",
+        "Voeding": "Accu (3.600 mAh)",
+        "Opslag": "Cloud via de app",
+        "Gong": "USB-speaker inbegrepen"
       },
       "pros": [
-        "Geheugenkaart van 64 GB zit erbij",
-        "Draadloos op accu, IP65 waterdicht",
-        "Geen abonnement nodig"
+        "USB-speaker voor binnen zit in de doos",
+        "Montage met dubbelzijdige tape, zonder boren",
+        "Accu tot 6 maanden volgens de verkoper"
       ],
       "cons": [
-        "Camera gaat alleen aan als iemand aanbelt",
-        "Geen bekend merk en resolutie niet precies opgegeven"
+        "Met 720p minder scherp dan de 2K-modellen",
+        "Geen microSD-slot, opslag via de cloud",
+        "Geen bekend merk"
       ],
-      "ideal": "Wie alleen wil zien wie er aanbelt en geen beveiligingscamera zoekt.",
-      "text": "Deze draadloze videodeurbel zonder merknaam is een van de goedkoopste opties op bol die wel een geheugenkaart van 64 GB meelevert. Je hoeft dus geen abonnement af te sluiten om beelden te bewaren. De deurbel werkt op een accu, je hangt hem op met de meegeleverde bevestigingsset en hij is volgens de verkoper IP65 waterdicht.\n\nBelangrijk om te weten: de camera gaat alleen aan als iemand op de knop drukt. Er is geen doorlopende bewegingsdetectie. Dat spaart de accu, maar je ziet dus niet wie er langs je deur loopt zonder aan te bellen. De resolutie noemt de verkoper alleen HD, zonder exact getal. Op bol heeft hij een score van 4,0 van 5. Voor een tweede huis, een schuur of als eenvoudige deurbel met beeld is hij prima. Zoek je echte beveiliging, kies dan de Tapo D205 of de EZVIZ DB2.",
-      "ean": "6152932096089",
-      "bol_title": "Video Deurbel Met Camera | Slimme Draadloze Video Deurbel Met Camera | Draadloze Deurbel met Accu | IP65 Waterdicht | Incl bevestigingsset | Met 64GB Kaart",
-      "url": "https://www.bol.com/nl/nl/p/lorvettenl-nachtlampje-kinderen-nachtlamp-nachtlampje-babykamer-draadloos-sfeerlamp-tafellamp-veilig-voor-kinderen-timer-voor-kinderen/9300000187901513/",
-      "image": "https://media.s-bol.com/q42X8gxOpnoy/JZQ6XZo/550x637.jpg",
+      "ideal": "Wie voor weinig geld een deurbel met beeld en een bel binnen wil.",
+      "text": "Deze draadloze video-intercom is een eenvoudige set van een deurbel op accu en een speaker voor binnen. De speaker voed je via USB en hij klinkt als iemand aanbelt, zodat je ook zonder telefoon hoort dat er bezoek is. De deurbel plak je met dubbelzijdige tape op de deurpost, boren is niet nodig. Hij werkt op 2,4 GHz wifi en je bedient hem met een app voor iOS en Android. Volgens bol is dat de Tuya Smart-app.\n\nDe camera filmt in 720 bij 1280 pixels en heeft nachtzicht. Dat is genoeg om te zien wie er staat, maar minder scherp dan de 2K-modellen bovenaan. De accu van 3.600 mAh gaat volgens de verkoper tot 6 maanden mee en laadt in ongeveer 3 uur op. Een microSD-slot noemt de verkoper niet: opslag loopt via de cloud. Zoek je echte beveiliging met lokale opslag, kies dan de Tapo D205 of de Trust DOORCAM-3000. Als simpele deurbel met beeld en bel is hij prima.",
+      "ean": "6154518715766",
+      "bol_title": "Draadloze Video Intercom met WiFi & App – Deurbel met Camera, Nachtzicht & Oplaadbare Batterij – deurbel draadloos – deurbellen met camera – 77086",
+      "url": "https://www.bol.com/nl/nl/p/draadloze-video-intercom-met-wifi-app-deurbel-met-camera-nachtzicht-oplaadbare-batterij-deurbel-draadloos-deurbellen-met-camera-77086/9300000244251147/",
+      "image": "https://media.s-bol.com/5ZYE8v5rMYNZ/LgwEq7r/550x550.jpg",
       "ph": {
-        "2026-12-04": 39.87,
-        "2026-12-05": 39.87,
-        "2026-12-06": 39.87,
-        "2026-12-07": 39.87,
-        "2026-12-08": 39.87,
-        "2026-12-09": 39.87,
-        "2026-12-10": 39.87,
-        "2026-12-11": 39.87
+        "2026-12-11": 39.99
       },
-      "low_price": 39.87,
-      "ph_ean": "6152932096089",
-      "rating": 4.0,
+      "low_price": 39.99,
+      "ph_ean": "6154518715766",
       "synced": "2026-12-11"
     }
   ],
@@ -581,23 +550,23 @@
     },
     {
       "h": "Beeldkwaliteit: 1080p, 2K of 3K",
-      "p": "Met 1080p herken je prima wie er voor de deur staat. 2K geeft merkbaar meer detail als je inzoomt, bijvoorbeeld op een gezicht of een pakketje. De EZVIZ DB2 Pro filmt in 3K met 5 megapixel. Let ook op de kijkhoek: 160 tot 176 graden laat de hele stoep zien, terwijl 75 tot 80 graden vooral het gezicht van de bezoeker toont. Modellen onder de 720p, zoals 480p, zijn voor herkenning op afstand te grof."
+      "p": "Met 1080p herken je prima wie er voor de deur staat. 2K geeft merkbaar meer detail als je inzoomt, bijvoorbeeld op een gezicht of een pakketje. De Calex filmt in 2K met 2560 x 1440 pixels. Let ook op de kijkhoek: 160 tot 176 graden laat de hele stoep zien, terwijl 75 tot 80 graden vooral het gezicht van de bezoeker toont. Modellen onder de 720p, zoals 480p, zijn voor herkenning op afstand te grof."
     },
     {
       "h": "Opslag: microSD of cloud",
-      "p": "Bij een klein budget telt elke euro, ook na de aankoop. Een deurbel met microSD-slot bewaart opnames lokaal, zodat je geen abonnement nodig hebt. Een kaart van 64 of 128 GB kost een paar tientjes en is genoeg voor weken aan fragmenten. Bij Ring kun je opnames alleen terugkijken met een abonnement van enkele euro's per maand. Na twee jaar betaal je dan meer aan het abonnement dan aan de deurbel zelf. Bij EZVIZ zit de kaart in de gong binnen, zodat de beelden veilig blijven als iemand de deurbel steelt."
+      "p": "Bij een klein budget telt elke euro, ook na de aankoop. Een deurbel met microSD-slot bewaart opnames lokaal, zodat je geen abonnement nodig hebt. Een kaart van 64 of 128 GB kost een paar tientjes en is genoeg voor weken aan fragmenten. Bij Ring kun je opnames alleen terugkijken met een abonnement van enkele euro's per maand. Na twee jaar betaal je dan meer aan het abonnement dan aan de deurbel zelf."
     },
     {
       "h": "Accu of bedraad?",
-      "p": "Een deurbel op accu plak of schroef je overal op en laad je om de paar maanden op via USB-C. Heb je al een bedrade deurbel met beltrafo, dan is een bedrade videodeurbel zoals de EZVIZ DB1C of Nedis handiger: nooit meer opladen en je bestaande gong blijft werken. De Trust DOORCAM-3000 kan allebei. De Calex werkt met een meegeleverde netadapter, dan heb je wel een stopcontact in de buurt nodig."
+      "p": "Een deurbel op accu plak of schroef je overal op en laad je om de paar maanden op via USB-C. Heb je al een bedrade deurbel met beltrafo, dan is een bedrade videodeurbel zoals de EZVIZ DB1C handiger: nooit meer opladen en je bestaande gong blijft werken. De Trust DOORCAM-3000 kan allebei. De Calex werkt met een meegeleverde netadapter, dan heb je wel een stopcontact in de buurt nodig."
     },
     {
       "h": "Gong: inbegrepen of apart?",
-      "p": "Zonder gong hoor je het aanbellen alleen via je telefoon. Dat is lastig als je telefoon op stil staat of als andere huisgenoten de app niet hebben. De Trust, EZVIZ DB2-sets, Calex, Steen en Tuya hebben een gong of speaker in de doos. Bij de Tapo D205 koop je die apart, wat het voordeel van de lage prijs deels opeet."
+      "p": "Zonder gong hoor je het aanbellen alleen via je telefoon. Dat is lastig als je telefoon op stil staat of als andere huisgenoten de app niet hebben. De Trust, Calex, Steen, Tuya en de video-intercom met speaker hebben een gong of speaker in de doos. De deurbel met binnenscherm laat het aanbellen binnen op zijn scherm horen. Bij de Tapo D205 koop je die apart, wat het voordeel van de lage prijs deels opeet."
     },
     {
       "h": "Let op wifi en app",
-      "p": "Bijna alle goedkope videodeurbellen werken alleen op 2,4 GHz wifi. Dat bereik is groter dan 5 GHz, maar controleer vooraf of je telefoon bij de voordeur een goed signaal heeft. De EZVIZ DB1C ondersteunt ook 5 GHz en de EZVIZ-gong versterkt het signaal. Kies bij voorkeur een merk met een bekende app zoals Tapo, EZVIZ of Ring: die krijgen langer updates dan apps van onbekende merken."
+      "p": "Bijna alle goedkope videodeurbellen werken alleen op 2,4 GHz wifi. Dat bereik is groter dan 5 GHz, maar controleer vooraf of je telefoon bij de voordeur een goed signaal heeft. De EZVIZ DB1C ondersteunt ook 5 GHz. Kies bij voorkeur een merk met een bekende app zoals Tapo, EZVIZ of Ring: die krijgen langer updates dan apps van onbekende merken."
     }
   ],
   "faq": [
@@ -611,7 +580,7 @@
     },
     {
       "q": "Welke videodeurbel onder 50 euro heeft geen abonnement nodig?",
-      "a": "De Tapo D205, Trust DOORCAM-3000, EZVIZ DB2 en EZVIZ DB1C bewaren opnames op een microSD-kaart, zodat een abonnement niet nodig is. Ook de Calex en Nedis hebben een SD-slot. Een Ring-deurbel heeft geen kaartslot: daar kijk je opnames alleen terug met een abonnement. De Ring Battery Video Doorbell 2K kost bij bol nu ook meer dan 50 euro."
+      "a": "De Tapo D205, Trust DOORCAM-3000 en EZVIZ DB1C bewaren opnames op een microSD-kaart, zodat een abonnement niet nodig is. Ook de Calex en de deurbel met binnenscherm hebben een kaartslot. Een Ring-deurbel heeft geen kaartslot: daar kijk je opnames alleen terug met een abonnement. De Ring Battery Video Doorbell 2K kost bij bol nu ook meer dan 50 euro."
     },
     {
       "q": "Wat kost een videodeurbel op termijn bij een klein budget?",
@@ -619,11 +588,31 @@
     },
     {
       "q": "Kan ik een goedkope videodeurbel op mijn bestaande bel aansluiten?",
-      "a": "Ja, als je een bedrade bel met beltrafo hebt. De EZVIZ DB1C en de Nedis SmartLife sluit je aan op de bestaande bedrading en de Trust DOORCAM-3000 kan op 8 tot 24 volt. Deurbellen die alleen op accu werken, zoals de Tapo D205, gebruiken je oude gong niet."
+      "a": "Ja, als je een bedrade bel met beltrafo hebt. De EZVIZ DB1C sluit je aan op de bestaande bedrading en de Trust DOORCAM-3000 kan op 8 tot 24 volt. Deurbellen die alleen op accu werken, zoals de Tapo D205, gebruiken je oude gong niet."
     },
     {
       "q": "Hoe lang gaat de accu van een videodeurbel mee?",
       "a": "Dat hangt af van hoe vaak er beweging is. TP-Link noemt voor de Tapo D205 tot 180 dagen, onder gunstige omstandigheden. Bij een drukke straat of veel live kijken is dat korter. Opladen gaat bij de meeste modellen via USB-C."
+    }
+  ],
+  "wissels": [
+    {
+      "d": "2026-12-11",
+      "uit": "EZVIZ DB2 3MP met gong",
+      "in": "Huismerk Videodeurbel met 4,3 inch binnenscherm",
+      "waarom": "niet meer leverbaar bij bol"
+    },
+    {
+      "d": "2026-12-11",
+      "uit": "Nedis SmartLife Video Deurbel Full HD",
+      "in": "Huismerk Slimme Videodeurbel 1080p met 5.000 mAh-accu",
+      "waarom": "kwam boven de prijsgrens van deze gids"
+    },
+    {
+      "d": "2026-12-11",
+      "uit": "Huismerk Draadloze Video Deurbel met 64GB-kaart",
+      "in": "Huismerk Draadloze Video Intercom 720p met speaker",
+      "waarom": "niet meer leverbaar bij bol"
     }
   ]
 }

@@ -2,6 +2,12 @@
 
 Formaat: slug | cat | query | titel | emoji
 
+# ChatGPT-spoor middag 11 dec 2026 (14:13)
+[x] beste-kerstboomverlichting-150-cm-boom | wonen | kerstboomverlichting 150 cm | De 10 beste kerstboomverlichting voor een boom van 150 cm van 2026 | 🎄 (google_wacht)
+[x] beste-kunstkerstboom-met-verlichting-210-cm-smal | wonen | smalle kunstkerstboom met verlichting 210 cm | De 10 beste smalle kunstkerstbomen met verlichting van 210 cm van 2026 | 🎄 (google_wacht)
+[x] beste-matras-180x200-onder-500-euro | wonen | matras 180x200 | De 10 beste matrassen 180x200 onder 500 euro van 2026 | 🛏️ (google_wacht)
+[x] beste-crosstrainer-onder-300-euro | sport | crosstrainer | De 10 beste crosstrainers onder 300 euro van 2026 | 🏃 (google_wacht)
+
 # ChatGPT-spoor middag 11 dec 2026
 [x] beste-kunstkerstboom-met-verlichting-180-cm-smal | wonen | smalle kunstkerstboom met verlichting 180 cm | De 10 beste smalle kunstkerstbomen met verlichting van 180 cm van 2026 | 🎄 (google_wacht)
 [x] beste-kerstboomverlichting-210-cm-boom | wonen | kerstboomverlichting 210 cm | De 10 beste kerstboomverlichting voor een boom van 210 cm van 2026 | 🎄 (google_wacht)

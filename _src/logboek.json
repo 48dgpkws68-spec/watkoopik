@@ -105,9 +105,19 @@
     "paar": true,
     "waarom": "niet meer leverbaar bij bol",
     "bron": "data"
+   },
+   {
+    "d": "2026-12-11",
+    "t": "vervangen",
+    "uit": "LG B5 OLED55B56LA",
+    "in": "Philips 55OLED808 Ambilight",
+    "plek": 2,
+    "paar": true,
+    "waarom": "niet meer leverbaar bij bol",
+    "bron": "data"
    }
   ],
-  "_tot": "b332ecf8d78a7f59b94f5c1077b1beadc4699270",
+  "_tot": "8d01bde46497f2b8eea91f4ccdbb6535cae369f3",
   "_ps": [
    {
     "brand": "LG",
@@ -115,9 +125,9 @@
     "ean": "8806096361924"
    },
    {
-    "brand": "LG",
-    "name": "B5 OLED55B56LA",
-    "ean": "8806096360576"
+    "brand": "Philips",
+    "name": "55OLED808 Ambilight",
+    "ean": "8718863037133"
    },
    {
     "brand": "LG",
@@ -299,14 +309,34 @@
     "paar": true,
     "waarom": "niet meer leverbaar bij bol",
     "bron": "data"
+   },
+   {
+    "d": "2026-12-11",
+    "t": "vervangen",
+    "uit": "LG C6 OLED65C64LA",
+    "in": "LG C5 OLED65C54LA",
+    "plek": 1,
+    "paar": true,
+    "waarom": "niet meer leverbaar bij bol",
+    "bron": "data"
+   },
+   {
+    "d": "2026-12-11",
+    "t": "vervangen",
+    "uit": "Philips 65OLED810/12",
+    "in": "Philips Ambilight 65OLED801/12",
+    "plek": 3,
+    "paar": true,
+    "waarom": "niet meer leverbaar bij bol",
+    "bron": "data"
    }
   ],
-  "_tot": "b332ecf8d78a7f59b94f5c1077b1beadc4699270",
+  "_tot": "8d01bde46497f2b8eea91f4ccdbb6535cae369f3",
   "_ps": [
    {
     "brand": "LG",
-    "name": "C6 OLED65C64LA",
-    "ean": "8806096685983"
+    "name": "C5 OLED65C54LA",
+    "ean": "8806096362426"
    },
    {
     "brand": "Samsung",
@@ -315,8 +345,8 @@
    },
    {
     "brand": "Philips",
-    "name": "65OLED810/12",
-    "ean": "8718863046692"
+    "name": "Ambilight 65OLED801/12",
+    "ean": "8718863056189"
    },
    {
     "brand": "Sony",
@@ -479,7 +509,7 @@
     "bron": "data"
    }
   ],
-  "_tot": "b332ecf8d78a7f59b94f5c1077b1beadc4699270",
+  "_tot": "8d01bde46497f2b8eea91f4ccdbb6535cae369f3",
   "_ps": [
    {
     "brand": "Hisense",
@@ -738,9 +768,19 @@
     "d": "2026-12-06",
     "t": "weg",
     "uit": "LG 55QNED84A6C"
+   },
+   {
+    "d": "2026-12-11",
+    "t": "vervangen",
+    "uit": "LG 43QNED84A6",
+    "in": "Philips 43PUS7001/12",
+    "plek": 9,
+    "paar": true,
+    "waarom": "niet meer leverbaar bij bol",
+    "bron": "data"
    }
   ],
-  "_tot": "b332ecf8d78a7f59b94f5c1077b1beadc4699270",
+  "_tot": "8d01bde46497f2b8eea91f4ccdbb6535cae369f3",
   "_ps": [
    {
     "brand": "CHiQ",
@@ -783,9 +823,9 @@
     "ean": "5905683274401"
    },
    {
-    "brand": "LG",
-    "name": "43QNED84A6",
-    "ean": "8806096419038"
+    "brand": "Philips",
+    "name": "43PUS7001/12",
+    "ean": "8718863051603"
    }
   ]
  },
@@ -793,7 +833,7 @@
   "start": "2026-10-17",
   "n": 10,
   "events": [],
-  "_tot": "b332ecf8d78a7f59b94f5c1077b1beadc4699270",
+  "_tot": "8d01bde46497f2b8eea91f4ccdbb6535cae369f3",
   "_ps": [
    {
     "brand": "Roborock",
@@ -807,8 +847,8 @@
    },
    {
     "brand": "Dreame",
-    "name": "Matrix10 Ultra",
-    "ean": "6978515252549"
+    "name": "Matrix10 Ultra Black",
+    "ean": "6978515252556"
    },
    {
     "brand": "Roborock",
@@ -860,7 +900,7 @@
     "paar": true
    }
   ],
-  "_tot": "b332ecf8d78a7f59b94f5c1077b1beadc4699270",
+  "_tot": "8d01bde46497f2b8eea91f4ccdbb6535cae369f3",
   "_ps": [
    {
     "brand": "REX",
@@ -874,8 +914,8 @@
    },
    {
     "brand": "SAXXX",
-    "name": "Stads e-bike 28 inch",
-    "ean": "0754208080486"
+    "name": "Premium Sport Trapez 28 inch",
+    "ean": "4260416585171"
    },
    {
     "brand": "Watt",
@@ -1238,9 +1278,19 @@
     "paar": true,
     "waarom": "65 inch niet meer leverbaar bij bol, de 55 inch van hetzelfde model wel",
     "bron": "data"
+   },
+   {
+    "d": "2026-12-11",
+    "t": "vervangen",
+    "uit": "LG OLED55B5",
+    "in": "Philips 55OLED808",
+    "plek": 2,
+    "paar": true,
+    "waarom": "niet meer leverbaar bij bol",
+    "bron": "data"
    }
   ],
-  "_tot": "b332ecf8d78a7f59b94f5c1077b1beadc4699270",
+  "_tot": "8d01bde46497f2b8eea91f4ccdbb6535cae369f3",
   "_ps": [
    {
     "brand": "LG",
@@ -1248,9 +1298,9 @@
     "ean": "8806096361924"
    },
    {
-    "brand": "LG",
-    "name": "OLED55B5",
-    "ean": "8806096360576"
+    "brand": "Philips",
+    "name": "55OLED808",
+    "ean": "8718863037133"
    },
    {
     "brand": "Samsung",
@@ -1445,7 +1495,7 @@
     "bron": "data"
    }
   ],
-  "_tot": "b332ecf8d78a7f59b94f5c1077b1beadc4699270",
+  "_tot": "8d01bde46497f2b8eea91f4ccdbb6535cae369f3",
   "_ps": [
    {
     "brand": "Hisense",
@@ -1574,14 +1624,22 @@
     "paar": true,
     "waarom": "bol verkoopt alleen nog de uitvoering met 512 GB opslag",
     "bron": "data"
+   },
+   {
+    "d": "2026-12-11",
+    "t": "vervangen",
+    "uit": "Apple MacBook Air 13 inch M2 (2022) 8 GB 512 GB",
+    "in": "Apple MacBook Air 13 inch M2 (2022) 8 GB 256 GB",
+    "plek": 1,
+    "paar": true
    }
   ],
-  "_tot": "b332ecf8d78a7f59b94f5c1077b1beadc4699270",
+  "_tot": "8d01bde46497f2b8eea91f4ccdbb6535cae369f3",
   "_ps": [
    {
     "brand": "Apple",
-    "name": "MacBook Air 13 inch M2 (2022) 8 GB 512 GB",
-    "ean": "0194253081845"
+    "name": "MacBook Air 13 inch M2 (2022) 8 GB 256 GB",
+    "ean": "0194253081371"
    },
    {
     "brand": "Lenovo",
@@ -1679,14 +1737,24 @@
     "paar": true,
     "waarom": "niet meer leverbaar bij bol",
     "bron": "data"
+   },
+   {
+    "d": "2026-12-11",
+    "t": "vervangen",
+    "uit": "Lenovo Legion T5 30AGB10 90YJ0098MH (Ryzen 7 7700X, RTX 5070)",
+    "in": "Scan 3XS Systems Elite Stage 4 (Ryzen 5 7500X3D, RTX 5070)",
+    "plek": 1,
+    "paar": true,
+    "waarom": "niet meer leverbaar bij bol",
+    "bron": "data"
    }
   ],
-  "_tot": "b332ecf8d78a7f59b94f5c1077b1beadc4699270",
+  "_tot": "8d01bde46497f2b8eea91f4ccdbb6535cae369f3",
   "_ps": [
    {
-    "brand": "Lenovo",
-    "name": "Legion T5 30AGB10 90YJ0098MH (Ryzen 7 7700X, RTX 5070)",
-    "ean": "0199274048204"
+    "brand": "Scan",
+    "name": "3XS Systems Elite Stage 4 (Ryzen 5 7500X3D, RTX 5070)",
+    "ean": "5055948963264"
    },
    {
     "brand": "HP",
@@ -1926,7 +1994,7 @@
     "bron": "data"
    }
   ],
-  "_tot": "b332ecf8d78a7f59b94f5c1077b1beadc4699270",
+  "_tot": "8d01bde46497f2b8eea91f4ccdbb6535cae369f3",
   "_ps": [
    {
     "brand": "Samsung",
@@ -2077,7 +2145,7 @@
   "start": "2026-10-21",
   "n": 10,
   "events": [],
-  "_tot": "b332ecf8d78a7f59b94f5c1077b1beadc4699270",
+  "_tot": "8d01bde46497f2b8eea91f4ccdbb6535cae369f3",
   "_ps": [
    {
     "brand": "Anno 1588",
@@ -2222,9 +2290,29 @@
     "paar": true,
     "waarom": "niet meer leverbaar bij bol",
     "bron": "data"
+   },
+   {
+    "d": "2026-12-11",
+    "t": "vervangen",
+    "uit": "LG B5 OLED55B56LA 55 inch",
+    "in": "Philips 55OLED808 55 inch",
+    "plek": 2,
+    "paar": true,
+    "waarom": "niet meer leverbaar bij bol",
+    "bron": "data"
+   },
+   {
+    "d": "2026-12-11",
+    "t": "vervangen",
+    "uit": "LG C5 OLED42C54LA 42 inch",
+    "in": "Philips 42OLED811 42 inch",
+    "plek": 8,
+    "paar": true,
+    "waarom": "niet meer leverbaar bij bol",
+    "bron": "data"
    }
   ],
-  "_tot": "b332ecf8d78a7f59b94f5c1077b1beadc4699270",
+  "_tot": "8d01bde46497f2b8eea91f4ccdbb6535cae369f3",
   "_ps": [
    {
     "brand": "LG",
@@ -2232,9 +2320,9 @@
     "ean": "8806096361924"
    },
    {
-    "brand": "LG",
-    "name": "B5 OLED55B56LA 55 inch",
-    "ean": "8806096360576"
+    "brand": "Philips",
+    "name": "55OLED808 55 inch",
+    "ean": "8718863037133"
    },
    {
     "brand": "Samsung",
@@ -2262,9 +2350,9 @@
     "ean": "8806099124212"
    },
    {
-    "brand": "LG",
-    "name": "C5 OLED42C54LA 42 inch",
-    "ean": "8806096361948"
+    "brand": "Philips",
+    "name": "42OLED811 42 inch",
+    "ean": "8718863051948"
    },
    {
     "brand": "Samsung",
@@ -2327,7 +2415,7 @@
     "bron": "data"
    }
   ],
-  "_tot": "b332ecf8d78a7f59b94f5c1077b1beadc4699270",
+  "_tot": "8d01bde46497f2b8eea91f4ccdbb6535cae369f3",
   "_ps": [
    {
     "brand": "Samsung",
@@ -2468,7 +2556,7 @@
     "bron": "data"
    }
   ],
-  "_tot": "b332ecf8d78a7f59b94f5c1077b1beadc4699270",
+  "_tot": "8d01bde46497f2b8eea91f4ccdbb6535cae369f3",
   "_ps": [
    {
     "brand": "Hisense",
@@ -2866,7 +2954,7 @@
     "naar": "Everlands Grandis Fir 210 cm"
    }
   ],
-  "_tot": "b332ecf8d78a7f59b94f5c1077b1beadc4699270",
+  "_tot": "8d01bde46497f2b8eea91f4ccdbb6535cae369f3",
   "_ps": [
    {
     "brand": "Everlands",
@@ -2885,8 +2973,8 @@
    },
    {
     "brand": "Triumph Tree",
-    "name": "Tuscan 185 cm",
-    "ean": "0756770414904"
+    "name": "Forrester 185 cm",
+    "ean": "8718861510638"
    },
    {
     "brand": "Everlands",
@@ -2941,9 +3029,19 @@
     "paar": true,
     "waarom": "niet meer leverbaar bij bol",
     "bron": "data"
+   },
+   {
+    "d": "2026-12-11",
+    "t": "vervangen",
+    "uit": "Everlands Allison Fir 210 cm met 430 lampjes",
+    "in": "Ozocozy Kunstkerstboom 210 cm met 450 LED",
+    "plek": 7,
+    "paar": true,
+    "waarom": "niet meer leverbaar bij bol",
+    "bron": "data"
    }
   ],
-  "_tot": "b332ecf8d78a7f59b94f5c1077b1beadc4699270",
+  "_tot": "8d01bde46497f2b8eea91f4ccdbb6535cae369f3",
   "_ps": [
    {
     "brand": "Triumph Tree",
@@ -2976,9 +3074,9 @@
     "ean": "8718861510645"
    },
    {
-    "brand": "Everlands",
-    "name": "Allison Fir 210 cm met 430 lampjes",
-    "ean": "8720194655191"
+    "brand": "Ozocozy",
+    "name": "Kunstkerstboom 210 cm met 450 LED",
+    "ean": "8721008069210"
    },
    {
     "brand": "Royal Christmas",
@@ -3199,14 +3297,24 @@
     "paar": true,
     "waarom": "kwam structureel boven de prijsgrens van deze gids",
     "bron": "data"
+   },
+   {
+    "d": "2026-12-11",
+    "t": "vervangen",
+    "uit": "Honor 400 5G 8/256GB",
+    "in": "Samsung Galaxy S23 FE 128GB",
+    "plek": 1,
+    "paar": true,
+    "waarom": "niet meer leverbaar bij bol",
+    "bron": "data"
    }
   ],
-  "_tot": "b332ecf8d78a7f59b94f5c1077b1beadc4699270",
+  "_tot": "8d01bde46497f2b8eea91f4ccdbb6535cae369f3",
   "_ps": [
    {
-    "brand": "Honor",
-    "name": "400 5G 8/256GB",
-    "ean": "6936520867585"
+    "brand": "Samsung",
+    "name": "Galaxy S23 FE 128GB",
+    "ean": "8806095137117"
    },
    {
     "brand": "Google",
@@ -3231,7 +3339,7 @@
    {
     "brand": "Nothing",
     "name": "Phone (3a) Lite 8/256GB",
-    "ean": "6974434227064"
+    "ean": "6974434227040"
    },
    {
     "brand": "Samsung",
@@ -3241,7 +3349,7 @@
    {
     "brand": "Motorola",
     "name": "moto g56 5G 8/256GB",
-    "ean": "0840023292316"
+    "ean": "0840023292156"
    },
    {
     "brand": "Honor",

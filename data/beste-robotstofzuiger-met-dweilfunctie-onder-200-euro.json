@@ -15,7 +15,7 @@
   ],
   "ico": "🤖",
   "color": "#1f6f8b",
-  "updated": "2026-11-29",
+  "updated": "2026-12-11",
   "published": "2026-11-29",
   "google_wacht": true,
   "reviews_total": "",
@@ -27,8 +27,8 @@
     "beste-robotstofzuiger-onder-300-euro",
     "beste-robotstofzuiger"
   ],
-  "intro": "Kies onder 200 euro een robot met leegstation als je vooral gemak wilt. Kies een losse robot als je zo weinig mogelijk wilt uitgeven: die begint bij 133 euro. De opgegeven zuigkracht loopt van 5.300 tot 20.000 Pa. Alle tien navigeren met een laser (lidar), dus een model met alleen een gyroscoop hoef je niet meer te nemen. De watertank is klein: 210 tot 280 ml waar bol het noemt. Draaiende dweilpads heeft alleen de Dreame D20 Pro Plus. Een station dat de dweil wast zit er niet bij. Wij vergeleken de modellen die nu bij bol te koop zijn.",
-  "verdict": "De Dreame D20 Pro Plus is de beste robotstofzuiger met dweilfunctie onder 200 euro: voor 199 euro krijg je 13.000 Pa volgens bol, draaiende dweilpads en een station dat de stofbak leegt. Wil je zo weinig mogelijk uitgeven, dan geeft de Roborock Q7 M5 je voor 139,99 euro 10.000 Pa en lasernavigatie, zonder station. De Xiaomi Robot Vacuum H40 is de premium keuze: een leegstation met een stofzak van 4 liter voor 189 euro. Geen van de tien wast zijn dweil zelf, dus opgedroogde vlekken haal je soms zelf weg.",
+  "intro": "Kies onder 200 euro een robot met leegstation als je vooral gemak wilt. Kies een losse robot als je zo weinig mogelijk wilt uitgeven: die begint bij 120 euro. De opgegeven zuigkracht loopt van 5.300 tot 20.000 Pa. Alle tien navigeren met een laser (lidar), dus een model met alleen een gyroscoop hoef je niet meer te nemen. De watertank is klein: 210 tot 280 ml waar bol het noemt. Draaiende dweilpads heeft alleen de Dreame D20 Pro Plus. Een station dat de dweil wast zit er niet bij. Wij vergeleken de modellen die nu bij bol te koop zijn.",
+  "verdict": "De Dreame D20 Pro Plus is de beste robotstofzuiger met dweilfunctie onder 200 euro: voor 199 euro krijg je 13.000 Pa volgens bol, draaiende dweilpads en een station dat de stofbak leegt. Wil je zo weinig mogelijk uitgeven, dan geeft de Roborock Q7 M5 je voor 119,99 euro 10.000 Pa en lasernavigatie, zonder station. De Xiaomi Robot Vacuum H40 is de premium keuze: een leegstation met een stofzak van 4 liter voor 189 euro. Geen van de tien wast zijn dweil zelf, dus opgedroogde vlekken haal je soms zelf weg.",
   "products": [
     {
       "brand": "Dreame",
@@ -39,11 +39,11 @@
       "reviews": "bol-score 4,4 van 5",
       "oneliner": "Leegstation, draaiende dweilpads en 13.000 Pa voor 199 euro.",
       "specs": {
-        "Dweil": "Draaiende dweilpads",
+        "Dweil en watertank": "Draaiende pads, tank niet bij bol",
         "Zuigkracht": "13.000 Pa (bol)",
         "Station": "Leegt de stofbak",
-        "Accuduur": "285 minuten (bol)",
-        "Drempels": "Tot 2 cm"
+        "Tapijt": "Geen lift genoemd",
+        "Accu en hoogte": "285 min (bol), hoogte niet bij bol"
       },
       "pros": [
         "Station leegt de stofbak vanzelf",
@@ -77,11 +77,11 @@
     {
       "brand": "Roborock",
       "name": "Q7 M5",
-      "price": 219.99,
+      "price": 119.99,
       "score": 8.8,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,4 van 5",
-      "oneliner": "10.000 Pa en lasernavigatie voor 140 euro, zonder station.",
+      "oneliner": "10.000 Pa en lasernavigatie voor 120 euro, zonder station.",
       "specs": {
         "Dweil en watertank": "Vlak pad, 270 ml",
         "Zuigkracht": "10.000 Pa",
@@ -101,30 +101,18 @@
         "Werkt alleen met 2,4 GHz wifi"
       ],
       "ideal": "Wie zo weinig mogelijk wil uitgeven en geen station nodig heeft.",
-      "text": "De Roborock Q7 M5 is met 139,99 euro de goedkoopste Roborock in deze lijst en toch geen uitgeklede. Roborock geeft 10.000 Pa zuigkracht op. Hij navigeert met LiDAR en maakt een kaart waarop je in de app kamers, verboden zones en vloerbedekking aangeeft. De stofbak is 400 ml en de watertank 270 ml. Volgens Roborock rijdt hij tot 150 minuten op een lading, goed voor 210 m² als hij alleen zuigt.\n\nDweilen doet hij met een afneembare opzet en een elektronisch geregelde watertank met drie standen: laag voor hout, gemiddeld voor tegels en hoog voor de keuken. Een dweillift heeft hij niet. Heb je vloerkleden, dan klik je de dweil eraf of teken je een verboden zone. Een leegstation ontbreekt ook: in de doos zit alleen een laaddock, dus de stofbak leeg je zelf. Bol noemt 65 dB, drempels tot 2 cm en een hoogte van 10,1 cm. De app vraagt 2,4 GHz wifi. Wil je wel een station, kijk dan naar de Narwal Freo S of de Dreame D20 Air Plus.",
-      "ean": "6936905901163",
-      "ph_ean": "6936905901163",
-      "rating": 4.4,
-      "bol_title": "Roborock Q7 M5 Set–Robotstofzuiger met dweilfunctie–10000 Pa sterke zuigkracht–Dubbel antiklitsysteem– 150 min gebruiksduur– LiDAR-navigatie–Stofzuigerrobot voor tapijt– Dierenharen–Zwart–Q5 PRO Upgrade–2 Dweilen",
-      "url": "https://www.bol.com/nl/nl/p/roborock-q7-m5-robotstofzuiger-met-dweilfunctie-10000-pa-sterke-zuigkracht-dubbel-antiklitsysteem-150-min-gebruiksduur-lidar-navigatie-stofzuigerrobot-voor-tapijt-dierenharen-zwart-q5-pro-upgrade-2-dweilen/9300000247144309/",
-      "image": "https://media.s-bol.com/gmqVDAp7MjPl/WPBl4kv/550x488.jpg",
+      "text": "De Roborock Q7 M5 is met 119,99 euro de goedkoopste Roborock in deze lijst en toch geen uitgeklede. Roborock geeft 10.000 Pa zuigkracht op. Hij navigeert met LiDAR en maakt een kaart waarop je in de app kamers, verboden zones en vloerbedekking aangeeft. De stofbak is 400 ml en de watertank 270 ml. Volgens Roborock rijdt hij tot 150 minuten op een lading, goed voor 210 m² als hij alleen zuigt.\n\nDweilen doet hij met een afneembare opzet en een elektronisch geregelde watertank met drie standen: laag voor hout, gemiddeld voor tegels en hoog voor de keuken. Een dweillift heeft hij niet. Heb je vloerkleden, dan klik je de dweil eraf of teken je een verboden zone. Een leegstation ontbreekt ook: in de doos zit alleen een laaddock, dus de stofbak leeg je zelf. Bol noemt 65 dB, drempels tot 2 cm en een hoogte van 10,1 cm. De app vraagt 2,4 GHz wifi. Wil je wel een station, kijk dan naar de Narwal Freo S of de Dreame D20 Air Plus.",
+      "ean": "6936905901187",
+      "bol_title": "Roborock Q7 M5–Robotstofzuiger met dweilfunctie–10000 Pa sterke zuigkracht–Dubbel antiklitsysteem– 150 min gebruiksduur– LiDAR-navigatie–Stofzuigerrobot voor tapijt– Dierenharen–Zwart–Q5 PRO Upgrade",
+      "url": "https://www.bol.com/nl/nl/p/roborock-q7-m5-robotstofzuiger-met-dweilfunctie-10-000-pa-sterke-zuigkracht-dubbel-antiklitsysteem-150-min-gebruiksduur-lidar-navigatie-stofzuigerrobot-voor-tapijt-dierenharen-zwart/9300000231422401/",
+      "image": "https://media.s-bol.com/qz52m2VVK8Ak/J8Ew9jy/550x547.jpg",
       "ph": {
-        "2026-12-01": 139.99,
-        "2026-12-02": 139.99,
-        "2026-12-03": 139.99,
-        "2026-12-04": 139.99,
-        "2026-12-05": 139.99,
-        "2026-12-06": 139.99,
-        "2026-12-07": 139.99,
-        "2026-12-08": 219.99,
-        "2026-12-09": 219.99,
-        "2026-12-10": 219.99,
-        "2026-12-11": 219.99
+        "2026-12-11": 119.99
       },
-      "low_price": 139.99,
-      "synced": "2026-12-11",
-      "prev_price": 139.99,
-      "prev_date": "2026-12-07"
+      "low_price": 119.99,
+      "ph_ean": "6936905901187",
+      "rating": 4.4,
+      "synced": "2026-12-11"
     },
     {
       "brand": "Xiaomi",
@@ -294,11 +282,11 @@
       "reviews": "",
       "oneliner": "Leegstation en LiDAR voor rond 165 euro.",
       "specs": {
-        "Dweil": "Vlakke dweil",
+        "Dweil en watertank": "Vlakke dweil, 250 ml (stof en water samen)",
         "Zuigkracht": "8.000 Pa (titel bol)",
         "Station": "Leegt de stofbak",
-        "Reservoir": "250 ml, stof en water samen",
-        "Hoogte": "10 cm"
+        "Tapijt": "Geen lift genoemd",
+        "Accu en hoogte": "Accuduur niet bij bol, 10 cm"
       },
       "pros": [
         "Station leegt de stofbak vanzelf",
@@ -329,43 +317,42 @@
       "synced": "2026-12-11"
     },
     {
-      "brand": "Dreame",
-      "name": "D9 Max Gen 2",
-      "price": 179.0,
+      "brand": "Roborock",
+      "name": "Q10 PF+",
+      "price": 179.99,
       "label": null,
-      "reviews": "",
-      "oneliner": "Langste accuduur van deze lijst, zonder station.",
+      "reviews": "bol-score 4,3 van 5",
+      "oneliner": "Leegstation en een dweil die bij tapijt 8 mm optilt.",
       "specs": {
-        "Dweil en watertank": "Vochtige doek, tank niet bij bol",
-        "Zuigkracht": "6.000 Pa",
-        "Station": "Alleen laden",
-        "Tapijt": "Geen lift",
-        "Accu en hoogte": "210 min, hoogte niet bij bol"
+        "Dweil en watertank": "Vlak doek, tank niet bij bol",
+        "Zuigkracht": "10.000 Pa",
+        "Station": "Leegt, tot 7 weken",
+        "Tapijt": "Dweil tilt 8 mm op",
+        "Accu en hoogte": "150 min, hoogte niet bij bol"
       },
       "pros": [
-        "210 minuten accuduur volgens bol",
-        "Stofbak van 570 ml",
-        "Drempels tot 2 cm"
+        "Station leegt de stofbak tot 7 weken",
+        "Dweil tilt 8 mm op bij vloerkleden",
+        "Dubbel antiklitsysteem tegen haren"
       ],
       "cons": [
-        "6.000 Pa, minder dan de rest van de lijst",
-        "Geen leegstation en geen dweillift",
-        "74 dB, een van de luidere robots"
+        "Dweilt met een doek, geen draaiende pads",
+        "Doek was je zelf",
+        "Ruim boven de prijs van de Q7 M5"
       ],
-      "ideal": "Wie een grote benedenverdieping in één ronde wil zuigen zonder station.",
-      "text": "De Dreame D9 Max Gen 2 kost 179 euro en is de robot in deze lijst die het langst doorrijdt: bol noemt 210 minuten op een accu van 5.200 mAh. Daarmee haal je een grote benedenverdieping in één ronde. Hij navigeert met een laser, maakt een kaart in de app en je bakent ruimtes af met virtuele muren. Drempels tot 2 cm neemt hij volgens bol. De stofbak is 570 ml, groter dan bij de meeste robots zonder station.\n\nDe zuigkracht is 6.000 Pa, minder dan de 10.000 Pa van de Roborocks en de Xiaomi's. Voor harde vloeren is dat genoeg, voor dik tapijt minder. Dweilen doet hij met een vochtige doek die je zelf onder de robot klikt. Een dweillift ontbreekt, dus bij vloerkleden haal je de doek eraf. In de doos zit alleen een laadstation. Bij bol staat ook dat hij automatisch leegt, maar volgens dezelfde specificaties heeft het station alleen een laadfunctie. Met 74 dB is hij een van de luidere robots. Bol toont voor deze zwarte uitvoering nog geen beoordeling.",
-      "ean": "6976233676388",
+      "ideal": "Wie onder 200 euro een leegstation en een dweillift in één robot wil.",
+      "text": "De Roborock Q10 PF+ kost 179,99 euro en is in deze lijst een van de weinige robots met zowel een leegstation als een dweil die omhoog gaat. Het station zuigt na elke ronde de stofbak leeg in een zak die volgens Roborock tot 7 weken meegaat. Op tapijt tilt de dweil zich 8 mm op en gaat de zuigkracht vanzelf omhoog. Roborock geeft 10.000 Pa op.\n\nHij navigeert met een laser en in de app teken je verboden zones, bijvoorbeeld rond de voerbak. Een kam op de hoofdborstel en een gebogen zijborstel moeten voorkomen dat haren om de rollen draaien. Dweilen doet hij met een vochtig doek: goed voor stof en voetstappen, minder voor opgedroogde vlekken. Het doek haal je er na gebruik af om te wassen. De accu haalt tot 150 minuten en drempels tot 2 cm neemt hij volgens bol. Wil je geen station, dan is de Q7 M5 een stuk goedkoper.",
+      "ean": "6936905902177",
       "score": 8.3,
-      "bol_title": "Dreame D9 Max Gen 2 Zwart",
-      "url": "https://www.bol.com/nl/nl/p/dreame-d9-max-gen-2-0-57-l-stofzak-zwart/9300000188760447/",
-      "image": "https://media.s-bol.com/q0mP45z27noy/pYAYyN1/550x451.jpg",
+      "bol_title": "Roborock Q10 PF+ - Robotstofzuiger met dweilfunctie - 10000Pa - Dubbele anti-klit - automatisch wissen - LiDAR-navigatie - 8 mm automatisch liftend mopsysteem - verboden zone - S8+/Q8 Max+ upgrade (Q10 X5+)",
+      "url": "https://www.bol.com/nl/nl/p/roborock-q10-pf-robotstofzuiger-met-dweilfunctie-10000pa-dubbele-anti-klit-automatisch-wissen-lidar-navigatie-8-mm-automatisch-liftend-mopsysteem-verboden-zone-q5-max-q8-max-upgrade/9300000236410763/",
+      "image": "https://media.s-bol.com/q4k4rpLDMXRp/pgRQR4y/550x396.jpg",
       "ph": {
-        "2026-12-01": 179.0,
-        "2026-12-02": 179.0,
-        "2026-12-03": 179.0
+        "2026-12-11": 179.99
       },
-      "low_price": 179.0,
-      "ph_ean": "6976233676388",
+      "low_price": 179.99,
+      "ph_ean": "6936905902177",
+      "rating": 4.3,
       "synced": "2026-12-11"
     },
     {
@@ -563,7 +550,7 @@
     },
     {
       "q": "Wat is de goedkoopste goede robotstofzuiger met dweilfunctie?",
-      "a": "De Roborock Q7 M5 kost 139,99 euro. Hij heeft 10.000 Pa, lasernavigatie, een watertank van 270 ml en een stofbak van 400 ml. Een leegstation en een dweillift heeft hij niet."
+      "a": "De Roborock Q7 M5 kost 119,99 euro. Hij heeft 10.000 Pa, lasernavigatie, een watertank van 270 ml en een stofbak van 400 ml. Een leegstation en een dweillift heeft hij niet."
     },
     {
       "q": "Krijg je onder 200 euro een robotstofzuiger met dweilfunctie en leegstation?",
@@ -583,6 +570,12 @@
     }
   ],
   "wissels": [
+    {
+      "d": "2026-12-11",
+      "uit": "Dreame D9 Max Gen 2",
+      "in": "Roborock Q10 PF+",
+      "waarom": "niet meer leverbaar bij bol"
+    },
     {
       "d": "2026-12-01",
       "uit": "Roborock Q10 S5+",

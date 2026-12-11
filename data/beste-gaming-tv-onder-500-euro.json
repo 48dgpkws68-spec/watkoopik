@@ -489,46 +489,44 @@
     },
     {
       "brand": "Hisense",
-      "name": "50E7Q",
-      "price": 399.0,
+      "name": "50A6S",
+      "price": 355.0,
       "score": 7.8,
       "label": null,
-      "reviews": "bol-score 4,2 van 5",
-      "oneliner": "QLED van 50 inch met Dolby Vision en een gamestand op 60 Hz.",
+      "reviews": "bol-score 5,0 van 5",
+      "oneliner": "Goedkope 50 inch uit 2026 met VRR, ALLM en Dolby Vision.",
       "specs": {
         "Formaat": "50 inch",
-        "Paneel": "QLED",
+        "Paneel": "Led (DLED)",
         "Verversing": "60 Hz",
-        "HDMI 2.1": "Ja, 3 HDMI-poorten met eARC",
-        "VRR en ALLM": "VRR via HDMI 2.1 (opgave bol), ALLM niet opgegeven",
-        "Input lag": "16 ms (opgave bol)",
-        "Stroomverbruik (SDR)": "klasse E (EU-label)"
+        "HDMI 2.1": "3 HDMI-poorten met eARC, versie niet opgegeven",
+        "VRR en ALLM": "VRR en ALLM",
+        "Input lag": "Niet opgegeven",
+        "Stroomverbruik (SDR)": "klasse E (opgave bol)"
       },
       "pros": [
-        "QLED met Dolby Vision en HDR10+",
-        "HDMI 2.1 met eARC en Game Mode PLUS",
-        "Input lag van 16 milliseconden volgens bol",
-        "Energielabel E"
+        "Goedkoopste 50 inch in deze lijst",
+        "Game Mode Plus met VRR en ALLM",
+        "Dolby Vision voor films en series",
+        "Bluetooth voor een draadloze koptelefoon"
       ],
       "cons": [
         "Paneel van 60 Hz",
-        "Model uit 2025",
-        "Nieuwere Hisense 50E7S kost ongeveer 40 euro meer"
+        "Gewoon led-paneel zonder quantum dots",
+        "Geen input lag opgegeven"
       ],
-      "ideal": "Wie 50 inch zoekt, vooral films en series kijkt en daarnaast op 60 beelden per seconde speelt.",
-      "text": "De Hisense 50E7Q is de QLED van Hisense uit 2025 en kost 399 euro. Het paneel werkt op 60 Hz. Hisense noemt een Game Mode PLUS op 60 Hz en een High Speed Rate van 120 Hz. Dat laatste is geen paneel van 120 Hz: bol geeft 60 Hz op als maximum. Verder noemt bol HDMI 2.1 met eARC, drie HDMI-poorten en een input lag van 16 milliseconden. Bij VRR spreekt bol zichzelf tegen: er staat zowel geen VRR als VRR via HDMI 2.1.\n\nVoor films is hij sterker dan voor games. De quantum dots geven volle kleuren en hij speelt Dolby Vision IQ, HDR10+, HDR10 en HLG af. De speakers leveren 20 watt en VIDAA heeft de grote Nederlandse apps. De bol-score is 4,2 van 5. Eerlijk is eerlijk: de nieuwere Hisense 50E7S kost ongeveer 40 euro meer en heeft naast VRR ook ALLM. Kies de 50E7Q als 50 inch precies de maat is die past. Wil je een paneel van 144 Hz, dan kies je de Hisense 43E7S PRO op 43 inch.",
-      "rating": 4.2,
-      "ean": "6942351418636",
-      "bol_title": "Hisense 50E7Q - 50 inch - 4K QLED - 2025 - Smart TV",
-      "url": "https://www.bol.com/nl/nl/p/50e7q/9300000227859974/",
-      "image": "https://media.s-bol.com/M3wZgkmZ1L43/QkJoLwG/550x339.jpg",
+      "ideal": "Wie 50 inch wil voor weinig geld en op 60 beelden per seconde speelt.",
+      "text": "De Hisense 50A6S is een 50 inch 4K-tv uit 2026 en kost 355 euro. Daarmee is hij de goedkoopste 50 inch in deze lijst. Het scherm is een DLED-paneel zonder quantum dots, dus kleuren zijn minder vol dan bij de QLED-modellen hierboven. Voor HDR ondersteunt hij Dolby Vision, HDR10 en HLG. De AI 4K Upscaler verbetert beelden met een lagere resolutie en AI Smooth Motion maakt snelle bewegingen bij sport rustiger.\n\nVoor gamers is er Game Mode Plus met VRR en ALLM. De tv schakelt dus vanzelf naar de gamestand als je console aangaat. Het paneel draait op 60 Hz, dus 4K bij 120 Hz zit er niet in. Een input lag noemt bol niet. Je krijgt drie HDMI-aansluitingen, waarvan een met eARC voor een soundbar, plus Bluetooth voor een draadloze koptelefoon. De speakers leveren 2 keer 10 watt met DTS Virtual. VIDAA heeft de grote streamingapps, maar mist soms een kleinere app. Speel je op 60 beelden per seconde en wil je 50 inch voor weinig geld, dan is dit een nuchtere keus.",
+      "ean": "6942351430263",
+      "bol_title": "Hisense 50A6S - 50 inch 4K Smart TV - Dolby Vision en DTS Virtual - AI 4K Upscaler Televisie",
+      "url": "https://www.bol.com/nl/nl/p/hisense-50a6s-smarttv-50-inch-4k-dled-2026-dolby-vision-ai-4k-upscaler-ai-smooth-motion-game-mode-plus-voice-control-dts-virtual-x/9300000272063070/",
+      "image": "https://media.s-bol.com/3LzAm3NLMy2n/k2xjJY5/550x356.jpg",
       "ph": {
-        "2026-11-27": 399.0,
-        "2026-11-28": 399.0,
-        "2026-11-29": 399.0
+        "2026-12-11": 355.0
       },
-      "low_price": 399.0,
-      "ph_ean": "6942351418636",
+      "low_price": 355.0,
+      "ph_ean": "6942351430263",
+      "rating": 5.0,
       "synced": "2026-12-11"
     }
   ],
@@ -547,7 +545,7 @@
     },
     {
       "h": "Input lag: welke cijfers zijn bekend?",
-      "p": "Input lag is de tijd tussen een druk op de knop en de reactie op het scherm. Onder 20 milliseconden merk je er als gewone speler weinig van. Bol geeft het bij een deel van de tv's op: 7 milliseconden bij de Hisense 43E7S PRO, 10 bij de Hisense 55E7S, 15 bij de Xiaomi van 55 inch en 16 bij de Hisense 43E7Q en 50E7Q. Bij TCL, Philips en de andere modellen staat geen cijfer. Dat betekent niet dat ze traag zijn, alleen dat de opgave ontbreekt. Wij vullen zo'n cijfer niet zelf in."
+      "p": "Input lag is de tijd tussen een druk op de knop en de reactie op het scherm. Onder 20 milliseconden merk je er als gewone speler weinig van. Bol geeft het bij een deel van de tv's op: 7 milliseconden bij de Hisense 43E7S PRO, 10 bij de Hisense 55E7S, 15 bij de Xiaomi van 55 inch en 16 bij de Hisense 43E7Q. Bij TCL, Philips en de andere modellen staat geen cijfer. Dat betekent niet dat ze traag zijn, alleen dat de opgave ontbreekt. Wij vullen zo'n cijfer niet zelf in."
     },
     {
       "h": "Welk formaat kies je: 43, 50 of 55 inch?",
@@ -585,6 +583,12 @@
     }
   ],
   "wissels": [
+    {
+      "d": "2026-12-11",
+      "uit": "Hisense 50E7Q",
+      "in": "Hisense 50A6S",
+      "waarom": "niet meer leverbaar bij bol"
+    },
     {
       "d": "2026-12-11",
       "uit": "Hisense 43E7Q PRO",

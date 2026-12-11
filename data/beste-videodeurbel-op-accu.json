@@ -15,7 +15,7 @@
   ],
   "ico": "🔔",
   "color": "#2d5f8a",
-  "updated": "2026-11-22",
+  "updated": "2026-12-11",
   "published": "2026-11-22",
   "google_wacht": true,
   "reviews_total": "",
@@ -508,57 +508,41 @@
     },
     {
       "brand": "EZVIZ",
-      "name": "DB2 3MP met gong",
+      "name": "DB2 Pro 5MP met gong",
       "price": 49.99,
       "score": 8.0,
       "label": null,
-      "reviews": "bol-score 3,8 van 5",
-      "oneliner": "Volledig draadvrije kit met gong die ook je wifi versterkt.",
+      "reviews": "bol-score 4,0 van 5",
+      "oneliner": "Draadvrije kit met 5 MP-camera en een gong die je wifi versterkt.",
       "specs": {
-        "Resolutie": "2K 3 MP",
+        "Resolutie": "5 MP (3K)",
         "Beeld": "176° groothoek",
-        "Voeding": "Ingebouwde accu",
-        "Opslag": "microSD in de gong",
+        "Voeding": "Accu 5.200 mAh",
+        "Opslag": "microSD tot 256 GB in de gong",
         "Gong": "Meegeleverd"
       },
       "pros": [
         "Gong zit erbij en werkt als wifi-versterker",
         "Opnames op microSD in de gong, veilig binnen",
         "Sabotagealarm als iemand de bel van de muur trekt",
-        "Breed beeld van 176 graden"
+        "Accu van 5.200 mAh, tot 115 dagen volgens EZVIZ"
       ],
       "cons": [
-        "Lagere bol-score dan de concurrenten",
+        "Nachtzicht in zwart-wit tot 5 meter",
         "App minder verfijnd dan die van Ring of eufy"
       ],
       "ideal": "Wie een complete set wil voor een voordeur ver van de router.",
-      "text": "De EZVIZ DB2 is een volledig draadvrije deurbelkit: een deurbel op accu plus een binnengong. Die gong doet meer dan alleen bellen. Hij versterkt ook het wifi-signaal naar de deurbel, iets waar veel draadloze deurbellen moeite mee hebben als de router ver van de voordeur staat. In de gong plaats je een microSD-kaart. Je opnames blijven dan binnen bewaard, ook als iemand de deurbel buiten vernielt of meeneemt.\n\nDe camera filmt in 2K met 3 megapixel en een kijkhoek van 176 graden, met infrarood nachtzicht tot 5 meter. Detectie op menselijke vorm en PIR helpt om personen te onderscheiden van huisdieren. Trekt iemand de deurbel van de muur, dan gaat er een alarm af en krijg je een melding. Cloudopslag via EZVIZ CloudPlay is optioneel. Voor 49,99 euro krijg je veel in de doos, maar met een 3,8 van 5 scoort hij lager bij bol dan de modellen hierboven.",
-      "ean": "6941545607498",
-      "rating": 3.8,
-      "bol_title": "EZVIZ DB2 3MP - Draadloze Video Deurbel - 2K Resolutie - Persoonsdetectie - 176° Groothoek - Tweeweg Audio - Inclusief Wifi Chime",
-      "url": "https://www.bol.com/nl/nl/p/ezviz-db2-beldrukker-slimme-deurbel-wit-draadloos-176-graden-kijkhoek/9300000060740220/",
-      "image": "https://media.s-bol.com/BR7El5zq0RoX/XoPXmB8/550x591.jpg",
+      "text": "De EZVIZ DB2 Pro is een volledig draadvrije deurbelkit: een deurbel op accu plus een wifi-gong voor binnen. Die gong doet meer dan alleen bellen. Hij versterkt ook het wifi-signaal naar de deurbel, handig als je router ver van de voordeur staat. In de gong plaats je een microSD-kaart tot 256 GB. Je opnames blijven dan binnen bewaard, ook als iemand de deurbel buiten vernielt of meeneemt. Een kaart zit er niet bij.\n\nDe camera filmt met 5 megapixel, door EZVIZ 3K genoemd, met een kijkhoek van 176 graden. Infrarood nachtzicht reikt tot 5 meter, in zwart-wit. De accu van 5.200 mAh gaat volgens EZVIZ tot 115 dagen mee bij 5 minuten gebruik per dag. Persoonsdetectie werkt zonder abonnement en met privacyzones houd je delen van het beeld buiten de opname. Trekt iemand de deurbel van de muur, dan gaat er een alarm af. Cloudopslag via EZVIZ CloudPlay is optioneel. Voor rond 50 euro krijg je veel in de doos.",
+      "ean": "6941545607450",
+      "bol_title": "EZVIZ DB2 Pro 5MP - Slimme Draadloze Video Deurbel met Chime - 3K Resolutie - AI Persoonsdetectie - 176° Groothoek - Tweeweg Audio - 5200 mAh Batterij - Wit",
+      "url": "https://www.bol.com/nl/nl/p/ezviz-battery-powered-2k-video-doorbell-kit-db2-pro/9300000070828214/",
+      "image": "https://media.s-bol.com/gmpgDR2OmzxG/r2kxnoL/550x434.jpg",
       "ph": {
-        "2026-11-22": 49.99,
-        "2026-11-23": 49.99,
-        "2026-11-24": 49.99,
-        "2026-11-25": 49.99,
-        "2026-11-26": 49.99,
-        "2026-11-27": 49.99,
-        "2026-11-28": 49.99,
-        "2026-11-29": 49.99,
-        "2026-11-30": 49.99,
-        "2026-12-01": 49.99,
-        "2026-12-02": 49.99,
-        "2026-12-03": 49.99,
-        "2026-12-04": 49.99,
-        "2026-12-05": 49.99,
-        "2026-12-06": 49.99,
-        "2026-12-07": 49.99,
-        "2026-12-08": 49.99
+        "2026-12-11": 49.99
       },
       "low_price": 49.99,
-      "ph_ean": "6941545607498",
+      "ph_ean": "6941545607450",
+      "rating": 4.0,
       "synced": "2026-12-11"
     },
     {
@@ -633,7 +617,7 @@
     },
     {
       "h": "Gong: hoor je de bel binnen?",
-      "p": "Zonder bedrading laat een accudeurbel je oude mechanische gong niet klinken. Je krijgt wel altijd een melding op je telefoon, maar die mis je makkelijk. Een draadloze gong die je in een stopcontact steekt lost dat op. Bij de Tapo D235, de EZVIZ DB2 en de Trust DOORCAM-3000 zit die in de doos. Bij Ring, eufy E340, eufy C30 en Arlo koop je hem los. Tel dat bedrag mee als je prijzen vergelijkt."
+      "p": "Zonder bedrading laat een accudeurbel je oude mechanische gong niet klinken. Je krijgt wel altijd een melding op je telefoon, maar die mis je makkelijk. Een draadloze gong die je in een stopcontact steekt lost dat op. Bij de Tapo D235, de EZVIZ DB2 Pro en de Trust DOORCAM-3000 zit die in de doos. Bij Ring, eufy E340, eufy C30 en Arlo koop je hem los. Tel dat bedrag mee als je prijzen vergelijkt."
     },
     {
       "h": "Opslag en abonnement",
@@ -667,11 +651,19 @@
     },
     {
       "q": "Hoor ik binnen de bel als de deurbel op accu werkt?",
-      "a": "Je oude mechanische gong gaat zonder bedrading niet over. Je krijgt wel een melding op je telefoon. Wil je ook binnen een geluid, kies dan een model met draadloze gong in de doos, zoals de Tapo D235, EZVIZ DB2 of Trust DOORCAM-3000, of koop een losse gong van hetzelfde merk."
+      "a": "Je oude mechanische gong gaat zonder bedrading niet over. Je krijgt wel een melding op je telefoon. Wil je ook binnen een geluid, kies dan een model met draadloze gong in de doos, zoals de Tapo D235, EZVIZ DB2 Pro of Trust DOORCAM-3000, of koop een losse gong van hetzelfde merk."
     },
     {
       "q": "Mag ik een videodeurbel op accu ophangen in een huurwoning?",
       "a": "Meestal wel, omdat je niets aan de elektra verandert en hem bij verhuizen weer losschroeft. Vraag bij een appartement of portiek toestemming aan de verhuurder of de VvE. Richt de camera op je eigen voordeur en niet op de straat of het terrein van de buren."
+    }
+  ],
+  "wissels": [
+    {
+      "d": "2026-12-11",
+      "uit": "EZVIZ DB2 3MP met gong",
+      "in": "EZVIZ DB2 Pro 5MP met gong",
+      "waarom": "niet meer leverbaar bij bol"
     }
   ]
 }

@@ -14,10 +14,10 @@
   ],
   "ico": "🌬️",
   "color": "#2d9bb3",
-  "updated": "2026-11-28",
+  "updated": "2026-12-11",
   "reviews_total": "",
   "intro": "Fijnstof van verkeer, pollen, kookdampen en huisdierenhaar blijven hangen in een goed geïsoleerd huis. Een luchtreiniger met HEPA-filter haalt een deel van die deeltjes uit de lucht. Ventileren blijft nodig en hard bewijs dat je gezondheid ervan verbetert is er volgens het Longfonds niet. Wij vergeleken de luchtreinigers die nu bij bol te koop zijn op CADR, kamergrootte, geluid op de laagste en hoogste stand, vermogen, filter en de score bij bol. Van een apparaat van 90 euro voor de slaapkamer tot een model met 520 kubieke meter per uur voor de woonkamer.",
-  "verdict": "De Philips PureProtect 3200 is de beste luchtreiniger voor de meeste woonkamers: 520 kubieke meter per uur, 15 dB op de laagste stand, 36 watt, een sensor en een app voor 249 euro. Voor een kleiner budget is de Duux Bright 2 de beste prijs-kwaliteit: een H13-filter, een sensor en een app voor 132,99 euro, passend bij een kamer van ongeveer 21 vierkante meter. Hij heeft wel een ionisator en is met 31 dB hoorbaarder. De Dyson PH2 staat op 8: hij bevochtigt en koelt ook, maar heeft volgens bol de laagste CADR.",
+  "verdict": "De Philips PureProtect 3200 is de beste luchtreiniger voor de meeste woonkamers: 520 kubieke meter per uur, 15 dB op de laagste stand, 36 watt, een sensor en een app voor 249 euro. Voor een kleiner budget is de Duux Bright 2 de beste prijs-kwaliteit: een H13-filter, een sensor en een app voor 132,99 euro, passend bij een kamer van ongeveer 21 vierkante meter. Hij heeft wel een ionisator en is met 31 dB hoorbaarder. De premium keuze is de Philips PureProtect Water 3400: hij reinigt en bevochtigt in één apparaat, met een CADR van 300 m3/u.",
   "products": [
     {
       "brand": "Philips",
@@ -575,100 +575,44 @@
       "rating": 4.6
     },
     {
-      "brand": "Dyson",
-      "name": "Purifier Humidify+Cool PH2 De-NOx",
-      "price": 799.0,
+      "brand": "Philips",
+      "name": "PureProtect Water 3400-serie AC3421/13",
+      "price": 303.0,
       "score": 8.3,
       "label": "Beste premium",
-      "reviews": "bol-score 4,6 van 5",
-      "oneliner": "Luchtreiniger, luchtbevochtiger en ventilator in één premium toestel.",
+      "reviews": "bol-score 4,5 van 5",
+      "oneliner": "Luchtreiniger en luchtbevochtiger in één, met HEPA-filter en app.",
       "specs": {
-        "CADR": "67,8 m3/u volgens bol",
-        "Ruimte": "Tot 37 m2",
-        "Filter": "HEPA H13 + koolfilter (De-NOx)",
-        "Geluid": "45,9 tot 62,4 dB",
-        "Vermogen": "45 W"
+        "CADR": "300 m3/u",
+        "Ruimte": "Tot 78 m2",
+        "Filter": "Voorfilter + HEPA NanoProtect + actieve kool",
+        "Geluid": "16,5 dB (slaapstand)",
+        "Vermogen": "43 W"
       },
       "pros": [
-        "Reinigt, bevochtigt en koelt in één apparaat",
-        "Afgedichte HEPA H13-filtratie en een koolfilter gericht op stikstofdioxide",
-        "UV-licht behandelt het water in het reservoir",
-        "Tien snelheden, timer en app"
+        "Reinigt en bevochtigt in één apparaat",
+        "Bevochtigt tot 650 ml per uur zonder witte aanslag",
+        "16,5 dB in de slaapstand",
+        "Sensoren, automatische stand en Air+ app"
       ],
       "cons": [
-        "CADR volgens bol 67,8 m3/u, de laagste in deze lijst",
-        "45,9 dB op de laagste stand volgens bol",
-        "649 euro: ruim 2,5 keer de prijs van de Philips 3200"
+        "Minder CADR dan de goedkopere Philips 3200",
+        "Twee soorten filters om te vervangen",
+        "Weegt 8,1 kilo"
       ],
-      "ideal": "Wie in een droog huis lucht wil reinigen en bevochtigen met één apparaat en daar 649 euro voor over heeft.",
-      "text": "De Dyson Purifier Humidify+Cool PH2 De-NOx combineert drie functies: hij filtert de lucht, bevochtigt en werkt als ventilator. Het filter is volgens bol volledig afgedicht en van klasse HEPA H13, wat 99,95 procent van de ultrafijne deeltjes vangt. Het koolfilter is gericht op stikstofdioxide en een katalytisch filter breekt formaldehyde af. UV-licht behandelt het water in het reservoir.\n\nAls pure luchtreiniger is hij op papier de zwakste van deze lijst. Bol geeft een CADR van 67,8 kubieke meter per uur en ruimtes tot 37 vierkante meter op. Hier stond eerder ongeveer 80 vierkante meter en 25 dB: dat vonden wij bij bol niet terug. In de specificaties staat 45,9 dB als laagste en 62,4 dB als hoogste geluidsniveau, bij 45 watt. De omschrijving noemt de nachtstand wel fluisterstil, zonder getal. Gerekend met vier luchtwisselingen per uur is 67,8 kubieke meter genoeg voor ongeveer 7 vierkante meter. Voor 649 euro koop je dus vooral de bevochtiger en de ventilator erbij. Daarom staat hij sinds 27 november 2026 op 8 in plaats van 3. Wil je alleen schone lucht, dan levert de Philips 3200 van 249 euro volgens bol ruim zeven keer zoveel CADR. De bol-score is 4,6 van 5.",
-      "ean": "5025155100875",
-      "bol_title": "Dyson Purifier Humidify+Cool PH2 De-NOx - Luchtreiniger - Ventilator - HEPA filter - Wit/Goud",
-      "url": "https://www.bol.com/nl/nl/p/dyson-purifier-humidify-cool-de-nox-ph05-luchtreiniger-hepa-filter-wit-goud/9300000226721806/",
-      "image": "https://media.s-bol.com/mo4vMW8NvJ19/oQBoArk/550x819.jpg",
-      "synced": "2026-12-11",
+      "ideal": "Wie in een droog huis de lucht wil reinigen en bevochtigen met één apparaat.",
+      "text": "De Philips PureProtect Water 3400-serie AC3421/13 is een luchtreiniger en luchtbevochtiger in één. Het filter heeft drie lagen: een voorfilter, een HEPA NanoProtect-filter en actieve kool. Volgens Philips vangt het 99,97 procent van de deeltjes tot 0,003 micron, een klasse zoals H13 noemt Philips niet. De bevochtiger werkt met NanoCloud-verdamping, haalt tot 650 ml per uur en laat geen witte aanslag achter. De tank van 3,2 liter gaat tot 15 uur mee.\n\nAls luchtreiniger levert hij volgens bol een CADR van 300 kubieke meter per uur. Philips noemt kamers tot 78 vierkante meter, met de vuistregel uit deze gids past hij bij ongeveer 30 vierkante meter. In de slaapstand noemt Philips 16,5 dB en dimt het display. Op de hoogste stand verbruikt hij 43 watt. Sensoren meten luchtkwaliteit en vochtigheid en de automatische stand regelt beide. Je bedient hem ook met de Air+ app. Een ionisator heeft hij niet. Wil je alleen schone lucht, dan levert de Philips 3200 voor minder geld meer CADR. De bol-score is 4,5 van 5.",
+      "ean": "8720389039270",
+      "bol_title": "Philips PureProtect Water 3400-serie Slimme 2-in-1 Luchtreiniger en Bevochtiger AC3421/13",
+      "url": "https://www.bol.com/nl/nl/p/philips-pureprotect-water-3400-serie-slimme-2-in-1-luchtzuiveraar-en-bevochtiger-ac3421-13/9300000186181877/",
+      "image": "https://media.s-bol.com/BG6Ev18myNv2/xk8qoWr/550x829.jpg",
       "ph": {
-        "2026-10-15": 749.0,
-        "2026-10-16": 749.0,
-        "2026-10-17": 749.0,
-        "2026-10-18": 749.0,
-        "2026-10-19": 749.0,
-        "2026-10-20": 749.0,
-        "2026-10-21": 749.0,
-        "2026-10-23": 749.0,
-        "2026-10-24": 749.0,
-        "2026-10-25": 799.0,
-        "2026-10-26": 799.0,
-        "2026-10-27": 749.0,
-        "2026-10-28": 749.0,
-        "2026-10-29": 699.0,
-        "2026-10-30": 749.0,
-        "2026-10-31": 699.0,
-        "2026-11-01": 699.0,
-        "2026-11-02": 699.0,
-        "2026-11-03": 699.0,
-        "2026-11-04": 699.0,
-        "2026-11-05": 749.0,
-        "2026-11-06": 699.0,
-        "2026-11-07": 699.0,
-        "2026-11-08": 699.0,
-        "2026-11-09": 649.0,
-        "2026-11-10": 649.0,
-        "2026-11-11": 649.0,
-        "2026-11-12": 649.0,
-        "2026-11-13": 649.0,
-        "2026-11-14": 649.0,
-        "2026-11-16": 649.0,
-        "2026-11-17": 649.0,
-        "2026-11-18": 649.0,
-        "2026-11-19": 649.0,
-        "2026-11-20": 649.0,
-        "2026-11-21": 649.0,
-        "2026-11-22": 649.0,
-        "2026-11-23": 649.0,
-        "2026-11-24": 649.0,
-        "2026-11-25": 649.0,
-        "2026-11-26": 649.0,
-        "2026-11-27": 649.0,
-        "2026-11-28": 649.0,
-        "2026-11-29": 649.0,
-        "2026-11-30": 649.0,
-        "2026-12-01": 649.0,
-        "2026-12-02": 649.0,
-        "2026-12-03": 649.0,
-        "2026-12-04": 649.0,
-        "2026-12-05": 649.0,
-        "2026-12-06": 649.0,
-        "2026-12-07": 709.0,
-        "2026-12-08": 749.0,
-        "2026-12-09": 749.0,
-        "2026-12-10": 799.0
+        "2026-12-11": 303.0
       },
-      "low_price": 649.0,
-      "prev_price": 749.0,
-      "prev_date": "2026-12-09",
-      "ph_ean": "5025155100875",
-      "rating": 4.6
+      "low_price": 303.0,
+      "ph_ean": "8720389039270",
+      "rating": 4.5,
+      "synced": "2026-12-11"
     },
     {
       "brand": "Coway",
@@ -844,7 +788,7 @@
     },
     {
       "h": "Geluid: let op de laagste stand",
-      "p": "Fabrikanten noemen vaak het geluid van de laagste stand. Onder de 25 decibel kun je ernaast slapen, 30 tot 40 decibel is hoorbaar in een stille kamer en boven de 50 decibel is het een duidelijke ventilator. Een apparaat met een hoge CADR kan in de automatische stand rustig draaien en alleen opschakelen bij vuil. Een te klein apparaat moet juist voortdurend hard werken en is daardoor luider. In deze lijst loopt de laagste stand volgens bol van 11 dB (Philips 700) tot 45,9 dB (Dyson PH2) en de hoogste stand van 42 tot 64 dB."
+      "p": "Fabrikanten noemen vaak het geluid van de laagste stand. Onder de 25 decibel kun je ernaast slapen, 30 tot 40 decibel is hoorbaar in een stille kamer en boven de 50 decibel is het een duidelijke ventilator. Een apparaat met een hoge CADR kan in de automatische stand rustig draaien en alleen opschakelen bij vuil. Een te klein apparaat moet juist voortdurend hard werken en is daardoor luider. In deze lijst loopt de laagste stand volgens bol van 11 dB (Philips 700) tot 33 dB (Xiaomi 4 Pro) en de hoogste stand van 42 tot 64 dB."
     },
     {
       "h": "Filterkosten over vijf jaar",
@@ -886,7 +830,7 @@
     },
     {
       "q": "Welke luchtreiniger is het beste bij allergie of pollen?",
-      "a": "Kies een apparaat met een HEPA-filter. Klasse H13 vangt 99,95 procent van deeltjes van 0,3 micrometer. In deze lijst noemt bol H13 bij de Duux Bright 2, de Dyson PH2 en de Levoit Core 300S. Philips noemt geen klasse, maar bol vermeldt wel het ECARF-keurmerk voor allergie bij de PureProtect 3200 en de 900. Zorg ook dat de CADR past bij de kamer. Een luchtreiniger vermindert pollen en stof in de lucht, maar vervangt geen behandeling: bespreek klachten met je huisarts."
+      "a": "Kies een apparaat met een HEPA-filter. Klasse H13 vangt 99,95 procent van deeltjes van 0,3 micrometer. In deze lijst noemt bol H13 bij de Duux Bright 2 en de Levoit Core 300S. Philips noemt geen klasse, maar bol vermeldt wel het ECARF-keurmerk voor allergie bij de PureProtect 3200 en de 900. Zorg ook dat de CADR past bij de kamer. Een luchtreiniger vermindert pollen en stof in de lucht, maar vervangt geen behandeling: bespreek klachten met je huisarts."
     },
     {
       "q": "Helpt een luchtreiniger tegen huisstofmijt?",
@@ -902,7 +846,7 @@
       },
       {
         "h": "Staat hij naast je bed?",
-        "p": "Let dan op het geluid van de laagste stand. Onder de 25 dB kun je ernaast slapen. Volgens bol is nr. 10 Philips PureProtect 700 (€ 91) met 11 dB het stilst, gevolgd door nr. 1 Philips 3200 met 15 dB, nr. 5 Rowenta Pure Air XL (€ 140) met 17,5 dB en nr. 9 Coway Airmega 150 met 20 dB. Nr. 2 Duux Bright 2 begint bij 31 dB, nr. 4 Xiaomi 4 Pro bij 33 dB en nr. 8 Dyson PH2 bij 45,9 dB."
+        "p": "Let dan op het geluid van de laagste stand. Onder de 25 dB kun je ernaast slapen. Volgens bol is nr. 10 Philips PureProtect 700 (€ 91) met 11 dB het stilst, gevolgd door nr. 1 Philips 3200 met 15 dB, nr. 5 Rowenta Pure Air XL (€ 140) met 17,5 dB en nr. 9 Coway Airmega 150 met 20 dB. Nr. 8 Philips PureProtect Water 3400 (€ 303) noemt 16,5 dB in de slaapstand. Nr. 2 Duux Bright 2 begint bij 31 dB en nr. 4 Xiaomi 4 Pro bij 33 dB."
       },
       {
         "h": "Gaat het om stof en pollen of ook om geur?",
@@ -940,6 +884,12 @@
   ],
   "wissels": [
     {
+      "d": "2026-12-11",
+      "uit": "Dyson Purifier Humidify+Cool PH2 De-NOx",
+      "in": "Philips PureProtect Water 3400-serie AC3421/13",
+      "waarom": "niet meer leverbaar bij bol"
+    },
+    {
       "d": "2026-11-22",
       "uit": "Winix T800 Wifi",
       "in": "Duux Bright 2",
@@ -957,19 +907,19 @@
     "items": [
       {
         "b": "Je wilt er ventileren mee vervangen.",
-        "p": "Een luchtreiniger vangt deeltjes, maar voert verbruikte lucht en vocht niet af. Het Longfonds schrijft dat ventileren altijd nodig is en dat een raam openzetten het eerste advies blijft. De Consumentenbond noemt een luchtreiniger niet de eerste stap: eerst zelf minder vervuilen, dan pas een apparaat van 90 tot 649 euro."
+        "p": "Een luchtreiniger vangt deeltjes, maar voert verbruikte lucht en vocht niet af. Het Longfonds schrijft dat ventileren altijd nodig is en dat een raam openzetten het eerste advies blijft. De Consumentenbond noemt een luchtreiniger niet de eerste stap: eerst zelf minder vervuilen, dan pas een apparaat van 90 tot 303 euro."
       },
       {
         "b": "Je hebt gevoelige longen en kiest een model met ionisator.",
-        "p": "Het Longfonds schrijft dat ioniserende reinigers ozon kunnen verspreiden en dat dit bij gevoelige longen averechts kan werken. Volgens bol hebben de Duux Bright 2 en de Xiaomi 4 Pro een ionisator. Bij de Philips 700 staat het in de specificaties, terwijl de omschrijving zegt dat hij zonder ionen werkt. Geen ionisator volgens bol: Philips 3200, Philips 900, Levoit Core 400S en 300S, Rowenta, Coway en Dyson. De Consumentenbond raadt aan op het ECARF-keurmerk te letten. Bol noemt dat bij de Philips 3200, de Philips 900 en de Coway Airmega 150."
+        "p": "Het Longfonds schrijft dat ioniserende reinigers ozon kunnen verspreiden en dat dit bij gevoelige longen averechts kan werken. Volgens bol hebben de Duux Bright 2 en de Xiaomi 4 Pro een ionisator. Bij de Philips 700 staat het in de specificaties, terwijl de omschrijving zegt dat hij zonder ionen werkt. Geen ionisator volgens bol: Philips 3200, Philips 900, Levoit Core 400S en 300S, Rowenta, Coway en Philips PureProtect Water 3400. De Consumentenbond raadt aan op het ECARF-keurmerk te letten. Bol noemt dat bij de Philips 3200, de Philips 900 en de Coway Airmega 150."
       },
       {
         "b": "Je woonkamer is groter dan het apparaat aankan.",
-        "p": "De kamergroottes van fabrikanten zijn ruim gerekend. De Consumentenbond rekent met vier luchtwisselingen per uur en een plafond van 2,5 meter. Dan deel je de CADR door tien: de Philips 3200 (520 m3/u) past bij ongeveer 52 m2 in plaats van 135, de Rowenta (360) bij 36 in plaats van 140, de Philips 700 (180) bij 18 in plaats van 75 en de Dyson PH2 (67,8) bij 7 in plaats van 37. Voor een woonkamer van 40 m2 of meer blijven in deze lijst de Philips 3200, de Levoit Core 400S en mogelijk de Xiaomi 4 Pro over."
+        "p": "De kamergroottes van fabrikanten zijn ruim gerekend. De Consumentenbond rekent met vier luchtwisselingen per uur en een plafond van 2,5 meter. Dan deel je de CADR door tien: de Philips 3200 (520 m3/u) past bij ongeveer 52 m2 in plaats van 135, de Rowenta (360) bij 36 in plaats van 140, de Philips 700 (180) bij 18 in plaats van 75 en de Philips PureProtect Water 3400 (300) bij 30 in plaats van 78. Voor een woonkamer van 40 m2 of meer blijven in deze lijst de Philips 3200, de Levoit Core 400S en mogelijk de Xiaomi 4 Pro over."
       },
       {
         "b": "Je wilt hem naast je bed en bent gevoelig voor geluid.",
-        "p": "Dan vallen drie modellen af. Volgens bol begint de Dyson PH2 bij 45,9 dB, de Xiaomi 4 Pro bij 33 dB en de Duux Bright 2 bij 31 dB. Onder de 25 dB blijven de Philips 700 (11 dB), de Philips 3200 (15 dB), de Rowenta (17,5 dB), de Coway (20 dB), de Philips 900 (20,5 dB) en de twee Levoits (24 dB). Dat zijn opgaven van de fabrikant voor de laagste stand. Op die stand reinigt het apparaat ook het minst."
+        "p": "Dan vallen twee modellen af. Volgens bol begint de Xiaomi 4 Pro bij 33 dB en de Duux Bright 2 bij 31 dB. Onder de 25 dB blijven de Philips 700 (11 dB), de Philips 3200 (15 dB), de Philips PureProtect Water 3400 (16,5 dB), de Rowenta (17,5 dB), de Coway (20 dB), de Philips 900 (20,5 dB) en de twee Levoits (24 dB). Dat zijn opgaven van de fabrikant voor de laagste stand. Op die stand reinigt het apparaat ook het minst."
       }
     ]
   },

@@ -325,48 +325,43 @@
       "rating": 4.5
     },
     {
-      "brand": "Samsung",
-      "name": "MC35R8058CC/EN",
-      "price": 479.0,
+      "brand": "Sharp",
+      "name": "R-961INW",
+      "price": 435.0,
       "score": 8.7,
       "label": null,
-      "reviews": "bol-score 3,5 van 5",
-      "oneliner": "Ruime 35 liter combimagnetron met hetelucht, grill en een airfry-stand.",
+      "reviews": "bol-score 4,6 van 5",
+      "oneliner": "Combimagnetron van 40 liter met hetelucht tot 250 graden en sensorprogramma's.",
       "specs": {
-        "Inhoud": "35 l",
+        "Inhoud": "40 l",
         "Vermogen": "900 W",
-        "Functies": "Magnetron, grill, hetelucht, airfry",
-        "Draaiplateau": "Ja, 38 cm, uitschakelbaar"
+        "Functies": "Magnetron, grill, hetelucht, sensorkoken",
+        "Draaiplateau": "Ja, 36 cm"
       },
       "pros": [
-        "Grote 35 liter ruimte voor een hele ovenschotel",
-        "Airfry-stand met meegeleverde Crusty Plate",
-        "Brede grill tot 1600 watt",
-        "Draaiplateau is uit te schakelen voor grote schalen"
+        "40 liter, ruimte voor een grote ovenschaal",
+        "Hetelucht tot 250 graden en grill van 1300 watt",
+        "14 automatische programma's, waarvan 10 voor ontdooien",
+        "Twee roosters en twee bakplaten in de doos"
       ],
       "cons": [
-        "Bol-score van 3,5 is de laagste in deze lijst",
-        "Neemt flink wat ruimte op het aanrecht in",
-        "Geen stoomfunctie"
+        "Geen inverter, anders dan de duurdere R-971INW",
+        "Groot en zwaar: 55 cm breed en 27 kilo",
+        "Geen kinderslot"
       ],
-      "ideal": "Gezinnen die een magnetron, oven en airfryer in één apparaat willen hebben.",
-      "text": "De Samsung MC35R8058CC is een van de grootste vrijstaande combimagnetrons die je bij bol kunt kopen. Met 35 liter binnenruimte en een draaiplateau van 38 centimeter past er een volle ovenschaal of een hele kip in. Het draaiplateau kun je uitschakelen, handig bij een rechthoekige schaal. Naast magnetron, grill en hetelucht tot 230 graden heeft hij een airfry-stand. Die maakt met de meegeleverde Crusty Plate snacks krokant met volgens Samsung een theelepel olie. De brede grill levert tot 1600 watt.\n\nDe bediening gaat via een glazen aanraakscherm en er is een kinderslot. Let op de afmetingen: het apparaat is ongeveer 53 centimeter breed en 40 centimeter hoog en weegt 27,5 kilo. Een stoomfunctie zit er niet op. De score bij bol is 3,5 van 5, de laagste in deze lijst. Daarom staat hij lager dan je op basis van de specificaties zou verwachten. Dit zwarte model vervangt de MC35R8088CC, die bij bol niet meer leverbaar is. Wil je vooral zekerheid, kies dan de Whirlpool of de Sharp.",
-      "ean": "8806090394355",
-      "bol_title": "Samsung MC35R8058CC/EN - Combi-magnetron - Zwart - PowerGrill Duo - Airfry - Gemakkelijk schoon te houden",
-      "url": "https://www.bol.com/nl/nl/p/samsung-mc35r8058cc-en-combi-magnetron/9300000024111776/",
-      "image": "https://media.s-bol.com/mn0VZP8z7oqn/rL88Kp/550x413.jpg",
-      "rating": 3.5,
+      "ideal": "Gezinnen die een ruime combimagnetron zoeken die als tweede oven kan dienen.",
+      "text": "De Sharp R-961INW is de iets eenvoudigere broer van de R-971INW en heeft dezelfde ruime binnenkant van 40 liter. Met een draaiplateau van 36 centimeter en een binnenruimte van 37,5 bij 39,5 centimeter past er een grote ovenschaal in. De hetelucht gaat tot 250 graden, de grill levert 1300 watt en de magnetron 900 watt. Je kunt grill en magnetron ook combineren, bijvoorbeeld voor een gratin die van binnen warm en van boven bruin is.\n\nVia het aanraakpaneel kies je uit 14 automatische programma's, waarvan 10 voor ontdooien, met sensorbesturing. In de doos zitten een hoog en een laag rooster en twee vierkante bakplaten. Een inverter heeft deze versie niet, dat heeft alleen de R-971INW. Het apparaat is 55 centimeter breed, 37 centimeter hoog en weegt 27 kilo, dus reserveer genoeg ruimte. Op bol scoort hij 4,6 van 5.",
+      "ean": "4974019772677",
+      "bol_title": "Sharp R-961INW - Combi-magnetron",
+      "url": "https://www.bol.com/nl/nl/p/sharp-r-961inw-combi-magnetron/9200000016499447/",
+      "image": "https://media.s-bol.com/qxYqRWEzV9rR/550x339.jpg",
       "ph": {
-        "2026-11-28": 469.0,
-        "2026-11-29": 469.0,
-        "2026-11-30": 469.0,
-        "2026-12-01": 479.0
+        "2026-12-11": 435.0
       },
-      "low_price": 469.0,
-      "ph_ean": "8806090394355",
-      "synced": "2026-12-11",
-      "prev_price": 469.0,
-      "prev_date": "2026-11-30"
+      "low_price": 435.0,
+      "ph_ean": "4974019772677",
+      "rating": 4.6,
+      "synced": "2026-12-11"
     },
     {
       "brand": "Whirlpool",
@@ -862,6 +857,12 @@
   "published": "2026-10-17",
   "noindex": true,
   "wissels": [
+    {
+      "d": "2026-12-11",
+      "uit": "Samsung MC35R8058CC/EN",
+      "in": "Sharp R-961INW",
+      "waarom": "niet meer leverbaar bij bol"
+    },
     {
       "d": "2026-12-11",
       "uit": "LG NeoChef MJ3965ACS",

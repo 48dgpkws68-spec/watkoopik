@@ -15,7 +15,7 @@
   ],
   "ico": "🚴",
   "color": "#1f7a4d",
-  "updated": "2026-12-03",
+  "updated": "2026-12-11",
   "published": "2026-12-03",
   "google_wacht": true,
   "reviews_total": "",
@@ -167,52 +167,42 @@
     },
     {
       "brand": "FitFirst",
-      "name": "Rider 7",
-      "price": 317.0,
-      "score": 8.6,
+      "name": "Rider 3",
+      "price": 197.0,
+      "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
-      "oneliner": "Spinningfiets met drie apps en ruimte voor lange gebruikers.",
+      "oneliner": "Betaalbare spinningfiets met drie apps en 150 kilo draaglast.",
       "specs": {
-        "Weerstand": "Magnetisch",
+        "Weerstand": "Remband",
         "Apps": "FitShow, Kinomap, Zwift",
-        "Programma's": "Via app",
+        "Programma's": "5",
         "Type": "Spinningfiets",
         "Max. gebruiker": "150 kg"
       },
       "pros": [
         "Werkt met FitShow, Kinomap en Zwift",
-        "Geschikt voor gebruikers tot 1,95 m",
         "Belastbaar tot 150 kg",
+        "Geschikt voor gebruikers tot 1,90 m",
         "Ingebouwde hartslagmeting"
       ],
       "cons": [
-        "Prijs ligt dicht bij de FitBike Ride 5",
-        "Display toont alleen de basis"
+        "Weerstand via een remband, niet magnetisch",
+        "Vliegwiel van 6 kilo is lichter dan bij de duurdere fietsen"
       ],
-      "ideal": "Lange sporters die een spinningfiets met apps willen voor minder dan 300 euro.",
-      "text": "De FitFirst Rider 7 is een spinningfiets voor 297 euro die vooral opvalt door zijn maatvoering. Volgens de verkoper past hij gebruikers tot 1,95 m lang en tot 150 kg. Veel goedkope hometrainers zijn te klein voor lange mensen, waardoor je knieën bij elke trap te hoog komen. Bij de Rider 7 stel je zadel en stuur ver genoeg af om dat te voorkomen.\n\nVoor training heb je de keuze uit drie apps: FitShow, Kinomap en Zwift. FitShow is gratis en geeft je eenvoudige programma's, bij Kinomap en Zwift fiets je door virtuele routes. De hartslagmeter zit in het stuur, het display toont tijd, snelheid, afstand en calorieën. Het verschil met de FitBike Ride 5 is klein in prijs. De FitBike heeft meer ingebouwde programma's, de FitFirst meer app-keuze en een sportievere houding.",
-      "ean": "8721082449649",
-      "bol_title": "FitFirst Rider 7 Hometrainer | Met Trainings Apps | FitShow, Kinomap en Zwift | Ingebouwde hartslagmeter | Display met info | Max 150KG gebruikersgewicht en tot 1.95m | Spinning Fiets | Fitness Fiets",
-      "url": "https://www.bol.com/nl/nl/p/fitfirst-rider-7-hometrainer-met-trainings-apps-fitshow-kinomap-en-zwift-ingebouwde-hartslagmeter-display-met-info-max-150kg-gebruikersgewicht-en-tot-1-95m-spinning-fiets-fitness-fiets/9300000249456087/",
-      "image": "https://media.s-bol.com/7RVP7nGRjvRO/3lnJLRx/550x550.jpg",
+      "ideal": "Wie een spinningfiets met apps wil voor rond de 200 euro.",
+      "text": "De FitFirst Rider 3 is een spinningfiets van het Nederlandse merk FitFirst voor rond de 200 euro. Volgens de fabrikant is hij belastbaar tot 150 kilo en stel je stuur en zadel af voor gebruikers tot 1,90 meter. Veel goedkope hometrainers stoppen bij 100 of 120 kilo, dus voor zwaardere sporters is dat een duidelijk pluspunt. Het vliegwiel weegt 6 kilo en zorgt voor een gelijkmatige trapbeweging.\n\nVia Bluetooth koppel je FitShow, Kinomap of Zwift. Bij Kinomap en Zwift fiets je door virtuele routes, FitShow houdt je voortgang bij. Daarnaast heeft de fiets vijf ingebouwde programma's en een display met afstand, tijd, calorieën, snelheid en hartslag, gemeten via sensoren in het stuur. Een bidonhouder en telefoonhouder zitten erbij. De weerstand loopt via een remband, wat op termijn iets meer slijt dan een magnetisch systeem. De fiets is niet opklapbaar en weegt 25 kilo, maar met de transportwielen verplaats je hem makkelijk. Kopers op bol geven gemiddeld 4,3 sterren.",
+      "ean": "8720892210654",
+      "bol_title": "FitFirst® Rider 3 Hometrainer | Met Trainings Apps | FitShow, Kinomap en Zwift | Ingebouwde hartslagmeter | Display met info | Met Bidon | Max 150KG gebruikersgewicht en tot 1.90m | Spinning Fiets | Fitness Fiets",
+      "url": "https://www.bol.com/nl/nl/p/fitfirst-hometrainer-fiets-fitness-fiets-ingebouwde-hartslagmeter-display-met-info-verstelbaar-bidonhouder-max-150kg-gebruikersgewicht/9300000160870635/",
+      "image": "https://media.s-bol.com/qNo02WNDNOr3/91pG2pD/550x550.jpg",
       "ph": {
-        "2026-12-03": 297.0,
-        "2026-12-04": 297.0,
-        "2026-12-05": 297.0,
-        "2026-12-06": 297.0,
-        "2026-12-07": 297.0,
-        "2026-12-08": 297.0,
-        "2026-12-09": 317.0,
-        "2026-12-10": 317.0,
-        "2026-12-11": 317.0
+        "2026-12-11": 197.0
       },
-      "low_price": 297.0,
-      "ph_ean": "8721082449649",
+      "low_price": 197.0,
+      "ph_ean": "8720892210654",
       "rating": 4.3,
-      "synced": "2026-12-11",
-      "prev_price": 297.0,
-      "prev_date": "2026-12-08"
+      "synced": "2026-12-11"
     },
     {
       "brand": "Tunturi",
@@ -334,7 +324,7 @@
         "Minder bekend merk in Nederland"
       ],
       "ideal": "Wie veel weerstandsniveaus en app-koppeling wil en de FITAGE niet kiest.",
-      "text": "De ZIPRO Rave is een Poolse hometrainer met elektromagnetische weerstand. Het verschil met gewone magnetische weerstand is dat de magneten elektronisch worden versteld. Je drukt op een knop en de fiets springt naar het volgende niveau. Er zijn er 32, net als bij de FITAGE. Apps kunnen de weerstand daardoor ook zelf aansturen, wat virtueel fietsen realistischer maakt.\n\nVia Bluetooth werkt de Rave met Zwift en Kinomap. Hij kost bij bol 254,99 euro en is daarmee iets goedkoper dan de FITAGE. Wat hem op deze plek houdt, is de score bij bol: 4,0 van 5, lager dan bij onze top 3. ZIPRO is in Nederland minder bekend, dus onderdelen en service lopen via de verkoper. De wit-groene kleur valt op in de woonkamer. Dat vind je mooi of juist niet.",
+      "text": "De ZIPRO Rave is een Poolse hometrainer met elektromagnetische weerstand. Het verschil met gewone magnetische weerstand is dat de magneten elektronisch worden versteld. Je drukt op een knop en de fiets springt naar het volgende niveau. Er zijn er 32, net als bij de FITAGE. Apps kunnen de weerstand daardoor ook zelf aansturen, wat virtueel fietsen realistischer maakt.\n\nVia Bluetooth werkt de Rave met Zwift en Kinomap. Hij kost bij bol rond de 219 euro en is daarmee een stuk goedkoper dan de FITAGE. De score bij bol is 4,5 van 5, iets lager dan bij de FITAGE en de Thryve. ZIPRO is in Nederland minder bekend, dus onderdelen en service lopen via de verkoper. De wit-groene kleur valt op in de woonkamer. Dat vind je mooi of juist niet.",
       "ean": "5902659843708",
       "bol_title": "ZIPRO RAVE - Elektromagnetische Hometrainer - Bluetooth - Zwift & Kinomap - 32 Niveaus - Wit/Groen",
       "url": "https://www.bol.com/nl/nl/p/zipro-rave-witte-hometrainer-13112338/9300000188353300/",
@@ -516,7 +506,7 @@
     },
     {
       "h": "Let op je lengte en gewicht",
-      "p": "Goedkope hometrainers zijn vaak gemaakt voor gebruikers tot 110 kg en een lengte tot ongeveer 1,85 m. Ben je zwaarder of langer, kies dan een fiets die tot 150 kg belastbaar is, zoals de FITAGE, de FitBike Ride 5 iPlus of de FitFirst Rider 7. Die laatste noemt de verkoper geschikt tot 1,95 m."
+      "p": "Goedkope hometrainers zijn vaak gemaakt voor gebruikers tot 110 kg en een lengte tot ongeveer 1,85 m. Ben je zwaarder of langer, kies dan een fiets die tot 150 kg belastbaar is, zoals de FITAGE, de FitBike Ride 5 iPlus of de FitFirst Rider 3. Die laatste noemt de fabrikant geschikt tot 1,90 m."
     },
     {
       "h": "Hometrainer, spinningfiets of ergometer?",
@@ -534,7 +524,7 @@
     },
     {
       "q": "Kun je een hometrainer onder 300 euro met Zwift gebruiken?",
-      "a": "Ja. De FITAGE, Thryve Hometrainer Pro, FitFirst Rider 7 en ZIPRO Rave werken volgens de verkopers met Zwift. Je hebt wel een tablet of telefoon nodig en na de proefperiode een Zwift-abonnement."
+      "a": "Ja. De FITAGE, Thryve Hometrainer Pro, FitFirst Rider 3 en ZIPRO Rave werken volgens de verkopers met Zwift. Je hebt wel een tablet of telefoon nodig en na de proefperiode een Zwift-abonnement."
     },
     {
       "q": "Is een hometrainer onder 300 euro stevig genoeg voor dagelijks gebruik?",
@@ -551,5 +541,13 @@
   ],
   "rel": [
     "beste-hometrainer-onder-200-euro"
+  ],
+  "wissels": [
+    {
+      "d": "2026-12-11",
+      "uit": "FitFirst Rider 7",
+      "in": "FitFirst Rider 3",
+      "waarom": "kwam boven de prijsgrens van deze gids"
+    }
   ]
 }

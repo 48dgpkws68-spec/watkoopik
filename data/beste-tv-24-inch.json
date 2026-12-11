@@ -16,7 +16,7 @@
   ],
   "ico": "📺",
   "color": "#1b3fb3",
-  "updated": "2026-11-28",
+  "updated": "2026-12-11",
   "published": "2026-11-27",
   "google_wacht": true,
   "reviews_total": "",
@@ -251,47 +251,41 @@
     },
     {
       "brand": "Salora",
-      "name": "24HA220",
-      "price": 201.62,
+      "name": "24GOOGLETV",
+      "price": 219.0,
       "score": 8.4,
       "label": null,
-      "reviews": "bol-score 4,1 van 5",
-      "oneliner": "Android TV met Chromecast, wifi en drie HDMI-poorten.",
+      "reviews": "",
+      "oneliner": "Google TV met Chromecast, drie tuners en Bluetooth.",
       "specs": {
-        "Paneel": "Led",
+        "Paneel": "Led (Direct LED)",
         "Resolutie": "HD Ready (1366 x 768)",
-        "Smart-tv": "Android TV",
-        "Tuner": "Antenne, kabel en satelliet",
+        "Smart-tv": "Google TV",
+        "Tuner": "Antenne, kabel en satelliet, CI+",
         "Voeding": "230 volt"
       },
       "pros": [
-        "Android TV met ingebouwde Chromecast",
-        "Drie HDMI-poorten en twee usb-poorten",
-        "Wifi en bluetooth",
-        "HDR10 en HLG worden herkend"
+        "Google TV met Play Store en Google Cast",
+        "Drie tuners en een CI+-sleuf",
+        "Opnemen op usb",
+        "Bluetooth voor koptelefoon of soundbar"
       ],
       "cons": [
-        "Speakers van 2 x 2,5 watt",
-        "Ouder platform dan Google TV",
-        "Niet bedoeld voor 12 volt"
+        "Speakers van samen 2,5 watt",
+        "Maar twee HDMI-poorten",
+        "Nog geen score bij bol"
       ],
       "ideal": "Wie op een kleine tv veel apps wil gebruiken en vanaf de telefoon wil casten.",
-      "text": "De Salora 24HA220 is een smart-tv van 24 inch met Android TV en kost rond de 202 euro. Android TV is de voorganger van Google TV en heeft dezelfde grote appwinkel. Netflix, YouTube en Prime Video staan er volgens bol standaard op en via de ingebouwde Chromecast stuur je video's vanaf je telefoon naar het scherm. Wifi en bluetooth zijn ingebouwd.\n\nHet scherm is HD Ready met 1366 x 768 pixels en een helderheid van 220 candela per vierkante meter. Dat is genoeg voor een keuken of slaapkamer, niet voor een plek pal in de zon. HDR10 en HLG worden herkend, al voegt HDR op zo'n klein scherm weinig toe. Met drie HDMI-poorten en twee usb-poorten sluit je meer aan dan op de meeste tv's van dit formaat. Het zwakke punt is het geluid: twee speakers van 2,5 watt klinken dun. De bol-score is 4,1 van 5. De Salora 24QGTV650 uit dezelfde lijst kost 17 euro meer en heeft het nieuwere Google TV met een QLED-paneel. Kies de 24HA220 als je hem goedkoper vindt.",
-      "rating": 4.1,
-      "ean": "8720085002240",
-      "bol_title": "Salora 24HA220 - 24 inch - HD Ready LED - 2022",
-      "url": "https://www.bol.com/nl/nl/p/salora-24ha220-hd-ready-led-android-tv-60-cm-zwart/9300000125935605/",
-      "image": "https://media.s-bol.com/ZyOvOQg1E84E/k5D25MY/550x366.jpg",
+      "text": "De Salora 24GOOGLETV is een smart-tv van 24 inch met Google TV 14 en kost 219 euro. Netflix, Prime Video en Disney+ staan er standaard op, andere apps haal je uit de Google Play Store. Met Google Cast zet je video's vanaf je telefoon op het scherm en via HbbTV kom je bij de terugkijkdiensten van de zenders. Drie tuners voor kabel, antenne en satelliet zitten ingebouwd, met een CI+-sleuf voor de smartcard van je provider.\n\nHet scherm is HD Ready met 1366 x 768 pixels en direct-led verlichting. Salora noemt een helderheid van 150 candela per vierkante meter, genoeg voor een keuken of slaapkamer maar niet voor een plek in de zon. HDR10 en HLG worden herkend. Er zijn twee HDMI-poorten en een usb-poort waarmee je ook opneemt. Bluetooth is er voor een koptelefoon of soundbar. Het zwakke punt is het geluid: de speakers leveren samen 2,5 watt. Bij bol staat nog geen score. Twijfel je, vergelijk dan met de Salora 24QGTV650 op nummer 4: die heeft ook Google TV, een QLED-paneel en kost nu 20 euro minder.",
+      "ean": "8720085004343",
+      "bol_title": "Salora 24GOOGLETV - Smart TV - 24 inch - HD - Google TV - Zwart",
+      "url": "https://www.bol.com/nl/nl/p/salora-24googletv-smart-tv-24-inch-hd-google-tv-zwart/9300000384743192/",
+      "image": "https://media.s-bol.com/OA8xY7mPoZkQ/qQBMLG2/550x349.jpg",
       "ph": {
-        "2026-11-27": 201.62,
-        "2026-11-28": 201.62,
-        "2026-11-29": 201.62,
-        "2026-11-30": 201.62,
-        "2026-12-01": 201.62,
-        "2026-12-02": 201.62
+        "2026-12-11": 219.0
       },
-      "low_price": 201.62,
-      "ph_ean": "8720085002240",
+      "low_price": 219.0,
+      "ph_ean": "8720085004343",
       "synced": "2026-12-11"
     },
     {
@@ -458,52 +452,42 @@
       "synced": "2026-12-11"
     },
     {
-      "brand": "ANTTEQ",
-      "name": "AE24H5-Q1",
-      "price": 119.99,
-      "ean": "6940017327339",
+      "brand": "MEDION",
+      "name": "MD 824001",
+      "price": 139.95,
       "score": 8.0,
       "label": null,
-      "reviews": "bol-score 4,0 van 5",
-      "oneliner": "Kale tv met triple tuner, VGA en hotelmodus.",
+      "reviews": "bol-score 4,8 van 5",
+      "oneliner": "Kale Full HD-tv met dvd-speler, triple tuner en 12 volt-adapter.",
       "specs": {
-        "Paneel": "Led (Direct LED)",
-        "Resolutie": "HD Ready",
+        "Paneel": "Led",
+        "Resolutie": "Full HD (1920 x 1080)",
         "Smart-tv": "Nee",
-        "Tuner": "Antenne, kabel en satelliet",
-        "Voeding": "230 volt"
+        "Tuner": "Antenne, kabel en satelliet, CI+",
+        "Voeding": "12 en 230 volt"
       },
       "pros": [
-        "Start direct op zonder updates of accounts",
-        "Triple tuner met CI+-slot",
-        "VGA-ingang en koptelefoonaansluiting",
-        "Hotelmodus om volume en zenders te vergrendelen"
+        "Full HD, scherper dan de rest van deze lijst",
+        "Ingebouwde dvd-speler",
+        "12 volt-autoadapter in de doos",
+        "Triple tuner met CI+-slot"
       ],
       "cons": [
         "Geen wifi en geen apps",
-        "Maar een HDMI-poort"
+        "Niet geschikt voor 24 volt in een vrachtwagen"
       ],
-      "ideal": "Wie alleen wil zappen of een tv zoekt voor een B&B, wachtruimte of logeerkamer.",
-      "text": "De ANTTEQ AE24H5-Q1 is een tv zonder smart-functies voor 120 euro. Dat klinkt als een nadeel, maar het heeft ook voordelen: hij start direct op, vraagt niet om een account en heeft geen updates. Voor iemand die alleen het journaal en een paar zenders kijkt, is dat prettiger dan een traag menu vol apps. De triple tuner ontvangt kabel, satelliet en antenne en er is een CI+-slot voor de kaart van je provider.\n\nHet paneel is HD Ready met Direct LED-verlichting en het geluid loopt via Dolby Audio. Aan de achterkant zitten een HDMI-poort, een usb-poort voor de mediaspeler, VGA, AV en een koptelefoonuitgang. Via VGA sluit je een oudere pc aan. Omdat er maar een HDMI-poort is, moet je kiezen tussen een streamingstick en een spelcomputer. De hotelmodus vergrendelt het maximale volume en de zenderlijst, handig in een B&B of wachtkamer. Ophangen kan met een beugel voor VESA 100 x 100.",
-      "bol_title": "ANTTEQ AE24H5-Q1 - 24 inch (60 cm) HD LED TV - Triple Tuner (DVB-S2/T2/C) - Hotelmodus - Dolby Audio",
-      "url": "https://www.bol.com/nl/nl/p/antteq-ae24h5-q1-24-inch-hd-led-tv-triple-tuner-hotelmodus-dolby-audio/9300000277800229/",
-      "image": "https://media.s-bol.com/xD7MozkwxKqz/xvoD0nP/550x371.jpg",
+      "ideal": "Wie vooral zapt en dvd's kijkt, thuis of in camper en caravan.",
+      "text": "De MEDION MD 824001 is een tv zonder smart-functies met een ingebouwde dvd-speler en kost 139,95 euro. Hij start direct op, vraagt niet om een account en heeft geen apps die na een paar jaar traag worden. Wie vooral het journaal en een paar zenders kijkt, heeft daar genoeg aan. De triple tuner ontvangt kabel, satelliet en antenne via DVB-T2 HD en er is een CI+-slot voor de smartcard van je provider.\n\nHet scherm is Full HD met 1920 x 1080 pixels, scherper dan de HD Ready-panelen van de andere tv's in deze lijst. Dat zie je vooral als je dichter dan een meter zit. De dvd-speler zit in de behuizing, handig voor kinderfilms op de logeerkamer of in de camper. MEDION levert een 12 volt-autoadapter mee, zodat je hem in camper of caravan op de boordaccu aansluit. Via HDMI sluit je een spelcomputer of streamingstick aan en de usb-poort speelt foto's, video's en muziek af. De bol-score is 4,8 van 5.",
+      "ean": "4061275239737",
+      "bol_title": "MEDION 59,9 cm (24 inch) Full HD TV (ingebouwde dvd-speler, ideaal voor camping, camper, vrachtwagen, tuin, 12V auto-adapter, Triple Tuner, HDMI, USB), MD 824001",
+      "url": "https://www.bol.com/nl/nl/p/medion-59-9-cm-full-hd-tv-md-824001/9300000233091567/",
+      "image": "https://media.s-bol.com/JBnREwZl2qvo/oYz3ooB/550x363.jpg",
       "ph": {
-        "2026-11-27": 119.99,
-        "2026-11-28": 119.99,
-        "2026-11-29": 119.99,
-        "2026-11-30": 119.99,
-        "2026-12-01": 119.99,
-        "2026-12-02": 119.99,
-        "2026-12-03": 119.99,
-        "2026-12-04": 119.99,
-        "2026-12-05": 119.99,
-        "2026-12-06": 119.99,
-        "2026-12-07": 119.99
+        "2026-12-11": 139.95
       },
-      "low_price": 119.99,
-      "ph_ean": "6940017327339",
-      "rating": 4.0,
+      "low_price": 139.95,
+      "ph_ean": "4061275239737",
+      "rating": 4.8,
       "synced": "2026-12-11"
     },
     {
@@ -568,11 +552,11 @@
     },
     {
       "h": "HD Ready of Full HD op 24 inch",
-      "p": "Vrijwel elke 24 inch tv is HD Ready met 1366 x 768 pixels. Op dit kleine scherm zitten die pixels dicht op elkaar, dus vanaf een meter oogt het beeld scherp. Full HD (1920 x 1080) zie je alleen bij een paar duurdere modellen. Het loont als je dichterbij dan een meter zit of de tv ook als scherm voor een laptop gebruikt."
+      "p": "Vrijwel elke 24 inch tv is HD Ready met 1366 x 768 pixels. Op dit kleine scherm zitten die pixels dicht op elkaar, dus vanaf een meter oogt het beeld scherp. Full HD (1920 x 1080) zie je maar bij een paar modellen, zoals de MEDION MD 824001 in deze lijst. Het loont als je dichterbij dan een meter zit of de tv ook als scherm voor een laptop gebruikt."
     },
     {
       "h": "Smart-tv of een kale tv met stick",
-      "p": "Een 24 inch smart-tv kost 150 tot 220 euro, een tv zonder apps 100 tot 120 euro. Met een streamingstick van 30 tot 40 euro maak je een kale tv ook slim, maar die bezet dan vaak de enige HDMI-poort. Kijk je dagelijks Netflix of NPO Start, kies dan ingebouwde apps. Titan OS, VIDAA en Google TV hebben de grote diensten. Bij onbekende platforms controleer je het aanbod vooraf."
+      "p": "Een 24 inch smart-tv kost 150 tot 220 euro, een tv zonder apps 110 tot 140 euro. Met een streamingstick van 30 tot 40 euro maak je een kale tv ook slim, maar die bezet dan vaak de enige HDMI-poort. Kijk je dagelijks Netflix of NPO Start, kies dan ingebouwde apps. Titan OS, VIDAA en Google TV hebben de grote diensten. Bij onbekende platforms controleer je het aanbod vooraf."
     },
     {
       "h": "12 volt voor camper, caravan en boot",
@@ -598,15 +582,15 @@
     },
     {
       "q": "Bestaat er een 24 inch tv met Full HD?",
-      "a": "Ja, maar het is zeldzaam. De meeste 24 inch tv's zijn HD Ready met 1366 x 768 pixels. Ook de tv's in deze lijst zijn HD Ready. Op een kijkafstand van een meter of meer is HD Ready op dit formaat scherp genoeg."
+      "a": "Ja, maar het is zeldzaam. De meeste 24 inch tv's zijn HD Ready met 1366 x 768 pixels. In deze lijst is alleen de MEDION MD 824001 Full HD, de andere tv's zijn HD Ready. Op een kijkafstand van een meter of meer is HD Ready op dit formaat scherp genoeg."
     },
     {
       "q": "Welke 24 inch tv werkt op 12 volt?",
-      "a": "De Salora Travel LED9109CTS2 werkt op 12 en 230 volt en heeft een satelliettuner ingebouwd. Bij de Lenco LED-2423BK zit een 12 volt-autoadapter in de doos. De andere tv's in deze lijst zijn bedoeld voor het stopcontact."
+      "a": "De Salora Travel LED9109CTS2 werkt op 12 en 230 volt en heeft een satelliettuner ingebouwd. Bij de Lenco LED-2423BK en de MEDION MD 824001 zit een 12 volt-autoadapter in de doos. De andere tv's in deze lijst zijn bedoeld voor het stopcontact."
     },
     {
       "q": "Wat kost een goede tv van 24 inch?",
-      "a": "Een tv zonder apps koop je vanaf 119 euro. Een smart-tv kost 150 tot 220 euro. Voor een campermodel op 12 volt betaal je 220 tot 270 euro. Boven de 230 euro krijg je thuis weinig extra beeldkwaliteit, je betaalt dan voor camperfuncties."
+      "a": "Een tv zonder apps koop je vanaf 119 euro. Een smart-tv kost 150 tot 220 euro. Een tv die ook op 12 volt werkt, kost 140 tot 270 euro. Boven de 230 euro krijg je thuis weinig extra beeldkwaliteit, je betaalt dan voor camperfuncties."
     },
     {
       "q": "Is 24 inch groot genoeg voor de slaapkamer?",
@@ -614,6 +598,18 @@
     }
   ],
   "wissels": [
+    {
+      "d": "2026-12-11",
+      "uit": "ANTTEQ AE24H5-Q1",
+      "in": "MEDION MD 824001",
+      "waarom": "niet meer leverbaar bij bol"
+    },
+    {
+      "d": "2026-12-11",
+      "uit": "Salora 24HA220",
+      "in": "Salora 24GOOGLETV",
+      "waarom": "niet meer leverbaar bij bol"
+    },
     {
       "d": "2026-11-27",
       "uit": "Megasat Royal Line V 24 Smart",

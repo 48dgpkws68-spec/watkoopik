@@ -19,10 +19,10 @@
   ],
   "ico": "🌿",
   "color": "#0f766e",
-  "updated": "2026-12-06",
+  "updated": "2026-12-11",
   "reviews_total": "5.200",
   "intro": "Heb je last van allergie, dan wil je een luchtreiniger die pollen, huisstofmijt en huidschilfers van huisdieren echt uit de lucht haalt. Dat vraagt om een HEPA-filter van klasse H13 en genoeg capaciteit voor je kamer. Een mooi apparaat met te weinig luchtverplaatsing doet weinig. Wij vergeleken modellen op filterklasse, CADR, geluid in de slaapstand en de kosten van vervangfilters. Dit zijn de tien beste luchtreinigers bij allergie, van een compacte reiniger voor de slaapkamer tot een krachtpatser voor de woonkamer.",
-  "verdict": "De Philips PureProtect 3200 is de beste luchtreiniger bij allergie: een CADR van 520 m³/u, een fluisterstille slaapstand en een app die de luchtkwaliteit bijhoudt. De Coway Airmega Mighty is de beste prijs-kwaliteit met echte HEPA en een CADR van 421 m³/u voor rond de 200 euro. Wil je het beste van het beste, dan is de Dyson Purifier Humidify+Cool PH2 de premium keuze voor grote ruimtes.",
+  "verdict": "De Philips PureProtect 3200 is de beste luchtreiniger bij allergie: een CADR van 520 m³/u, een fluisterstille slaapstand en een app die de luchtkwaliteit bijhoudt. De Coway Airmega Mighty is de beste prijs-kwaliteit met echte HEPA en een CADR van 421 m³/u voor rond de 200 euro. Heb je ook last van droge lucht, dan is de Philips PureProtect Water 3400 de premium keuze: hij reinigt en bevochtigt in één apparaat.",
   "products": [
     {
       "brand": "Philips",
@@ -245,100 +245,44 @@
       "prev_date": "2026-12-06"
     },
     {
-      "brand": "Dyson",
-      "name": "Purifier Humidify+Cool PH2 De-NOx",
-      "price": 799.0,
+      "brand": "Philips",
+      "name": "PureProtect Water 3400-serie AC3421/13",
+      "price": 303.0,
       "score": 8.9,
       "label": "Beste premium",
-      "reviews": "bol-score 4,6 van 5",
-      "oneliner": "Luchtreiniger, luchtbevochtiger en ventilator in één premium apparaat.",
+      "reviews": "bol-score 4,5 van 5",
+      "oneliner": "Luchtreiniger en luchtbevochtiger in één, met HEPA-filter en app.",
       "specs": {
-        "CADR": "geen opgave",
-        "Ruimte": "tot ca. 80 m²",
-        "Filter": "H13 HEPA + koolstof (De-NOx)",
-        "Geluid": "max. ca. 50 dB",
-        "Slaapstand": "ja, nachtmodus"
+        "CADR": "300 m³/u",
+        "Ruimte": "tot 78 m²",
+        "Filter": "3-laags HEPA + actieve kool",
+        "Geluid": "vanaf 16,5 dB",
+        "Slaapstand": "ja, display gedimd"
       },
       "pros": [
-        "Reinigt, bevochtigt en koelt in één apparaat",
-        "H13 HEPA-filter vangt pollen en huisstof",
-        "Koolstoffilter tegen stikstofdioxide en geuren",
-        "App toont de luchtkwaliteit in real time"
+        "Reinigt en bevochtigt in één apparaat",
+        "3-laags HEPA-filter vangt pollen, huisstof en huidschilfers",
+        "Geen ionisator, dus geen ozon",
+        "Sensoren, automatische stand en Air+ app"
       ],
       "cons": [
-        "Erg prijzig",
-        "Waterreservoir vraagt regelmatig onderhoud",
-        "Vervangende filters zijn duur"
+        "Minder CADR dan de goedkopere Philips 3200",
+        "Twee soorten filters om te vervangen",
+        "Waterreservoir vraagt regelmatig onderhoud"
       ],
-      "ideal": "Allergiepatiënten met droge lucht in huis die een premium alles-in-één-apparaat willen.",
-      "text": "De Dyson Purifier Humidify+Cool PH2 De-NOx combineert drie apparaten in één. Hij reinigt de lucht met een H13 HEPA-filter dat pollen, huisstof en huidschilfers van huisdieren afvangt. Een extra koolstoffilter haalt stikstofdioxide en geuren uit de lucht, wat vooral handig is in een huis aan een drukke weg. Daarnaast bevochtigt hij droge lucht, wat in de winter prettig is voor geïrriteerde luchtwegen.\n\nIn de zomer werkt hij ook als ventilator. Via de app zie je de luchtkwaliteit en stel je de vochtigheid in. In de nachtmodus draait hij stil en dimt het display. Op bol krijgt hij gemiddeld een 4,5 van de 5. Het waterreservoir moet je regelmatig schoonmaken en de filters zijn duur. Wie allergie en droge lucht tegelijk wil aanpakken en een flink budget heeft, krijgt hier de meest complete luchtreiniger.",
-      "ean": "5025155100875",
-      "bol_title": "Dyson Purifier Humidify+Cool PH2 De-NOx - Luchtreiniger - Ventilator - HEPA filter - Wit/Goud",
-      "url": "https://www.bol.com/nl/nl/p/dyson-purifier-humidify-cool-de-nox-ph05-luchtreiniger-hepa-filter-wit-goud/9300000226721806/",
-      "image": "https://media.s-bol.com/mo4vMW8NvJ19/oQBoArk/550x819.jpg",
-      "synced": "2026-12-11",
+      "ideal": "Mensen met allergie en droge lucht in huis die beide met één apparaat willen aanpakken.",
+      "text": "De Philips PureProtect Water 3400-serie AC3421/13 is een luchtreiniger en luchtbevochtiger in één. Het 3-laags filter bestaat uit een voorfilter, een HEPA NanoProtect-filter en actieve kool. Volgens Philips vangt het 99,97 procent van de deeltjes tot 0,003 micron, dus ook pollen, huisstofmijtresten en huidschilfers van huisdieren. Een ionisator heeft hij niet, wat prettig is bij gevoelige luchtwegen. De koollaag haalt daarnaast geurtjes uit de lucht.\n\nMet een CADR van 300 m³/u reinigt hij volgens Philips kamers tot 78 m². De bevochtiger werkt met NanoCloud-verdamping en haalt tot 650 ml per uur, handig in de winter als droge lucht je keel en neus irriteert. De tank van 3,2 liter gaat tot 15 uur mee. In de slaapstand noemt Philips 16,5 dB en dimt het display. Sensoren meten luchtkwaliteit en vochtigheid en via de Air+ app volg je beide. Het reservoir moet je regelmatig schoonmaken. Op bol krijgt hij gemiddeld een 4,5 van de 5.",
+      "ean": "8720389039270",
+      "bol_title": "Philips PureProtect Water 3400-serie Slimme 2-in-1 Luchtreiniger en Bevochtiger AC3421/13",
+      "url": "https://www.bol.com/nl/nl/p/philips-pureprotect-water-3400-serie-slimme-2-in-1-luchtzuiveraar-en-bevochtiger-ac3421-13/9300000186181877/",
+      "image": "https://media.s-bol.com/BG6Ev18myNv2/xk8qoWr/550x829.jpg",
       "ph": {
-        "2026-10-15": 749.0,
-        "2026-10-16": 749.0,
-        "2026-10-17": 749.0,
-        "2026-10-18": 749.0,
-        "2026-10-19": 749.0,
-        "2026-10-20": 749.0,
-        "2026-10-21": 749.0,
-        "2026-10-23": 749.0,
-        "2026-10-24": 749.0,
-        "2026-10-25": 799.0,
-        "2026-10-26": 799.0,
-        "2026-10-27": 749.0,
-        "2026-10-28": 749.0,
-        "2026-10-29": 699.0,
-        "2026-10-30": 749.0,
-        "2026-10-31": 699.0,
-        "2026-11-01": 699.0,
-        "2026-11-02": 699.0,
-        "2026-11-03": 699.0,
-        "2026-11-04": 699.0,
-        "2026-11-05": 749.0,
-        "2026-11-06": 699.0,
-        "2026-11-07": 699.0,
-        "2026-11-08": 699.0,
-        "2026-11-09": 649.0,
-        "2026-11-10": 649.0,
-        "2026-11-11": 649.0,
-        "2026-11-12": 649.0,
-        "2026-11-13": 649.0,
-        "2026-11-14": 649.0,
-        "2026-11-16": 649.0,
-        "2026-11-17": 649.0,
-        "2026-11-18": 649.0,
-        "2026-11-19": 649.0,
-        "2026-11-20": 649.0,
-        "2026-11-21": 649.0,
-        "2026-11-22": 649.0,
-        "2026-11-23": 649.0,
-        "2026-11-24": 649.0,
-        "2026-11-25": 649.0,
-        "2026-11-26": 649.0,
-        "2026-11-27": 649.0,
-        "2026-11-28": 649.0,
-        "2026-11-29": 649.0,
-        "2026-11-30": 649.0,
-        "2026-12-01": 649.0,
-        "2026-12-02": 649.0,
-        "2026-12-03": 649.0,
-        "2026-12-04": 649.0,
-        "2026-12-05": 649.0,
-        "2026-12-06": 649.0,
-        "2026-12-07": 709.0,
-        "2026-12-08": 749.0,
-        "2026-12-09": 749.0,
-        "2026-12-10": 799.0
+        "2026-12-11": 303.0
       },
-      "low_price": 649.0,
-      "prev_price": 749.0,
-      "prev_date": "2026-12-09",
-      "ph_ean": "5025155100875",
-      "rating": 4.6
+      "low_price": 303.0,
+      "ph_ean": "8720389039270",
+      "rating": 4.5,
+      "synced": "2026-12-11"
     },
     {
       "brand": "Coway",
@@ -898,7 +842,7 @@
     },
     {
       "q": "Haalt een luchtreiniger formaldehyde uit de lucht?",
-      "a": "Formaldehyde is een gas en gaat dwars door een HEPA-filter heen. Daarvoor heb je een actief koolstoffilter of een speciaal formaldehydefilter nodig. De Dyson Purifier Humidify+Cool PH2 De-NOx heeft een koolstoffilter dat geuren en gassen zoals stikstofdioxide afvangt. Modellen met een koolstoflaag zoals de Coway Airmega Mighty vangen vooral geurtjes en een deel van de gassen."
+      "a": "Formaldehyde is een gas en gaat dwars door een HEPA-filter heen. Daarvoor heb je een actief koolstoffilter of een speciaal formaldehydefilter nodig. Modellen met een koolstoflaag, zoals de Philips PureProtect Water 3400 en de Coway Airmega Mighty, vangen vooral geurtjes en een deel van de gassen."
     },
     {
       "q": "Welke luchtreiniger is het best tegen pollen?",
@@ -921,6 +865,12 @@
     "beste-luchtontvochtiger"
   ],
   "wissels": [
+    {
+      "d": "2026-12-11",
+      "uit": "Dyson Purifier Humidify+Cool PH2 De-NOx",
+      "in": "Philips PureProtect Water 3400-serie AC3421/13",
+      "waarom": "niet meer leverbaar bij bol"
+    },
     {
       "d": "2026-11-22",
       "uit": "Winix T800 Wifi",
