@@ -2,6 +2,12 @@
 
 Formaat: slug | cat | query | titel | emoji
 
+# ChatGPT-spoor ochtend 11 dec 2026
+[x] beste-kunstkerstboom-150-cm-onder-100-euro | wonen | kunstkerstboom 150 cm | De 10 beste kunstkerstbomen van 150 cm onder 100 euro van 2026 | 🎄 (google_wacht)
+[x] beste-kunstkerstboom-met-verlichting-180-cm-onder-200-euro | wonen | kunstkerstboom met verlichting 180 cm | De 10 beste kunstkerstbomen met verlichting van 180 cm onder 200 euro van 2026 | 🎄 (google_wacht)
+[x] beste-topper-traagschuim | wonen | traagschuim topper | De 10 beste traagschuim toppers van 2026 | 🛏️ (google_wacht)
+[x] beste-matras-90x200-onder-200-euro | wonen | matras 90x200 | De 10 beste matrassen 90x200 onder 200 euro van 2026 | 🛏️ (google_wacht)
+
 # ChatGPT-spoor middag 10 dec 2026
 [x] beste-kunstkerstboom-met-verlichting-150-cm-onder-50-euro | wonen | kunstkerstboom met verlichting 150 cm | De 10 beste kunstkerstbomen met verlichting van 150 cm onder 50 euro van 2026 | 🎄 (google_wacht)
 [x] beste-matras-koudschuim | wonen | koudschuim matras | De 10 beste koudschuimmatrassen van 2026 | 🛏️ (google_wacht)
