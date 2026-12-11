@@ -2,6 +2,12 @@
 
 Formaat: slug | cat | query | titel | emoji
 
+# ChatGPT-spoor middag 11 dec 2026
+[x] beste-kunstkerstboom-met-verlichting-180-cm-smal | wonen | smalle kunstkerstboom met verlichting 180 cm | De 10 beste smalle kunstkerstbomen met verlichting van 180 cm van 2026 | 🎄 (google_wacht)
+[x] beste-kerstboomverlichting-210-cm-boom | wonen | kerstboomverlichting 210 cm | De 10 beste kerstboomverlichting voor een boom van 210 cm van 2026 | 🎄 (google_wacht)
+[x] beste-boxspring-140x200-onder-500-euro | wonen | boxspring 140x200 | De 10 beste boxsprings 140x200 onder 500 euro van 2026 | 🛏️ (google_wacht)
+[x] beste-luchtontvochtiger-badkamer | wonen | luchtontvochtiger badkamer | De 10 beste luchtontvochtigers voor de badkamer van 2026 | 💧 (google_wacht)
+
 # ChatGPT-spoor ochtend 11 dec 2026
 [x] beste-kunstkerstboom-150-cm-onder-100-euro | wonen | kunstkerstboom 150 cm | De 10 beste kunstkerstbomen van 150 cm onder 100 euro van 2026 | 🎄 (google_wacht)
 [x] beste-kunstkerstboom-met-verlichting-180-cm-onder-200-euro | wonen | kunstkerstboom met verlichting 180 cm | De 10 beste kunstkerstbomen met verlichting van 180 cm onder 200 euro van 2026 | 🎄 (google_wacht)
