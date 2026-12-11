@@ -719,3 +719,9 @@ Elke avond kiest de verbeterronde 1 tot 3 verbeteringen op basis van Umami, Sear
 - Social: 8 van 8 top 5, 3 keer WORDT VERNIEUWD, geen herplan; contactbladen niet gemaakt.
 - Idee voor later: overige 17 dode nr. 1's (tv 65 inch LG C6, tv 50 inch onder 350 TCL 50P6K); Reviewclaims nu 126, claim_check --fix draaien.
 - Voor Nick: niets.
+
+## 2026-12-11 (voorraadronde, middag)
+- Signalen: check_stock 13:20 gaf 260 producten zonder aanbod (59 op plek 1 tot 3); na drie rondes 15:10 nog 0 (volledige check_stock 14:50 plus hercontrole). Prijsgrens 20 naar 0. bol-kliks 28 dagen: kunstkerstbomen, smartphone onder 300 en tv's bovenaan.
+- Gedaan: alle niet-leverbare producten vervangen in alle gidsen (eerst plek 1 tot 3, daarna plek 4 tot 10 op volgorde van bol-kliks), eerst leverbare kleur- of opslagvariant, anders vergelijkbaar leverbaar model; teksten, FAQ, keuzehulp, niet_kopen en wissels bijgewerkt. Ook de 20 producten boven de prijsgrens vervangen. beste-oled-tv-onder-1000-euro is nu een top 8 (bol heeft niet meer leverbare OLED's onder 1000 euro). Backup: data.bak-20261211-voorraad (niet in git).
+- Idee voor later: Reviewclaims nog 15 in 12 niet-aangeraakte gidsen (zinnen met vergelijking, handwerk); vijf gidsen hebben al langer 8 of 9 producten (tv 48 inch, tv 43 onder 300 zonder Beste premium, tv 55 onder 600, tv onder 500, oled onder 1000).
+- Voor Nick: niets.

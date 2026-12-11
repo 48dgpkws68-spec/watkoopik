@@ -33,6 +33,32 @@ def check(s, where):
     if "—" in s or "–" in s: raise SystemExit("streepje in " + where)
     if re.search(r", en\b", re.sub(r"<script.*?</script>", "", s, flags=re.S)): raise SystemExit("', en' in " + where)
 
+# ---------- alleen uitgaande links met commissie (Nick, 11 dec 2026) ----------
+# "Er mag geen een website zijn met links zonder commissie." Toegestaan: bol-partnerlinks, Awin, Amazon met tag= en eigen domeinen.
+# Bronnen (CBS, Consumentenbond, Which? enz.) staan als platte tekst. Na het bouwen faalt de build bij elke andere externe link.
+EIGEN_DOMEINEN = {"watkoopik.nl", "slaapkeus.nl", "uitjeskiezer.nl", "droompleisters.nl", "halolume.nl", "halolume.com", "wattgas.nl", "leasekenner.nl", "lichtplein.nl", "pegasusdepot.com", "ceilingflow.nl", "getthatone.us", "loonietip.com", "ripperpicks.com", "dorewokau.com"}
+def link_ok(u):
+    u = html.unescape(u or "").strip()
+    if not re.match(r"(?i)^(https?:)?//", u): return True  # intern, mailto:, tel:, #anker
+    h = (urllib.parse.urlparse(u if not u.startswith("//") else "https:" + u).hostname or "").lower()
+    k = h[4:] if h.startswith("www.") else h
+    if any(k == d or k.endswith("." + d) for d in EIGEN_DOMEINEN): return True
+    if h == "partner.bol.com" or k == "awin1.com": return True
+    if re.match(r"^amazon\.[a-z.]+$", k) and re.search(r"[?&]tag=[^&]+", u): return True
+    return False
+def link_check(out):
+    fout = []
+    for dp, dn, fn in os.walk(out):
+        dn[:] = [d for d in dn if not d.startswith((".", "_")) and ".bak" not in d and d not in ("data", "tools", "vsdata", "node_modules")]
+        for f in fn:
+            if not f.endswith(".html") or ".bak" in f: continue
+            pad = os.path.join(dp, f); s = open(pad, encoding="utf-8", errors="ignore").read()
+            for m in re.finditer(r"""<(?:a|area)\b[^>]*?\bhref\s*=\s*["']([^"']+)""", s, re.I):
+                if not link_ok(m.group(1)): fout.append("%s: %s" % (os.path.relpath(pad, out), m.group(1)[:140]))
+    if fout:
+        print("\n".join(fout[:40])); raise SystemExit("LINKCONTROLE: %d externe links zonder commissie (zie hierboven). Bronnen als platte tekst, geen links." % len(fout))
+    print("Linkcontrole OK: alleen bol-partner, Awin, Amazon met tag en eigen domeinen")
+
 # ---------- title en description op maat (SEO-audit 24 nov 2026, zelfde regels als landensites) ----------
 # Google kapt titles af rond 60 tekens en descriptions rond 160. Title: de eerste kandidaat die past (zoekwoord voorop,
 # "| watkoopik" valt als eerste weg). Description: hele zinnen zolang het past (120-160), te lang = inkorten op een zinsdeel
@@ -101,14 +127,14 @@ def _kosten_watt(g):
     return ('<h2 id="kosten" class="rv" style="margin-top:28px">Wat ze kosten aan stroom</h2>'
             '<p>Laagste stroomkosten op vol vermogen: <b>%s %s</b>, ongeveer %s per maand bij 4 uur per dag. Minder vermogen betekent meestal ook minder warmte of capaciteit, dus kies het vermogen dat jouw ruimte nodig heeft.</p>'
             '<div class="tbl rv"><table><thead><tr><th>Model</th><th>Max. vermogen</th><th>Per uur op vol vermogen</th><th>Per maand, 4 uur per dag</th></tr></thead><tbody>%s</tbody></table></div>'
-            '<p class="muted" style="font-size:.9rem">Eigen berekening: het maximale vermogen volgens de fabrikant keer een stroomprijs van %s per kWh (%s). Een thermostaat, eco-stand of lagere stand maakt de echte kosten lager, omdat de meeste apparaten maar een deel van de tijd op vol vermogen draaien. <a href="%s" rel="nofollow noopener" target="_blank">bron</a></p>') % (
-        e(lg[0]["brand"]), e(lg[0]["name"]), m2(lg[1] / 1000 * prijs * 120), trs, m2(prijs).replace(",", ",", 1), bron, url)
+            '<p class="muted" style="font-size:.9rem">Eigen berekening: het maximale vermogen volgens de fabrikant keer een stroomprijs van %s per kWh (%s). Een thermostaat, eco-stand of lagere stand maakt de echte kosten lager, omdat de meeste apparaten maar een deel van de tijd op vol vermogen draaien.</p>') % (
+        e(lg[0]["brand"]), e(lg[0]["name"]), m2(lg[1] / 1000 * prijs * 120), trs, m2(prijs).replace(",", ",", 1), bron)
 
 # G1 vervolg (23 nov 2026 middag): airfryers per baksessie, koelkasten/vriezers/wassen/drogen uit het EU-energielabel.
 def _m2(v): return "€ " + ("%.2f" % v).replace(".", ",")
 def _kosten_bron():
     prijs, bron, url = STROOM_NL
-    return 'een stroomprijs van %s per kWh (%s). <a href="%s" rel="nofollow noopener" target="_blank">bron</a>' % (_m2(prijs), bron, url)
+    return 'een stroomprijs van %s per kWh (%s).' % (_m2(prijs), bron)  # bron als platte tekst (11 dec 2026)
 def _kosten_airfryer(g):
     if not re.search(r"airfryer", g["slug"]): return ""
     rij = [(p, watt_van(p)) for p in g["products"]]; rij = [(p, w) for p, w in rij if w]
@@ -347,6 +373,7 @@ def own_pos(g, plek):
     o = g.get("eigen_merk")
     # eigen_merk.pauze (tekst met datum en reden, bijv. uitverkocht): blok niet tonen, de waarde blijft in de data staan
     if not o or o.get("pauze") or o.get("plek", "boven") != plek: return ""
+    if not link_ok(o.get("url")): return ""  # 11 dec 2026: geen links zonder commissie (o.a. mhyson.com, gestopt)
     return own_compact(g) if o.get("compact") else own_block(g)
 
 
@@ -904,7 +931,7 @@ UITJE_TIP = {  # 1 dec 2026: cadeaugids -> passende uitjeskiezer-pagina (pad, li
     "beste-kerstcadeau-onder-25-euro": ("top-10/lichtfestivals-nederland.html", "de lichtfestivals van december 2026"),
     "beste-kerstcadeau-onder-50-euro": ("top-10/kerstmarkten-nederland.html", "de mooiste kerstmarkten van 2026"),
 }
-PREF_BTN = '<a class="pref-src" href="https://google.com/preferences/source?q=watkoopik.nl" target="_blank" rel="noopener" data-umami-event="preferred-source"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="#4285F4" d="M22.5 12.3c0-.8-.1-1.5-.2-2.3H12v4.3h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2.1-1.9 3.2-4.8 3.2-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1-3.7 1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7.1H2.1a11 11 0 0 0 0 9.8z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3 .6 4.2 1.6l3.1-3.1A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg>Voeg watkoopik toe als voorkeursbron in Google</a>'
+PREF_BTN = ''  # 11 dec 2026: knop 'voorkeursbron in Google' weg, link zonder commissie
 
 # Zustersites per land (groeimotor 11 nov 2026, E39): vaste regel onderaan elke pagina, eigen land zonder link.
 LANDEN = [("watkoopik.nl", "Nederland", "nl"), ("derkauftipp.de", "Deutschland", "de"), ("lequelprendre.fr", "France", "fr"), ("getthatone.com", "United States", "en-US"), ("getthatone.co.uk", "United Kingdom", "en-GB"), ("checomprare.it", "Italia", "it"), ("cualelijo.es", "España", "es"), ("ktorykupic.pl", "Polska", "pl"), ("qualcompro.com", "Portugal", "pt")]
@@ -921,7 +948,7 @@ def footer(root):
 <div><h4>Populair</h4><ul>%s</ul></div>
 <div><h4>Categorieën</h4><ul>%s</ul></div>
 <div><h4>watkoopik</h4><ul><li><a href="%skeuzehulp.html">Keuzehulp</a></li><li><a href="%sslimste-koop.html">Slimste koop</a></li><li><a href="%szo-kiezen-wij.html">Zo kiezen wij</a></li><li><a href="%sover-ons.html">Over ons</a></li><li><a href="%scontact.html">Contact</a></li><li><a href="%sprivacy.html">Privacy</a></li><li><a href="%sdisclaimer.html">Affiliate-disclaimer</a></li></ul></div>
-</div><div class="pref-wrap"><a class="pref-src" href="https://google.com/preferences/source?q=watkoopik.nl" target="_blank" rel="noopener" data-umami-event="preferred-source"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="#4285F4" d="M22.5 12.3c0-.8-.1-1.5-.2-2.3H12v4.3h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2.1-1.9 3.2-4.8 3.2-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1-3.7 1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7.1H2.1a11 11 0 0 0 0 9.8z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3 .6 4.2 1.6l3.1-3.1A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg>Voeg watkoopik toe als voorkeursbron in Google</a></div><div class="fine">© %d watkoopik · Wij ontvangen mogelijk een vergoeding als je via onze links iets koopt. Dit kost jou niets extra en beïnvloedt de rangschikking niet. Prijzen zijn indicatief. Als Amazon-partner verdienen wij aan kwalificerende aankopen.</div>%s</div></footer>
+</div><div class="fine">© %d watkoopik · Wij ontvangen mogelijk een vergoeding als je via onze links iets koopt. Dit kost jou niets extra en beïnvloedt de rangschikking niet. Prijzen zijn indicatief. Als Amazon-partner verdienen wij aan kwalificerende aankopen.</div>%s</div></footer>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
 <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js" defer></script>
@@ -1242,7 +1269,7 @@ for g in guides:
         "".join("<li><b>%s</b> %s</li>" % (e(x["b"]), e(x["p"])) for x in nk["items"]))) if nk.get("items") else ""
     oh = g.get("onafhankelijk") or {}
     oh_html = ('<div class="guide rv" id="onafhankelijke-tests"><h2>%s</h2>%s%s%s</div>' % (e(oh.get("h") or "Wat onafhankelijke tests zeggen"), ("<p>%s</p>" % e(oh["intro"])) if oh.get("intro") else "",
-        "".join('<h3><a href="%s" rel="nofollow noopener" target="_blank">%s</a></h3><p>%s</p>' % (e(x["url"]), e(x["bron"]), e(x["p"])) for x in oh["items"]),
+        "".join('<h3>%s</h3><p>%s</p>' % (e(x["bron"]), e(x["p"])) for x in oh["items"]),
         ('<p class="muted" style="font-size:.9rem">%s</p>' % e(oh["noot"])) if oh.get("noot") else "")) if oh.get("items") else ""
     hubc = next((c for c in CL_OF.get(g["slug"], []) if c["hub"]), None)  # familie-overzicht in kruimelpad en schema
     hf = hist_faq(g)  # FAQ uit eigen prijsmetingen (alleen in de pagina, niet in de bron-json)
@@ -1823,7 +1850,7 @@ prose("privacy.html", "Privacy", "Privacybeleid van watkoopik.", '''<h1 style="f
 page("404.html", "Niet gevonden | watkoopik", "Pagina niet gevonden.", '<section style="padding-top:34px"><div class="wrap prose"><h1 style="font-size:2rem">Deze pagina bestaat niet</h1><p>Zoek hieronder of bekijk <a href="/gidsen.html">alle gidsen</a>.</p>' + searchbox() + '</div></section>', root="/")
 
 prose("bedankt.html", "Bedankt", "Bedankt voor je bericht.", '<h1 style="font-size:2rem">Bedankt!</h1><p>We hebben je bericht ontvangen en reageren binnen twee werkdagen. <a href="./">Terug naar home</a>.</p>')
-wr("stats.html", '<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta http-equiv="refresh" content="0;url=https://cloud.umami.is/share/sSKhb6j4KMk4E28R/watkoopik.nl"><title>Statistieken</title></head><body><a href="https://cloud.umami.is/share/sSKhb6j4KMk4E28R/watkoopik.nl">Naar het dashboard</a></body></html>')
+wr("stats.html", '<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta http-equiv="refresh" content="0;url=https://cloud.umami.is/share/sSKhb6j4KMk4E28R/watkoopik.nl"><title>Statistieken</title></head><body><p>Doorsturen naar het dashboard: cloud.umami.is/share/sSKhb6j4KMk4E28R/watkoopik.nl</p></body></html>')
 # lastmod volgt echte wijzigingen (nieuwste gids), niet de bouwdatum, zodat Google het signaal blijft vertrouwen
 LAST = max(gmod(g) for g in guides)
 urls = [("", LAST, "1.0"), ("gidsen.html", LAST, "0.8"), ("aanbiedingen/", TODAY.isoformat(), "0.8"), ("keuzehulp.html", LAST, "0.7"), ("slimste-koop.html", LAST, "0.7"),
@@ -1882,6 +1909,7 @@ if not PREVIEW:
 if OG_META.pop("_dirty", None):
     json.dump(OG_META, open(OG_META_FILE, "w"), indent=0, sort_keys=True)
 print("OK pro: %d gidsen, %d producten" % (len(guides), N_PROD))
+link_check(OUT)  # faalt bij een externe link zonder commissie (11 dec 2026)
 # Prijsgrens: 'onder X euro'-gidsen moeten hun titel waarmaken (tools/prijsgrens_check.py schrijft _src/prijsgrens.json)
 try:
     subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "tools", "prijsgrens_check.py"), "--stil"], timeout=60)

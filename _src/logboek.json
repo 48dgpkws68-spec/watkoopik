@@ -2431,9 +2431,17 @@
     "paar": true,
     "waarom": "niet meer leverbaar bij bol",
     "bron": "data"
+   },
+   {
+    "d": "2026-12-11",
+    "t": "vervangen",
+    "uit": "Hisense 3S Serie DH3S902BWCC",
+    "in": "Hisense 3S Serie DH3S902BW3",
+    "plek": 10,
+    "paar": true
    }
   ],
-  "_tot": "8d01bde46497f2b8eea91f4ccdbb6535cae369f3",
+  "_tot": "2d7731508efacae074b0b79d8fe3195984c2dd99",
   "_ps": [
    {
     "brand": "Samsung",
@@ -2482,8 +2490,8 @@
    },
    {
     "brand": "Hisense",
-    "name": "3S Serie DH3S902BWCC",
-    "ean": "6901101834690"
+    "name": "3S Serie DH3S902BW3",
+    "ean": "6901101829610"
    }
   ]
  },

@@ -12,6 +12,7 @@ reviews ("" laten: tools/bol_sync.py vult het met de echte bol-score, "bol-score
 pros (3-4), cons (2-3), ideal (1 zin), text (2 alinea's gescheiden door \n\n, samen 130-180 woorden, concreet: cijfers, functies, wat gebruikers zeggen).
 
 Taalregels (de build breekt af bij overtreding):
+- Geen enkele externe link zonder commissie; bronnen als platte tekst (Nick, 11 dec 2026). Toegestaan: bol-partnerlinks (partner.bol.com, site 1549706), Awin (awin1.com), Amazon met tag= en eigen domeinen (watkoopik.nl, slaapkeus.nl, uitjeskiezer.nl, droompleisters.nl, halolume.nl enz.). Bronnen in "onafhankelijk" {bron,url,p} en de stroomprijs (CBS) verschijnen alleen als naam; het veld url blijft eigen naslag en wordt niet gelinkt. Geen HTML-links naar andere sites in teksten, geen mhyson.com (gestopt), geen Google-voorkeursbronknop. De build faalt bij overtreding ("LINKCONTROLE").
 - Nederlands, je-vorm, concreet en nuchter. Geen reclametaal.
 - NOOIT een em-dash of en-dash (— of –). Gebruik een punt, komma of dubbele punt.
 - NOOIT een komma direct voor "en" (", en"). Splits de zin of laat de komma weg.
