@@ -66,7 +66,9 @@
       "low_price": 999.0,
       "ph_ean": "8719325757651",
       "rating": 4.9,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "VirtuFit",
@@ -103,7 +105,9 @@
       "low_price": 1199.0,
       "ph_ean": "8719325759112",
       "rating": 4.9,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "MERACH",
@@ -140,12 +144,14 @@
       "low_price": 229.99,
       "ph_ean": "6978235140911",
       "rating": 4.8,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "KingSmith",
       "name": "WalkingPad WR1",
-      "price": 520.0,
+      "price": 599.0,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -172,12 +178,16 @@
       "url": "https://www.bol.com/nl/nl/p/kingsmith-wr1-drievoudig-opvouwbare-roeimachine-zwart/9300000149498313/",
       "image": "https://media.s-bol.com/jVDq8BPrE3gR/rAV3V2/550x391.jpg",
       "ph": {
-        "2026-12-11": 520.0
+        "2026-12-11": 599.0
       },
       "low_price": 520.0,
       "ph_ean": "6970492714744",
       "rating": 4.6,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "prev_price": 520.0,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "VirtuFit",
@@ -214,7 +224,9 @@
       "low_price": 699.0,
       "ph_ean": "8719128725154",
       "rating": 4.4,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Tunturi",
@@ -251,7 +263,9 @@
       "low_price": 649.0,
       "ph_ean": "8717842036655",
       "rating": 4.1,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "VirtuFit",
@@ -288,7 +302,9 @@
       "low_price": 549.0,
       "ph_ean": "8719689982348",
       "rating": 4.2,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Flowsense",
@@ -325,7 +341,9 @@
       "low_price": 225.0,
       "ph_ean": "8720387586721",
       "rating": 4.6,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Sportfloww",
@@ -362,7 +380,9 @@
       "low_price": 169.95,
       "ph_ean": "8721325623584",
       "rating": 4.5,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Tunturi",
@@ -399,7 +419,9 @@
       "low_price": 159.0,
       "ph_ean": "8717842029534",
       "rating": 4.1,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

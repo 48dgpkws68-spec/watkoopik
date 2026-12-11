@@ -113,7 +113,9 @@
       "prev_price": 453.0,
       "prev_date": "2026-12-10",
       "ph_ean": "0195950086317",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -193,7 +195,9 @@
       "prev_price": 150.9,
       "prev_date": "2026-12-10",
       "ph_ean": "8806097781943",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -285,7 +289,9 @@
       "prev_price": 359.0,
       "prev_date": "2026-11-17",
       "ph_ean": "8806097638551",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 21:30 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -369,7 +375,9 @@
       "ph_ean": "8806095426389",
       "rating": 4.3,
       "prev_price": 229.99,
-      "prev_date": "2026-12-04"
+      "prev_date": "2026-12-04",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -423,7 +431,9 @@
       "ph_ean": "8806097952510",
       "synced": "2026-12-11",
       "prev_price": 279.0,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Lenovo",
@@ -514,13 +524,15 @@
       "prev_price": 193.8,
       "prev_date": "2026-12-03",
       "ph_ean": "0198154669201",
-      "rating": 4.1
+      "rating": 4.1,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "label": null,
       "brand": "Lenovo",
       "name": "Tab 10.1 inch 4 GB 64 GB Wi-Fi",
-      "price": 257.0,
+      "price": 261.0,
       "score": 8.0,
       "reviews": "bol-score 3,5 van 5",
       "oneliner": "Groter 10,1-inch scherm voor tekenfilms en schoolapps, zonder dure bundel.",
@@ -572,14 +584,16 @@
         "2026-11-30": 179.01,
         "2026-12-09": 179.01,
         "2026-12-10": 257.0,
-        "2026-12-11": 257.0
+        "2026-12-11": 261.0
       },
       "synced": "2026-12-11",
       "low_price": 169.86,
-      "prev_price": 179.01,
-      "prev_date": "2026-12-09",
+      "prev_price": 257.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "0198155876653",
-      "rating": 3.5
+      "rating": 3.5,
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Xiaomi",
@@ -617,7 +631,9 @@
       },
       "low_price": 185.0,
       "ph_ean": "6932554433383",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "WiseQ",
@@ -691,7 +707,9 @@
       "ph_ean": "8721154761396",
       "rating": 4.0,
       "prev_price": 124.95,
-      "prev_date": "2026-12-05"
+      "prev_date": "2026-12-05",
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "AngelTech",
@@ -783,7 +801,9 @@
       "prev_price": 138.0,
       "prev_date": "2026-12-09",
       "ph_ean": "8720938060052",
-      "rating": 4.1
+      "rating": 4.1,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

@@ -110,7 +110,9 @@
       "prev_price": 91.0,
       "prev_date": "2026-12-05",
       "ph_ean": "0194644138646",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Sony",
@@ -200,7 +202,9 @@
       "prev_price": 70.89,
       "prev_date": "2026-12-09",
       "ph_ean": "4548736142428",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "JBL",
@@ -292,7 +296,9 @@
       "prev_price": 82.5,
       "prev_date": "2026-12-05",
       "ph_ean": "1200130004582",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Soundcore",
@@ -384,12 +390,14 @@
       "prev_price": 63.0,
       "prev_date": "2026-12-05",
       "ph_ean": "0194644062132",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Marshall",
       "name": "Major V",
-      "price": 81.0,
+      "price": 79.0,
       "score": 8.5,
       "label": "Beste premium",
       "reviews": "bol-score 4,3 van 5",
@@ -470,13 +478,15 @@
         "2026-12-08": 81.0,
         "2026-12-09": 81.0,
         "2026-12-10": 81.0,
-        "2026-12-11": 81.0
+        "2026-12-11": 79.0
       },
       "low_price": 79.0,
-      "prev_price": 86.5,
-      "prev_date": "2026-12-05",
+      "prev_price": 81.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "7340055401104",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "JBL",
@@ -568,7 +578,9 @@
       "prev_price": 85.5,
       "prev_date": "2026-12-05",
       "ph_ean": "6925281974526",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Sennheiser",
@@ -660,7 +672,9 @@
       "prev_price": 69.0,
       "prev_date": "2026-12-07",
       "ph_ean": "4044155249682",
-      "rating": 4.0
+      "rating": 4.0,
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Skullcandy",
@@ -698,7 +712,9 @@
       "low_price": 49.99,
       "ph_ean": "0810015588529",
       "rating": 4.2,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Soundcore",
@@ -736,12 +752,14 @@
       "low_price": 31.0,
       "ph_ean": "0194644127008",
       "rating": 4.3,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "JBL",
       "name": "Tune 530BT",
-      "price": 49.99,
+      "price": 49.93,
       "score": 7.8,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -817,13 +835,15 @@
         "2026-12-08": 50.49,
         "2026-12-09": 49.99,
         "2026-12-10": 49.99,
-        "2026-12-11": 49.99
+        "2026-12-11": 49.93
       },
       "low_price": 49.79,
-      "prev_price": 50.49,
-      "prev_date": "2026-12-08",
+      "prev_price": 49.99,
+      "prev_date": "2026-12-11",
       "ph_ean": "1200130029967",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

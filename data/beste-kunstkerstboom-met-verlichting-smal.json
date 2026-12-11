@@ -68,7 +68,9 @@
       "rating": 4.4,
       "synced": "2026-12-11",
       "prev_price": 149.0,
-      "prev_date": "2026-12-03"
+      "prev_date": "2026-12-03",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Black Box Trees",
@@ -116,7 +118,9 @@
       "rating": 4.3,
       "synced": "2026-12-11",
       "prev_price": 81.86,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Royal Christmas",
@@ -164,7 +168,9 @@
       "rating": 5.0,
       "synced": "2026-12-11",
       "prev_price": 199.0,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Royal Christmas",
@@ -212,7 +218,9 @@
       "rating": 5.0,
       "synced": "2026-12-11",
       "prev_price": 159.0,
-      "prev_date": "2026-12-08"
+      "prev_date": "2026-12-08",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Black Box Trees",
@@ -250,7 +258,9 @@
       "low_price": 93.95,
       "ph_ean": "8720983084706",
       "rating": 4.1,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Black Box Trees",
@@ -296,7 +306,9 @@
       "low_price": 153.99,
       "ph_ean": "8718861279825",
       "rating": 4.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Costway",
@@ -304,7 +316,7 @@
       "price": 47.69,
       "score": 8.3,
       "label": null,
-      "reviews": "bol-score 3,6 van 5",
+      "reviews": "bol-score 3,4 van 5",
       "oneliner": "Goedkope slanke boom van 180 cm met 180 lampjes.",
       "specs": {
         "Hoogte": "180 cm",
@@ -341,10 +353,12 @@
       },
       "low_price": 47.69,
       "ph_ean": "0602226066244",
-      "rating": 3.6,
+      "rating": 3.4,
       "synced": "2026-12-11",
       "prev_price": 52.99,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Costway",
@@ -352,7 +366,7 @@
       "price": 70.46,
       "score": 8.0,
       "label": null,
-      "reviews": "bol-score 3,6 van 5",
+      "reviews": "bol-score 3,4 van 5",
       "oneliner": "Besneeuwde potloodboom van 210 cm en 58 cm breed met 250 led.",
       "specs": {
         "Hoogte": "210 cm",
@@ -383,8 +397,10 @@
         "2026-12-11": 70.46
       },
       "low_price": 70.46,
-      "rating": 3.6,
-      "synced": "2026-12-11"
+      "rating": 3.4,
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Costway",
@@ -392,7 +408,7 @@
       "price": 80.0,
       "score": 8.1,
       "label": null,
-      "reviews": "bol-score 3,6 van 5",
+      "reviews": "bol-score 3,4 van 5",
       "oneliner": "Extra hoge potloodboom met sneeuweffect en 350 lampjes.",
       "specs": {
         "Hoogte": "225 cm",
@@ -429,10 +445,12 @@
       },
       "low_price": 80.0,
       "ph_ean": "0015706651173",
-      "rating": 3.6,
+      "rating": 3.4,
       "synced": "2026-12-11",
       "prev_price": 87.99,
-      "prev_date": "2026-12-05"
+      "prev_date": "2026-12-05",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Costway",
@@ -440,7 +458,7 @@
       "price": 49.99,
       "score": 7.9,
       "label": null,
-      "reviews": "bol-score 3,6 van 5",
+      "reviews": "bol-score 3,4 van 5",
       "oneliner": "Kleine slanke boom met sneeuw voor een tafel of hoekje.",
       "specs": {
         "Hoogte": "135 cm",
@@ -477,8 +495,10 @@
       },
       "low_price": 49.99,
       "ph_ean": "0015706651159",
-      "rating": 3.6,
-      "synced": "2026-12-11"
+      "rating": 3.4,
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

@@ -25,7 +25,7 @@
     {
       "brand": "PLAYMOBIL",
       "name": "City Life Grote school 71327",
-      "price": 89.99,
+      "price": 89.95,
       "score": 9.3,
       "label": "Beste keuze",
       "reviews": "bol-score 4,9 van 5",
@@ -78,14 +78,16 @@
         "2026-12-08": 89.95,
         "2026-12-09": 89.95,
         "2026-12-10": 89.99,
-        "2026-12-11": 89.99
+        "2026-12-11": 89.95
       },
       "low_price": 61.69,
       "ph_ean": "4008789713278",
       "rating": 4.9,
       "synced": "2026-12-11",
-      "prev_price": 89.95,
-      "prev_date": "2026-12-09"
+      "prev_price": 89.99,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "PLAYMOBIL",
@@ -149,7 +151,9 @@
       "rating": 4.9,
       "synced": "2026-12-11",
       "prev_price": 75.99,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "PLAYMOBIL",
@@ -204,12 +208,14 @@
       },
       "low_price": 42.69,
       "prev_price": 63.99,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "PLAYMOBIL",
       "name": "My Life Modern ziekenhuis 71615",
-      "price": 69.99,
+      "price": 67.49,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -262,14 +268,16 @@
         "2026-12-08": 79.99,
         "2026-12-09": 69.99,
         "2026-12-10": 69.99,
-        "2026-12-11": 69.99
+        "2026-12-11": 67.49
       },
       "low_price": 62.39,
       "ph_ean": "4008789716156",
       "rating": 5.0,
       "synced": "2026-12-11",
-      "prev_price": 79.99,
-      "prev_date": "2026-12-08"
+      "prev_price": 69.99,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "PLAYMOBIL",
@@ -322,7 +330,9 @@
         "2026-12-10": 79.99,
         "2026-12-11": 79.99
       },
-      "low_price": 79.99
+      "low_price": 79.99,
+      "levering": "6 dagen",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "PLAYMOBIL",
@@ -387,7 +397,9 @@
       "rating": 5.0,
       "synced": "2026-12-11",
       "prev_price": 33.22,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "PLAYMOBIL",
@@ -451,7 +463,9 @@
       "rating": 5.0,
       "synced": "2026-12-11",
       "prev_price": 34.99,
-      "prev_date": "2026-11-27"
+      "prev_date": "2026-11-27",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "PLAYMOBIL",
@@ -516,7 +530,9 @@
       "rating": 4.5,
       "synced": "2026-12-11",
       "prev_price": 36.99,
-      "prev_date": "2026-11-18"
+      "prev_date": "2026-11-18",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "PLAYMOBIL",
@@ -581,7 +597,9 @@
       "rating": 5.0,
       "synced": "2026-12-11",
       "prev_price": 34.2,
-      "prev_date": "2026-12-04"
+      "prev_date": "2026-12-04",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "PLAYMOBIL",
@@ -646,7 +664,9 @@
       "rating": 4.9,
       "synced": "2026-12-11",
       "prev_price": 20.17,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

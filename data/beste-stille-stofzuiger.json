@@ -22,7 +22,7 @@
     {
       "brand": "AEG",
       "name": "Silent 7000 AB71U2DG",
-      "price": 235.5,
+      "price": 243.0,
       "score": 9.3,
       "label": "Beste keuze",
       "reviews": "bol-score 4,3 van 5",
@@ -70,13 +70,15 @@
         "2026-12-08": 236.0,
         "2026-12-09": 236.0,
         "2026-12-10": 236.0,
-        "2026-12-11": 235.5
+        "2026-12-11": 243.0
       },
       "low_price": 223.1,
       "ph_ean": "7333394095967",
       "synced": "2026-12-11",
-      "prev_price": 236.0,
-      "prev_date": "2026-12-10"
+      "prev_price": 235.5,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Rowenta",
@@ -144,7 +146,9 @@
       "synced": "2026-12-11",
       "prev_price": 259.95,
       "prev_date": "2026-12-04",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Rowenta",
@@ -183,7 +187,9 @@
       "low_price": 159.0,
       "ph_ean": "3221616107298",
       "rating": 3.7,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "AEG",
@@ -276,12 +282,14 @@
       "prev_price": 259.95,
       "prev_date": "2026-12-10",
       "ph_ean": "7333394096100",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bosch",
       "name": "ProSilence Serie 8 BGS7SIL64",
-      "price": 314.95,
+      "price": 329.0,
       "score": 8.8,
       "label": "Beste premium",
       "reviews": "bol-score 4,5 van 5",
@@ -363,18 +371,20 @@
         "2026-12-08": 314.95,
         "2026-12-09": 314.95,
         "2026-12-10": 314.95,
-        "2026-12-11": 314.95
+        "2026-12-11": 329.0
       },
       "low_price": 314.95,
       "ph_ean": "4242002997957",
       "rating": 4.5,
-      "prev_price": 329.0,
-      "prev_date": "2026-12-04"
+      "prev_price": 314.95,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Rowenta",
       "name": "Silence Force RO7450",
-      "price": 154.39,
+      "price": 157.48,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -447,14 +457,16 @@
         "2026-12-08": 155.99,
         "2026-12-09": 154.39,
         "2026-12-10": 154.39,
-        "2026-12-11": 154.39
+        "2026-12-11": 157.48
       },
       "low_price": 154.0,
       "synced": "2026-12-11",
-      "prev_price": 155.99,
-      "prev_date": "2026-12-08",
+      "prev_price": 154.39,
+      "prev_date": "2026-12-11",
       "ph_ean": "3221616020238",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bosch",
@@ -509,12 +521,14 @@
       "ph_ean": "4242005580828",
       "synced": "2026-12-11",
       "prev_price": 159.99,
-      "prev_date": "2026-11-30"
+      "prev_date": "2026-11-30",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Nilfisk",
       "name": "Elite RCL14E08A2",
-      "price": 259.0,
+      "price": 239.0,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -596,18 +610,20 @@
         "2026-12-08": 299.0,
         "2026-12-09": 279.0,
         "2026-12-10": 279.0,
-        "2026-12-11": 259.0
+        "2026-12-11": 239.0
       },
-      "low_price": 259.0,
-      "prev_price": 279.0,
-      "prev_date": "2026-12-10",
+      "low_price": 239.0,
+      "prev_price": 259.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "5715492189601",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Electrolux",
       "name": "Pure D8 PD82-4ST",
-      "price": 168.33,
+      "price": 192.0,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 3,8 van 5",
@@ -682,14 +698,16 @@
         "2026-12-08": 157.79,
         "2026-12-09": 168.83,
         "2026-12-10": 168.34,
-        "2026-12-11": 168.33
+        "2026-12-11": 192.0
       },
       "low_price": 157.79,
       "synced": "2026-12-11",
-      "prev_price": 168.83,
-      "prev_date": "2026-12-09",
+      "prev_price": 168.33,
+      "prev_date": "2026-12-11",
       "ph_ean": "7332543693887",
-      "rating": 3.8
+      "rating": 3.8,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Tomado",
@@ -782,7 +800,9 @@
       "prev_price": 68.95,
       "prev_date": "2026-12-01",
       "ph_ean": "8712876500622",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

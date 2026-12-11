@@ -70,7 +70,9 @@
       "rating": 4.6,
       "synced": "2026-12-11",
       "prev_price": 88.61,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Xiaomi",
@@ -117,7 +119,9 @@
       "rating": 5.0,
       "synced": "2026-12-11",
       "prev_price": 99.95,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Inventum",
@@ -164,12 +168,14 @@
       "rating": 4.6,
       "synced": "2026-12-11",
       "prev_price": 58.0,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "KitchenBrothers",
       "name": "Dubbele Airfryer 9 l",
-      "price": 86.99,
+      "price": 79.99,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -203,14 +209,16 @@
         "2026-12-08": 86.99,
         "2026-12-09": 86.99,
         "2026-12-10": 86.99,
-        "2026-12-11": 86.99
+        "2026-12-11": 79.99
       },
       "low_price": 79.99,
       "ph_ean": "8720195257110",
       "rating": 4.5,
       "synced": "2026-12-11",
-      "prev_price": 79.99,
-      "prev_date": "2026-12-07"
+      "prev_price": 86.99,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
@@ -256,7 +264,9 @@
       "rating": 4.6,
       "synced": "2026-12-11",
       "prev_price": 77.3,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
@@ -302,7 +312,9 @@
       "rating": 4.6,
       "synced": "2026-12-11",
       "prev_price": 82.85,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Uiterlijk 21 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Princess",
@@ -348,7 +360,9 @@
       "rating": 4.5,
       "synced": "2026-12-11",
       "prev_price": 59.99,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Princess",
@@ -394,7 +408,9 @@
       "rating": 4.5,
       "synced": "2026-12-11",
       "prev_price": 54.99,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Tristar",
@@ -440,7 +456,9 @@
       "rating": 4.5,
       "synced": "2026-12-11",
       "prev_price": 54.99,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Tomado",
@@ -486,7 +504,9 @@
       "rating": 4.5,
       "synced": "2026-12-11",
       "prev_price": 39.99,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

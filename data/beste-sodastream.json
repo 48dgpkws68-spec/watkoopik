@@ -113,7 +113,9 @@
       "prev_price": 98.99,
       "prev_date": "2026-12-07",
       "ph_ean": "8719128118352",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "SodaStream",
@@ -209,7 +211,9 @@
       "prev_price": 65.9,
       "prev_date": "2026-12-07",
       "ph_ean": "7290113763784",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Aarke",
@@ -304,7 +308,9 @@
       },
       "low_price": 251.0,
       "ph_ean": "8720615729159",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "SodaStream",
@@ -400,7 +406,9 @@
       "prev_price": 95.8,
       "prev_date": "2026-12-09",
       "ph_ean": "7290113764422",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Mysoda",
@@ -496,7 +504,9 @@
       "prev_price": 74.99,
       "prev_date": "2026-12-07",
       "ph_ean": "6430052009357",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "WMF",
@@ -584,7 +594,9 @@
       "prev_price": 153.95,
       "prev_date": "2026-12-08",
       "ph_ean": "4000530758835",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
@@ -668,7 +680,9 @@
       "synced": "2026-12-11",
       "prev_price": 69.0,
       "prev_date": "2026-12-08",
-      "ph_ean": "4897099301479"
+      "ph_ean": "4897099301479",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "SodaStream",
@@ -732,7 +746,9 @@
       "low_price": 59.99,
       "ph_ean": "7290116742366",
       "synced": "2026-12-11",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "CREATE",
@@ -798,12 +814,14 @@
       "synced": "2026-12-11",
       "rating": 5.0,
       "prev_price": 39.95,
-      "prev_date": "2026-11-29"
+      "prev_date": "2026-11-29",
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "JAP Appliances",
       "name": "XStream",
-      "price": 39.49,
+      "price": 39.25,
       "score": 7.9,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -852,13 +870,15 @@
         "2026-12-08": 39.49,
         "2026-12-09": 39.49,
         "2026-12-10": 39.49,
-        "2026-12-11": 39.49
+        "2026-12-11": 39.25
       },
       "low_price": 39.25,
       "ph_ean": "8720929477982",
       "synced": "2026-12-11",
-      "prev_price": 39.25,
-      "prev_date": "2026-12-04"
+      "prev_price": 39.49,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 20:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

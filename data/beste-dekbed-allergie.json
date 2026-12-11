@@ -70,7 +70,9 @@
       "rating": 5.0,
       "synced": "2026-12-11",
       "prev_price": 99.95,
-      "prev_date": "2026-12-04"
+      "prev_date": "2026-12-04",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Dekbed-Discounter",
@@ -117,12 +119,14 @@
       },
       "low_price": 84.99,
       "ph_ean": "8720791010874",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Polydaun",
       "name": "Elke Dekbed 4-Seizoenen 240x220",
-      "price": 269.75,
+      "price": 269.85,
       "score": 9.2,
       "label": "Beste premium",
       "reviews": "bol-score 4,7 van 5",
@@ -160,14 +164,16 @@
         "2026-12-08": 269.9,
         "2026-12-09": 269.85,
         "2026-12-10": 269.9,
-        "2026-12-11": 269.75
+        "2026-12-11": 269.85
       },
       "low_price": 269.75,
       "ph_ean": "8717874010050",
       "rating": 4.7,
       "synced": "2026-12-11",
-      "prev_price": 269.9,
-      "prev_date": "2026-12-10"
+      "prev_price": 269.75,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Litalente",
@@ -215,7 +221,9 @@
       "low_price": 71.95,
       "ph_ean": "8720279199633",
       "rating": 4.5,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Mexx",
@@ -262,7 +270,9 @@
       },
       "low_price": 114.99,
       "ph_ean": "6097534848820",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Slaapspeciaal",
@@ -308,7 +318,9 @@
       "low_price": 79.0,
       "ph_ean": "8719425809946",
       "rating": 4.7,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Avenue",
@@ -356,7 +368,9 @@
       "low_price": 75.0,
       "ph_ean": "8720618169952",
       "rating": 4.7,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "BLANREVE",
@@ -394,7 +408,9 @@
       },
       "low_price": 60.31,
       "ph_ean": "3245841739659",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Slaapspeciaal",
@@ -444,7 +460,9 @@
       "rating": 4.7,
       "synced": "2026-12-11",
       "prev_price": 49.95,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Comfibeds",
@@ -494,7 +512,9 @@
       "rating": 4.3,
       "synced": "2026-12-11",
       "prev_price": 42.9,
-      "prev_date": "2026-12-05"
+      "prev_date": "2026-12-05",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

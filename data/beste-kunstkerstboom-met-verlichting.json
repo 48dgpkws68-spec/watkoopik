@@ -68,7 +68,9 @@
       "low_price": 189.0,
       "ph_ean": "8717591887034",
       "rating": 3.3,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Royal Christmas",
@@ -120,12 +122,14 @@
       "rating": 5.0,
       "synced": "2026-12-11",
       "prev_price": 199.0,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Everlands",
       "name": "Grandis Fir 180 cm met 400 LED",
-      "price": 163.56,
+      "price": 169.72,
       "score": 8.9,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,3 van 5",
@@ -186,14 +190,16 @@
         "2026-12-08": 152.13,
         "2026-12-09": 155.86,
         "2026-12-10": 163.56,
-        "2026-12-11": 163.56
+        "2026-12-11": 169.72
       },
       "low_price": 119.0,
       "synced": "2026-12-11",
-      "prev_price": 155.86,
-      "prev_date": "2026-12-09",
+      "prev_price": 163.56,
+      "prev_date": "2026-12-11",
       "ph_ean": "8720093398496",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Royal Christmas",
@@ -266,7 +272,9 @@
       "prev_price": 149.0,
       "prev_date": "2026-12-03",
       "ph_ean": "8717591884897",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Royal Christmas",
@@ -320,7 +328,9 @@
       "rating": 4.3,
       "synced": "2026-12-11",
       "prev_price": 129.0,
-      "prev_date": "2026-12-08"
+      "prev_date": "2026-12-08",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "PristinePine",
@@ -391,7 +401,9 @@
       "low_price": 169.95,
       "synced": "2026-12-11",
       "ph_ean": "8720929477647",
-      "rating": 4.9
+      "rating": 4.9,
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Everlands",
@@ -464,7 +476,9 @@
       "prev_price": 108.43,
       "prev_date": "2026-12-07",
       "ph_ean": "8719152783106",
-      "rating": 4.1
+      "rating": 4.1,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Black Box Trees",
@@ -526,7 +540,9 @@
       "low_price": 68.0,
       "synced": "2026-12-11",
       "prev_price": 81.86,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "COSTWAY",
@@ -534,7 +550,7 @@
       "price": 76.14,
       "score": 8.0,
       "label": null,
-      "reviews": "bol-score 3,6 van 5",
+      "reviews": "bol-score 3,4 van 5",
       "oneliner": "Slanke besneeuwde boom met kleurlicht, app en afstandsbediening.",
       "specs": {
         "Hoogte": "180 cm, Ø 70 cm",
@@ -576,10 +592,12 @@
       },
       "low_price": 76.14,
       "ph_ean": "0602226110022",
-      "rating": 3.6,
+      "rating": 3.4,
       "synced": "2026-12-11",
       "prev_price": 84.99,
-      "prev_date": "2026-12-05"
+      "prev_date": "2026-12-05",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Black Box Trees",
@@ -652,7 +670,9 @@
       "prev_price": 34.99,
       "prev_date": "2026-12-07",
       "ph_ean": "8720983307294",
-      "rating": 4.1
+      "rating": 4.1,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

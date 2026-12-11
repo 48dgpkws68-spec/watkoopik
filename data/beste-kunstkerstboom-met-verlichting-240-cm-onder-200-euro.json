@@ -70,7 +70,9 @@
       },
       "low_price": 82.99,
       "ph_ean": "0795964336356",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Aufun",
@@ -110,7 +112,9 @@
       },
       "low_price": 72.89,
       "rating": 4.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "NAIZY",
@@ -150,7 +154,9 @@
       },
       "low_price": 100.69,
       "rating": 4.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "NAIZY",
@@ -190,7 +196,9 @@
       },
       "low_price": 100.69,
       "rating": 4.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Aufun",
@@ -229,7 +237,9 @@
         "2026-12-11": 105.99
       },
       "low_price": 105.99,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Aufun",
@@ -268,7 +278,9 @@
         "2026-12-11": 100.69
       },
       "low_price": 100.69,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Aufun",
@@ -308,7 +320,9 @@
       },
       "low_price": 72.89,
       "rating": 4.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Aufun",
@@ -347,12 +361,14 @@
         "2026-12-11": 100.69
       },
       "low_price": 100.69,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "vidaXL",
       "name": "Smalle kunstkerstboom met kerstbal 240 cm 300 LED's",
-      "price": 80.99,
+      "price": 79.99,
       "score": 8.0,
       "label": null,
       "reviews": "",
@@ -385,13 +401,15 @@
         "2026-12-08": 81.99,
         "2026-12-09": 80.99,
         "2026-12-10": 80.99,
-        "2026-12-11": 80.99
+        "2026-12-11": 79.99
       },
-      "low_price": 80.99,
+      "low_price": 79.99,
       "ph_ean": "8721567801344",
       "synced": "2026-12-11",
-      "prev_price": 81.99,
-      "prev_date": "2026-12-08"
+      "prev_price": 80.99,
+      "prev_date": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "vidaXL",
@@ -435,7 +453,9 @@
       "ph_ean": "8721567865940",
       "synced": "2026-12-11",
       "prev_price": 196.99,
-      "prev_date": "2026-12-08"
+      "prev_date": "2026-12-08",
+      "levering": "Uiterlijk 17 december in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

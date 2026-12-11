@@ -113,7 +113,9 @@
       "prev_price": 82.1,
       "prev_date": "2026-12-08",
       "ph_ean": "4054278792026",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Kärcher",
@@ -210,12 +212,14 @@
       "ph_ean": "4054278976471",
       "prev_price": 78.27,
       "prev_date": "2026-12-08",
-      "rating": 4.1
+      "rating": 4.1,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Kärcher",
       "name": "WV 8 Signature Line",
-      "price": 115.0,
+      "price": 109.0,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -301,18 +305,20 @@
         "2026-12-08": 115.0,
         "2026-12-09": 115.0,
         "2026-12-10": 115.0,
-        "2026-12-11": 115.0
+        "2026-12-11": 109.0
       },
-      "low_price": 115.0,
-      "prev_price": 119.0,
-      "prev_date": "2026-10-20",
+      "low_price": 109.0,
+      "prev_price": 115.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "4066529187574",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Kärcher",
       "name": "WV 2 Plus",
-      "price": 51.16,
+      "price": 50.62,
       "score": 8.7,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,9 van 5",
@@ -389,13 +395,15 @@
         "2026-12-08": 51.3,
         "2026-12-09": 51.16,
         "2026-12-10": 51.16,
-        "2026-12-11": 51.16
+        "2026-12-11": 50.62
       },
       "low_price": 45.0,
-      "prev_price": 51.3,
-      "prev_date": "2026-12-08",
+      "prev_price": 51.16,
+      "prev_date": "2026-12-11",
       "ph_ean": "4054278977720",
-      "rating": 4.9
+      "rating": 4.9,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Leifheit",
@@ -492,7 +500,9 @@
       "prev_price": 46.99,
       "prev_date": "2026-12-05",
       "ph_ean": "4006501510167",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bosch",
@@ -589,7 +599,9 @@
       "prev_price": 71.99,
       "prev_date": "2026-12-10",
       "ph_ean": "3165140920148",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Tomado",
@@ -686,7 +698,9 @@
       "prev_price": 26.99,
       "prev_date": "2026-11-30",
       "ph_ean": "8712876500233",
-      "rating": 4.2
+      "rating": 4.2,
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Leifheit",
@@ -783,7 +797,9 @@
       "prev_price": 72.0,
       "prev_date": "2026-11-26",
       "ph_ean": "4006501510426",
-      "rating": 3.0
+      "rating": 3.0,
+      "levering": "Uiterlijk 22 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Kärcher",
@@ -881,7 +897,9 @@
       "prev_price": 44.97,
       "prev_date": "2026-12-08",
       "ph_ean": "4054278514963",
-      "rating": 4.2
+      "rating": 4.2,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Ecovacs",
@@ -937,7 +955,9 @@
       "ph_ean": "0783296427668",
       "synced": "2026-12-11",
       "prev_price": 149.0,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

@@ -21,7 +21,7 @@
     {
       "brand": "Apple",
       "name": "iPad Air M3 (2025) 11 inch Wi-Fi 128 GB",
-      "price": 810.28,
+      "price": 758.95,
       "score": 9.3,
       "label": "Beste keuze",
       "reviews": "bol-score 4,8 van 5",
@@ -83,14 +83,16 @@
         "2026-12-08": 669.0,
         "2026-12-09": 669.0,
         "2026-12-10": 669.0,
-        "2026-12-11": 810.28
+        "2026-12-11": 758.95
       },
       "low_price": 669.0,
       "synced": "2026-12-11",
-      "prev_price": 669.0,
-      "prev_date": "2026-12-10",
+      "prev_price": 810.28,
+      "prev_date": "2026-12-11",
       "ph_ean": "0195949997570",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Apple",
@@ -187,7 +189,9 @@
       "prev_price": 453.0,
       "prev_date": "2026-12-10",
       "ph_ean": "0195950086317",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Apple",
@@ -259,7 +263,9 @@
       "ph_ean": "0195950398168",
       "rating": 4.1,
       "prev_price": 1499.99,
-      "prev_date": "2026-12-03"
+      "prev_date": "2026-12-03",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -356,7 +362,9 @@
       "prev_price": 899.0,
       "prev_date": "2026-12-01",
       "ph_ean": "8806097712282",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 21:30 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Xiaomi",
@@ -396,7 +404,9 @@
       },
       "low_price": 419.0,
       "ph_ean": "6932554473464",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -493,7 +503,9 @@
       "prev_price": 572.0,
       "prev_date": "2026-12-08",
       "ph_ean": "8806097698043",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "OnePlus",
@@ -533,7 +545,9 @@
       "low_price": 319.0,
       "ph_ean": "6921815630838",
       "rating": 4.5,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Xiaomi",
@@ -573,7 +587,9 @@
       },
       "low_price": 185.0,
       "ph_ean": "6932554433383",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -628,12 +644,14 @@
       "ph_ean": "8806097952510",
       "synced": "2026-12-11",
       "prev_price": 279.0,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Lenovo",
       "name": "Idea Tab 8 GB 128 GB met Tab Pen",
-      "price": 245.0,
+      "price": 269.0,
       "score": 7.9,
       "label": null,
       "reviews": "bol-score 4,4 van 5",
@@ -679,11 +697,13 @@
         "2026-12-07": 252.79,
         "2026-12-09": 252.79,
         "2026-12-10": 252.79,
-        "2026-12-11": 245.0
+        "2026-12-11": 269.0
       },
       "low_price": 195.0,
-      "prev_price": 252.79,
-      "prev_date": "2026-12-10"
+      "prev_price": 245.0,
+      "prev_date": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

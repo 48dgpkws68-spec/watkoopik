@@ -98,7 +98,9 @@
       "prev_price": 1129.0,
       "prev_date": "2026-12-03",
       "ph_ean": "4242005291991",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -157,7 +159,9 @@
       "ph_ean": "8806095078250",
       "synced": "2026-12-11",
       "prev_price": 929.0,
-      "prev_date": "2026-11-30"
+      "prev_date": "2026-11-30",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Liebherr",
@@ -255,7 +259,9 @@
       "prev_price": 999.0,
       "prev_date": "2026-11-05",
       "ph_ean": "4016803126010",
-      "rating": 3.0
+      "rating": 3.0,
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Siemens",
@@ -295,7 +301,9 @@
       },
       "low_price": 878.99,
       "ph_ean": "4242003945629",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bosch",
@@ -389,12 +397,14 @@
       "low_price": 1153.47,
       "prev_price": 1227.54,
       "prev_date": "2026-11-28",
-      "ph_ean": "4242005382767"
+      "ph_ean": "4242005382767",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Hisense",
       "name": "RB440N4ACA",
-      "price": 839.0,
+      "price": 772.0,
       "score": 8.5,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,9 van 5",
@@ -472,13 +482,15 @@
         "2026-12-08": 772.0,
         "2026-12-09": 772.0,
         "2026-12-10": 839.0,
-        "2026-12-11": 839.0
+        "2026-12-11": 772.0
       },
       "low_price": 699.0,
-      "prev_price": 772.0,
-      "prev_date": "2026-12-09",
+      "prev_price": 839.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "6921727073983",
-      "rating": 4.9
+      "rating": 4.9,
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -573,7 +585,9 @@
       },
       "low_price": 1349.0,
       "ph_ean": "8806090805608",
-      "rating": 3.0
+      "rating": 3.0,
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bosch",
@@ -671,7 +685,9 @@
       "prev_price": 1545.0,
       "prev_date": "2026-11-17",
       "ph_ean": "4242005264568",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bosch",
@@ -768,7 +784,9 @@
       "prev_price": 371.0,
       "prev_date": "2026-12-03",
       "ph_ean": "4242005424795",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Smeg",
@@ -865,7 +883,9 @@
       "low_price": 879.0,
       "prev_price": 879.0,
       "prev_date": "2026-12-01",
-      "ph_ean": "8017709295752"
+      "ph_ean": "8017709295752",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

@@ -22,7 +22,7 @@
     {
       "brand": "Anker",
       "name": "Prime Power Bank 20.100 mAh 220W",
-      "price": 106.27,
+      "price": 105.21,
       "score": 9.3,
       "label": "Beste keuze",
       "reviews": "bol-score 4,5 van 5",
@@ -107,13 +107,15 @@
         "2026-12-08": 127.0,
         "2026-12-09": 106.27,
         "2026-12-10": 105.21,
-        "2026-12-11": 106.27
+        "2026-12-11": 105.21
       },
       "low_price": 87.4,
-      "prev_price": 105.21,
-      "prev_date": "2026-12-10",
+      "prev_price": 106.27,
+      "prev_date": "2026-12-11",
       "ph_ean": "0194644239350",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Belkin",
@@ -184,7 +186,9 @@
       "ph_ean": "0745883932375",
       "rating": 4.5,
       "prev_price": 39.99,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Anker",
@@ -280,7 +284,9 @@
       "prev_price": 165.0,
       "prev_date": "2026-12-08",
       "ph_ean": "0194644239299",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Anker",
@@ -376,12 +382,14 @@
       "prev_price": 75.99,
       "prev_date": "2026-12-08",
       "ph_ean": "0194644288679",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "UGREEN",
       "name": "Nexode Power Bank 20.000 mAh 145W",
-      "price": 57.6,
+      "price": 51.99,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 4,8 van 5",
@@ -465,13 +473,15 @@
         "2026-12-08": 48.99,
         "2026-12-09": 49.99,
         "2026-12-10": 50.99,
-        "2026-12-11": 57.6
+        "2026-12-11": 51.99
       },
       "low_price": 45.89,
-      "prev_price": 50.99,
-      "prev_date": "2026-12-10",
+      "prev_price": 57.6,
+      "prev_date": "2026-12-11",
       "ph_ean": "6941876269884",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "EcoFlow",
@@ -557,7 +567,9 @@
       "synced": "2026-12-11",
       "prev_price": 114.0,
       "prev_date": "2026-12-09",
-      "ph_ean": "4895251641289"
+      "ph_ean": "4895251641289",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -653,7 +665,9 @@
       "prev_price": 33.99,
       "prev_date": "2026-12-07",
       "ph_ean": "8806095312187",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Anker",
@@ -749,7 +763,9 @@
       "prev_price": 58.99,
       "prev_date": "2026-12-09",
       "ph_ean": "0194644203467",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Xtorm",
@@ -845,7 +861,9 @@
       "prev_price": 47.95,
       "prev_date": "2026-12-07",
       "ph_ean": "8718182277593",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Anker",
@@ -935,7 +953,9 @@
       "prev_price": 40.99,
       "prev_date": "2026-12-10",
       "ph_ean": "0194644038403",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

@@ -113,12 +113,14 @@
       "prev_price": 119.0,
       "prev_date": "2026-12-06",
       "ph_ean": "0194644299217",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Tapo",
       "name": "C220",
-      "price": 34.89,
+      "price": 34.95,
       "score": 8.8,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,5 van 5",
@@ -203,18 +205,20 @@
         "2026-12-08": 36.69,
         "2026-12-09": 34.95,
         "2026-12-10": 34.95,
-        "2026-12-11": 34.89
+        "2026-12-11": 34.95
       },
       "low_price": 29.1,
-      "prev_price": 34.95,
-      "prev_date": "2026-12-10",
+      "prev_price": 34.89,
+      "prev_date": "2026-12-11",
       "ph_ean": "4895252500936",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Google",
       "name": "Nest Cam met spotlight",
-      "price": 289.0,
+      "price": 259.0,
       "score": 8.9,
       "label": "Beste premium",
       "reviews": "bol-score 4,9 van 5",
@@ -299,13 +303,15 @@
         "2026-12-08": 259.0,
         "2026-12-09": 289.0,
         "2026-12-10": 289.0,
-        "2026-12-11": 289.0
+        "2026-12-11": 259.0
       },
       "low_price": 199.0,
-      "prev_price": 259.0,
-      "prev_date": "2026-12-08",
+      "prev_price": 289.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "0193575011080",
-      "rating": 4.9
+      "rating": 4.9,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Reolink",
@@ -366,7 +372,9 @@
       "rating": 5.0,
       "synced": "2026-12-11",
       "prev_price": 95.99,
-      "prev_date": "2026-12-01"
+      "prev_date": "2026-12-01",
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Tapo",
@@ -462,7 +470,9 @@
       "prev_price": 97.0,
       "prev_date": "2026-12-09",
       "ph_ean": "1210002602679",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "eufy",
@@ -558,7 +568,9 @@
       "prev_price": 109.0,
       "prev_date": "2026-12-06",
       "ph_ean": "0194644126384",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Reolink",
@@ -654,12 +666,14 @@
       "prev_price": 104.39,
       "prev_date": "2026-12-10",
       "ph_ean": "6976930226565",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Ring",
       "name": "Outdoor Camera Plus",
-      "price": 71.99,
+      "price": 69.95,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -744,13 +758,15 @@
         "2026-12-08": 71.99,
         "2026-12-09": 70.99,
         "2026-12-10": 71.99,
-        "2026-12-11": 71.99
+        "2026-12-11": 69.95
       },
       "low_price": 39.99,
-      "prev_price": 70.99,
-      "prev_date": "2026-12-09",
+      "prev_price": 71.99,
+      "prev_date": "2026-12-11",
       "ph_ean": "0840414644090",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Google",
@@ -846,7 +862,9 @@
       "prev_price": 116.99,
       "prev_date": "2026-11-01",
       "ph_ean": "0193575008172",
-      "rating": 4.0
+      "rating": 4.0,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "EZVIZ",
@@ -911,7 +929,9 @@
       "ph_ean": "6941545614939",
       "synced": "2026-12-11",
       "prev_price": 59.25,
-      "prev_date": "2026-12-02"
+      "prev_date": "2026-12-02",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

@@ -21,7 +21,7 @@
     {
       "brand": "Philips",
       "name": "Sonicare 9900 Prestige",
-      "price": 217.99,
+      "price": 216.77,
       "score": 9.4,
       "label": "Beste keuze",
       "reviews": "bol-score 4,5 van 5",
@@ -109,13 +109,15 @@
         "2026-12-08": 217.99,
         "2026-12-09": 215.81,
         "2026-12-10": 213.99,
-        "2026-12-11": 217.99
+        "2026-12-11": 216.77
       },
       "low_price": 193.97,
-      "prev_price": 213.99,
-      "prev_date": "2026-12-10",
+      "prev_price": 217.99,
+      "prev_date": "2026-12-11",
       "ph_ean": "8710103962878",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Oral-B",
@@ -123,7 +125,7 @@
       "price": 67.99,
       "score": 9.0,
       "label": "Beste prijs-kwaliteit",
-      "reviews": "bol-score 4,2 van 5",
+      "reviews": "bol-score 4,3 van 5",
       "oneliner": "Zichtbare druksensor en bewezen poetskracht voor rond de 60 euro.",
       "specs": {
         "Techniek": "Oscillerend, 3D-beweging",
@@ -146,7 +148,7 @@
       "ideal": "Wie een degelijke elektrische tandenborstel wil zonder toeters en bellen, met lage vervolgkosten.",
       "text": "De Oral-B Pro Series 3 is de tandenborstel die tandartsen in Nederland het vaakst noemen als instapadvies. De ronde kop maakt een oscillerende en pulserende beweging die elke tand afzonderlijk omsluit. De druksensor is een lichtring rondom de hals die rood kleurt zodra je te hard drukt, zichtbaar in de spiegel zonder dat je op het handvat hoeft te kijken.\n\nDrie standen volstaan: dagelijks, gevoelig en whitening. De timer trilt elke dertig seconden zodat je elk kwadrant evenveel aandacht geeft. Opzetborstels kosten rond de 4 euro per stuk en liggen in elke supermarkt, een groot verschil met Philips. Minpunten zijn het duidelijk hoorbare geluid en de accu van twee weken. Voor wie geen app nodig heeft is dit de slimste koop in deze lijst.",
       "ean": "8006540802083",
-      "rating": 4.2,
+      "rating": 4.3,
       "bol_title": "Oral-B Pro Series 3 - Roze - Elektrische Tandenborstel",
       "url": "https://www.bol.com/nl/nl/p/oral-b-pro-series-3-roze-elektrische-tandenborstel/9300000153287265/",
       "image": "https://media.s-bol.com/ORx1gYyNBD1p/DzpL3x/250x200.jpg",
@@ -175,7 +177,9 @@
       "ph_ean": "8006540802083",
       "synced": "2026-12-11",
       "prev_price": 64.99,
-      "prev_date": "2026-11-26"
+      "prev_date": "2026-11-26",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Oral-B",
@@ -274,7 +278,9 @@
       "ph_ean": "4210201425496",
       "rating": 5.0,
       "prev_price": 309.0,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
@@ -373,7 +379,9 @@
       "ph_ean": "8710103985587",
       "rating": 4.0,
       "prev_price": 41.49,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Oral-B",
@@ -412,7 +420,9 @@
       "low_price": 101.94,
       "ph_ean": "4210201415022",
       "rating": 4.9,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
@@ -469,7 +479,9 @@
       "ph_ean": "8720689025201",
       "synced": "2026-12-11",
       "prev_price": 69.99,
-      "prev_date": "2026-12-08"
+      "prev_date": "2026-12-08",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Oclean",
@@ -562,12 +574,14 @@
         "2026-12-11": 77.8
       },
       "low_price": 77.8,
-      "ph_ean": "6970810552560"
+      "ph_ean": "6970810552560",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
       "name": "Sonicare DiamondClean 9000 HX9911",
-      "price": 134.99,
+      "price": 144.0,
       "score": 9.0,
       "label": null,
       "reviews": "bol-score 4,2 van 5",
@@ -655,21 +669,23 @@
         "2026-12-08": 154.0,
         "2026-12-09": 156.0,
         "2026-12-10": 134.99,
-        "2026-12-11": 134.99
+        "2026-12-11": 144.0
       },
       "low_price": 99.99,
-      "prev_price": 156.0,
-      "prev_date": "2026-12-09",
+      "prev_price": 134.99,
+      "prev_date": "2026-12-11",
       "ph_ean": "8720689000963",
-      "rating": 4.2
+      "rating": 4.2,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Oral-B",
       "name": "Vitality Pro",
-      "price": 22.9,
+      "price": 23.85,
       "score": 7.9,
       "label": null,
-      "reviews": "bol-score 4,2 van 5",
+      "reviews": "bol-score 4,3 van 5",
       "oneliner": "De goedkoopste manier om elektrisch te gaan poetsen.",
       "specs": {
         "Techniek": "Oscillerend, 2D-beweging",
@@ -754,18 +770,20 @@
         "2026-12-08": 27.0,
         "2026-12-09": 22.9,
         "2026-12-10": 23.69,
-        "2026-12-11": 22.9
+        "2026-12-11": 23.85
       },
       "low_price": 22.24,
-      "prev_price": 23.69,
-      "prev_date": "2026-12-10",
+      "prev_price": 22.9,
+      "prev_date": "2026-12-11",
       "ph_ean": "4210201446392",
-      "rating": 4.2
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
       "name": "Sonicare for Kids HX6352",
-      "price": 41.67,
+      "price": 42.0,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 4,2 van 5",
@@ -853,13 +871,15 @@
         "2026-12-08": 44.0,
         "2026-12-09": 44.0,
         "2026-12-10": 44.0,
-        "2026-12-11": 41.67
+        "2026-12-11": 42.0
       },
       "low_price": 41.67,
-      "prev_price": 44.0,
-      "prev_date": "2026-12-10",
+      "prev_price": 41.67,
+      "prev_date": "2026-12-11",
       "ph_ean": "8710103948469",
-      "rating": 4.2
+      "rating": 4.2,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

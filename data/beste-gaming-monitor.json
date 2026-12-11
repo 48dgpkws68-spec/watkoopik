@@ -107,15 +107,17 @@
       "prev_price": 488.79,
       "prev_date": "2026-11-30",
       "ph_ean": "8806095503165",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "AOC",
       "name": "Q27G3XMN",
-      "price": 321.88,
+      "price": 329.0,
       "score": 9.0,
       "label": "Beste prijs-kwaliteit",
-      "reviews": "bol-score 4,8 van 5",
+      "reviews": "bol-score 4,9 van 5",
       "oneliner": "Mini-LED met HDR1000 voor minder dan 300 euro.",
       "specs": {
         "Formaat": "27 inch",
@@ -188,13 +190,15 @@
         "2026-12-08": 249.0,
         "2026-12-09": 321.79,
         "2026-12-10": 321.88,
-        "2026-12-11": 321.88
+        "2026-12-11": 329.0
       },
       "low_price": 239.0,
-      "prev_price": 321.79,
-      "prev_date": "2026-12-09",
+      "prev_price": 321.88,
+      "prev_date": "2026-12-11",
       "ph_ean": "4038986181440",
-      "rating": 4.8
+      "rating": 4.9,
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -284,12 +288,14 @@
       "prev_price": 840.39,
       "prev_date": "2026-12-10",
       "ph_ean": "8806095494159",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "LG",
       "name": "UltraGear 27GX790A-B",
-      "price": 662.3,
+      "price": 685.8,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 3,8 van 5",
@@ -367,13 +373,15 @@
         "2026-12-08": 659.0,
         "2026-12-09": 659.0,
         "2026-12-10": 662.3,
-        "2026-12-11": 662.3
+        "2026-12-11": 685.8
       },
       "low_price": 477.94,
-      "prev_price": 659.0,
-      "prev_date": "2026-12-09",
+      "prev_price": 662.3,
+      "prev_date": "2026-12-11",
       "ph_ean": "8806096357484",
-      "rating": 3.8
+      "rating": 3.8,
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "ASUS",
@@ -462,7 +470,9 @@
       "prev_price": 499.0,
       "prev_date": "2026-12-07",
       "ph_ean": "4711636157674",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "MSI",
@@ -551,7 +561,9 @@
       "ph_ean": "4711377157759",
       "rating": 4.8,
       "prev_price": 629.99,
-      "prev_date": "2026-11-25"
+      "prev_date": "2026-11-25",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Alienware",
@@ -640,7 +652,9 @@
       "prev_price": 519.93,
       "prev_date": "2026-12-10",
       "ph_ean": "5397184821596",
-      "rating": 3.8
+      "rating": 3.8,
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "AOC",
@@ -729,7 +743,9 @@
       "prev_price": 362.0,
       "prev_date": "2026-12-09",
       "ph_ean": "4038986183147",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "LG",
@@ -824,7 +840,9 @@
       "prev_price": 251.48,
       "prev_date": "2026-12-10",
       "ph_ean": "8806084255044",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "AOC",
@@ -912,7 +930,9 @@
       "prev_price": 139.0,
       "prev_date": "2026-12-05",
       "ph_ean": "4038986182485",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

@@ -96,7 +96,9 @@
       "prev_price": 139.0,
       "prev_date": "2026-12-09",
       "ph_ean": "4260328612118",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Danfoss",
@@ -173,7 +175,9 @@
       "prev_price": 54.09,
       "prev_date": "2026-12-07",
       "ph_ean": "5702425245329",
-      "rating": 4.2
+      "rating": 4.2,
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Honeywell Home",
@@ -253,7 +257,9 @@
       "low_price": 96.99,
       "synced": "2026-12-11",
       "ph_ean": "5059085004187",
-      "rating": 3.0
+      "rating": 3.0,
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Netatmo",
@@ -333,7 +339,9 @@
       "low_price": 199.99,
       "synced": "2026-12-11",
       "ph_ean": "3700730501941",
-      "rating": 3.6
+      "rating": 3.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "brennenstuhl",
@@ -398,7 +406,9 @@
       "ph_ean": "4007123672066",
       "synced": "2026-12-11",
       "prev_price": 46.0,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Quality Heating",
@@ -451,7 +461,9 @@
       "low_price": 38.0,
       "ph_ean": "8721184313961",
       "rating": 4.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Meross",
@@ -521,12 +533,14 @@
       "synced": "2026-12-11",
       "ph_ean": "6973696562654",
       "prev_price": 72.95,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Shelly",
       "name": "BLU TRV & Gateway",
-      "price": 109.26,
+      "price": 109.24,
       "score": 8.2,
       "label": null,
       "reviews": "",
@@ -595,13 +609,15 @@
         "2026-12-08": 109.26,
         "2026-12-09": 109.24,
         "2026-12-10": 109.24,
-        "2026-12-11": 109.26
+        "2026-12-11": 109.24
       },
       "low_price": 104.99,
       "synced": "2026-12-11",
-      "prev_price": 109.24,
-      "prev_date": "2026-12-10",
-      "ph_ean": "3800235268322"
+      "prev_price": 109.26,
+      "prev_date": "2026-12-11",
+      "ph_ean": "3800235268322",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "AQIOS",
@@ -680,7 +696,9 @@
       "low_price": 119.95,
       "synced": "2026-12-11",
       "ph_ean": "5419980322166",
-      "rating": 4.2
+      "rating": 4.2,
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Hombli",
@@ -753,7 +771,9 @@
       "prev_price": 139.95,
       "prev_date": "2026-12-10",
       "ph_ean": "8719323919785",
-      "rating": 3.7
+      "rating": 3.7,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

@@ -113,7 +113,9 @@
       "prev_price": 51.64,
       "prev_date": "2026-12-09",
       "ph_ean": "8710103923084",
-      "rating": 3.6
+      "rating": 3.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Alecto",
@@ -208,7 +210,9 @@
       "prev_price": 19.0,
       "prev_date": "2026-12-08",
       "ph_ean": "8712412172726",
-      "rating": 4.0
+      "rating": 4.0,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Béaba",
@@ -273,12 +277,14 @@
       "ph_ean": "3384349117146",
       "synced": "2026-12-11",
       "prev_price": 48.49,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 20:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Alecto",
       "name": "BW800",
-      "price": 39.99,
+      "price": 34.99,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,0 van 5",
@@ -362,13 +368,15 @@
         "2026-12-08": 39.99,
         "2026-12-09": 39.99,
         "2026-12-10": 39.99,
-        "2026-12-11": 39.99
+        "2026-12-11": 34.99
       },
       "low_price": 32.17,
-      "prev_price": 32.99,
-      "prev_date": "2026-12-02",
+      "prev_price": 39.99,
+      "prev_date": "2026-12-11",
       "ph_ean": "8711902087809",
-      "rating": 4.0
+      "rating": 4.0,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Baby Brezza",
@@ -463,7 +471,9 @@
       "prev_price": 67.4,
       "prev_date": "2026-11-30",
       "ph_ean": "1230000046923",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Zookie",
@@ -558,7 +568,9 @@
       "prev_price": 33.95,
       "prev_date": "2026-12-10",
       "ph_ean": "8720892870322",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "LUVION",
@@ -653,7 +665,9 @@
       "prev_price": 71.95,
       "prev_date": "2026-11-30",
       "ph_ean": "8718546348105",
-      "rating": 4.1
+      "rating": 4.1,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Alecto",
@@ -692,7 +706,9 @@
       "low_price": 59.99,
       "ph_ean": "8711902085652",
       "rating": 4.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Kluvaro",
@@ -752,7 +768,9 @@
       "rating": 4.6,
       "synced": "2026-12-11",
       "prev_price": 49.0,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Numsy",
@@ -810,7 +828,9 @@
       "ph_ean": "8719992795604",
       "synced": "2026-12-11",
       "prev_price": 49.95,
-      "prev_date": "2026-11-30"
+      "prev_date": "2026-11-30",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

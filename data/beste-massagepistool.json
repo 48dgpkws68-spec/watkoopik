@@ -78,7 +78,9 @@
       "ph_ean": "0840295405490",
       "synced": "2026-12-11",
       "prev_price": 349.0,
-      "prev_date": "2026-12-04"
+      "prev_date": "2026-12-04",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Therabody",
@@ -174,7 +176,9 @@
       "prev_price": 553.49,
       "prev_date": "2026-12-05",
       "ph_ean": "0840295401898",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Hyperice",
@@ -261,7 +265,9 @@
       "low_price": 299.0,
       "ph_ean": "0810050280488",
       "prev_price": 329.0,
-      "prev_date": "2026-11-25"
+      "prev_date": "2026-11-25",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Therabody",
@@ -355,7 +361,9 @@
       "low_price": 159.0,
       "prev_price": 159.0,
       "prev_date": "2026-12-06",
-      "ph_ean": "0840295405414"
+      "ph_ean": "0840295405414",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Hyperice",
@@ -425,7 +433,9 @@
       "synced": "2026-12-11",
       "ph_ean": "0810050288446",
       "prev_price": 249.0,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Therabody",
@@ -480,7 +490,9 @@
       "low_price": 99.0,
       "synced": "2026-12-11",
       "prev_price": 149.0,
-      "prev_date": "2026-12-09"
+      "prev_date": "2026-12-09",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "RENPHO",
@@ -574,12 +586,14 @@
       "low_price": 99.95,
       "ph_ean": "4897122206139",
       "prev_price": 123.91,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Northwall",
       "name": "Massage Gun Prime",
-      "price": 77.99,
+      "price": 82.99,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -663,13 +677,15 @@
         "2026-12-08": 77.99,
         "2026-12-09": 77.99,
         "2026-12-10": 77.99,
-        "2026-12-11": 77.99
+        "2026-12-11": 82.99
       },
       "low_price": 77.99,
-      "prev_price": 89.99,
-      "prev_date": "2026-12-06",
+      "prev_price": 77.99,
+      "prev_date": "2026-12-11",
       "ph_ean": "5430001973792",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Maicura",
@@ -764,7 +780,9 @@
       "prev_price": 59.99,
       "prev_date": "2026-12-06",
       "ph_ean": "8720892514202",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "MusclePro",
@@ -848,7 +866,9 @@
       "prev_price": 37.95,
       "prev_date": "2026-10-31",
       "ph_ean": "8720892099600",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

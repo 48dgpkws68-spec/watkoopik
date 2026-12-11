@@ -21,7 +21,7 @@
     {
       "brand": "Braun",
       "name": "MultiQuick 9 MQ9187XLI",
-      "price": 131.0,
+      "price": 143.99,
       "score": 9.3,
       "label": "Beste keuze",
       "reviews": "bol-score 4,4 van 5",
@@ -108,13 +108,15 @@
         "2026-12-08": 131.0,
         "2026-12-09": 131.0,
         "2026-12-10": 131.0,
-        "2026-12-11": 131.0
+        "2026-12-11": 143.99
       },
       "low_price": 121.41,
-      "prev_price": 136.0,
-      "prev_date": "2026-12-06",
+      "prev_price": 131.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "8021098775177",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Braun",
@@ -202,7 +204,9 @@
       "prev_price": 67.99,
       "prev_date": "2026-12-06",
       "ph_ean": "8021098003980",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bamix",
@@ -298,7 +302,9 @@
         "2026-12-11": 299.0
       },
       "low_price": 299.0,
-      "ph_ean": "7610497909187"
+      "ph_ean": "7610497909187",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bosch",
@@ -353,12 +359,14 @@
       },
       "low_price": 85.0,
       "prev_price": 96.4,
-      "prev_date": "2026-12-11"
+      "prev_date": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
       "name": "Viva Collection ProMix HR2656/90",
-      "price": 50.93,
+      "price": 51.0,
       "score": 8.6,
       "label": null,
       "reviews": "",
@@ -444,12 +452,14 @@
         "2026-12-08": 53.61,
         "2026-12-09": 53.61,
         "2026-12-10": 53.61,
-        "2026-12-11": 50.93
+        "2026-12-11": 51.0
       },
       "low_price": 50.93,
-      "prev_price": 53.61,
-      "prev_date": "2026-12-10",
-      "ph_ean": "8710103898757"
+      "prev_price": 50.93,
+      "prev_date": "2026-12-11",
+      "ph_ean": "8710103898757",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "KitchenAid",
@@ -519,7 +529,9 @@
       "synced": "2026-12-11",
       "rating": 4.9,
       "prev_price": 142.0,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bosch",
@@ -616,7 +628,9 @@
       "prev_price": 55.0,
       "prev_date": "2026-12-08",
       "ph_ean": "4242005171699",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Smeg",
@@ -694,7 +708,9 @@
       "ph_ean": "8017709343811",
       "rating": 4.4,
       "prev_price": 102.88,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Russell Hobbs",
@@ -791,7 +807,9 @@
       "prev_price": 36.7,
       "prev_date": "2026-12-02",
       "ph_ean": "5038061162929",
-      "rating": 4.9
+      "rating": 4.9,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Braun",
@@ -888,7 +906,9 @@
       "ph_ean": "8021098770745",
       "rating": 4.2,
       "prev_price": 54.58,
-      "prev_date": "2026-12-04"
+      "prev_date": "2026-12-04",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

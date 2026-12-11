@@ -21,7 +21,7 @@
     {
       "brand": "Ninja",
       "name": "Foodi MAX Dual Zone AF400EU",
-      "price": 196.34,
+      "price": 209.0,
       "score": 9.3,
       "label": "Beste keuze",
       "reviews": "bol-score 4,7 van 5",
@@ -87,19 +87,21 @@
         "2026-12-08": 209.0,
         "2026-12-09": 215.99,
         "2026-12-10": 196.34,
-        "2026-12-11": 196.34
+        "2026-12-11": 209.0
       },
       "low_price": 196.34,
       "synced": "2026-12-11",
-      "prev_price": 215.99,
-      "prev_date": "2026-12-09",
+      "prev_price": 196.34,
+      "prev_date": "2026-12-11",
       "ph_ean": "0622356245272",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Ninja",
       "name": "Double Stack XXL 9,5 liter SL400EU",
-      "price": 181.99,
+      "price": 182.0,
       "score": 9.1,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -156,14 +158,16 @@
         "2026-12-08": 179.96,
         "2026-12-09": 194.99,
         "2026-12-10": 192.47,
-        "2026-12-11": 181.99
+        "2026-12-11": 182.0
       },
       "low_price": 159.99,
       "synced": "2026-12-11",
       "ph_ean": "0622356280822",
       "rating": 4.6,
       "prev_price": 192.47,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Ninja",
@@ -260,12 +264,14 @@
       "prev_price": 221.8,
       "prev_date": "2026-12-05",
       "ph_ean": "0622356270373",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
       "name": "5000 Series Dual Basket NA551/00",
-      "price": 217.0,
+      "price": 234.0,
       "score": 9.0,
       "label": "Beste premium",
       "reviews": "bol-score 4,6 van 5",
@@ -347,18 +353,20 @@
         "2026-12-08": 217.0,
         "2026-12-09": 217.0,
         "2026-12-10": 217.0,
-        "2026-12-11": 217.0
+        "2026-12-11": 234.0
       },
       "low_price": 179.0,
-      "prev_price": 229.0,
-      "prev_date": "2026-12-06",
+      "prev_price": 217.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "8720389047459",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
       "name": "3000 Series Dual Basket NA350/00",
-      "price": 126.95,
+      "price": 143.95,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -440,13 +448,15 @@
         "2026-12-08": 126.95,
         "2026-12-09": 126.95,
         "2026-12-10": 126.95,
-        "2026-12-11": 126.95
+        "2026-12-11": 143.95
       },
       "low_price": 126.95,
-      "prev_price": 136.93,
-      "prev_date": "2026-12-04",
+      "prev_price": 126.95,
+      "prev_date": "2026-12-11",
       "ph_ean": "8720389033025",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Tefal",
@@ -525,7 +535,9 @@
       "prev_price": 135.0,
       "prev_date": "2026-12-10",
       "ph_ean": "3045380026674",
-      "rating": 4.2
+      "rating": 4.2,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Tristar",
@@ -618,12 +630,14 @@
       "prev_price": 79.99,
       "prev_date": "2026-12-06",
       "ph_ean": "8711658525983",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Cosori",
       "name": "Dual Blaze TwinFry 10 liter",
-      "price": 213.0,
+      "price": 219.99,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -705,13 +719,15 @@
         "2026-12-08": 210.0,
         "2026-12-09": 210.0,
         "2026-12-10": 213.0,
-        "2026-12-11": 213.0
+        "2026-12-11": 219.99
       },
       "low_price": 200.0,
-      "prev_price": 210.0,
-      "prev_date": "2026-12-09",
+      "prev_price": 213.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "0810123673285",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Seeger",
@@ -804,7 +820,9 @@
       "prev_price": 74.99,
       "prev_date": "2026-12-04",
       "ph_ean": "8712837885645",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Princess",
@@ -842,7 +860,9 @@
       "low_price": 99.99,
       "ph_ean": "8712836998261",
       "rating": 5.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

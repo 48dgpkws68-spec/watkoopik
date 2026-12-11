@@ -74,7 +74,9 @@
       },
       "low_price": 999.0,
       "ph_ean": "8806096361924",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Sony",
@@ -149,7 +151,9 @@
       "ph_ean": "4548736178335",
       "prev_price": 2089.0,
       "prev_date": "2026-12-06",
-      "rating": 4.0
+      "rating": 4.0,
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -222,7 +226,9 @@
       "synced": "2026-12-11",
       "prev_price": 1549.0,
       "prev_date": "2026-12-03",
-      "ph_ean": "8806099124229"
+      "ph_ean": "8806099124229",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "TCL",
@@ -295,7 +301,9 @@
       "ph_ean": "5901292531775",
       "rating": 5.0,
       "prev_price": 1399.0,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -369,12 +377,14 @@
       "prev_price": 849.0,
       "prev_date": "2026-12-10",
       "ph_ean": "8806099134341",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
       "name": "QE65QN83H",
-      "price": 1099.0,
+      "price": 1199.0,
       "score": 8.7,
       "label": null,
       "reviews": "",
@@ -436,13 +446,15 @@
         "2026-12-08": 1277.0,
         "2026-12-09": 1302.54,
         "2026-12-10": 1302.54,
-        "2026-12-11": 1099.0
+        "2026-12-11": 1199.0
       },
       "low_price": 1019.0,
       "synced": "2026-12-11",
       "ph_ean": "8806099129613",
-      "prev_price": 1302.54,
-      "prev_date": "2026-12-10"
+      "prev_price": 1099.0,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -492,7 +504,9 @@
       "low_price": 1149.0,
       "ph_ean": "8806099134044",
       "rating": 4.5,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "LG",
@@ -544,7 +558,9 @@
       "rating": 5.0,
       "synced": "2026-12-11",
       "prev_price": 799.0,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Hisense",
@@ -584,7 +600,9 @@
       "low_price": 899.0,
       "ph_ean": "6942351433967",
       "rating": 4.5,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Hisense",
@@ -658,7 +676,9 @@
       "ph_ean": "6942351432595",
       "rating": 4.8,
       "prev_price": 799.0,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

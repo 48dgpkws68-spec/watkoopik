@@ -56,12 +56,14 @@
       "low_price": 679.0,
       "ph_ean": "6976233676135",
       "rating": 4.7,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Dreame",
       "name": "X50 Ultra Complete",
-      "price": 712.5,
+      "price": 753.99,
       "score": 9.2,
       "label": "Beste premium",
       "reviews": "bol-score 4,6 van 5",
@@ -147,13 +149,15 @@
         "2026-12-08": 749.0,
         "2026-12-09": 732.5,
         "2026-12-10": 712.5,
-        "2026-12-11": 712.5
+        "2026-12-11": 753.99
       },
       "low_price": 599.0,
-      "prev_price": 732.5,
-      "prev_date": "2026-12-09",
+      "prev_price": 712.5,
+      "prev_date": "2026-12-11",
       "ph_ean": "6977328065568",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Roborock",
@@ -248,7 +252,9 @@
       "prev_price": 719.0,
       "prev_date": "2026-12-07",
       "ph_ean": "6936905904522",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Ecovacs",
@@ -331,12 +337,14 @@
       "synced": "2026-12-11",
       "ph_ean": "6970135039548",
       "prev_price": 578.0,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "eufy",
       "name": "Omni E25",
-      "price": 486.0,
+      "price": 549.0,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -419,13 +427,15 @@
         "2026-12-08": 549.0,
         "2026-12-09": 549.0,
         "2026-12-10": 549.0,
-        "2026-12-11": 486.0
+        "2026-12-11": 549.0
       },
       "low_price": 486.0,
-      "prev_price": 549.0,
-      "prev_date": "2026-12-10",
+      "prev_price": 486.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "0194644229078",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Roborock",
@@ -519,7 +529,9 @@
       "prev_price": 429.0,
       "prev_date": "2026-12-07",
       "ph_ean": "6936905901675",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Dreame",
@@ -613,7 +625,9 @@
       "prev_price": 439.0,
       "prev_date": "2026-12-10",
       "ph_ean": "6977328066374",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Dreame",
@@ -706,7 +720,9 @@
       "prev_price": 299.0,
       "prev_date": "2026-12-08",
       "ph_ean": "6976233677033",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Roborock",
@@ -759,12 +775,14 @@
       "rating": 4.3,
       "synced": "2026-12-11",
       "prev_price": 189.99,
-      "prev_date": "2026-11-30"
+      "prev_date": "2026-11-30",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Shark",
       "name": "Matrix Plus 2-in-1 RV2620WDEU",
-      "price": 189.0,
+      "price": 192.78,
       "score": 8.0,
       "label": null,
       "reviews": "bol-score 4,0 van 5",
@@ -806,14 +824,16 @@
         "2026-12-08": 190.85,
         "2026-12-09": 189.0,
         "2026-12-10": 189.0,
-        "2026-12-11": 189.0
+        "2026-12-11": 192.78
       },
       "low_price": 185.24,
       "ph_ean": "0622356298308",
       "rating": 4.0,
       "synced": "2026-12-11",
-      "prev_price": 190.85,
-      "prev_date": "2026-12-08"
+      "prev_price": 189.0,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

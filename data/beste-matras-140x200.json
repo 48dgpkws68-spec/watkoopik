@@ -91,12 +91,14 @@
       "ph_ean": "4251822526674",
       "synced": "2026-12-11",
       "prev_price": 409.0,
-      "prev_date": "2026-12-05"
+      "prev_date": "2026-12-05",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Maan matras",
       "name": "Pocketvering Hybrid 140x200 25 cm",
-      "price": 209.95,
+      "price": 199.95,
       "score": 9.0,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,5 van 5",
@@ -141,13 +143,15 @@
         "2026-12-08": 199.95,
         "2026-12-09": 209.95,
         "2026-12-10": 209.95,
-        "2026-12-11": 209.95
+        "2026-12-11": 199.95
       },
       "low_price": 189.95,
       "ph_ean": "8721082562546",
       "synced": "2026-12-11",
-      "prev_price": 199.95,
-      "prev_date": "2026-12-08"
+      "prev_price": 209.95,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Tempur",
@@ -201,7 +205,9 @@
       "ph_ean": "5714714436448",
       "synced": "2026-12-11",
       "prev_price": 1274.25,
-      "prev_date": "2026-12-02"
+      "prev_date": "2026-12-02",
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Akkon",
@@ -255,12 +261,14 @@
       },
       "low_price": 319.0,
       "ph_ean": "8720682559727",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Lexzurn",
       "name": "Pocketvering Matras met koudschuim 140x200",
-      "price": 174.56,
+      "price": 179.99,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -305,13 +313,15 @@
         "2026-12-08": 179.99,
         "2026-12-09": 179.99,
         "2026-12-10": 179.99,
-        "2026-12-11": 174.56
+        "2026-12-11": 179.99
       },
       "low_price": 171.1,
       "ph_ean": "4262475030876",
       "synced": "2026-12-11",
-      "prev_price": 179.99,
-      "prev_date": "2026-12-10"
+      "prev_price": 174.56,
+      "prev_date": "2026-12-11",
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Maan matras",
@@ -367,7 +377,9 @@
       "ph_ean": "8721082562935",
       "synced": "2026-12-11",
       "prev_price": 149.0,
-      "prev_date": "2026-12-03"
+      "prev_date": "2026-12-03",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Ada Sleep",
@@ -423,7 +435,9 @@
       "ph_ean": "8720634904483",
       "synced": "2026-12-11",
       "prev_price": 144.95,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Best Life",
@@ -479,7 +493,9 @@
       "ph_ean": "8720938061493",
       "synced": "2026-12-11",
       "prev_price": 169.99,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Elekiatech",
@@ -533,7 +549,9 @@
       },
       "low_price": 249.99,
       "ph_ean": "8721042021014",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "The White Stone",
@@ -587,7 +605,9 @@
       },
       "low_price": 213.1,
       "ph_ean": "8052693632923",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

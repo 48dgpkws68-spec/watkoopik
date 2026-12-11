@@ -124,7 +124,9 @@
       "low_price": 109.98,
       "ph_ean": "8721161762737",
       "rating": 4.5,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 16:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Inventum",
@@ -175,7 +177,9 @@
       "rating": 4.0,
       "synced": "2026-12-11",
       "prev_price": 129.0,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Tomado",
@@ -224,7 +228,9 @@
       "low_price": 39.99,
       "ph_ean": "8712876502701",
       "rating": 4.2,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Inventum",
@@ -275,7 +281,9 @@
       "rating": 4.4,
       "synced": "2026-12-11",
       "prev_price": 79.0,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Inventum",
@@ -326,7 +334,9 @@
       "rating": 4.3,
       "synced": "2026-12-11",
       "prev_price": 159.0,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "DistinQ",
@@ -375,7 +385,9 @@
       "low_price": 69.95,
       "ph_ean": "8720256690795",
       "rating": 4.5,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "6 dagen",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Auronic",
@@ -426,7 +438,9 @@
       "rating": 4.3,
       "synced": "2026-12-11",
       "prev_price": 38.99,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Tristar",
@@ -477,7 +491,9 @@
       "rating": 4.2,
       "synced": "2026-12-11",
       "prev_price": 35.99,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Auronic",
@@ -528,7 +544,9 @@
       "rating": 4.3,
       "synced": "2026-12-11",
       "prev_price": 84.99,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "CoolHome",
@@ -579,7 +597,9 @@
       "rating": 4.6,
       "synced": "2026-12-11",
       "prev_price": 99.0,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ]
 }

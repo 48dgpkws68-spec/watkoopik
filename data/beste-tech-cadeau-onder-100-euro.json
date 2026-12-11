@@ -57,7 +57,9 @@
       "low_price": 45.95,
       "ph_ean": "1200130034299",
       "rating": 4.8,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Anker",
@@ -95,7 +97,9 @@
       "low_price": 59.95,
       "ph_ean": "0194644320881",
       "rating": 4.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Apple",
@@ -182,7 +186,9 @@
       "ph_ean": "0195950667363",
       "rating": 4.7,
       "prev_price": 30.29,
-      "prev_date": "2026-12-03"
+      "prev_date": "2026-12-03",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips Hue",
@@ -269,7 +275,9 @@
       "prev_price": 70.07,
       "prev_date": "2026-12-09",
       "ph_ean": "8718696170717",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Ring",
@@ -356,7 +364,9 @@
       "prev_price": 67.99,
       "prev_date": "2026-12-07",
       "ph_ean": "0840414681798",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Fitbit",
@@ -400,12 +410,14 @@
       "rating": 4.0,
       "synced": "2026-12-11",
       "prev_price": 109.0,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "JBL",
       "name": "Tune 530BT",
-      "price": 49.99,
+      "price": 49.93,
       "score": 8.3,
       "label": null,
       "oneliner": "Lichte draadloze koptelefoon met 50 uur accuduur.",
@@ -479,20 +491,22 @@
         "2026-12-08": 50.49,
         "2026-12-09": 49.99,
         "2026-12-10": 49.99,
-        "2026-12-11": 49.99
+        "2026-12-11": 49.93
       },
       "low_price": 49.79,
       "synced": "2026-12-11",
       "reviews": "bol-score 4,5 van 5",
-      "prev_price": 50.49,
-      "prev_date": "2026-12-08",
+      "prev_price": 49.99,
+      "prev_date": "2026-12-11",
       "ph_ean": "1200130029967",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Nintendo",
       "name": "Switch 2 Pro Controller",
-      "price": 69.99,
+      "price": 78.99,
       "score": 8.6,
       "label": null,
       "oneliner": "Officiële controller voor wie veel op de Switch 2 speelt.",
@@ -566,15 +580,17 @@
         "2026-12-08": 78.99,
         "2026-12-09": 69.99,
         "2026-12-10": 69.99,
-        "2026-12-11": 69.99
+        "2026-12-11": 78.99
       },
       "low_price": 69.99,
       "synced": "2026-12-11",
       "reviews": "bol-score 4,9 van 5",
-      "prev_price": 78.99,
-      "prev_date": "2026-12-08",
+      "prev_price": 69.99,
+      "prev_date": "2026-12-11",
       "ph_ean": "0045496321475",
-      "rating": 4.9
+      "rating": 4.9,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Polaroid",
@@ -627,7 +643,9 @@
       "ph_ean": "9120134285843",
       "synced": "2026-12-11",
       "prev_price": 77.99,
-      "prev_date": "2026-12-09"
+      "prev_date": "2026-12-09",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "JBL",
@@ -714,7 +732,9 @@
       "ph_ean": "1200130015380",
       "prev_price": 62.59,
       "prev_date": "2026-12-08",
-      "rating": 3.9
+      "rating": 3.9,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

@@ -60,12 +60,14 @@
       "low_price": 22.49,
       "ph_ean": "5702017719696",
       "rating": 4.8,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Exploding Kittens",
       "name": "Originele Editie kaartspel",
-      "price": 19.99,
+      "price": 19.19,
       "score": 9.0,
       "label": "Beste prijs-kwaliteit",
       "ean": "0810083040387",
@@ -140,13 +142,15 @@
         "2026-12-08": 19.99,
         "2026-12-09": 19.99,
         "2026-12-10": 19.99,
-        "2026-12-11": 19.99
+        "2026-12-11": 19.19
       },
       "low_price": 18.89,
-      "prev_price": 18.99,
-      "prev_date": "2026-11-29",
+      "prev_price": 19.99,
+      "prev_date": "2026-12-11",
       "ph_ean": "0810083040387",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bialetti",
@@ -214,7 +218,9 @@
       "low_price": 23.95,
       "synced": "2026-12-11",
       "ph_ean": "8006363011686",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Rituals",
@@ -244,9 +250,9 @@
       "ideal": "Wie een cadeau zoekt dat er duurder uitziet dan het is.",
       "text": "De Rituals Sakura Mini Travel Set bestaat uit een foaming shower gel van 50 ml en een bodycrème van 70 ml uit de Sakura-lijn. De geur is gebaseerd op kersenbloesem en rijstmelk en wordt vaak omschreven als zacht en bloemig. De producten zijn in reisformaat, dus ze passen in een toilettas of sporttas.\n\nRituals is een merk dat veel mensen herkennen, waardoor de set bij het uitpakken luxer oogt dan je voor rond de 19 euro zou verwachten. Kopers op bol geven gemiddeld een 4,0, al zijn het nog niet veel beoordelingen. Het nadeel is dat de flesjes klein zijn: na een paar weken is de set op. Zie het daarom als een verwenmoment en niet als voorraad. Twijfel je over de geur, kies dan een andere lijn van Rituals in dezelfde prijsklasse. Met het geld dat overblijft koop je nog wat chocoladeletters of een mooi stuk inpakpapier. Voor een verzorgd cadeau van een luxe merk is dit onze premium keuze binnen het budget.",
       "reviews": "bol-score 4,0 van 5",
-      "bol_title": "Rituals - The Ritual of Sakura - Mini Travel Set 2025 - 120 ml - Geschenkset Dames",
+      "bol_title": "Rituals - The Ritual of Sakura - Mini Travel Set - 120 ml - Geschenkset Dames",
       "url": "https://www.bol.com/nl/nl/p/rituals-sakura-exclusive-travel-set/9300000243241199/",
-      "image": "https://media.s-bol.com/xM1jJVxRRKp9/3lOpGNM/550x375.jpg",
+      "image": "https://media.s-bol.com/G0ODmkvrl9kQ/66QywQR/550x388.jpg",
       "ph": {
         "2026-11-16": 18.86,
         "2026-11-17": 18.86,
@@ -280,7 +286,9 @@
       "synced": "2026-12-11",
       "rating": 4.0,
       "prev_price": 17.95,
-      "prev_date": "2026-12-08"
+      "prev_date": "2026-12-08",
+      "levering": "Op voorraad. Voor 20:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Komfortec",
@@ -366,7 +374,9 @@
       "ph_ean": "4255684900252",
       "rating": 4.7,
       "prev_price": 19.83,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Yankee Candle",
@@ -452,7 +462,9 @@
       "prev_price": 24.41,
       "prev_date": "2026-12-10",
       "ph_ean": "5038581028903",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "999 Games",
@@ -538,7 +550,9 @@
       "prev_price": 12.19,
       "prev_date": "2026-12-10",
       "ph_ean": "8720289471064",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Studio ME",
@@ -624,7 +638,9 @@
       "prev_price": 22.99,
       "prev_date": "2026-12-05",
       "ph_ean": "8720254782447",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Contigo",
@@ -706,7 +722,9 @@
       "low_price": 24.99,
       "synced": "2026-12-11",
       "ph_ean": "0840276159916",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "6 dagen",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Murdoku",
@@ -792,7 +810,9 @@
       "ph_ean": "9789059965607",
       "rating": 4.8,
       "prev_price": 22.7,
-      "prev_date": "2026-11-24"
+      "prev_date": "2026-11-24",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

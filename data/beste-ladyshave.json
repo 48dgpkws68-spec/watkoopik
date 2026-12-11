@@ -113,7 +113,9 @@
       "prev_price": 42.99,
       "prev_date": "2026-12-05",
       "ph_ean": "8720689038263",
-      "rating": 4.1
+      "rating": 4.1,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
@@ -209,7 +211,9 @@
       "prev_price": 23.49,
       "prev_date": "2026-12-10",
       "ph_ean": "8710103534754",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Braun",
@@ -284,7 +288,9 @@
       "prev_price": 136.0,
       "prev_date": "2026-12-10",
       "ph_ean": "8700216963411",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
@@ -323,7 +329,9 @@
       "low_price": 73.99,
       "ph_ean": "8720689037655",
       "rating": 4.1,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Braun",
@@ -389,7 +397,9 @@
       "ph_ean": "8700216963121",
       "synced": "2026-12-11",
       "prev_price": 43.7,
-      "prev_date": "2026-12-01"
+      "prev_date": "2026-12-01",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Remington",
@@ -485,7 +495,9 @@
       "prev_price": 49.9,
       "prev_date": "2026-12-03",
       "ph_ean": "4008496877744",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
@@ -581,7 +593,9 @@
       "prev_price": 44.95,
       "prev_date": "2026-11-18",
       "ph_ean": "8720689038249",
-      "rating": 4.1
+      "rating": 4.1,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "FAVE",
@@ -675,12 +689,14 @@
       },
       "low_price": 49.95,
       "ph_ean": "8720938220180",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Remington",
       "name": "BareMe WDF310",
-      "price": 18.86,
+      "price": 27.27,
       "score": 8.0,
       "label": null,
       "reviews": "",
@@ -765,12 +781,14 @@
         "2026-12-08": 19.34,
         "2026-12-09": 19.34,
         "2026-12-10": 19.34,
-        "2026-12-11": 18.86
+        "2026-12-11": 27.27
       },
       "low_price": 18.86,
-      "prev_price": 19.34,
-      "prev_date": "2026-12-10",
-      "ph_ean": "5038061182583"
+      "prev_price": 18.86,
+      "prev_date": "2026-12-11",
+      "ph_ean": "5038061182583",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Remington",
@@ -866,7 +884,9 @@
       "prev_price": 29.99,
       "prev_date": "2026-11-23",
       "ph_ean": "4008496976171",
-      "rating": 3.9
+      "rating": 3.9,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

@@ -101,7 +101,9 @@
       "low_price": 23.76,
       "synced": "2026-12-11",
       "ph_ean": "7611160100092",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Xiaomi",
@@ -177,7 +179,9 @@
       "ph_ean": "6941812758663",
       "rating": 4.2,
       "prev_price": 18.95,
-      "prev_date": "2026-12-09"
+      "prev_date": "2026-12-09",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Black Diamond",
@@ -245,7 +249,9 @@
       "ph_ean": "0793661519881",
       "prev_price": 22.65,
       "prev_date": "2026-11-27",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Exploding Kittens",
@@ -321,7 +327,9 @@
       "prev_price": 18.99,
       "prev_date": "2026-11-29",
       "ph_ean": "0810083040387",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bialetti",
@@ -388,7 +396,9 @@
       "low_price": 23.95,
       "synced": "2026-12-11",
       "ph_ean": "8006363011686",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Jumbo",
@@ -438,7 +448,9 @@
       "rating": 4.6,
       "synced": "2026-12-11",
       "prev_price": 18.19,
-      "prev_date": "2026-12-03"
+      "prev_date": "2026-12-03",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "LEGO",
@@ -476,7 +488,9 @@
       "low_price": 21.99,
       "ph_ean": "5702018035023",
       "rating": 5.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Contigo",
@@ -521,7 +535,9 @@
       "low_price": 24.99,
       "ph_ean": "0840276159916",
       "rating": 4.4,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "6 dagen",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Mancor",
@@ -563,7 +579,9 @@
       "low_price": 15.99,
       "ph_ean": "8720165029075",
       "rating": 4.7,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Whisiskey",
@@ -637,7 +655,9 @@
       "low_price": 15.99,
       "synced": "2026-12-11",
       "ph_ean": "8720174772405",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

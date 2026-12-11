@@ -70,7 +70,9 @@
       "rating": 4.6,
       "synced": "2026-12-11",
       "prev_price": 179.0,
-      "prev_date": "2026-12-09"
+      "prev_date": "2026-12-09",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Huawei",
@@ -113,7 +115,9 @@
       "low_price": 144.0,
       "ph_ean": "6942103132001",
       "rating": 4.7,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Garmin",
@@ -158,7 +162,9 @@
       "rating": 4.4,
       "synced": "2026-12-11",
       "prev_price": 170.0,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Polar",
@@ -196,12 +202,14 @@
       "low_price": 161.99,
       "ph_ean": "0725882060453",
       "rating": 4.1,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Polar",
       "name": "Ignite 3",
-      "price": 171.72,
+      "price": 174.31,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,1 van 5",
@@ -234,14 +242,16 @@
         "2026-12-08": 174.31,
         "2026-12-09": 173.62,
         "2026-12-10": 173.93,
-        "2026-12-11": 171.72
+        "2026-12-11": 174.31
       },
       "low_price": 169.15,
       "ph_ean": "0725882062488",
       "rating": 4.1,
       "synced": "2026-12-11",
-      "prev_price": 173.93,
-      "prev_date": "2026-12-10"
+      "prev_price": 171.72,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Garmin",
@@ -284,7 +294,9 @@
       "low_price": 175.0,
       "ph_ean": "0753759279660",
       "rating": 4.6,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Amazfit",
@@ -327,7 +339,9 @@
       "low_price": 169.0,
       "ph_ean": "6972596107446",
       "rating": 4.6,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Huawei",
@@ -370,12 +384,14 @@
       "low_price": 159.0,
       "ph_ean": "6942103155048",
       "rating": 4.4,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Huawei",
       "name": "Watch Fit 5",
-      "price": 155.95,
+      "price": 154.0,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -408,12 +424,16 @@
         "2026-12-08": 155.95,
         "2026-12-09": 155.95,
         "2026-12-10": 155.95,
-        "2026-12-11": 155.95
+        "2026-12-11": 154.0
       },
-      "low_price": 155.95,
+      "low_price": 154.0,
       "ph_ean": "6942103189685",
       "rating": 4.7,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "prev_price": 155.95,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Polar",
@@ -456,7 +476,9 @@
       "low_price": 165.0,
       "ph_ean": "0725882058153",
       "rating": 4.1,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

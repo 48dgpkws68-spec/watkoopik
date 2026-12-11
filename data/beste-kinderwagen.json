@@ -74,12 +74,14 @@
       "low_price": 519.0,
       "synced": "2026-12-11",
       "prev_price": 519.0,
-      "prev_date": "2026-12-05"
+      "prev_date": "2026-12-05",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Maxi-Cosi",
       "name": "Zelia S Trio2 3-in-1",
-      "price": 269.63,
+      "price": 279.99,
       "score": 9.0,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,7 van 5",
@@ -164,18 +166,20 @@
         "2026-12-08": 279.0,
         "2026-12-09": 279.0,
         "2026-12-10": 279.0,
-        "2026-12-11": 269.63
+        "2026-12-11": 279.99
       },
       "low_price": 258.0,
-      "prev_price": 279.0,
-      "prev_date": "2026-12-10",
+      "prev_price": 269.63,
+      "prev_date": "2026-12-11",
       "ph_ean": "3220669980179",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Cybex",
       "name": "e-Gazelle S",
-      "price": 755.0,
+      "price": 1099.0,
       "score": 9.1,
       "label": "Beste premium",
       "reviews": "bol-score 5,0 van 5",
@@ -237,14 +241,16 @@
         "2026-12-08": 699.0,
         "2026-12-09": 755.0,
         "2026-12-10": 755.0,
-        "2026-12-11": 755.0
+        "2026-12-11": 1099.0
       },
       "low_price": 649.0,
       "synced": "2026-12-11",
-      "prev_price": 699.0,
-      "prev_date": "2026-12-08",
+      "prev_price": 755.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "4063846465828",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Maxi-Cosi",
@@ -283,7 +289,9 @@
       "low_price": 314.99,
       "ph_ean": "3220660006403",
       "rating": 4.4,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Joie",
@@ -376,12 +384,14 @@
         "2026-12-11": 329.0
       },
       "low_price": 329.0,
-      "ph_ean": "5056080620695"
+      "ph_ean": "5056080620695",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Lionelo",
       "name": "Amber 3-in-1",
-      "price": 308.0,
+      "price": 308.43,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,4 van 5",
@@ -466,13 +476,15 @@
         "2026-12-08": 297.9,
         "2026-12-09": 297.9,
         "2026-12-10": 297.9,
-        "2026-12-11": 308.0
+        "2026-12-11": 308.43
       },
       "low_price": 290.45,
-      "prev_price": 297.9,
-      "prev_date": "2026-12-10",
+      "prev_price": 308.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "5903771724708",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Mutsy",
@@ -565,7 +577,9 @@
         "2026-12-11": 319.0
       },
       "low_price": 319.0,
-      "ph_ean": "6095953235269"
+      "ph_ean": "6095953235269",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Maxi-Cosi",
@@ -628,7 +642,9 @@
       },
       "low_price": 524.99,
       "ph_ean": "3220660011872",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Lionelo",
@@ -724,7 +740,9 @@
       "prev_price": 270.0,
       "prev_date": "2026-12-02",
       "ph_ean": "5903771720878",
-      "rating": 4.2
+      "rating": 4.2,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Joie",
@@ -817,7 +835,9 @@
         "2026-12-11": 179.99
       },
       "low_price": 179.99,
-      "ph_ean": "5056080618692"
+      "ph_ean": "5056080618692",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

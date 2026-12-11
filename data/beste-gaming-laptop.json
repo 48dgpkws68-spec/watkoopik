@@ -89,7 +89,9 @@
       "low_price": 1749.0,
       "prev_price": 1955.95,
       "prev_date": "2026-12-01",
-      "ph_ean": "4711387940549"
+      "ph_ean": "4711387940549",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Lenovo",
@@ -183,7 +185,9 @@
       },
       "low_price": 2999.0,
       "ph_ean": "0199271297346",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Dell",
@@ -240,7 +244,9 @@
       },
       "low_price": 4999.95,
       "ph_ean": "0884116492078",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "ASUS",
@@ -336,12 +342,14 @@
       "prev_price": 4099.0,
       "prev_date": "2026-12-07",
       "ph_ean": "4711636516006",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "ASUS",
       "name": "TUF Gaming A18 FA808UM-S8132W",
-      "price": 1699.0,
+      "price": 1714.0,
       "score": 8.8,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,7 van 5",
@@ -426,13 +434,15 @@
         "2026-12-08": 1619.0,
         "2026-12-09": 1610.0,
         "2026-12-10": 1579.0,
-        "2026-12-11": 1699.0
+        "2026-12-11": 1714.0
       },
       "low_price": 1299.0,
-      "prev_price": 1579.0,
-      "prev_date": "2026-12-10",
+      "prev_price": 1699.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "4711636489188",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "MSI",
@@ -471,7 +481,9 @@
       },
       "low_price": 1567.0,
       "ph_ean": "4711377345682",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 14 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Acer",
@@ -526,7 +538,9 @@
       "ph_ean": "4711721144862",
       "synced": "2026-12-11",
       "prev_price": 1829.0,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Acer",
@@ -622,7 +636,9 @@
       "prev_price": 1519.0,
       "prev_date": "2026-12-09",
       "ph_ean": "4711721048832",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Lenovo",
@@ -710,7 +726,9 @@
       "prev_price": 1403.0,
       "prev_date": "2026-12-09",
       "ph_ean": "0199271275627",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "ASUS",
@@ -750,7 +768,9 @@
       "low_price": 1249.0,
       "ph_ean": "4711636427852",
       "rating": 3.9,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

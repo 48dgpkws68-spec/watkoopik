@@ -90,7 +90,9 @@
       "ph_ean": "4052138015117",
       "synced": "2026-12-11",
       "prev_price": 199.99,
-      "prev_date": "2026-11-27"
+      "prev_date": "2026-11-27",
+      "levering": "Op voorraad. Voor 20:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Meaco",
@@ -148,7 +150,9 @@
       },
       "low_price": 516.89,
       "ph_ean": "5060409601777",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Pro Breeze",
@@ -208,12 +212,14 @@
       "ph_ean": "5060596028203",
       "synced": "2026-12-11",
       "prev_price": 209.99,
-      "prev_date": "2026-12-08"
+      "prev_date": "2026-12-08",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "De'Longhi",
       "name": "Tasciugo AriaDry Evo DEP216",
-      "price": 329.0,
+      "price": 296.0,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -260,13 +266,15 @@
         "2026-12-08": 263.0,
         "2026-12-09": 329.0,
         "2026-12-10": 329.0,
-        "2026-12-11": 329.0
+        "2026-12-11": 296.0
       },
       "low_price": 263.0,
       "ph_ean": "8004399037038",
       "synced": "2026-12-11",
-      "prev_price": 263.0,
-      "prev_date": "2026-12-08"
+      "prev_price": 329.0,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bloomfold",
@@ -319,7 +327,9 @@
       "low_price": 349.0,
       "ph_ean": "8721082275422",
       "rating": 4.7,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Duux",
@@ -379,7 +389,9 @@
       "ph_ean": "8716164987508",
       "synced": "2026-12-11",
       "prev_price": 349.99,
-      "prev_date": "2026-12-03"
+      "prev_date": "2026-12-03",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Eeese",
@@ -437,7 +449,9 @@
       },
       "low_price": 169.0,
       "ph_ean": "5704841025899",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "VONROC",
@@ -497,7 +511,9 @@
       "ph_ean": "8717479113781",
       "synced": "2026-12-11",
       "prev_price": 197.95,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 20:30 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "De'Longhi",
@@ -556,7 +572,9 @@
       "rating": 3.7,
       "synced": "2026-12-11",
       "prev_price": 239.9,
-      "prev_date": "2026-12-08"
+      "prev_date": "2026-12-08",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "EcoAir",
@@ -596,7 +614,9 @@
       },
       "low_price": 329.0,
       "ph_ean": "5051462013799",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

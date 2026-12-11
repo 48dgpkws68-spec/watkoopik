@@ -68,7 +68,9 @@
       "rating": 4.4,
       "synced": "2026-12-11",
       "prev_price": 47.95,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Nordlandia",
@@ -113,12 +115,14 @@
       "rating": 4.3,
       "synced": "2026-12-11",
       "prev_price": 36.95,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Konstsmide",
       "name": "2388 snoerverlichting 10 lampen 80 LED",
-      "price": 41.75,
+      "price": 41.95,
       "score": 8.7,
       "label": "Beste premium",
       "reviews": "bol-score 5,0 van 5",
@@ -151,14 +155,16 @@
         "2026-12-08": 41.95,
         "2026-12-09": 41.95,
         "2026-12-10": 41.95,
-        "2026-12-11": 41.75
+        "2026-12-11": 41.95
       },
       "low_price": 37.11,
       "ph_ean": "7318302388126",
       "rating": 5.0,
       "synced": "2026-12-11",
-      "prev_price": 41.95,
-      "prev_date": "2026-12-10"
+      "prev_price": 41.75,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:30 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Springos",
@@ -203,7 +209,9 @@
       "rating": 4.3,
       "synced": "2026-12-11",
       "prev_price": 22.95,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Anna's Collection",
@@ -246,7 +254,9 @@
       "low_price": 30.02,
       "ph_ean": "8713619426513",
       "synced": "2026-12-11",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Anna's Collection",
@@ -289,15 +299,17 @@
       "low_price": 37.49,
       "ph_ean": "8713619432873",
       "rating": 3.9,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Lumineo",
       "name": "Kerstverlichting 480 LED 36 m klassiek warm wit",
-      "price": 18.45,
+      "price": 18.95,
       "score": 8.2,
       "label": null,
-      "reviews": "bol-score 3,9 van 5",
+      "reviews": "bol-score 3,7 van 5",
       "oneliner": "Lang snoer met timer en dimmer voor minder dan 20 euro.",
       "specs": {
         "LED's": "480",
@@ -327,17 +339,21 @@
         "2026-12-08": 18.45,
         "2026-12-09": 18.45,
         "2026-12-10": 18.45,
-        "2026-12-11": 18.45
+        "2026-12-11": 18.95
       },
       "low_price": 18.45,
       "ph_ean": "8718532500944",
-      "rating": 3.9,
-      "synced": "2026-12-11"
+      "rating": 3.7,
+      "synced": "2026-12-11",
+      "prev_price": 18.45,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:30 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Lumineo",
       "name": "IJspegel lichtgordijn 7,5 m 175 LED warm wit",
-      "price": 15.24,
+      "price": 16.0,
       "score": 8.0,
       "label": null,
       "reviews": "bol-score 4,1 van 5",
@@ -370,14 +386,16 @@
         "2026-12-08": 15.49,
         "2026-12-09": 15.49,
         "2026-12-10": 15.49,
-        "2026-12-11": 15.24
+        "2026-12-11": 16.0
       },
       "low_price": 15.24,
       "ph_ean": "8711277339527",
       "rating": 4.1,
       "synced": "2026-12-11",
-      "prev_price": 15.49,
-      "prev_date": "2026-12-10"
+      "prev_price": 15.24,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 16:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Levano",
@@ -414,7 +432,9 @@
       },
       "low_price": 19.99,
       "ph_ean": "4745092970706",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Konstsmide",
@@ -457,7 +477,9 @@
       "low_price": 29.95,
       "ph_ean": "7318304162502",
       "rating": 5.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

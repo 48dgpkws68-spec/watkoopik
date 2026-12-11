@@ -57,7 +57,9 @@
       "low_price": 373.0,
       "ph_ean": "6978515255427",
       "rating": 4.6,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Dyson",
@@ -154,7 +156,9 @@
       "prev_price": 799.0,
       "prev_date": "2026-12-09",
       "ph_ean": "5025155136201",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -209,7 +213,9 @@
       },
       "low_price": 285.0,
       "prev_price": 306.0,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Miele",
@@ -295,7 +301,9 @@
       "prev_price": 379.0,
       "prev_date": "2026-12-07",
       "ph_ean": "4002516794509",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "AEG",
@@ -389,7 +397,9 @@
       "prev_price": 430.0,
       "prev_date": "2026-12-09",
       "ph_ean": "7333394093550",
-      "rating": 4.2
+      "rating": 4.2,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bosch",
@@ -466,7 +476,9 @@
       "ph_ean": "4242005606917",
       "rating": 4.3,
       "prev_price": 339.0,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bosch",
@@ -562,7 +574,9 @@
       "prev_price": 292.0,
       "prev_date": "2026-12-09",
       "ph_ean": "4242005307005",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Miele",
@@ -647,12 +661,14 @@
       "ph_ean": "4002516384748",
       "prev_price": 329.0,
       "prev_date": "2026-12-09",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "AEG",
       "name": "Animal 6000 AB61A4DB",
-      "price": 164.1,
+      "price": 208.0,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 4,2 van 5",
@@ -735,13 +751,15 @@
         "2026-12-08": 164.1,
         "2026-12-09": 208.0,
         "2026-12-10": 164.1,
-        "2026-12-11": 164.1
+        "2026-12-11": 208.0
       },
       "low_price": 145.0,
-      "prev_price": 208.0,
-      "prev_date": "2026-12-09",
+      "prev_price": 164.1,
+      "prev_date": "2026-12-11",
       "ph_ean": "7332543828241",
-      "rating": 4.2
+      "rating": 4.2,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bissell",
@@ -835,7 +853,9 @@
       "prev_price": 82.0,
       "prev_date": "2026-11-18",
       "ph_ean": "0011120247541",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

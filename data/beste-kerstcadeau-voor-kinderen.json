@@ -97,7 +97,9 @@
       "prev_price": 61.93,
       "prev_date": "2026-12-10",
       "ph_ean": "5702018054826",
-      "rating": 4.9
+      "rating": 4.9,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Ravensburger",
@@ -175,7 +177,9 @@
       "ph_ean": "4005556275977",
       "prev_price": 42.05,
       "prev_date": "2026-12-06",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Nintendo",
@@ -235,7 +239,9 @@
       "ph_ean": "0045496337414",
       "synced": "2026-12-11",
       "prev_price": 489.0,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Fujifilm",
@@ -266,7 +272,7 @@
       "text": "Een foto maken en hem meteen in je hand houden: voor kinderen voelt dat nog steeds als toverij. De instax mini 13 is de opvolger van de mini 12 en een leuk kerstcadeau voor kinderen vanaf een jaar of 8 en tieners. Je drukt af en de camera regelt de belichting en de flitser zelf. Door twee keer aan de lens te draaien staat hij in de close-upstand voor foto's van dichtbij. Naast de lens zit een spiegeltje voor selfies. De foto's zijn zo groot als een bankpasje.\n\nNieuw is een zelfontspanner van 2 of 10 seconden, zodat ook je kind zelf op de familiefoto staat. De camera werkt op twee AA-batterijen, die in de doos zitten. Het fotopapier koop je los, reken op ongeveer een euro per foto. Doe er dus meteen een pak film bij, anders kan je kind op kerstavond nog niets. Op bol staat hij op een 4,7. Er is geen scherm, je ziet de foto pas als hij is geprint. Juist dat maakt kinderen bewuster bij elke foto.",
       "ean": "4547410564884",
       "rating": 4.7,
-      "bol_title": "FUJIFILM instax mini 13 – Instant Camera – Dreamy Purple",
+      "bol_title": "FUJIFILM instax mini 13 - Instant Camera - Paars - Dreamy Purple",
       "url": "https://www.bol.com/nl/nl/p/fujifilm-instax-mini-13-instant-camera-dreamy-purple/9300000303263562/",
       "image": "https://media.s-bol.com/zLlkOp8X9ZRm/mq3Ko40/550x655.jpg",
       "ph": {
@@ -297,7 +303,9 @@
       "ph_ean": "4547410564884",
       "synced": "2026-12-11",
       "prev_price": 86.0,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "LEGO",
@@ -375,12 +383,14 @@
       "prev_price": 56.1,
       "prev_date": "2026-12-07",
       "ph_ean": "5702017583822",
-      "rating": 4.9
+      "rating": 4.9,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "LEGO",
       "name": "Friends Boomhut voor de vrienden 42652",
-      "price": 53.3,
+      "price": 44.99,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -446,14 +456,16 @@
         "2026-12-08": 44.99,
         "2026-12-09": 44.99,
         "2026-12-10": 44.99,
-        "2026-12-11": 53.3
+        "2026-12-11": 44.99
       },
       "low_price": 43.99,
       "synced": "2026-12-11",
-      "prev_price": 44.99,
-      "prev_date": "2026-12-10",
+      "prev_price": 53.3,
+      "prev_date": "2026-12-11",
       "ph_ean": "5702017815206",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "LEGO",
@@ -531,7 +543,9 @@
       "prev_price": 49.99,
       "prev_date": "2026-12-10",
       "ph_ean": "5702017812878",
-      "rating": 4.9
+      "rating": 4.9,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "VTech",
@@ -609,7 +623,9 @@
       "ph_ean": "3417761938232",
       "rating": 4.4,
       "prev_price": 50.0,
-      "prev_date": "2026-12-01"
+      "prev_date": "2026-12-01",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Hot Wheels",
@@ -665,7 +681,9 @@
       "synced": "2026-12-11",
       "rating": 4.5,
       "prev_price": 95.99,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "6 dagen",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "PLAYMOBIL",
@@ -704,7 +722,9 @@
       "low_price": 79.99,
       "ph_ean": "4008789709004",
       "rating": 4.8,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "6 dagen",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

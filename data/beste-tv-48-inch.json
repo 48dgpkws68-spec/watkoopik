@@ -94,7 +94,9 @@
       "synced": "2026-12-11",
       "rating": 4.8,
       "prev_price": 809.0,
-      "prev_date": "2026-11-25"
+      "prev_date": "2026-11-25",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -134,7 +136,9 @@
       },
       "low_price": 1019.0,
       "ph_ean": "8806099124182",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "LG",
@@ -200,7 +204,9 @@
       "synced": "2026-12-11",
       "rating": 4.7,
       "prev_price": 936.11,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Sony",
@@ -266,7 +272,9 @@
       "synced": "2026-12-11",
       "rating": 5.0,
       "prev_price": 1199.0,
-      "prev_date": "2026-12-09"
+      "prev_date": "2026-12-09",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -305,7 +313,9 @@
       },
       "low_price": 1099.0,
       "ph_ean": "8806097979586",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
@@ -371,7 +381,9 @@
       "synced": "2026-12-11",
       "rating": 5.0,
       "prev_price": 1499.0,
-      "prev_date": "2026-12-09"
+      "prev_date": "2026-12-09",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "LG",
@@ -412,12 +424,14 @@
       "low_price": 964.99,
       "ph_ean": "8806096732168",
       "rating": 4.7,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
       "name": "48OLED811",
-      "price": 1217.0,
+      "price": 1249.0,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -470,14 +484,16 @@
         "2026-12-08": 1249.0,
         "2026-12-09": 1249.0,
         "2026-12-10": 1249.0,
-        "2026-12-11": 1217.0
+        "2026-12-11": 1249.0
       },
       "low_price": 1049.0,
       "ph_ean": "8718863051979",
       "synced": "2026-12-11",
-      "prev_price": 1249.0,
-      "prev_date": "2026-12-10",
-      "rating": 5.0
+      "prev_price": 1217.0,
+      "prev_date": "2026-12-11",
+      "rating": 5.0,
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

@@ -70,7 +70,9 @@
       "low_price": 229.99,
       "ph_ean": "4262475031828",
       "rating": 4.3,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "HOMAVO",
@@ -110,7 +112,9 @@
       "low_price": 164.99,
       "ph_ean": "8711544715658",
       "rating": 4.6,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "BSS Bedding",
@@ -150,7 +154,9 @@
       "low_price": 340.0,
       "ph_ean": "5407012530757",
       "rating": 4.9,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "EasyBedden",
@@ -190,7 +196,9 @@
       "low_price": 184.95,
       "ph_ean": "8721238411759",
       "rating": 4.8,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Aiidoits",
@@ -227,12 +235,14 @@
       "low_price": 179.99,
       "ph_ean": "4897156010283",
       "rating": 4.7,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Lexzurn",
       "name": "Koudschuim Pocketvering Matras 140x200 26 cm",
-      "price": 174.56,
+      "price": 179.99,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -262,14 +272,16 @@
         "2026-12-08": 179.99,
         "2026-12-09": 179.99,
         "2026-12-10": 179.99,
-        "2026-12-11": 174.56
+        "2026-12-11": 179.99
       },
       "low_price": 174.56,
       "ph_ean": "4262475030876",
       "rating": 4.7,
       "synced": "2026-12-11",
-      "prev_price": 179.99,
-      "prev_date": "2026-12-10"
+      "prev_price": 174.56,
+      "prev_date": "2026-12-11",
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "BestRest",
@@ -309,7 +321,9 @@
       "low_price": 314.99,
       "ph_ean": "8720512771633",
       "rating": 4.6,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Best Life",
@@ -349,7 +363,9 @@
       "low_price": 154.99,
       "ph_ean": "8720938061493",
       "rating": 4.5,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "INRE",
@@ -388,7 +404,9 @@
       },
       "low_price": 179.99,
       "ph_ean": "0791137325424",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Lexzurn",
@@ -428,7 +446,9 @@
       "low_price": 199.99,
       "ph_ean": "4262475031842",
       "rating": 4.3,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

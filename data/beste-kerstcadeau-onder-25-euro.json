@@ -100,12 +100,14 @@
       "ph_ean": "4060539123942",
       "prev_price": 18.19,
       "prev_date": "2026-12-03",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Asmodee",
       "name": "Dobble Classic",
-      "price": 13.44,
+      "price": 13.42,
       "score": 9.0,
       "label": "Beste prijs-kwaliteit",
       "ean": "3558380043874",
@@ -167,14 +169,16 @@
         "2026-12-08": 13.45,
         "2026-12-09": 13.42,
         "2026-12-10": 13.45,
-        "2026-12-11": 13.44
+        "2026-12-11": 13.42
       },
       "low_price": 12.69,
       "synced": "2026-12-11",
-      "prev_price": 13.42,
-      "prev_date": "2026-12-09",
+      "prev_price": 13.44,
+      "prev_date": "2026-12-11",
       "ph_ean": "3558380043874",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Jumbo",
@@ -248,7 +252,9 @@
       "ph_ean": "8710126130070",
       "rating": 4.8,
       "prev_price": 18.99,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Emsa",
@@ -287,12 +293,14 @@
       "low_price": 21.37,
       "ph_ean": "4009049351674",
       "rating": 4.5,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "LEGO",
       "name": "Creator 3in1 Retro Spelcomputer 31380",
-      "price": 19.0,
+      "price": 16.21,
       "score": 8.7,
       "label": null,
       "ean": "5702018054734",
@@ -354,14 +362,16 @@
         "2026-12-08": 16.24,
         "2026-12-09": 17.99,
         "2026-12-10": 17.49,
-        "2026-12-11": 19.0
+        "2026-12-11": 16.21
       },
       "low_price": 13.99,
       "synced": "2026-12-11",
-      "prev_price": 17.49,
-      "prev_date": "2026-12-10",
+      "prev_price": 19.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "5702018054734",
-      "rating": 4.9
+      "rating": 4.9,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Komfortec",
@@ -435,7 +445,9 @@
       "ph_ean": "4255684900252",
       "rating": 4.7,
       "prev_price": 19.83,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Yankee Candle",
@@ -509,7 +521,9 @@
       "ph_ean": "5038581167510",
       "rating": 4.4,
       "prev_price": 14.9,
-      "prev_date": "2026-11-22"
+      "prev_date": "2026-11-22",
+      "levering": "Op voorraad. Voor 16:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Qomfor",
@@ -570,7 +584,9 @@
       "low_price": 16.5,
       "ph_ean": "8720165757718",
       "rating": 4.6,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Rituals",
@@ -600,9 +616,9 @@
       ],
       "ideal": "Een collega of schoonzus voor wie je een verzorgd cadeau zoekt zonder risico op de verkeerde maat.",
       "text": "De Rituals Sakura Mini Travel Set bevat een foaming shower gel van 50 ml en een bodycrème van 70 ml uit de Sakura-lijn. De geur is gebaseerd op kersenbloesem en rijstmelk en wordt vaak omschreven als zacht en bloemig. Beide producten hebben reisformaat, dus ze passen in een toilettas of weekendtas.\n\nRituals is een veilig cadeaumerk, juist omdat bijna iedereen het merk herkent. Kopers op bol geven de set gemiddeld een 4,0, al zijn het nog niet veel beoordelingen. Het nadeel is dat de flesjes klein zijn, dus zie het als een verwenmoment en niet als voorraad. Als kerstcadeau onder 25 euro is de set een goede keuze voor Secret Santa op kantoor: je hoeft geen maat of smaak te raden zoals bij kleding. Met een prijs rond de 19 euro past er nog een kaartje of een kleine kerstdecoratie bij. Een cadeaudoos zit er niet altijd bij, dus houd rekening met inpakken.",
-      "bol_title": "Rituals - The Ritual of Sakura - Mini Travel Set 2025 - 120 ml - Geschenkset Dames",
+      "bol_title": "Rituals - The Ritual of Sakura - Mini Travel Set - 120 ml - Geschenkset Dames",
       "url": "https://www.bol.com/nl/nl/p/rituals-sakura-exclusive-travel-set/9300000243241199/",
-      "image": "https://media.s-bol.com/xM1jJVxRRKp9/3lOpGNM/550x375.jpg",
+      "image": "https://media.s-bol.com/G0ODmkvrl9kQ/66QywQR/550x388.jpg",
       "ph": {
         "2026-11-16": 18.86,
         "2026-11-17": 18.86,
@@ -636,7 +652,9 @@
       "synced": "2026-12-11",
       "rating": 4.0,
       "prev_price": 17.95,
-      "prev_date": "2026-12-08"
+      "prev_date": "2026-12-08",
+      "levering": "Op voorraad. Voor 20:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Happy Socks",
@@ -675,7 +693,9 @@
       "low_price": 22.95,
       "ph_ean": "7333102254013",
       "rating": 4.3,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 16:00 uur besteld, woensdag in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

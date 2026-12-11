@@ -82,7 +82,9 @@
       "synced": "2026-12-11",
       "prev_price": 399.0,
       "prev_date": "2026-12-07",
-      "label": "Beste keuze"
+      "label": "Beste keuze",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "CHiQ",
@@ -154,7 +156,9 @@
       "rating": 4.8,
       "prev_price": 409.0,
       "prev_date": "2026-12-07",
-      "label": "Beste premium"
+      "label": "Beste premium",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -202,7 +206,9 @@
         "2026-12-10": 449.0,
         "2026-12-11": 449.0
       },
-      "label": "Beste prijs-kwaliteit"
+      "label": "Beste prijs-kwaliteit",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -257,7 +263,9 @@
       "ph_ean": "8806099138912",
       "synced": "2026-12-11",
       "prev_price": 329.0,
-      "prev_date": "2026-11-30"
+      "prev_date": "2026-11-30",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "LG",
@@ -304,7 +312,9 @@
         "2026-12-09": 439.0,
         "2026-12-10": 439.0,
         "2026-12-11": 439.0
-      }
+      },
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Xiaomi",
@@ -387,7 +397,9 @@
       "ph_ean": "6941948705722",
       "rating": 4.3,
       "prev_price": 447.99,
-      "prev_date": "2026-11-20"
+      "prev_date": "2026-11-20",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -434,7 +446,9 @@
         "2026-12-09": 399.0,
         "2026-12-10": 399.0,
         "2026-12-11": 399.0
-      }
+      },
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Sharp",
@@ -481,7 +495,9 @@
       "low_price": 399.0,
       "ph_ean": "5905683274401",
       "rating": 5.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
@@ -522,7 +538,9 @@
       "low_price": 313.0,
       "ph_ean": "8718863051603",
       "rating": 5.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

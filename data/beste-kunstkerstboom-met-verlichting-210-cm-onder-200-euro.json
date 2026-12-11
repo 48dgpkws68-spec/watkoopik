@@ -60,7 +60,9 @@
       "low_price": 189.95,
       "ph_ean": "8720929477654",
       "rating": 4.9,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Maison Noelle",
@@ -100,7 +102,9 @@
       "low_price": 107.95,
       "ph_ean": "8721569480424",
       "rating": 4.4,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Royal Christmas",
@@ -139,12 +143,14 @@
       "low_price": 194.03,
       "ph_ean": "8717931858052",
       "rating": 5.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Sinaopus",
       "name": "Besneeuwde kunstkerstboom 210 cm met 440 LED",
-      "price": 187.96,
+      "price": 179.96,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -173,14 +179,16 @@
       "ph": {
         "2026-12-09": 193.85,
         "2026-12-10": 193.85,
-        "2026-12-11": 187.96
+        "2026-12-11": 179.96
       },
-      "low_price": 187.96,
+      "low_price": 179.96,
       "ph_ean": "0754175290475",
       "rating": 5.0,
       "synced": "2026-12-11",
-      "prev_price": 193.85,
-      "prev_date": "2026-12-10"
+      "prev_price": 187.96,
+      "prev_date": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Ozocozy",
@@ -219,7 +227,9 @@
       "low_price": 119.99,
       "ph_ean": "8721008069210",
       "rating": 4.5,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "AG",
@@ -258,7 +268,9 @@
       "low_price": 149.99,
       "ph_ean": "8721398608020",
       "rating": 4.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Royal Christmas",
@@ -297,7 +309,9 @@
       "low_price": 125.0,
       "ph_ean": "8717591889571",
       "rating": 4.3,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "AG",
@@ -335,7 +349,9 @@
       },
       "low_price": 149.99,
       "ph_ean": "8721398608716",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "COSTWAY",
@@ -373,7 +389,9 @@
       },
       "low_price": 117.99,
       "ph_ean": "0672669080831",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Royal Christmas",
@@ -412,7 +430,9 @@
       "low_price": 189.0,
       "ph_ean": "8717591887034",
       "rating": 3.3,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

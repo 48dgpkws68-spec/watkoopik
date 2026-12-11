@@ -72,7 +72,9 @@
       "ph_ean": "5702018056554",
       "synced": "2026-12-11",
       "prev_price": 67.0,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "By Baboo",
@@ -143,7 +145,9 @@
       "prev_price": 34.95,
       "prev_date": "2026-12-06",
       "ph_ean": "8721148100491",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "BRIO",
@@ -213,7 +217,9 @@
       "ph_ean": "7312350360929",
       "prev_price": 33.69,
       "prev_date": "2026-12-06",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Smoby",
@@ -278,7 +284,9 @@
       },
       "low_price": 199.95,
       "synced": "2026-12-11",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "VTech",
@@ -335,12 +343,14 @@
       },
       "low_price": 34.99,
       "ph_ean": "3417765303234",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "PLAYMOBIL",
       "name": "Junior Tractor met plantenbak (71773)",
-      "price": 32.69,
+      "price": 32.29,
       "score": 8.5,
       "label": null,
       "reviews": "",
@@ -387,13 +397,15 @@
         "2026-12-08": 31.89,
         "2026-12-09": 32.29,
         "2026-12-10": 33.79,
-        "2026-12-11": 32.69
+        "2026-12-11": 32.29
       },
       "low_price": 26.39,
       "ph_ean": "4008789717733",
       "synced": "2026-12-11",
-      "prev_price": 33.79,
-      "prev_date": "2026-12-10"
+      "prev_price": 32.69,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Woet",
@@ -463,7 +475,9 @@
       "prev_price": 77.5,
       "prev_date": "2026-12-05",
       "ph_ean": "8718446110802",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Lionelo",
@@ -533,7 +547,9 @@
       "ph_ean": "5903771708197",
       "prev_price": 54.99,
       "prev_date": "2026-12-03",
-      "rating": 4.9
+      "rating": 4.9,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "BABY born",
@@ -603,7 +619,9 @@
       "ph_ean": "4001167840061",
       "prev_price": 49.99,
       "prev_date": "2026-12-07",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Jumbo",
@@ -673,7 +691,9 @@
       "ph_ean": "8710126018385",
       "prev_price": 17.0,
       "prev_date": "2026-12-06",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

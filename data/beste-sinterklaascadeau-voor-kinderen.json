@@ -25,7 +25,7 @@
     {
       "brand": "LEGO",
       "name": "City Brandweerkazerne en brandweerauto 60414",
-      "price": 51.99,
+      "price": 54.99,
       "score": 9.4,
       "label": "Beste keuze",
       "ean": "5702017582962",
@@ -96,19 +96,21 @@
         "2026-12-08": 54.99,
         "2026-12-09": 51.99,
         "2026-12-10": 54.99,
-        "2026-12-11": 51.99
+        "2026-12-11": 54.99
       },
       "low_price": 51.99,
       "synced": "2026-12-11",
-      "prev_price": 54.99,
-      "prev_date": "2026-12-10",
+      "prev_price": 51.99,
+      "prev_date": "2026-12-11",
       "ph_ean": "5702017582962",
-      "rating": 4.9
+      "rating": 4.9,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Ravensburger",
       "name": "Doolhof Classic",
-      "price": 30.0,
+      "price": 24.99,
       "score": 9.1,
       "label": "Beste prijs-kwaliteit",
       "ean": "4005556264421",
@@ -179,14 +181,16 @@
         "2026-12-08": 30.0,
         "2026-12-09": 30.0,
         "2026-12-10": 30.0,
-        "2026-12-11": 30.0
+        "2026-12-11": 24.99
       },
       "low_price": 23.09,
       "synced": "2026-12-11",
-      "prev_price": 24.99,
-      "prev_date": "2026-12-06",
+      "prev_price": 30.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "4005556264421",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "VTech",
@@ -269,7 +273,9 @@
       "prev_price": 52.99,
       "prev_date": "2026-11-25",
       "ph_ean": "3417765199233",
-      "rating": 4.9
+      "rating": 4.9,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Nintendo",
@@ -352,7 +358,9 @@
       "prev_price": 49.99,
       "prev_date": "2026-11-11",
       "ph_ean": "0045496420314",
-      "rating": 4.9
+      "rating": 4.9,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "PLAYMOBIL",
@@ -435,7 +443,9 @@
       "prev_price": 32.27,
       "prev_date": "2026-12-06",
       "ph_ean": "4008789713292",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Ravensburger",
@@ -518,7 +528,9 @@
       "prev_price": 57.5,
       "prev_date": "2026-12-08",
       "ph_ean": "4005556002092",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Clementoni",
@@ -599,7 +611,9 @@
       "ph_ean": "8005125562091",
       "prev_price": 26.99,
       "prev_date": "2026-12-10",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "LEGO",
@@ -657,7 +671,9 @@
       "ph_ean": "5702017583518",
       "synced": "2026-12-11",
       "prev_price": 37.69,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Hama",
@@ -740,7 +756,9 @@
       "ph_ean": "0028178087449",
       "rating": 5.0,
       "prev_price": 19.79,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "SmartGames",
@@ -823,7 +841,9 @@
       "prev_price": 9.99,
       "prev_date": "2026-11-08",
       "ph_ean": "5414301518587",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

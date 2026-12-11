@@ -105,7 +105,9 @@
       },
       "low_price": 699.0,
       "ph_ean": "8721352701163",
-      "rating": 4.2
+      "rating": 4.2,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Meubella",
@@ -193,7 +195,9 @@
       },
       "low_price": 799.0,
       "ph_ean": "8721352700890",
-      "rating": 4.0
+      "rating": 4.0,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Promeubels",
@@ -249,7 +253,9 @@
       },
       "low_price": 389.9,
       "ph_ean": "6151915210238",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Meubella",
@@ -302,7 +308,9 @@
       },
       "low_price": 319.0,
       "ph_ean": "8721225012006",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Giga Living",
@@ -380,12 +388,14 @@
       "low_price": 390.95,
       "synced": "2026-12-11",
       "ph_ean": "5713035068031",
-      "rating": 3.0
+      "rating": 3.0,
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Rousseau",
       "name": "Kledingkast Ray 3 deuren sonoma eiken",
-      "price": 314.46,
+      "price": 315.91,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 4,0 van 5",
@@ -460,14 +470,16 @@
         "2026-12-08": 301.8,
         "2026-12-09": 301.8,
         "2026-12-10": 301.8,
-        "2026-12-11": 314.46
+        "2026-12-11": 315.91
       },
       "low_price": 278.85,
       "synced": "2026-12-11",
-      "prev_price": 301.8,
-      "prev_date": "2026-12-10",
+      "prev_price": 314.46,
+      "prev_date": "2026-12-11",
       "ph_ean": "5400860631027",
-      "rating": 4.0
+      "rating": 4.0,
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Giga Living",
@@ -554,7 +566,9 @@
       "low_price": 242.0,
       "prev_price": 249.0,
       "prev_date": "2026-12-07",
-      "ph_ean": "8721403533200"
+      "ph_ean": "8721403533200",
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Meubella",
@@ -621,7 +635,9 @@
       "ph_ean": "8721527498577",
       "synced": "2026-12-11",
       "prev_price": 479.0,
-      "prev_date": "2026-11-14"
+      "prev_date": "2026-11-14",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Vicco",
@@ -709,7 +725,9 @@
       "ph_ean": "4066731508310",
       "prev_price": 221.31,
       "prev_date": "2026-12-01",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "SONGMICS",
@@ -798,7 +816,9 @@
       "prev_price": 84.99,
       "prev_date": "2026-11-12",
       "ph_ean": "0194343626765",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

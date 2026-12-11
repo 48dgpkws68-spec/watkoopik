@@ -96,7 +96,9 @@
       "prev_price": 150.48,
       "prev_date": "2026-12-09",
       "ph_ean": "5060569866320",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "LEGO",
@@ -172,7 +174,9 @@
       "prev_price": 39.36,
       "prev_date": "2026-12-10",
       "ph_ean": "5702017224336",
-      "rating": 4.9
+      "rating": 4.9,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Garmin",
@@ -249,7 +253,9 @@
       "prev_price": 239.0,
       "prev_date": "2026-12-04",
       "ph_ean": "0753759342814",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Kobo",
@@ -326,7 +332,9 @@
       "ph_ean": "0681495009558",
       "rating": 4.5,
       "prev_price": 169.0,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Marshall",
@@ -403,7 +411,9 @@
       "prev_price": 120.0,
       "prev_date": "2026-12-07",
       "ph_ean": "7340055402255",
-      "rating": 4.9
+      "rating": 4.9,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
@@ -480,7 +490,9 @@
       "prev_price": 120.31,
       "prev_date": "2026-12-08",
       "ph_ean": "8710103945338",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Therabody",
@@ -535,12 +547,14 @@
       "low_price": 99.0,
       "synced": "2026-12-11",
       "prev_price": 149.0,
-      "prev_date": "2026-12-09"
+      "prev_date": "2026-12-09",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Fujifilm",
       "name": "instax mini 12",
-      "price": 97.17,
+      "price": 89.59,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -584,13 +598,15 @@
         "2026-12-08": 103.0,
         "2026-12-09": 103.0,
         "2026-12-10": 97.17,
-        "2026-12-11": 97.17
+        "2026-12-11": 89.59
       },
-      "low_price": 89.95,
+      "low_price": 89.59,
       "ph_ean": "4547410489101",
       "synced": "2026-12-11",
-      "prev_price": 103.0,
-      "prev_date": "2026-12-09"
+      "prev_price": 97.17,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Beurer",
@@ -644,7 +660,9 @@
       "rating": 4.1,
       "synced": "2026-12-11",
       "prev_price": 64.99,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Apple",
@@ -721,7 +739,9 @@
       "ph_ean": "0195950667363",
       "rating": 4.7,
       "prev_price": 30.29,
-      "prev_date": "2026-12-03"
+      "prev_date": "2026-12-03",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

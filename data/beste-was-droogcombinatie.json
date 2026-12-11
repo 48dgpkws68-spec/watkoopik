@@ -95,7 +95,9 @@
       },
       "low_price": 999.0,
       "synced": "2026-12-11",
-      "ph_ean": "4242005376902"
+      "ph_ean": "4242005376902",
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -183,7 +185,9 @@
       },
       "low_price": 690.0,
       "ph_ean": "8806095589473",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Siemens",
@@ -234,7 +238,9 @@
       "low_price": 979.0,
       "synced": "2026-12-11",
       "prev_price": 979.0,
-      "prev_date": "2026-12-11"
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "AEG",
@@ -323,7 +329,9 @@
       "low_price": 949.0,
       "prev_price": 979.0,
       "prev_date": "2026-11-27",
-      "ph_ean": "7332543984220"
+      "ph_ean": "7332543984220",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "LG",
@@ -398,7 +406,9 @@
       "synced": "2026-12-11",
       "prev_price": 629.0,
       "prev_date": "2026-12-04",
-      "ph_ean": "8806096142653"
+      "ph_ean": "8806096142653",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -486,7 +496,9 @@
       },
       "low_price": 749.0,
       "ph_ean": "8806095589589",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bosch",
@@ -576,7 +588,9 @@
       "ph_ean": "4242005250110",
       "rating": 4.5,
       "prev_price": 846.0,
-      "prev_date": "2026-12-09"
+      "prev_date": "2026-12-09",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Beko",
@@ -664,12 +678,14 @@
       "prev_price": 549.99,
       "prev_date": "2026-12-10",
       "ph_ean": "8690842533372",
-      "rating": 4.0
+      "rating": 4.0,
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Candy",
       "name": "BWR 495BL8-S",
-      "price": 492.0,
+      "price": 493.0,
       "score": 8.2,
       "label": null,
       "reviews": "",
@@ -716,13 +732,15 @@
         "2026-12-08": 492.0,
         "2026-12-09": 507.0,
         "2026-12-10": 492.0,
-        "2026-12-11": 492.0
+        "2026-12-11": 493.0
       },
       "low_price": 492.0,
       "ph_ean": "8059019105093",
       "synced": "2026-12-11",
-      "prev_price": 507.0,
-      "prev_date": "2026-12-09"
+      "prev_price": 492.0,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Hisense",
@@ -776,7 +794,9 @@
       },
       "low_price": 519.0,
       "prev_price": 586.0,
-      "prev_date": "2026-12-03"
+      "prev_date": "2026-12-03",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

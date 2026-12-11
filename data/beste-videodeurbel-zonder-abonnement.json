@@ -109,12 +109,14 @@
       "prev_price": 118.0,
       "prev_date": "2026-12-08",
       "ph_ean": "0194644016975",
-      "rating": 4.2
+      "rating": 4.2,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Reolink",
       "name": "Video Doorbell WiFi D340W",
-      "price": 123.0,
+      "price": 120.0,
       "score": 9.0,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -196,13 +198,15 @@
         "2026-12-08": 119.0,
         "2026-12-09": 117.0,
         "2026-12-10": 117.0,
-        "2026-12-11": 123.0
+        "2026-12-11": 120.0
       },
       "low_price": 97.4,
-      "prev_price": 117.0,
-      "prev_date": "2026-12-10",
+      "prev_price": 123.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "6975253983315",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "TP-Link",
@@ -299,7 +303,9 @@
       "prev_price": 67.99,
       "prev_date": "2026-12-09",
       "ph_ean": "4897098688069",
-      "rating": 4.2
+      "rating": 4.2,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "eufy",
@@ -391,7 +397,9 @@
       "prev_price": 299.0,
       "prev_date": "2026-12-10",
       "ph_ean": "8721082272483",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Reolink",
@@ -431,7 +439,9 @@
       "low_price": 101.42,
       "ph_ean": "6976930226534",
       "rating": 4.9,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "EZVIZ",
@@ -524,7 +534,9 @@
       "prev_price": 99.99,
       "prev_date": "2026-12-06",
       "ph_ean": "6941545631455",
-      "rating": 3.8
+      "rating": 3.8,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Aqara",
@@ -620,12 +632,14 @@
       "prev_price": 87.99,
       "prev_date": "2026-12-04",
       "ph_ean": "6978350350639",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "TP-Link",
       "name": "Tapo D205",
-      "price": 49.99,
+      "price": 43.89,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,2 van 5",
@@ -707,13 +721,15 @@
         "2026-12-08": 43.89,
         "2026-12-09": 49.99,
         "2026-12-10": 49.99,
-        "2026-12-11": 49.99
+        "2026-12-11": 43.89
       },
       "low_price": 38.9,
-      "prev_price": 43.89,
-      "prev_date": "2026-12-08",
+      "prev_price": 49.99,
+      "prev_date": "2026-12-11",
       "ph_ean": "1210002607810",
-      "rating": 4.2
+      "rating": 4.2,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "EZVIZ",
@@ -806,7 +822,9 @@
       "prev_price": 119.0,
       "prev_date": "2026-12-09",
       "ph_ean": "6941545607450",
-      "rating": 4.0
+      "rating": 4.0,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Aqara",
@@ -898,7 +916,9 @@
       "prev_price": 139.0,
       "prev_date": "2026-12-09",
       "ph_ean": "6975833358380",
-      "rating": 3.5
+      "rating": 3.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

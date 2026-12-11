@@ -98,7 +98,9 @@
       "prev_price": 41.08,
       "prev_date": "2026-12-05",
       "ph_ean": "8719134201727",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 20:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "999 Games",
@@ -177,7 +179,9 @@
       "ph_ean": "8717249196235",
       "prev_price": 42.89,
       "prev_date": "2026-12-08",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "LEGO",
@@ -256,7 +260,9 @@
       "ph_ean": "5702017747682",
       "prev_price": 51.95,
       "prev_date": "2026-12-01",
-      "rating": 4.9
+      "rating": 4.9,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "JBL",
@@ -294,7 +300,9 @@
       "low_price": 45.95,
       "ph_ean": "1200130034299",
       "rating": 4.8,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Yankee Candle",
@@ -373,7 +381,9 @@
       "prev_price": 29.95,
       "prev_date": "2026-12-10",
       "ph_ean": "5038581129372",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Beurer",
@@ -452,12 +462,14 @@
       "prev_price": 49.95,
       "prev_date": "2026-12-08",
       "ph_ean": "4211125275013",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
       "name": "OneBlade 360 Face QP2724/23",
-      "price": 32.99,
+      "price": 34.99,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -524,14 +536,16 @@
         "2026-12-08": 33.95,
         "2026-12-09": 37.95,
         "2026-12-10": 37.95,
-        "2026-12-11": 32.99
+        "2026-12-11": 34.99
       },
       "low_price": 30.99,
       "synced": "2026-12-11",
-      "prev_price": 37.95,
-      "prev_date": "2026-12-10",
+      "prev_price": 32.99,
+      "prev_date": "2026-12-11",
       "ph_ean": "8720689029094",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Tristar",
@@ -610,7 +624,9 @@
       "prev_price": 37.99,
       "prev_date": "2026-12-10",
       "ph_ean": "8712836973251",
-      "rating": 4.0
+      "rating": 4.0,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Jan van Haasteren",
@@ -689,12 +705,14 @@
       "prev_price": 18.99,
       "prev_date": "2026-12-06",
       "ph_ean": "8710126130070",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bialetti",
       "name": "Moka Express 6 kops",
-      "price": 28.63,
+      "price": 30.95,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 4,4 van 5",
@@ -761,14 +779,16 @@
         "2026-12-08": 30.95,
         "2026-12-09": 30.95,
         "2026-12-10": 30.95,
-        "2026-12-11": 28.63
+        "2026-12-11": 30.95
       },
       "low_price": 28.63,
       "synced": "2026-12-11",
-      "prev_price": 30.95,
-      "prev_date": "2026-12-10",
+      "prev_price": 28.63,
+      "prev_date": "2026-12-11",
       "ph_ean": "8006363011631",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

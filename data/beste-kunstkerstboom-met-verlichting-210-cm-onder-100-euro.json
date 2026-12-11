@@ -69,7 +69,9 @@
       "low_price": 79.99,
       "ph_ean": "0785396531832",
       "rating": 4.8,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "COSTWAY",
@@ -110,7 +112,9 @@
       "low_price": 60.25,
       "ph_ean": "0602226069917",
       "rating": 5.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Nordlandia",
@@ -153,7 +157,9 @@
       "rating": 4.2,
       "synced": "2026-12-11",
       "prev_price": 94.95,
-      "prev_date": "2026-12-09"
+      "prev_date": "2026-12-09",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "vidaXL",
@@ -194,7 +200,9 @@
       "low_price": 79.99,
       "ph_ean": "8720286498446",
       "rating": 5.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "vidaXL",
@@ -237,7 +245,9 @@
       "rating": 4.7,
       "synced": "2026-12-11",
       "prev_price": 91.99,
-      "prev_date": "2026-12-09"
+      "prev_date": "2026-12-09",
+      "levering": "Uiterlijk 17 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "NAIZY",
@@ -278,7 +288,9 @@
       "low_price": 82.99,
       "ph_ean": "0751203549864",
       "rating": 3.6,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "COSTWAY",
@@ -286,7 +298,7 @@
       "price": 70.46,
       "score": 8.3,
       "label": null,
-      "reviews": "bol-score 3,6 van 5",
+      "reviews": "bol-score 3,4 van 5",
       "oneliner": "Witte potloodboom met 250 lampjes en 58 cm doorsnee.",
       "specs": {
         "Hoogte": "210 cm",
@@ -318,13 +330,15 @@
       },
       "low_price": 70.46,
       "ph_ean": "0602226110053",
-      "rating": 3.6,
-      "synced": "2026-12-11"
+      "rating": 3.4,
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "vidaXL",
       "name": "Smalle kunstkerstboom met kerstbal 210 cm 300 LED",
-      "price": 81.99,
+      "price": 80.99,
       "score": 8.2,
       "label": null,
       "reviews": "",
@@ -355,11 +369,15 @@
       "ph": {
         "2026-12-09": 81.99,
         "2026-12-10": 81.99,
-        "2026-12-11": 81.99
+        "2026-12-11": 80.99
       },
-      "low_price": 81.99,
+      "low_price": 80.99,
       "ph_ean": "8721567801337",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "prev_price": 81.99,
+      "prev_date": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "vidaXL",
@@ -399,7 +417,9 @@
       },
       "low_price": 78.99,
       "ph_ean": "8720845472474",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "ECD Germany",
@@ -440,7 +460,9 @@
       "low_price": 40.37,
       "ph_ean": "8721037666442",
       "rating": 4.3,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

@@ -96,12 +96,14 @@
       "prev_price": 199.62,
       "prev_date": "2026-12-10",
       "ph_ean": "4054278991818",
-      "rating": 4.0
+      "rating": 4.0,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Kärcher",
       "name": "SC 3 EasyFix",
-      "price": 153.0,
+      "price": 159.0,
       "score": 9.0,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,4 van 5",
@@ -187,13 +189,15 @@
         "2026-12-08": 153.0,
         "2026-12-09": 153.0,
         "2026-12-10": 153.0,
-        "2026-12-11": 153.0
+        "2026-12-11": 159.0
       },
       "low_price": 144.99,
-      "prev_price": 144.99,
-      "prev_date": "2026-11-30",
+      "prev_price": 153.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "4054278975139",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Kärcher",
@@ -290,7 +294,9 @@
       "prev_price": 358.0,
       "prev_date": "2026-12-01",
       "ph_ean": "4066529060365",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Kärcher",
@@ -371,7 +377,9 @@
       "prev_price": 113.0,
       "prev_date": "2026-12-02",
       "ph_ean": "4054278975122",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Polti",
@@ -443,7 +451,9 @@
       },
       "low_price": 112.64,
       "synced": "2026-12-11",
-      "ph_ean": "8007411011856"
+      "ph_ean": "8007411011856",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Black+Decker",
@@ -539,7 +549,9 @@
       "prev_price": 141.0,
       "prev_date": "2026-12-10",
       "ph_ean": "5035048737804",
-      "rating": 4.2
+      "rating": 4.2,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Kärcher",
@@ -635,7 +647,9 @@
       "prev_price": 92.99,
       "prev_date": "2026-12-08",
       "ph_ean": "4054278975733",
-      "rating": 3.4
+      "rating": 3.4,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Shark",
@@ -704,7 +718,9 @@
       "synced": "2026-12-11",
       "rating": 4.5,
       "prev_price": 111.53,
-      "prev_date": "2026-12-09"
+      "prev_date": "2026-12-09",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Polti",
@@ -762,7 +778,9 @@
       "rating": 5.0,
       "synced": "2026-12-11",
       "prev_price": 112.5,
-      "prev_date": "2026-12-05"
+      "prev_date": "2026-12-05",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Vileda",
@@ -858,7 +876,9 @@
       "prev_price": 70.28,
       "prev_date": "2026-12-10",
       "ph_ean": "4023103229716",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

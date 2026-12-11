@@ -71,7 +71,9 @@
       "low_price": 1371.0,
       "ph_ean": "8806096362426",
       "rating": 4.8,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
@@ -111,7 +113,9 @@
       "low_price": 1049.99,
       "ph_ean": "8718863041970",
       "rating": 3.7,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "LG",
@@ -162,7 +166,9 @@
       "rating": 4.7,
       "synced": "2026-12-11",
       "prev_price": 1648.95,
-      "prev_date": "2026-11-30"
+      "prev_date": "2026-11-30",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -218,7 +224,9 @@
       "rating": 4.5,
       "synced": "2026-12-11",
       "prev_price": 1969.0,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "LG",
@@ -258,7 +266,9 @@
       "low_price": 1399.0,
       "ph_ean": "8806096042861",
       "rating": 4.4,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Sony",
@@ -314,7 +324,9 @@
       "rating": 5.0,
       "synced": "2026-12-11",
       "prev_price": 1671.0,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
@@ -369,7 +381,9 @@
       "ph_ean": "8718863056189",
       "synced": "2026-12-11",
       "prev_price": 1499.0,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -422,12 +436,14 @@
       "ph_ean": "8806099124229",
       "synced": "2026-12-11",
       "prev_price": 1549.0,
-      "prev_date": "2026-12-03"
+      "prev_date": "2026-12-03",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "LG",
       "name": "G6 OLED65G69LS",
-      "price": 2391.0,
+      "price": 2251.0,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 4,0 van 5",
@@ -471,19 +487,21 @@
         "2026-12-08": 2459.0,
         "2026-12-09": 2424.0,
         "2026-12-10": 2407.0,
-        "2026-12-11": 2391.0
+        "2026-12-11": 2251.0
       },
       "low_price": 1989.0,
       "ph_ean": "8806096686119",
       "rating": 4.0,
       "synced": "2026-12-11",
-      "prev_price": 2407.0,
-      "prev_date": "2026-12-10"
+      "prev_price": 2391.0,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
       "name": "QE65S83H",
-      "price": 1315.0,
+      "price": 1599.0,
       "score": 8.1,
       "label": null,
       "reviews": "",
@@ -527,13 +545,15 @@
         "2026-12-08": 1599.0,
         "2026-12-09": 1599.0,
         "2026-12-10": 1599.0,
-        "2026-12-11": 1315.0
+        "2026-12-11": 1599.0
       },
       "low_price": 1249.0,
       "ph_ean": "8806097979623",
       "synced": "2026-12-11",
-      "prev_price": 1599.0,
-      "prev_date": "2026-12-10"
+      "prev_price": 1315.0,
+      "prev_date": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

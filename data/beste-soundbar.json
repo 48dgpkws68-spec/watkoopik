@@ -114,7 +114,9 @@
       "prev_price": 909.0,
       "prev_date": "2026-12-02",
       "ph_ean": "8720862502857",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Sonos",
@@ -209,7 +211,9 @@
       "prev_price": 384.0,
       "prev_date": "2026-12-02",
       "ph_ean": "8717755778123",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -298,7 +302,9 @@
       "prev_price": 799.0,
       "prev_date": "2026-12-10",
       "ph_ean": "8806097071907",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Sony",
@@ -378,12 +384,14 @@
       "prev_price": 474.95,
       "prev_date": "2026-11-30",
       "ph_ean": "4548736174047",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bose",
       "name": "Smart Soundbar",
-      "price": 417.0,
+      "price": 379.0,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 3,9 van 5",
@@ -433,13 +441,15 @@
         "2026-12-08": 439.0,
         "2026-12-09": 417.0,
         "2026-12-10": 417.0,
-        "2026-12-11": 417.0
+        "2026-12-11": 379.0
       },
       "low_price": 329.95,
       "ph_ean": "0017817856164",
       "synced": "2026-12-11",
-      "prev_price": 439.0,
-      "prev_date": "2026-12-08"
+      "prev_price": 417.0,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "JBL",
@@ -537,7 +547,9 @@
       "prev_price": 951.0,
       "prev_date": "2026-12-09",
       "ph_ean": "1200130020124",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -632,7 +644,9 @@
       },
       "low_price": 384.99,
       "ph_ean": "8806095439594",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "LG",
@@ -687,7 +701,9 @@
       },
       "low_price": 269.0,
       "prev_price": 282.6,
-      "prev_date": "2026-12-09"
+      "prev_date": "2026-12-09",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "JBL",
@@ -775,7 +791,9 @@
       "prev_price": 429.0,
       "prev_date": "2026-11-09",
       "ph_ean": "1200130020308",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Sony",
@@ -840,7 +858,9 @@
       "synced": "2026-12-11",
       "rating": 5.0,
       "prev_price": 302.0,
-      "prev_date": "2026-11-21"
+      "prev_date": "2026-11-21",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

@@ -148,7 +148,9 @@
       "prev_price": 465.02,
       "prev_date": "2026-11-30",
       "ph_ean": "3800235197028",
-      "rating": 4.9
+      "rating": 4.9,
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Yumeko",
@@ -202,7 +204,9 @@
         "2026-12-10": 509.0,
         "2026-12-11": 509.0
       },
-      "low_price": 509.0
+      "low_price": 509.0,
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Silently",
@@ -287,7 +291,9 @@
       "low_price": 369.95,
       "synced": "2026-12-11",
       "ph_ean": "8438476408617",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Terschellinger",
@@ -373,7 +379,9 @@
       "prev_price": 139.0,
       "prev_date": "2026-11-30",
       "ph_ean": "8720256479512",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Homescapes",
@@ -457,7 +465,9 @@
       "low_price": 107.99,
       "synced": "2026-12-11",
       "ph_ean": "5056280733478",
-      "rating": 4.9
+      "rating": 4.9,
+      "levering": "Uiterlijk 17 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Fabiola",
@@ -544,7 +554,9 @@
       "prev_price": 149.0,
       "prev_date": "2026-11-30",
       "ph_ean": "8720256479932",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Ducky Dons",
@@ -631,7 +643,9 @@
       "ph_ean": "8718719724750",
       "rating": 4.5,
       "prev_price": 209.0,
-      "prev_date": "2026-11-26"
+      "prev_date": "2026-11-26",
+      "levering": "Op voorraad. Voor 19:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Ten Cate",
@@ -718,7 +732,9 @@
       "prev_price": 189.99,
       "prev_date": "2026-11-30",
       "ph_ean": "8718734723059",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Slaapspeciaal",
@@ -802,7 +818,9 @@
       "prev_price": 89.0,
       "prev_date": "2026-12-01",
       "ph_ean": "8719425809946",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Homescapes",
@@ -854,7 +872,9 @@
       "low_price": 62.99,
       "ph_ean": "5056280733591",
       "rating": 5.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 17 december in huis",
+      "levering_check": "2026-12-11"
     }
   ]
 }

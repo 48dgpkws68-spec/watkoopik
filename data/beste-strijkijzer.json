@@ -106,7 +106,9 @@
       "prev_price": 349.0,
       "prev_date": "2026-12-01",
       "ph_ean": "8720389001048",
-      "rating": 4.2
+      "rating": 4.2,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
@@ -204,7 +206,9 @@
       "prev_price": 99.0,
       "prev_date": "2026-12-10",
       "ph_ean": "8720389004681",
-      "rating": 3.9
+      "rating": 3.9,
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Tefal",
@@ -301,12 +305,14 @@
       "prev_price": 355.41,
       "prev_date": "2026-12-02",
       "ph_ean": "3121040082775",
-      "rating": 4.9
+      "rating": 4.9,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Braun",
       "name": "CareStyle 7 Pro IS7286",
-      "price": 272.0,
+      "price": 275.0,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -394,13 +400,15 @@
         "2026-12-08": 272.76,
         "2026-12-09": 272.84,
         "2026-12-10": 272.25,
-        "2026-12-11": 272.0
+        "2026-12-11": 275.0
       },
       "low_price": 238.0,
-      "prev_price": 272.25,
-      "prev_date": "2026-12-10",
+      "prev_price": 272.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "8021098001023",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
@@ -438,7 +446,9 @@
       },
       "low_price": 269.0,
       "ph_ean": "8720389065170",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Rowenta",
@@ -535,12 +545,14 @@
       "prev_price": 215.0,
       "prev_date": "2026-12-09",
       "ph_ean": "3121040089484",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Tefal",
       "name": "Express Easy SV6130",
-      "price": 125.0,
+      "price": 129.01,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 3,7 van 5",
@@ -605,14 +617,16 @@
         "2026-12-08": 128.95,
         "2026-12-09": 125.0,
         "2026-12-10": 125.0,
-        "2026-12-11": 125.0
+        "2026-12-11": 129.01
       },
       "low_price": 125.0,
       "synced": "2026-12-11",
       "ph_ean": "3121040079058",
-      "prev_price": 128.95,
-      "prev_date": "2026-12-08",
-      "rating": 3.7
+      "prev_price": 125.0,
+      "prev_date": "2026-12-11",
+      "rating": 3.7,
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Braun",
@@ -709,7 +723,9 @@
       "prev_price": 84.9,
       "prev_date": "2026-12-03",
       "ph_ean": "8021098002594",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Tefal",
@@ -798,7 +814,9 @@
       "prev_price": 57.99,
       "prev_date": "2026-12-07",
       "ph_ean": "3121040078686",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Rowenta",
@@ -895,7 +913,9 @@
       "prev_price": 63.99,
       "prev_date": "2026-12-02",
       "ph_ean": "4210101969304",
-      "rating": 3.9
+      "rating": 3.9,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

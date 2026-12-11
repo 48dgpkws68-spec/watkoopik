@@ -108,12 +108,14 @@
       "prev_price": 223.3,
       "prev_date": "2026-11-10",
       "ph_ean": "8716164989038",
-      "rating": 4.1
+      "rating": 4.1,
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Eurom",
       "name": "Alutherm 1000 WiFi",
-      "price": 106.5,
+      "price": 109.93,
       "score": 9.0,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,2 van 5",
@@ -160,13 +162,15 @@
         "2026-12-08": 106.4,
         "2026-12-09": 107.1,
         "2026-12-10": 106.1,
-        "2026-12-11": 106.5
+        "2026-12-11": 109.93
       },
       "low_price": 101.6,
       "ph_ean": "8713415360707",
       "synced": "2026-12-11",
-      "prev_price": 106.1,
-      "prev_date": "2026-12-10"
+      "prev_price": 106.5,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Adax",
@@ -252,7 +256,9 @@
       "low_price": 209.0,
       "synced": "2026-12-11",
       "ph_ean": "7040664100442",
-      "rating": 4.9
+      "rating": 4.9,
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Mill",
@@ -327,12 +333,14 @@
       "ph_ean": "7090019822000",
       "prev_price": 205.0,
       "prev_date": "2026-12-08",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Mill",
       "name": "CO1200WIFI3 convector",
-      "price": 194.99,
+      "price": 164.0,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -408,14 +416,16 @@
         "2026-12-08": 194.99,
         "2026-12-09": 193.04,
         "2026-12-10": 194.99,
-        "2026-12-11": 194.99
+        "2026-12-11": 164.0
       },
       "low_price": 156.0,
       "synced": "2026-12-11",
-      "prev_price": 193.04,
-      "prev_date": "2026-12-09",
+      "prev_price": 194.99,
+      "prev_date": "2026-12-11",
       "ph_ean": "7090019824691",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Princess",
@@ -503,7 +513,9 @@
       "prev_price": 79.99,
       "prev_date": "2026-11-30",
       "ph_ean": "8711658531809",
-      "rating": 4.1
+      "rating": 4.1,
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Dimplex",
@@ -591,7 +603,9 @@
       "prev_price": 87.5,
       "prev_date": "2026-11-29",
       "ph_ean": "8716412237225",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Quality Heating",
@@ -632,7 +646,9 @@
       "low_price": 99.0,
       "ph_ean": "8720813382590",
       "rating": 4.4,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Auronic",
@@ -720,7 +736,9 @@
       "prev_price": 77.99,
       "prev_date": "2026-12-07",
       "ph_ean": "8720195258599",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Heinner",
@@ -761,7 +779,9 @@
       "low_price": 59.99,
       "ph_ean": "5949088543762",
       "rating": 4.5,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [
@@ -848,7 +868,7 @@
       },
       {
         "h": "Hoeveel wil je uitgeven?",
-        "p": "De goedkoopste vier zijn de nr. 10 Heinner (€ 60), de nr. 9 Auronic (€ 75), de nr. 6 Princess Smart Glass (€ 85) en de nr. 7 Dimplex HeatLite (€ 105). De nr. 2 Eurom (€ 106) is de goedkoopste met standen van 400 en 600 watt. De nr. 1 Duux kost € 220."
+        "p": "De goedkoopste vier zijn de nr. 10 Heinner (€ 60), de nr. 9 Auronic (€ 75), de nr. 6 Princess Smart Glass (€ 85) en de nr. 7 Dimplex HeatLite (€ 105). De nr. 2 Eurom (€ 110) is de goedkoopste met standen van 400 en 600 watt. De nr. 1 Duux kost € 220."
       }
     ],
     "wanneer": [

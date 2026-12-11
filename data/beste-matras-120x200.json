@@ -83,7 +83,9 @@
       "rating": 4.1,
       "synced": "2026-12-11",
       "prev_price": 379.5,
-      "prev_date": "2026-12-05"
+      "prev_date": "2026-12-05",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Maan matras",
@@ -131,7 +133,9 @@
       "low_price": 199.95,
       "ph_ean": "6097421695636",
       "rating": 4.5,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "TEMPUR",
@@ -179,7 +183,9 @@
       },
       "low_price": 2499.0,
       "ph_ean": "5714714136058",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Akkon",
@@ -228,7 +234,9 @@
       "rating": 4.8,
       "synced": "2026-12-11",
       "prev_price": 199.9,
-      "prev_date": "2026-12-04"
+      "prev_date": "2026-12-04",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "BSS Bedding",
@@ -276,7 +284,9 @@
       "low_price": 380.0,
       "ph_ean": "5407012530641",
       "rating": 4.9,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Maan matras",
@@ -325,7 +335,9 @@
       "rating": 4.5,
       "synced": "2026-12-11",
       "prev_price": 139.0,
-      "prev_date": "2026-12-03"
+      "prev_date": "2026-12-03",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Ada Sleep",
@@ -372,7 +384,9 @@
       "low_price": 139.0,
       "ph_ean": "6090530664647",
       "rating": 4.4,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Cocoon Dreams",
@@ -419,7 +433,9 @@
       "low_price": 159.0,
       "ph_ean": "8721264682192",
       "rating": 4.7,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Best Life",
@@ -466,12 +482,14 @@
       "low_price": 134.99,
       "ph_ean": "8720938061349",
       "rating": 4.5,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Droomidee",
       "name": "Superior Matras 120x200 7-zone Pocketvering 22 cm",
-      "price": 152.0,
+      "price": 141.95,
       "score": 8.1,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -508,14 +526,16 @@
         "2026-12-08": 139.95,
         "2026-12-09": 141.95,
         "2026-12-10": 141.95,
-        "2026-12-11": 152.0
+        "2026-12-11": 141.95
       },
       "low_price": 139.95,
       "ph_ean": "8720589909083",
       "rating": 5.0,
       "synced": "2026-12-11",
-      "prev_price": 141.95,
-      "prev_date": "2026-12-10"
+      "prev_price": 152.0,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

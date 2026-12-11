@@ -89,7 +89,9 @@
       "low_price": 269.0,
       "ph_ean": "7434043298224",
       "rating": 4.8,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Canada",
@@ -150,7 +152,9 @@
       "rating": 5.0,
       "synced": "2026-12-11",
       "prev_price": 469.0,
-      "prev_date": "2026-11-30"
+      "prev_date": "2026-11-30",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Fabiola",
@@ -201,7 +205,9 @@
       },
       "low_price": 119.0,
       "ph_ean": "8720256479901",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Terschellinger",
@@ -261,7 +267,9 @@
       "rating": 4.7,
       "synced": "2026-12-11",
       "prev_price": 119.0,
-      "prev_date": "2026-11-30"
+      "prev_date": "2026-11-30",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Ten Cate",
@@ -321,7 +329,9 @@
       "rating": 5.0,
       "synced": "2026-12-11",
       "prev_price": 149.99,
-      "prev_date": "2026-11-30"
+      "prev_date": "2026-11-30",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "iSleep",
@@ -380,7 +390,9 @@
       "low_price": 279.0,
       "ph_ean": "8721067000506",
       "rating": 4.5,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Polydaun",
@@ -440,7 +452,9 @@
       "rating": 5.0,
       "synced": "2026-12-11",
       "prev_price": 154.95,
-      "prev_date": "2026-12-04"
+      "prev_date": "2026-12-04",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Slaapspeciaal",
@@ -500,7 +514,9 @@
       "rating": 4.6,
       "synced": "2026-12-11",
       "prev_price": 97.49,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Homescapes",
@@ -552,7 +568,9 @@
       "low_price": 62.99,
       "ph_ean": "5056280733591",
       "rating": 5.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 17 december in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

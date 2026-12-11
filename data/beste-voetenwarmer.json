@@ -103,7 +103,9 @@
       "ph_ean": "8720828027752",
       "rating": 4.3,
       "prev_price": 29.99,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Beurer",
@@ -177,7 +179,9 @@
       "ph_ean": "4211125531065",
       "prev_price": 44.49,
       "prev_date": "2026-12-05",
-      "rating": 4.0
+      "rating": 4.0,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "VH",
@@ -261,7 +265,9 @@
       "prev_price": 54.95,
       "prev_date": "2026-11-20",
       "ph_ean": "8719874753562",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Auronic",
@@ -345,7 +351,9 @@
       "prev_price": 32.99,
       "prev_date": "2026-12-10",
       "ph_ean": "8720195254324",
-      "rating": 4.1
+      "rating": 4.1,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Lifeshift",
@@ -385,12 +393,14 @@
       "low_price": 59.95,
       "ph_ean": "8720387216222",
       "rating": 4.6,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, woensdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Alpina",
       "name": "Elektrische Voetenwarmer FW-001A wit",
-      "price": 33.95,
+      "price": 30.0,
       "score": 8.5,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,0 van 5",
@@ -462,14 +472,16 @@
         "2026-12-08": 33.95,
         "2026-12-09": 33.95,
         "2026-12-10": 33.95,
-        "2026-12-11": 33.95
+        "2026-12-11": 30.0
       },
       "low_price": 24.97,
       "synced": "2026-12-11",
-      "prev_price": 34.95,
-      "prev_date": "2026-12-03",
+      "prev_price": 33.95,
+      "prev_date": "2026-12-11",
       "ph_ean": "8711252174624",
-      "rating": 4.0
+      "rating": 4.0,
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Lopoleis",
@@ -553,7 +565,9 @@
       "prev_price": 34.95,
       "prev_date": "2026-12-06",
       "ph_ean": "8721077890005",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Lopoleis",
@@ -637,7 +651,9 @@
       "prev_price": 37.95,
       "prev_date": "2026-12-06",
       "ph_ean": "8721077891668",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Beurer",
@@ -719,7 +735,9 @@
       "low_price": 44.99,
       "synced": "2026-12-11",
       "ph_ean": "4211125105563",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "medisana",
@@ -779,7 +797,9 @@
       "ph_ean": "4015588602580",
       "synced": "2026-12-11",
       "prev_price": 34.39,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

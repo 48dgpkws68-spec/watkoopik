@@ -76,12 +76,14 @@
       "rating": 4.3,
       "synced": "2026-12-11",
       "prev_price": 144.95,
-      "prev_date": "2026-12-08"
+      "prev_date": "2026-12-08",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Auronic",
       "name": "Olieradiator 2500 W met display",
-      "price": 139.99,
+      "price": 144.99,
       "score": 9.0,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -116,14 +118,16 @@
         "2026-12-08": 139.99,
         "2026-12-09": 139.99,
         "2026-12-10": 139.99,
-        "2026-12-11": 139.99
+        "2026-12-11": 144.99
       },
       "low_price": 139.99,
       "ph_ean": "8721055567417",
       "rating": 4.3,
       "synced": "2026-12-11",
-      "prev_price": 144.99,
-      "prev_date": "2026-12-07"
+      "prev_price": 139.99,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Heinner",
@@ -170,7 +174,9 @@
       "rating": 4.5,
       "synced": "2026-12-11",
       "prev_price": 69.99,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Duux",
@@ -216,12 +222,14 @@
       "low_price": 219.99,
       "ph_ean": "8716164989038",
       "rating": 4.1,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Auronic",
       "name": "Slimme Olieradiator 2200 W met app",
-      "price": 109.99,
+      "price": 114.99,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -256,14 +264,16 @@
         "2026-12-08": 109.99,
         "2026-12-09": 109.99,
         "2026-12-10": 109.99,
-        "2026-12-11": 109.99
+        "2026-12-11": 114.99
       },
       "low_price": 109.99,
       "ph_ean": "8718001003334",
       "rating": 4.3,
       "synced": "2026-12-11",
-      "prev_price": 119.99,
-      "prev_date": "2026-12-07"
+      "prev_price": 109.99,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Erikssøn",
@@ -310,7 +320,9 @@
       "rating": 5.0,
       "synced": "2026-12-11",
       "prev_price": 89.99,
-      "prev_date": "2026-12-04"
+      "prev_date": "2026-12-04",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Kumtel",
@@ -348,7 +360,9 @@
       "low_price": 71.89,
       "ph_ean": "8694740507107",
       "rating": 4.5,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "6 dagen",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "ROWI",
@@ -393,7 +407,9 @@
       "low_price": 89.0,
       "ph_ean": "4903462803300",
       "rating": 4.5,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Brandson",
@@ -433,7 +449,9 @@
       },
       "low_price": 108.95,
       "ph_ean": "4062861892534",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Auronic",
@@ -480,7 +498,9 @@
       "rating": 4.3,
       "synced": "2026-12-11",
       "prev_price": 77.99,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

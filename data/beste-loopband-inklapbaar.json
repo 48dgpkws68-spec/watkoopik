@@ -28,10 +28,10 @@
     {
       "brand": "VirtuFit",
       "name": "TR90i",
-      "price": 539.0,
+      "price": 549.0,
       "score": 9.1,
       "label": "Beste keuze",
-      "reviews": "bol-score 4,4 van 5",
+      "reviews": "bol-score 4,5 van 5",
       "oneliner": "Inklapbare loopband met 16 km/u en 15% helling.",
       "specs": {
         "Snelheid": "0,8 tot 16 km/u",
@@ -61,12 +61,16 @@
         "2026-12-08": 539.0,
         "2026-12-09": 539.0,
         "2026-12-10": 539.0,
-        "2026-12-11": 539.0
+        "2026-12-11": 549.0
       },
       "low_price": 539.0,
       "ph_ean": "8719325758603",
-      "rating": 4.4,
-      "synced": "2026-12-11"
+      "rating": 4.5,
+      "synced": "2026-12-11",
+      "prev_price": 539.0,
+      "prev_date": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Stane",
@@ -110,7 +114,9 @@
       "rating": 4.6,
       "synced": "2026-12-11",
       "prev_price": 173.95,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "VirtuFit",
@@ -153,7 +159,9 @@
       "low_price": 1199.0,
       "ph_ean": "8721531101234",
       "rating": 4.9,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "KingSmith",
@@ -195,7 +203,9 @@
       "low_price": 899.0,
       "ph_ean": "8719925050213",
       "rating": 5.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "KingSmith",
@@ -237,7 +247,9 @@
       "low_price": 749.0,
       "ph_ean": "8719925050190",
       "rating": 4.8,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Flow Fitness",
@@ -279,7 +291,9 @@
       "low_price": 899.0,
       "ph_ean": "8721531102521",
       "rating": 4.5,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Moov",
@@ -321,7 +335,9 @@
       "low_price": 379.0,
       "ph_ean": "8720892912718",
       "rating": 4.6,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Favy",
@@ -363,7 +379,9 @@
       "low_price": 299.95,
       "ph_ean": "8721249707223",
       "rating": 4.8,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "ROBORE",
@@ -405,7 +423,9 @@
       "low_price": 289.0,
       "ph_ean": "0733369170717",
       "rating": 4.4,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Zipro",
@@ -447,7 +467,9 @@
       "low_price": 298.99,
       "ph_ean": "5902659848741",
       "rating": 4.6,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

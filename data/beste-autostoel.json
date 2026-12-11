@@ -71,7 +71,9 @@
       "ph_ean": "4063846593361",
       "synced": "2026-12-11",
       "prev_price": 170.96,
-      "prev_date": "2026-12-01"
+      "prev_date": "2026-12-01",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Maxi-Cosi",
@@ -110,7 +112,9 @@
       "low_price": 96.8,
       "ph_ean": "8712930187295",
       "rating": 4.6,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Cybex",
@@ -167,7 +171,9 @@
       "low_price": 260.96,
       "synced": "2026-12-11",
       "prev_price": 289.95,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Joie",
@@ -263,7 +269,9 @@
       "prev_price": 169.95,
       "prev_date": "2026-12-05",
       "ph_ean": "5056080620510",
-      "rating": 4.0
+      "rating": 4.0,
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Maxi-Cosi",
@@ -356,7 +364,9 @@
       "prev_price": 169.0,
       "prev_date": "2026-12-02",
       "ph_ean": "8712930005445",
-      "rating": 3.8
+      "rating": 3.8,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Joie",
@@ -452,7 +462,9 @@
       "prev_price": 109.99,
       "prev_date": "2026-12-06",
       "ph_ean": "5056080619453",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Maxi-Cosi",
@@ -548,7 +560,9 @@
       "prev_price": 89.0,
       "prev_date": "2026-12-07",
       "ph_ean": "8712930177562",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Cybex",
@@ -644,7 +658,9 @@
       "low_price": 206.96,
       "prev_price": 206.96,
       "prev_date": "2026-12-01",
-      "ph_ean": "4063846578481"
+      "ph_ean": "4063846578481",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Joie",
@@ -738,7 +754,9 @@
       },
       "low_price": 94.99,
       "ph_ean": "5056080616537",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Deryan",
@@ -835,7 +853,9 @@
       "prev_price": 94.95,
       "prev_date": "2026-12-06",
       "ph_ean": "8721516069009",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

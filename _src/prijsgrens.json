@@ -1,4 +1,17 @@
 {
  "datum": "2026-12-11",
- "overtreders": []
+ "overtreders": [
+  {
+   "slug": "beste-videodeurbel-onder-50-euro",
+   "grens": 50,
+   "plek": 6,
+   "product": "Calex Video Deurbel 2K bedraad met gong",
+   "prijs": 51.0,
+   "ean": "8712879164890",
+   "laagste_30d": 49.99,
+   "dagen_boven": 1,
+   "dagen_gemeten": 20,
+   "reden": "boven grens"
+  }
+ ]
 }

@@ -74,7 +74,9 @@
       "rating": 4.4,
       "synced": "2026-12-11",
       "prev_price": 89.95,
-      "prev_date": "2026-12-02"
+      "prev_date": "2026-12-02",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Black Box Trees",
@@ -133,7 +135,9 @@
       "ph_ean": "8718861279399",
       "synced": "2026-12-11",
       "prev_price": 54.99,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Nordlandia",
@@ -192,12 +196,14 @@
       "ph_ean": "8721022431031",
       "synced": "2026-12-11",
       "prev_price": 89.95,
-      "prev_date": "2026-12-09"
+      "prev_date": "2026-12-09",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Black Box Trees",
       "name": "Charlton 215 cm met LED",
-      "price": 69.99,
+      "price": 68.99,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,0 van 5",
@@ -246,13 +252,15 @@
         "2026-12-08": 69.99,
         "2026-12-09": 69.99,
         "2026-12-10": 69.99,
-        "2026-12-11": 69.99
+        "2026-12-11": 68.99
       },
-      "low_price": 69.99,
+      "low_price": 68.99,
       "ph_ean": "8718861279405",
       "synced": "2026-12-11",
-      "prev_price": 71.99,
-      "prev_date": "2026-12-06"
+      "prev_price": 69.99,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "NiceGoodz",
@@ -311,7 +319,9 @@
       "ph_ean": "8720955365109",
       "synced": "2026-12-11",
       "prev_price": 89.9,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Everlands",
@@ -369,7 +379,9 @@
       "synced": "2026-12-11",
       "prev_price": 64.95,
       "prev_date": "2026-12-11",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Buxibo",
@@ -428,7 +440,9 @@
       "ph_ean": "8720701734838",
       "synced": "2026-12-11",
       "prev_price": 69.99,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "COSTWAY",
@@ -436,7 +450,7 @@
       "price": 69.99,
       "score": 8.2,
       "label": null,
-      "reviews": "bol-score 3,6 van 5",
+      "reviews": "bol-score 3,4 van 5",
       "oneliner": "Besneeuwde potloodboom met 250 warmwitte LED-lampjes.",
       "specs": {
         "Hoogte": "180 cm",
@@ -487,7 +501,9 @@
       "synced": "2026-12-11",
       "prev_price": 79.99,
       "prev_date": "2026-11-30",
-      "rating": 3.6
+      "rating": 3.4,
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Black Box Trees",
@@ -542,7 +558,9 @@
       "ph_ean": "8720983307294",
       "synced": "2026-12-11",
       "prev_price": 34.99,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Aigostar",
@@ -597,7 +615,9 @@
         "2026-12-11": 54.99
       },
       "low_price": 54.99,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

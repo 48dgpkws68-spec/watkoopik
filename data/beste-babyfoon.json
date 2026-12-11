@@ -112,7 +112,9 @@
       "prev_price": 193.0,
       "prev_date": "2026-12-10",
       "ph_ean": "8720689039550",
-      "rating": 3.9
+      "rating": 3.9,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "LUVION",
@@ -208,7 +210,9 @@
       "prev_price": 79.95,
       "prev_date": "2026-12-08",
       "ph_ean": "8718546340406",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Owlet",
@@ -278,12 +282,14 @@
       "synced": "2026-12-11",
       "prev_price": 279.99,
       "prev_date": "2026-12-01",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips Avent",
       "name": "DECT babyfoon SCD733/26",
-      "price": 99.99,
+      "price": 104.8,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -368,18 +374,20 @@
         "2026-12-08": 99.98,
         "2026-12-09": 110.66,
         "2026-12-10": 99.69,
-        "2026-12-11": 99.99
+        "2026-12-11": 104.8
       },
       "low_price": 93.0,
-      "prev_price": 99.69,
-      "prev_date": "2026-12-10",
+      "prev_price": 99.99,
+      "prev_date": "2026-12-11",
       "ph_ean": "8710103849261",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "LUVION",
       "name": "Supreme Connect 3",
-      "price": 239.0,
+      "price": 199.0,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,0 van 5",
@@ -464,13 +472,15 @@
         "2026-12-08": 189.0,
         "2026-12-09": 239.0,
         "2026-12-10": 239.0,
-        "2026-12-11": 239.0
+        "2026-12-11": 199.0
       },
       "low_price": 179.0,
-      "prev_price": 189.0,
-      "prev_date": "2026-12-08",
+      "prev_price": 239.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "8718546341717",
-      "rating": 4.0
+      "rating": 4.0,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "eufy",
@@ -566,12 +576,14 @@
       "prev_price": 197.0,
       "prev_date": "2026-12-06",
       "ph_ean": "0194644285876",
-      "rating": 4.1
+      "rating": 4.1,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips Avent",
       "name": "Connected Babycamera SCD643/26",
-      "price": 113.0,
+      "price": 119.0,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -655,18 +667,20 @@
         "2026-12-08": 113.0,
         "2026-12-09": 113.0,
         "2026-12-10": 113.0,
-        "2026-12-11": 113.0
+        "2026-12-11": 119.0
       },
       "low_price": 99.0,
-      "prev_price": 112.0,
-      "prev_date": "2026-12-02",
+      "prev_price": 113.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "8720689026680",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Alecto",
       "name": "DBX-88 Limited",
-      "price": 60.99,
+      "price": 79.99,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -750,18 +764,20 @@
         "2026-12-08": 60.99,
         "2026-12-09": 63.99,
         "2026-12-10": 60.99,
-        "2026-12-11": 60.99
+        "2026-12-11": 79.99
       },
       "low_price": 60.94,
-      "prev_price": 63.99,
-      "prev_date": "2026-12-09",
+      "prev_price": 60.99,
+      "prev_date": "2026-12-11",
       "ph_ean": "8712412676651",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Alecto",
       "name": "DVM200M",
-      "price": 141.85,
+      "price": 155.42,
       "score": 8.1,
       "label": null,
       "reviews": "bol-score 4,1 van 5",
@@ -804,13 +820,15 @@
         "2026-12-08": 169.99,
         "2026-12-09": 169.99,
         "2026-12-10": 143.53,
-        "2026-12-11": 141.85
+        "2026-12-11": 155.42
       },
       "low_price": 141.85,
       "ph_ean": "8711902077916",
       "synced": "2026-12-11",
-      "prev_price": 143.53,
-      "prev_date": "2026-12-10"
+      "prev_price": 141.85,
+      "prev_date": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Motorola",
@@ -905,7 +923,9 @@
       "prev_price": 31.99,
       "prev_date": "2026-11-18",
       "ph_ean": "5055374712375",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

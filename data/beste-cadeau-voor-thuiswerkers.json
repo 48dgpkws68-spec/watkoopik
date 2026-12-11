@@ -24,7 +24,7 @@
     {
       "brand": "Logitech",
       "name": "MX Master 3SE",
-      "price": 75.99,
+      "price": 74.99,
       "score": 9.2,
       "label": "Beste keuze",
       "oneliner": "Ergonomische muis met stille klikken en een supersnel scrollwiel.",
@@ -98,15 +98,17 @@
         "2026-12-08": 83.99,
         "2026-12-09": 83.99,
         "2026-12-10": 75.99,
-        "2026-12-11": 75.99
+        "2026-12-11": 74.99
       },
       "low_price": 68.99,
       "synced": "2026-12-11",
       "reviews": "bol-score 4,4 van 5",
-      "prev_price": 83.99,
-      "prev_date": "2026-12-09",
+      "prev_price": 75.99,
+      "prev_date": "2026-12-11",
       "ph_ean": "5099206129382",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Logitech",
@@ -190,7 +192,9 @@
       "ph_ean": "5099206115675",
       "rating": 4.7,
       "prev_price": 53.99,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "BenQ",
@@ -277,7 +281,9 @@
       "ph_ean": "4718755093227",
       "rating": 4.8,
       "prev_price": 118.15,
-      "prev_date": "2026-12-01"
+      "prev_date": "2026-12-01",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Logitech",
@@ -330,7 +336,9 @@
       "ph_ean": "5099206112155",
       "synced": "2026-12-11",
       "prev_price": 114.9,
-      "prev_date": "2026-12-09"
+      "prev_date": "2026-12-09",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Logitech",
@@ -417,7 +425,9 @@
       "prev_price": 57.0,
       "prev_date": "2026-11-30",
       "ph_ean": "0042111334216",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Jabra",
@@ -503,7 +513,9 @@
       "reviews": "",
       "prev_price": 62.0,
       "prev_date": "2026-11-05",
-      "ph_ean": "5706991028614"
+      "ph_ean": "5706991028614",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips Hue",
@@ -590,12 +602,14 @@
       "prev_price": 80.99,
       "prev_date": "2026-12-06",
       "ph_ean": "8718696173992",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Xiaomi",
       "name": "Mi Computer Monitor Light Bar",
-      "price": 52.95,
+      "price": 46.99,
       "score": 8.0,
       "label": null,
       "oneliner": "Betaalbare monitorlamp met draaiknop voor helderheid en kleur.",
@@ -669,15 +683,17 @@
         "2026-12-08": 53.95,
         "2026-12-09": 53.95,
         "2026-12-10": 52.95,
-        "2026-12-11": 52.95
+        "2026-12-11": 46.99
       },
       "low_price": 38.99,
       "synced": "2026-12-11",
       "reviews": "bol-score 4,0 van 5",
-      "prev_price": 53.95,
-      "prev_date": "2026-12-09",
+      "prev_price": 52.95,
+      "prev_date": "2026-12-11",
       "ph_ean": "6934177728525",
-      "rating": 4.0
+      "rating": 4.0,
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Rolio",
@@ -762,7 +778,9 @@
       "synced": "2026-12-11",
       "reviews": "bol-score 4,9 van 5",
       "ph_ean": "8720938929663",
-      "rating": 4.9
+      "rating": 4.9,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "JBL",
@@ -849,7 +867,9 @@
       "prev_price": 67.5,
       "prev_date": "2026-12-05",
       "ph_ean": "1200130029837",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

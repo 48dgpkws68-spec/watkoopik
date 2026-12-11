@@ -103,12 +103,14 @@
       "prev_price": 69.95,
       "prev_date": "2026-12-02",
       "ph_ean": "8721161723233",
-      "rating": 4.9
+      "rating": 4.9,
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Leifheit",
       "name": "Rollfix 210 Longline",
-      "price": 33.99,
+      "price": 29.99,
       "score": 8.8,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,4 van 5",
@@ -193,13 +195,15 @@
         "2026-12-08": 31.99,
         "2026-12-09": 31.99,
         "2026-12-10": 31.99,
-        "2026-12-11": 33.99
+        "2026-12-11": 29.99
       },
       "low_price": 27.29,
-      "prev_price": 31.99,
-      "prev_date": "2026-12-10",
+      "prev_price": 33.99,
+      "prev_date": "2026-12-11",
       "ph_ean": "4006501830401",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Foxydry",
@@ -294,7 +298,9 @@
       "low_price": 169.7,
       "ph_ean": "8059554700821",
       "prev_price": 199.7,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Brabantia",
@@ -390,12 +396,14 @@
       "prev_price": 129.99,
       "prev_date": "2026-12-10",
       "ph_ean": "8710755475924",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Leifheit",
       "name": "Telegant 36 Protect Plus",
-      "price": 35.69,
+      "price": 33.69,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,4 van 5",
@@ -479,13 +487,15 @@
         "2026-12-08": 35.39,
         "2026-12-09": 36.89,
         "2026-12-10": 33.69,
-        "2026-12-11": 35.69
+        "2026-12-11": 33.69
       },
       "low_price": 31.3,
-      "prev_price": 33.69,
-      "prev_date": "2026-12-10",
+      "prev_price": 35.69,
+      "prev_date": "2026-12-11",
       "ph_ean": "4006501832016",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "KROMS",
@@ -568,7 +578,9 @@
       "prev_price": 47.45,
       "prev_date": "2026-11-30",
       "ph_ean": "8720865279053",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "PLAY IT",
@@ -663,7 +675,9 @@
       "ph_ean": "8720964510507",
       "prev_price": 44.99,
       "prev_date": "2026-12-10",
-      "rating": 4.2
+      "rating": 4.2,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Brabantia",
@@ -758,7 +772,9 @@
       "prev_price": 28.39,
       "prev_date": "2026-10-26",
       "ph_ean": "8710755385728",
-      "rating": 3.6
+      "rating": 3.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Leifheit",
@@ -853,7 +869,9 @@
       "prev_price": 21.39,
       "prev_date": "2026-11-30",
       "ph_ean": "4006501831071",
-      "rating": 3.7
+      "rating": 3.7,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Home4u",
@@ -948,7 +966,9 @@
       "prev_price": 28.45,
       "prev_date": "2026-11-30",
       "ph_ean": "8720938507113",
-      "rating": 4.1
+      "rating": 4.1,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

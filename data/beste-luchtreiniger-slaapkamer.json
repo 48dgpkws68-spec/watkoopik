@@ -85,7 +85,9 @@
       "low_price": 239.0,
       "synced": "2026-12-11",
       "prev_price": 274.0,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Vibrix",
@@ -116,7 +118,7 @@
       "text": "De Vibrix PureFlow30 is een luchtreiniger van een Nederlands merk dat vooral via bol verkoopt. Hij is gemaakt voor kamers tot ongeveer 30 m² en dat past bij de meeste slaapkamers. Met een CADR van 180 m³/u ververst hij de lucht in een slaapkamer van 15 m² ongeveer vijf keer per uur. Het filter bestaat uit meerdere lagen, met een voorfilter, actieve kool en een H13 True HEPA-filter dat 99,97 procent van de deeltjes vanaf 0,3 micron vangt.\n\nIn de slaapstand zakt het geluid naar ongeveer 25 dB, een zacht ruisen dat de meeste mensen niet wakker houdt. Via de app zet je hem op afstand aan of stel je de automatische stand in, die op de luchtkwaliteitsindicator reageert. De ionisator werkt volgens Vibrix zonder ozon. Kopers op bol geven hem gemiddeld een 4,6. Voor rond de 130 euro krijg je een volwaardige H13-reiniger voor naast het bed.",
       "ean": "8721082170000",
       "search": "Vibrix PureFlow30",
-      "bol_title": "Vibrix PureFlow30 Luchtreiniger / Air Purifier – HEPA H13 + koolstoffilter – 180 m³/u – Voor kamers tot 30 m² – Ionisator – App-bediening – Zeer stil met slaapstand – Luchtkwaliteitindicator",
+      "bol_title": "Vibrix PureFlow30 Luchtreiniger met HEPA H13 en koolstoffilter – Air purifier tot 30 m² – CADR 180 m³/u – Stil, met app – Voor huisdieren",
       "url": "https://www.bol.com/nl/nl/p/vibrix-pureflow30-luchtreiniger-tot-wel-30-m-automatische-stand-6-in-1-filtersysteem-luchtkwaliteitsindicator-ionisator-luchtfilter-air-purifier-met-hepa-filter/9300000172644372/",
       "image": "https://media.s-bol.com/vGYW3jYVq8MX/z6KRk08/550x550.jpg",
       "ph": {
@@ -159,7 +161,9 @@
       "prev_price": 109.95,
       "prev_date": "2026-12-10",
       "ph_ean": "8721082170000",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Coway",
@@ -221,7 +225,9 @@
       "ph_ean": "8809825509604",
       "synced": "2026-12-11",
       "prev_price": 499.99,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Coway",
@@ -307,12 +313,14 @@
       "ph_ean": "8809825508829",
       "rating": 4.6,
       "prev_price": 124.99,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
       "name": "PureProtect Mini 900 AC0921/14",
-      "price": 122.0,
+      "price": 121.0,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 4,2 van 5",
@@ -386,14 +394,16 @@
         "2026-12-08": 127.49,
         "2026-12-09": 122.0,
         "2026-12-10": 122.0,
-        "2026-12-11": 122.0
+        "2026-12-11": 121.0
       },
       "low_price": 99.99,
       "synced": "2026-12-11",
-      "prev_price": 127.49,
-      "prev_date": "2026-12-08",
+      "prev_price": 122.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "8720389039416",
-      "rating": 4.2
+      "rating": 4.2,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Levoit",
@@ -462,7 +472,9 @@
       "synced": "2026-12-11",
       "rating": 4.3,
       "prev_price": 269.0,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
@@ -548,12 +560,14 @@
       "prev_price": 84.99,
       "prev_date": "2026-12-05",
       "ph_ean": "8720389025396",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Xiaomi",
       "name": "Smart Air Purifier 4 Compact",
-      "price": 97.85,
+      "price": 89.99,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -627,14 +641,16 @@
         "2026-12-08": 97.85,
         "2026-12-09": 97.85,
         "2026-12-10": 97.85,
-        "2026-12-11": 97.85
+        "2026-12-11": 89.99
       },
       "low_price": 74.99,
       "synced": "2026-12-11",
-      "prev_price": 96.39,
-      "prev_date": "2026-12-01",
+      "prev_price": 97.85,
+      "prev_date": "2026-12-11",
       "ph_ean": "6934177775345",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Levoit",
@@ -720,7 +736,9 @@
       "prev_price": 89.95,
       "prev_date": "2026-11-02",
       "ph_ean": "8721569480523",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
@@ -774,7 +792,9 @@
       "low_price": 52.9,
       "prev_price": 53.1,
       "prev_date": "2026-12-09",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

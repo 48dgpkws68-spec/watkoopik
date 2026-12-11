@@ -75,7 +75,9 @@
       },
       "low_price": 516.89,
       "ph_ean": "5060409601777",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Pro Breeze",
@@ -171,12 +173,14 @@
       "prev_price": 209.99,
       "prev_date": "2026-12-08",
       "ph_ean": "5060596028203",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "De'Longhi",
       "name": "Tasciugo AriaDry Evo DEP216",
-      "price": 329.0,
+      "price": 296.0,
       "score": 9.1,
       "label": "Beste premium",
       "reviews": "bol-score 4,7 van 5",
@@ -222,13 +226,15 @@
         "2026-12-08": 263.0,
         "2026-12-09": 329.0,
         "2026-12-10": 329.0,
-        "2026-12-11": 329.0
+        "2026-12-11": 296.0
       },
       "low_price": 263.0,
       "rating": 4.7,
       "synced": "2026-12-11",
-      "prev_price": 263.0,
-      "prev_date": "2026-12-08"
+      "prev_price": 329.0,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Trotec",
@@ -325,12 +331,14 @@
       "prev_price": 149.99,
       "prev_date": "2026-12-08",
       "ph_ean": "4052138013373",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 20:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Qlima",
       "name": "DD 808",
-      "price": 260.15,
+      "price": 269.0,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -399,14 +407,16 @@
         "2026-12-08": 269.5,
         "2026-12-09": 271.1,
         "2026-12-10": 265.95,
-        "2026-12-11": 260.15
+        "2026-12-11": 269.0
       },
       "low_price": 241.27,
       "synced": "2026-12-11",
-      "prev_price": 265.95,
-      "prev_date": "2026-12-10",
+      "prev_price": 260.15,
+      "prev_date": "2026-12-11",
       "ph_ean": "8713508793054",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Qlima",
@@ -503,7 +513,9 @@
       "prev_price": 248.0,
       "prev_date": "2026-11-24",
       "ph_ean": "8713508793030",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Eeese",
@@ -543,7 +555,9 @@
       "low_price": 235.0,
       "ph_ean": "5704841025684",
       "rating": 4.5,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Trotec",
@@ -638,7 +652,9 @@
       },
       "low_price": 229.99,
       "ph_ean": "4052138109090",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Komodo",
@@ -717,7 +733,9 @@
       "prev_price": 129.95,
       "prev_date": "2026-11-19",
       "ph_ean": "0870844024360",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "De'Longhi",
@@ -773,7 +791,9 @@
       "low_price": 199.0,
       "synced": "2026-12-11",
       "prev_price": 205.0,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

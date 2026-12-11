@@ -69,7 +69,9 @@
       "rating": 5.0,
       "synced": "2026-12-11",
       "prev_price": 37.3,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Treb",
@@ -111,7 +113,9 @@
       "low_price": 25.5,
       "ph_ean": "8718533070828",
       "rating": 4.7,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "HOOMstyle",
@@ -151,7 +155,9 @@
       "low_price": 105.0,
       "ph_ean": "8720955640930",
       "rating": 4.2,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Triumph Tree",
@@ -194,12 +200,14 @@
       "rating": 4.5,
       "synced": "2026-12-11",
       "prev_price": 110.0,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Black Box Trees",
       "name": "Charlton smal met verlichting 155 cm",
-      "price": 53.93,
+      "price": 55.97,
       "score": 8.6,
       "label": null,
       "reviews": "",
@@ -230,13 +238,15 @@
         "2026-12-08": 51.86,
         "2026-12-09": 49.3,
         "2026-12-10": 50.36,
-        "2026-12-11": 53.93
+        "2026-12-11": 55.97
       },
       "low_price": 49.3,
       "ph_ean": "8720967840250",
       "synced": "2026-12-11",
-      "prev_price": 50.36,
-      "prev_date": "2026-12-10"
+      "prev_price": 53.93,
+      "prev_date": "2026-12-11",
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Cheqo",
@@ -276,7 +286,9 @@
       },
       "low_price": 64.99,
       "ph_ean": "8721458035360",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Everlands",
@@ -317,7 +329,9 @@
       "low_price": 35.99,
       "ph_ean": "8718533661361",
       "rating": 5.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Black Box Trees",
@@ -360,7 +374,9 @@
       "rating": 4.5,
       "synced": "2026-12-11",
       "prev_price": 37.16,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "COSTWAY",
@@ -368,7 +384,7 @@
       "price": 58.49,
       "score": 8.0,
       "label": null,
-      "reviews": "bol-score 3,6 van 5",
+      "reviews": "bol-score 3,4 van 5",
       "oneliner": "Potloodboom met 309 takpunten en 100 warm witte lampjes.",
       "specs": {
         "Hoogte": "150 cm",
@@ -400,8 +416,10 @@
       },
       "low_price": 58.49,
       "ph_ean": "0602226142344",
-      "rating": 3.6,
-      "synced": "2026-12-11"
+      "rating": 3.4,
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Spar SLIM",
@@ -442,7 +460,9 @@
       },
       "low_price": 82.99,
       "ph_ean": "5906599647679",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

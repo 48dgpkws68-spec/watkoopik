@@ -113,7 +113,9 @@
       "prev_price": 90.0,
       "prev_date": "2026-12-08",
       "ph_ean": "3045386370276",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Tristar",
@@ -209,12 +211,14 @@
       "prev_price": 31.99,
       "prev_date": "2026-12-06",
       "ph_ean": "8711658520353",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Tefal",
       "name": "Multicooker 45-in-1 RK8121",
-      "price": 122.76,
+      "price": 124.0,
       "score": 9.0,
       "label": "Beste premium",
       "reviews": "bol-score 4,7 van 5",
@@ -264,18 +268,20 @@
         "2026-12-08": 118.0,
         "2026-12-09": 124.0,
         "2026-12-10": 124.0,
-        "2026-12-11": 122.76
+        "2026-12-11": 124.0
       },
       "low_price": 105.99,
       "ph_ean": "3045386371587",
       "synced": "2026-12-11",
-      "prev_price": 124.0,
-      "prev_date": "2026-12-10"
+      "prev_price": 122.76,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Reishunger",
       "name": "Digitale Rijstkoker",
-      "price": 159.99,
+      "price": 154.99,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -351,14 +357,16 @@
         "2026-12-08": 159.99,
         "2026-12-09": 159.99,
         "2026-12-10": 159.99,
-        "2026-12-11": 159.99
+        "2026-12-11": 154.99
       },
       "low_price": 124.99,
       "synced": "2026-12-11",
       "ph_ean": "4260541686132",
       "rating": 4.7,
-      "prev_price": 124.99,
-      "prev_date": "2026-11-29"
+      "prev_price": 159.99,
+      "prev_date": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Cuckoo",
@@ -454,7 +462,9 @@
       "prev_price": 122.0,
       "prev_date": "2026-12-08",
       "ph_ean": "8809421199735",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
@@ -550,7 +560,9 @@
       "prev_price": 76.76,
       "prev_date": "2026-12-02",
       "ph_ean": "8720389055300",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Cosori",
@@ -604,7 +616,9 @@
       "rating": 5.0,
       "synced": "2026-12-11",
       "prev_price": 117.99,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Tefal",
@@ -700,7 +714,9 @@
       "prev_price": 44.95,
       "prev_date": "2026-12-10",
       "ph_ean": "3045386370917",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Russell Hobbs",
@@ -782,7 +798,9 @@
       "prev_price": 60.95,
       "prev_date": "2026-12-06",
       "ph_ean": "4008496878796",
-      "rating": 3.9
+      "rating": 3.9,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Emerio",
@@ -878,7 +896,9 @@
       "prev_price": 21.72,
       "prev_date": "2026-12-08",
       "ph_ean": "7333282007881",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

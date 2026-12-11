@@ -77,7 +77,6 @@
 [ ] beste-hoeslaken | slapen | hoeslaken | De 10 beste hoeslakens van 2026 | 🛏️
 [ ] beste-mountainbike | auto | mountainbike | De 10 beste mountainbikes van 2026 | 🚵
 [ ] beste-slagschroevendraaier | klussen | slagschroevendraaier | De 10 beste slagschroevendraaiers van 2026 | 🔧
-[ ] beste-ipad-hoes | computer | ipad hoes | De 10 beste iPad-hoesjes van 2026 | 📱
 [ ] beste-duowagen | kind | duo kinderwagen | De 10 beste duowagens van 2026 | 👶
 [ ] beste-snelkookpan | keuken | snelkookpan | De 10 beste snelkookpannen van 2026 | 🍲
 [ ] beste-ramenrobot | huishouden | ramen robot | De 10 beste ramenrobots van 2026 | 🪟
@@ -269,7 +268,6 @@
 [ ] beste-dompelpomp | klussen | dompelpomp | De 10 beste dompelpompen van 2026 | 💧
 [ ] beste-tandenbleekset | verzorging | tanden bleken | De 10 beste tandenbleeksets van 2026 | 😁
 [ ] beste-koffer | reizen | koffer | De 10 beste koffers van 2026 | 🧳
-[ ] beste-telefoonhouder-auto | auto | telefoonhouder auto | De 10 beste telefoonhouders voor de auto van 2026 | 📱
 [ ] beste-gereedschapswagen | klussen | gereedschapswagen | De 10 beste gereedschapswagens van 2026 | 🧰
 [ ] beste-luieremmer | kind | luieremmer | De 10 beste luieremmers van 2026 | 🚮
 [ ] beste-geheugenkaart | foto | sd kaart | De 10 beste geheugenkaarten van 2026 | 💾

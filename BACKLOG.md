@@ -2,6 +2,22 @@
 
 Formaat: slug | cat | query | titel | emoji
 
+# LAPTOPLADDER (winstplan 11 dec 2026, punt 11): direct NA de kerstgidsen, dus vanaf 13 dec elke gidsrun (ochtend, middag, nacht) minstens 1 regel uit dit blok, van boven naar beneden, tot de ladder af is.
+# Waarom: laptops zijn op fr/uk de grootste vraag (budgetpagina's halen daar honderden ChatGPT-bezoekers per week), watkoopik heeft geen ladder (6 laptopgidsen, samen 19 weergaven in 28 dagen). Telefoon en tablet leveren 0,02 euro per klik, gaming 0,04: daar geen nieuwe gidsen.
+# Producten: alleen leverbaar bij bol (python3 tools/bol_search.py, aanbod en prijs onder de grens, ruim 8% eronder). Heeft bol in een trede minder dan 10 leverbare laptops, maak dan een top 5; de Coolblue-tekstlink onder elke bol-knop (COOLBLUE_MODUS overal) dekt de rest. Nooit een laptop opnemen die bol niet levert.
+# Titel als ChatGPT-vraag ("Beste laptop onder 500 euro 2026"), intro met wanneer je welk type kiest (processor, RAM, SSD, scherm) met getallen; rel naar de buur-treden en naar beste-laptop-onder-750-euro.
+# STOPREGEL: 14 dagen na de eerste ladder-gids meten met python3 ../groeimotor/chatgpt.py 7. Halen de ladder-gidsen samen minder dan 30 ChatGPT-bezoekers per week, schrijf dan geen nieuwe treden meer en zet de open ladder-regels op [-] met de meting erachter.
+[ ] beste-laptop-onder-500-euro | computer | laptop onder 500 euro | De 10 beste laptops onder 500 euro van 2026 | 💻 (google_wacht, laptopladder)
+[ ] beste-laptop-onder-400-euro | computer | laptop onder 400 euro | De 10 beste laptops onder 400 euro van 2026 | 💻 (google_wacht, laptopladder)
+[ ] beste-laptop-onder-600-euro | computer | laptop onder 600 euro | De 10 beste laptops onder 600 euro van 2026 | 💻 (google_wacht, laptopladder)
+[ ] beste-laptop-onder-300-euro | computer | laptop onder 300 euro | De 10 beste laptops onder 300 euro van 2026 | 💻 (google_wacht, laptopladder)
+[ ] beste-laptop-onder-800-euro | computer | laptop onder 800 euro | De 10 beste laptops onder 800 euro van 2026 | 💻 (google_wacht, laptopladder)
+[ ] beste-laptop-onder-1000-euro | computer | laptop onder 1000 euro | De 10 beste laptops onder 1000 euro van 2026 | 💻 (google_wacht, laptopladder)
+[ ] beste-gaming-laptop-onder-800-euro | computer | gaming laptop onder 800 euro | De 10 beste gaming laptops onder 800 euro van 2026 | 🎮 (google_wacht, laptopladder)
+[ ] beste-gaming-laptop-onder-1000-euro | computer | gaming laptop onder 1000 euro | De 10 beste gaming laptops onder 1000 euro van 2026 | 🎮 (google_wacht, laptopladder)
+[ ] beste-gaming-laptop-onder-1200-euro | computer | gaming laptop onder 1200 euro | De 10 beste gaming laptops onder 1200 euro van 2026 | 🎮 (google_wacht, laptopladder)
+# Telefoonaccessoires geschrapt (winstplan 11 dec 2026): geen gidsen over hoesjes, screenprotectors, opladers, snelladers, powerbanks of oplaadstations (0,02 euro per klik). Niet opnieuw toevoegen.
+
 # ChatGPT-spoor middag 11 dec 2026 (14:13)
 [x] beste-kerstboomverlichting-150-cm-boom | wonen | kerstboomverlichting 150 cm | De 10 beste kerstboomverlichting voor een boom van 150 cm van 2026 | 🎄 (google_wacht)
 [x] beste-kunstkerstboom-met-verlichting-210-cm-smal | wonen | smalle kunstkerstboom met verlichting 210 cm | De 10 beste smalle kunstkerstbomen met verlichting van 210 cm van 2026 | 🎄 (google_wacht)
@@ -308,17 +324,10 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-bluetooth-tracker | telefoon | bluetooth tracker | De 10 beste bluetooth trackers van 2026 | 📍
 [x] beste-tv-32-inch | elektronica | 32 inch tv | De 10 beste 32 inch tv's van 2026 | 📺
 [x] beste-all-in-one-pc | computer | all in one pc | De 10 beste all-in-one pc's van 2026 | 🖥️
-[ ] beste-iphone-hoesje | telefoon | iphone hoesje | De 10 beste iPhone-hoesjes van 2026 | 📱
 [ ] beste-desktop-pc | computer | desktop pc | De 10 beste desktop pc's van 2026 | 🖥️
-[ ] beste-screenprotector | telefoon | screenprotector | De 10 beste screenprotectors van 2026 | 📱
 [ ] beste-chromebook | computer | chromebook | De 10 beste Chromebooks van 2026 | 💻
-[ ] beste-draadloze-oplader | telefoon | draadloze oplader | De 10 beste draadloze opladers van 2026 | 🔋
 [ ] beste-2-in-1-laptop | computer | 2 in 1 laptop | De 10 beste 2-in-1 laptops van 2026 | 💻
-[ ] beste-snellader | telefoon | usb c snellader | De 10 beste USB-C snelladers van 2026 | 🔌
-[ ] beste-laptop-onder-500-euro | computer | laptop goedkoop | De 10 beste laptops onder 500 euro van 2026 | 💻
-[ ] beste-magsafe-powerbank | telefoon | magsafe powerbank | De 10 beste MagSafe-powerbanks van 2026 | 🔋
 [ ] beste-ipad | computer | ipad | De 10 beste iPads van 2026 | 📱
-[ ] beste-oplaadstation | telefoon | 3 in 1 oplader | De 10 beste 3-in-1 oplaadstations van 2026 | 🔋
 [ ] beste-tv-standaard | elektronica | tv standaard | De 10 beste tv-standaards van 2026 | 📺
 [ ] beste-tekentablet | computer | tekentablet | De 10 beste tekentablets van 2026 | ✏️
 [ ] beste-seniorentelefoon | telefoon | seniorentelefoon | De 10 beste seniorentelefoons van 2026 | ☎️

@@ -105,7 +105,9 @@
       "prev_price": 62.99,
       "prev_date": "2026-11-30",
       "ph_ean": "8711658531762",
-      "rating": 4.1
+      "rating": 4.1,
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "VONROC",
@@ -201,7 +203,9 @@
       "prev_price": 74.95,
       "prev_date": "2026-10-30",
       "ph_ean": "8717479101061",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 20:30 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Duux",
@@ -289,7 +293,9 @@
       "prev_price": 225.5,
       "prev_date": "2026-11-19",
       "ph_ean": "8716164989021",
-      "rating": 1.0
+      "rating": 1.0,
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Aigostar",
@@ -384,7 +390,9 @@
       "prev_price": 104.49,
       "prev_date": "2026-11-03",
       "ph_ean": "8719138877850",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Auronic",
@@ -447,12 +455,14 @@
       "rating": 4.3,
       "synced": "2026-12-11",
       "prev_price": 87.99,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Inventum",
       "name": "KC221W keramische kachel",
-      "price": 44.0,
+      "price": 47.95,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -536,13 +546,15 @@
         "2026-12-08": 49.95,
         "2026-12-09": 49.95,
         "2026-12-10": 44.0,
-        "2026-12-11": 44.0
+        "2026-12-11": 47.95
       },
       "low_price": 25.99,
-      "prev_price": 49.95,
-      "prev_date": "2026-12-09",
+      "prev_price": 44.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "8712876044065",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Rowenta",
@@ -626,12 +638,14 @@
       "prev_price": 52.95,
       "prev_date": "2026-12-02",
       "ph_ean": "3121040083086",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Eurom",
       "name": "Safe-T-Convect 2400",
-      "price": 78.7,
+      "price": 80.9,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -715,13 +729,15 @@
         "2026-12-08": 82.0,
         "2026-12-09": 78.9,
         "2026-12-10": 78.8,
-        "2026-12-11": 78.7
+        "2026-12-11": 80.9
       },
       "low_price": 71.61,
-      "prev_price": 78.8,
-      "prev_date": "2026-12-10",
+      "prev_price": 78.7,
+      "prev_date": "2026-12-11",
       "ph_ean": "8713415360479",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Quality Heating",
@@ -759,7 +775,9 @@
       "low_price": 99.0,
       "ph_ean": "8720813382590",
       "rating": 4.4,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Tristar",
@@ -798,7 +816,9 @@
       "low_price": 32.99,
       "ph_ean": "8711658522531",
       "rating": 4.2,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

@@ -69,7 +69,9 @@
       "low_price": 125.78,
       "ph_ean": "8717591889298",
       "rating": 4.7,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Royal Christmas",
@@ -108,7 +110,9 @@
       "low_price": 89.0,
       "ph_ean": "8717931854375",
       "rating": 4.5,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Royal Christmas",
@@ -150,7 +154,9 @@
       "rating": 5.0,
       "synced": "2026-12-11",
       "prev_price": 199.0,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Everlands",
@@ -189,12 +195,14 @@
       "low_price": 139.0,
       "ph_ean": "8720194653234",
       "rating": 5.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Everlands",
       "name": "Grandis Fir 180 cm met 400 LED",
-      "price": 163.56,
+      "price": 169.72,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -223,12 +231,16 @@
       "image": "https://media.s-bol.com/vEoLoqgJ7R6n/qQ4xB1r/550x780.jpg",
       "ph": {
         "2026-12-10": 163.56,
-        "2026-12-11": 163.56
+        "2026-12-11": 169.72
       },
       "low_price": 163.56,
       "ph_ean": "8720093398496",
       "rating": 4.3,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "prev_price": 163.56,
+      "prev_date": "2026-12-11",
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Royal Christmas",
@@ -267,7 +279,9 @@
       "low_price": 141.55,
       "ph_ean": "8717931858038",
       "rating": 5.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Royal Christmas",
@@ -306,7 +320,9 @@
       "low_price": 139.0,
       "ph_ean": "8717591884897",
       "rating": 4.4,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Everlands",
@@ -345,12 +361,14 @@
       "low_price": 79.0,
       "ph_ean": "8720725113220",
       "rating": 5.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 20:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Everlands",
       "name": "Killington 180 cm",
-      "price": 61.98,
+      "price": 74.13,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -379,14 +397,16 @@
       "image": "https://media.s-bol.com/g3OjNgNyz1Jl/mQRMg7n/396x840.jpg",
       "ph": {
         "2026-12-10": 63.38,
-        "2026-12-11": 61.98
+        "2026-12-11": 74.13
       },
       "low_price": 61.98,
       "ph_ean": "8720194653227",
       "rating": 5.0,
       "synced": "2026-12-11",
-      "prev_price": 63.38,
-      "prev_date": "2026-12-10"
+      "prev_price": 61.98,
+      "prev_date": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Springos",
@@ -425,7 +445,9 @@
       "low_price": 29.95,
       "ph_ean": "5907719441733",
       "rating": 4.6,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

@@ -115,12 +115,14 @@
       "prev_price": 1056.0,
       "prev_date": "2026-12-03",
       "ph_ean": "4242005526413",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bosch",
       "name": "Serie 6 WQG245D1FG",
-      "price": 873.0,
+      "price": 886.0,
       "score": 9.0,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,0 van 5",
@@ -184,14 +186,16 @@
         "2026-12-08": 832.0,
         "2026-12-09": 832.0,
         "2026-12-10": 871.0,
-        "2026-12-11": 873.0
+        "2026-12-11": 886.0
       },
       "low_price": 779.0,
       "synced": "2026-12-11",
       "ph_ean": "4242005423729",
       "rating": 4.0,
-      "prev_price": 871.0,
-      "prev_date": "2026-12-10"
+      "prev_price": 873.0,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -239,7 +243,9 @@
       },
       "low_price": 919.0,
       "ph_ean": "8806097341925",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "AEG",
@@ -292,7 +298,9 @@
       "rating": 5.0,
       "synced": "2026-12-11",
       "prev_price": 649.0,
-      "prev_date": "2026-12-01"
+      "prev_date": "2026-12-01",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Siemens",
@@ -391,7 +399,9 @@
       "prev_price": 889.0,
       "prev_date": "2026-12-08",
       "ph_ean": "4242003939956",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "LG",
@@ -488,7 +498,9 @@
         "2026-12-11": 749.0
       },
       "low_price": 749.0,
-      "ph_ean": "8806084942913"
+      "ph_ean": "8806084942913",
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bosch",
@@ -586,7 +598,9 @@
       "prev_price": 667.0,
       "prev_date": "2026-12-04",
       "ph_ean": "4242005469673",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -626,7 +640,9 @@
       "low_price": 549.0,
       "ph_ean": "8806099109899",
       "rating": 5.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Whirlpool",
@@ -724,7 +740,9 @@
       "prev_price": 629.0,
       "prev_date": "2026-12-06",
       "ph_ean": "8003437624827",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Beko",
@@ -823,7 +841,9 @@
       "low_price": 514.0,
       "ph_ean": "8690842469619",
       "prev_price": 549.0,
-      "prev_date": "2026-11-27"
+      "prev_date": "2026-11-27",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

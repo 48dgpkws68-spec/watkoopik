@@ -113,12 +113,14 @@
       "prev_price": 38.99,
       "prev_date": "2026-12-10",
       "ph_ean": "3030050153644",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Remington",
       "name": "Keratin Protect CI83V6",
-      "price": 28.5,
+      "price": 25.99,
       "score": 8.8,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,5 van 5",
@@ -203,13 +205,15 @@
         "2026-12-08": 29.99,
         "2026-12-09": 28.5,
         "2026-12-10": 28.5,
-        "2026-12-11": 28.5
+        "2026-12-11": 25.99
       },
       "low_price": 25.99,
-      "prev_price": 29.99,
-      "prev_date": "2026-12-08",
+      "prev_price": 28.5,
+      "prev_date": "2026-12-11",
       "ph_ean": "4008496938636",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "ghd",
@@ -305,7 +309,9 @@
       "prev_price": 154.03,
       "prev_date": "2026-12-06",
       "ph_ean": "5056668011174",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "BaByliss",
@@ -401,7 +407,9 @@
       "prev_price": 76.99,
       "prev_date": "2026-12-08",
       "ph_ean": "3030050197372",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
@@ -497,7 +505,9 @@
       "prev_price": 99.99,
       "prev_date": "2026-12-10",
       "ph_ean": "8710103813378",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
@@ -593,7 +603,9 @@
       "prev_price": 154.29,
       "prev_date": "2026-12-07",
       "ph_ean": "8720689025485",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "BaByliss",
@@ -689,12 +701,14 @@
       "prev_price": 49.99,
       "prev_date": "2026-12-09",
       "ph_ean": "3030050154924",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Remington",
       "name": "Pearl Pro CI9532",
-      "price": 29.99,
+      "price": 28.59,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 4,2 van 5",
@@ -779,13 +793,15 @@
         "2026-12-08": 29.99,
         "2026-12-09": 29.99,
         "2026-12-10": 29.99,
-        "2026-12-11": 29.99
+        "2026-12-11": 28.59
       },
       "low_price": 25.99,
-      "prev_price": 38.89,
-      "prev_date": "2026-12-06",
+      "prev_price": 29.99,
+      "prev_date": "2026-12-11",
       "ph_ean": "4008496716630",
-      "rating": 4.2
+      "rating": 4.2,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "BaByliss",
@@ -881,7 +897,9 @@
       "prev_price": 26.0,
       "prev_date": "2026-12-06",
       "ph_ean": "3030050069426",
-      "rating": 4.1
+      "rating": 4.1,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Remington",
@@ -945,7 +963,9 @@
       "rating": 5.0,
       "synced": "2026-12-11",
       "prev_price": 24.95,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "6 dagen",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

@@ -77,12 +77,14 @@
       "ph_ean": "4002516833789",
       "synced": "2026-12-11",
       "prev_price": 257.0,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 21:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
       "name": "5000 Series TriActive XD5123/10",
-      "price": 154.43,
+      "price": 154.5,
       "score": 8.9,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,5 van 5",
@@ -165,13 +167,15 @@
         "2026-12-08": 154.25,
         "2026-12-09": 154.25,
         "2026-12-10": 154.43,
-        "2026-12-11": 154.43
+        "2026-12-11": 154.5
       },
       "low_price": 109.99,
-      "prev_price": 154.25,
-      "prev_date": "2026-12-09",
+      "prev_price": 154.43,
+      "prev_date": "2026-12-11",
       "ph_ean": "8720389038334",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Miele",
@@ -265,7 +269,9 @@
       "prev_price": 444.0,
       "prev_date": "2026-12-02",
       "ph_ean": "4002516794578",
-      "rating": 4.1
+      "rating": 4.1,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Sebo",
@@ -359,7 +365,9 @@
       "prev_price": 289.0,
       "prev_date": "2026-10-29",
       "ph_ean": "4012615993383",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Electrolux",
@@ -399,12 +407,14 @@
       "low_price": 188.53,
       "ph_ean": "7332543693894",
       "rating": 4.7,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "AEG",
       "name": "AB71U2DG Silent 7000",
-      "price": 235.5,
+      "price": 243.0,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -453,18 +463,20 @@
         "2026-12-08": 236.0,
         "2026-12-09": 236.0,
         "2026-12-10": 236.0,
-        "2026-12-11": 235.5
+        "2026-12-11": 243.0
       },
       "low_price": 223.1,
       "ph_ean": "7333394095967",
       "synced": "2026-12-11",
-      "prev_price": 236.0,
-      "prev_date": "2026-12-10"
+      "prev_price": 235.5,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Numatic",
       "name": "Henry Compact HVR160-11",
-      "price": 198.0,
+      "price": 198.83,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -548,13 +560,15 @@
         "2026-12-08": 192.5,
         "2026-12-09": 191.83,
         "2026-12-10": 198.0,
-        "2026-12-11": 198.0
+        "2026-12-11": 198.83
       },
       "low_price": 178.84,
-      "prev_price": 191.83,
-      "prev_date": "2026-12-09",
+      "prev_price": 198.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "5028965701195",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Nilfisk",
@@ -647,7 +661,9 @@
       "prev_price": 153.99,
       "prev_date": "2026-12-10",
       "ph_ean": "5715492227884",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 17:30 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Siemens",
@@ -741,7 +757,9 @@
       "prev_price": 86.0,
       "prev_date": "2026-11-30",
       "ph_ean": "4242003782002",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Rowenta",
@@ -835,7 +853,9 @@
       "prev_price": 69.99,
       "prev_date": "2026-11-30",
       "ph_ean": "3221614002267",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

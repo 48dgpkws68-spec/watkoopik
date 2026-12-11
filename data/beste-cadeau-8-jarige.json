@@ -90,12 +90,14 @@
       "ph_ean": "4005556275977",
       "prev_price": 42.05,
       "prev_date": "2026-12-06",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "LEGO",
       "name": "Creator 3in1 Speelse kat (31163)",
-      "price": 17.99,
+      "price": 19.0,
       "score": 9.0,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,9 van 5",
@@ -152,14 +154,16 @@
         "2026-12-08": 17.99,
         "2026-12-09": 17.99,
         "2026-12-10": 19.99,
-        "2026-12-11": 17.99
+        "2026-12-11": 19.0
       },
       "low_price": 17.29,
       "synced": "2026-12-11",
       "ph_ean": "5702017822389",
-      "prev_price": 19.99,
-      "prev_date": "2026-12-10",
-      "rating": 4.9
+      "prev_price": 17.99,
+      "prev_date": "2026-12-11",
+      "rating": 4.9,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Freek Vonk x BRESSER",
@@ -218,7 +222,9 @@
       "ph_ean": "4007922083810",
       "synced": "2026-12-11",
       "prev_price": 34.09,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Jumbo",
@@ -287,7 +293,9 @@
       "ph_ean": "8710126199572",
       "prev_price": 29.99,
       "prev_date": "2026-12-06",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "LEGO",
@@ -345,7 +353,9 @@
       "rating": 4.8,
       "synced": "2026-12-11",
       "prev_price": 39.97,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Razor",
@@ -400,7 +410,9 @@
       "rating": 5.0,
       "synced": "2026-12-11",
       "prev_price": 71.0,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "SmartGames",
@@ -467,7 +479,9 @@
       "low_price": 12.99,
       "synced": "2026-12-11",
       "ph_ean": "5414301518587",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Clementoni",
@@ -536,7 +550,9 @@
       "ph_ean": "8005125561728",
       "prev_price": 34.99,
       "prev_date": "2026-12-01",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Nerf",
@@ -593,7 +609,9 @@
       "low_price": 33.95,
       "ph_ean": "5010994105518",
       "rating": 4.8,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Jumbo",
@@ -662,7 +680,9 @@
       "ph_ean": "8710126199121",
       "prev_price": 14.99,
       "prev_date": "2026-12-06",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

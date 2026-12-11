@@ -95,12 +95,14 @@
       "prev_price": 334.31,
       "prev_date": "2026-12-07",
       "ph_ean": "4066529122711",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Kärcher",
       "name": "K 4 Power Control Flex Home",
-      "price": 249.0,
+      "price": 259.95,
       "score": 8.9,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,5 van 5",
@@ -155,12 +157,14 @@
         "2026-12-08": 249.0,
         "2026-12-09": 249.0,
         "2026-12-10": 249.0,
-        "2026-12-11": 249.0
+        "2026-12-11": 259.95
       },
       "low_price": 240.0,
       "synced": "2026-12-11",
-      "prev_price": 240.0,
-      "prev_date": "2026-12-03"
+      "prev_price": 249.0,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Kärcher",
@@ -199,12 +203,14 @@
       "low_price": 611.91,
       "ph_ean": "4066529125743",
       "rating": 4.5,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Nilfisk",
       "name": "Core 140-6 PowerControl PCAD",
-      "price": 299.95,
+      "price": 259.0,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -290,13 +296,15 @@
         "2026-12-08": 299.85,
         "2026-12-09": 299.85,
         "2026-12-10": 299.95,
-        "2026-12-11": 299.95
+        "2026-12-11": 259.0
       },
-      "low_price": 299.85,
+      "low_price": 259.0,
       "ph_ean": "5715492223770",
       "rating": 5.0,
-      "prev_price": 299.85,
-      "prev_date": "2026-12-09"
+      "prev_price": 299.95,
+      "prev_date": "2026-12-11",
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Nilfisk",
@@ -392,7 +400,9 @@
       "prev_price": 449.0,
       "prev_date": "2026-10-31",
       "ph_ean": "5715492243181",
-      "rating": 4.0
+      "rating": 4.0,
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bosch",
@@ -430,7 +440,9 @@
       },
       "low_price": 174.98,
       "ph_ean": "3165140883702",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Makita",
@@ -527,7 +539,9 @@
       "prev_price": 358.0,
       "prev_date": "2026-11-27",
       "ph_ean": "0088381836340",
-      "rating": 1.0
+      "rating": 1.0,
+      "levering": "Op voorraad. Voor 21:30 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Kärcher",
@@ -623,7 +637,9 @@
       "prev_price": 79.0,
       "prev_date": "2026-12-06",
       "ph_ean": "4054278604046",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bosch",
@@ -707,7 +723,9 @@
       "prev_price": 135.0,
       "prev_date": "2026-12-08",
       "ph_ean": "3165140883610",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Einhell",
@@ -802,7 +820,9 @@
       "low_price": 119.0,
       "prev_price": 119.0,
       "prev_date": "2026-12-10",
-      "ph_ean": "4006825646399"
+      "ph_ean": "4006825646399",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

@@ -75,7 +75,9 @@
       "rating": 5.0,
       "synced": "2026-12-11",
       "prev_price": 227.69,
-      "prev_date": "2026-11-29"
+      "prev_date": "2026-11-29",
+      "levering": "Op voorraad. Voor 22:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Könighaus",
@@ -137,7 +139,9 @@
       "low_price": 229.9,
       "ph_ean": "4063724063184",
       "rating": 5.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 21 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Quality Heating",
@@ -225,7 +229,9 @@
       },
       "low_price": 399.0,
       "ph_ean": "8720813382439",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Quality Heating",
@@ -284,12 +290,14 @@
       "low_price": 239.0,
       "ph_ean": "8720813382477",
       "rating": 1.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Eurom",
       "name": "Mon Soleil 450 Verre Wi-Fi",
-      "price": 192.49,
+      "price": 191.85,
       "score": 8.6,
       "label": null,
       "reviews": "",
@@ -355,13 +363,15 @@
         "2026-12-08": 193.76,
         "2026-12-09": 193.76,
         "2026-12-10": 193.12,
-        "2026-12-11": 192.49
+        "2026-12-11": 191.85
       },
-      "low_price": 192.49,
+      "low_price": 191.85,
       "synced": "2026-12-11",
       "ph_ean": "8713415361711",
-      "prev_price": 193.12,
-      "prev_date": "2026-12-10"
+      "prev_price": 192.49,
+      "prev_date": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Quality Heating",
@@ -399,12 +409,14 @@
       "low_price": 99.0,
       "ph_ean": "8720813382590",
       "rating": 4.4,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Eurom",
       "name": "Sani 600 Comfort Wi-Fi",
-      "price": 290.14,
+      "price": 265.29,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 3,8 van 5",
@@ -483,18 +495,20 @@
         "2026-12-08": 279.24,
         "2026-12-09": 282.54,
         "2026-12-10": 286.14,
-        "2026-12-11": 290.14
+        "2026-12-11": 265.29
       },
       "low_price": 252.54,
-      "prev_price": 286.14,
-      "prev_date": "2026-12-10",
+      "prev_price": 290.14,
+      "prev_date": "2026-12-11",
       "ph_ean": "8713415350333",
-      "rating": 3.8
+      "rating": 3.8,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Eurom",
       "name": "Sani 600 Mirror Wi-Fi",
-      "price": 220.59,
+      "price": 220.99,
       "score": 8.2,
       "label": null,
       "reviews": "",
@@ -573,12 +587,14 @@
         "2026-12-08": 219.89,
         "2026-12-09": 221.09,
         "2026-12-10": 220.69,
-        "2026-12-11": 220.59
+        "2026-12-11": 220.99
       },
       "low_price": 214.69,
-      "prev_price": 220.69,
-      "prev_date": "2026-12-10",
-      "ph_ean": "8713415350432"
+      "prev_price": 220.59,
+      "prev_date": "2026-12-11",
+      "ph_ean": "8713415350432",
+      "levering": "Op voorraad. Voor 22:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Quality Heating",
@@ -668,7 +684,9 @@
       "prev_price": 299.0,
       "prev_date": "2026-12-06",
       "ph_ean": "8720726073783",
-      "rating": 4.2
+      "rating": 4.2,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Tristar",
@@ -711,7 +729,9 @@
       "low_price": 79.99,
       "ph_ean": "8712836995208",
       "rating": 3.3,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

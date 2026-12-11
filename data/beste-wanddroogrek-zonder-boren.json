@@ -87,7 +87,9 @@
       "ph_ean": "8002524079823",
       "prev_price": 27.41,
       "prev_date": "2026-12-03",
-      "rating": 4.2
+      "rating": 4.2,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Brabantia",
@@ -178,7 +180,9 @@
       },
       "low_price": 35.95,
       "ph_ean": "8710755102769",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Tomado",
@@ -271,12 +275,14 @@
       "prev_price": 19.99,
       "prev_date": "2026-12-10",
       "ph_ean": "8002524068001",
-      "rating": 4.2
+      "rating": 4.2,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Vileda",
       "name": "Express Droogrek",
-      "price": 18.09,
+      "price": 18.05,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -357,18 +363,20 @@
         "2026-12-08": 18.13,
         "2026-12-09": 13.39,
         "2026-12-10": 18.07,
-        "2026-12-11": 18.09
+        "2026-12-11": 18.05
       },
       "low_price": 11.29,
-      "prev_price": 18.07,
-      "prev_date": "2026-12-10",
+      "prev_price": 18.09,
+      "prev_date": "2026-12-11",
       "ph_ean": "4023103202290",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Leifheit",
       "name": "Classic 70 hangdroogrek",
-      "price": 16.59,
+      "price": 16.99,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -449,13 +457,15 @@
         "2026-12-08": 28.74,
         "2026-12-09": 27.08,
         "2026-12-10": 15.99,
-        "2026-12-11": 16.59
+        "2026-12-11": 16.99
       },
       "low_price": 15.99,
-      "prev_price": 15.99,
-      "prev_date": "2026-12-10",
+      "prev_price": 16.59,
+      "prev_date": "2026-12-11",
       "ph_ean": "4006501830562",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Tomado",
@@ -547,7 +557,9 @@
       "prev_price": 34.95,
       "prev_date": "2026-11-30",
       "ph_ean": "8002524060623",
-      "rating": 4.1
+      "rating": 4.1,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bodo",
@@ -639,7 +651,9 @@
       "prev_price": 29.95,
       "prev_date": "2026-12-06",
       "ph_ean": "8721325377043",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "BOTC",
@@ -731,7 +745,9 @@
       "prev_price": 24.98,
       "prev_date": "2026-12-08",
       "ph_ean": "8721049735846",
-      "rating": 4.2
+      "rating": 4.2,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Tomado",
@@ -807,7 +823,9 @@
       "prev_price": 16.65,
       "prev_date": "2026-12-06",
       "ph_ean": "8002524058101",
-      "rating": 4.2
+      "rating": 4.2,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Leifheit",
@@ -899,7 +917,9 @@
       "prev_price": 12.01,
       "prev_date": "2026-12-06",
       "ph_ean": "4006501830463",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

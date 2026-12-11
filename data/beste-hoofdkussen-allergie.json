@@ -66,7 +66,9 @@
       "low_price": 34.95,
       "ph_ean": "8714491306085",
       "rating": 4.4,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Syndon",
@@ -113,7 +115,9 @@
       "ph_ean": "6096028624605",
       "synced": "2026-12-11",
       "prev_price": 20.45,
-      "prev_date": "2026-12-09"
+      "prev_date": "2026-12-09",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Cinderella",
@@ -159,7 +163,9 @@
       "low_price": 59.95,
       "ph_ean": "6097225989924",
       "rating": 5.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Cinderella",
@@ -207,12 +213,14 @@
       "rating": 3.2,
       "synced": "2026-12-11",
       "prev_price": 59.95,
-      "prev_date": "2026-12-09"
+      "prev_date": "2026-12-09",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Ten Cate",
       "name": "Hoofdkussen synthetisch verstelbaar",
-      "price": 29.95,
+      "price": 24.99,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,4 van 5",
@@ -248,12 +256,16 @@
         "2026-12-08": 29.95,
         "2026-12-09": 29.95,
         "2026-12-10": 29.95,
-        "2026-12-11": 29.95
+        "2026-12-11": 24.99
       },
-      "low_price": 29.95,
+      "low_price": 24.99,
       "ph_ean": "8718734721093",
       "rating": 4.4,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "prev_price": 29.95,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Sleepling",
@@ -301,7 +313,9 @@
       "rating": 5.0,
       "synced": "2026-12-11",
       "prev_price": 27.99,
-      "prev_date": "2026-12-08"
+      "prev_date": "2026-12-08",
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Sleepling",
@@ -347,7 +361,9 @@
       "low_price": 12.46,
       "ph_ean": "4029427009737",
       "synced": "2026-12-11",
-      "rating": 4.0
+      "rating": 4.0,
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Princess Line",
@@ -393,7 +409,9 @@
       "low_price": 17.95,
       "ph_ean": "8438476418210",
       "rating": 4.6,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Mexx",
@@ -438,7 +456,9 @@
       },
       "low_price": 29.99,
       "ph_ean": "6097534041085",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Hotelkussen",
@@ -484,7 +504,9 @@
       "low_price": 12.5,
       "ph_ean": "8717456001988",
       "rating": 5.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

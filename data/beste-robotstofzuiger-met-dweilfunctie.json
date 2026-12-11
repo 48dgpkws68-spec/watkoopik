@@ -111,12 +111,14 @@
       "prev_price": 889.99,
       "prev_date": "2026-12-07",
       "ph_ean": "6936905906601",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Dreame",
       "name": "L40s Pro Ultra",
-      "price": 534.0,
+      "price": 529.99,
       "score": 9.2,
       "label": null,
       "reviews": "bol-score 4,8 van 5",
@@ -179,14 +181,16 @@
         "2026-12-08": 579.0,
         "2026-12-09": 579.0,
         "2026-12-10": 579.0,
-        "2026-12-11": 534.0
+        "2026-12-11": 529.99
       },
       "low_price": 499.39,
       "synced": "2026-12-11",
       "ph_ean": "6977328066190",
-      "prev_price": 579.0,
-      "prev_date": "2026-12-10",
-      "rating": 4.8
+      "prev_price": 534.0,
+      "prev_date": "2026-12-11",
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Dreame",
@@ -224,7 +228,9 @@
       "low_price": 829.0,
       "ph_ean": "6978515252556",
       "rating": 4.7,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Roborock",
@@ -319,7 +325,9 @@
       "prev_price": 719.0,
       "prev_date": "2026-12-07",
       "ph_ean": "6936905904522",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Ecovacs",
@@ -413,7 +421,9 @@
       "prev_price": 349.0,
       "prev_date": "2026-12-10",
       "ph_ean": "0783296427743",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Dreame",
@@ -507,12 +517,14 @@
       "prev_price": 299.0,
       "prev_date": "2026-12-08",
       "ph_ean": "6976233677033",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Ecovacs",
       "name": "Deebot T80 Omni",
-      "price": 434.99,
+      "price": 405.4,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,8 van 5",
@@ -595,13 +607,15 @@
         "2026-12-08": 392.22,
         "2026-12-09": 434.89,
         "2026-12-10": 434.99,
-        "2026-12-11": 434.99
+        "2026-12-11": 405.4
       },
       "low_price": 322.99,
-      "prev_price": 434.89,
-      "prev_date": "2026-12-09",
+      "prev_price": 434.99,
+      "prev_date": "2026-12-11",
       "ph_ean": "6970135036271",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "eufy",
@@ -695,7 +709,9 @@
       "prev_price": 459.0,
       "prev_date": "2026-12-06",
       "ph_ean": "0194644178093",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
@@ -787,7 +803,9 @@
       "ph_ean": "8720389055645",
       "prev_price": 514.13,
       "prev_date": "2026-12-09",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Roborock",
@@ -885,7 +903,9 @@
       "prev_price": 339.99,
       "prev_date": "2026-12-07",
       "ph_ean": "6936905902177",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

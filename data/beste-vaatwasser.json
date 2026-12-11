@@ -22,7 +22,7 @@
     {
       "brand": "Bosch",
       "name": "Serie 6 SMH6ZCX10E",
-      "price": 865.0,
+      "price": 898.0,
       "score": 9.3,
       "label": "Beste keuze",
       "reviews": "",
@@ -62,13 +62,15 @@
         "2026-12-08": 906.0,
         "2026-12-09": 906.0,
         "2026-12-10": 867.0,
-        "2026-12-11": 865.0
+        "2026-12-11": 898.0
       },
       "low_price": 779.0,
       "ph_ean": "4242005509300",
       "synced": "2026-12-11",
-      "prev_price": 867.0,
-      "prev_date": "2026-12-10"
+      "prev_price": 865.0,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bosch",
@@ -165,7 +167,9 @@
       "prev_price": 546.0,
       "prev_date": "2026-10-29",
       "ph_ean": "4242005531530",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bosch",
@@ -262,7 +266,9 @@
       "prev_price": 959.0,
       "prev_date": "2026-12-06",
       "ph_ean": "4242005482320",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Siemens",
@@ -314,7 +320,9 @@
       "rating": 4.8,
       "synced": "2026-12-11",
       "prev_price": 799.0,
-      "prev_date": "2026-12-08"
+      "prev_date": "2026-12-08",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "AEG",
@@ -365,7 +373,9 @@
       "ph_ean": "7333394026350",
       "synced": "2026-12-11",
       "prev_price": 729.0,
-      "prev_date": "2026-12-01"
+      "prev_date": "2026-12-01",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Siemens",
@@ -462,7 +472,9 @@
       "prev_price": 529.0,
       "prev_date": "2026-12-06",
       "ph_ean": "4242003961322",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -515,7 +527,9 @@
       "low_price": 549.0,
       "ph_ean": "8806088927107",
       "rating": 5.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bosch",
@@ -567,7 +581,9 @@
       "rating": 4.8,
       "synced": "2026-12-11",
       "prev_price": 699.0,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Beko",
@@ -616,7 +632,9 @@
       "low_price": 549.0,
       "ph_ean": "8690842700620",
       "rating": 5.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Inventum",
@@ -713,7 +731,9 @@
       "prev_price": 490.0,
       "prev_date": "2026-12-07",
       "ph_ean": "8712876150520",
-      "rating": 4.1
+      "rating": 4.1,
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

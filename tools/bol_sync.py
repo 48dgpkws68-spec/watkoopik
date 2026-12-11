@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 """Haalt via de bol Marketing Catalog API per product de EAN, productpagina, foto, dagprijs en beoordeling op
-en schrijft ze in data/*.json (velden: ean, url, image, price, rating, reviews, synced).
+en schrijft ze in data/*.json (velden: ean, url, image, price, rating, reviews, synced, levering, levering_check).
+Sinds 11 dec 2026: levering = offer.deliveryDescription van bol ("" = geen aanbod), levering_check = datum van die meting (chip "Morgen in huis" in build.py).
 Gebruik: python3 tools/bol_sync.py [--all]   (standaard alleen producten zonder ean of ouder dan 1 dag)
 Credentials in tools/.bol_credentials (regel 1 client id, regel 2 client secret); staat in .gitignore."""
 import os, re, sys, json, glob, time, base64, datetime, urllib.request, urllib.parse
@@ -106,9 +107,11 @@ def set_rating(p, rating):
 def main():
     tok = token(); t0 = time.time(); done = skipped = miss = 0
     for f in sorted(glob.glob(os.path.join(ROOT, "data", "*.json"))):
+      for _poging in range(3):  # 11 dec 2026: bestand tijdens de sync door een andere taak gewijzigd -> opnieuw inlezen, nooit overschrijven
+        mt = os.path.getmtime(f)
         g = json.load(open(f, encoding="utf-8")); changed = False
         for p in g["products"]:
-            if not FORCE and p.get("synced") == TODAY: skipped += 1; continue
+            if not FORCE and p.get("synced") == TODAY and p.get("levering_check") == TODAY: skipped += 1; continue
             if time.time() - t0 > 3000: tok = token(); t0 = time.time()
             r = None
             if p.get("ean"):
@@ -121,11 +124,17 @@ def main():
             if r.get("image", {}).get("url"): p["image"] = r["image"]["url"]
             offer = r.get("offer") or {}
             if offer.get("price"): record_price(p, float(offer["price"]))
+            # bezorgbelofte van bol (11 dec 2026), alleen echte tekst van bol; geen aanbod = leeg
+            p["levering"] = (offer.get("deliveryDescription") or "").strip() if offer.get("price") else ""
+            p["levering_check"] = TODAY
             set_rating(p, r.get("rating"))
             p["synced"] = TODAY; changed = True; done += 1
             time.sleep(0.25)
         if changed:
+            if os.path.getmtime(f) != mt:
+                print("  bestand gewijzigd tijdens sync, opnieuw:", os.path.basename(f)); continue
             json.dump(g, open(f, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+        break
     print("bol_sync: %d bijgewerkt, %d overgeslagen, %d zonder match" % (done, skipped, miss))
 
 if __name__ == "__main__":

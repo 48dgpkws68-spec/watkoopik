@@ -84,7 +84,9 @@
       "low_price": 239.0,
       "synced": "2026-12-11",
       "prev_price": 274.0,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Coway",
@@ -171,7 +173,9 @@
       "ph_ean": "8809825509505",
       "rating": 4.6,
       "prev_price": 349.99,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Duux",
@@ -232,7 +236,9 @@
       "ph_ean": "8716164992243",
       "synced": "2026-12-11",
       "prev_price": 159.0,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Coway",
@@ -318,12 +324,14 @@
       "prev_price": 239.99,
       "prev_date": "2026-12-06",
       "ph_ean": "8809239758704",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Xiaomi",
       "name": "Smart Air Purifier 4 Pro",
-      "price": 263.73,
+      "price": 262.94,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 4,4 van 5",
@@ -397,14 +405,16 @@
         "2026-12-08": 269.97,
         "2026-12-09": 263.09,
         "2026-12-10": 263.64,
-        "2026-12-11": 263.73
+        "2026-12-11": 262.94
       },
       "low_price": 219.0,
       "synced": "2026-12-11",
-      "prev_price": 263.64,
-      "prev_date": "2026-12-10",
+      "prev_price": 263.73,
+      "prev_date": "2026-12-11",
       "ph_ean": "6934177743665",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Shark",
@@ -490,7 +500,9 @@
       "prev_price": 182.5,
       "prev_date": "2026-12-03",
       "ph_ean": "0622356281096",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Levoit",
@@ -560,12 +572,14 @@
       "synced": "2026-12-11",
       "rating": 4.3,
       "prev_price": 269.0,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
       "name": "PureProtect Mini 900 Series AC0921/14",
-      "price": 122.0,
+      "price": 121.0,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,2 van 5",
@@ -639,14 +653,16 @@
         "2026-12-08": 127.49,
         "2026-12-09": 122.0,
         "2026-12-10": 122.0,
-        "2026-12-11": 122.0
+        "2026-12-11": 121.0
       },
       "low_price": 99.99,
       "synced": "2026-12-11",
-      "prev_price": 127.49,
-      "prev_date": "2026-12-08",
+      "prev_price": 122.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "8720389039416",
-      "rating": 4.2
+      "rating": 4.2,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Coway",
@@ -732,7 +748,9 @@
       "ph_ean": "8809825508829",
       "rating": 4.6,
       "prev_price": 124.99,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Levoit",
@@ -817,7 +835,9 @@
       "prev_price": 107.0,
       "prev_date": "2026-12-02",
       "ph_ean": "0810043372190",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

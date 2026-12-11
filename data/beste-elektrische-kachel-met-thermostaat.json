@@ -72,7 +72,9 @@
       "rating": 4.3,
       "synced": "2026-12-11",
       "prev_price": 87.99,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Tristar",
@@ -113,7 +115,9 @@
       "low_price": 38.99,
       "ph_ean": "8711658523002",
       "rating": 4.2,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Dimplex",
@@ -155,7 +159,9 @@
       "low_price": 149.99,
       "ph_ean": "8716412237164",
       "rating": 4.4,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Princess",
@@ -197,7 +203,9 @@
       "low_price": 67.99,
       "ph_ean": "8711658531762",
       "rating": 4.1,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "VONROC",
@@ -239,7 +247,9 @@
       "low_price": 79.95,
       "ph_ean": "8717479101061",
       "rating": 4.5,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 20:30 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Vivid Green",
@@ -280,7 +290,9 @@
       "low_price": 39.99,
       "ph_ean": "8720989002797",
       "rating": 4.8,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Duux",
@@ -321,7 +333,9 @@
       "low_price": 94.95,
       "ph_ean": "8716164992144",
       "rating": 3.6,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Emerio",
@@ -362,12 +376,14 @@
       "low_price": 49.99,
       "ph_ean": "7333282021726",
       "rating": 5.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 19:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Auronic",
       "name": "Slimme olieradiator 2200 W met display",
-      "price": 109.99,
+      "price": 114.99,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -399,12 +415,16 @@
         "2026-12-08": 109.99,
         "2026-12-09": 109.99,
         "2026-12-10": 109.99,
-        "2026-12-11": 109.99
+        "2026-12-11": 114.99
       },
       "low_price": 109.99,
       "ph_ean": "8718001003334",
       "rating": 4.3,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "prev_price": 109.99,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Princess",
@@ -445,7 +465,9 @@
       "low_price": 94.99,
       "ph_ean": "8711658531823",
       "rating": 4.1,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

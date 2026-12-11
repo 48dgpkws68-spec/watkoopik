@@ -67,7 +67,9 @@
       "low_price": 79.0,
       "ph_ean": "8720725113220",
       "rating": 5.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 20:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Aigostar",
@@ -109,12 +111,14 @@
       "low_price": 54.99,
       "ph_ean": "8433325385637",
       "rating": 3.8,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "vidaXL",
       "name": "Smalle kunstkerstboom 180 cm met 300 LED",
-      "price": 76.99,
+      "price": 75.99,
       "score": 8.8,
       "label": null,
       "reviews": "",
@@ -146,11 +150,15 @@
         "2026-12-08": 76.99,
         "2026-12-09": 76.99,
         "2026-12-10": 76.99,
-        "2026-12-11": 76.99
+        "2026-12-11": 75.99
       },
-      "low_price": 76.99,
+      "low_price": 75.99,
       "ph_ean": "8721567801320",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "prev_price": 76.99,
+      "prev_date": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "COSTWAY",
@@ -158,7 +166,7 @@
       "price": 79.99,
       "score": 8.7,
       "label": "Beste premium",
-      "reviews": "bol-score 3,6 van 5",
+      "reviews": "bol-score 3,4 van 5",
       "oneliner": "Smalle boom met kleurlicht, afstandsbediening en app.",
       "specs": {
         "Hoogte": "180 cm",
@@ -191,8 +199,10 @@
       },
       "low_price": 79.99,
       "ph_ean": "0602226109477",
-      "rating": 3.6,
-      "synced": "2026-12-11"
+      "rating": 3.4,
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Black Box Trees",
@@ -236,12 +246,14 @@
       "rating": 4.0,
       "synced": "2026-12-11",
       "prev_price": 54.99,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "vidaXL",
       "name": "Pop-up kunstkerstboom 180 cm met sneeuw en 150 LED",
-      "price": 57.99,
+      "price": 56.99,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -273,14 +285,16 @@
         "2026-12-08": 59.99,
         "2026-12-09": 59.99,
         "2026-12-10": 57.99,
-        "2026-12-11": 57.99
+        "2026-12-11": 56.99
       },
-      "low_price": 57.99,
+      "low_price": 56.99,
       "ph_ean": "8720845472504",
       "rating": 4.7,
       "synced": "2026-12-11",
-      "prev_price": 59.99,
-      "prev_date": "2026-12-09"
+      "prev_price": 57.99,
+      "prev_date": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Buxibo",
@@ -322,12 +336,14 @@
       "low_price": 54.99,
       "ph_ean": "8720701734838",
       "rating": 4.2,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Sinaopus",
       "name": "Kunstkerstboom 180 cm met losse lichtslang van 180 LED",
-      "price": 56.99,
+      "price": 57.99,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 3,9 van 5",
@@ -351,22 +367,24 @@
       "ideal": "Wie een volle boom wil en de lampjes zelf wil verdelen.",
       "text": "De Sinaopus is 180 cm hoog en heeft 900 takpunten. Daarmee is hij voller dan de meeste bomen onder 60 euro. De verlichting is hier geen vast onderdeel van de takken: je krijgt er een losse lichtslang bij met 180 warmwitte ledlampjes en 8 lichtmodi. Je hangt die zelf in de boom. Dat kost een kwartier extra, maar je bepaalt zelf waar het licht zit.\n\nEen voordeel van een losse slang is dat een kapot snoer de boom niet onbruikbaar maakt. Je vervangt gewoon de slang. Ook kun je de boom later met een ander snoer of andere lichtkleur aankleden. De takken zijn inklapbaar en de boom staat op een stalen standaard. Wil je juist dat alles in één keer klaar is, kies dan een voorverlichte boom zoals de Alpbach Fir of de Aigostar. Voor wie het niet erg vindt om zelf lampjes op te hangen, is dit een volle boom met licht erbij voor rond de 60 euro.",
       "ean": "0717931613291",
-      "bol_title": "Kunstkerstboom 180 cm – 900 Takpunten – Inclusief losse lichtslang met 180 warmwitte LED-lampjes – 8 lichtmodi – Inklapbare takken – Met stalen standaard",
+      "bol_title": "Kunstkerstboom 180 cm – Tovenaars Den - Met verlichting (Gratis lichtsnoer) – 1097 takken – PVC milieuvriendelijk materiaal – Metalen standaard – Snel opzetten – Opvouwbare takken – Groene kerstboom met spitse top",
       "url": "https://www.bol.com/nl/nl/p/sinaopus-kunstkerstboom-met-led-stadslicht-boom-verlichting-pvc-900-takken-metalen-standaard-snel-opzetten-opvouwbare-takken-groene-kerstboom-185-cm/9300000246203383/",
-      "image": "https://media.s-bol.com/qy2lnLvzWqzD/J8pKnLv/550x558.jpg",
+      "image": "https://media.s-bol.com/NzK85Z1GP8Rz/qQvxX13/550x618.jpg",
       "ph": {
         "2026-12-07": 59.99,
         "2026-12-08": 59.99,
         "2026-12-09": 59.99,
         "2026-12-10": 56.99,
-        "2026-12-11": 56.99
+        "2026-12-11": 57.99
       },
       "low_price": 56.99,
       "ph_ean": "0717931613291",
       "rating": 3.9,
       "synced": "2026-12-11",
-      "prev_price": 59.99,
-      "prev_date": "2026-12-09"
+      "prev_price": 56.99,
+      "prev_date": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "COSTWAY",
@@ -374,7 +392,7 @@
       "price": 47.69,
       "score": 8.2,
       "label": null,
-      "reviews": "bol-score 3,6 van 5",
+      "reviews": "bol-score 3,4 van 5",
       "oneliner": "Goedkoopste smalle boom van 180 cm met warmwit licht.",
       "specs": {
         "Hoogte": "180 cm",
@@ -407,8 +425,10 @@
       },
       "low_price": 47.69,
       "ph_ean": "0602226066244",
-      "rating": 3.6,
-      "synced": "2026-12-11"
+      "rating": 3.4,
+      "synced": "2026-12-11",
+      "levering": "",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "NAIZY",
@@ -450,7 +470,9 @@
       "low_price": 69.99,
       "ph_ean": "0741223345201",
       "rating": 5.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

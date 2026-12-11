@@ -113,7 +113,9 @@
       "prev_price": 59.99,
       "prev_date": "2026-11-30",
       "ph_ean": "8720387894314",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "SleepMed",
@@ -206,7 +208,9 @@
       },
       "low_price": 31.95,
       "ph_ean": "8720195388098",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "CozySense",
@@ -301,7 +305,9 @@
       "prev_price": 109.99,
       "prev_date": "2026-11-29",
       "ph_ean": "8721325352408",
-      "rating": 4.0
+      "rating": 4.0,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Ella",
@@ -396,7 +402,9 @@
       "prev_price": 54.95,
       "prev_date": "2026-12-09",
       "ph_ean": "8720618853097",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "CozySense",
@@ -491,7 +499,9 @@
       "prev_price": 50.69,
       "prev_date": "2026-11-30",
       "ph_ean": "8721325352132",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Latona Blanket",
@@ -552,7 +562,9 @@
       "low_price": 92.34,
       "ph_ean": "7422254675651",
       "rating": 4.5,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Blumtal",
@@ -645,7 +657,9 @@
       },
       "low_price": 44.99,
       "ph_ean": "4251897548984",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "HappyBed",
@@ -690,7 +704,9 @@
       "rating": 4.5,
       "synced": "2026-12-11",
       "prev_price": 47.95,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Ella",
@@ -754,7 +770,9 @@
       "rating": 4.7,
       "synced": "2026-12-11",
       "prev_price": 84.95,
-      "prev_date": "2026-12-09"
+      "prev_date": "2026-12-09",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Ella",
@@ -792,7 +810,9 @@
       "low_price": 49.95,
       "ph_ean": "8720618853066",
       "rating": 4.8,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

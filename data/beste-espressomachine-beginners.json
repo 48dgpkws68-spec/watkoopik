@@ -22,7 +22,7 @@
     {
       "brand": "Sage",
       "name": "the Bambino Plus SES500",
-      "price": 449.9,
+      "price": 437.77,
       "score": 9.3,
       "label": "Beste keuze",
       "reviews": "bol-score 4,9 van 5",
@@ -107,18 +107,20 @@
         "2026-12-08": 437.77,
         "2026-12-09": 449.9,
         "2026-12-10": 449.9,
-        "2026-12-11": 449.9
+        "2026-12-11": 437.77
       },
       "low_price": 419.0,
-      "prev_price": 437.77,
-      "prev_date": "2026-12-08",
+      "prev_price": 449.9,
+      "prev_date": "2026-12-11",
       "ph_ean": "9312432031523",
-      "rating": 4.9
+      "rating": 4.9,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
       "name": "Baristina BAR305",
-      "price": 235.59,
+      "price": 241.0,
       "score": 8.9,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,6 van 5",
@@ -200,18 +202,20 @@
         "2026-12-08": 241.0,
         "2026-12-09": 241.0,
         "2026-12-10": 241.0,
-        "2026-12-11": 235.59
+        "2026-12-11": 241.0
       },
       "low_price": 234.99,
-      "prev_price": 241.0,
-      "prev_date": "2026-12-10",
+      "prev_price": 235.59,
+      "prev_date": "2026-12-11",
       "ph_ean": "8720389082757",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Sage",
       "name": "the Barista Express Impress SES876",
-      "price": 629.0,
+      "price": 589.0,
       "score": 9.1,
       "label": "Beste premium",
       "reviews": "bol-score 4,2 van 5",
@@ -296,13 +300,15 @@
         "2026-12-08": 629.0,
         "2026-12-09": 629.0,
         "2026-12-10": 629.0,
-        "2026-12-11": 629.0
+        "2026-12-11": 589.0
       },
-      "low_price": 619.0,
-      "prev_price": 678.0,
-      "prev_date": "2026-12-06",
+      "low_price": 589.0,
+      "prev_price": 629.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "9355973097917",
-      "rating": 4.2
+      "rating": 4.2,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
@@ -395,12 +401,14 @@
       "prev_price": 413.0,
       "prev_date": "2026-11-30",
       "ph_ean": "8720389044946",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "De'Longhi",
       "name": "La Specialista Arte EC9155.YE",
-      "price": 407.55,
+      "price": 418.0,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 4,8 van 5",
@@ -444,13 +452,15 @@
         "2026-12-08": 407.55,
         "2026-12-09": 407.55,
         "2026-12-10": 407.55,
-        "2026-12-11": 407.55
+        "2026-12-11": 418.0
       },
       "low_price": 395.0,
       "ph_ean": "8004399036857",
       "synced": "2026-12-11",
-      "prev_price": 395.0,
-      "prev_date": "2026-12-02"
+      "prev_price": 407.55,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Sage",
@@ -543,12 +553,14 @@
       "prev_price": 306.99,
       "prev_date": "2026-12-10",
       "ph_ean": "9355973001631",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "De'Longhi",
       "name": "Dedica Style EC685.M",
-      "price": 130.0,
+      "price": 145.0,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -634,18 +646,20 @@
         "2026-12-08": 130.0,
         "2026-12-09": 124.12,
         "2026-12-10": 148.0,
-        "2026-12-11": 130.0
+        "2026-12-11": 145.0
       },
       "low_price": 124.12,
-      "prev_price": 148.0,
-      "prev_date": "2026-12-10",
+      "prev_price": 130.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "8004399331198",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Gaggia",
       "name": "Espresso Deluxe",
-      "price": 172.0,
+      "price": 166.36,
       "score": 8.1,
       "label": null,
       "reviews": "",
@@ -727,12 +741,14 @@
         "2026-12-08": 181.0,
         "2026-12-09": 166.36,
         "2026-12-10": 172.0,
-        "2026-12-11": 172.0
+        "2026-12-11": 166.36
       },
       "low_price": 162.2,
-      "prev_price": 166.36,
-      "prev_date": "2026-12-09",
-      "ph_ean": "8720389030635"
+      "prev_price": 172.0,
+      "prev_date": "2026-12-11",
+      "ph_ean": "8720389030635",
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "De'Longhi",
@@ -825,12 +841,14 @@
       "prev_price": 106.0,
       "prev_date": "2026-11-04",
       "ph_ean": "8004399334571",
-      "rating": 3.4
+      "rating": 3.4,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Krups",
       "name": "Authentic C40 XP381B",
-      "price": 86.4,
+      "price": 110.49,
       "score": 7.8,
       "label": null,
       "reviews": "bol-score 4,1 van 5",
@@ -912,13 +930,15 @@
         "2026-12-08": 90.95,
         "2026-12-09": 90.95,
         "2026-12-10": 90.95,
-        "2026-12-11": 86.4
+        "2026-12-11": 110.49
       },
       "low_price": 86.4,
-      "prev_price": 90.95,
-      "prev_date": "2026-12-10",
+      "prev_price": 86.4,
+      "prev_date": "2026-12-11",
       "ph_ean": "3016661177897",
-      "rating": 4.1
+      "rating": 4.1,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

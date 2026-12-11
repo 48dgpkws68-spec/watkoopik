@@ -113,7 +113,9 @@
       "prev_price": 159.95,
       "prev_date": "2026-11-18",
       "ph_ean": "7500435225311",
-      "rating": 4.1
+      "rating": 4.1,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Braun",
@@ -209,7 +211,9 @@
       "low_price": 51.0,
       "prev_price": 62.95,
       "prev_date": "2026-11-24",
-      "ph_ean": "7500435225069"
+      "ph_ean": "7500435225069",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
@@ -304,7 +308,9 @@
       "low_price": 381.94,
       "prev_price": 402.04,
       "prev_date": "2026-12-10",
-      "ph_ean": "8720689005944"
+      "ph_ean": "8720689005944",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
@@ -400,7 +406,9 @@
       "prev_price": 64.9,
       "prev_date": "2026-12-02",
       "ph_ean": "8710103935476",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Braun",
@@ -496,7 +504,9 @@
       "prev_price": 355.0,
       "prev_date": "2026-12-10",
       "ph_ean": "8700216937818",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Braun",
@@ -592,12 +602,14 @@
       "prev_price": 133.0,
       "prev_date": "2026-12-10",
       "ph_ean": "8700216963602",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
       "name": "Epilator Series 9000",
-      "price": 99.75,
+      "price": 99.99,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -682,13 +694,15 @@
         "2026-12-08": 99.75,
         "2026-12-09": 99.75,
         "2026-12-10": 99.75,
-        "2026-12-11": 99.75
+        "2026-12-11": 99.99
       },
       "low_price": 96.26,
-      "prev_price": 99.99,
-      "prev_date": "2026-12-07",
+      "prev_price": 99.75,
+      "prev_date": "2026-12-11",
       "ph_ean": "8720689033084",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Braun",
@@ -784,7 +798,9 @@
       "prev_price": 71.0,
       "prev_date": "2026-12-10",
       "ph_ean": "8700216963169",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Braun",
@@ -822,7 +838,9 @@
       },
       "low_price": 88.99,
       "ph_ean": "7500435225113",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Braun",
@@ -907,7 +925,9 @@
       "prev_price": 34.29,
       "prev_date": "2026-11-11",
       "ph_ean": "4210201423508",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

@@ -87,7 +87,9 @@
       "ph_ean": "4006501815293",
       "synced": "2026-12-11",
       "prev_price": 68.51,
-      "prev_date": "2026-12-08"
+      "prev_date": "2026-12-08",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Brabantia",
@@ -144,7 +146,9 @@
       "ph_ean": "8710755319303",
       "synced": "2026-12-11",
       "prev_price": 79.0,
-      "prev_date": "2026-12-09"
+      "prev_date": "2026-12-09",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Leifheit",
@@ -201,12 +205,14 @@
       "ph_ean": "4006501814555",
       "synced": "2026-12-11",
       "prev_price": 35.39,
-      "prev_date": "2026-11-30"
+      "prev_date": "2026-11-30",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Tomado",
       "name": "Aliseo 30 m",
-      "price": 69.02,
+      "price": 69.4,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -252,18 +258,20 @@
         "2026-12-08": 57.0,
         "2026-12-09": 57.0,
         "2026-12-10": 57.0,
-        "2026-12-11": 69.02
+        "2026-12-11": 69.4
       },
       "low_price": 46.09,
       "ph_ean": "8002524058033",
       "synced": "2026-12-11",
-      "prev_price": 57.0,
-      "prev_date": "2026-12-10"
+      "prev_price": 69.02,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Leifheit",
       "name": "Classic Tower 450",
-      "price": 62.99,
+      "price": 59.99,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,1 van 5",
@@ -309,13 +317,15 @@
         "2026-12-08": 62.99,
         "2026-12-09": 62.99,
         "2026-12-10": 62.99,
-        "2026-12-11": 62.99
+        "2026-12-11": 59.99
       },
       "low_price": 44.29,
       "ph_ean": "4006501814562",
       "synced": "2026-12-11",
-      "prev_price": 59.99,
-      "prev_date": "2026-12-01"
+      "prev_price": 62.99,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Tomado",
@@ -372,12 +382,14 @@
       "ph_ean": "8002520015306",
       "synced": "2026-12-11",
       "prev_price": 75.6,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Brabantia",
       "name": "HangOn Droogtoren 23 m",
-      "price": 69.0,
+      "price": 55.2,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -423,18 +435,20 @@
         "2026-12-08": 55.2,
         "2026-12-09": 55.2,
         "2026-12-10": 69.0,
-        "2026-12-11": 69.0
+        "2026-12-11": 55.2
       },
       "low_price": 55.2,
       "ph_ean": "8710755303982",
       "synced": "2026-12-11",
-      "prev_price": 55.2,
-      "prev_date": "2026-12-09"
+      "prev_price": 69.0,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Vileda",
       "name": "Mixer 3 Ultimate Black Edition",
-      "price": 45.86,
+      "price": 51.49,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 4,1 van 5",
@@ -480,13 +494,15 @@
         "2026-12-08": 43.24,
         "2026-12-09": 43.68,
         "2026-12-10": 43.68,
-        "2026-12-11": 45.86
+        "2026-12-11": 51.49
       },
       "low_price": 34.59,
       "ph_ean": "4023103244054",
       "synced": "2026-12-11",
-      "prev_price": 43.68,
-      "prev_date": "2026-12-10"
+      "prev_price": 45.86,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bodo",
@@ -543,7 +559,9 @@
       "ph_ean": "8721325377531",
       "synced": "2026-12-11",
       "prev_price": 59.95,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "BAUER & MEYER",
@@ -600,7 +618,9 @@
       "ph_ean": "8721161723257",
       "synced": "2026-12-11",
       "prev_price": 59.95,
-      "prev_date": "2026-12-04"
+      "prev_date": "2026-12-04",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

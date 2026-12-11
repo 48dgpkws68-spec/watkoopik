@@ -114,12 +114,14 @@
       "prev_price": 409.0,
       "prev_date": "2026-12-05",
       "ph_ean": "4251822526674",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Maan matras",
       "name": "Pocketvering Hybrid 140x200 25 cm",
-      "price": 209.95,
+      "price": 199.95,
       "score": 8.9,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,5 van 5",
@@ -205,13 +207,15 @@
         "2026-12-08": 199.95,
         "2026-12-09": 209.95,
         "2026-12-10": 209.95,
-        "2026-12-11": 209.95
+        "2026-12-11": 199.95
       },
       "low_price": 189.0,
-      "prev_price": 199.95,
-      "prev_date": "2026-12-08",
+      "prev_price": 209.95,
+      "prev_date": "2026-12-11",
       "ph_ean": "8721082562546",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Tempur",
@@ -308,7 +312,9 @@
       "low_price": 1274.25,
       "ph_ean": "5714714436448",
       "prev_price": 1274.25,
-      "prev_date": "2026-12-02"
+      "prev_date": "2026-12-02",
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "CozySense",
@@ -405,7 +411,9 @@
       "prev_price": 189.99,
       "prev_date": "2026-11-18",
       "ph_ean": "8718001002368",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "Uiterlijk 14 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Emma",
@@ -502,7 +510,9 @@
       "ph_ean": "4251822504658",
       "prev_price": 589.4,
       "prev_date": "2026-12-05",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "BSS Bedding",
@@ -599,12 +609,14 @@
       "prev_price": 340.34,
       "prev_date": "2026-11-27",
       "ph_ean": "5407012530757",
-      "rating": 4.9
+      "rating": 4.9,
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Lexzurn",
       "name": "Koudschuim Pocketvering Matras 140x200 26 cm",
-      "price": 174.56,
+      "price": 179.99,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -690,13 +702,15 @@
         "2026-12-08": 179.99,
         "2026-12-09": 179.99,
         "2026-12-10": 179.99,
-        "2026-12-11": 174.56
+        "2026-12-11": 179.99
       },
       "low_price": 169.99,
-      "prev_price": 179.99,
-      "prev_date": "2026-12-10",
+      "prev_price": 174.56,
+      "prev_date": "2026-12-11",
       "ph_ean": "4262475030876",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Ada Sleep",
@@ -793,7 +807,9 @@
       "ph_ean": "8720634900430",
       "prev_price": 143.1,
       "prev_date": "2026-11-30",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Aiidoits",
@@ -833,7 +849,9 @@
       "low_price": 179.99,
       "ph_ean": "4897156010283",
       "rating": 4.7,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Best Life",
@@ -930,7 +948,9 @@
       "prev_price": 139.99,
       "prev_date": "2026-12-07",
       "ph_ean": "8720938061356",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

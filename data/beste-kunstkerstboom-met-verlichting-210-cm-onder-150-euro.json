@@ -75,7 +75,9 @@
       "low_price": 107.95,
       "ph_ean": "8721569480424",
       "rating": 4.4,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Ozocozy",
@@ -122,7 +124,9 @@
       "rating": 4.5,
       "synced": "2026-12-11",
       "prev_price": 129.99,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Royal Christmas",
@@ -169,7 +173,9 @@
       "rating": 4.3,
       "synced": "2026-12-11",
       "prev_price": 129.0,
-      "prev_date": "2026-12-08"
+      "prev_date": "2026-12-08",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Aufun",
@@ -214,7 +220,9 @@
       "low_price": 79.99,
       "ph_ean": "0785396531832",
       "rating": 4.8,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Royal Christmas",
@@ -261,7 +269,9 @@
       "rating": 4.0,
       "synced": "2026-12-11",
       "prev_price": 119.0,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "AG",
@@ -305,7 +315,9 @@
       },
       "low_price": 149.99,
       "ph_ean": "8721398608716",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Nordlandia",
@@ -352,7 +364,9 @@
       "rating": 4.2,
       "synced": "2026-12-11",
       "prev_price": 94.95,
-      "prev_date": "2026-12-09"
+      "prev_date": "2026-12-09",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "COSTWAY",
@@ -398,7 +412,9 @@
       "ph_ean": "0602226070036",
       "synced": "2026-12-11",
       "prev_price": 142.99,
-      "prev_date": "2026-12-05"
+      "prev_date": "2026-12-05",
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Everlands",
@@ -445,12 +461,14 @@
       "rating": 3.7,
       "synced": "2026-12-11",
       "prev_price": 128.25,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Black Box Trees",
       "name": "Charlton 215 cm met LED",
-      "price": 69.99,
+      "price": 68.99,
       "score": 8.0,
       "label": null,
       "reviews": "bol-score 4,0 van 5",
@@ -485,14 +503,16 @@
         "2026-12-08": 69.99,
         "2026-12-09": 69.99,
         "2026-12-10": 69.99,
-        "2026-12-11": 69.99
+        "2026-12-11": 68.99
       },
-      "low_price": 69.99,
+      "low_price": 68.99,
       "ph_ean": "8718861279405",
       "rating": 4.0,
       "synced": "2026-12-11",
-      "prev_price": 71.99,
-      "prev_date": "2026-12-06"
+      "prev_price": 69.99,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

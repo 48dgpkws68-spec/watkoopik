@@ -130,7 +130,9 @@
       "low_price": 232.9,
       "synced": "2026-12-11",
       "prev_price": 232.9,
-      "prev_date": "2026-12-11"
+      "prev_date": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -170,7 +172,9 @@
       "low_price": 274.0,
       "ph_ean": "8806095137117",
       "rating": 3.8,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Nothing",
@@ -209,7 +213,9 @@
       },
       "low_price": 269.0,
       "ph_ean": "6974434227040",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Xiaomi",
@@ -263,7 +269,9 @@
       "rating": 5.0,
       "synced": "2026-12-11",
       "prev_price": 283.0,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Motorola",
@@ -310,7 +318,9 @@
       "rating": 4.7,
       "reviews": "bol-score 4,7 van 5",
       "search": "Motorola moto g84 5G 256GB",
-      "score": 8.6
+      "score": 8.6,
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -355,7 +365,9 @@
       "rating": 4.6,
       "synced": "2026-12-11",
       "prev_price": 273.9,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Motorola",
@@ -412,7 +424,9 @@
       "rating": 4.4,
       "synced": "2026-12-11",
       "prev_price": 299.0,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 21:30 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Motorola",
@@ -452,7 +466,9 @@
       "low_price": 274.0,
       "ph_ean": "0840493617206",
       "rating": 4.6,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 21:30 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Motorola",
@@ -491,12 +507,14 @@
       "low_price": 259.0,
       "ph_ean": "0840023292156",
       "rating": 4.5,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 21:30 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
       "name": "Galaxy A17 5G 128GB",
-      "price": 212.0,
+      "price": 223.0,
       "score": 7.8,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -538,14 +556,16 @@
         "2026-12-08": 199.0,
         "2026-12-09": 219.0,
         "2026-12-10": 212.0,
-        "2026-12-11": 212.0
+        "2026-12-11": 223.0
       },
       "low_price": 199.0,
       "ph_ean": "8806097640257",
       "rating": 4.6,
       "synced": "2026-12-11",
-      "prev_price": 219.0,
-      "prev_date": "2026-12-09"
+      "prev_price": 212.0,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 21:30 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "wissels": [

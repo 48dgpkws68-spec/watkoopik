@@ -90,7 +90,9 @@
       "synced": "2026-12-11",
       "prev_price": 404.0,
       "prev_date": "2026-12-10",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Insta360",
@@ -159,12 +161,14 @@
       "synced": "2026-12-11",
       "rating": 4.2,
       "prev_price": 299.0,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Insta360",
       "name": "X5",
-      "price": 424.0,
+      "price": 409.0,
       "score": 9.0,
       "label": "Beste premium",
       "reviews": "bol-score 4,2 van 5",
@@ -222,14 +226,16 @@
         "2026-12-08": 399.0,
         "2026-12-09": 399.0,
         "2026-12-10": 399.0,
-        "2026-12-11": 424.0
+        "2026-12-11": 409.0
       },
       "low_price": 392.62,
       "ph_ean": "6977644761441",
       "synced": "2026-12-11",
-      "prev_price": 399.0,
-      "prev_date": "2026-12-10",
-      "rating": 4.2
+      "prev_price": 424.0,
+      "prev_date": "2026-12-11",
+      "rating": 4.2,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "DJI",
@@ -299,7 +305,9 @@
       "synced": "2026-12-11",
       "rating": 4.9,
       "prev_price": 226.0,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "DJI",
@@ -368,7 +376,9 @@
       "ph_ean": "6937224110502",
       "synced": "2026-12-11",
       "prev_price": 349.0,
-      "prev_date": "2026-12-08"
+      "prev_date": "2026-12-08",
+      "levering": "6 dagen",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Insta360",
@@ -438,12 +448,14 @@
       "synced": "2026-12-11",
       "prev_price": 275.32,
       "prev_date": "2026-12-10",
-      "rating": 3.6
+      "rating": 3.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "DJI",
       "name": "Osmo Nano 128GB Standard Combo",
-      "price": 339.99,
+      "price": 319.9,
       "score": 8.5,
       "label": null,
       "reviews": "",
@@ -501,13 +513,15 @@
         "2026-12-08": 309.96,
         "2026-12-09": 338.99,
         "2026-12-10": 338.99,
-        "2026-12-11": 339.99
+        "2026-12-11": 319.9
       },
       "low_price": 301.34,
       "ph_ean": "6937224115453",
       "synced": "2026-12-11",
-      "prev_price": 338.99,
-      "prev_date": "2026-12-10"
+      "prev_price": 339.99,
+      "prev_date": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "GoPro",
@@ -577,7 +591,9 @@
       "synced": "2026-12-11",
       "prev_price": 328.0,
       "prev_date": "2026-12-10",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "AKASO",
@@ -647,7 +663,9 @@
       "synced": "2026-12-11",
       "rating": 4.0,
       "prev_price": 129.0,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "DJI",
@@ -687,7 +705,9 @@
       "low_price": 409.0,
       "ph_ean": "6937224126060",
       "rating": 5.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

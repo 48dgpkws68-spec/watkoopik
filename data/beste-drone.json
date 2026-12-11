@@ -90,7 +90,9 @@
       "ph_ean": "9502524224760",
       "prev_price": 791.0,
       "prev_date": "2026-12-03",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Potensic",
@@ -156,7 +158,9 @@
       "rating": 4.4,
       "synced": "2026-12-11",
       "prev_price": 424.99,
-      "prev_date": "2026-11-30"
+      "prev_date": "2026-11-30",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "DJI",
@@ -227,7 +231,9 @@
       "ph_ean": "6941565989925",
       "prev_price": 1333.42,
       "prev_date": "2026-12-06",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "DJI",
@@ -297,7 +303,9 @@
       "ph_ean": "6941565969101",
       "prev_price": 779.0,
       "prev_date": "2026-12-08",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "DJI",
@@ -367,12 +375,14 @@
       "ph_ean": "6941565994004",
       "rating": 4.6,
       "prev_price": 439.99,
-      "prev_date": "2026-11-25"
+      "prev_date": "2026-11-25",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "DJI",
       "name": "Neo 2",
-      "price": 242.99,
+      "price": 239.99,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -431,14 +441,16 @@
         "2026-12-08": 251.0,
         "2026-12-09": 251.0,
         "2026-12-10": 250.0,
-        "2026-12-11": 242.99
+        "2026-12-11": 239.99
       },
       "low_price": 235.25,
       "synced": "2026-12-11",
       "ph_ean": "6937224131767",
-      "prev_price": 250.0,
-      "prev_date": "2026-12-10",
-      "rating": 5.0
+      "prev_price": 242.99,
+      "prev_date": "2026-12-11",
+      "rating": 5.0,
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Potensic",
@@ -509,7 +521,9 @@
       "ph_ean": "0850045729769",
       "rating": 4.4,
       "prev_price": 299.99,
-      "prev_date": "2026-11-25"
+      "prev_date": "2026-11-25",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "DJI",
@@ -580,7 +594,9 @@
       "ph_ean": "6937224109940",
       "rating": 4.6,
       "prev_price": 2400.0,
-      "prev_date": "2026-12-04"
+      "prev_date": "2026-12-04",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "DJI",
@@ -620,7 +636,9 @@
       "low_price": 143.0,
       "ph_ean": "6941565988362",
       "rating": 4.6,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Potensic",
@@ -659,7 +677,9 @@
       },
       "low_price": 319.99,
       "ph_ean": "0850045729325",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

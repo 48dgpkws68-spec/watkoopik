@@ -60,7 +60,9 @@
       "low_price": 699.0,
       "ph_ean": "8718627090541",
       "rating": 4.2,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Horizon Fitness",
@@ -102,7 +104,9 @@
       },
       "low_price": 1379.0,
       "ph_ean": "4713375369622",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Kettler",
@@ -143,7 +147,9 @@
       },
       "low_price": 999.0,
       "ph_ean": "7640119481173",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "VirtuFit",
@@ -186,7 +192,9 @@
       "low_price": 649.0,
       "ph_ean": "8719325758801",
       "rating": 4.1,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Horizon Fitness",
@@ -227,7 +235,9 @@
       },
       "low_price": 749.0,
       "ph_ean": "4711198041770",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Kettler",
@@ -268,12 +278,14 @@
       },
       "low_price": 499.0,
       "ph_ean": "4251294120226",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "VirtuFit",
       "name": "CTR200i",
-      "price": 395.0,
+      "price": 399.0,
       "score": 8.6,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,1 van 5",
@@ -305,12 +317,16 @@
         "2026-12-08": 395.0,
         "2026-12-09": 395.0,
         "2026-12-10": 395.0,
-        "2026-12-11": 395.0
+        "2026-12-11": 399.0
       },
       "low_price": 395.0,
       "ph_ean": "8719128725178",
       "rating": 4.1,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "prev_price": 395.0,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Trex Sport",
@@ -352,7 +368,9 @@
       "low_price": 399.89,
       "ph_ean": "5902308237575",
       "rating": 5.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 21 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Focus Fitness",
@@ -396,7 +414,9 @@
       "rating": 4.2,
       "synced": "2026-12-11",
       "prev_price": 329.0,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "FITAGE",
@@ -438,7 +458,9 @@
       "low_price": 289.99,
       "ph_ean": "8721139120187",
       "rating": 4.9,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

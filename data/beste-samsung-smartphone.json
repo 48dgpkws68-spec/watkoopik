@@ -113,7 +113,9 @@
       "prev_price": 1179.0,
       "prev_date": "2026-12-10",
       "ph_ean": "8806097827221",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -208,7 +210,9 @@
       "prev_price": 695.99,
       "prev_date": "2026-12-10",
       "ph_ean": "8806097827481",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -304,12 +308,14 @@
       "prev_price": 1409.0,
       "prev_date": "2026-12-05",
       "ph_ean": "8806099348847",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
       "name": "Galaxy Z Flip7 (256 GB)",
-      "price": 899.0,
+      "price": 594.76,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -393,13 +399,15 @@
         "2026-12-08": 594.76,
         "2026-12-09": 899.0,
         "2026-12-10": 899.0,
-        "2026-12-11": 899.0
+        "2026-12-11": 594.76
       },
       "low_price": 594.76,
-      "prev_price": 594.76,
-      "prev_date": "2026-12-08",
+      "prev_price": 899.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "8806097427094",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -454,7 +462,9 @@
       },
       "low_price": 542.0,
       "prev_price": 569.0,
-      "prev_date": "2026-12-03"
+      "prev_date": "2026-12-03",
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -493,7 +503,9 @@
       },
       "low_price": 483.0,
       "ph_ean": "8806099025847",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -588,7 +600,9 @@
       "prev_price": 341.0,
       "prev_date": "2026-12-02",
       "ph_ean": "8806095982885",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -680,7 +694,9 @@
       "prev_price": 301.27,
       "prev_date": "2026-12-06",
       "ph_ean": "8806095984124",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -776,7 +792,9 @@
       "prev_price": 298.99,
       "prev_date": "2026-12-09",
       "ph_ean": "8806097072829",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -872,7 +890,9 @@
       "prev_price": 208.88,
       "prev_date": "2026-12-09",
       "ph_ean": "8806097642671",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

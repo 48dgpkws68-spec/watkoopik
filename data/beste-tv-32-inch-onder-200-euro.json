@@ -86,12 +86,14 @@
       "rating": 4.5,
       "synced": "2026-12-11",
       "prev_price": 179.99,
-      "prev_date": "2026-12-04"
+      "prev_date": "2026-12-04",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Xiaomi",
       "name": "TV A Pro 32 2026",
-      "price": 179.0,
+      "price": 159.0,
       "score": 8.8,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,3 van 5",
@@ -135,14 +137,16 @@
         "2026-12-08": 174.0,
         "2026-12-09": 174.0,
         "2026-12-10": 174.0,
-        "2026-12-11": 179.0
+        "2026-12-11": 159.0
       },
       "low_price": 159.0,
       "ph_ean": "6941948705524",
       "rating": 4.3,
       "synced": "2026-12-11",
-      "prev_price": 174.0,
-      "prev_date": "2026-12-10"
+      "prev_price": 179.0,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -199,7 +203,9 @@
       "rating": 4.4,
       "synced": "2026-12-11",
       "prev_price": 199.0,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Sharp",
@@ -245,7 +251,9 @@
       },
       "low_price": 199.0,
       "ph_ean": "5905683277716",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "MEDION",
@@ -284,7 +292,9 @@
       "low_price": 179.95,
       "ph_ean": "4061275253689",
       "rating": 5.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Xiaomi",
@@ -341,7 +351,9 @@
       "rating": 5.0,
       "synced": "2026-12-11",
       "prev_price": 134.0,
-      "prev_date": "2026-12-01"
+      "prev_date": "2026-12-01",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Horizon",
@@ -381,7 +393,9 @@
       "low_price": 179.0,
       "ph_ean": "5949494026224",
       "rating": 3.8,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Tornado",
@@ -438,7 +452,9 @@
       "rating": 4.4,
       "synced": "2026-12-11",
       "prev_price": 149.0,
-      "prev_date": "2026-11-26"
+      "prev_date": "2026-11-26",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Salora",
@@ -494,7 +510,9 @@
       "ph_ean": "8720085004350",
       "synced": "2026-12-11",
       "prev_price": 194.0,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Hyundai",
@@ -541,7 +559,9 @@
       "low_price": 129.99,
       "ph_ean": "3584174448785",
       "rating": 4.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

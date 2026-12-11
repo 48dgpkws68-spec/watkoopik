@@ -76,7 +76,9 @@
       "ph_ean": "4054278876573",
       "synced": "2026-12-11",
       "prev_price": 262.15,
-      "prev_date": "2026-12-08"
+      "prev_date": "2026-12-08",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Kärcher",
@@ -167,7 +169,9 @@
       "ph_ean": "4066529117304",
       "rating": 4.6,
       "prev_price": 75.39,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Kärcher",
@@ -258,7 +262,9 @@
       "prev_price": 212.64,
       "prev_date": "2026-12-06",
       "ph_ean": "4054278661810",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Kärcher",
@@ -349,7 +355,9 @@
       "prev_price": 108.23,
       "prev_date": "2026-12-05",
       "ph_ean": "4066529027887",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Nilfisk",
@@ -440,7 +448,9 @@
       "prev_price": 119.99,
       "prev_date": "2026-12-05",
       "ph_ean": "5715492173365",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Einhell",
@@ -531,12 +541,14 @@
       "ph_ean": "4006825586022",
       "rating": 4.5,
       "prev_price": 211.0,
-      "prev_date": "2026-12-02"
+      "prev_date": "2026-12-02",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bosch",
       "name": "AdvancedVac 20",
-      "price": 154.18,
+      "price": 159.61,
       "score": 8.4,
       "label": null,
       "reviews": "",
@@ -594,18 +606,20 @@
         "2026-12-08": 171.16,
         "2026-12-09": 154.18,
         "2026-12-10": 155.77,
-        "2026-12-11": 154.18
+        "2026-12-11": 159.61
       },
       "low_price": 154.18,
       "synced": "2026-12-11",
       "ph_ean": "3165140894265",
-      "prev_price": 155.77,
-      "prev_date": "2026-12-10"
+      "prev_price": 154.18,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Einhell",
       "name": "TC-VC 1820 S",
-      "price": 59.5,
+      "price": 56.99,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 4,1 van 5",
@@ -685,13 +699,15 @@
         "2026-12-08": 58.8,
         "2026-12-09": 59.5,
         "2026-12-10": 59.5,
-        "2026-12-11": 59.5
+        "2026-12-11": 56.99
       },
-      "low_price": 58.8,
+      "low_price": 56.99,
       "ph_ean": "4006825585162",
       "rating": 4.1,
-      "prev_price": 58.8,
-      "prev_date": "2026-12-08"
+      "prev_price": 59.5,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Kärcher",
@@ -767,7 +783,9 @@
       "prev_price": 84.0,
       "prev_date": "2026-11-11",
       "ph_ean": "4054278656021",
-      "rating": 4.0
+      "rating": 4.0,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Einhell",
@@ -862,7 +880,9 @@
       "prev_price": 74.99,
       "prev_date": "2026-12-07",
       "ph_ean": "4006825640274",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

@@ -71,7 +71,9 @@
       "ph_ean": "5025155118245",
       "synced": "2026-12-11",
       "prev_price": 323.0,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
@@ -168,12 +170,14 @@
       "prev_price": 95.0,
       "prev_date": "2026-12-06",
       "ph_ean": "8720689027236",
-      "rating": 4.2
+      "rating": 4.2,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "ghd",
       "name": "Helios",
-      "price": 148.69,
+      "price": 146.99,
       "score": 9.1,
       "label": "Beste premium",
       "reviews": "bol-score 3,0 van 5",
@@ -261,13 +265,15 @@
         "2026-12-08": 159.54,
         "2026-12-09": 159.54,
         "2026-12-10": 167.23,
-        "2026-12-11": 148.69
+        "2026-12-11": 146.99
       },
-      "low_price": 148.69,
-      "prev_price": 167.23,
-      "prev_date": "2026-12-10",
+      "low_price": 146.99,
+      "prev_price": 148.69,
+      "prev_date": "2026-12-11",
       "ph_ean": "5056668000024",
-      "rating": 3.0
+      "rating": 3.0,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Remington",
@@ -366,7 +372,9 @@
       "prev_price": 27.99,
       "prev_date": "2026-12-08",
       "ph_ean": "4008496790968",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "BaByliss",
@@ -461,7 +469,9 @@
       },
       "low_price": 89.9,
       "ph_ean": "3030050205992",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Shark",
@@ -558,12 +568,14 @@
       "prev_price": 119.0,
       "prev_date": "2026-11-21",
       "ph_ean": "0622356311939",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Rowenta",
       "name": "Ultra Silence CV6430",
-      "price": 57.7,
+      "price": 57.8,
       "score": 8.5,
       "reviews": "bol-score 4,6 van 5",
       "oneliner": "De stilste föhn van Rowenta voor een middenprijs.",
@@ -635,14 +647,16 @@
         "2026-12-08": 57.5,
         "2026-12-09": 57.6,
         "2026-12-10": 57.7,
-        "2026-12-11": 57.7
+        "2026-12-11": 57.8
       },
       "low_price": 44.99,
       "synced": "2026-12-11",
-      "prev_price": 57.6,
-      "prev_date": "2026-12-09",
+      "prev_price": 57.7,
+      "prev_date": "2026-12-11",
       "ph_ean": "3121040090961",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Rowenta",
@@ -738,12 +752,14 @@
       "prev_price": 17.39,
       "prev_date": "2026-11-05",
       "ph_ean": "3121040078112",
-      "rating": 4.2
+      "rating": 4.2,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Parlux",
       "name": "Alyon",
-      "price": 142.55,
+      "price": 146.0,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 4,1 van 5",
@@ -831,13 +847,15 @@
         "2026-12-08": 143.99,
         "2026-12-09": 143.99,
         "2026-12-10": 143.99,
-        "2026-12-11": 142.55
+        "2026-12-11": 146.0
       },
       "low_price": 126.62,
-      "prev_price": 143.99,
-      "prev_date": "2026-12-10",
+      "prev_price": 142.55,
+      "prev_date": "2026-12-11",
       "ph_ean": "8021233132018",
-      "rating": 4.1
+      "rating": 4.1,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
@@ -914,7 +932,9 @@
       "prev_price": 58.5,
       "prev_date": "2026-12-10",
       "ph_ean": "8710103948834",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

@@ -33,7 +33,7 @@
     {
       "brand": "Ecovacs",
       "name": "Deebot T30e Omni",
-      "price": 289.95,
+      "price": 287.0,
       "score": 9.2,
       "label": "Beste keuze",
       "reviews": "bol-score 5,0 van 5",
@@ -82,14 +82,16 @@
         "2026-12-08": 279.0,
         "2026-12-09": 297.0,
         "2026-12-10": 297.0,
-        "2026-12-11": 289.95
+        "2026-12-11": 287.0
       },
       "low_price": 243.99,
       "ph_ean": "6979463770871",
       "synced": "2026-12-11",
-      "prev_price": 297.0,
-      "prev_date": "2026-12-10",
-      "rating": 5.0
+      "prev_price": 289.95,
+      "prev_date": "2026-12-11",
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Dreame",
@@ -151,7 +153,9 @@
       "ph_ean": "6976233677033",
       "synced": "2026-12-11",
       "prev_price": 299.0,
-      "prev_date": "2026-12-08"
+      "prev_date": "2026-12-08",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Xiaomi",
@@ -213,7 +217,9 @@
       "ph_ean": "6932554432416",
       "synced": "2026-12-11",
       "prev_price": 189.0,
-      "prev_date": "2026-12-09"
+      "prev_date": "2026-12-09",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Roborock",
@@ -251,7 +257,9 @@
       "low_price": 179.99,
       "ph_ean": "6936905902177",
       "rating": 4.3,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Dreame",
@@ -313,7 +321,9 @@
       "ph_ean": "6977328068606",
       "synced": "2026-12-11",
       "prev_price": 229.0,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Roborock",
@@ -375,7 +385,9 @@
       "ph_ean": "6936905901927",
       "synced": "2026-12-11",
       "prev_price": 269.99,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "eufy",
@@ -437,7 +449,9 @@
       "ph_ean": "0194644178116",
       "synced": "2026-12-11",
       "prev_price": 285.0,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Roborock",
@@ -499,7 +513,9 @@
       "ph_ean": "6936905901187",
       "synced": "2026-12-11",
       "prev_price": 239.99,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "eufy",
@@ -561,7 +577,9 @@
       "ph_ean": "0194644290504",
       "synced": "2026-12-11",
       "prev_price": 249.0,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "iRobot",
@@ -623,7 +641,9 @@
       "ph_ean": "5061042263308",
       "synced": "2026-12-11",
       "prev_price": 173.0,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

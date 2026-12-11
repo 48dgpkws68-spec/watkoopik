@@ -67,7 +67,9 @@
       "low_price": 45.12,
       "ph_ean": "0785396531795",
       "rating": 4.8,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "HOMAVO",
@@ -106,7 +108,9 @@
       "low_price": 39.99,
       "ph_ean": "8712111361964",
       "rating": 5.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Black Box Trees",
@@ -145,7 +149,9 @@
       "low_price": 46.99,
       "ph_ean": "8718861279382",
       "rating": 4.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "vidaXL",
@@ -185,7 +191,9 @@
       "ph_ean": "8721567801368",
       "synced": "2026-12-11",
       "prev_price": 46.47,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Uiterlijk 17 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "vidaXL",
@@ -224,12 +232,14 @@
       "low_price": 38.99,
       "ph_ean": "8720845472498",
       "rating": 4.7,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 17 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "vidaXL",
       "name": "Pop-up kerstboom met led 150 cm 100 LED's groen en wit",
-      "price": 30.99,
+      "price": 44.99,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,0 van 5",
@@ -258,14 +268,16 @@
       "image": "https://media.s-bol.com/7P2npY7Zq551/MZo0KqG/343x840.jpg",
       "ph": {
         "2026-12-10": 44.99,
-        "2026-12-11": 30.99
+        "2026-12-11": 44.99
       },
       "low_price": 30.99,
       "ph_ean": "8721567851103",
       "rating": 4.0,
       "synced": "2026-12-11",
-      "prev_price": 44.99,
-      "prev_date": "2026-12-10"
+      "prev_price": 30.99,
+      "prev_date": "2026-12-11",
+      "levering": "Uiterlijk 17 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "vidaXL",
@@ -303,7 +315,9 @@
       },
       "low_price": 35.99,
       "ph_ean": "8721567801214",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 17 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "vidaXL",
@@ -341,7 +355,9 @@
       },
       "low_price": 42.99,
       "ph_ean": "8721567730057",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 17 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "vidaXL",
@@ -382,7 +398,9 @@
       "rating": 3.8,
       "synced": "2026-12-11",
       "prev_price": 45.49,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Arvioo",
@@ -420,7 +438,9 @@
       },
       "low_price": 28.0,
       "ph_ean": "6927516808019",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

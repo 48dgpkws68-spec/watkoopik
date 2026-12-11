@@ -73,7 +73,9 @@
       },
       "low_price": 249.0,
       "ph_ean": "8721632740554",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Excellent Trees",
@@ -117,7 +119,9 @@
       "low_price": 149.5,
       "ph_ean": "8720629443669",
       "rating": 4.2,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "XMS-Trees",
@@ -160,7 +164,9 @@
       },
       "low_price": 275.0,
       "ph_ean": "8721325475114",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "XMS-Trees",
@@ -203,7 +209,9 @@
       },
       "low_price": 185.95,
       "ph_ean": "8721325475152",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Royal Christmas",
@@ -246,7 +254,9 @@
       "prev_price": 233.03,
       "prev_date": "2026-12-08",
       "low_price": 233.03,
-      "ph_ean": "8717591888987"
+      "ph_ean": "8717591888987",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Black Box Trees",
@@ -292,7 +302,9 @@
       "rating": 4.0,
       "synced": "2026-12-11",
       "prev_price": 177.3,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "KJ Kunstkerstbomen",
@@ -335,7 +347,9 @@
       },
       "low_price": 229.0,
       "ph_ean": "8721632740646",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Everlands",
@@ -379,12 +393,14 @@
       "low_price": 41.5,
       "ph_ean": "8718533070859",
       "rating": 4.6,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 20:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Everlands",
       "name": "Pencil Pine besneeuwd 240 cm",
-      "price": 56.99,
+      "price": 63.29,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 4,9 van 5",
@@ -418,14 +434,16 @@
         "2026-12-08": 50.99,
         "2026-12-09": 50.99,
         "2026-12-10": 50.99,
-        "2026-12-11": 56.99
+        "2026-12-11": 63.29
       },
       "low_price": 50.99,
       "ph_ean": "8718533661408",
       "rating": 4.9,
       "synced": "2026-12-11",
-      "prev_price": 50.99,
-      "prev_date": "2026-12-10"
+      "prev_price": 56.99,
+      "prev_date": "2026-12-11",
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "vidaXL",
@@ -471,7 +489,9 @@
       "rating": 3.6,
       "synced": "2026-12-11",
       "prev_price": 44.99,
-      "prev_date": "2026-12-09"
+      "prev_date": "2026-12-09",
+      "levering": "Uiterlijk 17 december in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

@@ -116,7 +116,9 @@
       "prev_price": 465.0,
       "prev_date": "2026-12-06",
       "ph_ean": "5413184200466",
-      "rating": 4.9
+      "rating": 4.9,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bosch",
@@ -155,7 +157,9 @@
       "low_price": 222.0,
       "ph_ean": "4242002909585",
       "rating": 4.2,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Kenwood",
@@ -215,12 +219,14 @@
       "ph_ean": "5011423206158",
       "synced": "2026-12-11",
       "prev_price": 800.0,
-      "prev_date": "2026-11-27"
+      "prev_date": "2026-11-27",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Kenwood",
       "name": "kMix KMX750BK",
-      "price": 276.0,
+      "price": 304.0,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -264,13 +270,15 @@
         "2026-12-08": 276.0,
         "2026-12-09": 276.0,
         "2026-12-10": 276.0,
-        "2026-12-11": 276.0
+        "2026-12-11": 304.0
       },
       "low_price": 239.5,
       "ph_ean": "5011423190143",
       "synced": "2026-12-11",
-      "prev_price": 275.0,
-      "prev_date": "2026-12-04"
+      "prev_price": 276.0,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Magimix",
@@ -367,12 +375,14 @@
       },
       "low_price": 549.0,
       "ph_ean": "3519280016757",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bosch",
       "name": "MultiTalent 8 MC812M844",
-      "price": 194.0,
+      "price": 195.0,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,0 van 5",
@@ -460,13 +470,15 @@
         "2026-12-08": 186.0,
         "2026-12-09": 194.0,
         "2026-12-10": 194.0,
-        "2026-12-11": 194.0
+        "2026-12-11": 195.0
       },
       "low_price": 144.95,
-      "prev_price": 186.0,
-      "prev_date": "2026-12-08",
+      "prev_price": 194.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "4242005109340",
-      "rating": 4.0
+      "rating": 4.0,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Smeg",
@@ -563,12 +575,14 @@
       "prev_price": 429.0,
       "prev_date": "2026-11-27",
       "ph_ean": "8017709277697",
-      "rating": 4.2
+      "rating": 4.2,
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Kenwood",
       "name": "Prospero+ KHC29.W0SI",
-      "price": 152.77,
+      "price": 156.38,
       "score": 8.3,
       "label": null,
       "reviews": "",
@@ -654,12 +668,14 @@
         "2026-12-08": 152.73,
         "2026-12-09": 152.73,
         "2026-12-10": 152.77,
-        "2026-12-11": 152.77
+        "2026-12-11": 156.38
       },
       "low_price": 152.73,
-      "prev_price": 152.73,
-      "prev_date": "2026-12-09",
-      "ph_ean": "5011423206394"
+      "prev_price": 152.77,
+      "prev_date": "2026-12-11",
+      "ph_ean": "5011423206394",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "KitchenAid",
@@ -757,7 +773,9 @@
       "low_price": 309.0,
       "prev_price": 314.3,
       "prev_date": "2026-11-19",
-      "ph_ean": "5413184602710"
+      "ph_ean": "5413184602710",
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
@@ -855,7 +873,9 @@
       "prev_price": 96.0,
       "prev_date": "2026-12-08",
       "ph_ean": "8710103904939",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

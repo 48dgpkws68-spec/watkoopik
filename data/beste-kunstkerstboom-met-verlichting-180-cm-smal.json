@@ -67,7 +67,9 @@
       "low_price": 139.0,
       "ph_ean": "8717591884897",
       "rating": 4.4,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Royal Christmas",
@@ -106,7 +108,9 @@
       "low_price": 141.55,
       "ph_ean": "8717931858038",
       "rating": 5.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Royal Christmas",
@@ -145,7 +149,9 @@
       "low_price": 99.0,
       "ph_ean": "8717591880431",
       "rating": 5.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Fameilleur",
@@ -183,7 +189,9 @@
       },
       "low_price": 181.95,
       "ph_ean": "8721699232320",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Costway",
@@ -221,12 +229,14 @@
       "low_price": 47.69,
       "ph_ean": "0602226066244",
       "rating": 3.4,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "vidaXL",
       "name": "Smalle kunstkerstboom 180 cm met 300 LED en kerstballen",
-      "price": 76.99,
+      "price": 75.99,
       "score": 8.5,
       "label": null,
       "reviews": "",
@@ -254,11 +264,15 @@
       "url": "https://www.bol.com/nl/nl/p/vidaxl-smalle-kunstkerstboom-met-kerstbal-180-cm-300-led-s-warmwit/9300000396045050/",
       "image": "https://media.s-bol.com/B3Q5XWpO6AWX/6WBlv2l/550x550.jpg",
       "ph": {
-        "2026-12-11": 76.99
+        "2026-12-11": 75.99
       },
-      "low_price": 76.99,
+      "low_price": 75.99,
       "ph_ean": "8721567801320",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "prev_price": 76.99,
+      "prev_date": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Costway",
@@ -296,7 +310,9 @@
       "low_price": 69.99,
       "ph_ean": "0602226069931",
       "rating": 3.4,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Costway",
@@ -334,7 +350,9 @@
       "low_price": 79.99,
       "ph_ean": "0602226109477",
       "rating": 3.4,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Costway",
@@ -372,7 +390,9 @@
       "low_price": 52.15,
       "ph_ean": "0602226109811",
       "rating": 3.4,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Costway",
@@ -410,7 +430,9 @@
       "low_price": 64.99,
       "ph_ean": "0602226066213",
       "rating": 3.4,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

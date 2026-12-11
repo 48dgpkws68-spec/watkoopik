@@ -21,7 +21,7 @@
     {
       "brand": "Philips",
       "name": "Series 9000 Prestige SP9883",
-      "price": 359.95,
+      "price": 372.19,
       "score": 9.4,
       "label": "Beste keuze",
       "reviews": "bol-score 4,5 van 5",
@@ -109,13 +109,15 @@
         "2026-12-08": 372.19,
         "2026-12-09": 372.19,
         "2026-12-10": 359.95,
-        "2026-12-11": 359.95
+        "2026-12-11": 372.19
       },
       "low_price": 351.54,
-      "prev_price": 372.19,
-      "prev_date": "2026-12-09",
+      "prev_price": 359.95,
+      "prev_date": "2026-12-11",
       "ph_ean": "8720689004206",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
@@ -214,7 +216,9 @@
       "prev_price": 61.04,
       "prev_date": "2026-12-06",
       "ph_ean": "8720689029131",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Braun",
@@ -313,7 +317,9 @@
       "prev_price": 359.0,
       "prev_date": "2026-11-13",
       "ph_ean": "7500435218276",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Braun",
@@ -408,7 +414,9 @@
       },
       "low_price": 229.0,
       "ph_ean": "4210201433637",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "6 dagen",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
@@ -507,7 +515,9 @@
       "prev_price": 117.0,
       "prev_date": "2026-12-11",
       "ph_ean": "8720689007832",
-      "rating": 4.2
+      "rating": 4.2,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Panasonic",
@@ -603,12 +613,14 @@
       "prev_price": 161.0,
       "prev_date": "2026-12-03",
       "ph_ean": "5025232831265",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
       "name": "Series 3000 S3244",
-      "price": 78.5,
+      "price": 77.5,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -694,18 +706,20 @@
         "2026-12-08": 77.5,
         "2026-12-09": 76.7,
         "2026-12-10": 77.5,
-        "2026-12-11": 78.5
+        "2026-12-11": 77.5
       },
       "low_price": 75.7,
-      "prev_price": 77.5,
-      "prev_date": "2026-12-10",
+      "prev_price": 78.5,
+      "prev_date": "2026-12-11",
       "ph_ean": "8720689018593",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Braun",
       "name": "Series 5 51-M1200s",
-      "price": 91.18,
+      "price": 92.1,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -793,13 +807,15 @@
         "2026-12-08": 91.18,
         "2026-12-09": 90.27,
         "2026-12-10": 91.18,
-        "2026-12-11": 91.18
+        "2026-12-11": 92.1
       },
       "low_price": 77.11,
-      "prev_price": 90.27,
-      "prev_date": "2026-12-09",
+      "prev_price": 91.18,
+      "prev_date": "2026-12-11",
       "ph_ean": "4210201432654",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
@@ -896,7 +912,9 @@
       "prev_price": 87.91,
       "prev_date": "2026-12-09",
       "ph_ean": "8720689027298",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Remington",
@@ -980,7 +998,9 @@
       "synced": "2026-12-11",
       "prev_price": 95.9,
       "prev_date": "2026-12-10",
-      "ph_ean": "5038061164787"
+      "ph_ean": "5038061164787",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

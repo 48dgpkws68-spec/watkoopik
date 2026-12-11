@@ -84,7 +84,9 @@
       "ph_ean": "4006501119407",
       "synced": "2026-12-11",
       "prev_price": 85.0,
-      "prev_date": "2026-12-09"
+      "prev_date": "2026-12-09",
+      "levering": "Uiterlijk 22 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Vileda",
@@ -140,7 +142,9 @@
       "ph_ean": "4023103181267",
       "synced": "2026-12-11",
       "prev_price": 85.0,
-      "prev_date": "2026-12-02"
+      "prev_date": "2026-12-02",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Techweise",
@@ -195,7 +199,9 @@
       "ph_ean": "8721008952079",
       "synced": "2026-12-11",
       "prev_price": 139.95,
-      "prev_date": "2026-12-01"
+      "prev_date": "2026-12-01",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Kymo",
@@ -251,7 +257,9 @@
       "ph_ean": "8720892148391",
       "synced": "2026-12-11",
       "prev_price": 74.95,
-      "prev_date": "2026-12-03"
+      "prev_date": "2026-12-03",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Vileda",
@@ -307,7 +315,9 @@
       "ph_ean": "4023103229716",
       "synced": "2026-12-11",
       "prev_price": 70.28,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Kymo",
@@ -362,7 +372,9 @@
       "ph_ean": "8721161662082",
       "synced": "2026-12-11",
       "prev_price": 89.95,
-      "prev_date": "2026-11-27"
+      "prev_date": "2026-11-27",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Kymo",
@@ -418,7 +430,9 @@
       "ph_ean": "8720892148353",
       "synced": "2026-12-11",
       "prev_price": 59.95,
-      "prev_date": "2026-12-05"
+      "prev_date": "2026-12-05",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Dirt Devil",
@@ -458,12 +472,14 @@
       "low_price": 29.0,
       "ph_ean": "8711252475905",
       "rating": 4.2,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Ariete",
       "name": "Easy Steam 4179/01",
-      "price": 40.21,
+      "price": 48.0,
       "score": 8.1,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -508,13 +524,15 @@
         "2026-12-08": 42.33,
         "2026-12-09": 42.33,
         "2026-12-10": 42.33,
-        "2026-12-11": 40.21
+        "2026-12-11": 48.0
       },
       "low_price": 40.21,
       "ph_ean": "8003705124431",
       "synced": "2026-12-11",
-      "prev_price": 42.33,
-      "prev_date": "2026-12-10"
+      "prev_price": 40.21,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Kärcher",
@@ -569,7 +587,9 @@
       "ph_ean": "4054278975733",
       "synced": "2026-12-11",
       "prev_price": 92.99,
-      "prev_date": "2026-12-08"
+      "prev_date": "2026-12-08",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

@@ -96,7 +96,9 @@
       "prev_price": 57.0,
       "prev_date": "2026-12-10",
       "ph_ean": "3121040089613",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "VONROC",
@@ -168,7 +170,9 @@
       "ph_ean": "8717479083374",
       "prev_price": 37.95,
       "prev_date": "2026-12-10",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 20:30 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Rowenta",
@@ -233,12 +237,14 @@
       "ph_ean": "3121040094617",
       "synced": "2026-12-11",
       "prev_price": 67.39,
-      "prev_date": "2026-12-08"
+      "prev_date": "2026-12-08",
+      "levering": "Op voorraad. Voor 17:30 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Dreo",
       "name": "Atom 416",
-      "price": 52.2,
+      "price": 52.0,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -300,14 +306,16 @@
         "2026-12-08": 52.1,
         "2026-12-09": 52.2,
         "2026-12-10": 52.2,
-        "2026-12-11": 52.2
+        "2026-12-11": 52.0
       },
       "low_price": 44.84,
       "synced": "2026-12-11",
       "ph_ean": "0810181280197",
-      "prev_price": 52.1,
-      "prev_date": "2026-12-08",
-      "rating": 4.6
+      "prev_price": 52.2,
+      "prev_date": "2026-12-11",
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Pro Breeze",
@@ -385,7 +393,9 @@
       "ph_ean": "5060596023833",
       "prev_price": 39.99,
       "prev_date": "2026-12-08",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Eurom",
@@ -462,7 +472,9 @@
       "prev_price": 30.46,
       "prev_date": "2026-12-10",
       "ph_ean": "8713415350234",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 22:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "VONROC",
@@ -514,7 +526,9 @@
       "low_price": 54.95,
       "ph_ean": "8717479099566",
       "rating": 4.7,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 20:30 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Trotec",
@@ -568,7 +582,9 @@
       "rating": 4.5,
       "synced": "2026-12-11",
       "prev_price": 64.99,
-      "prev_date": "2026-12-04"
+      "prev_date": "2026-12-04",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bestron",
@@ -643,7 +659,9 @@
       "low_price": 22.99,
       "synced": "2026-12-11",
       "ph_ean": "8712184063901",
-      "rating": 4.0
+      "rating": 4.0,
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Tristar",
@@ -721,7 +739,9 @@
       "prev_price": 21.99,
       "prev_date": "2026-11-10",
       "ph_ean": "8712836994980",
-      "rating": 3.9
+      "rating": 3.9,
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

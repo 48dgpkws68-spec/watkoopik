@@ -79,7 +79,9 @@
       "rating": 4.1,
       "synced": "2026-12-11",
       "prev_price": 204.0,
-      "prev_date": "2026-11-30"
+      "prev_date": "2026-11-30",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Canon",
@@ -175,12 +177,14 @@
       "prev_price": 71.99,
       "prev_date": "2026-12-05",
       "ph_ean": "4549292247985",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Epson",
       "name": "EcoTank ET-8550",
-      "price": 745.0,
+      "price": 755.0,
       "score": 9.1,
       "label": "Beste premium",
       "reviews": "bol-score 4,5 van 5",
@@ -230,13 +234,15 @@
         "2026-12-08": 755.0,
         "2026-12-09": 755.0,
         "2026-12-10": 745.0,
-        "2026-12-11": 745.0
+        "2026-12-11": 755.0
       },
       "low_price": 589.0,
       "ph_ean": "8715946676722",
       "synced": "2026-12-11",
-      "prev_price": 755.0,
-      "prev_date": "2026-12-09"
+      "prev_price": 745.0,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Brother",
@@ -332,7 +338,9 @@
       "prev_price": 178.77,
       "prev_date": "2026-11-30",
       "ph_ean": "4977766831284",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "HP",
@@ -428,7 +436,9 @@
       "prev_price": 209.0,
       "prev_date": "2026-12-04",
       "ph_ean": "0196786896095",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "HP",
@@ -524,7 +534,9 @@
       "prev_price": 146.0,
       "prev_date": "2026-12-01",
       "ph_ean": "0194850664199",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "HP",
@@ -602,12 +614,14 @@
       "prev_price": 167.9,
       "prev_date": "2026-12-09",
       "ph_ean": "0198828752772",
-      "rating": 3.9
+      "rating": 3.9,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Brother",
       "name": "HL-L2400DWE",
-      "price": 134.0,
+      "price": 105.25,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -692,18 +706,20 @@
         "2026-12-08": 137.0,
         "2026-12-09": 134.3,
         "2026-12-10": 137.0,
-        "2026-12-11": 134.0
+        "2026-12-11": 105.25
       },
-      "low_price": 107.23,
-      "prev_price": 137.0,
-      "prev_date": "2026-12-10",
+      "low_price": 105.25,
+      "prev_price": 134.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "4977766831048",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Brother",
       "name": "MFC-J4350DW",
-      "price": 145.0,
+      "price": 159.0,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -771,14 +787,16 @@
         "2026-12-08": 145.0,
         "2026-12-09": 145.0,
         "2026-12-10": 145.0,
-        "2026-12-11": 145.0
+        "2026-12-11": 159.0
       },
       "low_price": 144.57,
       "synced": "2026-12-11",
-      "prev_price": 165.0,
-      "prev_date": "2026-12-06",
+      "prev_price": 145.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "4977766841924",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "HP",
@@ -874,7 +892,9 @@
       "prev_price": 84.82,
       "prev_date": "2026-12-01",
       "ph_ean": "0197029817624",
-      "rating": 4.0
+      "rating": 4.0,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

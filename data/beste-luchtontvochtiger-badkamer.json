@@ -59,7 +59,9 @@
       "low_price": 109.99,
       "ph_ean": "8438639001266",
       "rating": 4.7,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Auronic",
@@ -97,7 +99,9 @@
       "low_price": 124.99,
       "ph_ean": "8720195254744",
       "rating": 4.6,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "LEENON",
@@ -135,7 +139,9 @@
       "low_price": 89.99,
       "ph_ean": "0788856597720",
       "rating": 4.9,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "MeacoDry",
@@ -173,7 +179,9 @@
       "low_price": 248.0,
       "ph_ean": "5060409605768",
       "rating": 4.8,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Tristar",
@@ -211,7 +219,9 @@
       "low_price": 89.99,
       "ph_ean": "8711658522593",
       "rating": 4.6,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Erikssøn",
@@ -249,12 +259,14 @@
       "low_price": 139.99,
       "ph_ean": "8720828027219",
       "rating": 4.6,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Qlima",
       "name": "D 812 Smart",
-      "price": 187.27,
+      "price": 189.99,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -282,12 +294,16 @@
       "url": "https://www.bol.com/nl/nl/p/qlima-d-812-smart-luchtontvochtiger-12l-dag-geschikt-voor-woonkamer-slaapkamer-badkamer-babykamer/9300000158478960/",
       "image": "https://media.s-bol.com/RD2lGoPj3N1q/mZwKkor/550x821.jpg",
       "ph": {
-        "2026-12-11": 187.27
+        "2026-12-11": 189.99
       },
       "low_price": 187.27,
       "ph_ean": "8713508793023",
       "rating": 4.3,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "prev_price": 187.27,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 22:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Pro Breeze",
@@ -325,7 +341,9 @@
       "low_price": 185.36,
       "ph_ean": "5060596026124",
       "rating": 4.5,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Dynter",
@@ -333,7 +351,7 @@
       "price": 82.95,
       "score": 8.1,
       "label": null,
-      "reviews": "bol-score 4,7 van 5",
+      "reviews": "bol-score 4,6 van 5",
       "oneliner": "Stille mini-droger met grote tank voor een kleine badkamer.",
       "specs": {
         "Type": "Peltier",
@@ -362,8 +380,10 @@
       },
       "low_price": 82.95,
       "ph_ean": "8721325892157",
-      "rating": 4.7,
-      "synced": "2026-12-11"
+      "rating": 4.6,
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 22:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "AtmosPure",
@@ -401,7 +421,9 @@
       "low_price": 139.99,
       "ph_ean": "8720892262844",
       "rating": 4.3,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

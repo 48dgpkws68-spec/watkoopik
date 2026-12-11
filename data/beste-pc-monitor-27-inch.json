@@ -70,12 +70,14 @@
       "rating": 5.0,
       "synced": "2026-12-11",
       "prev_price": 266.99,
-      "prev_date": "2026-12-08"
+      "prev_date": "2026-12-08",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "iiyama",
       "name": "ProLite XB2797QSU-B1",
-      "price": 168.99,
+      "price": 169.0,
       "score": 8.8,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,0 van 5",
@@ -148,14 +150,16 @@
         "2026-12-08": 168.99,
         "2026-12-09": 168.99,
         "2026-12-10": 168.99,
-        "2026-12-11": 168.99
+        "2026-12-11": 169.0
       },
       "low_price": 165.62,
       "synced": "2026-12-11",
       "prev_price": 165.62,
       "prev_date": "2026-12-06",
       "ph_ean": "4948570125876",
-      "rating": 4.0
+      "rating": 4.0,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Dell",
@@ -244,7 +248,9 @@
       "prev_price": 389.95,
       "prev_date": "2026-12-10",
       "ph_ean": "5397184821480",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -329,7 +335,9 @@
       "prev_price": 267.0,
       "prev_date": "2026-12-09",
       "ph_ean": "8806095524658",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Dell",
@@ -416,12 +424,14 @@
       },
       "low_price": 289.0,
       "ph_ean": "5397184821633",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "LG",
       "name": "UltraFine 27UP850K",
-      "price": 279.0,
+      "price": 288.0,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -506,13 +516,15 @@
         "2026-12-08": 279.0,
         "2026-12-09": 279.0,
         "2026-12-10": 279.0,
-        "2026-12-11": 279.0
+        "2026-12-11": 288.0
       },
       "low_price": 209.0,
-      "prev_price": 277.0,
-      "prev_date": "2026-12-02",
+      "prev_price": 279.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "8806096296233",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "ASUS",
@@ -601,7 +613,9 @@
       "prev_price": 315.0,
       "prev_date": "2026-12-10",
       "ph_ean": "4718017910040",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "iiyama",
@@ -690,7 +704,9 @@
       "ph_ean": "4948570127139",
       "rating": 4.9,
       "prev_price": 289.0,
-      "prev_date": "2026-12-09"
+      "prev_date": "2026-12-09",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
@@ -769,7 +785,9 @@
       "prev_price": 123.95,
       "prev_date": "2026-12-05",
       "ph_ean": "8721038005455",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "BenQ",
@@ -857,7 +875,9 @@
       "ph_ean": "4718755093050",
       "rating": 4.7,
       "prev_price": 119.1,
-      "prev_date": "2026-12-01"
+      "prev_date": "2026-12-01",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

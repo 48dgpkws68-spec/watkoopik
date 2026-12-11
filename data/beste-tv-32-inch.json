@@ -106,7 +106,9 @@
       "prev_price": 329.0,
       "prev_date": "2026-12-10",
       "ph_ean": "8806099013790",
-      "rating": 4.0
+      "rating": 4.0,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Xiaomi",
@@ -146,7 +148,9 @@
       "low_price": 137.99,
       "ph_ean": "6941948706934",
       "rating": 5.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -235,15 +239,17 @@
       "prev_price": 449.0,
       "prev_date": "2026-12-02",
       "ph_ean": "8806097611738",
-      "rating": 3.7
+      "rating": 3.7,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
       "name": "32PQS6901/12",
-      "price": 270.61,
+      "price": 264.78,
       "score": 8.8,
       "label": null,
-      "reviews": "bol-score 4,7 van 5",
+      "reviews": "bol-score 4,4 van 5",
       "oneliner": "Nieuwe Full HD QLED van Philips met rustig beeld.",
       "specs": {
         "Paneel": "QLED",
@@ -318,13 +324,15 @@
         "2026-12-08": 270.78,
         "2026-12-09": 270.78,
         "2026-12-10": 270.48,
-        "2026-12-11": 270.61
+        "2026-12-11": 264.78
       },
       "low_price": 249.0,
-      "prev_price": 270.48,
-      "prev_date": "2026-12-10",
+      "prev_price": 270.61,
+      "prev_date": "2026-12-11",
       "ph_ean": "8718863051580",
-      "rating": 4.7
+      "rating": 4.4,
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "CHiQ",
@@ -402,7 +410,9 @@
       "prev_price": 219.99,
       "prev_date": "2026-12-07",
       "ph_ean": "8592344206221",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "LG",
@@ -491,12 +501,14 @@
       "prev_price": 241.0,
       "prev_date": "2026-12-06",
       "ph_ean": "8806091636959",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
       "name": "32PFS6050/12",
-      "price": 228.99,
+      "price": 249.0,
       "score": 8.3,
       "reviews": "bol-score 4,2 van 5",
       "oneliner": "Full HD Philips uit 2026 met Titan OS voor een scherpe prijs.",
@@ -555,19 +567,21 @@
         "2026-12-08": 228.97,
         "2026-12-09": 228.97,
         "2026-12-10": 228.98,
-        "2026-12-11": 228.99
+        "2026-12-11": 249.0
       },
       "low_price": 187.0,
       "synced": "2026-12-11",
       "ph_ean": "8718863051542",
       "rating": 4.2,
-      "prev_price": 228.98,
-      "prev_date": "2026-12-10"
+      "prev_price": 228.99,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Xiaomi",
       "name": "TV A Pro 32 2026",
-      "price": 179.0,
+      "price": 159.0,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -621,14 +635,16 @@
         "2026-12-08": 174.0,
         "2026-12-09": 174.0,
         "2026-12-10": 174.0,
-        "2026-12-11": 179.0
+        "2026-12-11": 159.0
       },
       "low_price": 159.0,
       "ph_ean": "6941948705524",
       "synced": "2026-12-11",
       "rating": 4.3,
-      "prev_price": 174.0,
-      "prev_date": "2026-12-10"
+      "prev_price": 179.0,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "CHiQ",
@@ -717,7 +733,9 @@
       "prev_price": 164.99,
       "prev_date": "2026-12-04",
       "ph_ean": "8592344206016",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -805,7 +823,9 @@
       "ph_ean": "8806095917429",
       "rating": 4.4,
       "prev_price": 199.0,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

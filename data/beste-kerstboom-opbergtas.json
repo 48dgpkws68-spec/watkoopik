@@ -63,7 +63,9 @@
       "low_price": 29.99,
       "ph_ean": "6154432633689",
       "rating": 4.5,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 20:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Merkloos",
@@ -106,7 +108,9 @@
       "low_price": 19.95,
       "ph_ean": "0714983185653",
       "rating": 4.7,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "XEMM",
@@ -149,7 +153,9 @@
       "low_price": 32.99,
       "ph_ean": "8721697600077",
       "rating": 4.5,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 20:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "XEMM",
@@ -191,7 +197,9 @@
       "low_price": 24.99,
       "ph_ean": "8720964108209",
       "rating": 4.5,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 20:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Merkloos",
@@ -235,7 +243,9 @@
       "rating": 4.6,
       "synced": "2026-12-11",
       "prev_price": 30.99,
-      "prev_date": "2026-12-08"
+      "prev_date": "2026-12-08",
+      "levering": "Op voorraad. Voor 16:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Mister GoGo",
@@ -278,12 +288,14 @@
       "low_price": 18.99,
       "ph_ean": "8721398640389",
       "rating": 4.7,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Premfy",
       "name": "Luxe Opbergtas voor Kunstkerstbomen tot 225 cm",
-      "price": 22.99,
+      "price": 21.99,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 3,8 van 5",
@@ -315,14 +327,16 @@
         "2026-12-08": 23.99,
         "2026-12-09": 23.99,
         "2026-12-10": 22.99,
-        "2026-12-11": 22.99
+        "2026-12-11": 21.99
       },
       "low_price": 21.99,
       "ph_ean": "8720387377053",
       "rating": 3.8,
       "synced": "2026-12-11",
-      "prev_price": 23.99,
-      "prev_date": "2026-12-09"
+      "prev_price": 22.99,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 16:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Merkloos",
@@ -364,7 +378,9 @@
       "low_price": 20.99,
       "ph_ean": "9318528040813",
       "rating": 4.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Merkloos",
@@ -408,7 +424,9 @@
       "rating": 4.0,
       "synced": "2026-12-11",
       "prev_price": 28.83,
-      "prev_date": "2026-12-09"
+      "prev_date": "2026-12-09",
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Merkloos",
@@ -450,7 +468,9 @@
       "low_price": 19.95,
       "ph_ean": "8720289867928",
       "rating": 4.1,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

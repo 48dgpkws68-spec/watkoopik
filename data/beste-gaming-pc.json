@@ -56,12 +56,14 @@
       "low_price": 2299.0,
       "ph_ean": "5055948963264",
       "rating": 4.9,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "HP",
       "name": "OMEN 35L GT16-0260nd (Core Ultra 7 265K, RTX 5080)",
-      "price": 3459.0,
+      "price": 3449.0,
       "score": 9.2,
       "label": "Beste premium",
       "reviews": "",
@@ -106,13 +108,15 @@
         "2026-12-08": 3469.0,
         "2026-12-09": 3469.0,
         "2026-12-10": 3459.0,
-        "2026-12-11": 3459.0
+        "2026-12-11": 3449.0
       },
-      "low_price": 3459.0,
+      "low_price": 3449.0,
       "ph_ean": "0198990504735",
       "synced": "2026-12-11",
-      "prev_price": 3469.0,
-      "prev_date": "2026-12-09"
+      "prev_price": 3459.0,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "HP",
@@ -202,7 +206,9 @@
       "prev_price": 1999.0,
       "prev_date": "2026-11-26",
       "ph_ean": "0199896662338",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Scan",
@@ -262,7 +268,9 @@
       "ph_ean": "5055948963271",
       "synced": "2026-12-11",
       "prev_price": 2499.0,
-      "prev_date": "2026-11-30"
+      "prev_date": "2026-11-30",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "AZZA",
@@ -352,7 +360,9 @@
       "prev_price": 1819.0,
       "prev_date": "2026-12-10",
       "ph_ean": "8721161189695",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Fractal Design",
@@ -430,7 +440,9 @@
       "prev_price": 2999.0,
       "prev_date": "2026-11-30",
       "ph_ean": "8721447841620",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "MSI",
@@ -519,7 +531,9 @@
       "low_price": 2325.0,
       "prev_price": 2535.0,
       "prev_date": "2026-12-07",
-      "ph_ean": "8721447841965"
+      "ph_ean": "8721447841965",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "ASUS",
@@ -609,7 +623,9 @@
       "ph_ean": "4711636406796",
       "rating": 5.0,
       "prev_price": 1399.0,
-      "prev_date": "2026-11-30"
+      "prev_date": "2026-11-30",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Lenovo",
@@ -647,7 +663,9 @@
       },
       "low_price": 1375.95,
       "ph_ean": "0199275159718",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Scan",
@@ -717,7 +735,9 @@
       "ph_ean": "5055948968580",
       "prev_price": 1099.99,
       "prev_date": "2026-12-08",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [
@@ -785,7 +805,7 @@
     "keuzes": [
       {
         "h": "Op welke monitor speel je?",
-        "p": "Je scherm bepaalt welke videokaart je nodig hebt. Voor 1080p is een RTX 5060 genoeg, zoals in de nr. 10 Scan 3XS Vista (€ 1.049) of de nr. 9 Lenovo LOQ Tower (€ 1.376). Voor 1440p kies je een RTX 5070, zoals in de nr. 1 Scan 3XS Elite Stage 4 (€ 2.299). Wil je 4K spelen, dan past de nr. 2 HP OMEN 35L met RTX 5080 (€ 3.459)."
+        "p": "Je scherm bepaalt welke videokaart je nodig hebt. Voor 1080p is een RTX 5060 genoeg, zoals in de nr. 10 Scan 3XS Vista (€ 1.049) of de nr. 9 Lenovo LOQ Tower (€ 1.376). Voor 1440p kies je een RTX 5070, zoals in de nr. 1 Scan 3XS Elite Stage 4 (€ 2.299). Wil je 4K spelen, dan past de nr. 2 HP OMEN 35L met RTX 5080 (€ 3.449)."
       },
       {
         "h": "Hoeveel videogeheugen wil je?",

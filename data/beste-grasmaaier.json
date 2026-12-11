@@ -113,7 +113,9 @@
       "prev_price": 413.86,
       "prev_date": "2026-12-07",
       "ph_ean": "0088381891158",
-      "rating": 4.1
+      "rating": 4.1,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Einhell",
@@ -208,7 +210,9 @@
       "prev_price": 193.0,
       "prev_date": "2026-12-10",
       "ph_ean": "4006825646856",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Makita",
@@ -305,12 +309,14 @@
       "prev_price": 453.78,
       "prev_date": "2026-12-10",
       "ph_ean": "0088381891202",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bosch",
       "name": "AdvancedRotak 40-650",
-      "price": 308.0,
+      "price": 292.0,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 3,7 van 5",
@@ -394,13 +400,15 @@
         "2026-12-08": 280.0,
         "2026-12-09": 280.0,
         "2026-12-10": 280.0,
-        "2026-12-11": 308.0
+        "2026-12-11": 292.0
       },
       "low_price": 239.0,
-      "prev_price": 280.0,
-      "prev_date": "2026-12-10",
+      "prev_price": 308.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "4059952658124",
-      "rating": 3.7
+      "rating": 3.7,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bosch",
@@ -495,12 +503,14 @@
       "prev_price": 211.81,
       "prev_date": "2026-11-26",
       "ph_ean": "4053423656831",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "STIGA",
       "name": "Combi 48 S benzinemaaier",
-      "price": 324.0,
+      "price": 313.0,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -584,13 +594,15 @@
         "2026-12-08": 319.0,
         "2026-12-09": 324.0,
         "2026-12-10": 324.0,
-        "2026-12-11": 324.0
+        "2026-12-11": 313.0
       },
       "low_price": 275.4,
-      "prev_price": 319.0,
-      "prev_date": "2026-12-08",
+      "prev_price": 324.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "8008984864436",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Makita",
@@ -685,7 +697,9 @@
       "prev_price": 168.0,
       "prev_date": "2026-11-14",
       "ph_ean": "0088381859127",
-      "rating": 3.8
+      "rating": 3.8,
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "GARDENA",
@@ -780,7 +794,9 @@
       "prev_price": 175.0,
       "prev_date": "2026-11-28",
       "ph_ean": "4078500054157",
-      "rating": 3.8
+      "rating": 3.8,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bosch",
@@ -873,7 +889,9 @@
       },
       "low_price": 99.0,
       "ph_ean": "4053423321272",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "VONROC",
@@ -968,7 +986,9 @@
       "prev_price": 53.95,
       "prev_date": "2026-12-06",
       "ph_ean": "8717479092697",
-      "rating": 4.2
+      "rating": 4.2,
+      "levering": "Op voorraad. Voor 20:30 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

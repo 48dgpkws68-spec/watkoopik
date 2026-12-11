@@ -90,7 +90,9 @@
       "ph_ean": "4548736162716",
       "rating": 4.4,
       "prev_price": 322.0,
-      "prev_date": "2026-11-17"
+      "prev_date": "2026-11-17",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Soundcore by Anker",
@@ -189,12 +191,14 @@
       "prev_price": 159.0,
       "prev_date": "2026-12-05",
       "ph_ean": "0194644291716",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Apple",
       "name": "AirPods Max (USB-C)",
-      "price": 489.99,
+      "price": 499.0,
       "score": 9.0,
       "label": "Beste premium",
       "reviews": "bol-score 4,3 van 5",
@@ -243,12 +247,14 @@
         "2026-12-08": 499.0,
         "2026-12-09": 499.0,
         "2026-12-10": 489.99,
-        "2026-12-11": 489.99
+        "2026-12-11": 499.0
       },
       "low_price": 489.99,
       "synced": "2026-12-11",
-      "prev_price": 499.0,
-      "prev_date": "2026-12-09"
+      "prev_price": 489.99,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bose",
@@ -303,7 +309,9 @@
       "ph_ean": "0017817859561",
       "synced": "2026-12-11",
       "prev_price": 329.95,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Sennheiser",
@@ -378,7 +386,9 @@
       "ph_ean": "4260752332590",
       "prev_price": 272.5,
       "prev_date": "2026-12-05",
-      "rating": 4.1
+      "rating": 4.1,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Sony",
@@ -436,12 +446,14 @@
       "low_price": 249.0,
       "synced": "2026-12-11",
       "prev_price": 259.99,
-      "prev_date": "2026-12-05"
+      "prev_date": "2026-12-05",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bowers & Wilkins",
       "name": "Px8",
-      "price": 335.0,
+      "price": 339.99,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -506,19 +518,21 @@
         "2026-12-08": 319.99,
         "2026-12-09": 332.5,
         "2026-12-10": 319.99,
-        "2026-12-11": 335.0
+        "2026-12-11": 339.99
       },
       "low_price": 319.99,
       "synced": "2026-12-11",
-      "prev_price": 319.99,
-      "prev_date": "2026-12-10",
+      "prev_price": 335.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "0714346337859",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bose",
       "name": "QuietComfort Headphones",
-      "price": 189.95,
+      "price": 172.87,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -578,14 +592,16 @@
         "2026-12-08": 189.95,
         "2026-12-09": 189.95,
         "2026-12-10": 189.95,
-        "2026-12-11": 189.95
+        "2026-12-11": 172.87
       },
-      "low_price": 189.0,
+      "low_price": 172.87,
       "synced": "2026-12-11",
       "ph_ean": "0017817848985",
-      "prev_price": 208.0,
-      "prev_date": "2026-12-05",
-      "rating": 4.3
+      "prev_price": 189.95,
+      "prev_date": "2026-12-11",
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "JBL",
@@ -684,7 +700,9 @@
       "prev_price": 239.5,
       "prev_date": "2026-12-05",
       "ph_ean": "1200130020919",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Sennheiser",
@@ -783,7 +801,9 @@
       "prev_price": 129.0,
       "prev_date": "2026-12-07",
       "ph_ean": "4260752330619",
-      "rating": 4.1
+      "rating": 4.1,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

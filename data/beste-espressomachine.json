@@ -21,7 +21,7 @@
     {
       "brand": "Sage",
       "name": "the Barista Express Impress SES876",
-      "price": 629.0,
+      "price": 589.0,
       "score": 9.3,
       "label": "Beste keuze",
       "reviews": "bol-score 4,2 van 5",
@@ -106,18 +106,20 @@
         "2026-12-08": 629.0,
         "2026-12-09": 629.0,
         "2026-12-10": 629.0,
-        "2026-12-11": 629.0
+        "2026-12-11": 589.0
       },
-      "low_price": 619.0,
-      "prev_price": 678.0,
-      "prev_date": "2026-12-06",
+      "low_price": 589.0,
+      "prev_price": 629.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "9355973097917",
-      "rating": 4.2
+      "rating": 4.2,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "De'Longhi",
       "name": "La Specialista Arte EC9155.YE",
-      "price": 407.55,
+      "price": 418.0,
       "score": 9.0,
       "label": null,
       "reviews": "bol-score 4,8 van 5",
@@ -161,18 +163,20 @@
         "2026-12-08": 407.55,
         "2026-12-09": 407.55,
         "2026-12-10": 407.55,
-        "2026-12-11": 407.55
+        "2026-12-11": 418.0
       },
       "low_price": 395.0,
       "ph_ean": "8004399036857",
       "synced": "2026-12-11",
-      "prev_price": 395.0,
-      "prev_date": "2026-12-02"
+      "prev_price": 407.55,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Sage",
       "name": "the Bambino Plus SES500",
-      "price": 449.9,
+      "price": 437.77,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 4,9 van 5",
@@ -257,18 +261,20 @@
         "2026-12-08": 437.77,
         "2026-12-09": 449.9,
         "2026-12-10": 449.9,
-        "2026-12-11": 449.9
+        "2026-12-11": 437.77
       },
       "low_price": 419.0,
-      "prev_price": 437.77,
-      "prev_date": "2026-12-08",
+      "prev_price": 449.9,
+      "prev_date": "2026-12-11",
       "ph_ean": "9312432031523",
-      "rating": 4.9
+      "rating": 4.9,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "De'Longhi",
       "name": "Dedica Style EC685.M",
-      "price": 130.0,
+      "price": 145.0,
       "score": 8.5,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,3 van 5",
@@ -354,13 +360,15 @@
         "2026-12-08": 130.0,
         "2026-12-09": 124.12,
         "2026-12-10": 148.0,
-        "2026-12-11": 130.0
+        "2026-12-11": 145.0
       },
       "low_price": 124.12,
-      "prev_price": 148.0,
-      "prev_date": "2026-12-10",
+      "prev_price": 130.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "8004399331198",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Gaggia",
@@ -453,7 +461,9 @@
         "2026-12-11": 449.0
       },
       "low_price": 449.0,
-      "ph_ean": "8720389025419"
+      "ph_ean": "8720389025419",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Sage",
@@ -461,7 +471,7 @@
       "price": 645.85,
       "score": 8.9,
       "label": null,
-      "reviews": "bol-score 4,8 van 5",
+      "reviews": "bol-score 4,7 van 5",
       "oneliner": "Snellere Barista Express met display en fijnere maler.",
       "specs": {
         "Type": "Piston met maler",
@@ -549,7 +559,9 @@
       "prev_price": 647.08,
       "prev_date": "2026-12-09",
       "ph_ean": "9312432032834",
-      "rating": 4.8
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Lelit",
@@ -644,7 +656,9 @@
       "low_price": 529.0,
       "prev_price": 564.95,
       "prev_date": "2026-12-08",
-      "ph_ean": "8009437001088"
+      "ph_ean": "8009437001088",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Lelit",
@@ -700,7 +714,9 @@
         "2026-12-11": 1228.95
       },
       "low_price": 1228.95,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "De'Longhi",
@@ -756,7 +772,9 @@
       "ph_ean": "8004399026889",
       "synced": "2026-12-11",
       "prev_price": 719.99,
-      "prev_date": "2026-12-01"
+      "prev_date": "2026-12-01",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Solis",
@@ -853,7 +871,9 @@
       "prev_price": 315.9,
       "prev_date": "2026-12-10",
       "ph_ean": "7611210980810",
-      "rating": 4.0
+      "rating": 4.0,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

@@ -76,14 +76,16 @@
         "2026-12-10": 449.0,
         "2026-12-11": 449.0
       },
-      "label": "Beste keuze"
+      "label": "Beste keuze",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "TuTu",
       "name": "TUQ55UN1 55 inch 4K QLED",
       "price": 319.99,
       "score": 7.8,
-      "reviews": "bol-score 4,0 van 5",
+      "reviews": "bol-score 4,1 van 5",
       "oneliner": "55 inch 4K QLED met Android TV voor ongeveer 320 euro.",
       "specs": {
         "Paneel": "QLED",
@@ -110,7 +112,7 @@
       "image": "https://media.s-bol.com/o15Dkl4BkozN/GZlKZ6r/550x345.jpg",
       "low_price": 319.99,
       "ph_ean": "6940017325496",
-      "rating": 4.0,
+      "rating": 4.1,
       "synced": "2026-12-11",
       "ph": {
         "2026-12-03": 319.99,
@@ -123,7 +125,9 @@
         "2026-12-10": 319.99,
         "2026-12-11": 319.99
       },
-      "label": "Beste prijs-kwaliteit"
+      "label": "Beste prijs-kwaliteit",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "CHiQ",
@@ -184,7 +188,9 @@
       "synced": "2026-12-11",
       "prev_price": 409.0,
       "prev_date": "2026-12-07",
-      "label": "Beste premium"
+      "label": "Beste premium",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Hyundai",
@@ -230,7 +236,9 @@
         "2026-12-09": 379.99,
         "2026-12-10": 379.99,
         "2026-12-11": 379.99
-      }
+      },
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Xiaomi",
@@ -288,7 +296,9 @@
       "low_price": 437.95,
       "ph_ean": "6941948705722",
       "rating": 4.3,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "CHiQ",
@@ -348,7 +358,9 @@
       "rating": 4.3,
       "synced": "2026-12-11",
       "prev_price": 399.0,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Horizon",
@@ -394,7 +406,9 @@
         "2026-12-09": 409.0,
         "2026-12-10": 409.0,
         "2026-12-11": 409.0
-      }
+      },
+      "levering": "Op voorraad. Voor 22:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Sharp",
@@ -447,7 +461,9 @@
       },
       "low_price": 449.0,
       "ph_ean": "5905683272896",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
@@ -498,7 +514,9 @@
       "rating": 4.0,
       "synced": "2026-12-11",
       "prev_price": 504.14,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

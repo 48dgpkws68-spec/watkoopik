@@ -25,7 +25,7 @@
     {
       "brand": "VirtuFit",
       "name": "HTR200i",
-      "price": 395.0,
+      "price": 399.0,
       "score": 9.1,
       "label": "Beste keuze",
       "reviews": "bol-score 4,4 van 5",
@@ -59,12 +59,16 @@
         "2026-12-08": 395.0,
         "2026-12-09": 395.0,
         "2026-12-10": 395.0,
-        "2026-12-11": 395.0
+        "2026-12-11": 399.0
       },
       "low_price": 395.0,
       "ph_ean": "8719497597314",
       "rating": 4.4,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "prev_price": 395.0,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Tunturi",
@@ -108,7 +112,9 @@
       "low_price": 339.99,
       "ph_ean": "8717842033845",
       "rating": 4.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 16:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Flow Fitness",
@@ -152,12 +158,14 @@
       "low_price": 499.0,
       "ph_ean": "8718591682131",
       "rating": 4.2,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "VirtuFit",
       "name": "LEB200i",
-      "price": 425.0,
+      "price": 429.0,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,4 van 5",
@@ -191,12 +199,16 @@
         "2026-12-08": 425.0,
         "2026-12-09": 425.0,
         "2026-12-10": 425.0,
-        "2026-12-11": 425.0
+        "2026-12-11": 429.0
       },
       "low_price": 425.0,
       "ph_ean": "8719325459548",
       "rating": 4.4,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "prev_price": 425.0,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "FitFirst",
@@ -240,7 +252,9 @@
       "low_price": 327.0,
       "ph_ean": "8721082449724",
       "rating": 4.3,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, woensdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "FitBike",
@@ -284,7 +298,9 @@
       "low_price": 349.0,
       "ph_ean": "8718627092095",
       "rating": 4.4,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Kettler",
@@ -328,7 +344,9 @@
       "low_price": 499.0,
       "ph_ean": "4251294120158",
       "rating": 4.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "VirtuFit",
@@ -372,7 +390,9 @@
       "low_price": 449.0,
       "ph_ean": "8719128729992",
       "rating": 4.1,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Tunturi",
@@ -418,7 +438,9 @@
       "rating": 4.3,
       "synced": "2026-12-11",
       "prev_price": 459.0,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "FitBike",
@@ -464,7 +486,9 @@
       "rating": 4.4,
       "synced": "2026-12-11",
       "prev_price": 329.0,
-      "prev_date": "2026-12-08"
+      "prev_date": "2026-12-08",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

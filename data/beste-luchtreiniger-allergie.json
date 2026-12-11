@@ -88,7 +88,9 @@
       "low_price": 239.0,
       "synced": "2026-12-11",
       "prev_price": 274.0,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Coway",
@@ -181,7 +183,9 @@
       "prev_price": 239.99,
       "prev_date": "2026-12-06",
       "ph_ean": "8809239758742",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Duux",
@@ -242,7 +246,9 @@
       "ph_ean": "8716164992243",
       "synced": "2026-12-11",
       "prev_price": 159.0,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
@@ -282,7 +288,9 @@
       "low_price": 303.0,
       "ph_ean": "8720389039270",
       "rating": 4.5,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Coway",
@@ -344,12 +352,14 @@
       "ph_ean": "8809825509604",
       "synced": "2026-12-11",
       "prev_price": 499.99,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
       "name": "PureProtect 700 Series AC0721/13",
-      "price": 90.6,
+      "price": 95.99,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -399,14 +409,16 @@
         "2026-12-06": 90.7,
         "2026-12-09": 90.7,
         "2026-12-10": 90.6,
-        "2026-12-11": 90.6
+        "2026-12-11": 95.99
       },
       "low_price": 90.4,
       "ph_ean": "8720389081132",
       "rating": 4.3,
       "synced": "2026-12-11",
-      "prev_price": 90.7,
-      "prev_date": "2026-12-09"
+      "prev_price": 90.6,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Xiaomi",
@@ -499,7 +511,9 @@
       "prev_price": 146.0,
       "prev_date": "2026-12-02",
       "ph_ean": "6934177751158",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Levoit",
@@ -592,12 +606,14 @@
       "prev_price": 107.0,
       "prev_date": "2026-12-02",
       "ph_ean": "0810043372190",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Xiaomi",
       "name": "Smart Air Purifier 4 Compact",
-      "price": 97.85,
+      "price": 89.99,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -679,13 +695,15 @@
         "2026-12-08": 97.85,
         "2026-12-09": 97.85,
         "2026-12-10": 97.85,
-        "2026-12-11": 97.85
+        "2026-12-11": 89.99
       },
       "low_price": 74.99,
-      "prev_price": 94.49,
-      "prev_date": "2026-11-28",
+      "prev_price": 97.85,
+      "prev_date": "2026-12-11",
       "ph_ean": "6934177775345",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Rolfstone",
@@ -778,7 +796,9 @@
       "ph_ean": "8719326139074",
       "prev_price": 104.0,
       "prev_date": "2026-11-30",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

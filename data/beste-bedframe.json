@@ -79,7 +79,9 @@
       },
       "low_price": 569.99,
       "ph_ean": "4251682293594",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Zuiver",
@@ -168,7 +170,9 @@
       "low_price": 1295.2,
       "ph_ean": "8721515300035",
       "prev_price": 1295.2,
-      "prev_date": "2026-11-30"
+      "prev_date": "2026-11-30",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "en.casa",
@@ -258,7 +262,9 @@
       "ph_ean": "4059438888885",
       "rating": 4.5,
       "prev_price": 107.99,
-      "prev_date": "2026-11-19"
+      "prev_date": "2026-11-19",
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Meubella",
@@ -346,7 +352,9 @@
       },
       "low_price": 229.0,
       "ph_ean": "8721352703198",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Meubella",
@@ -433,7 +441,9 @@
         "2026-12-11": 699.0
       },
       "low_price": 699.0,
-      "ph_ean": "8721352703907"
+      "ph_ean": "8721352703907",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bed Box Wonen",
@@ -523,7 +533,9 @@
       "ph_ean": "6096349033001",
       "rating": 5.0,
       "prev_price": 503.0,
-      "prev_date": "2026-12-01"
+      "prev_date": "2026-12-01",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "AirSleeperz",
@@ -613,7 +625,9 @@
       "ph_ean": "8721082815000",
       "prev_price": 299.0,
       "prev_date": "2026-11-30",
-      "rating": 4.0
+      "rating": 4.0,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Homestyle4u",
@@ -701,12 +715,14 @@
       },
       "low_price": 169.95,
       "ph_ean": "4251285376106",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "vidaXL",
       "name": "Bedframe met hoofdbord metaal zwart 180x200",
-      "price": 144.99,
+      "price": 143.5,
       "score": 8.2,
       "label": null,
       "reviews": "",
@@ -785,12 +801,14 @@
         "2026-12-08": 145.89,
         "2026-12-09": 144.99,
         "2026-12-10": 144.99,
-        "2026-12-11": 144.99
+        "2026-12-11": 143.5
       },
       "low_price": 141.66,
-      "prev_price": 145.89,
-      "prev_date": "2026-12-08",
-      "ph_ean": "8721012302662"
+      "prev_price": 144.99,
+      "prev_date": "2026-12-11",
+      "ph_ean": "8721012302662",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bealife",
@@ -867,7 +885,9 @@
       "ph_ean": "0630130650761",
       "prev_price": 87.86,
       "prev_date": "2026-11-30",
-      "rating": 4.2
+      "rating": 4.2,
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

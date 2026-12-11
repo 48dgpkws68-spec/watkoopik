@@ -85,7 +85,9 @@
       "synced": "2026-12-11",
       "prev_price": 182.0,
       "prev_date": "2026-12-06",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "UPLY",
@@ -173,7 +175,9 @@
       "prev_price": 59.99,
       "prev_date": "2026-12-09",
       "ph_ean": "8720165578962",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Lumie",
@@ -212,12 +216,14 @@
       "low_price": 151.0,
       "ph_ean": "5060006628870",
       "rating": 4.1,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
       "name": "HF3531/01",
-      "price": 144.99,
+      "price": 158.99,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -302,18 +308,20 @@
         "2026-12-08": 132.49,
         "2026-12-09": 138.45,
         "2026-12-10": 131.0,
-        "2026-12-11": 144.99
+        "2026-12-11": 158.99
       },
       "low_price": 115.0,
-      "prev_price": 131.0,
-      "prev_date": "2026-12-10",
+      "prev_price": 144.99,
+      "prev_date": "2026-12-11",
       "ph_ean": "8710103783367",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
       "name": "SmartSleep HF3532/01",
-      "price": 135.0,
+      "price": 134.0,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -342,12 +350,16 @@
       "url": "https://www.bol.com/nl/nl/p/philips-hf3532-01-wake-up-light/9200000082919428/",
       "image": "https://media.s-bol.com/Djq7qWm88D25/58330OR/550x458.jpg",
       "ph": {
-        "2026-12-11": 135.0
+        "2026-12-11": 134.0
       },
-      "low_price": 135.0,
+      "low_price": 134.0,
       "ph_ean": "8710103783732",
       "rating": 4.6,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "prev_price": 135.0,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
@@ -434,7 +446,9 @@
       "prev_price": 120.31,
       "prev_date": "2026-12-08",
       "ph_ean": "8710103945338",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
@@ -529,7 +543,9 @@
       "prev_price": 133.0,
       "prev_date": "2026-12-05",
       "ph_ean": "8710103818076",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "LotaHome",
@@ -585,7 +601,9 @@
         "2026-12-11": 96.95
       },
       "low_price": 96.95,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Lumie",
@@ -680,7 +698,9 @@
       "prev_price": 110.0,
       "prev_date": "2026-12-05",
       "ph_ean": "5060006628832",
-      "rating": 4.1
+      "rating": 4.1,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Swiftvein",
@@ -775,7 +795,9 @@
       "prev_price": 59.99,
       "prev_date": "2026-12-06",
       "ph_ean": "8721161212003",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

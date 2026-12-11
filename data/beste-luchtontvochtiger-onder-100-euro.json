@@ -31,7 +31,7 @@
       "price": 82.95,
       "score": 9.0,
       "label": "Beste keuze",
-      "reviews": "bol-score 4,7 van 5",
+      "reviews": "bol-score 4,6 van 5",
       "oneliner": "Stille Peltier-ontvochtiger met extra grote tank van 3,8 liter.",
       "specs": {
         "Techniek": "Peltier",
@@ -67,10 +67,12 @@
       },
       "low_price": 82.95,
       "ph_ean": "8721325892157",
-      "rating": 4.7,
+      "rating": 4.6,
       "synced": "2026-12-11",
       "prev_price": 89.0,
-      "prev_date": "2026-12-08"
+      "prev_date": "2026-12-08",
+      "levering": "Op voorraad. Voor 22:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "LEENON",
@@ -116,7 +118,9 @@
       "low_price": 89.99,
       "ph_ean": "0788856597720",
       "rating": 4.9,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Komodo",
@@ -160,7 +164,9 @@
       "low_price": 59.95,
       "ph_ean": "8720892460134",
       "rating": 4.4,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Trotec",
@@ -204,7 +210,9 @@
       "low_price": 79.99,
       "ph_ean": "4052138016862",
       "rating": 3.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Erikssøn",
@@ -248,7 +256,9 @@
       "low_price": 53.49,
       "ph_ean": "8720828027936",
       "rating": 3.2,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "AtmosPure",
@@ -292,7 +302,9 @@
       "low_price": 49.99,
       "ph_ean": "8720892262851",
       "rating": 4.3,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Strex",
@@ -336,7 +348,9 @@
       "low_price": 49.95,
       "ph_ean": "8720828295779",
       "rating": 3.8,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "6 dagen",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Auronic",
@@ -382,7 +396,9 @@
       "rating": 4.1,
       "synced": "2026-12-11",
       "prev_price": 39.99,
-      "prev_date": "2026-12-09"
+      "prev_date": "2026-12-09",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Trotec",
@@ -427,7 +443,9 @@
       "low_price": 34.99,
       "ph_ean": "4052138016954",
       "rating": 3.6,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Laavir",
@@ -473,7 +491,9 @@
       "rating": 4.3,
       "synced": "2026-12-11",
       "prev_price": 49.95,
-      "prev_date": "2026-12-09"
+      "prev_date": "2026-12-09",
+      "levering": "Op voorraad. Voor 16:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

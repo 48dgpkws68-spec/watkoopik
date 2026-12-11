@@ -56,7 +56,9 @@
       "low_price": 279.0,
       "ph_ean": "8718627095379",
       "rating": 4.2,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Focus Fitness",
@@ -93,7 +95,9 @@
       "low_price": 249.0,
       "ph_ean": "8718627098882",
       "rating": 4.2,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Tunturi",
@@ -131,7 +135,9 @@
       "low_price": 449.99,
       "ph_ean": "8717842029862",
       "rating": 4.3,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "VirtuFit",
@@ -168,7 +174,9 @@
       "low_price": 149.0,
       "ph_ean": "8721531100527",
       "rating": 4.1,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Focus Fitness",
@@ -204,7 +212,9 @@
       },
       "low_price": 199.0,
       "ph_ean": "8718627098493",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "VirtuFit",
@@ -241,7 +251,9 @@
       "low_price": 199.0,
       "ph_ean": "8719689982546",
       "rating": 4.1,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "VirtuFit",
@@ -278,7 +290,9 @@
       "low_price": 299.0,
       "ph_ean": "8719689982560",
       "rating": 4.1,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Tunturi",
@@ -315,7 +329,9 @@
       "low_price": 273.94,
       "ph_ean": "8717842025727",
       "rating": 4.3,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Focus Fitness",
@@ -352,12 +368,14 @@
       "low_price": 299.0,
       "ph_ean": "8718627091104",
       "rating": 4.2,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "VirtuFit",
       "name": "CTR200i",
-      "price": 395.0,
+      "price": 399.0,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,1 van 5",
@@ -384,12 +402,16 @@
       "url": "https://www.bol.com/nl/nl/p/virtufit-iconsole-ctr-2-1-crosstrainer-hartslagfunctie-bluetooth-24-programma-s/9200000055958273/",
       "image": "https://media.s-bol.com/gzY4J0jE5mAj/voEPPZr/550x688.jpg",
       "ph": {
-        "2026-12-11": 395.0
+        "2026-12-11": 399.0
       },
       "low_price": 395.0,
       "ph_ean": "8719128725178",
       "rating": 4.1,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "prev_price": 395.0,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

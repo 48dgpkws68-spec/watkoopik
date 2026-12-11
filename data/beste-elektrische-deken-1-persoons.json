@@ -60,7 +60,9 @@
       "low_price": 97.95,
       "ph_ean": "8716164983913",
       "rating": 4.7,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Duux",
@@ -99,7 +101,9 @@
       "low_price": 119.0,
       "ph_ean": "8716164984033",
       "rating": 4.7,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Inventum",
@@ -138,12 +142,14 @@
       "low_price": 74.52,
       "ph_ean": "8712876020793",
       "rating": 4.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Inventum",
       "name": "HN136i onderdeken 150 x 80 cm met warme voeten",
-      "price": 52.14,
+      "price": 57.99,
       "ean": "8712876020786",
       "score": 8.6,
       "label": null,
@@ -172,14 +178,16 @@
       "image": "https://media.s-bol.com/gow53MJkoARk/8qNOWE2/550x540.jpg",
       "ph": {
         "2026-12-10": 57.99,
-        "2026-12-11": 52.14
+        "2026-12-11": 57.99
       },
       "low_price": 52.14,
       "ph_ean": "8712876020786",
       "rating": 4.4,
       "synced": "2026-12-11",
-      "prev_price": 57.99,
-      "prev_date": "2026-12-10"
+      "prev_price": 52.14,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Beurer",
@@ -218,7 +226,9 @@
       "low_price": 69.99,
       "ph_ean": "4211125370008",
       "rating": 3.6,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Inventum",
@@ -257,12 +267,14 @@
       "low_price": 42.35,
       "ph_ean": "8712876020762",
       "rating": 4.5,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Medisana",
       "name": "HU 665 onderdeken 150 x 80 cm",
-      "price": 31.4,
+      "price": 29.99,
       "ean": "4015588602177",
       "score": 8.1,
       "label": null,
@@ -291,14 +303,16 @@
       "image": "https://media.s-bol.com/oW6PY4jBWDVK/1wEVz9Z/550x425.jpg",
       "ph": {
         "2026-12-10": 32.0,
-        "2026-12-11": 31.4
+        "2026-12-11": 29.99
       },
-      "low_price": 31.4,
+      "low_price": 29.99,
       "ph_ean": "4015588602177",
       "rating": 4.2,
       "synced": "2026-12-11",
-      "prev_price": 32.0,
-      "prev_date": "2026-12-10"
+      "prev_price": 31.4,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Auronic",
@@ -339,7 +353,9 @@
       "rating": 4.3,
       "synced": "2026-12-11",
       "prev_price": 24.99,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Tomado",
@@ -378,7 +394,9 @@
       "low_price": 24.99,
       "ph_ean": "8712876501957",
       "rating": 4.2,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Beurer",
@@ -387,7 +405,7 @@
       "ean": "4211125300838",
       "score": 7.9,
       "label": null,
-      "reviews": "bol-score 4,4 van 5",
+      "reviews": "bol-score 4,3 van 5",
       "oneliner": "Goedkoopste merkdeken voor één persoon met 3 standen.",
       "specs": {
         "Type": "Onderdeken",
@@ -416,8 +434,10 @@
       },
       "low_price": 21.99,
       "ph_ean": "4211125300838",
-      "rating": 4.4,
-      "synced": "2026-12-11"
+      "rating": 4.3,
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

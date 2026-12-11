@@ -106,7 +106,9 @@
       "low_price": 1649.0,
       "ph_ean": "8712757458622",
       "prev_price": 1699.0,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Kalor",
@@ -193,7 +195,9 @@
         "2026-12-11": 1359.0
       },
       "low_price": 1359.0,
-      "ph_ean": "8029906027616"
+      "ph_ean": "8029906027616",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Kalor",
@@ -279,7 +283,9 @@
         "2026-12-11": 2199.0
       },
       "low_price": 2199.0,
-      "ph_ean": "8029906004624"
+      "ph_ean": "8029906004624",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Livn",
@@ -367,7 +373,9 @@
       "low_price": 1499.0,
       "prev_price": 1549.0,
       "prev_date": "2026-12-07",
-      "ph_ean": "8712757486984"
+      "ph_ean": "8712757486984",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Stove Industry",
@@ -439,7 +447,9 @@
       },
       "low_price": 1299.0,
       "synced": "2026-12-11",
-      "ph_ean": "3760366604034"
+      "ph_ean": "3760366604034",
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "THUNDER",
@@ -478,7 +488,9 @@
       "low_price": 1599.99,
       "ph_ean": "5904161759874",
       "rating": 3.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "THUNDER",
@@ -553,7 +565,9 @@
       "low_price": 1030.0,
       "synced": "2026-12-11",
       "ph_ean": "5906765561273",
-      "rating": 3.0
+      "rating": 3.0,
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Fair",
@@ -639,7 +653,9 @@
         "2026-12-11": 1600.0
       },
       "low_price": 1600.0,
-      "ph_ean": "8719327193297"
+      "ph_ean": "8719327193297",
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Kalor",
@@ -725,7 +741,9 @@
         "2026-12-11": 1149.0
       },
       "low_price": 1149.0,
-      "ph_ean": "8029906029429"
+      "ph_ean": "8029906029429",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "THUNDER",
@@ -812,7 +830,9 @@
       },
       "low_price": 1569.99,
       "ph_ean": "5904161759843",
-      "rating": 3.0
+      "rating": 3.0,
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

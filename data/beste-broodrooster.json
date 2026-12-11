@@ -113,7 +113,9 @@
       "prev_price": 53.0,
       "prev_date": "2026-11-04",
       "ph_ean": "4242005188659",
-      "rating": 3.5
+      "rating": 3.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Sage",
@@ -165,7 +167,9 @@
       },
       "low_price": 118.98,
       "ph_ean": "9312432031011",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
@@ -262,12 +266,14 @@
       "prev_price": 30.49,
       "prev_date": "2026-12-02",
       "ph_ean": "8710103800361",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Smeg",
       "name": "TSF01",
-      "price": 129.0,
+      "price": 119.0,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -353,18 +359,20 @@
         "2026-12-08": 132.0,
         "2026-12-09": 117.21,
         "2026-12-10": 129.0,
-        "2026-12-11": 129.0
+        "2026-12-11": 119.0
       },
       "low_price": 114.78,
-      "prev_price": 117.21,
-      "prev_date": "2026-12-09",
+      "prev_price": 129.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "8017709186920",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "KitchenAid",
       "name": "5KMT2115",
-      "price": 84.99,
+      "price": 94.95,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 1,0 van 5",
@@ -450,18 +458,20 @@
         "2026-12-08": 94.95,
         "2026-12-09": 94.95,
         "2026-12-10": 94.95,
-        "2026-12-11": 84.99
+        "2026-12-11": 94.95
       },
       "low_price": 84.99,
       "ph_ean": "5413184400453",
       "rating": 1.0,
-      "prev_price": 94.95,
-      "prev_date": "2026-12-10"
+      "prev_price": 84.99,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Braun",
       "name": "HT 3010",
-      "price": 45.53,
+      "price": 45.99,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 3,0 van 5",
@@ -547,13 +557,15 @@
         "2026-12-08": 45.99,
         "2026-12-09": 45.99,
         "2026-12-10": 45.99,
-        "2026-12-11": 45.53
+        "2026-12-11": 45.99
       },
       "low_price": 42.9,
       "ph_ean": "8021098760012",
       "rating": 3.0,
-      "prev_price": 45.99,
-      "prev_date": "2026-12-10"
+      "prev_price": 45.53,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "De'Longhi",
@@ -650,12 +662,14 @@
       "ph_ean": "8004399761155",
       "rating": 4.7,
       "prev_price": 79.4,
-      "prev_date": "2026-12-04"
+      "prev_date": "2026-12-04",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Russell Hobbs",
       "name": "Retro 21680-56",
-      "price": 45.79,
+      "price": 44.99,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -741,13 +755,15 @@
         "2026-12-08": 46.89,
         "2026-12-09": 44.95,
         "2026-12-10": 46.89,
-        "2026-12-11": 45.79
+        "2026-12-11": 44.99
       },
       "low_price": 44.45,
-      "prev_price": 46.89,
-      "prev_date": "2026-12-10",
+      "prev_price": 45.79,
+      "prev_date": "2026-12-11",
       "ph_ean": "4008496892518",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Tefal",
@@ -825,7 +841,9 @@
       "ph_ean": "3045387295240",
       "prev_price": 44.99,
       "prev_date": "2026-12-03",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bosch",
@@ -922,7 +940,9 @@
       "prev_price": 42.0,
       "prev_date": "2026-12-02",
       "ph_ean": "4242005400454",
-      "rating": 4.2
+      "rating": 4.2,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

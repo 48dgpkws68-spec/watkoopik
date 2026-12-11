@@ -22,7 +22,7 @@
     {
       "brand": "Apple",
       "name": "Watch Series 11",
-      "price": 399.99,
+      "price": 394.58,
       "score": 9.4,
       "label": "Beste keuze",
       "reviews": "bol-score 4,8 van 5",
@@ -108,18 +108,20 @@
         "2026-12-08": 399.99,
         "2026-12-09": 399.99,
         "2026-12-10": 399.99,
-        "2026-12-11": 399.99
+        "2026-12-11": 394.58
       },
       "low_price": 377.0,
-      "prev_price": 417.1,
-      "prev_date": "2026-12-04",
+      "prev_price": 399.99,
+      "prev_date": "2026-12-11",
       "ph_ean": "0195950631982",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 16:30 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Amazfit",
       "name": "Active 3 Premium",
-      "price": 226.0,
+      "price": 201.25,
       "score": 8.5,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,8 van 5",
@@ -166,17 +168,19 @@
         "2026-12-08": 208.34,
         "2026-12-09": 159.95,
         "2026-12-10": 159.95,
-        "2026-12-11": 226.0
+        "2026-12-11": 201.25
       },
       "low_price": 159.95,
       "synced": "2026-12-11",
-      "prev_price": 159.95,
-      "prev_date": "2026-12-10"
+      "prev_price": 226.0,
+      "prev_date": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Garmin",
       "name": "fenix 8 Pro 47 mm",
-      "price": 779.0,
+      "price": 768.62,
       "score": 9.2,
       "label": "Beste premium",
       "reviews": "bol-score 5,0 van 5",
@@ -213,12 +217,14 @@
         "2026-12-08": 829.0,
         "2026-12-09": 829.0,
         "2026-12-10": 829.0,
-        "2026-12-11": 779.0
+        "2026-12-11": 768.62
       },
-      "low_price": 779.0,
+      "low_price": 768.62,
       "synced": "2026-12-11",
-      "prev_price": 829.0,
-      "prev_date": "2026-12-10"
+      "prev_price": 779.0,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -317,7 +323,9 @@
       "prev_price": 237.5,
       "prev_date": "2026-12-08",
       "ph_ean": "8806097802686",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Google",
@@ -416,12 +424,14 @@
       "ph_ean": "0840353931473",
       "rating": 4.9,
       "prev_price": 379.99,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Garmin",
       "name": "Venu 3",
-      "price": 321.95,
+      "price": 311.19,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -509,13 +519,15 @@
         "2026-12-08": 325.99,
         "2026-12-09": 325.99,
         "2026-12-10": 321.95,
-        "2026-12-11": 321.95
+        "2026-12-11": 311.19
       },
       "low_price": 279.0,
-      "prev_price": 325.99,
-      "prev_date": "2026-12-09",
+      "prev_price": 321.95,
+      "prev_date": "2026-12-11",
       "ph_ean": "0753759314743",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Garmin",
@@ -578,7 +590,9 @@
       "ph_ean": "7694642609788",
       "synced": "2026-12-11",
       "prev_price": 309.59,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Apple",
@@ -677,12 +691,14 @@
       "prev_price": 276.0,
       "prev_date": "2026-12-08",
       "ph_ean": "0195950646153",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Huawei",
       "name": "Watch GT 6 46 mm",
-      "price": 187.95,
+      "price": 186.95,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,8 van 5",
@@ -770,18 +786,20 @@
         "2026-12-08": 187.95,
         "2026-12-09": 169.0,
         "2026-12-10": 169.0,
-        "2026-12-11": 187.95
+        "2026-12-11": 186.95
       },
       "low_price": 169.0,
-      "prev_price": 169.0,
-      "prev_date": "2026-12-10",
+      "prev_price": 187.95,
+      "prev_date": "2026-12-11",
       "ph_ean": "6942103168154",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Xiaomi",
       "name": "Watch S4",
-      "price": 119.99,
+      "price": 119.0,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 4,2 van 5",
@@ -869,13 +887,15 @@
         "2026-12-08": 119.99,
         "2026-12-09": 119.99,
         "2026-12-10": 119.99,
-        "2026-12-11": 119.99
+        "2026-12-11": 119.0
       },
-      "low_price": 119.99,
-      "prev_price": 143.82,
-      "prev_date": "2026-12-05",
+      "low_price": 119.0,
+      "prev_price": 119.99,
+      "prev_date": "2026-12-11",
       "ph_ean": "6932554430580",
-      "rating": 4.2
+      "rating": 4.2,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

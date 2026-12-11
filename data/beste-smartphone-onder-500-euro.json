@@ -33,7 +33,7 @@
     {
       "brand": "Google",
       "name": "Pixel 10a 8GB/128GB",
-      "price": 429.0,
+      "price": 424.0,
       "score": 9.3,
       "label": "Beste keuze",
       "reviews": "bol-score 4,9 van 5",
@@ -76,14 +76,16 @@
         "2026-12-08": 454.0,
         "2026-12-09": 454.0,
         "2026-12-10": 454.0,
-        "2026-12-11": 429.0
+        "2026-12-11": 424.0
       },
-      "low_price": 429.0,
+      "low_price": 424.0,
       "ph_ean": "0840353949737",
       "rating": 4.9,
       "synced": "2026-12-11",
-      "prev_price": 454.0,
-      "prev_date": "2026-12-10"
+      "prev_price": 429.0,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "OnePlus",
@@ -138,7 +140,9 @@
       "rating": 4.7,
       "synced": "2026-12-11",
       "prev_price": 475.0,
-      "prev_date": "2026-12-09"
+      "prev_date": "2026-12-09",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Nothing",
@@ -188,12 +192,14 @@
       "rating": 4.7,
       "synced": "2026-12-11",
       "prev_price": 409.0,
-      "prev_date": "2026-12-03"
+      "prev_date": "2026-12-03",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
       "name": "Galaxy A57 5G 128GB",
-      "price": 390.0,
+      "price": 397.0,
       "score": 8.9,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,7 van 5",
@@ -223,12 +229,16 @@
       "url": "https://www.bol.com/nl/nl/p/samsung-galaxy-a57-5g-128gb-awesome-navy/9300000271094372/",
       "image": "https://media.s-bol.com/35xqXEB7Gk1M/XolpWpm/550x668.jpg",
       "ph": {
-        "2026-12-11": 390.0
+        "2026-12-11": 397.0
       },
       "low_price": 390.0,
       "ph_ean": "8806099028305",
       "rating": 4.7,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "prev_price": 390.0,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "POCO",
@@ -276,7 +286,9 @@
       "low_price": 479.99,
       "ph_ean": "6932554412470",
       "rating": 4.7,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "OnePlus",
@@ -316,7 +328,9 @@
       "low_price": 389.0,
       "ph_ean": "6921815629856",
       "rating": 4.7,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Google",
@@ -371,7 +385,9 @@
       "rating": 4.3,
       "synced": "2026-12-11",
       "prev_price": 400.9,
-      "prev_date": "2026-12-01"
+      "prev_date": "2026-12-01",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Motorola",
@@ -426,12 +442,14 @@
       "rating": 5.0,
       "synced": "2026-12-11",
       "prev_price": 410.19,
-      "prev_date": "2026-11-28"
+      "prev_date": "2026-11-28",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
       "name": "Galaxy S24 FE 128GB",
-      "price": 366.07,
+      "price": 354.2,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -474,14 +492,16 @@
         "2026-12-08": 413.39,
         "2026-12-09": 413.39,
         "2026-12-10": 413.39,
-        "2026-12-11": 366.07
+        "2026-12-11": 354.2
       },
-      "low_price": 366.07,
+      "low_price": 354.2,
       "ph_ean": "8806095726236",
       "rating": 4.7,
       "synced": "2026-12-11",
-      "prev_price": 413.39,
-      "prev_date": "2026-12-10"
+      "prev_price": 366.07,
+      "prev_date": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Google",
@@ -529,7 +549,9 @@
       "low_price": 349.0,
       "ph_ean": "0840353922372",
       "rating": 4.3,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

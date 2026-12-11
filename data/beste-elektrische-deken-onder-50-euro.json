@@ -64,7 +64,9 @@
       "rating": 4.5,
       "synced": "2026-12-11",
       "prev_price": 43.0,
-      "prev_date": "2026-12-09"
+      "prev_date": "2026-12-09",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Beurer",
@@ -109,12 +111,14 @@
       "rating": 4.1,
       "synced": "2026-12-11",
       "prev_price": 36.99,
-      "prev_date": "2026-12-09"
+      "prev_date": "2026-12-09",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Medisana",
       "name": "HU 665 onderdeken 150 x 80 cm",
-      "price": 31.4,
+      "price": 29.99,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,2 van 5",
@@ -146,14 +150,16 @@
         "2026-12-08": 25.0,
         "2026-12-09": 29.99,
         "2026-12-10": 32.0,
-        "2026-12-11": 31.4
+        "2026-12-11": 29.99
       },
       "low_price": 25.0,
       "ph_ean": "4015588602177",
       "rating": 4.2,
       "synced": "2026-12-11",
-      "prev_price": 32.0,
-      "prev_date": "2026-12-10"
+      "prev_price": 31.4,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Inventum",
@@ -197,7 +203,9 @@
       "rating": 4.3,
       "synced": "2026-12-11",
       "prev_price": 46.99,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Honey Bee",
@@ -239,7 +247,9 @@
       "low_price": 43.87,
       "ph_ean": "8721325170712",
       "rating": 4.7,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Beurer",
@@ -247,7 +257,7 @@
       "price": 21.99,
       "score": 8.4,
       "label": "Beste prijs-kwaliteit",
-      "reviews": "bol-score 4,4 van 5",
+      "reviews": "bol-score 4,3 van 5",
       "oneliner": "Goedkoopste onderdeken van een bekend merk met Beurer-beveiliging.",
       "specs": {
         "Type": "Onderdeken",
@@ -280,8 +290,10 @@
       },
       "low_price": 21.99,
       "ph_ean": "4211125300838",
-      "rating": 4.4,
-      "synced": "2026-12-11"
+      "rating": 4.3,
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Tomado",
@@ -323,7 +335,9 @@
       "low_price": 39.99,
       "ph_ean": "8712876502701",
       "rating": 4.2,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Tristar",
@@ -365,7 +379,9 @@
       "low_price": 32.3,
       "ph_ean": "8713016073716",
       "rating": 4.2,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Auronic",
@@ -409,7 +425,9 @@
       "rating": 4.3,
       "synced": "2026-12-11",
       "prev_price": 24.99,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Lugia",
@@ -453,7 +471,9 @@
       "rating": 4.2,
       "synced": "2026-12-11",
       "prev_price": 39.95,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

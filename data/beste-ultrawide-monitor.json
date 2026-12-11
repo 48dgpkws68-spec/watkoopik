@@ -105,7 +105,9 @@
       "prev_price": 754.95,
       "prev_date": "2026-12-02",
       "ph_ean": "5397184821503",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -202,12 +204,14 @@
       "prev_price": 261.9,
       "prev_date": "2026-12-10",
       "ph_ean": "8806094796315",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
       "name": "Odyssey OLED G9 LS49DG912SUXEN",
-      "price": 787.0,
+      "price": 819.0,
       "score": 9.1,
       "label": "Beste premium",
       "reviews": "bol-score 5,0 van 5",
@@ -286,13 +290,15 @@
         "2026-12-08": 739.0,
         "2026-12-09": 739.0,
         "2026-12-10": 787.0,
-        "2026-12-11": 787.0
+        "2026-12-11": 819.0
       },
       "low_price": 739.0,
-      "prev_price": 739.0,
-      "prev_date": "2026-12-09",
+      "prev_price": 787.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "8806095810812",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "MSI",
@@ -331,7 +337,9 @@
       "low_price": 569.0,
       "ph_ean": "4711377135702",
       "rating": 4.7,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "LG",
@@ -420,7 +428,9 @@
       "prev_price": 787.0,
       "prev_date": "2026-12-10",
       "ph_ean": "8806096492499",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
@@ -509,12 +519,14 @@
       "prev_price": 359.85,
       "prev_date": "2026-12-05",
       "ph_ean": "8712581783464",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Dell",
       "name": "Pro Plus P3425WE",
-      "price": 443.09,
+      "price": 445.75,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -592,13 +604,15 @@
         "2026-12-08": 435.0,
         "2026-12-09": 449.0,
         "2026-12-10": 449.0,
-        "2026-12-11": 443.09
+        "2026-12-11": 445.75
       },
       "low_price": 435.0,
-      "prev_price": 449.0,
-      "prev_date": "2026-12-10",
+      "prev_price": 443.09,
+      "prev_date": "2026-12-11",
       "ph_ean": "5397184962510",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "AOC",
@@ -686,7 +700,9 @@
       "prev_price": 218.65,
       "prev_date": "2026-12-05",
       "ph_ean": "4038986612708",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "LG",
@@ -755,12 +771,14 @@
       "synced": "2026-12-11",
       "rating": 4.4,
       "prev_price": 239.0,
-      "prev_date": "2026-11-30"
+      "prev_date": "2026-11-30",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "ASUS",
       "name": "TUF Gaming VG34VQ3B",
-      "price": 275.0,
+      "price": 234.99,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -839,13 +857,15 @@
         "2026-12-08": 258.99,
         "2026-12-09": 255.0,
         "2026-12-10": 255.0,
-        "2026-12-11": 275.0
+        "2026-12-11": 234.99
       },
-      "low_price": 255.0,
-      "prev_price": 255.0,
-      "prev_date": "2026-12-10",
+      "low_price": 234.99,
+      "prev_price": 275.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "4711387530092",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

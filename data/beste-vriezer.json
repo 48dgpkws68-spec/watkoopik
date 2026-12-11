@@ -114,7 +114,9 @@
       "prev_price": 683.9,
       "prev_date": "2026-12-09",
       "ph_ean": "4242005247752",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Inventum",
@@ -175,7 +177,9 @@
       "ph_ean": "8712876161939",
       "synced": "2026-12-11",
       "prev_price": 479.0,
-      "prev_date": "2026-12-09"
+      "prev_date": "2026-12-09",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -269,7 +273,9 @@
       },
       "low_price": 849.0,
       "ph_ean": "8806095077611",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Liebherr",
@@ -353,7 +359,9 @@
       "ph_ean": "4016803094333",
       "rating": 5.0,
       "prev_price": 469.0,
-      "prev_date": "2026-12-01"
+      "prev_date": "2026-12-01",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Beko",
@@ -449,7 +457,9 @@
       "prev_price": 310.23,
       "prev_date": "2026-10-18",
       "ph_ean": "8690842536168",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Inventum",
@@ -545,7 +555,9 @@
       "prev_price": 239.0,
       "prev_date": "2026-12-08",
       "ph_ean": "8712876160277",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Whirlpool",
@@ -625,12 +637,14 @@
       },
       "low_price": 449.0,
       "synced": "2026-12-11",
-      "ph_ean": "8003437069598"
+      "ph_ean": "8003437069598",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Inventum",
       "name": "VK1422W",
-      "price": 519.0,
+      "price": 449.0,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,0 van 5",
@@ -699,14 +713,16 @@
         "2026-12-08": 449.0,
         "2026-12-09": 519.0,
         "2026-12-10": 519.0,
-        "2026-12-11": 519.0
+        "2026-12-11": 449.0
       },
       "low_price": 449.0,
       "synced": "2026-12-11",
-      "prev_price": 449.0,
-      "prev_date": "2026-12-08",
+      "prev_price": 519.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "8712876161816",
-      "rating": 4.0
+      "rating": 4.0,
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "AEG",
@@ -799,7 +815,9 @@
         "2026-12-11": 779.0
       },
       "low_price": 779.0,
-      "ph_ean": "7333394036045"
+      "ph_ean": "7333394036045",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Beko",
@@ -895,7 +913,9 @@
       "prev_price": 708.0,
       "prev_date": "2026-12-01",
       "ph_ean": "8690842275388",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

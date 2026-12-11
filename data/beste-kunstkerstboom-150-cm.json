@@ -141,7 +141,9 @@
       "ph_ean": "0756770520322",
       "synced": "2026-12-11",
       "prev_price": 89.99,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Triumph Tree",
@@ -180,12 +182,14 @@
       "low_price": 91.95,
       "ph_ean": "8711473288407",
       "rating": 5.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Everlands",
       "name": "Allison Pine 150 cm",
-      "price": 49.99,
+      "price": 56.31,
       "score": 9.0,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,1 van 5",
@@ -214,12 +218,16 @@
       "ph": {
         "2026-12-09": 49.99,
         "2026-12-10": 49.99,
-        "2026-12-11": 49.99
+        "2026-12-11": 56.31
       },
       "low_price": 49.99,
       "ph_ean": "8718532572057",
       "rating": 4.1,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "prev_price": 49.99,
+      "prev_date": "2026-12-11",
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Everlands",
@@ -257,7 +265,9 @@
       },
       "low_price": 119.99,
       "ph_ean": "8719538775008",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Triumph Tree",
@@ -315,7 +325,9 @@
       "ph_ean": "8712799685215",
       "synced": "2026-12-11",
       "prev_price": 110.0,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Black Box Trees",
@@ -370,7 +382,9 @@
       "ph_ean": "8718861334708",
       "synced": "2026-12-11",
       "prev_price": 90.95,
-      "prev_date": "2026-12-03"
+      "prev_date": "2026-12-03",
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Black Box Trees",
@@ -428,7 +442,9 @@
       "ph_ean": "8720967840205",
       "synced": "2026-12-11",
       "prev_price": 37.3,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Triumph Tree",
@@ -478,7 +494,9 @@
       "ph_ean": "0756770533124",
       "synced": "2026-12-11",
       "prev_price": 75.77,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Black Box Trees",
@@ -517,7 +535,9 @@
       "low_price": 28.99,
       "ph_ean": "8718861279344",
       "rating": 4.1,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Everlands",
@@ -573,7 +593,9 @@
       },
       "low_price": 35.99,
       "ph_ean": "8718533661361",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "wissels": [

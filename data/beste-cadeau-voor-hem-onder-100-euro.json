@@ -101,7 +101,9 @@
       "ph_ean": "1200130016509",
       "rating": 4.3,
       "prev_price": 87.5,
-      "prev_date": "2026-12-05"
+      "prev_date": "2026-12-05",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Braun",
@@ -167,12 +169,14 @@
       "synced": "2026-12-11",
       "rating": 4.5,
       "prev_price": 69.99,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
       "name": "OneBlade Pro 360 Face + Body (20 lengtestanden)",
-      "price": 54.99,
+      "price": 44.99,
       "score": 8.9,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,3 van 5",
@@ -241,19 +245,21 @@
         "2026-12-08": 54.99,
         "2026-12-09": 54.99,
         "2026-12-10": 54.99,
-        "2026-12-11": 54.99
+        "2026-12-11": 44.99
       },
-      "low_price": 54.99,
+      "low_price": 44.99,
       "synced": "2026-12-11",
-      "prev_price": 69.0,
-      "prev_date": "2026-12-06",
+      "prev_price": 54.99,
+      "prev_date": "2026-12-11",
       "ph_ean": "8720689027342",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Xiaomi",
       "name": "Smart Band 10 Pro",
-      "price": 74.45,
+      "price": 74.24,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 4,9 van 5",
@@ -322,14 +328,16 @@
         "2026-12-08": 75.2,
         "2026-12-09": 74.45,
         "2026-12-10": 73.71,
-        "2026-12-11": 74.45
+        "2026-12-11": 74.24
       },
       "low_price": 67.99,
       "synced": "2026-12-11",
-      "prev_price": 73.71,
-      "prev_date": "2026-12-10",
+      "prev_price": 74.45,
+      "prev_date": "2026-12-11",
       "ph_ean": "6932554487522",
-      "rating": 4.9
+      "rating": 4.9,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Leatherman",
@@ -410,7 +418,9 @@
       "ph_ean": "0037447202957",
       "rating": 4.4,
       "prev_price": 89.0,
-      "prev_date": "2026-11-29"
+      "prev_date": "2026-11-29",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "LEGO",
@@ -491,12 +501,14 @@
       "ph_ean": "5702018063583",
       "prev_price": 57.99,
       "prev_date": "2026-12-09",
-      "rating": 4.9
+      "rating": 4.9,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Xbox",
       "name": "Draadloze Controller Carbon Zwart",
-      "price": 60.0,
+      "price": 60.99,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,2 van 5",
@@ -565,14 +577,16 @@
         "2026-12-08": 59.0,
         "2026-12-09": 59.99,
         "2026-12-10": 58.99,
-        "2026-12-11": 60.0
+        "2026-12-11": 60.99
       },
       "low_price": 58.0,
       "synced": "2026-12-11",
-      "prev_price": 58.99,
-      "prev_date": "2026-12-10",
+      "prev_price": 60.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "0889842611595",
-      "rating": 4.2
+      "rating": 4.2,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Paco Rabanne",
@@ -653,7 +667,9 @@
       "prev_price": 78.99,
       "prev_date": "2026-12-06",
       "ph_ean": "3349668678099",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Weber",
@@ -734,7 +750,9 @@
       "prev_price": 74.99,
       "prev_date": "2026-12-10",
       "ph_ean": "0077924003134",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Beurer",
@@ -815,7 +833,9 @@
       "prev_price": 54.99,
       "prev_date": "2026-12-06",
       "ph_ean": "4211125650032",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

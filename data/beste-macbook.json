@@ -23,10 +23,10 @@
     {
       "brand": "Apple",
       "name": "MacBook Air 13 M5 (2026)",
-      "price": 1349.0,
+      "price": 1275.0,
       "score": 9.4,
       "label": "Beste keuze",
-      "reviews": "bol-score 4,7 van 5",
+      "reviews": "bol-score 4,8 van 5",
       "oneliner": "De beste balans tussen snelheid, accuduur en gewicht.",
       "specs": {
         "Scherm": "13,6 inch",
@@ -48,7 +48,7 @@
       "ideal": "Studenten en thuiswerkers die één laptop willen die alles aankan en jaren meegaat.",
       "text": "De MacBook Air 13 met M5-chip is sinds maart 2026 het nieuwe middelpunt van de laptoplijn van Apple. De M5 heeft een 10-core CPU en is volgens Apple tot 30 procent sneller dan de M4 bij AI-taken en beeldbewerking. In deze uitvoering krijg je 16 GB werkgeheugen en 512 GB opslag, wat ruim genoeg is voor jarenlang studeren, kantoorwerk, Lightroom en lichte videomontage. Het 13,6 inch Liquid Retina-scherm haalt 500 nits en de behuizing weegt 1,24 kilo bij een dikte van 11,3 millimeter.\n\nApple belooft tot 18 uur accuduur en gebruikers melden dat een volle werkdag met browser, Teams en Office makkelijk haalbaar is zonder lader. De laptop heeft geen ventilator en blijft dus altijd stil. Kopers prijzen het toetsenbord, de 12MP-camera met Center Stage en de twee Thunderbolt 4-poorten plus MagSafe. Het grootste bezwaar is de meerprijs van ongeveer 450 euro ten opzichte van de oudere Air met M2. Wie de laptop lang wil gebruiken, heeft wel veel aan het dubbele werkgeheugen en de grotere opslag.",
       "ean": "0195950688818",
-      "bol_title": "Apple MacBook Air (2026) 13.6 inch - M5 - 16 GB - 512 GB - Sterrenlicht",
+      "bol_title": "Apple MacBook Air (2026) 13.6 inch - M5 - 16 GB - 512 GB - Sterrenlicht-QWERTY",
       "url": "https://www.bol.com/nl/nl/p/apple-macbook-air-13-m5-16-gb-512-gb-sterrenlicht/9300000266631363/",
       "image": "https://media.s-bol.com/B3MwqpDjKQyk/w0gP3Zz/550x334.jpg",
       "synced": "2026-12-11",
@@ -107,13 +107,15 @@
         "2026-12-08": 1275.0,
         "2026-12-09": 1349.0,
         "2026-12-10": 1349.0,
-        "2026-12-11": 1349.0
+        "2026-12-11": 1275.0
       },
       "low_price": 1245.0,
-      "prev_price": 1275.0,
-      "prev_date": "2026-12-08",
+      "prev_price": 1349.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "0195950688818",
-      "rating": 4.7
+      "rating": 4.8,
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Apple",
@@ -209,7 +211,9 @@
       "prev_price": 768.0,
       "prev_date": "2026-12-10",
       "ph_ean": "0195950850888",
-      "rating": 4.9
+      "rating": 4.9,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Apple",
@@ -304,12 +308,14 @@
       "prev_price": 1599.0,
       "prev_date": "2026-12-10",
       "ph_ean": "0195950695694",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 20:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Apple",
       "name": "MacBook Pro 14 M5",
-      "price": 2137.19,
+      "price": 2099.0,
       "score": 9.1,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -381,19 +387,21 @@
         "2026-12-08": 2099.0,
         "2026-12-09": 2099.0,
         "2026-12-10": 2099.0,
-        "2026-12-11": 2137.19
+        "2026-12-11": 2099.0
       },
       "low_price": 1999.0,
       "synced": "2026-12-11",
-      "prev_price": 2099.0,
-      "prev_date": "2026-12-10",
+      "prev_price": 2137.19,
+      "prev_date": "2026-12-11",
       "ph_ean": "0195950490893",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 20:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Apple",
       "name": "MacBook Pro 14 M5 Pro",
-      "price": 2861.0,
+      "price": 2828.99,
       "score": 9.0,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -477,18 +485,20 @@
         "2026-12-08": 2833.05,
         "2026-12-09": 2836.18,
         "2026-12-10": 2860.11,
-        "2026-12-11": 2861.0
+        "2026-12-11": 2828.99
       },
       "low_price": 2693.63,
-      "prev_price": 2860.11,
-      "prev_date": "2026-12-10",
+      "prev_price": 2861.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "0195950718690",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Uiterlijk 14 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Apple",
       "name": "MacBook Pro 14 M5 Max",
-      "price": 4548.0,
+      "price": 4529.0,
       "score": 9.3,
       "label": "Beste premium",
       "reviews": "bol-score 5,0 van 5",
@@ -573,13 +583,15 @@
         "2026-12-08": 4548.0,
         "2026-12-09": 4548.0,
         "2026-12-10": 4548.0,
-        "2026-12-11": 4548.0
+        "2026-12-11": 4529.0
       },
       "low_price": 4529.0,
-      "prev_price": 4529.0,
-      "prev_date": "2026-12-06",
+      "prev_price": 4548.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "0195950718225",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Apple",
@@ -618,7 +630,9 @@
       "low_price": 889.0,
       "ph_ean": "0194253081371",
       "rating": 4.8,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Apple",
@@ -703,12 +717,14 @@
       },
       "low_price": 1929.0,
       "ph_ean": "0195949894121",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Apple",
       "name": "MacBook Pro 16 M5 Pro",
-      "price": 3238.8,
+      "price": 3199.0,
       "score": 8.9,
       "label": null,
       "reviews": "",
@@ -769,12 +785,14 @@
         "2026-12-08": 3199.0,
         "2026-12-09": 3199.0,
         "2026-12-10": 3199.0,
-        "2026-12-11": 3238.8
+        "2026-12-11": 3199.0
       },
       "low_price": 3099.0,
-      "prev_price": 3199.0,
-      "prev_date": "2026-12-10",
-      "ph_ean": "0195950714760"
+      "prev_price": 3238.8,
+      "prev_date": "2026-12-11",
+      "ph_ean": "0195950714760",
+      "levering": "Op voorraad. Voor 20:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Apple",
@@ -871,7 +889,9 @@
       "prev_price": 2599.0,
       "prev_date": "2026-10-26",
       "ph_ean": "0195949869624",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 16:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

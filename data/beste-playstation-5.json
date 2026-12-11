@@ -70,7 +70,9 @@
       "rating": 4.9,
       "synced": "2026-12-11",
       "prev_price": 309.0,
-      "prev_date": "2026-12-09"
+      "prev_date": "2026-12-09",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Sony",
@@ -130,12 +132,14 @@
       "ph_ean": "0711719827597",
       "synced": "2026-12-11",
       "prev_price": 73.29,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Sony",
       "name": "INZONE H9 II draadloze gaming headset",
-      "price": 195.0,
+      "price": 186.0,
       "score": 8.8,
       "label": "Beste premium",
       "reviews": "bol-score 4,5 van 5",
@@ -184,13 +188,15 @@
         "2026-12-08": 186.0,
         "2026-12-09": 205.0,
         "2026-12-10": 195.0,
-        "2026-12-11": 195.0
+        "2026-12-11": 186.0
       },
       "low_price": 169.0,
       "ph_ean": "4548736170964",
       "synced": "2026-12-11",
-      "prev_price": 205.0,
-      "prev_date": "2026-12-09"
+      "prev_price": 195.0,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Sony",
@@ -253,7 +259,9 @@
       "ph_ean": "0711719454298",
       "synced": "2026-12-11",
       "prev_price": 430.99,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Sony",
@@ -312,7 +320,9 @@
       },
       "low_price": 99.99,
       "ph_ean": "0711719071273",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Sony",
@@ -371,12 +381,14 @@
       "rating": 4.3,
       "synced": "2026-12-11",
       "prev_price": 262.0,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Sony",
       "name": "PlayStation 5 Disc Drive",
-      "price": 87.99,
+      "price": 95.0,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 4,8 van 5",
@@ -427,13 +439,15 @@
         "2026-12-08": 93.99,
         "2026-12-09": 87.99,
         "2026-12-10": 87.99,
-        "2026-12-11": 87.99
+        "2026-12-11": 95.0
       },
       "low_price": 87.99,
       "ph_ean": "0711719580799",
       "synced": "2026-12-11",
-      "prev_price": 93.99,
-      "prev_date": "2026-12-08"
+      "prev_price": 87.99,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "PowerA",
@@ -471,12 +485,14 @@
       "low_price": 26.99,
       "ph_ean": "0617885027987",
       "rating": 4.9,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Sony",
       "name": "DualSense Edge draadloze controller",
-      "price": 202.0,
+      "price": 199.99,
       "score": 7.9,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -521,11 +537,13 @@
         "2026-12-08": 174.0,
         "2026-12-09": 174.0,
         "2026-12-10": 174.0,
-        "2026-12-11": 202.0
+        "2026-12-11": 199.99
       },
       "low_price": 174.0,
-      "prev_price": 174.0,
-      "prev_date": "2026-12-10"
+      "prev_price": 202.0,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Sony",
@@ -584,7 +602,9 @@
       },
       "low_price": 59.99,
       "ph_ean": "0711719567929",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

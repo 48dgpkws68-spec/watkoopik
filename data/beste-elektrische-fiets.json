@@ -113,7 +113,9 @@
       "prev_price": 1199.0,
       "prev_date": "2026-12-07",
       "ph_ean": "4262508280001",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Rabeneick",
@@ -208,7 +210,9 @@
       "low_price": 1329.0,
       "prev_price": 1399.0,
       "prev_date": "2026-12-07",
-      "ph_ean": "4262508280056"
+      "ph_ean": "4262508280056",
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "SAXXX",
@@ -246,7 +250,9 @@
       },
       "low_price": 1069.99,
       "ph_ean": "4260416585171",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Watt",
@@ -341,7 +347,9 @@
       "prev_price": 1350.0,
       "prev_date": "2026-11-14",
       "ph_ean": "8719327531853",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "ENGWE",
@@ -436,12 +444,14 @@
       "ph_ean": "0765026515142",
       "prev_price": 1299.0,
       "prev_date": "2026-12-03",
-      "rating": 4.0
+      "rating": 4.0,
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "TTGO",
       "name": "C3 28 inch",
-      "price": 899.0,
+      "price": 939.0,
       "score": 8.6,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 5,0 van 5",
@@ -500,14 +510,16 @@
         "2026-12-08": 899.0,
         "2026-12-09": 899.0,
         "2026-12-10": 899.0,
-        "2026-12-11": 899.0
+        "2026-12-11": 939.0
       },
       "low_price": 876.53,
       "synced": "2026-12-11",
       "ph_ean": "0762740023861",
       "rating": 5.0,
-      "prev_price": 876.53,
-      "prev_date": "2026-11-30"
+      "prev_price": 899.0,
+      "prev_date": "2026-12-11",
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Saxonette",
@@ -599,7 +611,9 @@
         "2026-12-11": 899.0
       },
       "low_price": 899.0,
-      "ph_ean": "4260416588301"
+      "ph_ean": "4260416588301",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Fafrees",
@@ -694,7 +708,9 @@
       "prev_price": 740.02,
       "prev_date": "2026-11-30",
       "ph_ean": "6978962178393",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Touroll",
@@ -789,7 +805,9 @@
       "prev_price": 662.02,
       "prev_date": "2026-11-30",
       "ph_ean": "5010065301658",
-      "rating": 3.7
+      "rating": 3.7,
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Hitway",
@@ -827,7 +845,9 @@
       "low_price": 699.99,
       "ph_ean": "8721161749714",
       "rating": 4.6,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

@@ -22,7 +22,7 @@
     {
       "brand": "Beurer",
       "name": "TL 45 Perfect Day",
-      "price": 99.99,
+      "price": 89.99,
       "score": 9.1,
       "label": "Beste keuze",
       "reviews": "bol-score 4,5 van 5",
@@ -107,18 +107,20 @@
         "2026-12-08": 95.95,
         "2026-12-09": 99.99,
         "2026-12-10": 99.99,
-        "2026-12-11": 99.99
+        "2026-12-11": 89.99
       },
       "low_price": 76.99,
-      "prev_price": 95.95,
-      "prev_date": "2026-12-08",
+      "prev_price": 99.99,
+      "prev_date": "2026-12-11",
       "ph_ean": "4211125608132",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Beurer",
       "name": "TL 30",
-      "price": 37.99,
+      "price": 49.89,
       "score": 8.7,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,5 van 5",
@@ -203,13 +205,15 @@
         "2026-12-08": 37.99,
         "2026-12-09": 37.99,
         "2026-12-10": 37.99,
-        "2026-12-11": 37.99
+        "2026-12-11": 49.89
       },
       "low_price": 35.0,
-      "prev_price": 50.7,
-      "prev_date": "2026-12-06",
+      "prev_price": 37.99,
+      "prev_date": "2026-12-11",
       "ph_ean": "4211125608057",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Beurer",
@@ -305,7 +309,9 @@
       "prev_price": 150.0,
       "prev_date": "2026-12-07",
       "ph_ean": "6970229250316",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Beurer",
@@ -400,7 +406,9 @@
       "prev_price": 120.0,
       "prev_date": "2026-12-06",
       "ph_ean": "6970229250293",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Beurer",
@@ -495,7 +503,9 @@
       "prev_price": 62.95,
       "prev_date": "2026-12-08",
       "ph_ean": "6970229250545",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Beurer",
@@ -590,7 +600,9 @@
       "prev_price": 66.99,
       "prev_date": "2026-11-18",
       "ph_ean": "4211125608156",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Lumie",
@@ -674,7 +686,9 @@
       "ph_ean": "5060006628733",
       "rating": 5.0,
       "prev_price": 99.0,
-      "prev_date": "2026-12-09"
+      "prev_date": "2026-12-09",
+      "levering": "Op voorraad. Voor 16:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Beurer",
@@ -769,7 +783,9 @@
       "prev_price": 99.99,
       "prev_date": "2026-12-06",
       "ph_ean": "4211125608354",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "BrellaVio",
@@ -864,7 +880,9 @@
       "prev_price": 79.95,
       "prev_date": "2026-12-06",
       "ph_ean": "8720726208383",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "ROGI",
@@ -937,7 +955,9 @@
       "prev_price": 34.95,
       "prev_date": "2026-12-06",
       "ph_ean": "8720892123848",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

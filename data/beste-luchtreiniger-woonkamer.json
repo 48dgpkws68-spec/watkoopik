@@ -91,7 +91,9 @@
       "rating": 4.6,
       "synced": "2026-12-11",
       "prev_price": 349.99,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
@@ -154,7 +156,9 @@
       "rating": 4.7,
       "synced": "2026-12-11",
       "prev_price": 274.0,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Duux",
@@ -215,7 +219,9 @@
       "ph_ean": "8716164992243",
       "synced": "2026-12-11",
       "prev_price": 159.0,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Levoit",
@@ -270,7 +276,9 @@
         "2026-12-11": 399.0
       },
       "low_price": 399.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "6 dagen",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Xiaomi",
@@ -331,7 +339,9 @@
       "low_price": 349.0,
       "ph_ean": "6934177793394",
       "rating": 5.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Coway",
@@ -394,7 +404,9 @@
       "rating": 4.6,
       "synced": "2026-12-11",
       "prev_price": 159.99,
-      "prev_date": "2026-11-19"
+      "prev_date": "2026-11-19",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Rolfstone",
@@ -456,7 +468,9 @@
       "rating": 4.5,
       "synced": "2026-12-11",
       "prev_price": 219.0,
-      "prev_date": "2026-11-30"
+      "prev_date": "2026-11-30",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
@@ -495,12 +509,14 @@
       "low_price": 189.0,
       "ph_ean": "8720389064678",
       "rating": 4.6,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Xiaomi",
       "name": "Smart Air Purifier 4 Pro",
-      "price": 263.73,
+      "price": 262.94,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 4,4 van 5",
@@ -550,14 +566,16 @@
         "2026-12-08": 269.97,
         "2026-12-09": 263.09,
         "2026-12-10": 263.64,
-        "2026-12-11": 263.73
+        "2026-12-11": 262.94
       },
       "low_price": 219.0,
       "ph_ean": "6934177743665",
       "rating": 4.4,
       "synced": "2026-12-11",
-      "prev_price": 263.64,
-      "prev_date": "2026-12-10"
+      "prev_price": 263.73,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Rowenta",
@@ -617,7 +635,9 @@
       "low_price": 139.99,
       "ph_ean": "3121047260800",
       "rating": 4.2,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

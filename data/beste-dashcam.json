@@ -113,7 +113,9 @@
       "ph_ean": "6972147073282",
       "rating": 4.7,
       "prev_price": 209.95,
-      "prev_date": "2026-11-30"
+      "prev_date": "2026-11-30",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "70mai",
@@ -151,7 +153,9 @@
       },
       "low_price": 129.0,
       "ph_ean": "6971669786380",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "BlackVue",
@@ -247,7 +251,9 @@
       "prev_price": 639.0,
       "prev_date": "2026-12-03",
       "ph_ean": "8800275802482",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "VIOFO",
@@ -342,12 +348,14 @@
       "ph_ean": "6972147073268",
       "rating": 5.0,
       "prev_price": 183.95,
-      "prev_date": "2026-12-01"
+      "prev_date": "2026-12-01",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Garmin",
       "name": "Dash Cam X310",
-      "price": 288.95,
+      "price": 270.75,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 4,0 van 5",
@@ -432,13 +440,15 @@
         "2026-12-08": 289.0,
         "2026-12-09": 289.0,
         "2026-12-10": 289.0,
-        "2026-12-11": 288.95
+        "2026-12-11": 270.75
       },
-      "low_price": 285.0,
-      "prev_price": 289.0,
-      "prev_date": "2026-12-10",
+      "low_price": 270.75,
+      "prev_price": 288.95,
+      "prev_date": "2026-12-11",
       "ph_ean": "0753759317454",
-      "rating": 4.0
+      "rating": 4.0,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "70mai",
@@ -534,7 +544,9 @@
       "prev_price": 157.13,
       "prev_date": "2026-10-21",
       "ph_ean": "6971669782740",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Garmin",
@@ -630,7 +642,9 @@
       "prev_price": 116.0,
       "prev_date": "2026-12-05",
       "ph_ean": "0753759334550",
-      "rating": 3.9
+      "rating": 3.9,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Nextbase",
@@ -726,7 +740,9 @@
       "prev_price": 242.25,
       "prev_date": "2026-12-10",
       "ph_ean": "5060384255729",
-      "rating": 3.8
+      "rating": 3.8,
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "VIOFO",
@@ -822,7 +838,9 @@
       "ph_ean": "6972147072957",
       "rating": 4.4,
       "prev_price": 116.0,
-      "prev_date": "2026-11-30"
+      "prev_date": "2026-11-30",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "AZDome",
@@ -888,7 +906,9 @@
       "ph_ean": "6973888261808",
       "synced": "2026-12-11",
       "prev_price": 44.99,
-      "prev_date": "2026-11-30"
+      "prev_date": "2026-11-30",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

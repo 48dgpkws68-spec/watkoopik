@@ -113,7 +113,9 @@
       "prev_price": 99.0,
       "prev_date": "2026-12-09",
       "ph_ean": "0073950336802",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips Sonicare",
@@ -208,7 +210,9 @@
       "ph_ean": "8720689011044",
       "prev_price": 78.0,
       "prev_date": "2026-12-10",
-      "rating": 4.2
+      "rating": 4.2,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Waterpik",
@@ -303,7 +307,9 @@
       "prev_price": 63.0,
       "prev_date": "2026-12-02",
       "ph_ean": "0073950342605",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips Sonicare",
@@ -398,7 +404,9 @@
       "prev_price": 193.6,
       "prev_date": "2026-12-10",
       "ph_ean": "8720689017084",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips Sonicare",
@@ -493,7 +501,9 @@
       "prev_price": 89.97,
       "prev_date": "2026-11-05",
       "ph_ean": "8710103953890",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Waterpik",
@@ -588,12 +598,14 @@
       "prev_price": 95.0,
       "prev_date": "2026-12-06",
       "ph_ean": "0073950320436",
-      "rating": 4.0
+      "rating": 4.0,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Oral-B",
       "name": "OxyJet Health Center",
-      "price": 65.84,
+      "price": 59.0,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,1 van 5",
@@ -677,13 +689,15 @@
         "2026-12-08": 58.41,
         "2026-12-09": 62.95,
         "2026-12-10": 58.41,
-        "2026-12-11": 65.84
+        "2026-12-11": 59.0
       },
       "low_price": 54.85,
-      "prev_price": 58.41,
-      "prev_date": "2026-12-10",
+      "prev_price": 65.84,
+      "prev_date": "2026-12-11",
       "ph_ean": "8006540841396",
-      "rating": 4.1
+      "rating": 4.1,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
@@ -738,12 +752,14 @@
       },
       "low_price": 47.99,
       "prev_price": 60.4,
-      "prev_date": "2026-12-08"
+      "prev_date": "2026-12-08",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Oral-B",
       "name": "AquaCare 4",
-      "price": 63.99,
+      "price": 77.99,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 3,2 van 5",
@@ -827,13 +843,15 @@
         "2026-12-08": 63.99,
         "2026-12-09": 63.99,
         "2026-12-10": 63.99,
-        "2026-12-11": 63.99
+        "2026-12-11": 77.99
       },
       "low_price": 63.99,
-      "prev_price": 64.74,
-      "prev_date": "2026-12-06",
+      "prev_price": 63.99,
+      "prev_date": "2026-12-11",
       "ph_ean": "4210201436409",
-      "rating": 3.2
+      "rating": 3.2,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bintoi",
@@ -928,7 +946,9 @@
       "prev_price": 36.95,
       "prev_date": "2026-12-07",
       "ph_ean": "5419980162519",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

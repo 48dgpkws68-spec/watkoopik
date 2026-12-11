@@ -24,7 +24,7 @@
     {
       "brand": "Ninja",
       "name": "Foodi 4-in-1 DualZone Airfryer AF200EU 7,6 l",
-      "price": 133.65,
+      "price": 135.0,
       "score": 9.3,
       "label": "Beste keuze",
       "oneliner": "Twee lades, twee gerechten tegelijk klaar.",
@@ -84,14 +84,16 @@
         "2026-12-08": 142.0,
         "2026-12-09": 142.0,
         "2026-12-10": 139.0,
-        "2026-12-11": 133.65
+        "2026-12-11": 135.0
       },
       "low_price": 133.58,
       "synced": "2026-12-11",
-      "prev_price": 139.0,
-      "prev_date": "2026-12-10",
+      "prev_price": 133.65,
+      "prev_date": "2026-12-11",
       "ph_ean": "0622356320450",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
@@ -146,7 +148,9 @@
       "ph_ean": "8720389033827",
       "synced": "2026-12-11",
       "prev_price": 77.3,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "SMEG",
@@ -233,7 +237,9 @@
       "prev_price": 133.27,
       "prev_date": "2026-12-06",
       "ph_ean": "8017709227852",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Krups",
@@ -300,7 +306,9 @@
       "synced": "2026-12-11",
       "prev_price": 86.0,
       "prev_date": "2026-12-10",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "MEATER",
@@ -354,7 +362,9 @@
         "2026-12-11": 99.0
       },
       "low_price": 99.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Braun",
@@ -441,7 +451,9 @@
       "ph_ean": "8021098003980",
       "rating": 4.7,
       "prev_price": 67.99,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Ninja",
@@ -528,7 +540,9 @@
       "prev_price": 80.0,
       "prev_date": "2026-12-10",
       "ph_ean": "0622356239769",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "ProfiCook",
@@ -615,7 +629,9 @@
       "ph_ean": "4006160111224",
       "prev_price": 82.95,
       "prev_date": "2026-12-07",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "KitchenAid",
@@ -702,7 +718,9 @@
       "ph_ean": "5413184160326",
       "rating": 4.6,
       "prev_price": 143.0,
-      "prev_date": "2026-12-01"
+      "prev_date": "2026-12-01",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
@@ -740,7 +758,9 @@
       "low_price": 79.0,
       "ph_ean": "8720389035647",
       "rating": 4.3,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

@@ -105,12 +105,14 @@
       "prev_price": 261.59,
       "prev_date": "2026-11-04",
       "ph_ean": "8711238457086",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Eurom",
       "name": "Sani-Towel WiFi 90 x 50 cm 600 W",
-      "price": 193.7,
+      "price": 194.8,
       "score": 8.8,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 3,6 van 5",
@@ -179,14 +181,16 @@
         "2026-12-08": 212.1,
         "2026-12-09": 189.9,
         "2026-12-10": 191.7,
-        "2026-12-11": 193.7
+        "2026-12-11": 194.8
       },
       "low_price": 169.39,
       "synced": "2026-12-11",
-      "prev_price": 191.7,
-      "prev_date": "2026-12-10",
+      "prev_price": 193.7,
+      "prev_date": "2026-12-11",
       "ph_ean": "8713415352627",
-      "rating": 3.6
+      "rating": 3.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Go by Van Marcke",
@@ -265,7 +269,9 @@
       },
       "low_price": 649.0,
       "synced": "2026-12-11",
-      "ph_ean": "3410538511294"
+      "ph_ean": "3410538511294",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Zehnder",
@@ -315,7 +321,9 @@
       },
       "low_price": 243.09,
       "ph_ean": "7613367204597",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "EMKE",
@@ -353,7 +361,9 @@
       "low_price": 195.99,
       "ph_ean": "4260684695435",
       "rating": 5.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 22 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "EMKE",
@@ -432,7 +442,9 @@
       "low_price": 169.99,
       "synced": "2026-12-11",
       "ph_ean": "4260684693424",
-      "rating": 4.0
+      "rating": 4.0,
+      "levering": "Uiterlijk 22 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Eurom",
@@ -469,7 +481,9 @@
       "low_price": 241.99,
       "ph_ean": "8713415352702",
       "rating": 3.6,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 18:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "BELRAD",
@@ -550,7 +564,9 @@
       "prev_price": 507.0,
       "prev_date": "2026-12-10",
       "ph_ean": "5404029157694",
-      "rating": 2.5
+      "rating": 2.5,
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "COSTWAY",
@@ -602,7 +618,9 @@
       "ph_ean": "0015706681828",
       "synced": "2026-12-11",
       "prev_price": 74.99,
-      "prev_date": "2026-12-05"
+      "prev_date": "2026-12-05",
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "ITRONIQ",
@@ -680,7 +698,9 @@
       },
       "low_price": 99.0,
       "synced": "2026-12-11",
-      "ph_ean": "8721586095670"
+      "ph_ean": "8721586095670",
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

@@ -25,7 +25,7 @@
       "price": 899.0,
       "score": 9.3,
       "label": "Beste keuze",
-      "reviews": "bol-score 4,4 van 5",
+      "reviews": "bol-score 4,5 van 5",
       "oneliner": "Breed loopvlak en 18 km/u voor een scherpe prijs.",
       "specs": {
         "Snelheid": "1 tot 18 km/u",
@@ -56,8 +56,10 @@
       },
       "low_price": 899.0,
       "ph_ean": "8719689982454",
-      "rating": 4.4,
-      "synced": "2026-12-11"
+      "rating": 4.5,
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Focus Fitness",
@@ -97,7 +99,9 @@
       "low_price": 849.0,
       "ph_ean": "8718627097571",
       "rating": 4.4,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Focus Fitness",
@@ -137,7 +141,9 @@
       "low_price": 799.0,
       "ph_ean": "8718627090473",
       "rating": 4.4,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Flow Fitness",
@@ -176,7 +182,9 @@
       "low_price": 899.0,
       "ph_ean": "8721531102521",
       "rating": 4.5,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "AJ-Sports",
@@ -215,7 +223,9 @@
       "low_price": 699.99,
       "ph_ean": "8721225881701",
       "rating": 4.7,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "VirtuFit",
@@ -223,7 +233,7 @@
       "price": 649.0,
       "score": 8.7,
       "label": null,
-      "reviews": "bol-score 4,4 van 5",
+      "reviews": "bol-score 4,5 van 5",
       "oneliner": "Degelijke allrounder met 16 km/u en FlexSense-demping.",
       "specs": {
         "Snelheid": "1 tot 16 km/u",
@@ -253,8 +263,10 @@
       },
       "low_price": 649.0,
       "ph_ean": "8719128728865",
-      "rating": 4.4,
-      "synced": "2026-12-11"
+      "rating": 4.5,
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Focus Fitness",
@@ -293,7 +305,9 @@
       "low_price": 599.0,
       "ph_ean": "8718627090466",
       "rating": 4.4,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "KingSmith",
@@ -332,15 +346,17 @@
       "low_price": 899.0,
       "ph_ean": "8719925050213",
       "rating": 5.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "VirtuFit",
       "name": "TR90i",
-      "price": 539.0,
+      "price": 549.0,
       "score": 8.3,
       "label": null,
-      "reviews": "bol-score 4,4 van 5",
+      "reviews": "bol-score 4,5 van 5",
       "oneliner": "Goedkoopste VirtuFit met 16 km/u en 15% helling.",
       "specs": {
         "Snelheid": "0,8 tot 16 km/u",
@@ -366,12 +382,16 @@
       "image": "https://media.s-bol.com/NwMLqONv1DLK/JZxzDzD/550x457.jpg",
       "ph": {
         "2026-12-10": 539.0,
-        "2026-12-11": 539.0
+        "2026-12-11": 549.0
       },
       "low_price": 539.0,
       "ph_ean": "8719325758603",
-      "rating": 4.4,
-      "synced": "2026-12-11"
+      "rating": 4.5,
+      "synced": "2026-12-11",
+      "prev_price": 539.0,
+      "prev_date": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Focus Fitness",
@@ -410,7 +430,9 @@
       "low_price": 549.0,
       "ph_ean": "8718627097557",
       "rating": 4.4,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

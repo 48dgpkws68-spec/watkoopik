@@ -24,7 +24,7 @@
     {
       "brand": "JBL",
       "name": "Flip 7 bluetooth speaker",
-      "price": 104.0,
+      "price": 106.0,
       "score": 9.3,
       "label": "Beste keuze",
       "reviews": "bol-score 4,7 van 5",
@@ -90,19 +90,21 @@
         "2026-12-08": 106.0,
         "2026-12-09": 106.0,
         "2026-12-10": 104.0,
-        "2026-12-11": 104.0
+        "2026-12-11": 106.0
       },
       "low_price": 104.0,
       "synced": "2026-12-11",
       "ph_ean": "1200130019272",
       "rating": 4.7,
-      "prev_price": 106.0,
-      "prev_date": "2026-12-09"
+      "prev_price": 104.0,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
       "name": "OneBlade Pro 360 Face + Body (20 lengtestanden)",
-      "price": 54.99,
+      "price": 44.99,
       "score": 9.0,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,3 van 5",
@@ -168,14 +170,16 @@
         "2026-12-08": 54.99,
         "2026-12-09": 54.99,
         "2026-12-10": 54.99,
-        "2026-12-11": 54.99
+        "2026-12-11": 44.99
       },
-      "low_price": 54.99,
+      "low_price": 44.99,
       "synced": "2026-12-11",
-      "prev_price": 69.0,
-      "prev_date": "2026-12-06",
+      "prev_price": 54.99,
+      "prev_date": "2026-12-11",
       "ph_ean": "8720689027342",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Garmin",
@@ -229,7 +233,9 @@
       "rating": 4.6,
       "synced": "2026-12-11",
       "prev_price": 179.0,
-      "prev_date": "2026-12-09"
+      "prev_date": "2026-12-09",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Sony",
@@ -305,7 +311,9 @@
       "prev_price": 70.89,
       "prev_date": "2026-12-09",
       "ph_ean": "4548736142428",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "MEATER",
@@ -359,7 +367,9 @@
         "2026-12-11": 99.0
       },
       "low_price": 99.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "LEGO",
@@ -437,7 +447,9 @@
       "prev_price": 149.49,
       "prev_date": "2026-12-01",
       "ph_ean": "5702017816296",
-      "rating": 4.9
+      "rating": 4.9,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Rituals",
@@ -515,7 +527,9 @@
       "prev_price": 52.5,
       "prev_date": "2026-11-27",
       "ph_ean": "8719134100105",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Stanley",
@@ -593,7 +607,9 @@
       "prev_price": 43.99,
       "prev_date": "2026-12-01",
       "ph_ean": "1200185004612",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Victorinox",
@@ -671,7 +687,9 @@
       "ph_ean": "7611160100283",
       "rating": 4.7,
       "prev_price": 34.28,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Whisiskey",
@@ -749,7 +767,9 @@
       "ph_ean": "8720174772429",
       "prev_price": 29.99,
       "prev_date": "2026-12-07",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

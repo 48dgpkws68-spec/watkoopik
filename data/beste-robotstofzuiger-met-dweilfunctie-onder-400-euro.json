@@ -33,7 +33,7 @@
     {
       "brand": "Ecovacs",
       "name": "Deebot T50 Omni Gen3",
-      "price": 349.95,
+      "price": 327.42,
       "score": 9.2,
       "label": "Beste keuze",
       "ean": "6979463770543",
@@ -71,14 +71,16 @@
         "2026-12-08": 329.11,
         "2026-12-09": 327.54,
         "2026-12-10": 327.42,
-        "2026-12-11": 349.95
+        "2026-12-11": 327.42
       },
       "low_price": 314.99,
       "ph_ean": "6979463770543",
       "rating": 5.0,
       "synced": "2026-12-11",
-      "prev_price": 327.42,
-      "prev_date": "2026-12-10"
+      "prev_price": 349.95,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Dreame",
@@ -125,7 +127,9 @@
         "2026-12-11": 399.0
       },
       "low_price": 399.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "MOVA",
@@ -174,7 +178,9 @@
       "rating": 4.7,
       "synced": "2026-12-11",
       "prev_price": 279.0,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Ecovacs",
@@ -223,7 +229,9 @@
       "rating": 3.9,
       "synced": "2026-12-11",
       "prev_price": 335.0,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Xiaomi",
@@ -272,7 +280,9 @@
       "low_price": 379.95,
       "synced": "2026-12-11",
       "prev_price": 379.99,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Roborock",
@@ -321,7 +331,9 @@
       "low_price": 359.0,
       "synced": "2026-12-11",
       "prev_price": 389.0,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Dreame",
@@ -370,12 +382,14 @@
       "low_price": 289.0,
       "synced": "2026-12-11",
       "prev_price": 299.0,
-      "prev_date": "2026-12-08"
+      "prev_date": "2026-12-08",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Ecovacs",
       "name": "Deebot T30e Omni",
-      "price": 289.95,
+      "price": 287.0,
       "score": 8.3,
       "label": null,
       "ean": "6979463770871",
@@ -410,14 +424,16 @@
         "2026-12-08": 279.0,
         "2026-12-09": 297.0,
         "2026-12-10": 297.0,
-        "2026-12-11": 289.95
+        "2026-12-11": 287.0
       },
       "low_price": 243.99,
       "ph_ean": "6979463770871",
       "synced": "2026-12-11",
-      "prev_price": 297.0,
-      "prev_date": "2026-12-10",
-      "rating": 5.0
+      "prev_price": 289.95,
+      "prev_date": "2026-12-11",
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Roborock",
@@ -465,7 +481,9 @@
       "search": "Roborock Q10 S5+",
       "score": 8.1,
       "prev_price": 309.0,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "MOVA",
@@ -511,7 +529,9 @@
       "low_price": 249.0,
       "ph_ean": "6976233679983",
       "rating": 4.7,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

@@ -70,7 +70,9 @@
       "rating": 4.3,
       "synced": "2026-12-11",
       "prev_price": 122.55,
-      "prev_date": "2026-12-02"
+      "prev_date": "2026-12-02",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Royal Christmas",
@@ -120,7 +122,9 @@
       "rating": 5.0,
       "synced": "2026-12-11",
       "prev_price": 199.0,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Merkloos",
@@ -169,7 +173,9 @@
       "rating": 4.4,
       "synced": "2026-12-11",
       "prev_price": 89.9,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "HOOMstyle",
@@ -218,7 +224,9 @@
       "rating": 4.2,
       "synced": "2026-12-11",
       "prev_price": 189.0,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Merkloos",
@@ -259,7 +267,9 @@
       "low_price": 104.8,
       "synced": "2026-12-11",
       "prev_price": 106.0,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "COSTWAY",
@@ -268,7 +278,7 @@
       "ean": "0602226110053",
       "score": 8.3,
       "label": null,
-      "reviews": "bol-score 3,6 van 5",
+      "reviews": "bol-score 3,4 van 5",
       "oneliner": "Smalle potloodboom met sneeuweffect en 250 warmwitte leds.",
       "specs": {
         "Hoogte": "210 cm",
@@ -305,10 +315,12 @@
       },
       "low_price": 70.46,
       "ph_ean": "0602226110053",
-      "rating": 3.6,
+      "rating": 3.4,
       "synced": "2026-12-11",
       "prev_price": 79.99,
-      "prev_date": "2026-12-05"
+      "prev_date": "2026-12-05",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "vidaXL",
@@ -355,7 +367,9 @@
       "low_price": 79.99,
       "ph_ean": "8720286498446",
       "rating": 5.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Zenzee",
@@ -402,7 +416,9 @@
       "low_price": 64.99,
       "ph_ean": "6090437039036",
       "rating": 4.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Merkloos",
@@ -451,7 +467,9 @@
       "rating": 4.5,
       "synced": "2026-12-11",
       "prev_price": 59.9,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Merkloos",
@@ -497,7 +515,9 @@
       },
       "low_price": 219.0,
       "ph_ean": "8721632740547",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

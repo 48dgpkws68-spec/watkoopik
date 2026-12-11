@@ -127,7 +127,9 @@
       "low_price": 219.95,
       "ph_ean": "4000863085004",
       "rating": 5.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Cool Cotton",
@@ -172,7 +174,9 @@
       "low_price": 64.95,
       "ph_ean": "8720256479031",
       "rating": 4.7,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "KOALA HUG",
@@ -217,7 +221,9 @@
       "low_price": 489.0,
       "ph_ean": "8720726762021",
       "rating": 5.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "6 dagen",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Ten Cate",
@@ -262,7 +268,9 @@
       "low_price": 239.95,
       "ph_ean": "8718734723059",
       "rating": 5.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Slaapspeciaal",
@@ -309,7 +317,9 @@
       "rating": 4.6,
       "synced": "2026-12-11",
       "prev_price": 97.49,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Terschellinger",
@@ -354,7 +364,9 @@
       "low_price": 209.0,
       "ph_ean": "8720256479413",
       "rating": 4.7,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Kayori",
@@ -401,12 +413,14 @@
       "rating": 5.0,
       "synced": "2026-12-11",
       "prev_price": 349.95,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Polydaun",
       "name": "Lysa Tencel Dekbed All Year 200x220",
-      "price": 159.95,
+      "price": 159.8,
       "score": 8.6,
       "label": null,
       "reviews": "",
@@ -441,13 +455,15 @@
         "2026-12-08": 159.95,
         "2026-12-09": 159.95,
         "2026-12-10": 159.95,
-        "2026-12-11": 159.95
+        "2026-12-11": 159.8
       },
       "low_price": 159.8,
       "ph_ean": "8714736927402",
       "synced": "2026-12-11",
-      "prev_price": 159.8,
-      "prev_date": "2026-12-05"
+      "prev_price": 159.95,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Texels Comfort",
@@ -492,7 +508,9 @@
       "low_price": 139.0,
       "ph_ean": "8721067012028",
       "rating": 5.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bamboo Bett",
@@ -537,7 +555,9 @@
       "low_price": 89.95,
       "ph_ean": "8720256479123",
       "rating": 4.7,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     }
   ]
 }

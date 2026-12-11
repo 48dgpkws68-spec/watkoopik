@@ -79,7 +79,9 @@
       "rating": 4.7,
       "synced": "2026-12-11",
       "prev_price": 42.89,
-      "prev_date": "2026-12-08"
+      "prev_date": "2026-12-08",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "LEGO",
@@ -129,7 +131,9 @@
       "ph_ean": "5702017816357",
       "synced": "2026-12-11",
       "prev_price": 44.45,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "LEGO",
@@ -168,7 +172,9 @@
       "low_price": 177.95,
       "ph_ean": "5702017425207",
       "rating": 4.8,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Ravensburger",
@@ -227,7 +233,9 @@
       "rating": 4.8,
       "synced": "2026-12-11",
       "prev_price": 45.75,
-      "prev_date": "2026-12-09"
+      "prev_date": "2026-12-09",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Days of Wonder",
@@ -286,12 +294,14 @@
       "rating": 4.8,
       "synced": "2026-12-11",
       "prev_price": 34.68,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "LEGO",
       "name": "Harry Potter Het Huis van Loena Leeflang (76467)",
-      "price": 67.99,
+      "price": 69.99,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 4,8 van 5",
@@ -338,14 +348,16 @@
         "2026-12-08": 68.99,
         "2026-12-09": 67.99,
         "2026-12-10": 69.99,
-        "2026-12-11": 67.99
+        "2026-12-11": 69.99
       },
       "low_price": 67.99,
       "ph_ean": "5702018063439",
       "rating": 4.8,
       "synced": "2026-12-11",
-      "prev_price": 69.99,
-      "prev_date": "2026-12-10"
+      "prev_price": 67.99,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Rubik's",
@@ -404,7 +416,9 @@
       "rating": 4.5,
       "synced": "2026-12-11",
       "prev_price": 9.99,
-      "prev_date": "2026-11-29"
+      "prev_date": "2026-11-29",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Zygomatic",
@@ -461,7 +475,9 @@
       "low_price": 24.99,
       "ph_ean": "3558387006384",
       "rating": 4.7,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Nintendo",
@@ -520,12 +536,14 @@
       "rating": 4.7,
       "synced": "2026-12-11",
       "prev_price": 69.99,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Spektro",
       "name": "Starter Set",
-      "price": 58.99,
+      "price": 51.99,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -568,13 +586,15 @@
         "2026-12-08": 54.38,
         "2026-12-09": 59.85,
         "2026-12-10": 59.85,
-        "2026-12-11": 58.99
+        "2026-12-11": 51.99
       },
       "low_price": 47.99,
       "ph_ean": "8719189074000",
       "synced": "2026-12-11",
-      "prev_price": 59.85,
-      "prev_date": "2026-12-10"
+      "prev_price": 58.99,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

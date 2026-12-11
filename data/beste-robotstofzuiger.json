@@ -22,7 +22,7 @@
     {
       "brand": "Roborock",
       "name": "Saros 10R",
-      "price": 612.53,
+      "price": 672.18,
       "score": 9.4,
       "label": "Beste keuze",
       "reviews": "",
@@ -110,12 +110,14 @@
         "2026-12-08": 644.77,
         "2026-12-09": 644.77,
         "2026-12-10": 644.77,
-        "2026-12-11": 612.53
+        "2026-12-11": 672.18
       },
       "low_price": 612.53,
-      "prev_price": 644.77,
-      "prev_date": "2026-12-10",
-      "ph_ean": "6970995783445"
+      "prev_price": 612.53,
+      "prev_date": "2026-12-11",
+      "ph_ean": "6970995783445",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Dreame",
@@ -171,12 +173,14 @@
       },
       "low_price": 435.0,
       "prev_price": 439.0,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Dreame",
       "name": "X50 Ultra",
-      "price": 712.5,
+      "price": 753.99,
       "score": 9.2,
       "label": "Beste premium",
       "reviews": "bol-score 4,6 van 5",
@@ -263,13 +267,15 @@
         "2026-12-08": 749.0,
         "2026-12-09": 732.5,
         "2026-12-10": 712.5,
-        "2026-12-11": 712.5
+        "2026-12-11": 753.99
       },
       "low_price": 599.0,
-      "prev_price": 732.5,
-      "prev_date": "2026-12-09",
+      "prev_price": 712.5,
+      "prev_date": "2026-12-11",
       "ph_ean": "6977328065568",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Roborock",
@@ -327,7 +333,9 @@
       "ph_ean": "6936905902788",
       "rating": 4.8,
       "reviews": "bol-score 4,8 van 5",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Ecovacs",
@@ -411,7 +419,9 @@
       "synced": "2026-12-11",
       "ph_ean": "6970135039548",
       "prev_price": 578.0,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Narwal",
@@ -510,7 +520,9 @@
       "prev_price": 442.7,
       "prev_date": "2026-12-10",
       "ph_ean": "6972075735047",
-      "rating": 4.2
+      "rating": 4.2,
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "iRobot",
@@ -609,7 +621,9 @@
       "prev_price": 669.0,
       "prev_date": "2026-11-16",
       "ph_ean": "5060944999247",
-      "rating": 3.4
+      "rating": 3.4,
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Eufy",
@@ -708,12 +722,14 @@
       "prev_price": 493.0,
       "prev_date": "2026-12-06",
       "ph_ean": "0194644209216",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Xiaomi",
       "name": "Robot Vacuum X20 Max",
-      "price": 334.52,
+      "price": 348.41,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 3,0 van 5",
@@ -789,14 +805,16 @@
         "2026-12-08": 357.91,
         "2026-12-09": 337.87,
         "2026-12-10": 334.52,
-        "2026-12-11": 334.52
+        "2026-12-11": 348.41
       },
       "low_price": 319.0,
       "synced": "2026-12-11",
-      "prev_price": 337.87,
-      "prev_date": "2026-12-09",
+      "prev_price": 334.52,
+      "prev_date": "2026-12-11",
       "ph_ean": "6941812777206",
-      "rating": 3.0
+      "rating": 3.0,
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Roborock",
@@ -895,7 +913,9 @@
       "prev_price": 339.99,
       "prev_date": "2026-12-07",
       "ph_ean": "6936905902177",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

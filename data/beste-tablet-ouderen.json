@@ -113,7 +113,9 @@
       "prev_price": 453.0,
       "prev_date": "2026-12-10",
       "ph_ean": "0195950086317",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -167,7 +169,9 @@
       "ph_ean": "8806097952510",
       "synced": "2026-12-11",
       "prev_price": 279.0,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Apple",
@@ -224,7 +228,9 @@
       "low_price": 899.0,
       "synced": "2026-12-11",
       "prev_price": 958.99,
-      "prev_date": "2026-12-09"
+      "prev_date": "2026-12-09",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -316,7 +322,9 @@
       "prev_price": 649.0,
       "prev_date": "2026-12-09",
       "ph_ean": "8806097197508",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Lenovo",
@@ -371,7 +379,9 @@
       "rating": 4.3,
       "synced": "2026-12-11",
       "prev_price": 327.0,
-      "prev_date": "2026-12-05"
+      "prev_date": "2026-12-05",
+      "levering": "Op voorraad. Voor 22:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Honor",
@@ -429,7 +439,9 @@
       "low_price": 248.5,
       "synced": "2026-12-11",
       "prev_price": 275.0,
-      "prev_date": "2026-12-09"
+      "prev_date": "2026-12-09",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Lenovo",
@@ -484,7 +496,9 @@
       },
       "low_price": 359.0,
       "prev_price": 359.0,
-      "prev_date": "2026-12-01"
+      "prev_date": "2026-12-01",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -563,12 +577,14 @@
       "prev_price": 666.0,
       "prev_date": "2026-12-10",
       "ph_ean": "8806097201892",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Lenovo",
       "name": "Idea Tab 8 GB 128 GB met Tab Pen",
-      "price": 245.0,
+      "price": 269.0,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 4,4 van 5",
@@ -612,11 +628,13 @@
         "2026-12-07": 252.79,
         "2026-12-09": 252.79,
         "2026-12-10": 252.79,
-        "2026-12-11": 245.0
+        "2026-12-11": 269.0
       },
       "low_price": 195.0,
-      "prev_price": 252.79,
-      "prev_date": "2026-12-10"
+      "prev_price": 245.0,
+      "prev_date": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Xiaomi",
@@ -654,7 +672,9 @@
       },
       "low_price": 479.99,
       "ph_ean": "6932554410490",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

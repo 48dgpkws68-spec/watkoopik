@@ -94,12 +94,14 @@
       "ph_ean": "8806099129620",
       "synced": "2026-12-11",
       "prev_price": 1377.0,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "TCL",
       "name": "75Q6C",
-      "price": 1099.0,
+      "price": 1093.0,
       "score": 9.0,
       "label": null,
       "reviews": "bol-score 4,8 van 5",
@@ -136,14 +138,16 @@
         "2026-12-08": 1099.0,
         "2026-12-09": 1099.0,
         "2026-12-10": 1099.0,
-        "2026-12-11": 1099.0
+        "2026-12-11": 1093.0
       },
-      "low_price": 1099.0,
+      "low_price": 1093.0,
       "ph_ean": "5901292526658",
       "rating": 4.8,
       "synced": "2026-12-11",
-      "prev_price": 1123.0,
-      "prev_date": "2026-12-06"
+      "prev_price": 1099.0,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "LG",
@@ -197,7 +201,9 @@
       },
       "low_price": 999.0,
       "ph_ean": "8806096361924",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "LG",
@@ -262,12 +268,14 @@
       "ph_ean": "8806096363683",
       "synced": "2026-12-11",
       "prev_price": 1349.0,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
       "name": "QE55S93H",
-      "price": 1299.0,
+      "price": 1499.0,
       "score": 9.0,
       "label": null,
       "reviews": "",
@@ -317,13 +325,15 @@
         "2026-12-08": 1299.0,
         "2026-12-09": 1299.0,
         "2026-12-10": 1299.0,
-        "2026-12-11": 1299.0
+        "2026-12-11": 1499.0
       },
       "low_price": 1249.0,
       "ph_ean": "8806099124212",
       "synced": "2026-12-11",
-      "prev_price": 1249.0,
-      "prev_date": "2026-11-24"
+      "prev_price": 1299.0,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "LG",
@@ -369,7 +379,9 @@
       "low_price": 1399.0,
       "ph_ean": "8806096042861",
       "rating": 4.4,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
@@ -409,7 +421,9 @@
       },
       "low_price": 999.0,
       "ph_ean": "8718863052037",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Xiaomi",
@@ -459,7 +473,9 @@
       },
       "low_price": 1298.0,
       "ph_ean": "6941948709317",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Hisense",
@@ -522,7 +538,9 @@
       },
       "low_price": 1338.0,
       "ph_ean": "6942351416250",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -562,7 +580,9 @@
       "low_price": 1099.0,
       "ph_ean": "8806099136130",
       "rating": 5.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

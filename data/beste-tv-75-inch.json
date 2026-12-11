@@ -89,12 +89,14 @@
       "low_price": 1338.0,
       "synced": "2026-12-11",
       "ph_ean": "6942351416250",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "TCL",
       "name": "75Q6C",
-      "price": 1099.0,
+      "price": 1093.0,
       "score": 9.0,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,8 van 5",
@@ -175,13 +177,15 @@
         "2026-12-08": 1099.0,
         "2026-12-09": 1099.0,
         "2026-12-10": 1099.0,
-        "2026-12-11": 1099.0
+        "2026-12-11": 1093.0
       },
       "low_price": 974.0,
-      "prev_price": 1123.0,
-      "prev_date": "2026-12-06",
+      "prev_price": 1099.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "5901292526658",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Hisense",
@@ -233,7 +237,9 @@
       "rating": 4.5,
       "synced": "2026-12-11",
       "prev_price": 1114.55,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -325,7 +331,9 @@
       "prev_price": 1377.0,
       "prev_date": "2026-12-06",
       "ph_ean": "8806099129620",
-      "rating": 4.9
+      "rating": 4.9,
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Xiaomi",
@@ -379,7 +387,9 @@
       },
       "low_price": 948.99,
       "ph_ean": "6941948709300",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -431,7 +441,9 @@
       "rating": 5.0,
       "synced": "2026-12-11",
       "prev_price": 1649.0,
-      "prev_date": "2026-12-09"
+      "prev_date": "2026-12-09",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Hisense",
@@ -519,7 +531,9 @@
       "prev_price": 1099.0,
       "prev_date": "2026-12-06",
       "ph_ean": "6942351433165",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Hisense",
@@ -578,7 +592,9 @@
       "rating": 4.6,
       "synced": "2026-12-11",
       "prev_price": 849.0,
-      "prev_date": "2026-12-09"
+      "prev_date": "2026-12-09",
+      "levering": "Op voorraad. Voor 21:30 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Xiaomi",
@@ -658,12 +674,14 @@
       "low_price": 749.0,
       "synced": "2026-12-11",
       "ph_ean": "6941948705043",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
       "name": "75PQS7801/12",
-      "price": 798.0,
+      "price": 819.0,
       "score": 8.0,
       "label": null,
       "reviews": "bol-score 4,0 van 5",
@@ -709,13 +727,15 @@
         "2026-12-08": 799.0,
         "2026-12-09": 799.0,
         "2026-12-10": 819.0,
-        "2026-12-11": 798.0
+        "2026-12-11": 819.0
       },
       "low_price": 649.0,
       "ph_ean": "8718863051696",
       "synced": "2026-12-11",
-      "prev_price": 819.0,
-      "prev_date": "2026-12-10"
+      "prev_price": 798.0,
+      "prev_date": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [
@@ -790,7 +810,7 @@
     "keuzes": [
       {
         "h": "Wil je onder de 1.000 euro blijven?",
-        "p": "Dan kies je tussen eenvoudiger panelen. Nr. 10, de Philips 75PQS7801/12 (€ 798), is de goedkoopste voor tv-kijken en streamen. Wil je toch Mini-LED onder de 1.000 euro, dan kies je nr. 5, de Xiaomi TV S Mini LED 2026 (€ 949), met Google TV. Net boven de 1.000 euro zit nr. 3, de Hisense 75E8S (€ 899), met 144 Hz. Ook nr. 2, de TCL 75Q6C (€ 1.099), haalt 144 Hz."
+        "p": "Dan kies je tussen eenvoudiger panelen. Nr. 10, de Philips 75PQS7801/12 (€ 819), is de goedkoopste voor tv-kijken en streamen. Wil je toch Mini-LED onder de 1.000 euro, dan kies je nr. 5, de Xiaomi TV S Mini LED 2026 (€ 949), met Google TV. Net boven de 1.000 euro zit nr. 3, de Hisense 75E8S (€ 899), met 144 Hz. Ook nr. 2, de TCL 75Q6C (€ 1.093), haalt 144 Hz."
       },
       {
         "h": "Speel je op een PS5, Xbox of pc?",
@@ -808,7 +828,7 @@
     "wanneer": [
       {
         "rank": 2,
-        "p": "De TCL 75Q6C (€ 1.099) is € 240 goedkoper dan de Hisense op nr. 1 en past beter als je Google TV wilt met 144 Hz. Je krijgt QD-MiniLED, 144 Hz met VRR en Google TV met alle Nederlandse apps, waar VIDAA er minder heeft. Kopers op bol geven hem een 4,8. Hij heeft wel minder dimzones en matige speakers."
+        "p": "De TCL 75Q6C (€ 1.093) is € 240 goedkoper dan de Hisense op nr. 1 en past beter als je Google TV wilt met 144 Hz. Je krijgt QD-MiniLED, 144 Hz met VRR en Google TV met alle Nederlandse apps, waar VIDAA er minder heeft. Kopers op bol geven hem een 4,8. Hij heeft wel minder dimzones en matige speakers."
       },
       {
         "rank": 3,

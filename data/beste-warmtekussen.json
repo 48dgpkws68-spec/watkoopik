@@ -106,7 +106,9 @@
       "prev_price": 55.04,
       "prev_date": "2026-11-30",
       "ph_ean": "4211125274139",
-      "rating": 4.2
+      "rating": 4.2,
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Medisana",
@@ -171,12 +173,14 @@
       "rating": 4.4,
       "synced": "2026-12-11",
       "prev_price": 24.7,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Beurer",
       "name": "Heaty Velvet",
-      "price": 63.99,
+      "price": 59.99,
       "score": 9.0,
       "label": "Beste premium",
       "reviews": "bol-score 4,5 van 5",
@@ -252,14 +256,16 @@
         "2026-12-08": 63.99,
         "2026-12-09": 63.99,
         "2026-12-10": 63.99,
-        "2026-12-11": 63.99
+        "2026-12-11": 59.99
       },
-      "low_price": 60.12,
+      "low_price": 59.99,
       "synced": "2026-12-11",
-      "prev_price": 76.9,
-      "prev_date": "2026-12-06",
+      "prev_price": 63.99,
+      "prev_date": "2026-12-11",
       "ph_ean": "4211125200770",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Lifeshift",
@@ -346,7 +352,9 @@
       "prev_price": 49.95,
       "prev_date": "2026-11-30",
       "ph_ean": "8720387216154",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Inventum",
@@ -401,7 +409,9 @@
       },
       "low_price": 24.99,
       "prev_price": 28.45,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Beurer",
@@ -488,7 +498,9 @@
       "prev_price": 49.95,
       "prev_date": "2026-12-08",
       "ph_ean": "4211125275013",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Medisana",
@@ -575,7 +587,9 @@
       "prev_price": 33.99,
       "prev_date": "2026-12-08",
       "ph_ean": "4015588611568",
-      "rating": 4.1
+      "rating": 4.1,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Tomado",
@@ -659,12 +673,14 @@
       "low_price": 22.99,
       "synced": "2026-12-11",
       "ph_ean": "8712876502718",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Nedis",
       "name": "Verwarmingskussen buik en rug",
-      "price": 30.35,
+      "price": 30.36,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 4,4 van 5",
@@ -739,14 +755,16 @@
         "2026-12-08": 30.34,
         "2026-12-09": 30.34,
         "2026-12-10": 30.34,
-        "2026-12-11": 30.35
+        "2026-12-11": 30.36
       },
       "low_price": 27.99,
       "synced": "2026-12-11",
       "ph_ean": "5412810290208",
       "prev_price": 30.34,
       "prev_date": "2026-12-10",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "STAUS&BACH",
@@ -831,7 +849,9 @@
       "low_price": 39.95,
       "synced": "2026-12-11",
       "ph_ean": "8720929477586",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

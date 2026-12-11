@@ -90,12 +90,14 @@
       "prev_price": 849.0,
       "prev_date": "2026-12-10",
       "ph_ean": "8806099134341",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Hisense",
       "name": "55E8S",
-      "price": 579.0,
+      "price": 573.5,
       "score": 9.0,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,5 van 5",
@@ -142,14 +144,16 @@
         "2026-12-08": 579.0,
         "2026-12-09": 579.0,
         "2026-12-10": 579.0,
-        "2026-12-11": 579.0
+        "2026-12-11": 573.5
       },
       "low_price": 549.0,
       "ph_ean": "6942351434582",
       "rating": 4.5,
       "synced": "2026-12-11",
-      "prev_price": 629.0,
-      "prev_date": "2026-12-06"
+      "prev_price": 579.0,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -202,7 +206,9 @@
       "rating": 5.0,
       "synced": "2026-12-11",
       "prev_price": 829.0,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "LG",
@@ -261,7 +267,9 @@
       "ph_ean": "8806096353936",
       "synced": "2026-12-11",
       "prev_price": 809.0,
-      "prev_date": "2026-11-25"
+      "prev_date": "2026-11-25",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "LG",
@@ -321,7 +329,9 @@
       "synced": "2026-12-11",
       "prev_price": 799.0,
       "prev_date": "2026-12-10",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
@@ -362,7 +372,9 @@
       "low_price": 899.0,
       "ph_ean": "8718863037133",
       "rating": 4.8,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
@@ -420,7 +432,9 @@
       "rating": 5.0,
       "synced": "2026-12-11",
       "prev_price": 649.0,
-      "prev_date": "2026-12-09"
+      "prev_date": "2026-12-09",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "TCL",
@@ -477,7 +491,9 @@
       "low_price": 509.0,
       "ph_ean": "5901292526986",
       "rating": 4.4,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "TCL",
@@ -536,12 +552,14 @@
       "ph_ean": "5901292531348",
       "synced": "2026-12-11",
       "prev_price": 599.0,
-      "prev_date": "2026-11-30"
+      "prev_date": "2026-11-30",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
       "name": "65PQS7801/12",
-      "price": 569.0,
+      "price": 575.93,
       "score": 8.1,
       "label": null,
       "reviews": "bol-score 4,0 van 5",
@@ -597,14 +615,16 @@
         "2026-12-08": 569.0,
         "2026-12-09": 569.0,
         "2026-12-10": 575.93,
-        "2026-12-11": 569.0
+        "2026-12-11": 575.93
       },
       "low_price": 549.0,
       "ph_ean": "8718863051689",
       "synced": "2026-12-11",
       "rating": 4.0,
-      "prev_price": 575.93,
-      "prev_date": "2026-12-10"
+      "prev_price": 569.0,
+      "prev_date": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [
@@ -678,7 +698,7 @@
     "keuzes": [
       {
         "h": "Kijk je vooral 's avonds of in een zonnige kamer?",
-        "p": "Kijk je vooral 's avonds, dan geeft OLED met perfect zwart het mooiste beeld. Dat is nr. 4, de LG C5 OLED48C56LB (€ 799), of nr. 6, de Philips 55OLED808 (€ 899) met Ambilight. Staat de tv in een kamer met veel daglicht, dan is mini-led feller. Kies dan nr. 1, de Samsung UE65M82H (€ 815), of nr. 2, de Hisense 55E8S (€ 579)."
+        "p": "Kijk je vooral 's avonds, dan geeft OLED met perfect zwart het mooiste beeld. Dat is nr. 4, de LG C5 OLED48C56LB (€ 799), of nr. 6, de Philips 55OLED808 (€ 899) met Ambilight. Staat de tv in een kamer met veel daglicht, dan is mini-led feller. Kies dan nr. 1, de Samsung UE65M82H (€ 815), of nr. 2, de Hisense 55E8S (€ 574)."
       },
       {
         "h": "Zit je 3 meter of verder van de tv?",
@@ -696,7 +716,7 @@
     "wanneer": [
       {
         "rank": 2,
-        "p": "De Hisense 55E8S (€ 579) is 220 euro goedkoper dan de Samsung UE65M82H en past beter als je kamer geen 65 inch toelaat. Je krijgt een Mini LED-paneel, native 144 Hz en Dolby Vision IQ, wat de Samsung niet heeft. Daar staat tegenover dat het scherm 10 inch kleiner is."
+        "p": "De Hisense 55E8S (€ 574) is 220 euro goedkoper dan de Samsung UE65M82H en past beter als je kamer geen 65 inch toelaat. Je krijgt een Mini LED-paneel, native 144 Hz en Dolby Vision IQ, wat de Samsung niet heeft. Daar staat tegenover dat het scherm 10 inch kleiner is."
       },
       {
         "rank": 3,

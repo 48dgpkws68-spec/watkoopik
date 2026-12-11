@@ -139,7 +139,9 @@
       "rating": 4.5,
       "synced": "2026-12-11",
       "prev_price": 72.99,
-      "prev_date": "2026-11-30"
+      "prev_date": "2026-11-30",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Ada Sleep",
@@ -195,7 +197,9 @@
       "rating": 4.5,
       "synced": "2026-12-11",
       "prev_price": 86.31,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Perfectmatras",
@@ -244,7 +248,9 @@
       "rating": 4.6,
       "synced": "2026-12-11",
       "prev_price": 74.99,
-      "prev_date": "2026-12-08"
+      "prev_date": "2026-12-08",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Toros Bedden",
@@ -299,7 +305,9 @@
       "rating": 4.4,
       "synced": "2026-12-11",
       "prev_price": 89.1,
-      "prev_date": "2026-12-09"
+      "prev_date": "2026-12-09",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Qualy Living",
@@ -354,7 +362,9 @@
       "rating": 5.0,
       "synced": "2026-12-11",
       "prev_price": 79.95,
-      "prev_date": "2026-11-30"
+      "prev_date": "2026-11-30",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Best Life",
@@ -410,7 +420,9 @@
       "rating": 4.3,
       "synced": "2026-12-11",
       "prev_price": 69.99,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "CozySense",
@@ -463,12 +475,14 @@
       "low_price": 89.0,
       "ph_ean": "8720387894260",
       "rating": 4.3,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Topdek",
       "name": "Hybride Deluxe XXL Topper 9 cm 160x200",
-      "price": 74.95,
+      "price": 73.99,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -505,12 +519,16 @@
         "2026-12-08": 74.95,
         "2026-12-09": 74.95,
         "2026-12-10": 74.95,
-        "2026-12-11": 74.95
+        "2026-12-11": 73.99
       },
-      "low_price": 74.95,
+      "low_price": 73.99,
       "ph_ean": "9502443568150",
       "rating": 4.3,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "prev_price": 74.95,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Topdekmatras Cooltouch",
@@ -563,7 +581,9 @@
       "low_price": 57.95,
       "ph_ean": "7435127274240",
       "rating": 5.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "SwissTop",
@@ -602,7 +622,9 @@
       "low_price": 57.0,
       "ph_ean": "8721008396002",
       "rating": 4.4,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "wissels": [

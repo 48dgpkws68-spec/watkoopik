@@ -92,7 +92,9 @@
       "prev_price": 611.0,
       "prev_date": "2026-11-18",
       "ph_ean": "4242002848969",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 16:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Siemens",
@@ -189,7 +191,9 @@
       "ph_ean": "4242003935637",
       "rating": 5.0,
       "prev_price": 1112.0,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "AEG",
@@ -283,7 +287,9 @@
         "2026-12-11": 649.0
       },
       "low_price": 649.0,
-      "ph_ean": "7332543593569"
+      "ph_ean": "7332543593569",
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bosch",
@@ -380,7 +386,9 @@
       "ph_ean": "4242005285082",
       "rating": 5.0,
       "prev_price": 282.65,
-      "prev_date": "2026-12-03"
+      "prev_date": "2026-12-03",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -473,7 +481,9 @@
         "2026-12-11": 449.0
       },
       "low_price": 449.0,
-      "ph_ean": "8806094104714"
+      "ph_ean": "8806094104714",
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bosch",
@@ -570,7 +580,9 @@
       "prev_price": 749.0,
       "prev_date": "2026-12-08",
       "ph_ean": "4242002838854",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Siemens",
@@ -632,7 +644,9 @@
       },
       "low_price": 1895.0,
       "ph_ean": "4242003876480",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "AEG",
@@ -727,7 +741,9 @@
       },
       "low_price": 529.0,
       "ph_ean": "7332543592326",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Inventum",
@@ -789,7 +805,9 @@
       "rating": 4.6,
       "synced": "2026-12-11",
       "prev_price": 286.0,
-      "prev_date": "2026-12-09"
+      "prev_date": "2026-12-09",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bosch",
@@ -886,7 +904,9 @@
       "prev_price": 433.99,
       "prev_date": "2026-12-10",
       "ph_ean": "4242005289356",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

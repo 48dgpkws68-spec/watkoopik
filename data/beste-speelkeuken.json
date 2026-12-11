@@ -25,7 +25,7 @@
     {
       "brand": "Little Dutch",
       "name": "Keuken Mint",
-      "price": 97.99,
+      "price": 111.99,
       "score": 9.2,
       "label": "Beste keuze",
       "reviews": "bol-score 4,7 van 5",
@@ -80,19 +80,21 @@
         "2026-12-08": 111.99,
         "2026-12-09": 111.99,
         "2026-12-10": 111.99,
-        "2026-12-11": 97.99
+        "2026-12-11": 111.99
       },
       "low_price": 90.97,
       "ph_ean": "8713291225008",
       "synced": "2026-12-11",
-      "prev_price": 111.99,
-      "prev_date": "2026-12-10",
-      "rating": 4.7
+      "prev_price": 97.99,
+      "prev_date": "2026-12-11",
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Klein Toys",
       "name": "Miele Familiekeuken",
-      "price": 112.0,
+      "price": 94.0,
       "score": 9.0,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -148,14 +150,16 @@
         "2026-12-08": 92.0,
         "2026-12-09": 92.0,
         "2026-12-10": 109.8,
-        "2026-12-11": 112.0
+        "2026-12-11": 94.0
       },
       "low_price": 89.0,
       "ph_ean": "4009847071880",
       "synced": "2026-12-11",
-      "prev_price": 109.8,
-      "prev_date": "2026-12-10",
-      "rating": 4.6
+      "prev_price": 112.0,
+      "prev_date": "2026-12-11",
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "KidKraft",
@@ -223,7 +227,9 @@
       "synced": "2026-12-11",
       "rating": 4.7,
       "prev_price": 84.99,
-      "prev_date": "2026-11-27"
+      "prev_date": "2026-11-27",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Woet",
@@ -290,7 +296,9 @@
       "synced": "2026-12-11",
       "rating": 4.4,
       "prev_price": 77.5,
-      "prev_date": "2026-12-05"
+      "prev_date": "2026-12-05",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "KidKraft",
@@ -356,7 +364,9 @@
       "low_price": 119.94,
       "ph_ean": "0706943531730",
       "synced": "2026-12-11",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Petite Amélie",
@@ -420,7 +430,9 @@
       "rating": 4.3,
       "synced": "2026-12-11",
       "prev_price": 91.9,
-      "prev_date": "2026-11-30"
+      "prev_date": "2026-11-30",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Joya Creative",
@@ -488,7 +500,9 @@
       "synced": "2026-12-11",
       "prev_price": 109.95,
       "prev_date": "2026-12-06",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "KidKraft",
@@ -556,7 +570,9 @@
       "synced": "2026-12-11",
       "rating": 4.7,
       "prev_price": 69.5,
-      "prev_date": "2026-12-08"
+      "prev_date": "2026-12-08",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Janod",
@@ -624,7 +640,9 @@
       "synced": "2026-12-11",
       "prev_price": 35.73,
       "prev_date": "2026-12-10",
-      "rating": 3.8
+      "rating": 3.8,
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Smoby",
@@ -664,7 +682,9 @@
       "low_price": 44.13,
       "ph_ean": "3032163109143",
       "rating": 3.7,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

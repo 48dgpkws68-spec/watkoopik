@@ -89,12 +89,14 @@
       "ph_ean": "8716412237201",
       "synced": "2026-12-11",
       "prev_price": 79.0,
-      "prev_date": "2026-11-30"
+      "prev_date": "2026-11-30",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Mill",
       "name": "CO1200WIFI3 convector",
-      "price": 190.34,
+      "price": 188.44,
       "score": 9.0,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -144,18 +146,20 @@
         "2026-12-08": 188.54,
         "2026-12-09": 192.31,
         "2026-12-10": 188.49,
-        "2026-12-11": 190.34
+        "2026-12-11": 188.44
       },
-      "low_price": 188.49,
+      "low_price": 188.44,
       "ph_ean": "7090019823830",
       "synced": "2026-12-11",
-      "prev_price": 188.49,
-      "prev_date": "2026-12-10"
+      "prev_price": 190.34,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Mill",
       "name": "OIL1500WIFI3 olieradiator",
-      "price": 296.82,
+      "price": 304.98,
       "score": 8.9,
       "label": "Beste premium",
       "reviews": "bol-score 4,1 van 5",
@@ -205,13 +209,15 @@
         "2026-12-08": 291.0,
         "2026-12-09": 291.0,
         "2026-12-10": 291.0,
-        "2026-12-11": 296.82
+        "2026-12-11": 304.98
       },
       "low_price": 283.25,
       "ph_ean": "7090019823847",
       "synced": "2026-12-11",
-      "prev_price": 291.0,
-      "prev_date": "2026-12-10"
+      "prev_price": 296.82,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Duux",
@@ -269,7 +275,9 @@
       },
       "low_price": 219.99,
       "ph_ean": "8716164989038",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Mill",
@@ -329,7 +337,9 @@
       "ph_ean": "7090019821126",
       "synced": "2026-12-11",
       "prev_price": 99.99,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Aigostar",
@@ -387,7 +397,9 @@
       },
       "low_price": 99.99,
       "ph_ean": "8719138877850",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Quality Heating",
@@ -447,12 +459,14 @@
       "ph_ean": "8720813382590",
       "synced": "2026-12-11",
       "prev_price": 109.0,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Mill",
       "name": "IB700DN paneelverwarming",
-      "price": 104.0,
+      "price": 103.0,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -501,13 +515,15 @@
         "2026-12-08": 104.0,
         "2026-12-09": 104.0,
         "2026-12-10": 104.0,
-        "2026-12-11": 104.0
+        "2026-12-11": 103.0
       },
       "low_price": 100.0,
       "ph_ean": "7090019823731",
       "synced": "2026-12-11",
-      "prev_price": 105.0,
-      "prev_date": "2026-12-06"
+      "prev_price": 104.0,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Tomado",
@@ -565,7 +581,9 @@
       },
       "low_price": 59.99,
       "ph_ean": "8712876501834",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Heinner",
@@ -605,7 +623,9 @@
       "low_price": 59.99,
       "ph_ean": "5949088543762",
       "rating": 4.5,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

@@ -27,7 +27,7 @@
     {
       "brand": "Samsung",
       "name": "Galaxy S24 FE 128GB",
-      "price": 366.07,
+      "price": 354.2,
       "score": 9.2,
       "label": "Beste keuze",
       "reviews": "bol-score 4,7 van 5",
@@ -57,12 +57,16 @@
       "url": "https://www.bol.com/nl/nl/p/samsung-galaxy-s24-fe-128gb-mint/9300000188360981/",
       "image": "https://media.s-bol.com/7q2kkmQYZYOG/qx6O7JR/550x676.jpg",
       "ph": {
-        "2026-12-11": 366.07
+        "2026-12-11": 354.2
       },
-      "low_price": 366.07,
+      "low_price": 354.2,
       "ph_ean": "8806095726236",
       "rating": 4.7,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "prev_price": 366.07,
+      "prev_date": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "OnePlus",
@@ -119,7 +123,9 @@
       "ph_ean": "6921815629856",
       "synced": "2026-12-11",
       "prev_price": 385.0,
-      "prev_date": "2026-12-09"
+      "prev_date": "2026-12-09",
+      "levering": "",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Google",
@@ -175,7 +181,9 @@
       "ph_ean": "0840353922372",
       "synced": "2026-12-11",
       "prev_price": 359.9,
-      "prev_date": "2026-12-02"
+      "prev_date": "2026-12-02",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -225,7 +233,9 @@
       "rating": 4.7,
       "synced": "2026-12-11",
       "prev_price": 349.0,
-      "prev_date": "2026-12-09"
+      "prev_date": "2026-12-09",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Nothing",
@@ -264,7 +274,9 @@
       },
       "low_price": 269.0,
       "ph_ean": "6974434227040",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Google",
@@ -304,7 +316,9 @@
       "low_price": 239.9,
       "ph_ean": "0840244708351",
       "rating": 4.2,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Motorola",
@@ -361,7 +375,9 @@
       "ph_ean": "0840493621722",
       "synced": "2026-12-11",
       "prev_price": 369.0,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 21:30 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -418,7 +434,9 @@
       "ph_ean": "8806095982885",
       "synced": "2026-12-11",
       "prev_price": 341.0,
-      "prev_date": "2026-12-02"
+      "prev_date": "2026-12-02",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "OnePlus",
@@ -475,12 +493,14 @@
       "ph_ean": "6921815631972",
       "synced": "2026-12-11",
       "prev_price": 369.0,
-      "prev_date": "2026-12-03"
+      "prev_date": "2026-12-03",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Xiaomi",
       "name": "Redmi Note 17 Pro Max 5G 8/256GB",
-      "price": 357.99,
+      "price": 358.79,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -525,14 +545,16 @@
         "2026-12-08": 358.79,
         "2026-12-09": 358.79,
         "2026-12-10": 358.79,
-        "2026-12-11": 357.99
+        "2026-12-11": 358.79
       },
       "low_price": 343.76,
       "ph_ean": "6939093012178",
       "synced": "2026-12-11",
-      "prev_price": 358.79,
-      "prev_date": "2026-12-10",
-      "rating": 5.0
+      "prev_price": 357.99,
+      "prev_date": "2026-12-11",
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

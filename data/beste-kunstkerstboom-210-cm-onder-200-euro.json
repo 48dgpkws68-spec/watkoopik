@@ -129,7 +129,9 @@
       "rating": 5.0,
       "synced": "2026-12-11",
       "prev_price": 159.0,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Everlands",
@@ -137,7 +139,7 @@
       "price": 139.99,
       "score": 9.1,
       "label": "Beste prijs-kwaliteit",
-      "reviews": "bol-score 4,7 van 5",
+      "reviews": "bol-score 4,6 van 5",
       "oneliner": "Volle klassieke boom van 210 cm voor ruim 120 euro.",
       "specs": {
         "Hoogte": "210 cm",
@@ -174,10 +176,12 @@
       },
       "low_price": 121.32,
       "ph_ean": "8718532241526",
-      "rating": 4.7,
+      "rating": 4.6,
       "synced": "2026-12-11",
       "prev_price": 135.95,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "HOOMstyle",
@@ -224,7 +228,9 @@
       "rating": 4.2,
       "synced": "2026-12-11",
       "prev_price": 189.0,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Royal Christmas",
@@ -269,7 +275,9 @@
       "low_price": 169.0,
       "ph_ean": "8717931856553",
       "rating": 4.7,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Royal Christmas",
@@ -314,7 +322,9 @@
       "low_price": 129.0,
       "ph_ean": "8717931853668",
       "rating": 4.3,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Royal Christmas",
@@ -361,7 +371,9 @@
       "rating": 4.0,
       "synced": "2026-12-11",
       "prev_price": 119.0,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Maison Noelle",
@@ -407,7 +419,9 @@
       "low_price": 107.95,
       "ph_ean": "8721569480424",
       "rating": 4.4,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Merry Tree",
@@ -452,7 +466,9 @@
       "low_price": 159.99,
       "ph_ean": "4251897590655",
       "rating": 4.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Royal Christmas",
@@ -499,12 +515,14 @@
       "rating": 4.5,
       "synced": "2026-12-11",
       "prev_price": 99.0,
-      "prev_date": "2026-12-08"
+      "prev_date": "2026-12-08",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Everlands",
       "name": "Grandis Fir Prelit Snowy 210 cm met 550 LED",
-      "price": 181.0,
+      "price": 179.99,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -534,13 +552,15 @@
       "ph": {
         "2026-12-09": 179.99,
         "2026-12-10": 181.0,
-        "2026-12-11": 181.0
+        "2026-12-11": 179.99
       },
       "low_price": 179.99,
       "rating": 5.0,
       "synced": "2026-12-11",
-      "prev_price": 179.99,
-      "prev_date": "2026-12-09"
+      "prev_price": 181.0,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:30 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "wissels": [

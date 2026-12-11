@@ -32,7 +32,7 @@
     {
       "brand": "Tapo",
       "name": "D205",
-      "price": 49.99,
+      "price": 43.89,
       "score": 9.2,
       "label": "Beste keuze",
       "reviews": "bol-score 4,2 van 5",
@@ -81,13 +81,15 @@
         "2026-12-08": 43.89,
         "2026-12-09": 49.99,
         "2026-12-10": 49.99,
-        "2026-12-11": 49.99
+        "2026-12-11": 43.89
       },
       "low_price": 38.9,
       "ph_ean": "1210002607810",
       "synced": "2026-12-11",
-      "prev_price": 43.89,
-      "prev_date": "2026-12-08"
+      "prev_price": 49.99,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Trust",
@@ -147,7 +149,9 @@
       "ph_ean": "8713439713879",
       "synced": "2026-12-11",
       "prev_price": 56.99,
-      "prev_date": "2026-12-08"
+      "prev_date": "2026-12-08",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "EZVIZ",
@@ -207,7 +211,9 @@
       "ph_ean": "6941545603131",
       "synced": "2026-12-11",
       "prev_price": 39.99,
-      "prev_date": "2026-12-09"
+      "prev_date": "2026-12-09",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "alpina",
@@ -253,7 +259,9 @@
       "low_price": 42.99,
       "ph_ean": "8711252265568",
       "rating": 4.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 20:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Huismerk",
@@ -292,12 +300,14 @@
       "low_price": 35.99,
       "ph_ean": "0645749177080",
       "rating": 5.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Calex",
       "name": "Video Deurbel 2K bedraad met gong",
-      "price": 49.99,
+      "price": 51.0,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 3,9 van 5",
@@ -345,11 +355,15 @@
         "2026-12-08": 49.99,
         "2026-12-09": 49.99,
         "2026-12-10": 49.99,
-        "2026-12-11": 49.99
+        "2026-12-11": 51.0
       },
       "low_price": 49.99,
       "ph_ean": "8712879164890",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "prev_price": 49.99,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Huismerk",
@@ -387,7 +401,9 @@
       "low_price": 37.99,
       "ph_ean": "4070751560241",
       "rating": 4.5,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Steen",
@@ -446,7 +462,9 @@
       "ph_ean": "6152737318348",
       "synced": "2026-12-11",
       "prev_price": 23.0,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Tuya",
@@ -503,7 +521,9 @@
       },
       "low_price": 29.95,
       "ph_ean": "8720812876403",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Huismerk",
@@ -540,7 +560,9 @@
       },
       "low_price": 39.99,
       "ph_ean": "6154518715766",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

@@ -112,7 +112,9 @@
       },
       "low_price": 159.99,
       "ph_ean": "8716164986402",
-      "rating": 4.2
+      "rating": 4.2,
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Auronic",
@@ -152,7 +154,9 @@
       "low_price": 45.62,
       "ph_ean": "8718001998753",
       "rating": 4.5,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Dyson",
@@ -249,7 +253,9 @@
       "prev_price": 599.0,
       "prev_date": "2026-12-02",
       "ph_ean": "5025155132548",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Dimplex",
@@ -289,7 +295,9 @@
       "low_price": 169.99,
       "ph_ean": "8716412237072",
       "rating": 4.8,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "AirKing",
@@ -386,12 +394,14 @@
       "prev_price": 119.99,
       "prev_date": "2026-12-02",
       "ph_ean": "8720256690917",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Evolar",
       "name": "Smart Ventilator Staand 18W EVO-SF18WW",
-      "price": 69.94,
+      "price": 65.58,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -443,14 +453,16 @@
         "2026-12-08": 69.94,
         "2026-12-09": 69.94,
         "2026-12-10": 69.94,
-        "2026-12-11": 69.94
+        "2026-12-11": 65.58
       },
-      "low_price": 69.94,
+      "low_price": 65.58,
       "ph_ean": "6150705152154",
       "rating": 4.5,
       "synced": "2026-12-11",
-      "prev_price": 74.31,
-      "prev_date": "2026-12-04"
+      "prev_price": 69.94,
+      "prev_date": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Rowenta",
@@ -546,7 +558,9 @@
       "low_price": 43.5,
       "prev_price": 63.04,
       "prev_date": "2026-12-07",
-      "ph_ean": "3121040093641"
+      "ph_ean": "3121040093641",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "AirKing",
@@ -627,7 +641,9 @@
       "ph_ean": "8720256690894",
       "rating": 4.4,
       "prev_price": 249.99,
-      "prev_date": "2026-12-04"
+      "prev_date": "2026-12-04",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Aigostar",
@@ -724,7 +740,9 @@
       "ph_ean": "8433325330613",
       "prev_price": 76.0,
       "prev_date": "2026-11-13",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Honeywell",
@@ -776,7 +794,9 @@
       "rating": 4.4,
       "synced": "2026-12-11",
       "prev_price": 79.0,
-      "prev_date": "2026-12-09"
+      "prev_date": "2026-12-09",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

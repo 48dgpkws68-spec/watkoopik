@@ -105,7 +105,9 @@
       "prev_price": 225.5,
       "prev_date": "2026-11-19",
       "ph_ean": "8716164989021",
-      "rating": 1.0
+      "rating": 1.0,
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Adax",
@@ -196,12 +198,14 @@
       },
       "low_price": 269.0,
       "ph_ean": "7040664100480",
-      "rating": 4.9
+      "rating": 4.9,
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Eurom",
       "name": "Alutherm 1500 WiFi",
-      "price": 126.59,
+      "price": 129.99,
       "score": 9.0,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,2 van 5",
@@ -283,13 +287,15 @@
         "2026-12-08": 129.99,
         "2026-12-09": 120.09,
         "2026-12-10": 123.19,
-        "2026-12-11": 126.59
+        "2026-12-11": 129.99
       },
       "low_price": 96.84,
-      "prev_price": 123.19,
-      "prev_date": "2026-12-10",
+      "prev_price": 126.59,
+      "prev_date": "2026-12-11",
       "ph_ean": "8713415360745",
-      "rating": 4.2
+      "rating": 4.2,
+      "levering": "Op voorraad. Voor 22:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Quality Heating",
@@ -328,12 +334,14 @@
       "low_price": 99.0,
       "ph_ean": "8720813382590",
       "rating": 4.4,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Eurom",
       "name": "Mon Soleil 450 Verre Wi-Fi",
-      "price": 192.49,
+      "price": 191.85,
       "score": 8.8,
       "label": null,
       "reviews": "",
@@ -400,13 +408,15 @@
         "2026-12-08": 193.76,
         "2026-12-09": 193.76,
         "2026-12-10": 193.12,
-        "2026-12-11": 192.49
+        "2026-12-11": 191.85
       },
-      "low_price": 192.49,
+      "low_price": 191.85,
       "synced": "2026-12-11",
       "ph_ean": "8713415361711",
-      "prev_price": 193.12,
-      "prev_date": "2026-12-10"
+      "prev_price": 192.49,
+      "prev_date": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "De'Longhi",
@@ -461,7 +471,9 @@
       "ph_ean": "8004399850798",
       "synced": "2026-12-11",
       "prev_price": 144.95,
-      "prev_date": "2026-12-08"
+      "prev_date": "2026-12-08",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Dimplex",
@@ -549,7 +561,9 @@
       "prev_price": 79.0,
       "prev_date": "2026-11-30",
       "ph_ean": "8716412237201",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Aironex",
@@ -634,7 +648,9 @@
       "ph_ean": "8720892170385",
       "rating": 4.5,
       "prev_price": 49.95,
-      "prev_date": "2026-12-04"
+      "prev_date": "2026-12-04",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "VONROC",
@@ -730,7 +746,9 @@
       "prev_price": 74.95,
       "prev_date": "2026-10-30",
       "ph_ean": "8717479101061",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 20:30 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Varin",
@@ -787,7 +805,9 @@
       "ph_ean": "8720828286470",
       "synced": "2026-12-11",
       "prev_price": 193.95,
-      "prev_date": "2026-11-30"
+      "prev_date": "2026-11-30",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

@@ -22,7 +22,7 @@
     {
       "brand": "Bosch",
       "name": "EasyHedgeCut 18-45 (met accu en lader)",
-      "price": 70.99,
+      "price": 98.09,
       "score": 9.3,
       "label": "Beste keuze",
       "reviews": "bol-score 4,7 van 5",
@@ -90,19 +90,21 @@
         "2026-12-08": 70.99,
         "2026-12-09": 70.99,
         "2026-12-10": 70.99,
-        "2026-12-11": 70.99
+        "2026-12-11": 98.09
       },
       "low_price": 70.99,
       "synced": "2026-12-11",
       "ph_ean": "4059952574967",
       "rating": 4.7,
-      "prev_price": 89.0,
-      "prev_date": "2026-12-06"
+      "prev_price": 70.99,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Einhell",
       "name": "GH-EH 4245",
-      "price": 58.79,
+      "price": 49.59,
       "score": 8.8,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,8 van 5",
@@ -187,13 +189,15 @@
         "2026-12-08": 48.99,
         "2026-12-09": 54.52,
         "2026-12-10": 58.77,
-        "2026-12-11": 58.79
+        "2026-12-11": 49.59
       },
       "low_price": 32.99,
-      "prev_price": 58.77,
-      "prev_date": "2026-12-10",
+      "prev_price": 58.79,
+      "prev_date": "2026-12-11",
       "ph_ean": "4006825585049",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bosch",
@@ -247,12 +251,14 @@
       "ph_ean": "4059952580401",
       "synced": "2026-12-11",
       "prev_price": 222.03,
-      "prev_date": "2026-11-27"
+      "prev_date": "2026-11-27",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "BLACK+DECKER",
       "name": "GTC1845L20",
-      "price": 83.0,
+      "price": 79.99,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -336,13 +342,15 @@
         "2026-12-08": 79.99,
         "2026-12-09": 83.0,
         "2026-12-10": 83.0,
-        "2026-12-11": 83.0
+        "2026-12-11": 79.99
       },
       "low_price": 73.86,
-      "prev_price": 79.99,
-      "prev_date": "2026-12-08",
+      "prev_price": 83.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "5035048554128",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "GARDENA",
@@ -438,7 +446,9 @@
       "prev_price": 69.99,
       "prev_date": "2026-10-23",
       "ph_ean": "4078500042475",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "Op voorraad. Voor 16:00 uur besteld, woensdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "BLACK+DECKER",
@@ -533,7 +543,9 @@
       "prev_price": 53.0,
       "prev_date": "2026-12-09",
       "ph_ean": "5035048677988",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Makita",
@@ -619,7 +631,9 @@
       "prev_price": 111.54,
       "prev_date": "2026-11-29",
       "ph_ean": "0088381777131",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Powerplus",
@@ -714,7 +728,9 @@
       "prev_price": 49.95,
       "prev_date": "2026-12-06",
       "ph_ean": "5400338092220",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "GARDENA",
@@ -809,12 +825,14 @@
       "prev_price": 89.8,
       "prev_date": "2026-12-09",
       "ph_ean": "4078500016582",
-      "rating": 4.2
+      "rating": 4.2,
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bosch",
       "name": "UniversalHedgePole 18",
-      "price": 213.48,
+      "price": 213.99,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -898,13 +916,15 @@
         "2026-12-08": 210.24,
         "2026-12-09": 209.58,
         "2026-12-10": 209.58,
-        "2026-12-11": 213.48
+        "2026-12-11": 213.99
       },
       "low_price": 173.0,
-      "prev_price": 209.58,
-      "prev_date": "2026-12-10",
+      "prev_price": 213.48,
+      "prev_date": "2026-12-11",
       "ph_ean": "3165140888042",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

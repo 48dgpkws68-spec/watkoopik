@@ -86,7 +86,9 @@
       "rating": 5.0,
       "synced": "2026-12-11",
       "prev_price": 775.0,
-      "prev_date": "2026-12-02"
+      "prev_date": "2026-12-02",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "TCL",
@@ -139,7 +141,9 @@
       "low_price": 509.0,
       "ph_ean": "5901292526986",
       "rating": 4.4,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "TCL",
@@ -194,7 +198,9 @@
       "rating": 5.0,
       "synced": "2026-12-11",
       "prev_price": 1399.0,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Sharp",
@@ -246,12 +252,14 @@
       "low_price": 579.0,
       "ph_ean": "5905683274425",
       "rating": 5.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
       "name": "QE65QN83H",
-      "price": 1099.0,
+      "price": 1199.0,
       "score": 8.7,
       "label": null,
       "reviews": "",
@@ -293,13 +301,15 @@
         "2026-12-08": 1277.0,
         "2026-12-09": 1302.54,
         "2026-12-10": 1302.54,
-        "2026-12-11": 1099.0
+        "2026-12-11": 1199.0
       },
       "low_price": 1019.0,
       "ph_ean": "8806099129613",
       "synced": "2026-12-11",
-      "prev_price": 1302.54,
-      "prev_date": "2026-12-10"
+      "prev_price": 1099.0,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Hisense",
@@ -354,12 +364,14 @@
       "rating": 4.8,
       "synced": "2026-12-11",
       "prev_price": 799.0,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
       "name": "65PQS7801/12",
-      "price": 569.0,
+      "price": 575.93,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,0 van 5",
@@ -402,14 +414,16 @@
         "2026-12-08": 569.0,
         "2026-12-09": 569.0,
         "2026-12-10": 575.93,
-        "2026-12-11": 569.0
+        "2026-12-11": 575.93
       },
       "low_price": 549.0,
       "ph_ean": "8718863051689",
       "rating": 4.0,
       "synced": "2026-12-11",
-      "prev_price": 575.93,
-      "prev_date": "2026-12-10"
+      "prev_price": 569.0,
+      "prev_date": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "TCL",
@@ -467,7 +481,9 @@
       "rating": 4.4,
       "synced": "2026-12-11",
       "prev_price": 640.0,
-      "prev_date": "2026-12-01"
+      "prev_date": "2026-12-01",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Hisense",
@@ -520,7 +536,9 @@
       "rating": 4.6,
       "synced": "2026-12-11",
       "prev_price": 749.0,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "TCL",
@@ -560,7 +578,9 @@
       "low_price": 514.65,
       "ph_ean": "5901292528584",
       "rating": 4.8,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

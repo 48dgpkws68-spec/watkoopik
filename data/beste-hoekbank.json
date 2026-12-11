@@ -106,7 +106,9 @@
       "prev_price": 1049.0,
       "prev_date": "2026-11-30",
       "ph_ean": "8714713068876",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Beliani",
@@ -193,7 +195,9 @@
       },
       "low_price": 839.99,
       "ph_ean": "4251682220514",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "WOOOD",
@@ -278,7 +282,9 @@
         "2026-12-11": 2899.0
       },
       "low_price": 2899.0,
-      "ph_ean": "8714713264834"
+      "ph_ean": "8714713264834",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Zuiver",
@@ -315,7 +321,9 @@
       },
       "low_price": 1549.0,
       "ph_ean": "8718548101593",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Meubella",
@@ -354,7 +362,9 @@
       "low_price": 1099.0,
       "ph_ean": "8721225019043",
       "rating": 4.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Dimehouse",
@@ -430,7 +440,9 @@
       },
       "low_price": 1259.96,
       "synced": "2026-12-11",
-      "ph_ean": "8720239866742"
+      "ph_ean": "8720239866742",
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bronx71",
@@ -489,7 +501,9 @@
       },
       "low_price": 1199.95,
       "ph_ean": "8721077043029",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Beliani",
@@ -542,7 +556,9 @@
       "ph_ean": "4251682262460",
       "synced": "2026-12-11",
       "prev_price": 1097.99,
-      "prev_date": "2026-11-30"
+      "prev_date": "2026-11-30",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Lisomme",
@@ -627,7 +643,9 @@
         "2026-12-11": 761.0
       },
       "low_price": 761.0,
-      "ph_ean": "8721145202174"
+      "ph_ean": "8721145202174",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "House Nordic",
@@ -714,7 +732,9 @@
       "low_price": 493.7,
       "prev_price": 493.7,
       "prev_date": "2026-12-07",
-      "ph_ean": "5713917026517"
+      "ph_ean": "5713917026517",
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

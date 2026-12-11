@@ -106,7 +106,9 @@
       "prev_price": 41.08,
       "prev_date": "2026-12-05",
       "ph_ean": "8719134201727",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 20:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "LEGO",
@@ -193,7 +195,9 @@
       "prev_price": 42.99,
       "prev_date": "2026-12-10",
       "ph_ean": "5702017812540",
-      "rating": 4.9
+      "rating": 4.9,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "BaByliss",
@@ -280,7 +284,9 @@
       "prev_price": 39.99,
       "prev_date": "2026-12-06",
       "ph_ean": "3030050153651",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Remington",
@@ -367,12 +373,14 @@
       "ph_ean": "4008496759323",
       "rating": 4.5,
       "prev_price": 32.9,
-      "prev_date": "2026-12-01"
+      "prev_date": "2026-12-01",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Oral-B",
       "name": "iO2 elektrische tandenborstel Calm Pink",
-      "price": 39.99,
+      "price": 36.85,
       "score": 8.7,
       "label": "Beste premium",
       "oneliner": "Instapmodel van de iO-reeks met druksensor.",
@@ -446,20 +454,22 @@
         "2026-12-08": 36.85,
         "2026-12-09": 39.99,
         "2026-12-10": 39.99,
-        "2026-12-11": 39.99
+        "2026-12-11": 36.85
       },
       "low_price": 34.99,
       "synced": "2026-12-11",
       "reviews": "bol-score 4,3 van 5",
-      "prev_price": 36.85,
-      "prev_date": "2026-12-08",
+      "prev_price": 39.99,
+      "prev_date": "2026-12-11",
       "ph_ean": "8700216612265",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Yankee Candle",
       "name": "Autumn Daydream Large Jar",
-      "price": 34.9,
+      "price": 32.53,
       "score": 8.4,
       "label": null,
       "oneliner": "Grote geurkaars met tot 90 branduren.",
@@ -533,15 +543,17 @@
         "2026-12-08": 32.55,
         "2026-12-09": 32.55,
         "2026-12-10": 32.05,
-        "2026-12-11": 34.9
+        "2026-12-11": 32.53
       },
       "low_price": 31.41,
       "synced": "2026-12-11",
       "reviews": "bol-score 5,0 van 5",
-      "prev_price": 32.05,
-      "prev_date": "2026-12-10",
+      "prev_price": 34.9,
+      "prev_date": "2026-12-11",
       "ph_ean": "5038581154046",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Moleskine",
@@ -628,7 +640,9 @@
       "prev_price": 16.5,
       "prev_date": "2026-11-26",
       "ph_ean": "9788883701122",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Stanley",
@@ -695,7 +709,9 @@
       "synced": "2026-12-11",
       "ph_ean": "1210001965416",
       "prev_price": 56.99,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Uiterlijk 21 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Braun",
@@ -763,12 +779,14 @@
       "ph_ean": "4210201423508",
       "prev_price": 34.29,
       "prev_date": "2026-11-11",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
       "name": "OneBlade Intimate QP1924/24",
-      "price": 41.4,
+      "price": 34.99,
       "score": 8.1,
       "label": null,
       "oneliner": "Trimmer en scheerapparaat voor de bikinilijn.",
@@ -826,14 +844,16 @@
         "2026-12-08": 34.99,
         "2026-12-09": 41.2,
         "2026-12-10": 41.2,
-        "2026-12-11": 41.4
+        "2026-12-11": 34.99
       },
       "low_price": 26.14,
       "synced": "2026-12-11",
       "ph_ean": "8720689037846",
-      "prev_price": 41.2,
-      "prev_date": "2026-12-10",
-      "rating": 4.3
+      "prev_price": 41.4,
+      "prev_date": "2026-12-11",
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

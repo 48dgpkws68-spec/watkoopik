@@ -109,7 +109,9 @@
       "prev_price": 269.95,
       "prev_date": "2026-12-07",
       "ph_ean": "6972147073299",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "70mai",
@@ -147,7 +149,9 @@
       },
       "low_price": 129.0,
       "ph_ean": "6971669786380",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "BlackVue",
@@ -238,7 +242,9 @@
       "low_price": 691.95,
       "prev_price": 691.95,
       "prev_date": "2026-11-29",
-      "ph_ean": "8800275802758"
+      "ph_ean": "8800275802758",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "VIOFO",
@@ -333,7 +339,9 @@
       "ph_ean": "6972147073268",
       "rating": 5.0,
       "prev_price": 183.95,
-      "prev_date": "2026-12-01"
+      "prev_date": "2026-12-01",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Vantrue",
@@ -425,7 +433,9 @@
       "prev_price": 229.0,
       "prev_date": "2026-11-29",
       "ph_ean": "0193368011525",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Vantrue",
@@ -517,7 +527,9 @@
       "prev_price": 250.0,
       "prev_date": "2026-12-06",
       "ph_ean": "8712111304909",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "70mai",
@@ -613,7 +625,9 @@
       "prev_price": 157.13,
       "prev_date": "2026-10-21",
       "ph_ean": "6971669782740",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "70mai",
@@ -705,12 +719,14 @@
       "prev_price": 247.95,
       "prev_date": "2026-11-14",
       "ph_ean": "6971669785024",
-      "rating": 3.7
+      "rating": 3.7,
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "70mai",
       "name": "Dash Cam A500S met Rear Cam",
-      "price": 110.53,
+      "price": 110.34,
       "score": 8.1,
       "label": null,
       "reviews": "bol-score 4,0 van 5",
@@ -791,13 +807,15 @@
         "2026-12-08": 110.55,
         "2026-12-09": 110.93,
         "2026-12-10": 110.56,
-        "2026-12-11": 110.53
+        "2026-12-11": 110.34
       },
       "low_price": 104.95,
-      "prev_price": 110.56,
-      "prev_date": "2026-12-10",
+      "prev_price": 110.53,
+      "prev_date": "2026-12-11",
       "ph_ean": "6971669780913",
-      "rating": 4.0
+      "rating": 4.0,
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "VIOFO",
@@ -852,7 +870,9 @@
       "ph_ean": "6972147074647",
       "synced": "2026-12-11",
       "prev_price": 369.95,
-      "prev_date": "2026-11-30"
+      "prev_date": "2026-11-30",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

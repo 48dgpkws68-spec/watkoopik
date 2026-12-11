@@ -24,7 +24,7 @@
     {
       "brand": "Philips",
       "name": "Wake-up Light HF3531/01",
-      "price": 144.99,
+      "price": 158.99,
       "score": 9.2,
       "label": "Beste keuze",
       "oneliner": "Wekker die je wakker maakt met langzaam opkomend licht.",
@@ -98,14 +98,16 @@
         "2026-12-08": 132.49,
         "2026-12-09": 137.2,
         "2026-12-10": 131.0,
-        "2026-12-11": 144.99
+        "2026-12-11": 158.99
       },
       "low_price": 115.0,
       "synced": "2026-12-11",
-      "prev_price": 131.0,
-      "prev_date": "2026-12-10",
+      "prev_price": 144.99,
+      "prev_date": "2026-12-11",
       "ph_ean": "8710103783367",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Denver",
@@ -192,7 +194,9 @@
       "prev_price": 74.0,
       "prev_date": "2026-12-06",
       "ph_ean": "5706751055416",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Kobo",
@@ -279,12 +283,14 @@
       "prev_price": 169.0,
       "prev_date": "2026-12-06",
       "ph_ean": "0681495009558",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "De'Longhi",
       "name": "Nespresso Citiz EN167.B",
-      "price": 134.45,
+      "price": 129.99,
       "score": 8.7,
       "label": null,
       "oneliner": "Retro cupmachine voor espresso en lungo.",
@@ -358,15 +364,17 @@
         "2026-12-08": 137.95,
         "2026-12-09": 137.4,
         "2026-12-10": 119.9,
-        "2026-12-11": 134.45
+        "2026-12-11": 129.99
       },
       "low_price": 119.9,
       "synced": "2026-12-11",
       "reviews": "bol-score 4,4 van 5",
-      "prev_price": 119.9,
-      "prev_date": "2026-12-10",
+      "prev_price": 134.45,
+      "prev_date": "2026-12-11",
       "ph_ean": "8004399331389",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Beurer",
@@ -453,7 +461,9 @@
       "ph_ean": "4211125644048",
       "rating": 4.4,
       "prev_price": 49.99,
-      "prev_date": "2026-12-01"
+      "prev_date": "2026-12-01",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Inventum",
@@ -540,7 +550,9 @@
       "prev_price": 43.0,
       "prev_date": "2026-12-09",
       "ph_ean": "8712876020762",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips Hue",
@@ -627,7 +639,9 @@
       "prev_price": 90.0,
       "prev_date": "2026-12-02",
       "ph_ean": "8721103103635",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
@@ -678,12 +692,14 @@
       "ph_ean": "8720389000539",
       "synced": "2026-12-11",
       "prev_price": 96.99,
-      "prev_date": "2026-12-08"
+      "prev_date": "2026-12-08",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "SMEG",
       "name": "KLF05CREU mini waterkoker 0,8 l",
-      "price": 112.0,
+      "price": 92.0,
       "score": 8.2,
       "label": null,
       "oneliner": "Kleine retro-waterkoker voor een of twee koppen thee.",
@@ -757,15 +773,17 @@
         "2026-12-08": 89.0,
         "2026-12-09": 96.54,
         "2026-12-10": 92.0,
-        "2026-12-11": 112.0
+        "2026-12-11": 92.0
       },
       "low_price": 84.0,
       "synced": "2026-12-11",
       "reviews": "bol-score 4,4 van 5",
-      "prev_price": 92.0,
-      "prev_date": "2026-12-10",
+      "prev_price": 112.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "8017709302160",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "JBL",
@@ -850,7 +868,9 @@
       "synced": "2026-12-11",
       "reviews": "bol-score 4,8 van 5",
       "ph_ean": "1200130034299",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

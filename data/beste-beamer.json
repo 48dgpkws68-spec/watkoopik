@@ -92,12 +92,14 @@
       "ph_ean": "6942351427010",
       "rating": 5.0,
       "prev_price": 1338.0,
-      "prev_date": "2026-12-09"
+      "prev_date": "2026-12-09",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Epson",
       "name": "EpiqVision Flex CO-FH02",
-      "price": 508.42,
+      "price": 507.79,
       "score": 8.9,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,4 van 5",
@@ -182,13 +184,15 @@
         "2026-12-08": 508.26,
         "2026-12-09": 510.35,
         "2026-12-10": 508.59,
-        "2026-12-11": 508.42
+        "2026-12-11": 507.79
       },
       "low_price": 469.93,
-      "prev_price": 508.59,
-      "prev_date": "2026-12-10",
+      "prev_price": 508.42,
+      "prev_date": "2026-12-11",
       "ph_ean": "8715946706832",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "XGIMI",
@@ -270,7 +274,9 @@
       "prev_price": 1365.5,
       "prev_date": "2026-12-06",
       "ph_ean": "6935670509369",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "XGIMI",
@@ -358,7 +364,9 @@
       "ph_ean": "6935670508157",
       "prev_price": 363.5,
       "prev_date": "2026-12-06",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Anker",
@@ -453,7 +461,9 @@
       "prev_price": 570.26,
       "prev_date": "2026-12-08",
       "ph_ean": "0194644201777",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
@@ -541,7 +551,9 @@
       "low_price": 384.0,
       "prev_price": 396.06,
       "prev_date": "2026-11-23",
-      "ph_ean": "7640186962759"
+      "ph_ean": "7640186962759",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "BenQ",
@@ -596,7 +608,9 @@
       "ph_ean": "4718755096327",
       "synced": "2026-12-11",
       "prev_price": 1693.99,
-      "prev_date": "2026-12-02"
+      "prev_date": "2026-12-02",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Dangbei",
@@ -690,7 +704,9 @@
       "low_price": 399.0,
       "prev_price": 463.56,
       "prev_date": "2026-12-07",
-      "ph_ean": "6971974621598"
+      "ph_ean": "6971974621598",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "BenQ",
@@ -786,7 +802,9 @@
       "prev_price": 1399.41,
       "prev_date": "2026-12-09",
       "ph_ean": "4718755093548",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Epson",
@@ -841,7 +859,9 @@
       "ph_ean": "8715946710631",
       "synced": "2026-12-11",
       "prev_price": 980.02,
-      "prev_date": "2026-12-05"
+      "prev_date": "2026-12-05",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

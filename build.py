@@ -408,6 +408,75 @@ def chk_html(p, g, short=False):
     if short: d = " ".join(d.split()[:2])[:6].rstrip()
     return '<small class="chk">%s %s</small>' % ("gecontroleerd" if short else "Prijs gecontroleerd op", e(d))
 
+# ---------- bezorgbelofte van bol (winstplan punt 6, 11 dec 2026) ----------
+# tools/bol_sync.py bewaart offer.deliveryDescription (levering) en de checkdatum (levering_check). Alleen echte bol-tekst:
+# chip "Morgen in huis" als de check van vandaag of gisteren is. Van 14 t/m 23 dec in kerst- en cadeaugidsen een telregel boven
+# het podium en bij levering na 24 dec eerlijk "Na kerst in huis". Terugdraaien: LEVER_AAN = False.
+LEVER_AAN = True
+LEVER_KERST_VAN, LEVER_KERST_TOT, KERSTAVOND = datetime.date(2026, 12, 14), datetime.date(2026, 12, 23), datetime.date(2026, 12, 24)
+_WEEKDAGEN = ["maandag", "dinsdag", "woensdag", "donderdag", "vrijdag", "zaterdag", "zondag"]
+def lever_vers(p):
+    return LEVER_AAN and bool(p.get("levering")) and p.get("levering_check") in (TODAY.isoformat(), (TODAY - datetime.timedelta(days=1)).isoformat())
+def lever_datum(p):
+    """(vroegste, laatste) bezorgdag volgens de bol-tekst, gerekend vanaf de checkdatum. Onbekende tekst = None (dan zeggen we niets).
+    'Uiterlijk 18 december' en '1 - 2 weken' zijn een bovengrens, 'morgen' en 'dinsdag' een vaste dag."""
+    t = p["levering"].lower(); c = datetime.date.fromisoformat(p["levering_check"][:10]); dag = datetime.timedelta(days=1)
+    if "vandaag in huis" in t: return c, c
+    if "morgen in huis" in t: return c + dag, c + dag
+    m = re.search(r"\b(%s) in huis" % "|".join(_WEEKDAGEN), t)
+    if m:
+        d = c + datetime.timedelta(days=(_WEEKDAGEN.index(m.group(1)) - c.weekday() - 1) % 7 + 1); return d, d
+    m = re.search(r"\b(\d{1,2}) (%s)\b" % "|".join(MONTHS[1:]), t)
+    if m:
+        try: d = datetime.date(c.year, MONTHS.index(m.group(2)), int(m.group(1)))
+        except ValueError: return None
+        if d < c: d = datetime.date(c.year + 1, d.month, d.day)
+        return (c + dag if "uiterlijk" in t else d), d
+    def werkdagen(n):
+        d = c
+        while n:
+            d += dag
+            if d.weekday() < 5: n -= 1
+        return d
+    m = re.search(r"(\d+)\s*(?:-\s*(\d+)\s*)?werkdag", t)
+    if m: return werkdagen(int(m.group(1))), werkdagen(int(m.group(2) or m.group(1)))
+    m = re.search(r"(\d+)\s*(?:-\s*(\d+)\s*)?we(?:e)?k", t)
+    if m: return c + datetime.timedelta(days=7 * int(m.group(1))), c + datetime.timedelta(days=7 * int(m.group(2) or m.group(1)))
+    m = re.search(r"(\d+)\s*(?:-\s*(\d+)\s*)?dag(?:en)?\b", t)
+    if m: return c + dag, c + datetime.timedelta(days=int(m.group(2) or m.group(1)))  # "6 dagen" = bovengrens, dus hooguit "mogelijk na kerst"
+    return None
+def kerst_lever(g):
+    return LEVER_KERST_VAN <= TODAY <= LEVER_KERST_TOT and (g.get("cat") == "cadeaus" or "kerst" in g["slug"])
+def morgen_in_huis(p):
+    return lever_vers(p) and "morgen in huis" in p["levering"].lower() and beschikbaar(p) != "https://schema.org/OutOfStock"
+def na_kerst(p, g):
+    """'zeker' = vroegste bezorgdag na 24 dec, 'mogelijk' = alleen de bovengrens valt na 24 dec, '' = voor kerst of onbekend."""
+    if not (kerst_lever(g) and lever_vers(p)): return ""
+    d = lever_datum(p)
+    if not d: return ""
+    return "zeker" if d[0] > KERSTAVOND else "mogelijk" if d[1] > KERSTAVOND else ""
+_CHIP = '<span class="lev-chip" style="display:inline-block;margin:6px 0 0;padding:3px 10px;border-radius:999px;font-size:.78rem;font-weight:700;background:%s;color:%s">%s</span>'
+def lever_chip(p, g):
+    nk = na_kerst(p, g)
+    if nk == "zeker": return _CHIP % ("#fdecea", "#9b2c1f", "Na kerst in huis")
+    if nk == "mogelijk": return _CHIP % ("#fdf3e1", "#8a5a00", "Mogelijk pas na kerst in huis")
+    if morgen_in_huis(p): return _CHIP % ("#e6f6ec", "#1d6b3a", "Morgen in huis")
+    return ""
+def lever_regel(g):
+    """14 t/m 23 dec, kerst- en cadeaugidsen: 'X van deze 10 zijn morgen in huis (bol, gecontroleerd op <datum>)'."""
+    if not kerst_lever(g): return ""
+    ps = g["products"]; vers = [p for p in ps if lever_vers(p)]
+    if not vers: return ""
+    n = sum(1 for p in ps if morgen_in_huis(p)); laat = sum(1 for p in ps if na_kerst(p, g) == "zeker"); misschien = sum(1 for p in ps if na_kerst(p, g) == "mogelijk")
+    d = max(p["levering_check"] for p in vers)[:10].split("-"); dt = "%d %s" % (int(d[2]), MONTHS[int(d[1])])
+    zin = []
+    if n: zin.append("<b>%d van deze %d %s morgen in huis</b> (bol, gecontroleerd op %s)." % (n, len(ps), "is" if n == 1 else "zijn", dt))
+    pre = "" if n else "Bezorging volgens bol (gecontroleerd op %s): " % dt
+    if laat: zin.append("%s%d %s pas na kerst in huis." % (pre, laat, "komt" if laat == 1 else "komen")); pre = ""
+    if misschien: zin.append("%s%d %s mogelijk pas na kerst." % (pre, misschien, "komt" if misschien == 1 else "komen"))
+    if not zin: return ""
+    return '<p class="lev-regel" style="margin:14px 0 0;padding:12px 16px;border-radius:12px;background:#e6f6ec;color:#16432a;font-size:.95rem">%s</p>' % " ".join(zin)
+
 def stars(score):
     full = int(round(score / 2)); return '<span class="stars" aria-label="%s van 10">%s</span>' % (score, "".join(STAR % ("#f5b324" if i < full else "#e3dff0") for i in range(5)))
 
@@ -1054,7 +1123,17 @@ newest = sorted(guides, key=lambda g: (g.get("published", g.get("updated", "")),
 SEIZOEN_SLUGS = ["beste-tv-55-inch", "beste-tv-65-inch", "beste-tv-onder-500-euro", "beste-sinterklaascadeau-onder-25-euro", "beste-cadeau-voor-hem-onder-50-euro",
                  "beste-cadeau-voor-haar-onder-50-euro", "beste-kerstcadeau-voor-ouders", "beste-tech-cadeau-onder-100-euro", "beste-cadeau-voor-thuiswerkers", "beste-adventskalender"]
 seizoen = [_by_slug[s] for s in SEIZOEN_SLUGS if s in _by_slug]
+# januariblok (winstplan punt 13, 11 dec 2026): van 26 dec t/m 31 jan neemt dit blok de plek van het kerstblok over (kerstklif opvangen).
+# Goede voornemens en winter: fitness, airfryer, weegschaal, smartwatch, warmte, licht en slapen (dekbedden verkochten al op 9 en 10 dec).
+JANUARI_SLUGS = ["beste-hometrainer", "beste-loopband-onder-300-euro", "beste-airfryer-onder-100-euro", "beste-weegschaal", "beste-smartwatch",
+                 "beste-elektrische-deken", "beste-daglichtlamp", "beste-donzen-dekbed", "beste-topper-zijslaper", "beste-matras-180x200"]
+JANUARI_VAN, JANUARI_TOT = datetime.date(2026, 12, 26), datetime.date(2027, 1, 31)
+januari = [_by_slug[s] for s in JANUARI_SLUGS if s in _by_slug]
 def seizoen_sec(root=""):
+    if januari and JANUARI_VAN <= TODAY <= JANUARI_TOT:
+        return '''<section data-hue="1" style="padding-bottom:0"><div class="wrap">
+<div class="sec-head rv"><div><span class="kick">Januari · Goede voornemens · Winter</span><h2>Fit en uitgerust <span class="grad">het nieuwe jaar in</span></h2></div><a class="more" href="%sgidsen.html">Alle gidsen →</a></div>
+<div class="gl">%s</div></div></section>''' % (root, "".join(gcard(g, root) for g in januari))
     if not seizoen or TODAY > datetime.date(2026, 12, 25): return ""
     return '''<section data-hue="1" style="padding-bottom:0"><div class="wrap">
 <div class="sec-head rv"><div><span class="kick">Sinterklaas · Kerst · Black Friday</span><h2>Cadeaus en tv's <span class="grad">voor december</span></h2></div><a class="more" href="%scadeaus/">Alle cadeaugidsen →</a></div>
@@ -1240,7 +1319,7 @@ for g in guides:
     root = "../"; ps = g["products"]; top = ps[0]
     labs = [p for p in ps if p.get("label")][:3]
     podium = "".join('''<div class="pd%s"><span class="lbl">%s</span><div class="im">%s</div><h3>%s %s</h3><div class="pr">%s</div>%s<p>%s</p>%s</div>''' % (
-        " first" if i == 0 else "", e(p["label"]), img_of(p), e(p["brand"]), e(p["name"]), eur(p["price"]), chk_html(p, g), e(p["oneliner"]), shop_a(p, g, "btn btn-buy btn-sm magnet", "podium") + amazon_a(p, g, "podium")) for i, p in enumerate(labs))
+        " first" if i == 0 else "", e(p["label"]), img_of(p), e(p["brand"]), e(p["name"]), eur(p["price"]), chk_html(p, g) + lever_chip(p, g), e(p["oneliner"]), shop_a(p, g, "btn btn-buy btn-sm magnet", "podium") + amazon_a(p, g, "podium")) for i, p in enumerate(labs))
     keys = list(ps[0]["specs"].keys())[:3]
     rows = "".join('<tr><td><span class="rk%s">%d</span></td><td class="nm"><span class="ti">%s<span>%s<small>%s</small></span></span></td>%s<td><b>%s</b>%s</td><td><span class="sc%s">%s</span></td><td class="bc">%s</td></tr>' % (
         " r1" if p["rank"] == 1 else "", p["rank"], ('<img src="%s" alt="" loading="lazy">' % e(p["image"])) if p.get("image") else "", e(p["brand"]), e(p["name"]),
@@ -1251,7 +1330,7 @@ for g in guides:
 <div class="pr-txt">%s</div><div class="pc"><div class="pros"><h4>Pluspunten</h4><ul>%s</ul></div><div class="cons"><h4>Minpunten</h4><ul>%s</ul></div></div>
 %s<div class="ideal"><b>Ideaal voor:</b> %s</div><div class="buy">%s%s<small>Prijs gecontroleerd op %s</small></div>%s%s</article>''' % (
         " top" if p["rank"] == 1 else "", p["rank"], p["rank"], img_of(p), ('<span class="pr-lbl">%s</span>' % e(p["label"])) if p.get("label") else "", e(p["brand"]), e(p["name"]),
-        eur(p["price"]), stars(p["score"]), p["score"], ('<span>%s</span>' % e(rev_txt(p))) if rev_txt(p) else "", bars(p, g), "".join("<span><b>%s:</b> %s</span>" % (e(k), e(str(v))) for k, v in p["specs"].items()),
+        eur(p["price"]), stars(p["score"]), p["score"], ('<span>%s</span>' % e(rev_txt(p))) if rev_txt(p) else "", lever_chip(p, g) + bars(p, g), "".join("<span><b>%s:</b> %s</span>" % (e(k), e(str(v))) for k, v in p["specs"].items()),
         "".join("<p>%s</p>" % e(t) for t in p["text"].split("\n\n")), "".join("<li>%s</li>" % e(x) for x in p["pros"]), "".join("<li>%s</li>" % e(x) for x in p["cons"]),
         hist_box(p), e(p["ideal"]), shop_a(p, g), amazon_a(p, g), e(chk_date(p, g)), pa_html(p, g), upgrade_tip(g) if p["rank"] == 1 else "") for p in ps)
     guide_html = "".join("<h3>%s</h3>%s" % (e(s["h"]), "".join("<p>%s</p>" % e(t) for t in s["p"].split("\n\n"))) for s in g["guide"]) + cl_more(g)
@@ -1348,6 +1427,12 @@ for g in guides:
     if len(ps) != 10: body = body.replace("De top 10 in detail", "De top %d in detail" % len(ps))
     # 1 dec 2026 (Nick: uitjeskiezer beter vindbaar in ChatGPT): kerstcadeaugidsen tippen een uitje als cadeau-alternatief.
     # Gewone (gevolgde) link: ChatGPT leest watkoopik veel, zo vindt het uitjeskiezer. Alleen op cadeaugidsen (leveren geen bol-geld op).
+    _lr = lever_regel(g)  # winstplan punt 6 (11 dec 2026): bezorgregel boven het podium, 14 t/m 23 dec
+    if _lr: body = body.replace('<div class="podium">', _lr + '<div class="podium">', 1)
+    # winstplan punt 13 (11 dec 2026): na kerst (26 dec t/m 31 jan) op de kerstboomgidsen één regel naar de opbergtas-gids, als die bestaat
+    _ot = _by_slug.get("beste-kerstboom-opbergtas")
+    if _ot and "kunstkerstboom" in g["slug"] and JANUARI_VAN <= TODAY <= JANUARI_TOT:
+        body = body.replace('<div class="podium">', '<p class="opberg-tip" style="margin:14px 0 0;padding:12px 16px;border-radius:12px;background:#f6f3ec;font-size:.95rem">Kerst voorbij? Berg je boom stofvrij op: bekijk de <a href="../%s" data-umami-event="opbergtas-tip" data-umami-event-gids="%s"><b>beste kerstboom-opbergtassen</b></a>.</p><div class="podium">' % (_ot["url"], e(g["slug"])), 1)
     if g["slug"] in UITJE_TIP:
         _u, _t = UITJE_TIP[g["slug"]]
         body = body.replace('<div class="pref-wrap">', '<p class="uitje-tip" style="margin:22px 0 0;padding:14px 16px;border-radius:12px;background:#f6f3ec;font-size:15px">Liever samen iets beleven dan iets uitpakken? Bekijk %s op <a href="https://uitjeskiezer.nl/%s" data-umami-event="uitjeskiezer-tip" data-umami-event-gids="%s">uitjeskiezer.nl</a>.</p><div class="pref-wrap">' % (_t, _u, g["slug"]), 1)

@@ -108,7 +108,9 @@
       "prev_price": 735.0,
       "prev_date": "2026-12-07",
       "ph_ean": "8806097341987",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Hisense",
@@ -166,7 +168,9 @@
       },
       "low_price": 659.0,
       "ph_ean": "6901101827135",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "AEG",
@@ -224,7 +228,9 @@
       "low_price": 1209.0,
       "synced": "2026-12-11",
       "prev_price": 1209.0,
-      "prev_date": "2026-11-25"
+      "prev_date": "2026-11-25",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -315,7 +321,9 @@
       "prev_price": 842.99,
       "prev_date": "2026-11-14",
       "ph_ean": "8806097341819",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "AEG",
@@ -392,7 +400,9 @@
       "synced": "2026-12-11",
       "ph_ean": "7333394161396",
       "prev_price": 899.0,
-      "prev_date": "2026-11-26"
+      "prev_date": "2026-11-26",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Siemens",
@@ -478,7 +488,9 @@
       "prev_price": 1229.0,
       "prev_date": "2026-12-09",
       "ph_ean": "4242003975671",
-      "rating": 4.0
+      "rating": 4.0,
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "LG",
@@ -569,12 +581,14 @@
       "ph_ean": "8806096654965",
       "prev_price": 695.0,
       "prev_date": "2026-12-03",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Inventum",
       "name": "VDW9030W",
-      "price": 611.0,
+      "price": 579.0,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -654,18 +668,20 @@
         "2026-12-08": 611.0,
         "2026-12-09": 611.0,
         "2026-12-10": 611.0,
-        "2026-12-11": 611.0
+        "2026-12-11": 579.0
       },
       "low_price": 549.0,
-      "prev_price": 599.0,
-      "prev_date": "2026-12-06",
+      "prev_price": 611.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "8712876130201",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Beko",
       "name": "BM3T3824W",
-      "price": 499.0,
+      "price": 489.0,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 4,8 van 5",
@@ -745,13 +761,15 @@
         "2026-12-08": 467.0,
         "2026-12-09": 467.0,
         "2026-12-10": 467.0,
-        "2026-12-11": 499.0
+        "2026-12-11": 489.0
       },
       "low_price": 424.0,
-      "prev_price": 467.0,
-      "prev_date": "2026-12-10",
+      "prev_price": 499.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "8690842722936",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Hisense",
@@ -789,7 +807,9 @@
       "low_price": 555.0,
       "ph_ean": "6901101829610",
       "rating": 4.3,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

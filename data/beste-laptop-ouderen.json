@@ -109,7 +109,9 @@
       "prev_price": 729.0,
       "prev_date": "2026-12-01",
       "ph_ean": "4711636346269",
-      "rating": 4.0
+      "rating": 4.0,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Acer",
@@ -201,7 +203,9 @@
       "prev_price": 424.99,
       "prev_date": "2026-12-01",
       "ph_ean": "4711721015575",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Apple",
@@ -296,15 +300,17 @@
       "prev_price": 1599.0,
       "prev_date": "2026-12-10",
       "ph_ean": "0195950695694",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 20:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Apple",
       "name": "MacBook Air 13 inch M5 (2026) 16 GB 512 GB",
-      "price": 1349.0,
+      "price": 1299.0,
       "score": 8.9,
       "label": null,
-      "reviews": "bol-score 4,7 van 5",
+      "reviews": "bol-score 4,8 van 5",
       "oneliner": "Compacte Apple-laptop die jarenlang snel en eenvoudig blijft.",
       "specs": {
         "Systeem": "macOS",
@@ -326,7 +332,7 @@
       "ideal": "Ouderen met een iPhone die een lichte laptop zoeken voor thuis en onderweg.",
       "text": "De MacBook Air 13 inch met M5-chip is de goedkopere broer van het 15 inch model in deze lijst. Met 1,23 kilo is hij heel licht. Dat is fijn voor wie minder kracht in de handen of polsen heeft, of hem vaak meeneemt naar familie of op vakantie. Het scherm van 13,6 inch is kleiner, maar heel scherp, zodat je de tekstgrootte in macOS zonder problemen een stap groter zet.\n\nNet als het 15 inch model heeft hij geen ventilator en is hij direct klaar als je het deksel opent. Met een iPhone werkt alles samen: foto's verschijnen vanzelf, FaceTime gaat via de laptop en wachtwoorden worden onthouden. Inloggen kan met je vinger via Touch ID. Apple levert lang updates, waardoor de laptop veilig blijft. Met 512 GB opslag is er ruimte voor jaren aan foto's. Op bol staat hij op een 4,7. Voor wie het grotere scherm niet nodig heeft, is dit de voordeligere Apple-keuze.",
       "ean": "0195950687408",
-      "rating": 4.7,
+      "rating": 4.8,
       "bol_title": "Apple MacBook Air (2026) 13.6 inch - M5 - 16 GB - 512 GB - Zilver",
       "url": "https://www.bol.com/nl/nl/p/apple-macbook-air-13-m5-16-gb-512-gb-zilver/9300000266631358/",
       "image": "https://media.s-bol.com/A3o3OMZ7ZnJj/ywJPZrz/550x334.jpg",
@@ -352,13 +358,15 @@
         "2026-12-08": 1269.0,
         "2026-12-09": 1269.0,
         "2026-12-10": 1269.0,
-        "2026-12-11": 1349.0
+        "2026-12-11": 1299.0
       },
       "low_price": 1235.0,
       "ph_ean": "0195950687408",
       "synced": "2026-12-11",
-      "prev_price": 1269.0,
-      "prev_date": "2026-12-10"
+      "prev_price": 1349.0,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 20:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Lenovo",
@@ -453,7 +461,9 @@
       "prev_price": 599.0,
       "prev_date": "2026-11-30",
       "ph_ean": "0199275372988",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "HP",
@@ -491,12 +501,14 @@
       },
       "low_price": 639.0,
       "ph_ean": "0199642655102",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "6 dagen",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Acer",
       "name": "Aspire 17 A17-51M-77GX Core 7 16 GB 1 TB",
-      "price": 1049.0,
+      "price": 929.0,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,8 van 5",
@@ -549,14 +561,16 @@
         "2026-12-08": 929.0,
         "2026-12-09": 949.0,
         "2026-12-10": 1049.0,
-        "2026-12-11": 1049.0
+        "2026-12-11": 929.0
       },
       "low_price": 799.0,
       "ph_ean": "4711721049464",
       "rating": 4.8,
       "synced": "2026-12-11",
-      "prev_price": 949.0,
-      "prev_date": "2026-12-09"
+      "prev_price": 1049.0,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Acer",
@@ -613,7 +627,9 @@
       "low_price": 469.0,
       "synced": "2026-12-11",
       "prev_price": 469.0,
-      "prev_date": "2026-11-30"
+      "prev_date": "2026-11-30",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "HP",
@@ -701,7 +717,9 @@
       "prev_price": 789.0,
       "prev_date": "2026-12-03",
       "ph_ean": "0199764730916",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "6 dagen",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Acer",
@@ -764,7 +782,9 @@
       "ph_ean": "4711474048158",
       "synced": "2026-12-11",
       "prev_price": 299.0,
-      "prev_date": "2026-11-20"
+      "prev_date": "2026-11-20",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

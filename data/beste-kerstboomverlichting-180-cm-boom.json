@@ -69,12 +69,14 @@
       "low_price": 30.95,
       "ph_ean": "8718532503792",
       "rating": 4.7,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Giftmas",
       "name": "Clusterverlichting 24 m 1200 LED",
-      "price": 29.95,
+      "price": 23.7,
       "score": 9.0,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,5 van 5",
@@ -105,14 +107,16 @@
       "ph": {
         "2026-12-09": 23.7,
         "2026-12-10": 23.7,
-        "2026-12-11": 29.95
+        "2026-12-11": 23.7
       },
       "low_price": 23.7,
       "ph_ean": "8720986036931",
       "rating": 4.5,
       "synced": "2026-12-11",
-      "prev_price": 23.7,
-      "prev_date": "2026-12-10"
+      "prev_price": 29.95,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Levano",
@@ -150,7 +154,9 @@
       },
       "low_price": 36.99,
       "ph_ean": "4745010993244",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Nordlandia",
@@ -193,7 +199,9 @@
       "rating": 4.3,
       "synced": "2026-12-11",
       "prev_price": 36.95,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Lomera",
@@ -233,7 +241,9 @@
       },
       "low_price": 28.99,
       "ph_ean": "8721046094717",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Lomera",
@@ -273,7 +283,9 @@
       },
       "low_price": 29.99,
       "ph_ean": "8721046094809",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Levano",
@@ -315,7 +327,9 @@
       "ph_ean": "4743353201002",
       "synced": "2026-12-11",
       "prev_price": 27.99,
-      "prev_date": "2026-12-09"
+      "prev_date": "2026-12-09",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Luxuriance Lights",
@@ -357,7 +371,9 @@
       "ph_ean": "8721516338815",
       "synced": "2026-12-11",
       "prev_price": 37.99,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "6 dagen",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Springos",
@@ -397,7 +413,9 @@
       },
       "low_price": 39.95,
       "ph_ean": "5908455317245",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Lomera",
@@ -437,7 +455,9 @@
       },
       "low_price": 44.99,
       "ph_ean": "8721046097961",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

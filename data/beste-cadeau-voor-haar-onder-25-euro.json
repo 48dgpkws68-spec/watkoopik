@@ -67,7 +67,9 @@
       "low_price": 22.49,
       "ph_ean": "5702017719696",
       "rating": 4.8,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Rituals",
@@ -143,12 +145,14 @@
       "ph_ean": "8719134204285",
       "prev_price": 21.97,
       "prev_date": "2026-12-09",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 20:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Tangle Teezer",
       "name": "Ultimate Detangler Millennial Pink",
-      "price": 17.5,
+      "price": 17.66,
       "score": 8.9,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,6 van 5",
@@ -212,14 +216,16 @@
         "2026-12-08": 17.95,
         "2026-12-09": 16.9,
         "2026-12-10": 16.9,
-        "2026-12-11": 17.5
+        "2026-12-11": 17.66
       },
       "low_price": 13.59,
       "synced": "2026-12-11",
-      "prev_price": 16.9,
-      "prev_date": "2026-12-10",
+      "prev_price": 17.5,
+      "prev_date": "2026-12-11",
       "ph_ean": "5060173376239",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 22:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Jumbo",
@@ -295,12 +301,14 @@
       "ph_ean": "4060539123942",
       "prev_price": 18.19,
       "prev_date": "2026-12-03",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Kneipp",
       "name": "Luxe Geschenkset Relaxing Lavendel",
-      "price": 19.39,
+      "price": 18.84,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -364,19 +372,21 @@
         "2026-12-08": 18.93,
         "2026-12-09": 18.96,
         "2026-12-10": 18.99,
-        "2026-12-11": 19.39
+        "2026-12-11": 18.84
       },
       "low_price": 17.37,
       "synced": "2026-12-11",
       "ph_ean": "8712585037068",
-      "prev_price": 18.99,
-      "prev_date": "2026-12-10",
-      "rating": 4.7
+      "prev_price": 19.39,
+      "prev_date": "2026-12-11",
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Moleskine",
       "name": "Classic notitieboek Large hardcover gelinieerd zwart",
-      "price": 20.49,
+      "price": 21.0,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -440,14 +450,16 @@
         "2026-12-08": 20.29,
         "2026-12-09": 21.0,
         "2026-12-10": 20.49,
-        "2026-12-11": 20.49
+        "2026-12-11": 21.0
       },
       "low_price": 20.29,
       "synced": "2026-12-11",
-      "prev_price": 21.0,
-      "prev_date": "2026-12-09",
+      "prev_price": 20.49,
+      "prev_date": "2026-12-11",
       "ph_ean": "9788867323067",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Pukka",
@@ -523,7 +535,9 @@
       "prev_price": 16.9,
       "prev_date": "2026-12-01",
       "ph_ean": "5063270117064",
-      "rating": 4.9
+      "rating": 4.9,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Dopper",
@@ -590,7 +604,9 @@
       "low_price": 14.95,
       "synced": "2026-12-11",
       "ph_ean": "8718469123766",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Weleda",
@@ -666,7 +682,9 @@
       "prev_price": 14.5,
       "prev_date": "2026-12-06",
       "ph_ean": "4001638526708",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Yankee Candle",
@@ -740,7 +758,9 @@
       "low_price": 16.95,
       "synced": "2026-12-11",
       "ph_ean": "5038581028996",
-      "rating": 4.0
+      "rating": 4.0,
+      "levering": "Op voorraad. Voor 16:00 uur besteld, woensdag in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

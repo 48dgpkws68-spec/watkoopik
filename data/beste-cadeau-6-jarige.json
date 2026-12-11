@@ -81,7 +81,9 @@
       "rating": 4.8,
       "synced": "2026-12-11",
       "prev_price": 27.99,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "LEGO",
@@ -143,12 +145,14 @@
       "rating": 4.9,
       "synced": "2026-12-11",
       "prev_price": 89.9,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "LEGO",
       "name": "Friends Nieuwsbusje (41749)",
-      "price": 35.99,
+      "price": 35.9,
       "score": 9.1,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -197,14 +201,16 @@
         "2026-12-08": 34.99,
         "2026-12-09": 34.99,
         "2026-12-10": 34.99,
-        "2026-12-11": 35.99
+        "2026-12-11": 35.9
       },
       "low_price": 31.95,
       "ph_ean": "5702017415321",
       "rating": 5.0,
       "synced": "2026-12-11",
-      "prev_price": 34.99,
-      "prev_date": "2026-12-10"
+      "prev_price": 35.99,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "999 Games",
@@ -265,7 +271,9 @@
       "rating": 4.7,
       "synced": "2026-12-11",
       "prev_price": 13.99,
-      "prev_date": "2026-11-29"
+      "prev_date": "2026-11-29",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Scoot & Ride",
@@ -320,7 +328,9 @@
       "rating": 5.0,
       "synced": "2026-12-11",
       "prev_price": 100.88,
-      "prev_date": "2026-12-08"
+      "prev_date": "2026-12-08",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "999 Games",
@@ -381,12 +391,14 @@
       "rating": 4.7,
       "synced": "2026-12-11",
       "prev_price": 24.99,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Geomag",
       "name": "Classic Panels Green Line 114-delig",
-      "price": 48.95,
+      "price": 65.99,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -435,14 +447,16 @@
         "2026-12-08": 48.95,
         "2026-12-09": 48.95,
         "2026-12-10": 48.95,
-        "2026-12-11": 48.95
+        "2026-12-11": 65.99
       },
       "low_price": 48.95,
       "ph_ean": "0871772004738",
       "rating": 4.6,
       "synced": "2026-12-11",
-      "prev_price": 65.99,
-      "prev_date": "2026-12-04"
+      "prev_price": 48.95,
+      "prev_date": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "VTech",
@@ -503,7 +517,9 @@
       "rating": 4.4,
       "synced": "2026-12-11",
       "prev_price": 50.0,
-      "prev_date": "2026-12-01"
+      "prev_date": "2026-12-01",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Crayola",
@@ -564,7 +580,9 @@
       "rating": 4.8,
       "synced": "2026-12-11",
       "prev_price": 21.24,
-      "prev_date": "2026-11-23"
+      "prev_date": "2026-11-23",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Ravensburger",
@@ -625,7 +643,9 @@
       "rating": 5.0,
       "synced": "2026-12-11",
       "prev_price": 16.71,
-      "prev_date": "2026-12-08"
+      "prev_date": "2026-12-08",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

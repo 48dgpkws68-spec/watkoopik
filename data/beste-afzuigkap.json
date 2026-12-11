@@ -22,7 +22,7 @@
     {
       "brand": "AEG",
       "name": "6000 serie DVK5961HB",
-      "price": 699.0,
+      "price": 689.0,
       "score": 9.2,
       "label": "Beste keuze",
       "reviews": "bol-score 4,6 van 5",
@@ -101,18 +101,20 @@
         "2026-12-08": 689.0,
         "2026-12-09": 699.0,
         "2026-12-10": 699.0,
-        "2026-12-11": 699.0
+        "2026-12-11": 689.0
       },
       "low_price": 499.0,
-      "prev_price": 689.0,
-      "prev_date": "2026-12-08",
+      "prev_price": 699.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "7332543711963",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bosch",
       "name": "Serie 4 DUL63CC50",
-      "price": 159.18,
+      "price": 159.0,
       "score": 8.9,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,5 van 5",
@@ -191,13 +193,15 @@
         "2026-12-08": 159.0,
         "2026-12-09": 159.18,
         "2026-12-10": 159.18,
-        "2026-12-11": 159.18
+        "2026-12-11": 159.0
       },
       "low_price": 159.0,
-      "prev_price": 159.0,
-      "prev_date": "2026-12-08",
+      "prev_price": 159.18,
+      "prev_date": "2026-12-11",
       "ph_ean": "4242002968506",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bosch",
@@ -287,7 +291,9 @@
       "ph_ean": "4242005307401",
       "prev_price": 879.0,
       "prev_date": "2026-11-18",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 16:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Siemens",
@@ -325,7 +331,9 @@
       "low_price": 910.0,
       "ph_ean": "4242003832127",
       "rating": 5.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Siemens",
@@ -415,7 +423,9 @@
       "prev_price": 319.95,
       "prev_date": "2026-12-08",
       "ph_ean": "4242003936580",
-      "rating": 4.1
+      "rating": 4.1,
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "AEG",
@@ -486,12 +496,14 @@
       },
       "low_price": 419.0,
       "synced": "2026-12-11",
-      "ph_ean": "7333394072463"
+      "ph_ean": "7333394072463",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Inventum",
       "name": "AKB6005ZWA",
-      "price": 250.0,
+      "price": 213.0,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 3,8 van 5",
@@ -570,13 +582,15 @@
         "2026-12-08": 213.0,
         "2026-12-09": 213.0,
         "2026-12-10": 246.0,
-        "2026-12-11": 250.0
+        "2026-12-11": 213.0
       },
       "low_price": 197.0,
-      "prev_price": 246.0,
-      "prev_date": "2026-12-10",
+      "prev_price": 250.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "8712876172515",
-      "rating": 3.8
+      "rating": 3.8,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "ETNA",
@@ -637,7 +651,9 @@
       "ph_ean": "8715393411037",
       "synced": "2026-12-11",
       "prev_price": 146.0,
-      "prev_date": "2026-12-08"
+      "prev_date": "2026-12-08",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "ETNA",
@@ -698,7 +714,9 @@
       },
       "low_price": 168.0,
       "ph_ean": "8715393203335",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Inventum",
@@ -788,7 +806,9 @@
       "prev_price": 90.98,
       "prev_date": "2026-12-03",
       "ph_ean": "8712876171242",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

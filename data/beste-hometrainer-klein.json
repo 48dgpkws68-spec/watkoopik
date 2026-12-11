@@ -108,7 +108,9 @@
       "ph_ean": "8717842028919",
       "prev_price": 151.99,
       "prev_date": "2026-11-30",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "MERACH",
@@ -199,7 +201,9 @@
       "prev_price": 179.99,
       "prev_date": "2026-12-03",
       "ph_ean": "6976326386279",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Tunturi",
@@ -290,7 +294,9 @@
       "ph_ean": "8717842028902",
       "prev_price": 122.74,
       "prev_date": "2026-12-10",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Luxari",
@@ -359,7 +365,9 @@
       "ph_ean": "8720648581038",
       "rating": 4.7,
       "prev_price": 150.95,
-      "prev_date": "2026-11-30"
+      "prev_date": "2026-11-30",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Trex Sport",
@@ -397,7 +405,9 @@
       "low_price": 126.49,
       "ph_ean": "5902308232495",
       "rating": 5.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 22 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Kingsmith",
@@ -487,7 +497,9 @@
       "low_price": 499.0,
       "prev_price": 585.99,
       "prev_date": "2026-11-02",
-      "ph_ean": "6977806881598"
+      "ph_ean": "6977806881598",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Hop-Sport",
@@ -578,7 +590,9 @@
       "prev_price": 112.0,
       "prev_date": "2026-11-30",
       "ph_ean": "5902308232501",
-      "rating": 4.9
+      "rating": 4.9,
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Tunturi",
@@ -669,7 +683,9 @@
       "prev_price": 116.99,
       "prev_date": "2026-12-01",
       "ph_ean": "8717842031001",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Zipro",
@@ -755,7 +771,9 @@
       "ph_ean": "5902659848246",
       "prev_price": 108.99,
       "prev_date": "2026-12-08",
-      "rating": 4.0
+      "rating": 4.0,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Trex Sport",
@@ -838,7 +856,9 @@
       "synced": "2026-12-11",
       "prev_price": 129.89,
       "prev_date": "2026-11-30",
-      "ph_ean": "5902308232471"
+      "ph_ean": "5902308232471",
+      "levering": "Uiterlijk 22 december in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

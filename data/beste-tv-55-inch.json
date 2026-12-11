@@ -113,7 +113,9 @@
       "prev_price": 1040.88,
       "prev_date": "2026-11-05",
       "ph_ean": "8806096361924",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
@@ -153,7 +155,9 @@
       "low_price": 899.0,
       "ph_ean": "8718863037133",
       "rating": 4.8,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "LG",
@@ -249,7 +253,9 @@
       "prev_price": 1349.0,
       "prev_date": "2026-12-10",
       "ph_ean": "8806096363683",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Sony",
@@ -338,7 +344,9 @@
       "prev_price": 1253.0,
       "prev_date": "2026-12-06",
       "ph_ean": "4548736182851",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
@@ -393,12 +401,14 @@
       "ph_ean": "8718863052037",
       "synced": "2026-12-11",
       "prev_price": 1099.0,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
       "name": "QE55S93H",
-      "price": 1299.0,
+      "price": 1499.0,
       "score": 8.7,
       "reviews": "",
       "oneliner": "OLED van Samsung met Tizen, een antireflectielaag en tot 165 Hz.",
@@ -457,12 +467,14 @@
         "2026-12-08": 1299.0,
         "2026-12-09": 1299.0,
         "2026-12-10": 1299.0,
-        "2026-12-11": 1299.0
+        "2026-12-11": 1499.0
       },
       "low_price": 1199.0,
       "synced": "2026-12-11",
-      "prev_price": 1249.0,
-      "prev_date": "2026-11-24"
+      "prev_price": 1299.0,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -553,12 +565,14 @@
       "low_price": 1149.0,
       "prev_price": 1377.0,
       "prev_date": "2026-12-05",
-      "ph_ean": "8806099242800"
+      "ph_ean": "8806099242800",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Hisense",
       "name": "55E8S",
-      "price": 579.0,
+      "price": 573.5,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -617,14 +631,16 @@
         "2026-12-08": 579.0,
         "2026-12-09": 579.0,
         "2026-12-10": 579.0,
-        "2026-12-11": 579.0
+        "2026-12-11": 573.5
       },
       "low_price": 549.0,
       "synced": "2026-12-11",
       "ph_ean": "6942351434582",
       "rating": 4.5,
-      "prev_price": 629.0,
-      "prev_date": "2026-12-06"
+      "prev_price": 579.0,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Hisense",
@@ -703,7 +719,9 @@
       "prev_price": 599.0,
       "prev_date": "2026-12-06",
       "ph_ean": "6942351432779",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "CHiQ",
@@ -776,7 +794,9 @@
       "ph_ean": "8592344205507",
       "rating": 4.8,
       "prev_price": 409.0,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [
@@ -871,7 +891,7 @@
     "keuzes": [
       {
         "h": "Oled of Mini LED?",
-        "p": "Kijk je vooral 's avonds films, dan geeft oled het beste zwart: nr. 1 LG C5 (€ 999) of nr. 2 Philips 55OLED808 (€ 899). Staat de tv in een lichte kamer met veel ramen, dan is Mini LED feller. Nr. 8 Hisense 55E8S (€ 579) past daar. Wil je oled en toch helderheid, kijk dan naar nr. 3 LG G5."
+        "p": "Kijk je vooral 's avonds films, dan geeft oled het beste zwart: nr. 1 LG C5 (€ 999) of nr. 2 Philips 55OLED808 (€ 899). Staat de tv in een lichte kamer met veel ramen, dan is Mini LED feller. Nr. 8 Hisense 55E8S (€ 574) past daar. Wil je oled en toch helderheid, kijk dan naar nr. 3 LG G5."
       },
       {
         "h": "Hoeveel HDMI 2.1-poorten heb je nodig?",
@@ -879,7 +899,7 @@
       },
       {
         "h": "Hoeveel wil je uitgeven?",
-        "p": "Onder de € 650 kom je uit bij nr. 8 Hisense 55E8S (€ 579) met Mini LED en 144 Hz, nr. 9 Hisense 55E7S PRO (€ 569) met 144 Hz maar zonder Mini LED of nr. 10 CHiQ M55QN9G (€ 439) met Mini LED en energielabel F. Oled begint in deze lijst bij nr. 2 Philips 55OLED808 voor € 899."
+        "p": "Onder de € 650 kom je uit bij nr. 8 Hisense 55E8S (€ 574) met Mini LED en 144 Hz, nr. 9 Hisense 55E7S PRO (€ 569) met 144 Hz maar zonder Mini LED of nr. 10 CHiQ M55QN9G (€ 439) met Mini LED en energielabel F. Oled begint in deze lijst bij nr. 2 Philips 55OLED808 voor € 899."
       },
       {
         "h": "Dolby Vision, HDR10+ of allebei?",

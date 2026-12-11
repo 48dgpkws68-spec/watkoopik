@@ -70,7 +70,9 @@
       "rating": 4.4,
       "synced": "2026-12-11",
       "prev_price": 149.0,
-      "prev_date": "2026-12-03"
+      "prev_date": "2026-12-03",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "HOOMstyle",
@@ -119,7 +121,9 @@
       "rating": 4.2,
       "synced": "2026-12-11",
       "prev_price": 139.0,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Royal Christmas",
@@ -168,7 +172,9 @@
       "rating": 5.0,
       "synced": "2026-12-11",
       "prev_price": 159.0,
-      "prev_date": "2026-12-08"
+      "prev_date": "2026-12-08",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "ChristmasGoodz",
@@ -209,7 +215,9 @@
       },
       "low_price": 44.9,
       "rating": 4.7,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "XMS-Trees",
@@ -255,7 +263,9 @@
       },
       "low_price": 160.95,
       "ph_ean": "8721325475091",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Excellent Trees",
@@ -304,7 +314,9 @@
       "rating": 4.2,
       "synced": "2026-12-11",
       "prev_price": 69.95,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "COSTWAY",
@@ -312,7 +324,7 @@
       "price": 47.69,
       "score": 8.3,
       "label": null,
-      "reviews": "bol-score 3,6 van 5",
+      "reviews": "bol-score 3,4 van 5",
       "oneliner": "Smalle boom met 445 takken en 180 leds voor een kleine prijs.",
       "specs": {
         "Hoogte": "180 cm",
@@ -350,10 +362,12 @@
       },
       "low_price": 47.69,
       "ph_ean": "0602226066244",
-      "rating": 3.6,
+      "rating": 3.4,
       "synced": "2026-12-11",
       "prev_price": 52.99,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "COSTWAY",
@@ -361,7 +375,7 @@
       "price": 76.14,
       "score": 8.2,
       "label": null,
-      "reviews": "bol-score 3,6 van 5",
+      "reviews": "bol-score 3,4 van 5",
       "oneliner": "Besneeuwde slanke boom met kleurwissel en afstandsbediening.",
       "specs": {
         "Hoogte": "180 cm",
@@ -399,10 +413,12 @@
       },
       "low_price": 76.14,
       "ph_ean": "0602226110022",
-      "rating": 3.6,
+      "rating": 3.4,
       "synced": "2026-12-11",
       "prev_price": 84.99,
-      "prev_date": "2026-12-05"
+      "prev_date": "2026-12-05",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Black Box Trees",
@@ -449,7 +465,9 @@
       "low_price": 153.99,
       "ph_ean": "8718861279825",
       "rating": 4.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Black Box Trees",
@@ -488,7 +506,9 @@
         "2026-12-11": 39.95
       },
       "low_price": 39.95,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

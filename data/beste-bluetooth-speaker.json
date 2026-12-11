@@ -116,7 +116,9 @@
       "prev_price": 145.0,
       "prev_date": "2026-11-23",
       "ph_ean": "1200130019555",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "JBL",
@@ -179,7 +181,9 @@
       "low_price": 59.95,
       "ph_ean": "1200130010170",
       "rating": 4.9,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bose",
@@ -235,7 +239,9 @@
       "low_price": 216.0,
       "synced": "2026-12-11",
       "prev_price": 249.0,
-      "prev_date": "2026-12-11"
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Ultimate Ears",
@@ -275,12 +281,14 @@
       "low_price": 64.99,
       "ph_ean": "5099206127104",
       "rating": 5.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "JBL",
       "name": "Flip 7",
-      "price": 104.0,
+      "price": 106.0,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -368,13 +376,15 @@
         "2026-12-08": 106.0,
         "2026-12-09": 106.0,
         "2026-12-10": 104.0,
-        "2026-12-11": 104.0
+        "2026-12-11": 106.0
       },
       "low_price": 104.0,
-      "prev_price": 106.0,
-      "prev_date": "2026-12-09",
+      "prev_price": 104.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "1200130019272",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Marshall",
@@ -473,7 +483,9 @@
       "prev_price": 120.0,
       "prev_date": "2026-12-07",
       "ph_ean": "7340055402255",
-      "rating": 4.9
+      "rating": 4.9,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "soundcore by Anker",
@@ -555,7 +567,9 @@
       "prev_price": 126.0,
       "prev_date": "2026-12-05",
       "ph_ean": "0194644279936",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Sony",
@@ -563,7 +577,7 @@
       "price": 59.0,
       "score": 8.4,
       "label": null,
-      "reviews": "bol-score 4,7 van 5",
+      "reviews": "bol-score 4,8 van 5",
       "oneliner": "ULT-knop voor extra bas, stevig en 12 uur accuduur.",
       "specs": {
         "Accuduur": "tot 12 uur",
@@ -594,8 +608,10 @@
       },
       "low_price": 59.0,
       "ph_ean": "4548736157095",
-      "rating": 4.7,
-      "synced": "2026-12-11"
+      "rating": 4.8,
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bose",
@@ -650,7 +666,9 @@
       "low_price": 93.0,
       "synced": "2026-12-11",
       "prev_price": 97.99,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "JBL",
@@ -723,7 +741,9 @@
       "low_price": 283.68,
       "synced": "2026-12-11",
       "ph_ean": "1200130033766",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

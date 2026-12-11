@@ -87,7 +87,9 @@
       "ph_ean": "4895252501254",
       "synced": "2026-12-11",
       "prev_price": 110.09,
-      "prev_date": "2026-12-09"
+      "prev_date": "2026-12-09",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "eufy",
@@ -146,7 +148,9 @@
       "ph_ean": "0194644151942",
       "synced": "2026-12-11",
       "prev_price": 162.0,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Ring",
@@ -205,7 +209,9 @@
       "ph_ean": "0840414621060",
       "synced": "2026-12-11",
       "prev_price": 107.56,
-      "prev_date": "2026-12-09"
+      "prev_date": "2026-12-09",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Tapo",
@@ -264,7 +270,9 @@
       "ph_ean": "4897098688069",
       "synced": "2026-12-11",
       "prev_price": 67.99,
-      "prev_date": "2026-12-09"
+      "prev_date": "2026-12-09",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "IMOU",
@@ -323,7 +331,9 @@
       "ph_ean": "6976391032453",
       "synced": "2026-12-11",
       "prev_price": 73.0,
-      "prev_date": "2026-11-30"
+      "prev_date": "2026-11-30",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "EZVIZ",
@@ -382,12 +392,14 @@
       "ph_ean": "6941545644585",
       "synced": "2026-12-11",
       "prev_price": 88.19,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Reolink",
       "name": "D340W bedraad met chime",
-      "price": 123.0,
+      "price": 120.0,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -435,13 +447,15 @@
         "2026-12-08": 119.0,
         "2026-12-09": 117.0,
         "2026-12-10": 117.0,
-        "2026-12-11": 123.0
+        "2026-12-11": 120.0
       },
       "low_price": 97.4,
       "ph_ean": "6975253983315",
       "synced": "2026-12-11",
-      "prev_price": 117.0,
-      "prev_date": "2026-12-10"
+      "prev_price": 123.0,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "eufy",
@@ -500,7 +514,9 @@
       "synced": "2026-12-11",
       "prev_price": 94.0,
       "prev_date": "2026-12-01",
-      "rating": 4.2
+      "rating": 4.2,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Ring",
@@ -558,7 +574,9 @@
       "ph_ean": "0840268997984",
       "synced": "2026-12-11",
       "prev_price": 109.0,
-      "prev_date": "2026-12-02"
+      "prev_date": "2026-12-02",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "EZVIZ",
@@ -617,7 +635,9 @@
       "ph_ean": "6941545607450",
       "synced": "2026-12-11",
       "prev_price": 119.0,
-      "prev_date": "2026-12-09"
+      "prev_date": "2026-12-09",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

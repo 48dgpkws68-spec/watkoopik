@@ -86,12 +86,14 @@
       "synced": "2026-12-11",
       "prev_price": 35.38,
       "prev_date": "2026-12-01",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Fisher-Price",
       "name": "Kleurenringpiramide",
-      "price": 11.09,
+      "price": 11.1,
       "score": 8.9,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,9 van 5",
@@ -145,14 +147,16 @@
         "2026-12-08": 11.09,
         "2026-12-09": 11.09,
         "2026-12-10": 11.09,
-        "2026-12-11": 11.09
+        "2026-12-11": 11.1
       },
       "low_price": 11.09,
       "ph_ean": "0887961902242",
       "synced": "2026-12-11",
       "rating": 4.9,
       "prev_price": 11.59,
-      "prev_date": "2026-12-03"
+      "prev_date": "2026-12-03",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "BIG",
@@ -219,7 +223,9 @@
       "synced": "2026-12-11",
       "prev_price": 36.6,
       "prev_date": "2026-12-04",
-      "rating": 4.9
+      "rating": 4.9,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "BERG",
@@ -286,7 +292,9 @@
       "synced": "2026-12-11",
       "prev_price": 59.0,
       "prev_date": "2026-11-29",
-      "rating": 4.9
+      "rating": 4.9,
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Hape",
@@ -353,7 +361,9 @@
       "synced": "2026-12-11",
       "prev_price": 36.23,
       "prev_date": "2026-12-04",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "VTech",
@@ -420,7 +430,9 @@
       "synced": "2026-12-11",
       "prev_price": 36.03,
       "prev_date": "2026-12-06",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "SmartMax",
@@ -487,7 +499,9 @@
       "synced": "2026-12-11",
       "prev_price": 18.99,
       "prev_date": "2026-11-14",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "VTech",
@@ -554,7 +568,9 @@
       "synced": "2026-12-11",
       "prev_price": 42.65,
       "prev_date": "2026-12-07",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "VTech",
@@ -592,7 +608,9 @@
       "low_price": 23.99,
       "ph_ean": "3417765779237",
       "rating": 4.8,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Eichhorn",
@@ -659,7 +677,9 @@
       "synced": "2026-12-11",
       "prev_price": 20.69,
       "prev_date": "2026-12-07",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

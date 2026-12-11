@@ -143,12 +143,14 @@
       "rating": 4.8,
       "synced": "2026-12-11",
       "prev_price": 149.0,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Triumph Tree",
       "name": "Bristlecone 185 cm",
-      "price": 186.0,
+      "price": 169.0,
       "score": 9.2,
       "label": null,
       "reviews": "bol-score 4,8 van 5",
@@ -198,14 +200,16 @@
         "2026-12-08": 169.0,
         "2026-12-09": 169.0,
         "2026-12-10": 169.0,
-        "2026-12-11": 186.0
+        "2026-12-11": 169.0
       },
       "low_price": 104.6,
       "ph_ean": "8711473158304",
       "rating": 4.8,
       "synced": "2026-12-11",
-      "prev_price": 169.0,
-      "prev_date": "2026-12-10"
+      "prev_price": 186.0,
+      "prev_date": "2026-12-11",
+      "levering": "Uiterlijk 21 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "PristinePine",
@@ -264,7 +268,9 @@
       "low_price": 169.95,
       "ph_ean": "8720929477647",
       "rating": 4.9,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Triumph Tree",
@@ -307,7 +313,9 @@
       "rating": 4.3,
       "synced": "2026-12-11",
       "prev_price": 161.0,
-      "prev_date": "2026-12-09"
+      "prev_date": "2026-12-09",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Royal Christmas",
@@ -368,7 +376,9 @@
       "rating": 4.5,
       "synced": "2026-12-11",
       "prev_price": 79.99,
-      "prev_date": "2026-12-08"
+      "prev_date": "2026-12-08",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Royal Christmas",
@@ -431,7 +441,9 @@
       "rating": 5.0,
       "synced": "2026-12-11",
       "prev_price": 159.0,
-      "prev_date": "2026-12-08"
+      "prev_date": "2026-12-08",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Maison Noelle",
@@ -486,7 +498,9 @@
       "rating": 4.4,
       "synced": "2026-12-11",
       "prev_price": 89.95,
-      "prev_date": "2026-12-02"
+      "prev_date": "2026-12-02",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Triumph Tree",
@@ -528,7 +542,9 @@
       "rating": 4.0,
       "synced": "2026-12-11",
       "prev_price": 60.64,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Triumph Tree",
@@ -568,12 +584,14 @@
       "low_price": 100.0,
       "ph_ean": "8718861444087",
       "rating": 5.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Black Box Trees",
       "name": "Charlton smal 185 cm",
-      "price": 55.95,
+      "price": 37.95,
       "score": 8.0,
       "label": null,
       "reviews": "",
@@ -617,11 +635,13 @@
         "2026-12-08": 55.95,
         "2026-12-09": 55.95,
         "2026-12-10": 55.95,
-        "2026-12-11": 55.95
+        "2026-12-11": 37.95
       },
       "low_price": 33.23,
-      "prev_price": 51.95,
-      "prev_date": "2026-12-01"
+      "prev_price": 55.95,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "niet_kopen": {

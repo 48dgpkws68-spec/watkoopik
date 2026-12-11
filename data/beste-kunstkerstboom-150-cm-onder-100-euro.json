@@ -68,7 +68,9 @@
       "low_price": 78.95,
       "ph_ean": "8718861334708",
       "rating": 4.8,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Black Box Trees",
@@ -106,7 +108,9 @@
       "low_price": 70.0,
       "ph_ean": "8718861334555",
       "rating": 4.8,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Everlands",
@@ -144,7 +148,9 @@
       "low_price": 79.0,
       "ph_ean": "8717427575197",
       "rating": 5.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Everlands",
@@ -182,12 +188,14 @@
       "low_price": 88.0,
       "ph_ean": "8718532571241",
       "rating": 4.7,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Everlands",
       "name": "Allison Pine 150 cm",
-      "price": 49.99,
+      "price": 56.31,
       "score": 8.6,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,1 van 5",
@@ -215,12 +223,16 @@
       "url": "https://www.bol.com/nl/nl/p/everlands-kunstkerstboom-allison-pine-150cm-groen/9200000083466972/",
       "image": "https://media.s-bol.com/mWnqvNnGO51E/ADW4L09/467x840.jpg",
       "ph": {
-        "2026-12-11": 49.99
+        "2026-12-11": 56.31
       },
       "low_price": 49.99,
       "ph_ean": "8718532572057",
       "rating": 4.1,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "prev_price": 49.99,
+      "prev_date": "2026-12-11",
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "COSTWAY",
@@ -258,7 +270,9 @@
       "low_price": 70.87,
       "ph_ean": "0602226109422",
       "rating": 5.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Premfy",
@@ -296,7 +310,9 @@
       "low_price": 47.99,
       "ph_ean": "8720387377046",
       "rating": 3.9,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 16:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Blooming",
@@ -334,7 +350,9 @@
       "low_price": 37.12,
       "ph_ean": "3560237287102",
       "rating": 4.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "HOMAVO",
@@ -372,7 +390,9 @@
       "low_price": 39.99,
       "ph_ean": "8712111361964",
       "rating": 5.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Black Box Trees",
@@ -410,7 +430,9 @@
       "low_price": 28.99,
       "ph_ean": "8718861279344",
       "rating": 4.1,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

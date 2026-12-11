@@ -84,7 +84,9 @@
       "low_price": 239.0,
       "synced": "2026-12-11",
       "prev_price": 274.0,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Duux",
@@ -146,7 +148,9 @@
       "ph_ean": "8716164992243",
       "synced": "2026-12-11",
       "prev_price": 159.0,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Levoit",
@@ -216,12 +220,14 @@
       "synced": "2026-12-11",
       "rating": 4.3,
       "prev_price": 269.0,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Xiaomi",
       "name": "Smart Air Purifier 4 Pro",
-      "price": 263.73,
+      "price": 262.94,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,4 van 5",
@@ -308,13 +314,15 @@
         "2026-12-08": 269.97,
         "2026-12-09": 263.09,
         "2026-12-10": 263.64,
-        "2026-12-11": 263.73
+        "2026-12-11": 262.94
       },
       "low_price": 219.0,
-      "prev_price": 263.64,
-      "prev_date": "2026-12-10",
+      "prev_price": 263.73,
+      "prev_date": "2026-12-11",
       "ph_ean": "6934177743665",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Rowenta",
@@ -401,12 +409,14 @@
       "prev_price": 118.5,
       "prev_date": "2026-11-13",
       "ph_ean": "3121047260800",
-      "rating": 4.2
+      "rating": 4.2,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
       "name": "PureProtect 900 Series",
-      "price": 122.0,
+      "price": 121.0,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 4,2 van 5",
@@ -492,18 +502,20 @@
         "2026-12-08": 127.49,
         "2026-12-09": 122.0,
         "2026-12-10": 122.0,
-        "2026-12-11": 122.0
+        "2026-12-11": 121.0
       },
       "low_price": 99.99,
-      "prev_price": 127.49,
-      "prev_date": "2026-12-08",
+      "prev_price": 122.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "8720389039416",
-      "rating": 4.2
+      "rating": 4.2,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Levoit",
       "name": "Core 300S",
-      "price": 159.36,
+      "price": 159.97,
       "score": 8.3,
       "reviews": "bol-score 4,6 van 5",
       "oneliner": "Compacte Levoit met H13-filter, app en 240 m3/u.",
@@ -565,14 +577,16 @@
         "2026-12-08": 159.99,
         "2026-12-09": 159.99,
         "2026-12-10": 160.79,
-        "2026-12-11": 159.36
+        "2026-12-11": 159.97
       },
       "low_price": 157.99,
       "synced": "2026-12-11",
-      "prev_price": 160.79,
-      "prev_date": "2026-12-10",
+      "prev_price": 159.36,
+      "prev_date": "2026-12-11",
       "ph_ean": "0810043373814",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
@@ -612,7 +626,9 @@
       "low_price": 303.0,
       "ph_ean": "8720389039270",
       "rating": 4.5,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Coway",
@@ -711,12 +727,14 @@
       "prev_price": 219.99,
       "prev_date": "2026-12-06",
       "ph_ean": "8809466829130",
-      "rating": 4.1
+      "rating": 4.1,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
       "name": "PureProtect 700 Series AC0721/13",
-      "price": 90.6,
+      "price": 95.99,
       "score": 7.8,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -767,14 +785,16 @@
         "2026-12-06": 90.7,
         "2026-12-09": 90.7,
         "2026-12-10": 90.6,
-        "2026-12-11": 90.6
+        "2026-12-11": 95.99
       },
       "low_price": 90.4,
       "ph_ean": "8720389081132",
       "rating": 4.3,
       "synced": "2026-12-11",
-      "prev_price": 90.7,
-      "prev_date": "2026-12-09"
+      "prev_price": 90.6,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [
@@ -846,11 +866,11 @@
       },
       {
         "h": "Staat hij naast je bed?",
-        "p": "Let dan op het geluid van de laagste stand. Onder de 25 dB kun je ernaast slapen. Volgens bol is nr. 10 Philips PureProtect 700 (€ 91) met 11 dB het stilst, gevolgd door nr. 1 Philips 3200 met 15 dB, nr. 5 Rowenta Pure Air XL (€ 140) met 17,5 dB en nr. 9 Coway Airmega 150 met 20 dB. Nr. 8 Philips PureProtect Water 3400 (€ 303) noemt 16,5 dB in de slaapstand. Nr. 2 Duux Bright 2 begint bij 31 dB en nr. 4 Xiaomi 4 Pro bij 33 dB."
+        "p": "Let dan op het geluid van de laagste stand. Onder de 25 dB kun je ernaast slapen. Volgens bol is nr. 10 Philips PureProtect 700 (€ 96) met 11 dB het stilst, gevolgd door nr. 1 Philips 3200 met 15 dB, nr. 5 Rowenta Pure Air XL (€ 140) met 17,5 dB en nr. 9 Coway Airmega 150 met 20 dB. Nr. 8 Philips PureProtect Water 3400 (€ 303) noemt 16,5 dB in de slaapstand. Nr. 2 Duux Bright 2 begint bij 31 dB en nr. 4 Xiaomi 4 Pro bij 33 dB."
       },
       {
         "h": "Gaat het om stof en pollen of ook om geur?",
-        "p": "Een HEPA-filter vangt vaste deeltjes zoals fijnstof, pollen en huisdierenhaar. Voor kookgeur, rook en vluchtige stoffen heb je actiefkool nodig. Nr. 6 Philips PureProtect 900 (€ 122) heeft geen koollaag en is dus vooral voor stof. Nr. 5 Rowenta heeft daarnaast een NanoCaptur-filter tegen formaldehyde."
+        "p": "Een HEPA-filter vangt vaste deeltjes zoals fijnstof, pollen en huisdierenhaar. Voor kookgeur, rook en vluchtige stoffen heb je actiefkool nodig. Nr. 6 Philips PureProtect 900 (€ 121) heeft geen koollaag en is dus vooral voor stof. Nr. 5 Rowenta heeft daarnaast een NanoCaptur-filter tegen formaldehyde."
       },
       {
         "h": "Heb je huisdieren?",
@@ -858,7 +878,7 @@
       },
       {
         "h": "Wat kosten de filters?",
-        "p": "Een origineel filter kost bij bol 28,98 tot 56,95 euro, voor zover wij het konden vinden. Voor nr. 4 Xiaomi 4 Pro is dat 56,95 euro, voor nr. 5 Rowenta 44,94 euro en voor nr. 6 Philips 900 28,98 of 36,99 euro, afhankelijk van het type. Bij nr. 10 Philips PureProtect 700 (€ 91) gaat het originele filter volgens Philips drie jaar mee. Reken dus verder dan de aanschafprijs."
+        "p": "Een origineel filter kost bij bol 28,98 tot 56,95 euro, voor zover wij het konden vinden. Voor nr. 4 Xiaomi 4 Pro is dat 56,95 euro, voor nr. 5 Rowenta 44,94 euro en voor nr. 6 Philips 900 28,98 of 36,99 euro, afhankelijk van het type. Bij nr. 10 Philips PureProtect 700 (€ 96) gaat het originele filter volgens Philips drie jaar mee. Reken dus verder dan de aanschafprijs."
       }
     ],
     "wanneer": [

@@ -75,7 +75,9 @@
       "low_price": 77.89,
       "synced": "2026-12-11",
       "prev_price": 86.5,
-      "prev_date": "2026-11-28"
+      "prev_date": "2026-11-28",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bosch",
@@ -167,7 +169,9 @@
       "prev_price": 172.03,
       "prev_date": "2026-11-23",
       "ph_ean": "4053423239829",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Makita",
@@ -263,7 +267,9 @@
       "prev_price": 150.0,
       "prev_date": "2026-12-10",
       "ph_ean": "0088381872577",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "VONROC",
@@ -355,7 +361,9 @@
       "ph_ean": "8717479113231",
       "rating": 4.6,
       "prev_price": 64.95,
-      "prev_date": "2026-12-06"
+      "prev_date": "2026-12-06",
+      "levering": "Op voorraad. Voor 20:30 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bosch",
@@ -446,7 +454,9 @@
       "prev_price": 116.4,
       "prev_date": "2026-12-10",
       "ph_ean": "4053423230819",
-      "rating": 4.9
+      "rating": 4.9,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Ryobi",
@@ -513,7 +523,9 @@
       "low_price": 119.64,
       "synced": "2026-12-11",
       "prev_price": 119.64,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Metabo",
@@ -604,7 +616,9 @@
       "prev_price": 99.75,
       "prev_date": "2026-12-05",
       "ph_ean": "4061792188242",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Makita",
@@ -677,12 +691,14 @@
       "prev_price": 149.45,
       "prev_date": "2026-12-10",
       "ph_ean": "0088381872973",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Black+Decker",
       "name": "BDCDC18BAFC-QW",
-      "price": 92.85,
+      "price": 92.35,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 4,2 van 5",
@@ -762,13 +778,15 @@
         "2026-12-08": 93.05,
         "2026-12-09": 93.35,
         "2026-12-10": 92.85,
-        "2026-12-11": 92.85
+        "2026-12-11": 92.35
       },
       "low_price": 77.09,
-      "prev_price": 93.35,
-      "prev_date": "2026-12-09",
+      "prev_price": 92.85,
+      "prev_date": "2026-12-11",
       "ph_ean": "5035048653708",
-      "rating": 4.2
+      "rating": 4.2,
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Einhell",
@@ -857,7 +875,9 @@
         "2026-12-11": 79.99
       },
       "low_price": 79.99,
-      "ph_ean": "4006825628685"
+      "ph_ean": "4006825628685",
+      "levering": "Op voorraad. Voor 16:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

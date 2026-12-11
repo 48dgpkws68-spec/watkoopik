@@ -88,7 +88,9 @@
       "synced": "2026-12-11",
       "prev_price": 42.89,
       "prev_date": "2026-12-08",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Days of Wonder",
@@ -156,7 +158,9 @@
       "synced": "2026-12-11",
       "prev_price": 34.68,
       "prev_date": "2026-12-06",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "999 Games",
@@ -224,7 +228,9 @@
       "synced": "2026-12-11",
       "prev_price": 29.99,
       "prev_date": "2026-12-06",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Next Move Games",
@@ -292,12 +298,14 @@
       "synced": "2026-12-11",
       "prev_price": 35.49,
       "prev_date": "2026-12-08",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "999 Games",
       "name": "Wingspan",
-      "price": 48.0,
+      "price": 33.99,
       "score": 9.0,
       "label": "Beste premium",
       "reviews": "bol-score 4,7 van 5",
@@ -354,19 +362,21 @@
         "2026-12-08": 48.0,
         "2026-12-09": 48.0,
         "2026-12-10": 48.0,
-        "2026-12-11": 48.0
+        "2026-12-11": 33.99
       },
       "low_price": 33.99,
       "ph_ean": "8719214426132",
       "synced": "2026-12-11",
-      "prev_price": 42.99,
-      "prev_date": "2026-12-06",
-      "rating": 4.7
+      "prev_price": 48.0,
+      "prev_date": "2026-12-11",
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Goliath",
       "name": "Rummikub The Original Classic",
-      "price": 23.99,
+      "price": 24.98,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -422,19 +432,21 @@
         "2026-12-08": 24.99,
         "2026-12-09": 24.98,
         "2026-12-10": 24.98,
-        "2026-12-11": 23.99
+        "2026-12-11": 24.98
       },
       "low_price": 23.99,
       "ph_ean": "8711808004009",
       "synced": "2026-12-11",
-      "prev_price": 24.98,
-      "prev_date": "2026-12-10",
-      "rating": 4.7
+      "prev_price": 23.99,
+      "prev_date": "2026-12-11",
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Z-Man Games",
       "name": "Pandemic",
-      "price": 31.85,
+      "price": 31.84,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -490,14 +502,16 @@
         "2026-12-08": 31.92,
         "2026-12-09": 31.93,
         "2026-12-10": 31.95,
-        "2026-12-11": 31.85
+        "2026-12-11": 31.84
       },
       "low_price": 25.0,
       "ph_ean": "8719817218202",
       "synced": "2026-12-11",
-      "prev_price": 31.95,
-      "prev_date": "2026-12-10",
-      "rating": 4.7
+      "prev_price": 31.85,
+      "prev_date": "2026-12-11",
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Space Cowboys",
@@ -565,7 +579,9 @@
       "synced": "2026-12-11",
       "prev_price": 29.99,
       "prev_date": "2026-11-30",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "999 Games",
@@ -633,7 +649,9 @@
       "synced": "2026-12-11",
       "rating": 4.7,
       "prev_price": 24.99,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Jumbo",
@@ -702,7 +720,9 @@
       "synced": "2026-12-11",
       "prev_price": 29.99,
       "prev_date": "2026-12-06",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

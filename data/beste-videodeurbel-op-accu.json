@@ -88,7 +88,9 @@
       "ph_ean": "4895252501254",
       "synced": "2026-12-11",
       "prev_price": 110.09,
-      "prev_date": "2026-12-09"
+      "prev_date": "2026-12-09",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "eufy",
@@ -148,7 +150,9 @@
       "ph_ean": "0194644151201",
       "synced": "2026-12-11",
       "prev_price": 130.0,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Ring",
@@ -208,7 +212,9 @@
       "ph_ean": "0840414681798",
       "synced": "2026-12-11",
       "prev_price": 67.99,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "eufy",
@@ -268,12 +274,14 @@
       "ph_ean": "0194644295110",
       "synced": "2026-12-11",
       "prev_price": 59.99,
-      "prev_date": "2026-12-09"
+      "prev_date": "2026-12-09",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Ring",
       "name": "Battery Video Doorbell Pro",
-      "price": 127.0,
+      "price": 126.99,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,2 van 5",
@@ -322,13 +330,15 @@
         "2026-12-08": 130.26,
         "2026-12-09": 129.99,
         "2026-12-10": 129.99,
-        "2026-12-11": 127.0
+        "2026-12-11": 126.99
       },
       "low_price": 81.0,
       "ph_ean": "0840268988173",
       "synced": "2026-12-11",
-      "prev_price": 129.99,
-      "prev_date": "2026-12-10"
+      "prev_price": 127.0,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Reolink",
@@ -383,7 +393,9 @@
       "low_price": 168.41,
       "synced": "2026-12-11",
       "prev_price": 200.09,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Arlo",
@@ -443,7 +455,9 @@
       "ph_ean": "0193108146449",
       "synced": "2026-12-11",
       "prev_price": 54.0,
-      "prev_date": "2026-11-23"
+      "prev_date": "2026-11-23",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Google",
@@ -504,7 +518,9 @@
       "ph_ean": "0193575008592",
       "synced": "2026-12-11",
       "prev_price": 179.95,
-      "prev_date": "2026-11-29"
+      "prev_date": "2026-11-29",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "EZVIZ",
@@ -543,7 +559,9 @@
       "low_price": 49.99,
       "ph_ean": "6941545607450",
       "rating": 4.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Trust",
@@ -603,7 +621,9 @@
       "ph_ean": "8713439713879",
       "synced": "2026-12-11",
       "prev_price": 56.99,
-      "prev_date": "2026-12-08"
+      "prev_date": "2026-12-08",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

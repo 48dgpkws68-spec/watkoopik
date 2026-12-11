@@ -81,12 +81,14 @@
       "rating": 4.8,
       "synced": "2026-12-11",
       "prev_price": 149.0,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Royal Christmas",
       "name": "Canberra Sneeuw 180 cm met 250 LED",
-      "price": 185.95,
+      "price": 219.0,
       "score": 9.0,
       "label": "Beste premium",
       "reviews": "bol-score 4,8 van 5",
@@ -131,14 +133,16 @@
         "2026-12-08": 219.0,
         "2026-12-09": 219.0,
         "2026-12-10": 219.0,
-        "2026-12-11": 185.95
+        "2026-12-11": 219.0
       },
       "low_price": 185.95,
       "ph_ean": "8717591887676",
       "rating": 4.8,
       "synced": "2026-12-11",
-      "prev_price": 219.0,
-      "prev_date": "2026-12-10"
+      "prev_price": 185.95,
+      "prev_date": "2026-12-11",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Royal Christmas",
@@ -195,12 +199,14 @@
       "rating": 5.0,
       "synced": "2026-12-11",
       "prev_price": 159.0,
-      "prev_date": "2026-12-08"
+      "prev_date": "2026-12-08",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Everlands",
       "name": "Grandis Fir Prelit Snowy 210 cm met 550 LED",
-      "price": 181.0,
+      "price": 179.99,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -245,14 +251,16 @@
         "2026-12-08": 181.0,
         "2026-12-09": 179.99,
         "2026-12-10": 181.0,
-        "2026-12-11": 181.0
+        "2026-12-11": 179.99
       },
       "low_price": 179.99,
       "ph_ean": "8720093398526",
       "rating": 5.0,
       "synced": "2026-12-11",
-      "prev_price": 179.99,
-      "prev_date": "2026-12-09"
+      "prev_price": 181.0,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:30 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Meisterhome",
@@ -309,7 +317,9 @@
       "rating": 4.4,
       "synced": "2026-12-11",
       "prev_price": 39.99,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Premfy",
@@ -366,7 +376,9 @@
       "rating": 4.6,
       "synced": "2026-12-11",
       "prev_price": 169.99,
-      "prev_date": "2026-12-03"
+      "prev_date": "2026-12-03",
+      "levering": "Op voorraad. Voor 16:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Black Box Trees",
@@ -423,7 +435,9 @@
       "rating": 4.1,
       "synced": "2026-12-11",
       "prev_price": 51.95,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "KJ Kunstkerstbomen",
@@ -477,7 +491,9 @@
       },
       "low_price": 139.0,
       "ph_ean": "8721632740141",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "COSTWAY",
@@ -534,7 +550,9 @@
       "rating": 5.0,
       "synced": "2026-12-11",
       "prev_price": 65.77,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Everlands",
@@ -589,7 +607,9 @@
       "low_price": 43.99,
       "ph_ean": "8718533661385",
       "rating": 4.6,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

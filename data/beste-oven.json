@@ -111,7 +111,9 @@
       "prev_price": 869.0,
       "prev_date": "2026-12-03",
       "ph_ean": "4242005326563",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 16:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Whirlpool",
@@ -197,7 +199,9 @@
       "synced": "2026-12-11",
       "prev_price": 472.0,
       "prev_date": "2026-12-02",
-      "ph_ean": "8003437939433"
+      "ph_ean": "8003437939433",
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bosch",
@@ -290,12 +294,14 @@
       "low_price": 1229.0,
       "ph_ean": "4242005327188",
       "prev_price": 1265.0,
-      "prev_date": "2026-12-04"
+      "prev_date": "2026-12-04",
+      "levering": "Op voorraad. Voor 16:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Siemens",
       "name": "iQ500 HB578GBS3",
-      "price": 752.0,
+      "price": 698.0,
       "score": 9.1,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -378,13 +384,15 @@
         "2026-12-08": 752.0,
         "2026-12-09": 752.0,
         "2026-12-10": 752.0,
-        "2026-12-11": 752.0
+        "2026-12-11": 698.0
       },
       "low_price": 659.0,
-      "prev_price": 751.52,
-      "prev_date": "2026-12-03",
+      "prev_price": 752.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "4242003956267",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "AEG",
@@ -423,7 +431,9 @@
       "low_price": 592.0,
       "ph_ean": "7333394071879",
       "rating": 5.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bosch",
@@ -516,7 +526,9 @@
       "ph_ean": "4242005464432",
       "rating": 5.0,
       "prev_price": 439.0,
-      "prev_date": "2026-12-11"
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "ETNA",
@@ -608,7 +620,9 @@
       },
       "low_price": 447.0,
       "ph_ean": "8715393362094",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Electrolux",
@@ -702,7 +716,9 @@
       "ph_ean": "7332543828715",
       "rating": 5.0,
       "prev_price": 379.0,
-      "prev_date": "2026-12-01"
+      "prev_date": "2026-12-01",
+      "levering": "Op voorraad. Voor 16:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Inventum",
@@ -797,12 +813,14 @@
       "prev_price": 339.0,
       "prev_date": "2026-12-09",
       "ph_ean": "8712876171006",
-      "rating": 4.2
+      "rating": 4.2,
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Beko",
       "name": "BBIE12300XD",
-      "price": 286.0,
+      "price": 278.0,
       "score": 8.1,
       "label": null,
       "reviews": "bol-score 3,7 van 5",
@@ -885,13 +903,15 @@
         "2026-12-08": 289.0,
         "2026-12-09": 290.0,
         "2026-12-10": 280.0,
-        "2026-12-11": 286.0
+        "2026-12-11": 278.0
       },
-      "low_price": 279.0,
-      "prev_price": 280.0,
-      "prev_date": "2026-12-10",
+      "low_price": 278.0,
+      "prev_price": 286.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "8690842293863",
-      "rating": 3.7
+      "rating": 3.7,
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

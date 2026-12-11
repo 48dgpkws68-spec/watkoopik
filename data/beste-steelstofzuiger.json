@@ -115,7 +115,9 @@
       "prev_price": 799.0,
       "prev_date": "2026-12-09",
       "ph_ean": "5025155136201",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -209,7 +211,9 @@
       "ph_ean": "8806097121688",
       "rating": 5.0,
       "prev_price": 649.0,
-      "prev_date": "2026-12-01"
+      "prev_date": "2026-12-01",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Dyson",
@@ -293,7 +297,9 @@
       "prev_price": 399.0,
       "prev_date": "2026-12-10",
       "ph_ean": "5025155136294",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -348,7 +354,9 @@
       },
       "low_price": 285.0,
       "prev_price": 306.0,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bosch",
@@ -387,12 +395,14 @@
       "low_price": 619.99,
       "ph_ean": "4242005469574",
       "rating": 4.5,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Tineco",
       "name": "Pure One Station 5",
-      "price": 312.12,
+      "price": 318.36,
       "score": 8.8,
       "label": null,
       "reviews": "",
@@ -475,17 +485,19 @@
         "2026-12-08": 312.12,
         "2026-12-09": 312.12,
         "2026-12-10": 312.12,
-        "2026-12-11": 312.12
+        "2026-12-11": 318.36
       },
       "low_price": 279.0,
-      "prev_price": 318.36,
-      "prev_date": "2026-12-06",
-      "ph_ean": "6974950109639"
+      "prev_price": 312.12,
+      "prev_date": "2026-12-11",
+      "ph_ean": "6974950109639",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Philips",
       "name": "8000 Series Aqua Plus XC8057",
-      "price": 323.06,
+      "price": 338.0,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -532,11 +544,13 @@
         "2026-12-08": 407.9,
         "2026-12-09": 426.63,
         "2026-12-10": 426.63,
-        "2026-12-11": 323.06
+        "2026-12-11": 338.0
       },
       "low_price": 307.0,
-      "prev_price": 426.63,
-      "prev_date": "2026-12-10"
+      "prev_price": 323.06,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Rowenta",
@@ -630,12 +644,14 @@
       "prev_price": 351.0,
       "prev_date": "2026-12-10",
       "ph_ean": "3221616111646",
-      "rating": 4.9
+      "rating": 4.9,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bosch",
       "name": "Unlimited 7 BCS711XXL",
-      "price": 230.08,
+      "price": 258.0,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -718,13 +734,15 @@
         "2026-12-08": 258.0,
         "2026-12-09": 258.0,
         "2026-12-10": 240.99,
-        "2026-12-11": 230.08
+        "2026-12-11": 258.0
       },
       "low_price": 230.08,
-      "prev_price": 240.99,
-      "prev_date": "2026-12-10",
+      "prev_price": 230.08,
+      "prev_date": "2026-12-11",
       "ph_ean": "4242005307012",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "AEG",
@@ -778,7 +796,9 @@
       "rating": 4.4,
       "synced": "2026-12-11",
       "prev_price": 174.0,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

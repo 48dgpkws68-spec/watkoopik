@@ -112,7 +112,9 @@
       "prev_price": 1608.75,
       "prev_date": "2026-11-03",
       "ph_ean": "8806091270320",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -205,7 +207,9 @@
       },
       "low_price": 1349.0,
       "ph_ean": "8806090805516",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -292,7 +296,9 @@
       },
       "low_price": 2395.0,
       "ph_ean": "8806090805882",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bosch",
@@ -387,7 +393,9 @@
       "ph_ean": "4242005273300",
       "rating": 4.2,
       "prev_price": 1583.01,
-      "prev_date": "2026-12-04"
+      "prev_date": "2026-12-04",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "LG",
@@ -480,7 +488,9 @@
       },
       "low_price": 1795.0,
       "ph_ean": "8806098362745",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Hisense",
@@ -553,7 +563,9 @@
       "low_price": 1289.0,
       "synced": "2026-12-11",
       "ph_ean": "6921727073747",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Siemens",
@@ -616,12 +628,14 @@
       },
       "low_price": 1475.0,
       "ph_ean": "4242003896006",
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "ETNA",
       "name": "AKV6178RVS",
-      "price": 949.0,
+      "price": 969.0,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,8 van 5",
@@ -705,13 +719,15 @@
         "2026-12-08": 969.0,
         "2026-12-09": 969.0,
         "2026-12-10": 949.0,
-        "2026-12-11": 949.0
+        "2026-12-11": 969.0
       },
       "low_price": 860.0,
-      "prev_price": 969.0,
-      "prev_date": "2026-12-09",
+      "prev_price": 949.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "8715393415349",
-      "rating": 4.8
+      "rating": 4.8,
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Inventum",
@@ -806,7 +822,9 @@
       "prev_price": 729.0,
       "prev_date": "2026-12-03",
       "ph_ean": "8712876160956",
-      "rating": 4.6
+      "rating": 4.6,
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Haier",
@@ -899,7 +917,9 @@
       },
       "low_price": 699.0,
       "ph_ean": "6901018083198",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [
@@ -979,7 +999,7 @@
       },
       {
         "h": "Hoe zwaar weegt het stroomverbruik?",
-        "p": "Het verschil tussen energieklasse C en F kan oplopen tot 150 kWh per jaar. Nr. 8 ETNA AKV6178RVS (€ 949) en nr. 6 Hisense RS818N4TIC (€ 1.289) hebben klasse C en zijn daarmee het zuinigst in deze lijst. Nr. 9 Inventum heeft klasse D, de Samsung-modellen nr. 2 en nr. 3 klasse F. Kijk op het label vooral naar het jaarverbruik in kWh."
+        "p": "Het verschil tussen energieklasse C en F kan oplopen tot 150 kWh per jaar. Nr. 8 ETNA AKV6178RVS (€ 969) en nr. 6 Hisense RS818N4TIC (€ 1.289) hebben klasse C en zijn daarmee het zuinigst in deze lijst. Nr. 9 Inventum heeft klasse D, de Samsung-modellen nr. 2 en nr. 3 klasse F. Kijk op het label vooral naar het jaarverbruik in kWh."
       },
       {
         "h": "Heb je slimme functies nodig?",

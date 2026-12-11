@@ -113,7 +113,9 @@
       "prev_price": 242.0,
       "prev_date": "2026-12-03",
       "ph_ean": "8003437642968",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -210,12 +212,14 @@
       "prev_price": 169.0,
       "prev_date": "2026-11-05",
       "ph_ean": "8806086011327",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "SMEG",
       "name": "MOC01BLMEU",
-      "price": 389.0,
+      "price": 399.0,
       "score": 9.1,
       "label": "Beste premium",
       "reviews": "bol-score 5,0 van 5",
@@ -292,19 +296,21 @@
         "2026-12-08": 399.0,
         "2026-12-09": 389.0,
         "2026-12-10": 389.0,
-        "2026-12-11": 389.0
+        "2026-12-11": 399.0
       },
       "low_price": 349.0,
       "ph_ean": "8017709356484",
       "rating": 5.0,
-      "prev_price": 399.0,
-      "prev_date": "2026-12-08"
+      "prev_price": 389.0,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 22:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "label": null,
       "brand": "ETNA",
       "name": "CMV825",
-      "price": 199.0,
+      "price": 179.0,
       "score": 8.6,
       "reviews": "bol-score 3,7 van 5",
       "oneliner": "Vrijstaande combimagnetron van 25 liter met grill en turbo hetelucht.",
@@ -372,14 +378,16 @@
         "2026-12-08": 179.0,
         "2026-12-09": 147.0,
         "2026-12-10": 147.0,
-        "2026-12-11": 199.0
+        "2026-12-11": 179.0
       },
       "low_price": 147.0,
       "synced": "2026-12-11",
       "ph_ean": "8715393416636",
       "rating": 3.7,
-      "prev_price": 147.0,
-      "prev_date": "2026-12-10"
+      "prev_price": 199.0,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Inventum",
@@ -418,7 +426,9 @@
       "low_price": 174.0,
       "ph_ean": "8712876173178",
       "rating": 4.5,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "label": null,
@@ -499,12 +509,14 @@
       "prev_price": 139.0,
       "prev_date": "2026-12-10",
       "ph_ean": "8712876172751",
-      "rating": 4.4
+      "rating": 4.4,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Whirlpool",
       "name": "Cook 25 MWP 253 SX",
-      "price": 137.46,
+      "price": 138.06,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -590,13 +602,15 @@
         "2026-12-08": 129.85,
         "2026-12-09": 129.86,
         "2026-12-10": 129.86,
-        "2026-12-11": 137.46
+        "2026-12-11": 138.06
       },
       "low_price": 129.0,
-      "prev_price": 129.86,
-      "prev_date": "2026-12-10",
+      "prev_price": 137.46,
+      "prev_date": "2026-12-11",
       "ph_ean": "8003437861536",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Tomado",
@@ -693,7 +707,9 @@
       "prev_price": 103.0,
       "prev_date": "2026-11-30",
       "ph_ean": "8712876502107",
-      "rating": 4.7
+      "rating": 4.7,
+      "levering": "Uiterlijk 15 december in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Panasonic",
@@ -749,7 +765,9 @@
       },
       "low_price": 150.99,
       "prev_price": 150.99,
-      "prev_date": "2026-12-04"
+      "prev_date": "2026-12-04",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Bosch",
@@ -788,7 +806,9 @@
       "low_price": 100.34,
       "ph_ean": "4242005296460",
       "rating": 4.4,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [

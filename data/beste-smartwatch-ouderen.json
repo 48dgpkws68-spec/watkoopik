@@ -94,7 +94,9 @@
       },
       "low_price": 324.99,
       "synced": "2026-12-11",
-      "ph_ean": "0195950646801"
+      "ph_ean": "0195950646801",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "mijnSOS",
@@ -184,7 +186,9 @@
       },
       "low_price": 179.0,
       "ph_ean": "8720865589480",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Apple",
@@ -223,7 +227,9 @@
       "low_price": 423.98,
       "ph_ean": "0195950630800",
       "rating": 5.0,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "levering": "Op voorraad. Voor 16:30 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -315,7 +321,9 @@
       "prev_price": 253.76,
       "prev_date": "2026-11-14",
       "ph_ean": "8806097480013",
-      "rating": 4.5
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 21:30 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -407,7 +415,9 @@
       "prev_price": 257.0,
       "prev_date": "2026-12-10",
       "ph_ean": "8806097481201",
-      "rating": 4.3
+      "rating": 4.3,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Google",
@@ -499,7 +509,9 @@
       "prev_price": 256.99,
       "prev_date": "2026-12-10",
       "ph_ean": "0840353907867",
-      "rating": 5.0
+      "rating": 5.0,
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "PersonalClick",
@@ -559,7 +571,9 @@
       "ph_ean": "8721249863097",
       "synced": "2026-12-11",
       "prev_price": 219.0,
-      "prev_date": "2026-12-10"
+      "prev_date": "2026-12-10",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "WatchToCare",
@@ -648,7 +662,9 @@
       },
       "low_price": 169.95,
       "ph_ean": "8719326843766",
-      "rating": 4.1
+      "rating": 4.1,
+      "levering": "6 dagen",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "WatchToCare",
@@ -728,7 +744,9 @@
       "ph_ean": "8720938312304",
       "rating": 5.0,
       "prev_price": 187.95,
-      "prev_date": "2026-12-02"
+      "prev_date": "2026-12-02",
+      "levering": "6 dagen",
+      "levering_check": "2026-12-11"
     },
     {
       "brand": "Samsung",
@@ -792,7 +810,9 @@
       "low_price": 203.78,
       "rating": 4.3,
       "prev_price": 209.0,
-      "prev_date": "2026-12-07"
+      "prev_date": "2026-12-07",
+      "levering": "Op voorraad. Voor 21:30 uur besteld, morgen in huis",
+      "levering_check": "2026-12-11"
     }
   ],
   "guide": [
