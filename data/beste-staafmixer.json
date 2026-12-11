@@ -303,7 +303,7 @@
     {
       "brand": "Bosch",
       "name": "ErgoMaster Serie 6 MSM6M633",
-      "price": 96.4,
+      "price": 85.0,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 4,2 van 5",
@@ -348,11 +348,12 @@
         "2026-12-06": 102.0,
         "2026-12-07": 101.5,
         "2026-12-08": 96.4,
-        "2026-12-09": 96.4
+        "2026-12-09": 96.4,
+        "2026-12-11": 85.0
       },
-      "low_price": 96.4,
-      "prev_price": 101.5,
-      "prev_date": "2026-12-07"
+      "low_price": 85.0,
+      "prev_price": 96.4,
+      "prev_date": "2026-12-11"
     },
     {
       "brand": "Philips",

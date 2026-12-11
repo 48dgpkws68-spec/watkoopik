@@ -25,7 +25,7 @@
     {
       "brand": "Cheqo",
       "name": "Clusterverlichting 200 LED extra warm wit op batterij",
-      "price": 22.99,
+      "price": 16.99,
       "ean": "8721458039146",
       "score": 9.2,
       "label": "Beste keuze",
@@ -59,12 +59,15 @@
         "2026-12-04": 22.99,
         "2026-12-05": 22.99,
         "2026-12-06": 22.99,
-        "2026-12-07": 22.99
+        "2026-12-07": 22.99,
+        "2026-12-11": 16.99
       },
-      "low_price": 22.99,
+      "low_price": 16.99,
       "ph_ean": "8721458039146",
       "synced": "2026-12-11",
-      "rating": 3.0
+      "rating": 3.0,
+      "prev_price": 22.99,
+      "prev_date": "2026-12-11"
     },
     {
       "brand": "Merkloos",

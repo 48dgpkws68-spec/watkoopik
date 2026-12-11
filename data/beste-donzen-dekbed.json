@@ -281,7 +281,7 @@
     {
       "brand": "Castella",
       "name": "Sirius 90% Eendendons 4-Seizoenen Dekbed 240x200",
-      "price": 319.0,
+      "price": 349.0,
       "score": 8.9,
       "label": "",
       "reviews": "bol-score 4,7 van 5",
@@ -317,12 +317,15 @@
         "2026-11-30": 319.0,
         "2026-12-01": 319.0,
         "2026-12-02": 319.0,
-        "2026-12-03": 319.0
+        "2026-12-03": 319.0,
+        "2026-12-11": 349.0
       },
       "low_price": 319.0,
       "ph_ean": "8720701885349",
       "rating": 4.7,
-      "synced": "2026-12-11"
+      "synced": "2026-12-11",
+      "prev_price": 319.0,
+      "prev_date": "2026-12-11"
     },
     {
       "brand": "Ten Cate",
