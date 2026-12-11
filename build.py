@@ -871,7 +871,7 @@ NOINDEX |= {c["hub"] for c in HUBS} | {"vs/%s.html" % v["slug"] for v in VS_PAGE
 # Zoekterm netjes in een zin (groeimotor 10 nov 2026): 'beste' vooraan en 'kopen' achteraan eraf, het-woorden en meervoud herkennen.
 HET_KOP = ("cadeau", "dekbed", "dekbedovertrek", "matras", "bedframe", "droogrek", "fornuis", "hoofdkussen", "scheerapparaat", "strijkijzer", "bureau", "warmtekussen", "massagepistool", "autostoeltje", "paneel", "sporthorloge", "bruiswatertoestel")
 def zoekterm(g):
-    t = (g.get("seo") or g["query"]).strip()
+    t = re.sub(r" 20[23]\d$", "", (g.get("seo") or g["query"]).strip())   # winstplan punt 4 (11 dec 2026): jaartal aan het eind eraf, de titel zet zelf YEAR erachter (anders op 1 januari "... 2026 2027")
     if t.lower().startswith("beste "): t = t[6:]
     if t.lower().endswith(" kopen"): t = t[:-6]
     return t
