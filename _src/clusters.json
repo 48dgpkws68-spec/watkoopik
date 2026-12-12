@@ -133,7 +133,7 @@
     "cat": "slapen",
     "main": "beste-dekbed",
     "welk": true,
-    "match": "^(dekbed(-2-persoons|-140x200|-200x200|-240x220|-200x220|-allergie|-warme-slaper|-onder-100-euro)?|4-seizoenen-dekbed(-2-persoons|-onder-100-euro)?|donzen-dekbed(-onder-200-euro)?|zomerdekbed(-onder-100-euro)?|winterdekbed(-.+)?|flanellen-dekbedovertrek|elektrische-deken|verzwaringsdeken)$",
+    "match": "^(dekbed(-1-persoons|-2-persoons|-140x200|-200x200|-240x220|-200x220|-allergie|-warme-slaper|-onder-100-euro)?|4-seizoenen-dekbed(-2-persoons|-onder-100-euro)?|donzen-dekbed(-onder-200-euro)?|zomerdekbed(-onder-100-euro)?|winterdekbed(-.+)?|flanellen-dekbedovertrek|elektrische-deken|verzwaringsdeken)$",
     "intro": "Welk dekbed je nodig hebt, hangt af van het seizoen en hoe warm je slaapt. Een 4-seizoenendekbed bestaat uit twee delen die je los of samen gebruikt. Een winterdekbed is extra warm voor koude nachten. Slaap je onrustig, dan kan een verzwaringsdeken helpen. Hieronder staan al onze gidsen voor dekbedden, overtrekken en dekens naast elkaar."
   },
   {
