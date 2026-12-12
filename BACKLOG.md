@@ -94,7 +94,7 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-kunstkerstboom-onder-200-euro | wonen | kunstkerstboom onder 200 euro | De 10 beste kunstkerstbomen onder 200 euro van 2026 | 🎄 (google_wacht, ChatGPT-spoor 30 nov middag)
 [x] beste-kunstkerstboom-met-verlichting-240-cm | wonen | kunstkerstboom met verlichting 240 cm | De 10 beste kunstkerstbomen met verlichting van 240 cm van 2026 | 🎄 (google_wacht, ChatGPT-spoor 1 dec)
 [x] beste-tv-50-inch-onder-350-euro | elektronica | 50 inch tv | De 10 beste tv's van 50 inch onder 350 euro van 2026 | 📺 (google_wacht, ChatGPT-spoor 1 dec)
-[ ] beste-elektrische-openhaard-vrijstaand | wonen | elektrische sfeerhaard vrijstaand | De 10 beste vrijstaande elektrische sfeerhaarden van 2026 | 🔥
+[x] beste-elektrische-openhaard-vrijstaand | wonen | elektrische sfeerhaard vrijstaand | De 10 beste vrijstaande elektrische sfeerhaarden van 2026 | 🔥
 [x] beste-oliegevulde-radiator-met-thermostaat | wonen | oliegevulde radiator met thermostaat | De 10 beste oliegevulde radiatoren met thermostaat van 2026 | 🔥
 
 # weekrapport 22 nov 2026 (Black Friday-week, geen goedkope cadeaus): boxspring (24 bol-kliks), kerstbomen (41 kliks + 2 Everlands-orders), tv-cluster (~75 kliks), luchtreiniger (Philips-order + Search Console), dekbedden (21 kliks). Boxspring-regels hierheen verplaatst, niets verwijderd.
@@ -540,3 +540,8 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-crosstrainer-klein | sport | kleine crosstrainer | Beste kleine crosstrainer voor thuis 2026 | 🏃
 [x] beste-luchtontvochtiger-kelder | wonen | luchtontvochtiger kelder | Beste luchtontvochtiger voor kelder en kruipruimte 2026 | 💧
 [x] beste-smartwatch-onder-50-euro | elektronica | smartwatch | Beste smartwatch onder 50 euro 2026 | ⌚ (google_wacht)
+
+# ChatGPT-spoor nacht 12 dec 2026
+[x] beste-kunstkerstboom-met-verlichting-150-cm-smal | wonen | smalle kunstkerstboom met verlichting 150 cm | De 10 beste smalle kunstkerstbomen met verlichting van 150 cm van 2026 | 🎄 (google_wacht)
+[x] beste-dekbed-200x200 | wonen | dekbed 200x200 | De 10 beste dekbedden 200x200 van 2026 | 🛏️ (google_wacht)
+[x] beste-hometrainer-met-rugleuning | sport | hometrainer met rugleuning | De 10 beste hometrainers met rugleuning van 2026 | 🚴 (google_wacht)
