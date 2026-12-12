@@ -725,3 +725,10 @@ Elke avond kiest de verbeterronde 1 tot 3 verbeteringen op basis van Umami, Sear
 - Gedaan: alle niet-leverbare producten vervangen in alle gidsen (eerst plek 1 tot 3, daarna plek 4 tot 10 op volgorde van bol-kliks), eerst leverbare kleur- of opslagvariant, anders vergelijkbaar leverbaar model; teksten, FAQ, keuzehulp, niet_kopen en wissels bijgewerkt. Ook de 20 producten boven de prijsgrens vervangen. beste-oled-tv-onder-1000-euro is nu een top 8 (bol heeft niet meer leverbare OLED's onder 1000 euro). Backup: data.bak-20261211-voorraad (niet in git).
 - Idee voor later: Reviewclaims nog 15 in 12 niet-aangeraakte gidsen (zinnen met vergelijking, handwerk); vijf gidsen hebben al langer 8 of 9 producten (tv 48 inch, tv 43 onder 300 zonder Beste premium, tv 55 onder 600, tv onder 500, oled onder 1000).
 - Voor Nick: niets.
+
+## 2026-12-11 (avond)
+- Signalen: Umami en Search Console niet opgehaald (lokaal gewerkt, geen browser); bol-cijfers: niet automatisch beschikbaar. check_links 0 fout (3572 links). check_stock niet opnieuw (middagronde gaf 0 zonder aanbod). Prijsgrens 1 (Calex videodeurbel 51 in onder 50, 1 van 20 dagen, laten staan).
+- Gedaan: claim_check --fix na de grote voorraadwissel: reviewscores in teksten gelijk gezet aan bol, Reviewclaims nu 19 (vergelijkende zinnen, handwerk). Verwacht: geen onjuiste scores bij de nieuwe producten.
+- Social: 8 van 8 top 5 maar 6 keer WORDT VERNIEUWD, herplan 8 gedraaid; contactbladen niet gemaakt.
+- Idee voor later: overige 19 reviewclaims met de hand (loopband onder 500, matras 160x200 onder 400); Calex videodeurbel volgen.
+- Voor Nick: niets.

@@ -24,7 +24,7 @@
     {
       "brand": "Jan van Haasteren",
       "name": "Adventskalender 2026",
-      "price": 19.99,
+      "price": 34.5,
       "score": 9.3,
       "label": "Beste keuze",
       "reviews": "bol-score 4,9 van 5",
@@ -90,21 +90,22 @@
         "2026-12-08": 19.99,
         "2026-12-09": 19.99,
         "2026-12-10": 35.63,
-        "2026-12-11": 19.99
+        "2026-12-11": 19.99,
+        "2026-12-12": 34.5
       },
       "low_price": 19.99,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "ph_ean": "8721017608868",
-      "prev_price": 33.99,
+      "prev_price": 19.99,
       "prev_date": "2026-12-11",
       "rating": 4.9,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "LEGO",
       "name": "Friends Adventskalender 2026 (42698)",
-      "price": 20.94,
+      "price": 24.0,
       "score": 9.0,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,7 van 5",
@@ -170,16 +171,17 @@
         "2026-12-08": 20.98,
         "2026-12-09": 21.09,
         "2026-12-10": 21.09,
-        "2026-12-11": 20.94
+        "2026-12-11": 20.94,
+        "2026-12-12": 24.0
       },
       "low_price": 16.99,
-      "synced": "2026-12-11",
-      "prev_price": 21.09,
-      "prev_date": "2026-12-10",
+      "synced": "2026-12-12",
+      "prev_price": 20.94,
+      "prev_date": "2026-12-11",
       "ph_ean": "5702018054697",
       "rating": 4.7,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, donderdag in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "LEGO",
@@ -217,9 +219,9 @@
       "low_price": 29.69,
       "ph_ean": "5702018062470",
       "rating": 4.9,
-      "synced": "2026-12-11",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "synced": "2026-12-12",
+      "levering": "",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "Revolution",
@@ -251,13 +253,14 @@
       "url": "https://www.bol.com/nl/nl/p/revolution-make-up-adventskalender-beauty-voor-haar-24-verrassingen-feestdagen-kerst/9300000394953528/",
       "image": "https://media.s-bol.com/BkQ9qrXWo3KY/yw3mm7E/550x306.jpg",
       "ph": {
-        "2026-12-11": 69.95
+        "2026-12-11": 69.95,
+        "2026-12-12": 69.95
       },
       "low_price": 69.95,
       "ph_ean": "5057566912921",
-      "synced": "2026-12-11",
-      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "synced": "2026-12-12",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "NIVEA",
@@ -321,10 +324,11 @@
         "2026-12-08": 89.9,
         "2026-12-09": 89.9,
         "2026-12-10": 74.99,
-        "2026-12-11": 80.99
+        "2026-12-11": 80.99,
+        "2026-12-12": 80.99
       },
       "low_price": 61.39,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "bol_title": "NIVEA Adventskalender Vrouwen 2026 – Geschenkset met 24 Verzorgende NIVEA Mini’s en Accessoires - Giftset - Aftelkalender - Kerstkalender",
       "url": "https://www.bol.com/nl/nl/p/nivea-adventskalender-vrouwen-2025-kerst-en-sinterklaas-geschenkset-met-24-verzorgende-nivea-mini-s-en-accessoires-kerstcadeau/9300000239540729/",
       "image": "https://media.s-bol.com/BZKvVNWQxvqJ/y8vVvn6/550x363.jpg",
@@ -332,13 +336,13 @@
       "rating": 4.5,
       "prev_price": 74.99,
       "prev_date": "2026-12-11",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "999 Games",
       "name": "EXIT Adventskalender: De Magie van Kerst",
-      "price": 48.0,
+      "price": 39.99,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,1 van 5",
@@ -402,24 +406,25 @@
         "2026-12-06": 49.99,
         "2026-12-09": 49.99,
         "2026-12-10": 48.0,
-        "2026-12-11": 48.0
+        "2026-12-11": 48.0,
+        "2026-12-12": 39.99
       },
       "low_price": 32.99,
-      "synced": "2026-12-11",
-      "prev_price": 49.99,
-      "prev_date": "2026-12-09",
+      "synced": "2026-12-12",
+      "prev_price": 48.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "8721184285022",
       "rating": 4.1,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-11"
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "Pukka",
       "name": "Adventskalender 2026",
-      "price": 19.93,
+      "price": 19.95,
       "score": 8.5,
       "label": null,
-      "reviews": "bol-score 4,6 van 5",
+      "reviews": "bol-score 4,7 van 5",
       "oneliner": "24 biologische theezakjes in twaalf smaken.",
       "specs": {
         "Voor wie": "Theedrinkers",
@@ -482,16 +487,17 @@
         "2026-12-08": 8.49,
         "2026-12-09": 13.17,
         "2026-12-10": 18.49,
-        "2026-12-11": 19.93
+        "2026-12-11": 19.93,
+        "2026-12-12": 19.95
       },
       "low_price": 8.49,
-      "synced": "2026-12-11",
-      "prev_price": 19.56,
+      "synced": "2026-12-12",
+      "prev_price": 19.93,
       "prev_date": "2026-12-11",
       "ph_ean": "5063270119464",
-      "rating": 4.6,
-      "levering": "Uiterlijk 15 december in huis",
-      "levering_check": "2026-12-11"
+      "rating": 4.7,
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "PLAYMOBIL",
@@ -559,16 +565,17 @@
         "2026-12-08": 38.73,
         "2026-12-09": 38.73,
         "2026-12-10": 38.73,
-        "2026-12-11": 38.73
+        "2026-12-11": 38.73,
+        "2026-12-12": 38.73
       },
       "low_price": 26.32,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "prev_price": 39.99,
       "prev_date": "2026-12-11",
       "ph_ean": "4008789722263",
       "rating": 5.0,
       "levering": "Uiterlijk 24 december in huis",
-      "levering_check": "2026-12-11"
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "Yogi Tea",
@@ -618,16 +625,17 @@
         "2026-12-08": 15.45,
         "2026-12-09": 15.45,
         "2026-12-10": 15.45,
-        "2026-12-11": 15.45
+        "2026-12-11": 15.45,
+        "2026-12-12": 15.45
       },
       "low_price": 14.55,
       "ph_ean": "4012824724136",
       "rating": 4.5,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "prev_price": 16.4,
       "prev_date": "2026-12-07",
-      "levering": "Op voorraad. Voor 20:30 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "Tony's Chocolonely",
@@ -698,16 +706,17 @@
         "2026-12-08": 13.99,
         "2026-12-09": 13.99,
         "2026-12-10": 13.99,
-        "2026-12-11": 13.99
+        "2026-12-11": 13.99,
+        "2026-12-12": 13.99
       },
       "low_price": 10.49,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "ph_ean": "8720701146723",
       "prev_price": 10.99,
       "prev_date": "2026-12-03",
       "rating": 4.0,
-      "levering": "Uiterlijk 17 december in huis",
-      "levering_check": "2026-12-11"
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-12"
     }
   ],
   "guide": [

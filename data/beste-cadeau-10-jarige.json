@@ -25,7 +25,7 @@
     {
       "brand": "999 Games",
       "name": "CATAN Basisspel",
-      "price": 44.99,
+      "price": 44.15,
       "score": 9.3,
       "label": "Beste keuze",
       "reviews": "bol-score 4,7 van 5",
@@ -72,16 +72,17 @@
         "2026-12-08": 42.89,
         "2026-12-09": 44.99,
         "2026-12-10": 44.99,
-        "2026-12-11": 44.99
+        "2026-12-11": 44.99,
+        "2026-12-12": 44.15
       },
       "low_price": 28.49,
       "ph_ean": "8717249196235",
       "rating": 4.7,
-      "synced": "2026-12-11",
-      "prev_price": 42.89,
-      "prev_date": "2026-12-08",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "synced": "2026-12-12",
+      "prev_price": 44.99,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "LEGO",
@@ -125,20 +126,21 @@
         "2026-12-08": 39.99,
         "2026-12-09": 39.99,
         "2026-12-10": 44.45,
-        "2026-12-11": 39.99
+        "2026-12-11": 39.99,
+        "2026-12-12": 39.99
       },
       "low_price": 35.99,
       "ph_ean": "5702017816357",
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "prev_price": 44.45,
       "prev_date": "2026-12-10",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "LEGO",
       "name": "Technic Audi RS Q e-tron (42160)",
-      "price": 177.95,
+      "price": 171.0,
       "score": 9.0,
       "label": "Beste premium",
       "reviews": "bol-score 4,8 van 5",
@@ -167,19 +169,22 @@
       "url": "https://www.bol.com/nl/nl/p/lego-technic-audi-rs-q-e-tron-42160/9300000150268310/",
       "image": "https://media.s-bol.com/8RX8pX5olwor/LZrNVyj/550x415.jpg",
       "ph": {
-        "2026-12-11": 177.95
+        "2026-12-11": 177.95,
+        "2026-12-12": 171.0
       },
-      "low_price": 177.95,
+      "low_price": 171.0,
       "ph_ean": "5702017425207",
       "rating": 4.8,
-      "synced": "2026-12-11",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "synced": "2026-12-12",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-12",
+      "prev_price": 177.95,
+      "prev_date": "2026-12-11"
     },
     {
       "brand": "Ravensburger",
       "name": "GraviTrax PRO Starter Set Vertical",
-      "price": 47.49,
+      "price": 46.69,
       "score": 9.0,
       "label": null,
       "reviews": "bol-score 4,8 van 5",
@@ -226,16 +231,17 @@
         "2026-12-08": 45.75,
         "2026-12-09": 45.75,
         "2026-12-10": 47.49,
-        "2026-12-11": 47.49
+        "2026-12-11": 47.49,
+        "2026-12-12": 46.69
       },
       "low_price": 41.49,
       "ph_ean": "4005556224265",
       "rating": 4.8,
-      "synced": "2026-12-11",
-      "prev_price": 45.75,
-      "prev_date": "2026-12-09",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "synced": "2026-12-12",
+      "prev_price": 47.49,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "Days of Wonder",
@@ -287,16 +293,17 @@
         "2026-12-08": 34.99,
         "2026-12-09": 34.99,
         "2026-12-10": 34.99,
-        "2026-12-11": 34.99
+        "2026-12-11": 34.99,
+        "2026-12-12": 34.99
       },
       "low_price": 29.49,
       "ph_ean": "0824968717523",
       "rating": 4.8,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "prev_price": 34.68,
       "prev_date": "2026-12-06",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "LEGO",
@@ -348,16 +355,17 @@
         "2026-12-08": 68.99,
         "2026-12-09": 67.99,
         "2026-12-10": 69.99,
-        "2026-12-11": 69.99
+        "2026-12-11": 69.99,
+        "2026-12-12": 69.99
       },
       "low_price": 67.99,
       "ph_ean": "5702018063439",
       "rating": 4.8,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "prev_price": 67.99,
       "prev_date": "2026-12-11",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "Rubik's",
@@ -409,16 +417,17 @@
         "2026-12-08": 9.74,
         "2026-12-09": 9.74,
         "2026-12-10": 9.74,
-        "2026-12-11": 9.74
+        "2026-12-11": 9.74,
+        "2026-12-12": 9.74
       },
       "low_price": 9.74,
       "ph_ean": "0778988419571",
       "rating": 4.5,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "prev_price": 9.99,
       "prev_date": "2026-11-29",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "Zygomatic",
@@ -470,14 +479,15 @@
         "2026-12-08": 24.99,
         "2026-12-09": 24.99,
         "2026-12-10": 24.99,
-        "2026-12-11": 24.99
+        "2026-12-11": 24.99,
+        "2026-12-12": 24.99
       },
       "low_price": 24.99,
       "ph_ean": "3558387006384",
       "rating": 4.7,
-      "synced": "2026-12-11",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "synced": "2026-12-12",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "Nintendo",
@@ -529,16 +539,17 @@
         "2026-12-08": 69.99,
         "2026-12-09": 69.99,
         "2026-12-10": 69.99,
-        "2026-12-11": 64.74
+        "2026-12-11": 64.74,
+        "2026-12-12": 64.74
       },
       "low_price": 64.74,
       "ph_ean": "0045496312343",
       "rating": 4.7,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "prev_price": 69.99,
       "prev_date": "2026-12-10",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "Spektro",
@@ -586,15 +597,16 @@
         "2026-12-08": 54.38,
         "2026-12-09": 59.85,
         "2026-12-10": 59.85,
-        "2026-12-11": 51.99
+        "2026-12-11": 51.99,
+        "2026-12-12": 51.99
       },
       "low_price": 47.99,
       "ph_ean": "8719189074000",
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "prev_price": 58.99,
       "prev_date": "2026-12-11",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-12"
     }
   ],
   "guide": [

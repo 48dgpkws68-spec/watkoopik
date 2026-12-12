@@ -86,16 +86,17 @@
         "2026-12-08": 174.0,
         "2026-12-09": 174.0,
         "2026-12-10": 174.0,
-        "2026-12-11": 159.0
+        "2026-12-11": 159.0,
+        "2026-12-12": 159.0
       },
       "low_price": 159.0,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "ph_ean": "6941948705524",
       "rating": 4.3,
       "prev_price": 179.0,
       "prev_date": "2026-12-11",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "CHiQ",
@@ -161,16 +162,17 @@
         "2026-12-08": 199.99,
         "2026-12-09": 199.99,
         "2026-12-10": 199.99,
-        "2026-12-11": 199.99
+        "2026-12-11": 199.99,
+        "2026-12-12": 199.99
       },
       "low_price": 159.99,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "prev_price": 164.99,
       "prev_date": "2026-12-04",
       "ph_ean": "8592344206016",
       "rating": 4.5,
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "Samsung",
@@ -236,16 +238,17 @@
         "2026-12-08": 189.0,
         "2026-12-09": 189.0,
         "2026-12-10": 189.0,
-        "2026-12-11": 189.0
+        "2026-12-11": 189.0,
+        "2026-12-12": 189.0
       },
       "low_price": 189.0,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "ph_ean": "8806095917429",
       "rating": 4.4,
       "prev_price": 199.0,
       "prev_date": "2026-12-06",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "MEDION",
@@ -285,14 +288,15 @@
         "2026-12-08": 179.95,
         "2026-12-09": 179.95,
         "2026-12-10": 179.95,
-        "2026-12-11": 179.95
+        "2026-12-11": 179.95,
+        "2026-12-12": 179.95
       },
       "low_price": 179.95,
       "ph_ean": "4061275253689",
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "rating": 5.0,
-      "levering": "Uiterlijk 18 december in huis",
-      "levering_check": "2026-12-11"
+      "levering": "Uiterlijk 21 december in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "Xiaomi",
@@ -328,14 +332,15 @@
       "url": "https://www.bol.com/nl/nl/p/xiaomi-fire-tv-32-inch/9300000253777211/",
       "image": "https://media.s-bol.com/J3YOpJD0RRZ9/J8qJBog/550x356.jpg",
       "ph": {
-        "2026-12-11": 137.99
+        "2026-12-11": 137.99,
+        "2026-12-12": 137.99
       },
       "low_price": 137.99,
       "ph_ean": "6941948706934",
       "rating": 5.0,
-      "synced": "2026-12-11",
-      "levering": "Uiterlijk 16 december in huis",
-      "levering_check": "2026-12-11"
+      "synced": "2026-12-12",
+      "levering": "Uiterlijk 17 december in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "Koorui",
@@ -401,16 +406,17 @@
         "2026-12-08": 199.99,
         "2026-12-09": 199.99,
         "2026-12-10": 199.99,
-        "2026-12-11": 199.99
+        "2026-12-11": 199.99,
+        "2026-12-12": 199.99
       },
       "low_price": 194.0,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "ph_ean": "6940017328770",
       "rating": 3.7,
       "prev_price": 194.0,
       "prev_date": "2026-11-29",
-      "levering": "Uiterlijk 15 december in huis",
-      "levering_check": "2026-12-11"
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "NIKKEI",
@@ -455,14 +461,15 @@
         "2026-12-08": 149.0,
         "2026-12-09": 149.0,
         "2026-12-10": 149.0,
-        "2026-12-11": 149.0
+        "2026-12-11": 149.0,
+        "2026-12-12": 149.0
       },
       "low_price": 149.0,
       "ph_ean": "8712837880930",
       "rating": 4.7,
-      "synced": "2026-12-11",
-      "levering": "6 dagen",
-      "levering_check": "2026-12-11"
+      "synced": "2026-12-12",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, donderdag in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "Horizon",
@@ -528,16 +535,17 @@
         "2026-12-08": 149.0,
         "2026-12-09": 149.0,
         "2026-12-10": 149.0,
-        "2026-12-11": 149.0
+        "2026-12-11": 149.0,
+        "2026-12-12": 149.0
       },
       "low_price": 139.0,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "ph_ean": "5949088597482",
       "rating": 4.2,
       "prev_price": 139.0,
       "prev_date": "2026-11-17",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-11"
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "Philips",
@@ -603,16 +611,17 @@
         "2026-12-08": 169.0,
         "2026-12-09": 169.0,
         "2026-12-10": 169.0,
-        "2026-12-11": 169.0
+        "2026-12-11": 169.0,
+        "2026-12-12": 169.0
       },
       "low_price": 157.26,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "ph_ean": "8718863051535",
       "prev_price": 158.47,
       "prev_date": "2026-12-05",
       "rating": 4.1,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "Polaroid",
@@ -649,7 +658,7 @@
       "low_price": 189.99,
       "ph_ean": "3584179098176",
       "rating": 4.8,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "ph": {
         "2026-12-03": 189.99,
         "2026-12-04": 189.99,
@@ -659,10 +668,11 @@
         "2026-12-08": 189.99,
         "2026-12-09": 189.99,
         "2026-12-10": 189.99,
-        "2026-12-11": 189.99
+        "2026-12-11": 189.99,
+        "2026-12-12": 189.99
       },
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-12"
     }
   ],
   "guide": [

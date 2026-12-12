@@ -130,16 +130,17 @@
         "2026-12-08": 58.99,
         "2026-12-09": 58.99,
         "2026-12-10": 58.99,
-        "2026-12-11": 58.99
+        "2026-12-11": 58.99,
+        "2026-12-12": 58.99
       },
       "low_price": 58.99,
       "ph_ean": "0756770416847",
       "rating": 4.8,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "prev_price": 65.99,
       "prev_date": "2026-12-07",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "Triumph Tree",
@@ -187,16 +188,17 @@
         "2026-12-08": 32.99,
         "2026-12-09": 32.99,
         "2026-12-10": 32.99,
-        "2026-12-11": 32.99
+        "2026-12-11": 32.99,
+        "2026-12-12": 32.99
       },
       "low_price": 32.99,
       "ph_ean": "0756770889153",
       "rating": 4.5,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "prev_price": 34.99,
       "prev_date": "2026-12-07",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "Black Box Trees",
@@ -231,14 +233,15 @@
       "ph": {
         "2026-12-09": 59.95,
         "2026-12-10": 59.95,
-        "2026-12-11": 59.95
+        "2026-12-11": 59.95,
+        "2026-12-12": 59.95
       },
       "low_price": 59.95,
       "ph_ean": "8720967812905",
       "rating": 5.0,
-      "synced": "2026-12-11",
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "synced": "2026-12-12",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "Black Box Trees",
@@ -285,21 +288,22 @@
         "2026-12-08": 55.95,
         "2026-12-09": 55.95,
         "2026-12-10": 55.95,
-        "2026-12-11": 55.95
+        "2026-12-11": 55.95,
+        "2026-12-12": 55.95
       },
       "low_price": 55.95,
       "ph_ean": "8718861334692",
       "rating": 4.8,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "prev_price": 59.95,
       "prev_date": "2026-12-03",
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "Everlands",
       "name": "Mini Kunstkerstboom Micro LED 120 cm in pot",
-      "price": 87.73,
+      "price": 86.95,
       "score": 8.7,
       "label": "Beste premium",
       "reviews": "",
@@ -328,13 +332,16 @@
       "url": "https://www.bol.com/nl/nl/p/everlands-mini-kunstkerstboom-micro-led-120xo60-cm/9300000198624405/",
       "image": "https://media.s-bol.com/7PGJz6pk6XxB/DqlN9Bx/550x720.jpg",
       "ph": {
-        "2026-12-11": 87.73
+        "2026-12-11": 87.73,
+        "2026-12-12": 86.95
       },
-      "low_price": 87.73,
+      "low_price": 86.95,
       "ph_ean": "8720194597736",
-      "synced": "2026-12-11",
-      "levering": "Uiterlijk 23 december in huis",
-      "levering_check": "2026-12-11"
+      "synced": "2026-12-12",
+      "levering": "Uiterlijk 24 december in huis",
+      "levering_check": "2026-12-12",
+      "prev_price": 87.73,
+      "prev_date": "2026-12-11"
     },
     {
       "brand": "HOOMstyle",
@@ -367,14 +374,15 @@
       "url": "https://www.bol.com/nl/nl/p/kerstboom-excellent-slim-kunstkerstboom-smal-mix-pvc-pe-h120-x-o75-cm/9300000165335445/",
       "image": "https://media.s-bol.com/P3jJ7ERp19NA/QkWL3BL/550x687.jpg",
       "ph": {
-        "2026-12-11": 75.0
+        "2026-12-11": 75.0,
+        "2026-12-12": 75.0
       },
       "low_price": 75.0,
       "ph_ean": "8720955640923",
       "rating": 4.2,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-11"
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "Black Box Trees",
@@ -423,15 +431,16 @@
         "2026-12-08": 29.99,
         "2026-12-09": 29.99,
         "2026-12-10": 29.99,
-        "2026-12-11": 29.99
+        "2026-12-11": 29.99,
+        "2026-12-12": 29.99
       },
       "low_price": 29.99,
       "ph_ean": "8720983307294",
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "prev_price": 34.99,
       "prev_date": "2026-12-07",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "Black Box Trees",
@@ -467,14 +476,15 @@
       "ph": {
         "2026-12-09": 35.99,
         "2026-12-10": 35.99,
-        "2026-12-11": 35.99
+        "2026-12-11": 35.99,
+        "2026-12-12": 35.99
       },
       "low_price": 35.99,
       "ph_ean": "8718861279375",
       "rating": 4.0,
-      "synced": "2026-12-11",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "synced": "2026-12-12",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "Excellent Trees",
@@ -522,16 +532,17 @@
         "2026-12-08": 79.5,
         "2026-12-09": 79.5,
         "2026-12-10": 79.5,
-        "2026-12-11": 79.5
+        "2026-12-11": 79.5,
+        "2026-12-12": 79.5
       },
       "low_price": 79.5,
       "ph_ean": "8719323084254",
       "rating": 4.3,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "prev_price": 109.5,
       "prev_date": "2026-12-07",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "Black Box Trees",
@@ -579,16 +590,17 @@
         "2026-12-08": 28.23,
         "2026-12-09": 28.23,
         "2026-12-10": 28.23,
-        "2026-12-11": 28.23
+        "2026-12-11": 28.23,
+        "2026-12-12": 28.23
       },
       "low_price": 28.23,
       "ph_ean": "8720967812356",
       "rating": 3.8,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "prev_price": 28.95,
       "prev_date": "2026-12-07",
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-12"
     }
   ],
   "wissels": [

@@ -84,16 +84,17 @@
         "2026-12-08": 142.0,
         "2026-12-09": 142.0,
         "2026-12-10": 139.0,
-        "2026-12-11": 135.0
+        "2026-12-11": 135.0,
+        "2026-12-12": 135.0
       },
       "low_price": 133.58,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "prev_price": 133.65,
       "prev_date": "2026-12-11",
       "ph_ean": "0622356320450",
       "rating": 4.7,
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "Philips",
@@ -142,15 +143,16 @@
         "2026-12-08": 75.83,
         "2026-12-09": 75.83,
         "2026-12-10": 75.83,
-        "2026-12-11": 75.83
+        "2026-12-11": 75.83,
+        "2026-12-12": 75.83
       },
       "low_price": 65.95,
       "ph_ean": "8720389033827",
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "prev_price": 77.3,
       "prev_date": "2026-12-06",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "SMEG",
@@ -229,17 +231,18 @@
         "2026-12-08": 117.21,
         "2026-12-09": 117.21,
         "2026-12-10": 117.21,
-        "2026-12-11": 117.21
+        "2026-12-11": 117.21,
+        "2026-12-12": 117.21
       },
       "low_price": 114.83,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "reviews": "bol-score 4,4 van 5",
       "prev_price": 133.27,
       "prev_date": "2026-12-06",
       "ph_ean": "8017709227852",
       "rating": 4.4,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "Krups",
@@ -300,15 +303,16 @@
         "2026-12-08": 86.0,
         "2026-12-09": 86.0,
         "2026-12-10": 86.0,
-        "2026-12-11": 85.99
+        "2026-12-11": 85.99,
+        "2026-12-12": 85.99
       },
       "low_price": 76.99,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "prev_price": 86.0,
       "prev_date": "2026-12-10",
       "rating": 4.6,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "MEATER",
@@ -359,12 +363,13 @@
         "2026-12-08": 99.0,
         "2026-12-09": 99.0,
         "2026-12-10": 99.0,
-        "2026-12-11": 99.0
+        "2026-12-11": 99.0,
+        "2026-12-12": 99.0
       },
       "low_price": 99.0,
-      "synced": "2026-12-11",
-      "levering": "Uiterlijk 18 december in huis",
-      "levering_check": "2026-12-11"
+      "synced": "2026-12-12",
+      "levering": "Uiterlijk 21 december in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "Braun",
@@ -443,22 +448,23 @@
         "2026-12-08": 54.99,
         "2026-12-09": 54.99,
         "2026-12-10": 54.99,
-        "2026-12-11": 54.99
+        "2026-12-11": 54.99,
+        "2026-12-12": 54.99
       },
       "low_price": 54.99,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "reviews": "bol-score 4,7 van 5",
       "ph_ean": "8021098003980",
       "rating": 4.7,
       "prev_price": 67.99,
       "prev_date": "2026-12-06",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "Ninja",
       "name": "Foodi Nutri Blender QB3001EUS",
-      "price": 76.99,
+      "price": 74.99,
       "score": 8.6,
       "label": null,
       "oneliner": "Compacte blender met twee bekers om mee te nemen.",
@@ -532,17 +538,18 @@
         "2026-12-08": 83.99,
         "2026-12-09": 79.9,
         "2026-12-10": 80.0,
-        "2026-12-11": 76.99
+        "2026-12-11": 76.99,
+        "2026-12-12": 74.99
       },
       "low_price": 64.99,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "reviews": "bol-score 4,6 van 5",
-      "prev_price": 80.0,
-      "prev_date": "2026-12-10",
+      "prev_price": 76.99,
+      "prev_date": "2026-12-11",
       "ph_ean": "0622356239769",
       "rating": 4.6,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "ProfiCook",
@@ -621,17 +628,18 @@
         "2026-12-08": 79.95,
         "2026-12-09": 79.95,
         "2026-12-10": 79.95,
-        "2026-12-11": 79.95
+        "2026-12-11": 79.95,
+        "2026-12-12": 79.95
       },
       "low_price": 72.0,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "reviews": "bol-score 4,8 van 5",
       "ph_ean": "4006160111224",
       "prev_price": 82.95,
       "prev_date": "2026-12-07",
       "rating": 4.8,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "KitchenAid",
@@ -710,17 +718,18 @@
         "2026-12-08": 131.0,
         "2026-12-09": 131.0,
         "2026-12-10": 131.0,
-        "2026-12-11": 131.0
+        "2026-12-11": 131.0,
+        "2026-12-12": 131.0
       },
       "low_price": 131.0,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "reviews": "bol-score 4,6 van 5",
       "ph_ean": "5413184160326",
       "rating": 4.6,
       "prev_price": 143.0,
       "prev_date": "2026-12-01",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "Philips",
@@ -753,14 +762,15 @@
       "url": "https://www.bol.com/nl/nl/p/philips-baristina-melkopschuimer-bar311-60-zwart/9300000186181908/",
       "image": "https://media.s-bol.com/Vz75A8ryD0LB/31O4MVA/550x803.jpg",
       "ph": {
-        "2026-12-11": 79.0
+        "2026-12-11": 79.0,
+        "2026-12-12": 79.0
       },
       "low_price": 79.0,
       "ph_ean": "8720389035647",
       "rating": 4.3,
-      "synced": "2026-12-11",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "synced": "2026-12-12",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-12"
     }
   ],
   "guide": [

@@ -89,16 +89,17 @@
         "2026-12-03": 139.0,
         "2026-12-09": 139.0,
         "2026-12-10": 89.0,
-        "2026-12-11": 89.0
+        "2026-12-11": 89.0,
+        "2026-12-12": 89.0
       },
       "low_price": 89.0,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "prev_price": 139.0,
       "prev_date": "2026-12-09",
       "ph_ean": "4260328612118",
       "rating": 4.3,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "Danfoss",
@@ -168,16 +169,17 @@
         "2026-12-08": 55.94,
         "2026-12-09": 55.94,
         "2026-12-10": 55.94,
-        "2026-12-11": 55.94
+        "2026-12-11": 55.94,
+        "2026-12-12": 55.94
       },
       "low_price": 51.97,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "prev_price": 54.09,
       "prev_date": "2026-12-07",
       "ph_ean": "5702425245329",
       "rating": 4.2,
-      "levering": "Uiterlijk 16 december in huis",
-      "levering_check": "2026-12-11"
+      "levering": "Uiterlijk 17 december in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "Honeywell Home",
@@ -252,14 +254,15 @@
         "2026-12-08": 96.99,
         "2026-12-09": 96.99,
         "2026-12-10": 96.99,
-        "2026-12-11": 96.99
+        "2026-12-11": 96.99,
+        "2026-12-12": 96.99
       },
       "low_price": 96.99,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "ph_ean": "5059085004187",
       "rating": 3.0,
-      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "Netatmo",
@@ -334,19 +337,20 @@
         "2026-12-08": 199.99,
         "2026-12-09": 199.99,
         "2026-12-10": 199.99,
-        "2026-12-11": 199.99
+        "2026-12-11": 199.99,
+        "2026-12-12": 199.99
       },
       "low_price": 199.99,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "ph_ean": "3700730501941",
       "rating": 3.6,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-11"
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "brennenstuhl",
       "name": "Connect Zigbee Radiatorknop HT CZ 01",
-      "price": 33.15,
+      "price": 43.99,
       "score": 8.5,
       "label": null,
       "reviews": "",
@@ -400,15 +404,16 @@
         "2026-12-08": 46.0,
         "2026-12-09": 46.0,
         "2026-12-10": 46.0,
-        "2026-12-11": 33.15
+        "2026-12-11": 33.15,
+        "2026-12-12": 43.99
       },
       "low_price": 33.15,
       "ph_ean": "4007123672066",
-      "synced": "2026-12-11",
-      "prev_price": 46.0,
-      "prev_date": "2026-12-10",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "synced": "2026-12-12",
+      "prev_price": 33.15,
+      "prev_date": "2026-12-11",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "Quality Heating",
@@ -456,14 +461,15 @@
         "2026-12-08": 38.0,
         "2026-12-09": 38.0,
         "2026-12-10": 38.0,
-        "2026-12-11": 38.0
+        "2026-12-11": 38.0,
+        "2026-12-12": 38.0
       },
       "low_price": 38.0,
       "ph_ean": "8721184313961",
       "rating": 4.0,
-      "synced": "2026-12-11",
-      "levering": "Uiterlijk 15 december in huis",
-      "levering_check": "2026-12-11"
+      "synced": "2026-12-12",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "Meross",
@@ -527,20 +533,21 @@
         "2026-12-08": 70.95,
         "2026-12-09": 70.95,
         "2026-12-10": 70.95,
-        "2026-12-11": 70.95
+        "2026-12-11": 70.95,
+        "2026-12-12": 70.95
       },
       "low_price": 70.95,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "ph_ean": "6973696562654",
       "prev_price": 72.95,
       "prev_date": "2026-12-07",
-      "levering": "Uiterlijk 15 december in huis",
-      "levering_check": "2026-12-11"
+      "levering": "Uiterlijk 17 december in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "Shelly",
       "name": "BLU TRV & Gateway",
-      "price": 109.24,
+      "price": 109.13,
       "score": 8.2,
       "label": null,
       "reviews": "",
@@ -609,15 +616,16 @@
         "2026-12-08": 109.26,
         "2026-12-09": 109.24,
         "2026-12-10": 109.24,
-        "2026-12-11": 109.24
+        "2026-12-11": 109.24,
+        "2026-12-12": 109.13
       },
       "low_price": 104.99,
-      "synced": "2026-12-11",
-      "prev_price": 109.26,
+      "synced": "2026-12-12",
+      "prev_price": 109.24,
       "prev_date": "2026-12-11",
       "ph_ean": "3800235268322",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "AQIOS",
@@ -691,14 +699,15 @@
         "2026-12-08": 119.95,
         "2026-12-09": 119.95,
         "2026-12-10": 119.95,
-        "2026-12-11": 119.95
+        "2026-12-11": 119.95,
+        "2026-12-12": 119.95
       },
       "low_price": 119.95,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "ph_ean": "5419980322166",
       "rating": 4.2,
-      "levering": "Uiterlijk 18 december in huis",
-      "levering_check": "2026-12-11"
+      "levering": "Uiterlijk 21 december in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "Hombli",
@@ -764,16 +773,17 @@
         "2026-12-08": 129.99,
         "2026-12-09": 139.95,
         "2026-12-10": 139.95,
-        "2026-12-11": 129.89
+        "2026-12-11": 129.89,
+        "2026-12-12": 129.89
       },
       "low_price": 129.89,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "prev_price": 139.95,
       "prev_date": "2026-12-10",
       "ph_ean": "8719323919785",
       "rating": 3.7,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-11"
+      "levering_check": "2026-12-12"
     }
   ],
   "guide": [

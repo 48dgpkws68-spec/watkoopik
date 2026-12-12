@@ -69,14 +69,15 @@
         "2026-12-08": 399.0,
         "2026-12-09": 399.0,
         "2026-12-10": 399.0,
-        "2026-12-11": 399.0
+        "2026-12-11": 399.0,
+        "2026-12-12": 399.0
       },
       "low_price": 399.0,
       "ph_ean": "8718627093016",
       "rating": 4.4,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-11"
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "Tunturi",
@@ -116,14 +117,15 @@
         "2026-12-08": 449.0,
         "2026-12-09": 449.0,
         "2026-12-10": 449.0,
-        "2026-12-11": 449.0
+        "2026-12-11": 449.0,
+        "2026-12-12": 449.0
       },
       "low_price": 449.0,
       "ph_ean": "8717842031803",
       "rating": 4.3,
-      "synced": "2026-12-11",
-      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-11"
+      "synced": "2026-12-12",
+      "levering": "Op voorraad. Nu besteld, maandag 14 december in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "Favy",
@@ -162,14 +164,15 @@
         "2026-12-08": 299.95,
         "2026-12-09": 299.95,
         "2026-12-10": 299.95,
-        "2026-12-11": 299.95
+        "2026-12-11": 299.95,
+        "2026-12-12": 299.95
       },
       "low_price": 299.95,
       "ph_ean": "8721249707223",
       "rating": 4.8,
-      "synced": "2026-12-11",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "synced": "2026-12-12",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "Stane",
@@ -208,16 +211,17 @@
         "2026-12-08": 199.0,
         "2026-12-09": 173.95,
         "2026-12-10": 173.95,
-        "2026-12-11": 169.0
+        "2026-12-11": 169.0,
+        "2026-12-12": 169.0
       },
       "low_price": 169.0,
       "ph_ean": "8720938925214",
       "rating": 4.6,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "prev_price": 173.95,
       "prev_date": "2026-12-10",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-11"
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "KingSmith",
@@ -255,14 +259,15 @@
         "2026-12-08": 349.0,
         "2026-12-09": 349.0,
         "2026-12-10": 349.0,
-        "2026-12-11": 349.0
+        "2026-12-11": 349.0,
+        "2026-12-12": 349.0
       },
       "low_price": 349.0,
       "ph_ean": "6970492717547",
       "rating": 4.5,
-      "synced": "2026-12-11",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "synced": "2026-12-12",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "Moov",
@@ -301,14 +306,15 @@
         "2026-12-08": 379.0,
         "2026-12-09": 379.0,
         "2026-12-10": 379.0,
-        "2026-12-11": 379.0
+        "2026-12-11": 379.0,
+        "2026-12-12": 379.0
       },
       "low_price": 379.0,
       "ph_ean": "8720892912718",
       "rating": 4.6,
-      "synced": "2026-12-11",
-      "levering": "Uiterlijk 18 december in huis",
-      "levering_check": "2026-12-11"
+      "synced": "2026-12-12",
+      "levering": "Uiterlijk 21 december in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "Dreaver",
@@ -347,16 +353,17 @@
         "2026-12-08": 429.0,
         "2026-12-09": 429.0,
         "2026-12-10": 399.0,
-        "2026-12-11": 399.0
+        "2026-12-11": 399.0,
+        "2026-12-12": 399.0
       },
       "low_price": 379.0,
       "ph_ean": "8720726230483",
       "rating": 4.6,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "prev_price": 429.0,
       "prev_date": "2026-12-09",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "ROBORE",
@@ -364,7 +371,7 @@
       "price": 289.0,
       "score": 8.4,
       "label": null,
-      "reviews": "bol-score 4,4 van 5",
+      "reviews": "bol-score 4,6 van 5",
       "oneliner": "Loopband met borstelloze motor en helling tot 15%.",
       "specs": {
         "Snelheid": "1 tot 14 km/u",
@@ -395,14 +402,15 @@
         "2026-12-08": 289.0,
         "2026-12-09": 289.0,
         "2026-12-10": 289.0,
-        "2026-12-11": 289.0
+        "2026-12-11": 289.0,
+        "2026-12-12": 289.0
       },
       "low_price": 289.0,
       "ph_ean": "0733369170717",
-      "rating": 4.4,
-      "synced": "2026-12-11",
-      "levering": "Uiterlijk 18 december in huis",
-      "levering_check": "2026-12-11"
+      "rating": 4.6,
+      "synced": "2026-12-12",
+      "levering": "Uiterlijk 21 december in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "Tunturi",
@@ -441,16 +449,17 @@
         "2026-12-08": 279.0,
         "2026-12-09": 279.0,
         "2026-12-10": 279.0,
-        "2026-12-11": 279.0
+        "2026-12-11": 279.0,
+        "2026-12-12": 279.0
       },
       "low_price": 279.0,
       "ph_ean": "8717842037690",
       "rating": 4.3,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "prev_price": 294.0,
       "prev_date": "2026-12-07",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "TibaGoods",
@@ -489,16 +498,17 @@
         "2026-12-08": 189.99,
         "2026-12-09": 189.99,
         "2026-12-10": 189.99,
-        "2026-12-11": 179.99
+        "2026-12-11": 179.99,
+        "2026-12-12": 179.99
       },
       "low_price": 179.99,
       "ph_ean": "8721161060925",
       "rating": 4.5,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "prev_price": 189.99,
       "prev_date": "2026-12-10",
-      "levering": "Uiterlijk 15 december in huis",
-      "levering_check": "2026-12-11"
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-12"
     }
   ],
   "guide": [

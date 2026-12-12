@@ -539,3 +539,4 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-roeitrainer-inklapbaar | sport | inklapbare roeitrainer | Beste inklapbare roeitrainer 2026 | 🚣
 [x] beste-crosstrainer-klein | sport | kleine crosstrainer | Beste kleine crosstrainer voor thuis 2026 | 🏃
 [x] beste-luchtontvochtiger-kelder | wonen | luchtontvochtiger kelder | Beste luchtontvochtiger voor kelder en kruipruimte 2026 | 💧
+[x] beste-smartwatch-onder-50-euro | elektronica | smartwatch | Beste smartwatch onder 50 euro 2026 | ⌚ (google_wacht)

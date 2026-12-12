@@ -63,16 +63,17 @@
         "2026-12-08": 187.95,
         "2026-12-09": 169.0,
         "2026-12-10": 169.0,
-        "2026-12-11": 186.95
+        "2026-12-11": 186.95,
+        "2026-12-12": 186.95
       },
       "low_price": 169.0,
       "ph_ean": "6942103168154",
       "rating": 4.8,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "prev_price": 187.95,
       "prev_date": "2026-12-11",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "Samsung",
@@ -109,16 +110,17 @@
         "2026-12-08": 189.99,
         "2026-12-09": 189.99,
         "2026-12-10": 189.0,
-        "2026-12-11": 189.99
+        "2026-12-11": 189.99,
+        "2026-12-12": 189.99
       },
       "low_price": 189.0,
       "ph_ean": "8806095076133",
       "rating": 4.3,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "prev_price": 189.0,
       "prev_date": "2026-12-10",
-      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "Xiaomi",
@@ -155,14 +157,15 @@
         "2026-12-08": 162.0,
         "2026-12-09": 162.0,
         "2026-12-10": 162.0,
-        "2026-12-11": 162.0
+        "2026-12-11": 162.0,
+        "2026-12-12": 162.0
       },
       "low_price": 162.0,
       "ph_ean": "6932554463397",
       "rating": 5.0,
-      "synced": "2026-12-11",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "synced": "2026-12-12",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "OnePlus",
@@ -195,14 +198,15 @@
       "url": "https://www.bol.com/nl/nl/p/oneplus-watch-3-43mm-silver-steel/9300000234983389/",
       "image": "https://media.s-bol.com/x4XMrrx6Zowr/j2AqX9Y/459x840.jpg",
       "ph": {
-        "2026-12-11": 175.0
+        "2026-12-11": 175.0,
+        "2026-12-12": 175.0
       },
       "low_price": 175.0,
       "ph_ean": "6921815628613",
       "rating": 4.4,
-      "synced": "2026-12-11",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "synced": "2026-12-12",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "Garmin",
@@ -238,19 +242,20 @@
         "2026-12-08": 170.0,
         "2026-12-09": 170.0,
         "2026-12-10": 170.0,
-        "2026-12-11": 170.0
+        "2026-12-11": 170.0,
+        "2026-12-12": 170.0
       },
       "low_price": 170.0,
       "ph_ean": "0753759324902",
       "rating": 4.4,
-      "synced": "2026-12-11",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "synced": "2026-12-12",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "Amazfit",
       "name": "Active 2 Round",
-      "price": 154.99,
+      "price": 150.99,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,8 van 5",
@@ -281,14 +286,17 @@
         "2026-12-08": 154.99,
         "2026-12-09": 154.99,
         "2026-12-10": 154.99,
-        "2026-12-11": 154.99
+        "2026-12-11": 154.99,
+        "2026-12-12": 150.99
       },
-      "low_price": 154.99,
+      "low_price": 150.99,
       "ph_ean": "6970100377552",
       "rating": 4.8,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-11"
+      "levering_check": "2026-12-12",
+      "prev_price": 154.99,
+      "prev_date": "2026-12-11"
     },
     {
       "brand": "Huawei",
@@ -324,16 +332,17 @@
         "2026-12-08": 155.95,
         "2026-12-09": 155.95,
         "2026-12-10": 155.95,
-        "2026-12-11": 154.0
+        "2026-12-11": 154.0,
+        "2026-12-12": 154.0
       },
       "low_price": 154.0,
       "ph_ean": "6942103189685",
       "rating": 4.7,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "prev_price": 155.95,
       "prev_date": "2026-12-11",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "Amazfit",
@@ -369,14 +378,15 @@
         "2026-12-08": 169.0,
         "2026-12-09": 169.0,
         "2026-12-10": 169.0,
-        "2026-12-11": 169.0
+        "2026-12-11": 169.0,
+        "2026-12-12": 169.0
       },
       "low_price": 169.0,
       "ph_ean": "6972596107446",
       "rating": 4.6,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-11"
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "OnePlus",
@@ -412,14 +422,15 @@
         "2026-12-08": 128.0,
         "2026-12-09": 128.0,
         "2026-12-10": 128.0,
-        "2026-12-11": 128.0
+        "2026-12-11": 128.0,
+        "2026-12-12": 128.0
       },
       "low_price": 128.0,
       "ph_ean": "6921815625766",
       "rating": 4.7,
-      "synced": "2026-12-11",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "synced": "2026-12-12",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "Xiaomi",
@@ -455,16 +466,17 @@
         "2026-12-08": 121.85,
         "2026-12-09": 121.85,
         "2026-12-10": 121.85,
-        "2026-12-11": 121.0
+        "2026-12-11": 121.0,
+        "2026-12-12": 121.0
       },
       "low_price": 121.0,
       "ph_ean": "6932554430610",
       "rating": 4.2,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "prev_price": 121.85,
       "prev_date": "2026-12-11",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-12"
     }
   ],
   "guide": [

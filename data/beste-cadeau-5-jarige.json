@@ -82,16 +82,17 @@
         "2026-12-08": 35.59,
         "2026-12-09": 36.19,
         "2026-12-10": 35.59,
-        "2026-12-11": 35.99
+        "2026-12-11": 35.99,
+        "2026-12-12": 35.99
       },
       "low_price": 29.99,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "ph_ean": "5702015357197",
       "prev_price": 35.59,
       "prev_date": "2026-12-11",
       "rating": 4.7,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "Hama",
@@ -154,14 +155,15 @@
         "2026-12-08": 12.99,
         "2026-12-09": 12.99,
         "2026-12-10": 12.99,
-        "2026-12-11": 12.99
+        "2026-12-11": 12.99,
+        "2026-12-12": 12.99
       },
       "low_price": 12.99,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "ph_ean": "0028178020521",
       "rating": 4.8,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "VTech",
@@ -224,21 +226,22 @@
         "2026-12-08": 66.99,
         "2026-12-09": 66.99,
         "2026-12-10": 66.99,
-        "2026-12-11": 66.99
+        "2026-12-11": 66.99,
+        "2026-12-12": 66.99
       },
       "low_price": 52.99,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "prev_price": 52.99,
       "prev_date": "2026-11-25",
       "ph_ean": "3417765199233",
       "rating": 4.9,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "Ravensburger",
       "name": "GraviTrax Junior Starter-Set L Jungle",
-      "price": 45.79,
+      "price": 45.0,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 4,4 van 5",
@@ -280,15 +283,16 @@
         "2026-12-08": 37.61,
         "2026-12-09": 37.61,
         "2026-12-10": 37.61,
-        "2026-12-11": 45.79
+        "2026-12-11": 45.79,
+        "2026-12-12": 45.0
       },
       "low_price": 36.99,
       "ph_ean": "4005556274994",
-      "synced": "2026-12-11",
-      "prev_price": 38.71,
+      "synced": "2026-12-12",
+      "prev_price": 45.79,
       "prev_date": "2026-12-11",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "LEGO",
@@ -351,21 +355,22 @@
         "2026-12-08": 47.95,
         "2026-12-09": 47.95,
         "2026-12-10": 47.95,
-        "2026-12-11": 47.95
+        "2026-12-11": 47.95,
+        "2026-12-12": 47.95
       },
       "low_price": 47.95,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "ph_ean": "5702017412832",
       "prev_price": 48.95,
       "prev_date": "2026-12-07",
       "rating": 5.0,
-      "levering": "Uiterlijk 15 december in huis",
-      "levering_check": "2026-12-11"
+      "levering": "Uiterlijk 17 december in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "schleich",
       "name": "HORSE CLUB Paardenbox met merrie en veulen",
-      "price": 36.0,
+      "price": 28.99,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -423,16 +428,17 @@
         "2026-12-08": 36.0,
         "2026-12-09": 36.0,
         "2026-12-10": 36.0,
-        "2026-12-11": 36.0
+        "2026-12-11": 36.0,
+        "2026-12-12": 28.99
       },
       "low_price": 25.59,
-      "synced": "2026-12-11",
-      "prev_price": 28.95,
-      "prev_date": "2026-12-06",
+      "synced": "2026-12-12",
+      "prev_price": 36.0,
+      "prev_date": "2026-12-11",
       "ph_ean": "4059433654034",
       "rating": 4.5,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "PLAYMOBIL",
@@ -495,16 +501,17 @@
         "2026-12-08": 30.29,
         "2026-12-09": 30.29,
         "2026-12-10": 30.29,
-        "2026-12-11": 30.29
+        "2026-12-11": 30.29,
+        "2026-12-12": 30.29
       },
       "low_price": 30.29,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "ph_ean": "4008789714633",
       "prev_price": 37.99,
       "prev_date": "2026-12-06",
       "rating": 4.9,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "Jumbo",
@@ -567,16 +574,17 @@
         "2026-12-08": 19.99,
         "2026-12-09": 19.99,
         "2026-12-10": 19.99,
-        "2026-12-11": 19.99
+        "2026-12-11": 19.99,
+        "2026-12-12": 19.99
       },
       "low_price": 19.79,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "ph_ean": "8710126195642",
       "prev_price": 19.79,
       "prev_date": "2026-11-14",
       "rating": 4.7,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "Jumbo",
@@ -639,16 +647,17 @@
         "2026-12-08": 28.0,
         "2026-12-09": 24.7,
         "2026-12-10": 24.7,
-        "2026-12-11": 17.09
+        "2026-12-11": 17.09,
+        "2026-12-12": 17.09
       },
       "low_price": 15.99,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "ph_ean": "8710126003749",
       "prev_price": 24.7,
       "prev_date": "2026-12-10",
       "rating": 4.5,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-11"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-12"
     },
     {
       "brand": "SJOEF",
@@ -711,16 +720,17 @@
         "2026-12-08": 139.0,
         "2026-12-09": 139.0,
         "2026-12-10": 139.0,
-        "2026-12-11": 139.0
+        "2026-12-11": 139.0,
+        "2026-12-12": 139.0
       },
       "low_price": 132.05,
-      "synced": "2026-12-11",
+      "synced": "2026-12-12",
       "ph_ean": "8720574322804",
       "prev_price": 132.05,
       "prev_date": "2026-11-30",
       "rating": 4.6,
       "levering": "Uiterlijk 16 december in huis",
-      "levering_check": "2026-12-11"
+      "levering_check": "2026-12-12"
     }
   ],
   "guide": [
