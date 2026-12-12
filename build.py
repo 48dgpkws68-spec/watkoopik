@@ -263,7 +263,20 @@ def nldate(iso):
         y, m, d = [int(x) for x in str(iso)[:10].split("-")]; return "%d %s %d" % (d, MONTHS[m], y)
     except Exception: return str(iso)
 
+# 12 dec 2026 (Nick: "zorg dat elke klik goed uitkomt"): verkoopt bol het product nu niet (tools/voorraad.py vlak voor elke
+# deploy, zie beschikbaar()), dan gaat elke knop en tekstlink naar een winkel die het wel kan leveren: Coolblue (via Awin) in de
+# categorieen waar Coolblue sterk is, anders Amazon.nl met tag. Label en Umami-event volgen de winkel. Terugdraaien: UITWIJK_AAN = False.
+UITWIJK_AAN = True
+COOLBLUE_CATS = {"elektronica", "telefoon", "computer", "gaming", "huishouden", "keuken", "verzorging", "klussen"}
+def winkel(p):
+    """("bol"|"Coolblue"|"Amazon", url) voor de hoofdknop van dit product."""
+    if UITWIJK_AAN and p.get("url") and beschikbaar(p) == "https://schema.org/OutOfStock":
+        if COOLBLUE_MODUS != "uit" and p.get("_cat") in COOLBLUE_CATS: return "Coolblue", coolblue_link(p, {"slug": p.get("_slug", "")})
+        return "Amazon", amazon_link(p)
+    return "bol", bol_link(p)
 def shop_link(p):
+    return winkel(p)[1]
+def bol_link(p):
     q = p.get("search") or "%s %s" % (p["brand"], p["name"])
     target = p.get("url") or "https://www.bol.com/nl/nl/s/?searchtext=" + urllib.parse.quote_plus(q)
     # 11 dec 2026 (Nick: niet-leverbare producten mogen nooit meer naar een dode pagina): bol levert niet -> zoekpagina met partnercode
@@ -288,6 +301,10 @@ def shop_a(p, g, cls="btn btn-buy magnet", plek="kaart"):
         if var == "prijs" and isinstance(pr, (int, float)) and pr > 0:
             label = "Bekijk bij bol · %s" % eur(pr)
     tekst = "prijs" if plek == "kaart" else "standaard"
+    wn, wurl = winkel(p)
+    if wn != "bol":  # bol levert niet: knop naar de uitwijkwinkel, geen bol-prijs in het label
+        return '<a class="%s" href="%s" rel="sponsored nofollow noopener" target="_blank" data-umami-event="%s-klik" data-umami-event-gids="%s" data-umami-event-product="%s" data-umami-event-positie="%s" data-umami-event-plek="%s" data-umami-event-tekst="uitwijk">Bekijk bij %s <span class="arr">→</span></a>' % (
+            cls, e(wurl), wn.lower(), g["slug"], e("%s %s" % (p["brand"], p["name"])), p.get("rank", ""), plek, wn)
     # S38/E59 (8 dec 2026): podiumknop van nr. 1 toont de eigen gemeten dagprijs + datum. Terugdraaien: PODIUM_PRIJS_AAN = False.
     if PODIUM_PRIJS_AAN and plek == "podium" and str(p.get("rank", "")) == "1" and isinstance(p.get("price"), (int, float)) and p["price"] > 0:
         label = "Bekijk bij bol · %s <small style=\"opacity:.8;font-weight:400\">(gemeten %s)</small>" % (eur(p["price"]), e(" ".join(chk_date(p, g).split()[:2])))
@@ -316,10 +333,12 @@ def coolblue_link(p, g):
     return "https://www.awin1.com/cread.php?awinmid=%s&awinaffid=%s&clickref=%s&ued=%s" % (COOLBLUE_MID, AWIN_AFF, urllib.parse.quote_plus(g["slug"][:50]), urllib.parse.quote(ued, safe=""))
 def coolblue_a(p, g, plek="kaart"):
     if COOLBLUE_MODUS == "uit": return ""
+    if winkel(p)[0] == "Coolblue": return ""
     if COOLBLUE_MODUS == "uitverkocht" and beschikbaar(p) != "https://schema.org/OutOfStock": return ""
     return ' <a class="amz-link" href="%s" rel="sponsored nofollow noopener" target="_blank" data-umami-event="coolblue-klik" data-umami-event-gids="%s" data-umami-event-product="%s" data-umami-event-positie="%s" data-umami-event-plek="%s">of bij Coolblue</a>' % (
         e(coolblue_link(p, g)), g["slug"], e("%s %s" % (p["brand"], p["name"])), p.get("rank", ""), plek)
 def amazon_a(p, g, plek="kaart"):
+    if winkel(p)[0] == "Amazon": return coolblue_a(p, g, plek)
     return coolblue_a(p, g, plek) + '<a class="amz-link" href="%s" rel="sponsored nofollow noopener" target="_blank" data-umami-event="amazon-klik" data-umami-event-gids="%s" data-umami-event-product="%s" data-umami-event-positie="%s" data-umami-event-plek="%s">of bekijk bij Amazon</a>' % (
         e(amazon_link(p)), g["slug"], e("%s %s" % (p["brand"], p["name"])), p.get("rank", ""), plek)
 
@@ -386,8 +405,9 @@ KORT_LINK_AAN = True  # aan sinds 28 nov 2026 (experiment E56)
 def kort_a(p, g, naam):
     """Tekstlink in de zin (geen knop): zelfde partnerlink en bol-klik-event als shop_a, zonder A/B-variant (plek staat niet in AB_PLEKKEN)."""
     if not KORT_LINK_AAN: return naam
-    return '<a href="%s" style="color:inherit;text-decoration:underline;text-underline-offset:2px" rel="sponsored nofollow noopener" target="_blank" data-umami-event="bol-klik" data-umami-event-gids="%s" data-umami-event-product="%s" data-umami-event-positie="%s" data-umami-event-plek="kort" data-umami-event-tekst="naam">%s</a>' % (
-        shop_link(p), g["slug"], e("%s %s" % (p["brand"], p["name"])), p.get("rank", ""), naam)
+    wn, wurl = winkel(p)
+    return '<a href="%s" style="color:inherit;text-decoration:underline;text-underline-offset:2px" rel="sponsored nofollow noopener" target="_blank" data-umami-event="%s-klik" data-umami-event-gids="%s" data-umami-event-product="%s" data-umami-event-positie="%s" data-umami-event-plek="kort" data-umami-event-tekst="naam">%s</a>' % (
+        e(wurl), wn.lower(), g["slug"], e("%s %s" % (p["brand"], p["name"])), p.get("rank", ""), naam)
 def kort_antwoord(g, ps):
     """23 nov 2026 (ChatGPT-plan): het antwoord in de eerste 200 tekens onder de H1: nr. 1, beste prijs-kwaliteit en goedkoopste, met prijs en controledatum."""
     ok = [p for p in ps if p.get("price")]
@@ -584,17 +604,26 @@ def win(g): return g["products"][0]
 # Anders weten we het niet en laten we availability weg (niets verzinnen).
 try: _GEEN_AANBOD = {(x[2], x[3]) for x in json.load(open(os.path.join(DATA, "_candidates", "_stock.json"), encoding="utf-8")) if x[4] in ("geen aanbieding", "product weg")}
 except Exception: _GEEN_AANBOD = set()
+# 12 dec 2026: tools/voorraad.py (deploy.sh, vlak voor de build) meet elke EAN. Telt alleen als de meting minder dan 30 uur oud is.
+VOORRAAD = {}
+try:
+    _vr = json.load(open(os.path.join(DATA, "_candidates", "_voorraad.json"), encoding="utf-8"))
+    if datetime.datetime.now() - datetime.datetime.fromisoformat(_vr["gemeten"]) < datetime.timedelta(hours=30): VOORRAAD = _vr["eans"]
+except Exception: pass
 def beschikbaar(p):
     ph = p.get("ph") or {}
+    v = VOORRAAD.get(str(p.get("ean") or ""))
+    if v is not None: return "https://schema.org/InStock" if v["aanbod"] else "https://schema.org/OutOfStock"
     if (p["brand"], p["name"]) in _GEEN_AANBOD: return "https://schema.org/OutOfStock"
     recent = (TODAY - datetime.timedelta(days=2)).isoformat()
+    # 12 dec 2026: eerst de laatste sync. Gesynct na de laatste prijs = toen geen aanbod (Pixel 8a stond hierdoor nog op InStock)
+    if ph and (p.get("synced") or "") >= recent and max(ph) < p["synced"]: return "https://schema.org/OutOfStock"
     if ph and max(ph) >= recent: return "https://schema.org/InStock"
-    if ph and (p.get("synced") or "") >= recent and max(ph) < p["synced"]: return "https://schema.org/OutOfStock"   # gesynct zonder aanbieding
     return None
 def img_of(p, cls=""):
     return ('<img src="%s" alt="%s %s" loading="lazy"%s>' % (e(p["image"]), e(p["brand"]), e(p["name"]), (' class="%s"' % cls) if cls else "")) if p.get("image") else '<span class="ph" aria-hidden="true">%s</span>' % e(p.get("_ico", "🛒"))
 for g in guides:
-    for p in g["products"]: p["_ico"] = g["ico"]
+    for p in g["products"]: p["_ico"] = g["ico"]; p["_cat"] = g["cat"]; p.setdefault("_slug", g["slug"])
 
 # ---------- prijsdalingen (sinds 24 okt 2026) ----------
 # Alleen echt gemeten bol-prijzen uit bol_sync (veld ph = dagprijzen). Referentie = de LAAGSTE gemeten prijs
@@ -1844,7 +1873,7 @@ for g in guides:
         {"max": lo, "label": "Tot %s" % eur(lo), "hint": "Zo voordelig mogelijk"},
         {"max": mid, "label": "Tot %s" % eur(mid), "hint": "Middenklasse"},
         {"max": 99999, "label": "Geen limiet", "hint": "Het beste is goed genoeg"}],
-        "products": [{"name": "%s %s" % (p["brand"], p["name"]), "price": p["price"], "priceTxt": eur_n(p["price"]), "score": p["score"], "oneliner": p["oneliner"], "image": p.get("image", ""), "link": shop_link(p)} for p in g["products"]]}
+        "products": [{"name": "%s %s" % (p["brand"], p["name"]), "price": p["price"], "priceTxt": eur_n(p["price"]), "score": p["score"], "oneliner": p["oneliner"], "image": p.get("image", ""), "link": shop_link(p), "winkel": winkel(p)[0]} for p in g["products"]]}
 q_opts = "".join('<button data-k="gids" data-v="%s"><b>%s</b><small>%s</small></button>' % (g["slug"], e(g["short"]), CATS[g["cat"]][0]) for g in guides)
 qbody = '''<section data-hue="1" style="padding-top:34px"><div class="wrap">
 <div style="text-align:center;max-width:680px;margin:0 auto 24px"><span class="kick">Keuzehulp</span><h1 class="split" style="font-size:clamp(1.9rem,5vw,3.2rem)">In drie vragen naar jouw beste keuze</h1><p class="muted">Kies een product, je budget en wat je het belangrijkst vindt. Wij rekenen de rest uit op basis van onze vergelijking.</p></div>
