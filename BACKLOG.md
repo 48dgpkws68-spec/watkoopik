@@ -20,6 +20,10 @@ Formaat: slug | cat | query | titel | emoji
 #  1. Slapen en wonen (dekbed, topper, matras, kussen, plaid, kerst): 5,8% bij bol en 26-112 euro commissie per categorie. 2. Sport en fitness (loopband, drinkfles, luchtbed): 5,8-6,6%. 3. Dure elektronica en witgoed (tv, robotstofzuiger, koelkast, kachel, luchtreiniger): 3,3% maar hoge bonnen (tv 80,89 uit 6 regels). 4. Speelgoed 4,1%, verzorging 5%: alleen als ChatGPT-vraag sterk is. Telefoon, tablet en gaming-accessoires: geen nieuwe gidsen (3,3% op bonnen onder 30 euro).
 # Telefoonaccessoires geschrapt (winstplan 11 dec 2026): geen gidsen over hoesjes, screenprotectors, opladers, snelladers, powerbanks of oplaadstations (0,02 euro per klik). Niet opnieuw toevoegen.
 
+# weekrapport 13 dec 2026: Search Console 28 d maar 6 kliks · 32 vertoningen (allergie-cluster weg), geen kansen pos 8-30 met 20+ vertoningen. Slapen/wonen blijft de best verdienende categorie; luchtreiniger-allergieregels naar voren om het cluster terug te winnen.
+[ ] beste-luchtreiniger-pollen | wonen | beste luchtreiniger pollen | De 10 beste luchtreinigers tegen pollen van 2026 | 🌼 (Search Console 12 vertoningen)
+[ ] beste-luchtreiniger-huisstofmijt | wonen | luchtreiniger huisstofmijt | De 10 beste luchtreinigers tegen huisstofmijt van 2026 | 🌬️
+
 # ChatGPT-spoor ochtend 13 dec 2026 (07:13)
 [x] beste-topper-koudschuim | wonen | koudschuim topper | De 10 beste koudschuim toppers van 2026 | 🛏️ (google_wacht)
 [x] beste-verzwaringsdeken-onder-100-euro | wonen | verzwaringsdeken | De 10 beste verzwaringsdekens onder 100 euro van 2026 | 🛌 (google_wacht)
@@ -89,7 +93,6 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-halterset | sport | halterset | De 10 beste haltersets van 2026 | 🏋️ (google_wacht)
 
 # weekrapport 6 dec 2026 (Search Console: luchtreiniger allergie-cluster ~100 vertoningen op positie 30-50; bol 27 orders · 131,91 euro; december = cadeaus). huisstofmijt-regel staat verderop open (regel beste-luchtreiniger-huisstofmijt), die eerst pakken.
-[ ] beste-luchtreiniger-pollen | wonen | beste luchtreiniger pollen | De 10 beste luchtreinigers tegen pollen van 2026 | 🌼 (Search Console 12 vertoningen)
 [ ] beste-cadeau-voor-haar-onder-50-euro | cadeaus | cadeau voor haar onder 50 euro | De 10 beste cadeaus voor haar onder 50 euro van 2026 | 🎁
 
 # groeimotor 4 dec 2026 (S34): januari-opvolgers kerstboomfamilie, ChatGPT-spoor; gaan voor de open regels hieronder
@@ -126,7 +129,6 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-boxspring-onder-500-euro | slapen | boxspring onder 500 euro | De 10 beste boxsprings onder 500 euro van 2026 | 🛏️
 [x] beste-kerstverlichting-binnen | wonen | kerstverlichting binnen | De 10 beste kerstlampjes voor binnen van 2026 | 💡
 [x] beste-kunstkerstboom-met-verlichting-210-cm | wonen | kunstkerstboom met verlichting 210 cm | De 10 beste kunstkerstbomen met verlichting van 210 cm van 2026 | 🎄
-[ ] beste-luchtreiniger-huisstofmijt | wonen | luchtreiniger huisstofmijt | De 10 beste luchtreinigers tegen huisstofmijt van 2026 | 🌬️
 [ ] beste-tv-beugel | elektronica | tv muurbeugel | De 10 beste tv-muurbeugels van 2026 | 🔩
 [x] beste-dekbed-240x220 | slapen | dekbed 240x220 | De 10 beste dekbedden van 240x220 van 2026 | 🛏️ (google_wacht)
 [x] beste-qled-tv-50-inch | elektronica | qled tv 50 inch | De 10 beste QLED-tv's van 50 inch van 2026 | 📺 (google_wacht)
