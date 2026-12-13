@@ -739,3 +739,10 @@ Elke avond kiest de verbeterronde 1 tot 3 verbeteringen op basis van Umami, Sear
 - Social: 8 van 8 top 5, 0 keer WORDT VERNIEUWD, geen herplan; contactbladen niet gemaakt.
 - Idee voor later: tv 65 inch nr. 1 LG C5 weg (geen 65 inch C5 meer bij bol, vervangen door ander OLED-model); OnePlus Nord 5 (onder 400 nr. 2), Galaxy Watch6 Classic (smartwatch onder 200 nr. 2), Bespoke Jet Ultra (steelstofzuiger nr. 2).
 - Voor Nick: niets.
+
+## 2026-12-13
+- Signalen: Umami en Search Console niet opgehaald (lokaal gewerkt, geen browser); bol-cijfers: niet automatisch beschikbaar. check_links 2 (zondag): 0 fout in 3745 links, 2 van 2 doorverwijzingen correct. Prijsgrens 3, Reviewclaims 31.
+- Gedaan: LG C5 OLED65C54LA (geen 65 inch C5 meer bij bol) op nr. 1 in beste tv 65 inch vervangen door LG G5 OLED65G55LW (1699, bol-score 5,0); productblok, verdict, FAQ, kieshulp-blokken en wissels bijgewerkt, bol_sync en kies_prijs --fix. Verwacht: werkende koopknop op plek 1 in een veelgeklikte tv-gids in de kerstpiek.
+- Social: 8 van 8 top 5, 2 keer WORDT VERNIEUWD, geen herplan; contactbladen niet gemaakt.
+- Idee voor later: beste-oled-tv-65-inch heeft dezelfde dode LG C5 op nr. 1 (en G6 G69LS op nr. 9 zonder aanbod): G5 OLED65G56LS van nr. 3 naar nr. 1 of B4; prijsgrens 3 nalopen; Reviewclaims 31 met claim_check --fix.
+- Voor Nick: niets.
