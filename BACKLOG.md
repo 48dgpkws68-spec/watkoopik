@@ -10,9 +10,9 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-laptop-onder-500-euro | computer | laptop onder 500 euro | De 10 beste laptops onder 500 euro van 2026 | 💻 (google_wacht, laptopladder)
 [x] beste-laptop-onder-400-euro | computer | laptop onder 400 euro | De 10 beste laptops onder 400 euro van 2026 | 💻 (google_wacht, laptopladder)
 [x] beste-laptop-onder-600-euro | computer | laptop onder 600 euro | De 10 beste laptops onder 600 euro van 2026 | 💻 (google_wacht, laptopladder)
-[ ] beste-laptop-onder-300-euro | computer | laptop onder 300 euro | De 10 beste laptops onder 300 euro van 2026 | 💻 (google_wacht, laptopladder)
+[-] beste-laptop-onder-300-euro | computer | laptop onder 300 euro | De 10 beste laptops onder 300 euro van 2026 | 💻 (google_wacht, laptopladder) (13 dec: bol heeft maar 3 nieuwe laptops onder 276 euro, rest refurbished)
 [x] beste-laptop-onder-800-euro | computer | laptop onder 800 euro | De 10 beste laptops onder 800 euro van 2026 | 💻 (google_wacht, laptopladder)
-[ ] beste-laptop-onder-1000-euro | computer | laptop onder 1000 euro | De 10 beste laptops onder 1000 euro van 2026 | 💻 (google_wacht, laptopladder)
+[x] beste-laptop-onder-1000-euro | computer | laptop onder 1000 euro | De 10 beste laptops onder 1000 euro van 2026 | 💻 (google_wacht, laptopladder)
 [ ] beste-gaming-laptop-onder-800-euro | computer | gaming laptop onder 800 euro | De 10 beste gaming laptops onder 800 euro van 2026 | 🎮 (google_wacht, laptopladder)
 [ ] beste-gaming-laptop-onder-1000-euro | computer | gaming laptop onder 1000 euro | De 10 beste gaming laptops onder 1000 euro van 2026 | 🎮 (google_wacht, laptopladder)
 [ ] beste-gaming-laptop-onder-1200-euro | computer | gaming laptop onder 1200 euro | De 10 beste gaming laptops onder 1200 euro van 2026 | 🎮 (google_wacht, laptopladder)
@@ -21,8 +21,8 @@ Formaat: slug | cat | query | titel | emoji
 # Telefoonaccessoires geschrapt (winstplan 11 dec 2026): geen gidsen over hoesjes, screenprotectors, opladers, snelladers, powerbanks of oplaadstations (0,02 euro per klik). Niet opnieuw toevoegen.
 
 # weekrapport 13 dec 2026: Search Console 28 d maar 6 kliks · 32 vertoningen (allergie-cluster weg), geen kansen pos 8-30 met 20+ vertoningen. Slapen/wonen blijft de best verdienende categorie; luchtreiniger-allergieregels naar voren om het cluster terug te winnen.
-[ ] beste-luchtreiniger-pollen | wonen | beste luchtreiniger pollen | De 10 beste luchtreinigers tegen pollen van 2026 | 🌼 (Search Console 12 vertoningen)
-[ ] beste-luchtreiniger-huisstofmijt | wonen | luchtreiniger huisstofmijt | De 10 beste luchtreinigers tegen huisstofmijt van 2026 | 🌬️
+[x] beste-luchtreiniger-pollen | wonen | beste luchtreiniger pollen | De 10 beste luchtreinigers tegen pollen van 2026 | 🌼 (Search Console 12 vertoningen)
+[x] beste-luchtreiniger-huisstofmijt | wonen | luchtreiniger huisstofmijt | De 10 beste luchtreinigers tegen huisstofmijt van 2026 | 🌬️
 
 # ChatGPT-spoor ochtend 13 dec 2026 (07:13)
 [x] beste-topper-koudschuim | wonen | koudschuim topper | De 10 beste koudschuim toppers van 2026 | 🛏️ (google_wacht)
