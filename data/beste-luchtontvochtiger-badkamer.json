@@ -55,14 +55,15 @@
       "image": "https://media.s-bol.com/qk68oqQ2q62p/Dk0GPAy/497x840.jpg",
       "ph": {
         "2026-12-11": 109.99,
-        "2026-12-12": 109.99
+        "2026-12-12": 109.99,
+        "2026-12-13": 109.99
       },
       "low_price": 109.99,
       "ph_ean": "8438639001266",
       "rating": 4.7,
-      "synced": "2026-12-12",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-12"
+      "synced": "2026-12-13",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-13"
     },
     {
       "brand": "Auronic",
@@ -96,14 +97,15 @@
       "image": "https://media.s-bol.com/RvKPxVZrPGPR/QWj8VEM/494x840.jpg",
       "ph": {
         "2026-12-11": 124.99,
-        "2026-12-12": 124.99
+        "2026-12-12": 124.99,
+        "2026-12-13": 124.99
       },
       "low_price": 124.99,
       "ph_ean": "8720195254744",
       "rating": 4.6,
-      "synced": "2026-12-12",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-12"
+      "synced": "2026-12-13",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-13"
     },
     {
       "brand": "LEENON",
@@ -137,19 +139,20 @@
       "image": "https://media.s-bol.com/mJBWmzMvZ06A/oVDG41N/550x648.jpg",
       "ph": {
         "2026-12-11": 89.99,
-        "2026-12-12": 89.99
+        "2026-12-12": 89.99,
+        "2026-12-13": 89.99
       },
       "low_price": 89.99,
       "ph_ean": "0788856597720",
       "rating": 4.9,
-      "synced": "2026-12-12",
+      "synced": "2026-12-13",
       "levering": "Uiterlijk 21 december in huis",
-      "levering_check": "2026-12-12"
+      "levering_check": "2026-12-13"
     },
     {
       "brand": "MeacoDry",
       "name": "Arete One 6L",
-      "price": 248.0,
+      "price": 201.51,
       "score": 8.8,
       "label": "Beste premium",
       "reviews": "bol-score 4,8 van 5",
@@ -178,14 +181,17 @@
       "image": "https://media.s-bol.com/k3ZQD5ANDMlY/mwJkM0E/550x698.jpg",
       "ph": {
         "2026-12-11": 248.0,
-        "2026-12-12": 248.0
+        "2026-12-12": 248.0,
+        "2026-12-13": 201.51
       },
-      "low_price": 248.0,
+      "low_price": 201.51,
       "ph_ean": "5060409605768",
       "rating": 4.8,
-      "synced": "2026-12-12",
+      "synced": "2026-12-13",
       "levering": "1 - 2 weken",
-      "levering_check": "2026-12-12"
+      "levering_check": "2026-12-13",
+      "prev_price": 248.0,
+      "prev_date": "2026-12-12"
     },
     {
       "brand": "Tristar",
@@ -193,7 +199,7 @@
       "price": 89.99,
       "score": 8.7,
       "label": null,
-      "reviews": "bol-score 4,6 van 5",
+      "reviews": "bol-score 4,5 van 5",
       "oneliner": "Betaalbare 6 liter-droger met timer en automatische uitschakeling.",
       "specs": {
         "Type": "Compressor",
@@ -219,14 +225,15 @@
       "image": "https://media.s-bol.com/mx3B6XXo1R1R/y8xzKmn/550x806.jpg",
       "ph": {
         "2026-12-11": 89.99,
-        "2026-12-12": 89.99
+        "2026-12-12": 89.99,
+        "2026-12-13": 89.99
       },
       "low_price": 89.99,
       "ph_ean": "8711658522593",
-      "rating": 4.6,
-      "synced": "2026-12-12",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-12"
+      "rating": 4.5,
+      "synced": "2026-12-13",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-13"
     },
     {
       "brand": "Erikssøn",
@@ -260,14 +267,15 @@
       "image": "https://media.s-bol.com/qyxBZjxnqnO0/vQB6VN8/550x550.jpg",
       "ph": {
         "2026-12-11": 139.99,
-        "2026-12-12": 139.99
+        "2026-12-12": 139.99,
+        "2026-12-13": 139.99
       },
       "low_price": 139.99,
       "ph_ean": "8720828027219",
       "rating": 4.6,
-      "synced": "2026-12-12",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-12"
+      "synced": "2026-12-13",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-13"
     },
     {
       "brand": "Qlima",
@@ -301,16 +309,17 @@
       "image": "https://media.s-bol.com/RD2lGoPj3N1q/mZwKkor/550x821.jpg",
       "ph": {
         "2026-12-11": 189.99,
-        "2026-12-12": 189.99
+        "2026-12-12": 189.99,
+        "2026-12-13": 189.99
       },
       "low_price": 187.27,
       "ph_ean": "8713508793023",
       "rating": 4.3,
-      "synced": "2026-12-12",
+      "synced": "2026-12-13",
       "prev_price": 187.27,
       "prev_date": "2026-12-11",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-12"
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-13"
     },
     {
       "brand": "Pro Breeze",
@@ -344,14 +353,15 @@
       "image": "https://media.s-bol.com/D3y2nB9ZKPWK/LZm0yDD/550x632.jpg",
       "ph": {
         "2026-12-11": 185.36,
-        "2026-12-12": 185.36
+        "2026-12-12": 185.36,
+        "2026-12-13": 185.36
       },
       "low_price": 185.36,
       "ph_ean": "5060596026124",
       "rating": 4.5,
-      "synced": "2026-12-12",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-12"
+      "synced": "2026-12-13",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-13"
     },
     {
       "brand": "Dynter",
@@ -385,14 +395,15 @@
       "image": "https://media.s-bol.com/N330OAG7p7Jp/mqj1o33/550x830.jpg",
       "ph": {
         "2026-12-11": 82.95,
-        "2026-12-12": 82.95
+        "2026-12-12": 82.95,
+        "2026-12-13": 82.95
       },
       "low_price": 82.95,
       "ph_ean": "8721325892157",
       "rating": 4.6,
-      "synced": "2026-12-12",
+      "synced": "2026-12-13",
       "levering": "Uiterlijk 15 december in huis",
-      "levering_check": "2026-12-12"
+      "levering_check": "2026-12-13"
     },
     {
       "brand": "AtmosPure",
@@ -426,14 +437,15 @@
       "image": "https://media.s-bol.com/JvyQKYRVV17l/4604N9J/494x840.jpg",
       "ph": {
         "2026-12-11": 139.99,
-        "2026-12-12": 139.99
+        "2026-12-12": 139.99,
+        "2026-12-13": 139.99
       },
       "low_price": 139.99,
       "ph_ean": "8720892262844",
       "rating": 4.3,
-      "synced": "2026-12-12",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-12"
+      "synced": "2026-12-13",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-13"
     }
   ],
   "guide": [

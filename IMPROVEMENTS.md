@@ -732,3 +732,10 @@ Elke avond kiest de verbeterronde 1 tot 3 verbeteringen op basis van Umami, Sear
 - Social: 8 van 8 top 5 maar 6 keer WORDT VERNIEUWD, herplan 8 gedraaid; contactbladen niet gemaakt.
 - Idee voor later: overige 19 reviewclaims met de hand (loopband onder 500, matras 160x200 onder 400); Calex videodeurbel volgen.
 - Voor Nick: niets.
+
+## 2026-12-12
+- Signalen: Umami en Search Console niet opgehaald (lokaal gewerkt, geen browser); bol-cijfers: niet automatisch beschikbaar. check_links 0 fout (3647 links). check_stock: o.a. Pixel 8a groen (nr. 1 camera onder 300, nr. 2 onder 300) en LG C5 65 (nr. 1 tv 65 inch) zonder aanbod.
+- Gedaan: Pixel 8a in 3 smartphonegidsen naar de leverbare zwarte uitvoering (219,90, EAN 0840244707934), tekst en FAQ bijgewerkt, bol_sync en kies_prijs --fix. Verwacht: werkende koopknop op plek 1 en 2 in de smartphonegidsen met de meeste bol-kliks.
+- Social: 8 van 8 top 5, 0 keer WORDT VERNIEUWD, geen herplan; contactbladen niet gemaakt.
+- Idee voor later: tv 65 inch nr. 1 LG C5 weg (geen 65 inch C5 meer bij bol, vervangen door ander OLED-model); OnePlus Nord 5 (onder 400 nr. 2), Galaxy Watch6 Classic (smartwatch onder 200 nr. 2), Bespoke Jet Ultra (steelstofzuiger nr. 2).
+- Voor Nick: niets.

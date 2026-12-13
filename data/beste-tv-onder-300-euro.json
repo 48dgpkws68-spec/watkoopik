@@ -76,14 +76,15 @@
         "2026-12-09": 297.0,
         "2026-12-10": 297.0,
         "2026-12-11": 297.0,
-        "2026-12-12": 297.0
+        "2026-12-12": 297.0,
+        "2026-12-13": 297.0
       },
       "low_price": 297.0,
       "ph_ean": "6942351430102",
-      "synced": "2026-12-12",
+      "synced": "2026-12-13",
       "rating": 5.0,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-12"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-13"
     },
     {
       "brand": "CHiQ",
@@ -120,7 +121,7 @@
       "low_price": 239.99,
       "ph_ean": "8592344206047",
       "rating": 4.3,
-      "synced": "2026-12-12",
+      "synced": "2026-12-13",
       "ph": {
         "2026-12-03": 249.99,
         "2026-12-04": 249.99,
@@ -131,12 +132,13 @@
         "2026-12-09": 239.99,
         "2026-12-10": 239.99,
         "2026-12-11": 239.99,
-        "2026-12-12": 239.99
+        "2026-12-12": 239.99,
+        "2026-12-13": 239.99
       },
       "prev_price": 249.99,
       "prev_date": "2026-12-06",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-12"
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-13"
     },
     {
       "brand": "CHiQ",
@@ -189,20 +191,21 @@
         "2026-12-09": 249.0,
         "2026-12-10": 249.0,
         "2026-12-11": 249.0,
-        "2026-12-12": 249.0
+        "2026-12-12": 249.0,
+        "2026-12-13": 249.0
       },
       "low_price": 249.0,
       "ph_ean": "8592344205651",
       "rating": 4.6,
-      "synced": "2026-12-12",
+      "synced": "2026-12-13",
       "label": null,
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-12"
+      "levering_check": "2026-12-13"
     },
     {
       "brand": "LG",
       "name": "32LQ63006LA",
-      "price": 241.0,
+      "price": 228.9,
       "score": 8.4,
       "label": "Beste premium",
       "reviews": "bol-score 4,6 van 5",
@@ -271,16 +274,17 @@
         "2026-12-09": 228.9,
         "2026-12-10": 228.9,
         "2026-12-11": 228.9,
-        "2026-12-12": 241.0
+        "2026-12-12": 241.0,
+        "2026-12-13": 228.9
       },
       "low_price": 221.3,
-      "synced": "2026-12-12",
-      "prev_price": 228.9,
-      "prev_date": "2026-12-11",
+      "synced": "2026-12-13",
+      "prev_price": 241.0,
+      "prev_date": "2026-12-12",
       "ph_ean": "8806091636959",
       "rating": 4.6,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-12"
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-13"
     },
     {
       "brand": "Xiaomi",
@@ -354,21 +358,22 @@
         "2026-12-09": 174.0,
         "2026-12-10": 174.0,
         "2026-12-11": 159.0,
-        "2026-12-12": 159.0
+        "2026-12-12": 159.0,
+        "2026-12-13": 159.0
       },
       "low_price": 159.0,
-      "synced": "2026-12-12",
+      "synced": "2026-12-13",
       "ph_ean": "6941948705524",
       "rating": 4.3,
       "prev_price": 179.0,
       "prev_date": "2026-12-11",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-12"
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-13"
     },
     {
       "brand": "Philips",
       "name": "32PFS6050/12",
-      "price": 228.58,
+      "price": 249.0,
       "reviews": "bol-score 4,2 van 5",
       "oneliner": "Full HD Philips uit 2026 met Titan OS voor een scherpe prijs.",
       "pros": [
@@ -429,16 +434,17 @@
         "2026-12-09": 228.97,
         "2026-12-10": 228.98,
         "2026-12-11": 249.0,
-        "2026-12-12": 228.58
+        "2026-12-12": 228.58,
+        "2026-12-13": 249.0
       },
       "low_price": 187.0,
-      "synced": "2026-12-12",
+      "synced": "2026-12-13",
       "ph_ean": "8718863051542",
       "rating": 4.2,
-      "prev_price": 249.0,
-      "prev_date": "2026-12-11",
-      "levering": "Uiterlijk 16 december in huis",
-      "levering_check": "2026-12-12"
+      "prev_price": 228.58,
+      "prev_date": "2026-12-12",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-13"
     },
     {
       "brand": "CHiQ",
@@ -512,16 +518,17 @@
         "2026-12-09": 219.99,
         "2026-12-10": 219.99,
         "2026-12-11": 219.99,
-        "2026-12-12": 219.99
+        "2026-12-12": 219.99,
+        "2026-12-13": 219.99
       },
       "low_price": 209.99,
-      "synced": "2026-12-12",
+      "synced": "2026-12-13",
       "prev_price": 239.99,
       "prev_date": "2026-12-06",
       "ph_ean": "8592344206023",
       "rating": 4.5,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-12"
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-13"
     },
     {
       "brand": "Samsung",
@@ -594,21 +601,22 @@
         "2026-12-09": 189.0,
         "2026-12-10": 189.0,
         "2026-12-11": 189.0,
-        "2026-12-12": 189.0
+        "2026-12-12": 189.0,
+        "2026-12-13": 189.0
       },
       "low_price": 189.0,
-      "synced": "2026-12-12",
+      "synced": "2026-12-13",
       "ph_ean": "8806095917429",
       "rating": 4.4,
       "prev_price": 199.0,
       "prev_date": "2026-12-06",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-12"
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-13"
     },
     {
       "brand": "Philips",
       "name": "32PQS6901/12",
-      "price": 271.79,
+      "price": 265.0,
       "score": 7.9,
       "label": null,
       "reviews": "bol-score 4,4 van 5",
@@ -676,16 +684,17 @@
         "2026-12-09": 270.78,
         "2026-12-10": 270.48,
         "2026-12-11": 264.78,
-        "2026-12-12": 271.79
+        "2026-12-12": 271.79,
+        "2026-12-13": 265.0
       },
       "low_price": 249.0,
-      "synced": "2026-12-12",
+      "synced": "2026-12-13",
       "ph_ean": "8718863051580",
       "rating": 4.4,
-      "prev_price": 264.78,
-      "prev_date": "2026-12-11",
-      "levering": "Uiterlijk 16 december in huis",
-      "levering_check": "2026-12-12"
+      "prev_price": 271.79,
+      "prev_date": "2026-12-12",
+      "levering": "Uiterlijk 17 december in huis",
+      "levering_check": "2026-12-13"
     }
   ],
   "guide": [
