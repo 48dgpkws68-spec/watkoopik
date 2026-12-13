@@ -8,8 +8,8 @@ Formaat: slug | cat | query | titel | emoji
 # Titel als ChatGPT-vraag ("Beste laptop onder 500 euro 2026"), intro met wanneer je welk type kiest (processor, RAM, SSD, scherm) met getallen; rel naar de buur-treden en naar beste-laptop-onder-750-euro.
 # STOPREGEL: 14 dagen na de eerste ladder-gids meten met python3 ../groeimotor/chatgpt.py 7. Halen de ladder-gidsen samen minder dan 30 ChatGPT-bezoekers per week, schrijf dan geen nieuwe treden meer en zet de open ladder-regels op [-] met de meting erachter.
 [x] beste-laptop-onder-500-euro | computer | laptop onder 500 euro | De 10 beste laptops onder 500 euro van 2026 | 💻 (google_wacht, laptopladder)
-[ ] beste-laptop-onder-400-euro | computer | laptop onder 400 euro | De 10 beste laptops onder 400 euro van 2026 | 💻 (google_wacht, laptopladder)
-[ ] beste-laptop-onder-600-euro | computer | laptop onder 600 euro | De 10 beste laptops onder 600 euro van 2026 | 💻 (google_wacht, laptopladder)
+[x] beste-laptop-onder-400-euro | computer | laptop onder 400 euro | De 10 beste laptops onder 400 euro van 2026 | 💻 (google_wacht, laptopladder)
+[x] beste-laptop-onder-600-euro | computer | laptop onder 600 euro | De 10 beste laptops onder 600 euro van 2026 | 💻 (google_wacht, laptopladder)
 [ ] beste-laptop-onder-300-euro | computer | laptop onder 300 euro | De 10 beste laptops onder 300 euro van 2026 | 💻 (google_wacht, laptopladder)
 [ ] beste-laptop-onder-800-euro | computer | laptop onder 800 euro | De 10 beste laptops onder 800 euro van 2026 | 💻 (google_wacht, laptopladder)
 [ ] beste-laptop-onder-1000-euro | computer | laptop onder 1000 euro | De 10 beste laptops onder 1000 euro van 2026 | 💻 (google_wacht, laptopladder)
@@ -19,6 +19,10 @@ Formaat: slug | cat | query | titel | emoji
 # CATEGORIERANGORDE (winstplan punt 11, gemeten 11 dec 2026 met python3 ../groeimotor/verkopen.py: 95 bestellingen in 28 dagen, 488,57 commissie). Kies bij twijfel tussen open regels de hoogste categorie:
 #  1. Slapen en wonen (dekbed, topper, matras, kussen, plaid, kerst): 5,8% bij bol en 26-112 euro commissie per categorie. 2. Sport en fitness (loopband, drinkfles, luchtbed): 5,8-6,6%. 3. Dure elektronica en witgoed (tv, robotstofzuiger, koelkast, kachel, luchtreiniger): 3,3% maar hoge bonnen (tv 80,89 uit 6 regels). 4. Speelgoed 4,1%, verzorging 5%: alleen als ChatGPT-vraag sterk is. Telefoon, tablet en gaming-accessoires: geen nieuwe gidsen (3,3% op bonnen onder 30 euro).
 # Telefoonaccessoires geschrapt (winstplan 11 dec 2026): geen gidsen over hoesjes, screenprotectors, opladers, snelladers, powerbanks of oplaadstations (0,02 euro per klik). Niet opnieuw toevoegen.
+
+# ChatGPT-spoor nachtrun 13 dec 2026
+[x] beste-dekbed-koude-slaper | wonen | warm dekbed | De 10 beste dekbedden voor een koude slaper van 2026 | 🛏️ (google_wacht)
+[x] beste-matras-traagschuim | wonen | traagschuim matras | De 10 beste traagschuim matrassen van 2026 | 🛏️ (google_wacht)
 
 # ChatGPT-spoor middag 12 dec 2026 (14:27)
 [x] beste-kunstkerstboom-met-verlichting-240-cm-smal | wonen | smalle kunstkerstboom met verlichting 240 cm | De 10 beste smalle kunstkerstbomen met verlichting van 240 cm van 2026 | 🎄 (google_wacht)
