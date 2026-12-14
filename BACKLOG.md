@@ -15,10 +15,16 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-laptop-onder-1000-euro | computer | laptop onder 1000 euro | De 10 beste laptops onder 1000 euro van 2026 | 💻 (google_wacht, laptopladder)
 [-] beste-gaming-laptop-onder-800-euro | computer | gaming laptop onder 800 euro | De 10 beste gaming laptops onder 800 euro van 2026 | 🎮 (google_wacht, laptopladder) (14 dec nacht: bol heeft geen gaming laptop met RTX onder 736 euro, goedkoopste MSI Thin 15 849)
 [-] beste-gaming-laptop-onder-1000-euro | computer | gaming laptop onder 1000 euro | De 10 beste gaming laptops onder 1000 euro van 2026 | 🎮 (google_wacht, laptopladder) (14 dec ochtend: bol levert maar 2 gaming laptops onder 920 euro, MSI Thin 15 849 en ASUS TUF F16 899)
-[ ] beste-gaming-laptop-onder-1200-euro | computer | gaming laptop onder 1200 euro | De 10 beste gaming laptops onder 1200 euro van 2026 | 🎮 (google_wacht, laptopladder)
+[-] beste-gaming-laptop-onder-1200-euro | computer | gaming laptop onder 1200 euro | De 10 beste gaming laptops onder 1200 euro van 2026 | 🎮 (google_wacht, laptopladder) (14 dec middag: bol levert onder 1104 euro alleen MSI Thin 15 849 en ASUS TUF F16 899, ladder bij bol op)
 # CATEGORIERANGORDE (winstplan punt 11, gemeten 11 dec 2026 met python3 ../groeimotor/verkopen.py: 95 bestellingen in 28 dagen, 488,57 commissie). Kies bij twijfel tussen open regels de hoogste categorie:
 #  1. Slapen en wonen (dekbed, topper, matras, kussen, plaid, kerst): 5,8% bij bol en 26-112 euro commissie per categorie. 2. Sport en fitness (loopband, drinkfles, luchtbed): 5,8-6,6%. 3. Dure elektronica en witgoed (tv, robotstofzuiger, koelkast, kachel, luchtreiniger): 3,3% maar hoge bonnen (tv 80,89 uit 6 regels). 4. Speelgoed 4,1%, verzorging 5%: alleen als ChatGPT-vraag sterk is. Telefoon, tablet en gaming-accessoires: geen nieuwe gidsen (3,3% op bonnen onder 30 euro).
 # Telefoonaccessoires geschrapt (winstplan 11 dec 2026): geen gidsen over hoesjes, screenprotectors, opladers, snelladers, powerbanks of oplaadstations (0,02 euro per klik). Niet opnieuw toevoegen.
+
+# ChatGPT-spoor middag 14 dec 2026 (14:13)
+[x] beste-dekbed-260x220 | wonen | dekbed 260x220 | De 10 beste dekbedden 260x220 van 2026 | 🛏️ (google_wacht)
+[x] beste-topper-onder-200-euro | wonen | topper | De 10 beste toppers onder 200 euro van 2026 | 🛏️ (google_wacht)
+[x] beste-boxspring-met-opbergruimte | wonen | boxspring met opbergruimte | De 10 beste boxsprings met opbergruimte van 2026 | 🛏️ (google_wacht)
+[x] beste-matras-kind | wonen | kindermatras 90x200 | De 10 beste matrassen voor kinderen van 2026 | 🛏️ (google_wacht)
 
 # ChatGPT-spoor ochtend 14 dec 2026 (07:13)
 [x] beste-topper-warme-slaper | slapen | koele topper | De 10 beste toppers voor een warme slaper van 2026 | 🛏️ (google_wacht)
