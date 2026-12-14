@@ -465,8 +465,11 @@ def lever_datum(p):
     m = re.search(r"(\d+)\s*(?:-\s*(\d+)\s*)?dag(?:en)?\b", t)
     if m: return c + dag, c + datetime.timedelta(days=int(m.group(2) or m.group(1)))  # "6 dagen" = bovengrens, dus hooguit "mogelijk na kerst"
     return None
+# S46 (14 dec 2026): ook de 20 gidsen met de meeste ChatGPT-bezoekers (vastgezet in data/_candidates/_kerst_top20.json).
+try: KERST_TOP = set(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "_candidates", "_kerst_top20.json")))["slugs"])
+except Exception: KERST_TOP = set()
 def kerst_lever(g):
-    return LEVER_KERST_VAN <= TODAY <= LEVER_KERST_TOT and (g.get("cat") == "cadeaus" or "kerst" in g["slug"])
+    return LEVER_KERST_VAN <= TODAY <= LEVER_KERST_TOT and (g.get("cat") == "cadeaus" or "kerst" in g["slug"] or g["slug"] in KERST_TOP)
 def morgen_in_huis(p):
     return lever_vers(p) and "morgen in huis" in p["levering"].lower() and beschikbaar(p) != "https://schema.org/OutOfStock"
 def na_kerst(p, g):
