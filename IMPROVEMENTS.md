@@ -747,3 +747,10 @@ Elke avond kiest de verbeterronde 1 tot 3 verbeteringen op basis van Umami, Sear
 - Idee voor later: beste-oled-tv-65-inch heeft dezelfde dode LG C5 op nr. 1 (en G6 G69LS op nr. 9 zonder aanbod): G5 OLED65G56LS van nr. 3 naar nr. 1 of B4; prijsgrens 3 nalopen; Reviewclaims 31 met claim_check --fix.
 - Voorraad: check_stock (na de deploy klaar) gaf 25 producten zonder aanbod, 4 op plek 1; volgende ronde eerst die nr. 1's.
 - Voor Nick: niets.
+
+## 2026-12-14
+- Signalen: Umami en Search Console niet opgehaald (lokaal gewerkt, geen browser); bol-cijfers: niet automatisch beschikbaar. check_links 0 fout (3806 links). Prijsgrens 0, Reviewclaims 37.
+- Gedaan: beste-oled-tv-65-inch: LG C5 OLED65C54LA (nr. 1) en LG B4 (nr. 5) zonder aanbod en geen leverbare 65 inch-variant bij bol; LG G5 OLED65G56LS naar nr. 1, gids is nu een top 8; verdict, kort antwoord, FAQ, keuzehulp, productteksten en wissels bijgewerkt. Verwacht: werkende koopknop op plek 1 in de kerstpiek.
+- Social: niet gecontroleerd deze ronde.
+- Idee voor later: Reviewclaims 37 met claim_check --fix; Samsung S83H-tekst noemt 1249 euro, prijs nu 1315; volledige check_stock nalopen voor overige dode nr. 1's.
+- Voor Nick: niets.
