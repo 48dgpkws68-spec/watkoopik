@@ -1,6 +1,42 @@
 {
- "datum": "2026-12-13",
+ "datum": "2026-12-14",
  "overtreders": [
+  {
+   "slug": "beste-airfryer-onder-50-euro",
+   "grens": 50,
+   "plek": 6,
+   "product": "Princess Digital Airfryer 182463 6L",
+   "prijs": 54.99,
+   "ean": "8712836994966",
+   "laagste_30d": 44.99,
+   "dagen_boven": 1,
+   "dagen_gemeten": 6,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-boxspring-onder-500-euro",
+   "grens": 500,
+   "plek": 2,
+   "product": "Merkloos Boxspring Bravo 180x200 Bonellvering",
+   "prijs": 559.0,
+   "ean": "7434015354347",
+   "laagste_30d": 399.99,
+   "dagen_boven": 1,
+   "dagen_gemeten": 8,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-boxspring-onder-500-euro",
+   "grens": 500,
+   "plek": 8,
+   "product": "Merkloos Boxspring Bravo 180x200 Luxe Pocketvering",
+   "prijs": 559.0,
+   "ean": "7434015346328",
+   "laagste_30d": 429.99,
+   "dagen_boven": 1,
+   "dagen_gemeten": 8,
+   "reden": "boven grens"
+  },
   {
    "slug": "beste-kunstkerstboom-met-verlichting-120-cm-onder-50-euro",
    "grens": 50,
@@ -9,8 +45,56 @@
    "prijs": 55.01,
    "ean": "8721288998521",
    "laagste_30d": 48.87,
+   "dagen_boven": 2,
+   "dagen_gemeten": 7,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-robotstofzuiger-met-dweilfunctie-onder-200-euro",
+   "grens": 200,
+   "plek": 2,
+   "product": "Roborock Q7 M5",
+   "prijs": 239.99,
+   "ean": "6936905901187",
+   "laagste_30d": 119.99,
    "dagen_boven": 1,
-   "dagen_gemeten": 6,
+   "dagen_gemeten": 4,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-robotstofzuiger-met-dweilfunctie-onder-200-euro",
+   "grens": 200,
+   "plek": 7,
+   "product": "Roborock Q10 PF+",
+   "prijs": 339.99,
+   "ean": "6936905902177",
+   "laagste_30d": 179.99,
+   "dagen_boven": 1,
+   "dagen_gemeten": 4,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-robotstofzuiger-onder-300-euro",
+   "grens": 300,
+   "plek": 4,
+   "product": "Roborock Q10 PF+",
+   "prijs": 339.99,
+   "ean": "6936905902177",
+   "laagste_30d": 179.99,
+   "dagen_boven": 1,
+   "dagen_gemeten": 4,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-slimme-weegschaal-onder-50-euro",
+   "grens": 50,
+   "plek": 3,
+   "product": "Beurer BF 880 WIFI",
+   "prijs": 56.6,
+   "ean": "4211125760083",
+   "laagste_30d": 37.99,
+   "dagen_boven": 1,
+   "dagen_gemeten": 8,
    "reden": "boven grens"
   },
   {
@@ -21,8 +105,8 @@
    "prijs": 304.0,
    "ean": "8806095137117",
    "laagste_30d": 274.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 3,
+   "dagen_boven": 2,
+   "dagen_gemeten": 4,
    "reden": "boven grens"
   },
   {
@@ -33,8 +117,20 @@
    "prijs": 304.0,
    "ean": "8806095137117",
    "laagste_30d": 274.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 3,
+   "dagen_boven": 2,
+   "dagen_gemeten": 4,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-videodeurbel-onder-50-euro",
+   "grens": 50,
+   "plek": 2,
+   "product": "Trust DOORCAM-3000",
+   "prijs": 56.99,
+   "ean": "8713439713879",
+   "laagste_30d": 36.99,
+   "dagen_boven": 2,
+   "dagen_gemeten": 23,
    "reden": "boven grens"
   }
  ]

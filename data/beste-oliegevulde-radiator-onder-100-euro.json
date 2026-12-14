@@ -58,14 +58,15 @@
         "2026-12-10": 99.99,
         "2026-12-11": 99.99,
         "2026-12-12": 99.99,
-        "2026-12-13": 99.99
+        "2026-12-13": 99.99,
+        "2026-12-14": 99.99
       },
       "low_price": 99.99,
       "ph_ean": "8719138877850",
       "rating": 4.6,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "ROWI",
@@ -103,19 +104,20 @@
         "2026-12-10": 89.0,
         "2026-12-11": 89.0,
         "2026-12-12": 89.0,
-        "2026-12-13": 89.0
+        "2026-12-13": 89.0,
+        "2026-12-14": 89.0
       },
       "low_price": 89.0,
       "ph_ean": "4903462803300",
       "rating": 4.5,
-      "synced": "2026-12-13",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13"
+      "synced": "2026-12-14",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Auronic",
       "name": "Olieradiator 2000 W",
-      "price": 84.99,
+      "price": 82.49,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -148,14 +150,17 @@
         "2026-12-10": 84.99,
         "2026-12-11": 84.99,
         "2026-12-12": 84.99,
-        "2026-12-13": 84.99
+        "2026-12-13": 84.99,
+        "2026-12-14": 82.49
       },
-      "low_price": 84.99,
+      "low_price": 82.49,
       "ph_ean": "8720195253860",
       "rating": 4.3,
-      "synced": "2026-12-13",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13"
+      "synced": "2026-12-14",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2026-12-14",
+      "prev_price": 84.99,
+      "prev_date": "2026-12-13"
     },
     {
       "brand": "Kumtel",
@@ -191,14 +196,15 @@
       "ph": {
         "2026-12-11": 71.89,
         "2026-12-12": 71.89,
-        "2026-12-13": 71.89
+        "2026-12-13": 71.89,
+        "2026-12-14": 71.89
       },
       "low_price": 71.89,
       "ph_ean": "8694740507107",
       "rating": 4.5,
-      "synced": "2026-12-13",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, donderdag in huis",
-      "levering_check": "2026-12-13"
+      "synced": "2026-12-14",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, donderdag in huis",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Heinner",
@@ -236,16 +242,17 @@
         "2026-12-10": 54.99,
         "2026-12-11": 59.99,
         "2026-12-12": 59.99,
-        "2026-12-13": 59.99
+        "2026-12-13": 59.99,
+        "2026-12-14": 59.99
       },
       "low_price": 54.99,
       "ph_ean": "5949088543762",
       "rating": 4.5,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "prev_price": 54.99,
       "prev_date": "2026-12-10",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Aigostar",
@@ -282,14 +289,15 @@
         "2026-12-10": 79.99,
         "2026-12-11": 79.99,
         "2026-12-12": 79.99,
-        "2026-12-13": 79.99
+        "2026-12-13": 79.99,
+        "2026-12-14": 79.99
       },
       "low_price": 79.99,
       "ph_ean": "8433325385507",
       "rating": 4.0,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Aigostar",
@@ -326,19 +334,20 @@
         "2026-12-10": 79.99,
         "2026-12-11": 79.99,
         "2026-12-12": 79.99,
-        "2026-12-13": 79.99
+        "2026-12-13": 79.99,
+        "2026-12-14": 79.99
       },
       "low_price": 79.99,
       "ph_ean": "8433325215989",
       "rating": 4.0,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "Uiterlijk 17 december in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Auronic",
       "name": "Olieradiator 1500 W",
-      "price": 74.99,
+      "price": 71.99,
       "score": 8.1,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -370,19 +379,22 @@
         "2026-12-10": 74.99,
         "2026-12-11": 74.99,
         "2026-12-12": 74.99,
-        "2026-12-13": 74.99
+        "2026-12-13": 74.99,
+        "2026-12-14": 71.99
       },
-      "low_price": 74.99,
+      "low_price": 71.99,
       "ph_ean": "8720195258599",
       "rating": 4.3,
-      "synced": "2026-12-13",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13"
+      "synced": "2026-12-14",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2026-12-14",
+      "prev_price": 74.99,
+      "prev_date": "2026-12-13"
     },
     {
       "brand": "Tristar",
       "name": "KA-5377",
-      "price": 54.99,
+      "price": 46.24,
       "score": 8.0,
       "label": null,
       "reviews": "bol-score 4,1 van 5",
@@ -414,14 +426,17 @@
         "2026-12-10": 54.99,
         "2026-12-11": 54.99,
         "2026-12-12": 54.99,
-        "2026-12-13": 54.99
+        "2026-12-13": 54.99,
+        "2026-12-14": 46.24
       },
-      "low_price": 54.99,
+      "low_price": 46.24,
       "ph_ean": "8711658522425",
       "rating": 4.1,
-      "synced": "2026-12-13",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13"
+      "synced": "2026-12-14",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2026-12-14",
+      "prev_price": 54.99,
+      "prev_date": "2026-12-13"
     },
     {
       "brand": "Erikssøn",
@@ -458,14 +473,15 @@
         "2026-12-10": 84.99,
         "2026-12-11": 84.99,
         "2026-12-12": 84.99,
-        "2026-12-13": 84.99
+        "2026-12-13": 84.99,
+        "2026-12-14": 84.99
       },
       "low_price": 84.99,
       "ph_ean": "8721325170804",
       "rating": 5.0,
-      "synced": "2026-12-13",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13"
+      "synced": "2026-12-14",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-14"
     }
   ],
   "guide": [

@@ -69,9 +69,9 @@
       "low_price": 22.49,
       "ph_ean": "5702017719696",
       "rating": 4.8,
-      "synced": "2026-12-13",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13"
+      "synced": "2026-12-14",
+      "levering": "",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Rituals",
@@ -142,21 +142,22 @@
         "2026-12-10": 20.81,
         "2026-12-11": 20.81,
         "2026-12-12": 20.81,
-        "2026-12-13": 20.81
+        "2026-12-13": 20.81,
+        "2026-12-14": 20.81
       },
       "low_price": 16.89,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "ph_ean": "8719134204285",
       "prev_price": 21.97,
       "prev_date": "2026-12-09",
       "rating": 5.0,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13"
+      "levering": "Op voorraad. Voor 20:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Tangle Teezer",
       "name": "Ultimate Detangler Millennial Pink",
-      "price": 16.9,
+      "price": 17.66,
       "score": 8.9,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,6 van 5",
@@ -222,16 +223,17 @@
         "2026-12-10": 16.9,
         "2026-12-11": 17.66,
         "2026-12-12": 16.9,
-        "2026-12-13": 16.9
+        "2026-12-13": 16.9,
+        "2026-12-14": 17.66
       },
       "low_price": 13.59,
-      "synced": "2026-12-13",
-      "prev_price": 17.66,
-      "prev_date": "2026-12-11",
+      "synced": "2026-12-14",
+      "prev_price": 16.9,
+      "prev_date": "2026-12-13",
       "ph_ean": "5060173376239",
       "rating": 4.6,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13"
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Jumbo",
@@ -302,16 +304,17 @@
         "2026-12-10": 19.0,
         "2026-12-11": 19.0,
         "2026-12-12": 19.0,
-        "2026-12-13": 19.0
+        "2026-12-13": 19.0,
+        "2026-12-14": 19.0
       },
       "low_price": 18.04,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "ph_ean": "4060539123942",
       "prev_price": 18.19,
       "prev_date": "2026-12-03",
       "rating": 4.6,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Kneipp",
@@ -382,21 +385,22 @@
         "2026-12-10": 18.99,
         "2026-12-11": 18.84,
         "2026-12-12": 19.06,
-        "2026-12-13": 19.99
+        "2026-12-13": 19.99,
+        "2026-12-14": 19.99
       },
       "low_price": 17.37,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "ph_ean": "8712585037068",
       "prev_price": 19.06,
       "prev_date": "2026-12-12",
       "rating": 4.7,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Moleskine",
       "name": "Classic notitieboek Large hardcover gelinieerd zwart",
-      "price": 21.0,
+      "price": 20.99,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -462,21 +466,22 @@
         "2026-12-10": 20.49,
         "2026-12-11": 21.0,
         "2026-12-12": 21.0,
-        "2026-12-13": 21.0
+        "2026-12-13": 21.0,
+        "2026-12-14": 20.99
       },
       "low_price": 20.29,
-      "synced": "2026-12-13",
-      "prev_price": 20.49,
-      "prev_date": "2026-12-11",
+      "synced": "2026-12-14",
+      "prev_price": 21.0,
+      "prev_date": "2026-12-13",
       "ph_ean": "9788867323067",
       "rating": 4.6,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Pukka",
       "name": "Tea Favorites Collection giftset 30 theezakjes",
-      "price": 17.99,
+      "price": 11.99,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,9 van 5",
@@ -542,16 +547,17 @@
         "2026-12-10": 17.99,
         "2026-12-11": 17.99,
         "2026-12-12": 17.99,
-        "2026-12-13": 17.99
+        "2026-12-13": 17.99,
+        "2026-12-14": 11.99
       },
-      "low_price": 12.99,
-      "synced": "2026-12-13",
-      "prev_price": 16.9,
-      "prev_date": "2026-12-01",
+      "low_price": 11.99,
+      "synced": "2026-12-14",
+      "prev_price": 17.99,
+      "prev_date": "2026-12-13",
       "ph_ean": "5063270117064",
       "rating": 4.9,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Dopper",
@@ -615,14 +621,15 @@
         "2026-12-10": 14.95,
         "2026-12-11": 14.95,
         "2026-12-12": 14.95,
-        "2026-12-13": 14.95
+        "2026-12-13": 14.95,
+        "2026-12-14": 14.95
       },
       "low_price": 14.95,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "ph_ean": "8718469123766",
       "rating": 4.5,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Weleda",
@@ -693,16 +700,17 @@
         "2026-12-10": 11.99,
         "2026-12-11": 11.99,
         "2026-12-12": 11.99,
-        "2026-12-13": 11.99
+        "2026-12-13": 11.99,
+        "2026-12-14": 11.99
       },
       "low_price": 10.99,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "prev_price": 14.5,
       "prev_date": "2026-12-06",
       "ph_ean": "4001638526708",
       "rating": 4.8,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Yankee Candle",
@@ -773,14 +781,15 @@
         "2026-12-10": 16.95,
         "2026-12-11": 16.95,
         "2026-12-12": 16.95,
-        "2026-12-13": 16.95
+        "2026-12-13": 16.95,
+        "2026-12-14": 16.95
       },
       "low_price": 16.95,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "ph_ean": "5038581028996",
       "rating": 4.0,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, donderdag in huis",
-      "levering_check": "2026-12-13"
+      "levering": "Op voorraad. Voor 16:00 uur besteld, donderdag in huis",
+      "levering_check": "2026-12-14"
     }
   ],
   "guide": [

@@ -78,14 +78,15 @@
         "2026-12-10": 189.0,
         "2026-12-11": 189.0,
         "2026-12-12": 189.0,
-        "2026-12-13": 189.0
+        "2026-12-13": 189.0,
+        "2026-12-14": 189.0
       },
       "low_price": 189.0,
       "ph_ean": "7434043297296",
       "rating": 4.8,
-      "synced": "2026-12-13",
-      "levering": "1 - 2 weken",
-      "levering_check": "2026-12-13"
+      "synced": "2026-12-14",
+      "levering": "Uiterlijk 24 december in huis",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Nordic Paradise",
@@ -134,14 +135,15 @@
         "2026-12-10": 289.5,
         "2026-12-11": 289.5,
         "2026-12-12": 289.5,
-        "2026-12-13": 289.5
+        "2026-12-13": 289.5,
+        "2026-12-14": 289.5
       },
       "low_price": 289.5,
       "ph_ean": "3800235197004",
       "rating": 4.9,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "Uiterlijk 16 december in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Emperor",
@@ -190,14 +192,15 @@
         "2026-12-10": 139.95,
         "2026-12-11": 139.95,
         "2026-12-12": 139.95,
-        "2026-12-13": 139.95
+        "2026-12-13": 139.95,
+        "2026-12-14": 139.95
       },
       "low_price": 139.95,
       "ph_ean": "7434043527577",
       "rating": 5.0,
-      "synced": "2026-12-13",
-      "levering": "1 - 2 weken",
-      "levering_check": "2026-12-13"
+      "synced": "2026-12-14",
+      "levering": "Uiterlijk 24 december in huis",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Homescapes",
@@ -234,19 +237,20 @@
       "ph": {
         "2026-12-11": 73.99,
         "2026-12-12": 73.99,
-        "2026-12-13": 73.99
+        "2026-12-13": 73.99,
+        "2026-12-14": 73.99
       },
       "low_price": 73.99,
       "ph_ean": "5055967420915",
       "rating": 5.0,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "Uiterlijk 17 december in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Terschellinger",
       "name": "Winter Wollen Dekbed 100% Scheerwol 140x200",
-      "price": 72.95,
+      "price": 89.0,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -290,16 +294,17 @@
         "2026-12-10": 89.0,
         "2026-12-11": 89.0,
         "2026-12-12": 89.0,
-        "2026-12-13": 72.95
+        "2026-12-13": 72.95,
+        "2026-12-14": 89.0
       },
       "low_price": 72.95,
       "ph_ean": "8720256479468",
       "rating": 4.7,
-      "synced": "2026-12-13",
-      "prev_price": 89.0,
-      "prev_date": "2026-12-12",
+      "synced": "2026-12-14",
+      "prev_price": 72.95,
+      "prev_date": "2026-12-13",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Texeler",
@@ -348,19 +353,20 @@
         "2026-12-10": 152.0,
         "2026-12-11": 152.0,
         "2026-12-12": 152.0,
-        "2026-12-13": 152.0
+        "2026-12-13": 152.0,
+        "2026-12-14": 152.0
       },
       "low_price": 152.0,
       "ph_ean": "8711945001961",
       "rating": 5.0,
-      "synced": "2026-12-13",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13"
+      "synced": "2026-12-14",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Ten Cate",
       "name": "Wollen 4-Seizoenen Dekbed 100% Scheerwol 140x200",
-      "price": 119.99,
+      "price": 149.95,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -403,16 +409,17 @@
         "2026-12-10": 149.95,
         "2026-12-11": 149.95,
         "2026-12-12": 149.95,
-        "2026-12-13": 119.99
+        "2026-12-13": 119.99,
+        "2026-12-14": 149.95
       },
       "low_price": 109.99,
       "ph_ean": "8718734722953",
       "rating": 5.0,
-      "synced": "2026-12-13",
-      "prev_price": 149.95,
-      "prev_date": "2026-12-12",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13"
+      "synced": "2026-12-14",
+      "prev_price": 119.99,
+      "prev_date": "2026-12-13",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Eleganzzz",
@@ -461,14 +468,15 @@
         "2026-12-10": 70.95,
         "2026-12-11": 70.95,
         "2026-12-12": 70.95,
-        "2026-12-13": 70.95
+        "2026-12-13": 70.95,
+        "2026-12-14": 70.95
       },
       "low_price": 70.95,
       "ph_ean": "8719727208157",
       "rating": 4.8,
-      "synced": "2026-12-13",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13"
+      "synced": "2026-12-14",
+      "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "CASABEL",
@@ -517,13 +525,14 @@
         "2026-12-10": 46.99,
         "2026-12-11": 46.99,
         "2026-12-12": 46.99,
-        "2026-12-13": 46.99
+        "2026-12-13": 46.99,
+        "2026-12-14": 46.99
       },
       "low_price": 46.99,
       "ph_ean": "4895267126237",
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "Uiterlijk 21 december in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Eleganzzz",
@@ -572,14 +581,15 @@
         "2026-12-10": 32.95,
         "2026-12-11": 32.95,
         "2026-12-12": 32.95,
-        "2026-12-13": 32.95
+        "2026-12-13": 32.95,
+        "2026-12-14": 32.95
       },
       "low_price": 32.95,
       "ph_ean": "8719727210853",
       "rating": 4.2,
-      "synced": "2026-12-13",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13"
+      "synced": "2026-12-14",
+      "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-14"
     }
   ],
   "niet_kopen": {

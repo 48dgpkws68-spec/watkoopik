@@ -25,7 +25,7 @@
     {
       "brand": "Dimplex",
       "name": "Club",
-      "price": 219.0,
+      "price": 199.0,
       "score": 9.3,
       "label": "Beste keuze",
       "reviews": "bol-score 4,6 van 5",
@@ -55,19 +55,22 @@
       "image": "https://media.s-bol.com/Joq9GpZx2xxg/984PBP3/550x542.jpg",
       "ph": {
         "2026-12-12": 219.0,
-        "2026-12-13": 219.0
+        "2026-12-13": 219.0,
+        "2026-12-14": 199.0
       },
-      "low_price": 219.0,
+      "low_price": 199.0,
       "ph_ean": "5011139061454",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13",
+      "levering_check": "2026-12-14",
       "rating": 4.6,
-      "synced": "2026-12-13"
+      "synced": "2026-12-14",
+      "prev_price": 219.0,
+      "prev_date": "2026-12-13"
     },
     {
       "brand": "Dimplex",
       "name": "Tango",
-      "price": 169.0,
+      "price": 139.0,
       "score": 9.1,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,8 van 5",
@@ -97,19 +100,22 @@
       "image": "https://media.s-bol.com/NRZMvp8XMQ3p/DBLpjq/550x690.jpg",
       "ph": {
         "2026-12-12": 169.0,
-        "2026-12-13": 169.0
+        "2026-12-13": 169.0,
+        "2026-12-14": 139.0
       },
-      "low_price": 169.0,
+      "low_price": 139.0,
       "ph_ean": "5011139061485",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13",
+      "levering_check": "2026-12-14",
       "rating": 4.8,
-      "synced": "2026-12-13"
+      "synced": "2026-12-14",
+      "prev_price": 169.0,
+      "prev_date": "2026-12-13"
     },
     {
       "brand": "Dimplex",
       "name": "Evandale",
-      "price": 449.0,
+      "price": 369.0,
       "score": 9.0,
       "label": "Beste premium",
       "reviews": "bol-score 4,3 van 5",
@@ -139,19 +145,22 @@
       "image": "https://media.s-bol.com/m35vBjN0vpvO/G568xV5/550x521.jpg",
       "ph": {
         "2026-12-12": 449.0,
-        "2026-12-13": 449.0
+        "2026-12-13": 449.0,
+        "2026-12-14": 369.0
       },
-      "low_price": 449.0,
+      "low_price": 369.0,
       "ph_ean": "8716412235818",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13",
+      "levering_check": "2026-12-14",
       "rating": 4.3,
-      "synced": "2026-12-13"
+      "synced": "2026-12-14",
+      "prev_price": 449.0,
+      "prev_date": "2026-12-13"
     },
     {
       "brand": "Dimplex",
       "name": "Emberly",
-      "price": 319.0,
+      "price": 249.0,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 4,4 van 5",
@@ -181,19 +190,22 @@
       "image": "https://media.s-bol.com/Jo8zLyp15o2K/Bg40V8N/550x518.jpg",
       "ph": {
         "2026-12-12": 319.0,
-        "2026-12-13": 319.0
+        "2026-12-13": 319.0,
+        "2026-12-14": 249.0
       },
-      "low_price": 319.0,
+      "low_price": 249.0,
       "ph_ean": "5011139089786",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13",
+      "levering_check": "2026-12-14",
       "rating": 4.4,
-      "synced": "2026-12-13"
+      "synced": "2026-12-14",
+      "prev_price": 319.0,
+      "prev_date": "2026-12-13"
     },
     {
       "brand": "Dimplex",
       "name": "Oakridge",
-      "price": 199.99,
+      "price": 179.99,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -223,19 +235,22 @@
       "image": "https://media.s-bol.com/J3xKRAvPL8Gl/MZNKzn5/550x632.jpg",
       "ph": {
         "2026-12-12": 199.99,
-        "2026-12-13": 199.99
+        "2026-12-13": 199.99,
+        "2026-12-14": 179.99
       },
-      "low_price": 199.99,
+      "low_price": 179.99,
       "ph_ean": "8716412237386",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13",
+      "levering_check": "2026-12-14",
       "rating": 4.5,
-      "synced": "2026-12-13"
+      "synced": "2026-12-14",
+      "prev_price": 199.99,
+      "prev_date": "2026-12-13"
     },
     {
       "brand": "Zenzee",
       "name": "Sfeerhaard met thermostaat",
-      "price": 179.0,
+      "price": 154.9,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -265,14 +280,17 @@
       "image": "https://media.s-bol.com/mxL8q1kKXWOR/LgVxZjj/550x551.jpg",
       "ph": {
         "2026-12-12": 179.0,
-        "2026-12-13": 179.0
+        "2026-12-13": 179.0,
+        "2026-12-14": 154.9
       },
-      "low_price": 179.0,
+      "low_price": 154.9,
       "ph_ean": "6017430411430",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2026-12-14",
       "rating": 4.6,
-      "synced": "2026-12-13"
+      "synced": "2026-12-14",
+      "prev_price": 179.0,
+      "prev_date": "2026-12-13"
     },
     {
       "brand": "EVIQ",
@@ -307,19 +325,20 @@
       "image": "https://media.s-bol.com/g0xm12xLPZr3/j2jQPPW/550x559.jpg",
       "ph": {
         "2026-12-12": 149.0,
-        "2026-12-13": 149.0
+        "2026-12-13": 149.0,
+        "2026-12-14": 149.0
       },
       "low_price": 149.0,
       "ph_ean": "8720153257534",
       "levering": "Uiterlijk 16 december in huis",
-      "levering_check": "2026-12-13",
+      "levering_check": "2026-12-14",
       "rating": 4.8,
-      "synced": "2026-12-13"
+      "synced": "2026-12-14"
     },
     {
       "brand": "MOA",
       "name": "Sfeerhaard 2000W",
-      "price": 159.99,
+      "price": 144.99,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -349,14 +368,17 @@
       "image": "https://media.s-bol.com/7wP3rJPVjpJO/9J6ogY/524x840.jpg",
       "ph": {
         "2026-12-12": 159.99,
-        "2026-12-13": 159.99
+        "2026-12-13": 159.99,
+        "2026-12-14": 144.99
       },
-      "low_price": 159.99,
+      "low_price": 144.99,
       "ph_ean": "8718001908929",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2026-12-14",
       "rating": 4.5,
-      "synced": "2026-12-13"
+      "synced": "2026-12-14",
+      "prev_price": 159.99,
+      "prev_date": "2026-12-13"
     },
     {
       "brand": "Dimplex",
@@ -391,19 +413,20 @@
       "image": "https://media.s-bol.com/m354nPwRZZP9/oQ2Zn7X/550x677.jpg",
       "ph": {
         "2026-12-12": 129.0,
-        "2026-12-13": 129.0
+        "2026-12-13": 129.0,
+        "2026-12-14": 129.0
       },
       "low_price": 129.0,
       "ph_ean": "5011139061478",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13",
+      "levering_check": "2026-12-14",
       "rating": 4.3,
-      "synced": "2026-12-13"
+      "synced": "2026-12-14"
     },
     {
       "brand": "Auronic",
       "name": "Sfeerhaard 2000W",
-      "price": 89.99,
+      "price": 82.49,
       "score": 8.0,
       "label": null,
       "reviews": "bol-score 4,4 van 5",
@@ -433,14 +456,17 @@
       "image": "https://media.s-bol.com/m6Zp2OnmBDNE/jW7pWB/550x628.jpg",
       "ph": {
         "2026-12-12": 89.99,
-        "2026-12-13": 89.99
+        "2026-12-13": 89.99,
+        "2026-12-14": 82.49
       },
-      "low_price": 89.99,
+      "low_price": 82.49,
       "ph_ean": "8720195254430",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13",
+      "levering_check": "2026-12-14",
       "rating": 4.4,
-      "synced": "2026-12-13"
+      "synced": "2026-12-14",
+      "prev_price": 89.99,
+      "prev_date": "2026-12-13"
     }
   ],
   "guide": [

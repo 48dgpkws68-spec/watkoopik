@@ -30,7 +30,7 @@
     {
       "brand": "Black Box Trees",
       "name": "Charlton smal 155 cm",
-      "price": 38.67,
+      "price": 35.63,
       "score": 9.2,
       "label": "Beste keuze",
       "reviews": "bol-score 5,0 van 5",
@@ -64,16 +64,17 @@
         "2026-12-10": 37.3,
         "2026-12-11": 38.5,
         "2026-12-12": 36.22,
-        "2026-12-13": 38.67
+        "2026-12-13": 38.67,
+        "2026-12-14": 35.63
       },
       "low_price": 34.37,
       "ph_ean": "8720967840205",
       "rating": 5.0,
-      "synced": "2026-12-13",
-      "prev_price": 36.22,
-      "prev_date": "2026-12-12",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13"
+      "synced": "2026-12-14",
+      "prev_price": 38.67,
+      "prev_date": "2026-12-13",
+      "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Treb",
@@ -112,14 +113,15 @@
         "2026-12-10": 25.5,
         "2026-12-11": 25.5,
         "2026-12-12": 25.5,
-        "2026-12-13": 25.5
+        "2026-12-13": 25.5,
+        "2026-12-14": 25.5
       },
       "low_price": 25.5,
       "ph_ean": "8718533070828",
       "rating": 4.7,
-      "synced": "2026-12-13",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13"
+      "synced": "2026-12-14",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "HOOMstyle",
@@ -161,9 +163,9 @@
       "low_price": 105.0,
       "ph_ean": "8720955640930",
       "rating": 4.2,
-      "synced": "2026-12-13",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13"
+      "synced": "2026-12-14",
+      "levering": "",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Triumph Tree",
@@ -201,16 +203,17 @@
         "2026-12-10": 110.0,
         "2026-12-11": 107.99,
         "2026-12-12": 107.99,
-        "2026-12-13": 107.95
+        "2026-12-13": 107.95,
+        "2026-12-14": 107.95
       },
       "low_price": 107.95,
       "ph_ean": "8712799685215",
       "rating": 4.5,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "prev_price": 107.99,
       "prev_date": "2026-12-12",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13"
+      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Black Box Trees",
@@ -245,14 +248,15 @@
       "image": "https://media.s-bol.com/W4yqBlEjoqGE/NLRX2Xm/260x840.jpg",
       "ph": {
         "2026-12-12": 41.95,
-        "2026-12-13": 41.95
+        "2026-12-13": 41.95,
+        "2026-12-14": 41.95
       },
       "low_price": 41.95,
       "ph_ean": "8720983042850",
       "levering": "Uiterlijk 16 december in huis",
-      "levering_check": "2026-12-13",
+      "levering_check": "2026-12-14",
       "rating": 4.0,
-      "synced": "2026-12-13"
+      "synced": "2026-12-14"
     },
     {
       "brand": "Cheqo",
@@ -290,13 +294,14 @@
         "2026-12-10": 64.99,
         "2026-12-11": 64.99,
         "2026-12-12": 64.99,
-        "2026-12-13": 64.99
+        "2026-12-13": 64.99,
+        "2026-12-14": 64.99
       },
       "low_price": 64.99,
       "ph_ean": "8721458035360",
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "Uiterlijk 16 december in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Everlands",
@@ -334,19 +339,20 @@
         "2026-12-10": 35.99,
         "2026-12-11": 35.99,
         "2026-12-12": 35.99,
-        "2026-12-13": 35.99
+        "2026-12-13": 35.99,
+        "2026-12-14": 35.99
       },
       "low_price": 35.99,
       "ph_ean": "8718533661361",
       "rating": 5.0,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "Uiterlijk 16 december in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Black Box Trees",
       "name": "Charlton smal met sneeuw 155 cm",
-      "price": 37.65,
+      "price": 38.36,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -379,16 +385,17 @@
         "2026-12-10": 37.16,
         "2026-12-11": 36.97,
         "2026-12-12": 36.87,
-        "2026-12-13": 37.65
+        "2026-12-13": 37.65,
+        "2026-12-14": 38.36
       },
       "low_price": 36.87,
       "ph_ean": "8720967840304",
       "rating": 4.5,
-      "synced": "2026-12-13",
-      "prev_price": 36.87,
-      "prev_date": "2026-12-12",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13"
+      "synced": "2026-12-14",
+      "prev_price": 37.65,
+      "prev_date": "2026-12-13",
+      "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "COSTWAY",
@@ -426,14 +433,15 @@
         "2026-12-10": 58.49,
         "2026-12-11": 58.49,
         "2026-12-12": 58.49,
-        "2026-12-13": 58.49
+        "2026-12-13": 58.49,
+        "2026-12-14": 58.49
       },
       "low_price": 58.49,
       "ph_ean": "0602226142344",
       "rating": 3.4,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "Uiterlijk 21 december in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Spar SLIM",
@@ -472,13 +480,14 @@
         "2026-12-10": 82.99,
         "2026-12-11": 82.99,
         "2026-12-12": 82.99,
-        "2026-12-13": 82.99
+        "2026-12-13": 82.99,
+        "2026-12-14": 82.99
       },
       "low_price": 82.99,
       "ph_ean": "5906599647679",
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "Uiterlijk 21 december in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     }
   ],
   "guide": [

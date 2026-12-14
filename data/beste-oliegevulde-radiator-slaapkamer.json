@@ -24,7 +24,7 @@
     {
       "brand": "Mill",
       "name": "AB-H1500DN Design Olieradiator",
-      "price": 259.0,
+      "price": 251.0,
       "score": 9.2,
       "label": "Beste keuze",
       "reviews": "bol-score 4,4 van 5",
@@ -55,14 +55,17 @@
         "2026-12-10": 259.0,
         "2026-12-11": 259.0,
         "2026-12-12": 259.0,
-        "2026-12-13": 259.0
+        "2026-12-13": 259.0,
+        "2026-12-14": 251.0
       },
-      "low_price": 259.0,
+      "low_price": 251.0,
       "ph_ean": "7090019821539",
       "rating": 4.4,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14",
+      "prev_price": 259.0,
+      "prev_date": "2026-12-13"
     },
     {
       "brand": "Duux",
@@ -98,14 +101,15 @@
         "2026-12-10": 219.99,
         "2026-12-11": 219.99,
         "2026-12-12": 219.99,
-        "2026-12-13": 219.99
+        "2026-12-13": 219.99,
+        "2026-12-14": 219.99
       },
       "low_price": 219.99,
       "ph_ean": "8716164989038",
       "rating": 4.1,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "Uiterlijk 16 december in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Auronic",
@@ -141,16 +145,17 @@
         "2026-12-10": 79.99,
         "2026-12-11": 74.99,
         "2026-12-12": 74.99,
-        "2026-12-13": 74.99
+        "2026-12-13": 74.99,
+        "2026-12-14": 74.99
       },
       "low_price": 74.99,
       "ph_ean": "8720195259404",
       "rating": 4.5,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "prev_price": 79.99,
       "prev_date": "2026-12-11",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Aigostar",
@@ -186,14 +191,15 @@
         "2026-12-10": 105.99,
         "2026-12-11": 105.99,
         "2026-12-12": 105.99,
-        "2026-12-13": 105.99
+        "2026-12-13": 105.99,
+        "2026-12-14": 105.99
       },
       "low_price": 105.99,
       "ph_ean": "8433325430368",
       "rating": 4.6,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Erikssøn",
@@ -229,19 +235,20 @@
         "2026-12-10": 84.99,
         "2026-12-11": 84.99,
         "2026-12-12": 84.99,
-        "2026-12-13": 84.99
+        "2026-12-13": 84.99,
+        "2026-12-14": 84.99
       },
       "low_price": 84.99,
       "ph_ean": "8721325170804",
       "rating": 5.0,
-      "synced": "2026-12-13",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13"
+      "synced": "2026-12-14",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Auronic",
       "name": "Olieradiator 1500 W",
-      "price": 74.99,
+      "price": 71.99,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -272,14 +279,17 @@
         "2026-12-10": 74.99,
         "2026-12-11": 74.99,
         "2026-12-12": 74.99,
-        "2026-12-13": 74.99
+        "2026-12-13": 74.99,
+        "2026-12-14": 71.99
       },
-      "low_price": 74.99,
+      "low_price": 71.99,
       "ph_ean": "8720195258599",
       "rating": 4.3,
-      "synced": "2026-12-13",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13"
+      "synced": "2026-12-14",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2026-12-14",
+      "prev_price": 74.99,
+      "prev_date": "2026-12-13"
     },
     {
       "brand": "Evolar",
@@ -315,14 +325,15 @@
         "2026-12-10": 74.95,
         "2026-12-11": 74.95,
         "2026-12-12": 74.95,
-        "2026-12-13": 74.95
+        "2026-12-13": 74.95,
+        "2026-12-14": 74.95
       },
       "low_price": 74.95,
       "ph_ean": "8721667200207",
       "rating": 4.0,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "Uiterlijk 17 december in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Kumtel",
@@ -357,19 +368,20 @@
         "2026-12-10": 71.89,
         "2026-12-11": 71.89,
         "2026-12-12": 71.89,
-        "2026-12-13": 71.89
+        "2026-12-13": 71.89,
+        "2026-12-14": 71.89
       },
       "low_price": 71.89,
       "ph_ean": "8694740507107",
       "rating": 4.5,
-      "synced": "2026-12-13",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, donderdag in huis",
-      "levering_check": "2026-12-13"
+      "synced": "2026-12-14",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, donderdag in huis",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Tristar",
       "name": "KA-5377 Oliegevulde Radiator 1500 W",
-      "price": 54.99,
+      "price": 46.24,
       "score": 8.0,
       "label": null,
       "reviews": "bol-score 4,1 van 5",
@@ -400,14 +412,17 @@
         "2026-12-10": 54.99,
         "2026-12-11": 54.99,
         "2026-12-12": 54.99,
-        "2026-12-13": 54.99
+        "2026-12-13": 54.99,
+        "2026-12-14": 46.24
       },
-      "low_price": 54.99,
+      "low_price": 46.24,
       "ph_ean": "8711658522425",
       "rating": 4.1,
-      "synced": "2026-12-13",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13"
+      "synced": "2026-12-14",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2026-12-14",
+      "prev_price": 54.99,
+      "prev_date": "2026-12-13"
     },
     {
       "brand": "Blaupunkt",
@@ -443,14 +458,15 @@
         "2026-12-10": 74.95,
         "2026-12-11": 74.95,
         "2026-12-12": 74.95,
-        "2026-12-13": 74.95
+        "2026-12-13": 74.95,
+        "2026-12-14": 74.95
       },
       "low_price": 74.95,
       "ph_ean": "5901750504662",
       "rating": 3.4,
-      "synced": "2026-12-13",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13"
+      "synced": "2026-12-14",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-14"
     }
   ],
   "guide": [

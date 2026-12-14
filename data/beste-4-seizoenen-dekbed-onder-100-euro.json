@@ -34,7 +34,7 @@
     {
       "brand": "Avenue",
       "name": "Geavanceerd 4 Seizoenen Dekbed 240x220",
-      "price": 59.95,
+      "price": 75.0,
       "score": 9.2,
       "label": "Beste keuze",
       "reviews": "bol-score 4,7 van 5",
@@ -79,21 +79,22 @@
         "2026-12-10": 75.0,
         "2026-12-11": 75.0,
         "2026-12-12": 75.0,
-        "2026-12-13": 59.95
+        "2026-12-13": 59.95,
+        "2026-12-14": 75.0
       },
       "low_price": 59.95,
       "ph_ean": "8720618169952",
       "rating": 4.7,
-      "synced": "2026-12-13",
-      "prev_price": 75.0,
-      "prev_date": "2026-12-12",
+      "synced": "2026-12-14",
+      "prev_price": 59.95,
+      "prev_date": "2026-12-13",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Slaapspeciaal",
       "name": "Climate Control 4-Seizoenen Dekbed 240x220",
-      "price": 59.99,
+      "price": 79.0,
       "score": 9.0,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,7 van 5",
@@ -136,16 +137,17 @@
         "2026-12-10": 79.0,
         "2026-12-11": 79.0,
         "2026-12-12": 79.0,
-        "2026-12-13": 59.99
+        "2026-12-13": 59.99,
+        "2026-12-14": 79.0
       },
       "low_price": 59.99,
       "ph_ean": "8719425809946",
       "rating": 4.7,
-      "synced": "2026-12-13",
-      "prev_price": 79.0,
-      "prev_date": "2026-12-12",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13"
+      "synced": "2026-12-14",
+      "prev_price": 59.99,
+      "prev_date": "2026-12-13",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Homescapes",
@@ -196,19 +198,20 @@
         "2026-12-10": 96.99,
         "2026-12-11": 96.99,
         "2026-12-12": 96.99,
-        "2026-12-13": 96.99
+        "2026-12-13": 96.99,
+        "2026-12-14": 96.99
       },
       "low_price": 96.99,
       "ph_ean": "5055967420939",
       "rating": 5.0,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "Uiterlijk 17 december in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Fabiola",
       "name": "Oostenrijks Halfdons 4-Seizoenen Dekbed 140x200",
-      "price": 79.95,
+      "price": 99.0,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -254,21 +257,22 @@
         "2026-12-10": 99.0,
         "2026-12-11": 99.0,
         "2026-12-12": 99.0,
-        "2026-12-13": 79.95
+        "2026-12-13": 79.95,
+        "2026-12-14": 99.0
       },
       "low_price": 79.0,
       "ph_ean": "8720618169693",
       "rating": 4.7,
-      "synced": "2026-12-13",
-      "prev_price": 99.0,
-      "prev_date": "2026-12-12",
+      "synced": "2026-12-14",
+      "prev_price": 79.95,
+      "prev_date": "2026-12-13",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Swedish Sky",
       "name": "Luxe Non-Allergisch 4-Seizoenen Dekbed Holle Vezel 140x200",
-      "price": 74.95,
+      "price": 89.0,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -313,16 +317,17 @@
         "2026-12-10": 89.0,
         "2026-12-11": 89.0,
         "2026-12-12": 89.0,
-        "2026-12-13": 74.95
+        "2026-12-13": 74.95,
+        "2026-12-14": 89.0
       },
       "low_price": 74.95,
       "ph_ean": "6017410684663",
       "rating": 4.7,
-      "synced": "2026-12-13",
-      "prev_price": 89.0,
-      "prev_date": "2026-12-12",
+      "synced": "2026-12-14",
+      "prev_price": 74.95,
+      "prev_date": "2026-12-13",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Ten Cate",
@@ -371,16 +376,17 @@
         "2026-12-10": 49.95,
         "2026-12-11": 43.99,
         "2026-12-12": 43.99,
-        "2026-12-13": 43.99
+        "2026-12-13": 43.99,
+        "2026-12-14": 43.99
       },
       "low_price": 43.99,
       "ph_ean": "8718734728399",
       "rating": 4.6,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "prev_price": 49.95,
       "prev_date": "2026-12-10",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13"
+      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Texels Comfort",
@@ -431,14 +437,15 @@
         "2026-12-10": 89.95,
         "2026-12-11": 89.95,
         "2026-12-12": 89.95,
-        "2026-12-13": 89.95
+        "2026-12-13": 89.95,
+        "2026-12-14": 89.95
       },
       "low_price": 89.95,
       "ph_ean": "8721067012004",
       "rating": 5.0,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "Uiterlijk 16 december in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Cotton Comfort",
@@ -488,14 +495,15 @@
         "2026-12-10": 89.95,
         "2026-12-11": 89.95,
         "2026-12-12": 89.95,
-        "2026-12-13": 89.95
+        "2026-12-13": 89.95,
+        "2026-12-14": 89.95
       },
       "low_price": 89.95,
       "ph_ean": "3650489855492",
       "rating": 4.6,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "Uiterlijk 16 december in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "HUSH Living",
@@ -544,14 +552,15 @@
         "2026-12-10": 29.99,
         "2026-12-11": 29.99,
         "2026-12-12": 29.99,
-        "2026-12-13": 29.99
+        "2026-12-13": 29.99,
+        "2026-12-14": 29.99
       },
       "low_price": 29.99,
       "ph_ean": "8721339407606",
       "rating": 4.8,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "sleepling",
@@ -602,16 +611,17 @@
         "2026-12-10": 31.39,
         "2026-12-11": 31.39,
         "2026-12-12": 31.39,
-        "2026-12-13": 31.39
+        "2026-12-13": 31.39,
+        "2026-12-14": 31.39
       },
       "low_price": 28.87,
       "ph_ean": "4251342701728",
       "rating": 4.4,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "prev_price": 35.99,
       "prev_date": "2026-12-08",
-      "levering": "1 - 2 weken",
-      "levering_check": "2026-12-13"
+      "levering": "Uiterlijk 24 december in huis",
+      "levering_check": "2026-12-14"
     }
   ],
   "guide": [

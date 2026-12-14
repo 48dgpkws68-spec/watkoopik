@@ -98,16 +98,17 @@
         "2026-12-10": 214.38,
         "2026-12-11": 217.48,
         "2026-12-12": 218.28,
-        "2026-12-13": 219.0
+        "2026-12-13": 219.0,
+        "2026-12-14": 219.0
       },
       "low_price": 173.9,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "prev_price": 218.28,
       "prev_date": "2026-12-12",
       "ph_ean": "8713508773247",
       "rating": 4.3,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13"
+      "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Qlima",
@@ -143,19 +144,20 @@
       "ph": {
         "2026-12-11": 141.9,
         "2026-12-12": 141.9,
-        "2026-12-13": 141.9
+        "2026-12-13": 141.9,
+        "2026-12-14": 141.9
       },
       "low_price": 141.9,
       "ph_ean": "8713508783222",
       "rating": 4.5,
-      "synced": "2026-12-13",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13"
+      "synced": "2026-12-14",
+      "levering": "Op voorraad. Voor 16:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Auronic",
       "name": "Gaskachel Compact 4100W",
-      "price": 74.99,
+      "price": 69.99,
       "score": 9.0,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,5 van 5",
@@ -229,21 +231,22 @@
         "2026-12-10": 74.99,
         "2026-12-11": 74.99,
         "2026-12-12": 74.99,
-        "2026-12-13": 74.99
+        "2026-12-13": 74.99,
+        "2026-12-14": 69.99
       },
       "low_price": 64.99,
-      "synced": "2026-12-13",
-      "prev_price": 64.99,
-      "prev_date": "2026-12-11",
+      "synced": "2026-12-14",
+      "prev_price": 74.99,
+      "prev_date": "2026-12-13",
       "ph_ean": "8718001002924",
       "rating": 4.5,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Qlima",
       "name": "GH 8034 design gaskachel",
-      "price": 264.5,
+      "price": 269.0,
       "score": 8.9,
       "label": "Beste premium",
       "reviews": "bol-score 4,3 van 5",
@@ -317,21 +320,22 @@
         "2026-12-10": 264.3,
         "2026-12-11": 269.0,
         "2026-12-12": 260.7,
-        "2026-12-13": 264.5
+        "2026-12-13": 264.5,
+        "2026-12-14": 269.0
       },
       "low_price": 260.7,
-      "synced": "2026-12-13",
-      "prev_price": 260.7,
-      "prev_date": "2026-12-12",
+      "synced": "2026-12-14",
+      "prev_price": 264.5,
+      "prev_date": "2026-12-13",
       "ph_ean": "8713508782034",
       "rating": 4.3,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13"
+      "levering": "Op voorraad. Voor 16:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "KESSER",
       "name": "Gaskachel keramisch 4200 W",
-      "price": 119.69,
+      "price": 116.69,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 3,0 van 5",
@@ -383,16 +387,17 @@
         "2026-12-10": 119.69,
         "2026-12-11": 119.69,
         "2026-12-12": 119.69,
-        "2026-12-13": 119.69
+        "2026-12-13": 119.69,
+        "2026-12-14": 116.69
       },
-      "low_price": 119.69,
+      "low_price": 116.69,
       "ph_ean": "4255598300995",
       "rating": 3.0,
-      "synced": "2026-12-13",
-      "prev_price": 122.8,
-      "prev_date": "2026-11-29",
+      "synced": "2026-12-14",
+      "prev_price": 119.69,
+      "prev_date": "2026-12-13",
       "levering": "Uiterlijk 24 december in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "SMH LINE",
@@ -429,14 +434,15 @@
       "ph": {
         "2026-12-11": 160.0,
         "2026-12-12": 160.0,
-        "2026-12-13": 160.0
+        "2026-12-13": 160.0,
+        "2026-12-14": 160.0
       },
       "low_price": 160.0,
       "ph_ean": "8721321961161",
       "rating": 4.5,
-      "synced": "2026-12-13",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13"
+      "synced": "2026-12-14",
+      "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Eurocatch",
@@ -515,16 +521,17 @@
         "2026-12-10": 109.99,
         "2026-12-11": 109.99,
         "2026-12-12": 109.99,
-        "2026-12-13": 109.99
+        "2026-12-13": 109.99,
+        "2026-12-14": 109.99
       },
       "low_price": 94.99,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "ph_ean": "8720986647762",
       "prev_price": 99.99,
       "prev_date": "2026-11-30",
       "rating": 4.4,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "MW Tools",
@@ -603,15 +610,16 @@
         "2026-12-10": 82.0,
         "2026-12-11": 82.0,
         "2026-12-12": 82.0,
-        "2026-12-13": 82.0
+        "2026-12-13": 82.0,
+        "2026-12-14": 82.0
       },
       "low_price": 82.0,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "ph_ean": "5400978057016",
       "prev_price": 92.0,
       "prev_date": "2026-12-03",
       "levering": "Uiterlijk 21 december in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "HotSpot",
@@ -691,16 +699,17 @@
         "2026-12-10": 149.95,
         "2026-12-11": 149.95,
         "2026-12-12": 149.95,
-        "2026-12-13": 149.95
+        "2026-12-13": 149.95,
+        "2026-12-14": 149.95
       },
       "low_price": 128.95,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "prev_price": 174.95,
       "prev_date": "2026-12-09",
       "ph_ean": "8721447050534",
       "rating": 4.0,
       "levering": "Uiterlijk 17 december in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Manhattan",
@@ -768,14 +777,15 @@
         "2026-12-10": 299.0,
         "2026-12-11": 299.0,
         "2026-12-12": 299.0,
-        "2026-12-13": 299.0
+        "2026-12-13": 299.0,
+        "2026-12-14": 299.0
       },
       "low_price": 299.0,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "ph_ean": "7435112679647",
       "rating": 4.4,
       "levering": "Uiterlijk 17 december in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     }
   ],
   "guide": [

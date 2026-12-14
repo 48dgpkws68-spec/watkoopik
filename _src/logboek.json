@@ -329,14 +329,24 @@
     "paar": true,
     "waarom": "niet meer leverbaar bij bol",
     "bron": "data"
+   },
+   {
+    "d": "2026-12-13",
+    "t": "vervangen",
+    "uit": "LG C5 OLED65C54LA",
+    "in": "LG G5 OLED65G55LW",
+    "plek": 1,
+    "paar": true,
+    "waarom": "niet meer leverbaar bij bol in 65 inch",
+    "bron": "data"
    }
   ],
-  "_tot": "80ea91a56599208f3e526a6a73e18b9e323f0076",
+  "_tot": "c837d46ae4b948face7507394aabd58088943be7",
   "_ps": [
    {
     "brand": "LG",
-    "name": "C5 OLED65C54LA",
-    "ean": "8806096362426"
+    "name": "G5 OLED65G55LW",
+    "ean": "8806096363706"
    },
    {
     "brand": "Samsung",
@@ -2012,7 +2022,7 @@
     "bron": "data"
    }
   ],
-  "_tot": "80ea91a56599208f3e526a6a73e18b9e323f0076",
+  "_tot": "c837d46ae4b948face7507394aabd58088943be7",
   "_ps": [
    {
     "brand": "Samsung",

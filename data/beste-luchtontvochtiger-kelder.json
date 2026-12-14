@@ -53,19 +53,20 @@
       "ph": {
         "2026-12-11": 169.99,
         "2026-12-12": 169.99,
-        "2026-12-13": 169.99
+        "2026-12-13": 169.99,
+        "2026-12-14": 169.99
       },
       "low_price": 169.99,
       "ph_ean": "4052138007129",
       "rating": 4.5,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "Uiterlijk 17 december in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Pro Breeze",
       "name": "Smart 30L",
-      "price": 185.24,
+      "price": 229.99,
       "score": 8.9,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 5,0 van 5",
@@ -95,19 +96,22 @@
       "ph": {
         "2026-12-11": 185.24,
         "2026-12-12": 185.24,
-        "2026-12-13": 185.24
+        "2026-12-13": 185.24,
+        "2026-12-14": 229.99
       },
       "low_price": 185.24,
       "ph_ean": "5060596024472",
       "rating": 5.0,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14",
+      "prev_price": 185.24,
+      "prev_date": "2026-12-13"
     },
     {
       "brand": "Eurom",
       "name": "DryBest 30 WiFi",
-      "price": 319.8,
+      "price": 324.0,
       "score": 9.1,
       "label": "Beste premium",
       "reviews": "bol-score 4,6 van 5",
@@ -137,16 +141,17 @@
       "ph": {
         "2026-12-11": 314.4,
         "2026-12-12": 316.1,
-        "2026-12-13": 319.8
+        "2026-12-13": 319.8,
+        "2026-12-14": 324.0
       },
       "low_price": 312.3,
       "ph_ean": "8713415371086",
       "rating": 4.6,
-      "synced": "2026-12-13",
-      "prev_price": 316.1,
-      "prev_date": "2026-12-12",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13"
+      "synced": "2026-12-14",
+      "prev_price": 319.8,
+      "prev_date": "2026-12-13",
+      "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Duux",
@@ -180,14 +185,15 @@
       "ph": {
         "2026-12-11": 376.0,
         "2026-12-12": 376.0,
-        "2026-12-13": 376.0
+        "2026-12-13": 376.0,
+        "2026-12-14": 376.0
       },
       "low_price": 376.0,
       "ph_ean": "8716164987485",
       "rating": 4.3,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Trotec",
@@ -221,14 +227,15 @@
       "ph": {
         "2026-12-11": 187.99,
         "2026-12-12": 187.99,
-        "2026-12-13": 187.99
+        "2026-12-13": 187.99,
+        "2026-12-14": 187.99
       },
       "low_price": 187.99,
       "ph_ean": "4052138015117",
       "rating": 4.8,
-      "synced": "2026-12-13",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13"
+      "synced": "2026-12-14",
+      "levering": "Op voorraad. Voor 20:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Trotec",
@@ -262,14 +269,15 @@
       "ph": {
         "2026-12-11": 204.99,
         "2026-12-12": 204.99,
-        "2026-12-13": 204.99
+        "2026-12-13": 204.99,
+        "2026-12-14": 204.99
       },
       "low_price": 204.99,
       "ph_ean": "4052138199862",
       "rating": 5.0,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "Uiterlijk 17 december in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Erikssøn",
@@ -303,19 +311,20 @@
       "ph": {
         "2026-12-11": 189.99,
         "2026-12-12": 189.99,
-        "2026-12-13": 189.99
+        "2026-12-13": 189.99,
+        "2026-12-14": 189.99
       },
       "low_price": 189.99,
       "ph_ean": "8720828027806",
       "rating": 4.6,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Pro Breeze",
       "name": "OmniDry 20L",
-      "price": 185.36,
+      "price": 229.99,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -344,14 +353,17 @@
       "ph": {
         "2026-12-11": 185.36,
         "2026-12-12": 185.36,
-        "2026-12-13": 185.36
+        "2026-12-13": 185.36,
+        "2026-12-14": 229.99
       },
       "low_price": 185.36,
       "ph_ean": "5060596026124",
       "rating": 4.5,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14",
+      "prev_price": 185.36,
+      "prev_date": "2026-12-13"
     },
     {
       "brand": "Hexwelt",
@@ -385,14 +397,15 @@
       "ph": {
         "2026-12-11": 349.99,
         "2026-12-12": 349.99,
-        "2026-12-13": 349.99
+        "2026-12-13": 349.99,
+        "2026-12-14": 349.99
       },
       "low_price": 349.99,
       "ph_ean": "5906765561938",
       "rating": 5.0,
-      "synced": "2026-12-13",
-      "levering": "1 - 2 weken",
-      "levering_check": "2026-12-13"
+      "synced": "2026-12-14",
+      "levering": "Uiterlijk 24 december in huis",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Dryconic",
@@ -426,13 +439,14 @@
       "ph": {
         "2026-12-11": 399.99,
         "2026-12-12": 399.99,
-        "2026-12-13": 399.99
+        "2026-12-13": 399.99,
+        "2026-12-14": 399.99
       },
       "low_price": 399.99,
       "ph_ean": "8721349501257",
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "Uiterlijk 21 december in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     }
   ],
   "guide": [

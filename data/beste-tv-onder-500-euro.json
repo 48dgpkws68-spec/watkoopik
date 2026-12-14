@@ -76,17 +76,18 @@
         "2026-12-10": 409.0,
         "2026-12-11": 409.0,
         "2026-12-12": 409.0,
-        "2026-12-13": 409.0
+        "2026-12-13": 409.0,
+        "2026-12-14": 409.0
       },
       "low_price": 399.0,
       "ph_ean": "8592344206115",
       "rating": 4.3,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "prev_price": 399.0,
       "prev_date": "2026-12-07",
       "label": "Beste keuze",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13"
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "CHiQ",
@@ -152,17 +153,18 @@
         "2026-12-10": 439.0,
         "2026-12-11": 439.0,
         "2026-12-12": 439.0,
-        "2026-12-13": 439.0
+        "2026-12-13": 439.0,
+        "2026-12-14": 439.0
       },
       "low_price": 409.0,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "ph_ean": "8592344205507",
       "rating": 4.8,
       "prev_price": 409.0,
       "prev_date": "2026-12-07",
       "label": "Beste premium",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13"
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Samsung",
@@ -198,7 +200,7 @@
       "low_price": 449.0,
       "ph_ean": "8806099133863",
       "rating": 4.7,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "ph": {
         "2026-12-03": 449.0,
         "2026-12-04": 449.0,
@@ -210,11 +212,12 @@
         "2026-12-10": 449.0,
         "2026-12-11": 449.0,
         "2026-12-12": 449.0,
-        "2026-12-13": 449.0
+        "2026-12-13": 449.0,
+        "2026-12-14": 449.0
       },
       "label": "Beste prijs-kwaliteit",
       "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Samsung",
@@ -265,15 +268,16 @@
         "2026-12-10": 349.0,
         "2026-12-11": 349.0,
         "2026-12-12": 349.0,
-        "2026-12-13": 349.0
+        "2026-12-13": 349.0,
+        "2026-12-14": 349.0
       },
       "low_price": 329.0,
       "ph_ean": "8806099138912",
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "prev_price": 329.0,
       "prev_date": "2026-11-30",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "LG",
@@ -309,7 +313,7 @@
       "low_price": 439.0,
       "ph_ean": "8806096340295",
       "rating": 4.4,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "ph": {
         "2026-12-03": 439.0,
         "2026-12-04": 439.0,
@@ -321,15 +325,16 @@
         "2026-12-10": 439.0,
         "2026-12-11": 439.0,
         "2026-12-12": 439.0,
-        "2026-12-13": 439.0
+        "2026-12-13": 439.0,
+        "2026-12-14": 439.0
       },
       "levering": "Uiterlijk 21 december in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Xiaomi",
       "name": "TV A Pro 2026 55 inch",
-      "price": 437.95,
+      "price": 468.18,
       "score": 8.4,
       "reviews": "bol-score 4,3 van 5",
       "oneliner": "55 inch QLED met Google TV en een 120 Hz-gamestand op 1080p.",
@@ -402,16 +407,17 @@
         "2026-12-10": 437.95,
         "2026-12-11": 437.95,
         "2026-12-12": 437.95,
-        "2026-12-13": 437.95
+        "2026-12-13": 437.95,
+        "2026-12-14": 468.18
       },
       "low_price": 437.95,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "ph_ean": "6941948705722",
       "rating": 4.3,
-      "prev_price": 447.99,
-      "prev_date": "2026-11-20",
-      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-13"
+      "prev_price": 437.95,
+      "prev_date": "2026-12-13",
+      "levering": "Uiterlijk 24 december in huis",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Samsung",
@@ -447,7 +453,7 @@
       "low_price": 399.0,
       "ph_ean": "8806099138974",
       "rating": 4.7,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "ph": {
         "2026-12-03": 399.0,
         "2026-12-04": 399.0,
@@ -459,10 +465,11 @@
         "2026-12-10": 399.0,
         "2026-12-11": 399.0,
         "2026-12-12": 399.0,
-        "2026-12-13": 399.0
+        "2026-12-13": 399.0,
+        "2026-12-14": 399.0
       },
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Sharp",
@@ -506,14 +513,15 @@
         "2026-12-10": 399.0,
         "2026-12-11": 399.0,
         "2026-12-12": 399.0,
-        "2026-12-13": 399.0
+        "2026-12-13": 399.0,
+        "2026-12-14": 399.0
       },
       "low_price": 399.0,
       "ph_ean": "5905683274401",
       "rating": 5.0,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "Uiterlijk 16 december in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Philips",
@@ -551,14 +559,15 @@
       "ph": {
         "2026-12-11": 313.0,
         "2026-12-12": 309.0,
-        "2026-12-13": 309.0
+        "2026-12-13": 309.0,
+        "2026-12-14": 309.0
       },
       "low_price": 309.0,
       "ph_ean": "8718863051603",
       "rating": 5.0,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13",
+      "levering_check": "2026-12-14",
       "prev_price": 313.0,
       "prev_date": "2026-12-11"
     }

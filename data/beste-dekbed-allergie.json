@@ -65,16 +65,17 @@
         "2026-12-10": 124.95,
         "2026-12-11": 124.95,
         "2026-12-12": 124.95,
-        "2026-12-13": 124.95
+        "2026-12-13": 124.95,
+        "2026-12-14": 124.95
       },
       "low_price": 99.95,
       "ph_ean": "8714736512769",
       "rating": 5.0,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "prev_price": 99.95,
       "prev_date": "2026-12-04",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13"
+      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Dekbed-Discounter",
@@ -119,18 +120,19 @@
         "2026-12-10": 84.99,
         "2026-12-11": 84.99,
         "2026-12-12": 84.99,
-        "2026-12-13": 84.99
+        "2026-12-13": 84.99,
+        "2026-12-14": 84.99
       },
       "low_price": 84.99,
       "ph_ean": "8720791010874",
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "Uiterlijk 16 december in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Polydaun",
       "name": "Elke Dekbed 4-Seizoenen 240x220",
-      "price": 269.75,
+      "price": 269.6,
       "score": 9.2,
       "label": "Beste premium",
       "reviews": "bol-score 4,7 van 5",
@@ -170,16 +172,17 @@
         "2026-12-10": 269.9,
         "2026-12-11": 269.85,
         "2026-12-12": 269.85,
-        "2026-12-13": 269.75
+        "2026-12-13": 269.75,
+        "2026-12-14": 269.6
       },
-      "low_price": 269.75,
+      "low_price": 269.6,
       "ph_ean": "8717874010050",
       "rating": 4.7,
-      "synced": "2026-12-13",
-      "prev_price": 269.85,
-      "prev_date": "2026-12-12",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13"
+      "synced": "2026-12-14",
+      "prev_price": 269.75,
+      "prev_date": "2026-12-13",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Litalente",
@@ -224,14 +227,15 @@
         "2026-12-10": 71.95,
         "2026-12-11": 71.95,
         "2026-12-12": 71.95,
-        "2026-12-13": 71.95
+        "2026-12-13": 71.95,
+        "2026-12-14": 71.95
       },
       "low_price": 71.95,
       "ph_ean": "8720279199633",
       "rating": 4.5,
-      "synced": "2026-12-13",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13"
+      "synced": "2026-12-14",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Mexx",
@@ -276,18 +280,19 @@
         "2026-12-10": 114.99,
         "2026-12-11": 114.99,
         "2026-12-12": 114.99,
-        "2026-12-13": 114.99
+        "2026-12-13": 114.99,
+        "2026-12-14": 114.99
       },
       "low_price": 114.99,
       "ph_ean": "6097534848820",
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "Uiterlijk 17 december in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Slaapspeciaal",
       "name": "Climate Control 4-Seizoenen Dekbed 240x220",
-      "price": 59.99,
+      "price": 79.0,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -325,21 +330,22 @@
         "2026-12-10": 79.0,
         "2026-12-11": 79.0,
         "2026-12-12": 79.0,
-        "2026-12-13": 59.99
+        "2026-12-13": 59.99,
+        "2026-12-14": 79.0
       },
       "low_price": 59.99,
       "ph_ean": "8719425809946",
       "rating": 4.7,
-      "synced": "2026-12-13",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13",
-      "prev_price": 79.0,
-      "prev_date": "2026-12-12"
+      "synced": "2026-12-14",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2026-12-14",
+      "prev_price": 59.99,
+      "prev_date": "2026-12-13"
     },
     {
       "brand": "Avenue",
       "name": "Geavanceerd 4 Seizoenen Dekbed 240x220",
-      "price": 59.95,
+      "price": 75.0,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -379,16 +385,17 @@
         "2026-12-10": 75.0,
         "2026-12-11": 75.0,
         "2026-12-12": 75.0,
-        "2026-12-13": 59.95
+        "2026-12-13": 59.95,
+        "2026-12-14": 75.0
       },
       "low_price": 59.95,
       "ph_ean": "8720618169952",
       "rating": 4.7,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13",
-      "prev_price": 75.0,
-      "prev_date": "2026-12-12"
+      "levering_check": "2026-12-14",
+      "prev_price": 59.95,
+      "prev_date": "2026-12-13"
     },
     {
       "brand": "BLANREVE",
@@ -424,18 +431,19 @@
       "ph": {
         "2026-12-11": 60.31,
         "2026-12-12": 60.31,
-        "2026-12-13": 60.31
+        "2026-12-13": 60.31,
+        "2026-12-14": 60.31
       },
       "low_price": 60.31,
       "ph_ean": "3245841739659",
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "Uiterlijk 21 december in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Slaapspeciaal",
       "name": "Essential White All Year Dekbed 200x200",
-      "price": 44.95,
+      "price": 49.95,
       "score": 8.1,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -475,16 +483,17 @@
         "2026-12-10": 44.95,
         "2026-12-11": 44.95,
         "2026-12-12": 44.95,
-        "2026-12-13": 44.95
+        "2026-12-13": 44.95,
+        "2026-12-14": 49.95
       },
       "low_price": 44.95,
       "ph_ean": "8719425800189",
       "rating": 4.7,
-      "synced": "2026-12-13",
-      "prev_price": 49.95,
-      "prev_date": "2026-12-07",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13"
+      "synced": "2026-12-14",
+      "prev_price": 44.95,
+      "prev_date": "2026-12-13",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Comfibeds",
@@ -529,16 +538,17 @@
         "2026-12-10": 39.99,
         "2026-12-11": 39.99,
         "2026-12-12": 39.99,
-        "2026-12-13": 39.99
+        "2026-12-13": 39.99,
+        "2026-12-14": 39.99
       },
       "low_price": 39.99,
       "ph_ean": "6090550149124",
       "rating": 4.3,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "prev_price": 42.9,
       "prev_date": "2026-12-05",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13"
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-14"
     }
   ],
   "guide": [

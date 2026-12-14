@@ -745,4 +745,5 @@ Elke avond kiest de verbeterronde 1 tot 3 verbeteringen op basis van Umami, Sear
 - Gedaan: LG C5 OLED65C54LA (geen 65 inch C5 meer bij bol) op nr. 1 in beste tv 65 inch vervangen door LG G5 OLED65G55LW (1699, bol-score 5,0); productblok, verdict, FAQ, kieshulp-blokken en wissels bijgewerkt, bol_sync en kies_prijs --fix. Verwacht: werkende koopknop op plek 1 in een veelgeklikte tv-gids in de kerstpiek.
 - Social: 8 van 8 top 5, 2 keer WORDT VERNIEUWD, geen herplan; contactbladen niet gemaakt.
 - Idee voor later: beste-oled-tv-65-inch heeft dezelfde dode LG C5 op nr. 1 (en G6 G69LS op nr. 9 zonder aanbod): G5 OLED65G56LS van nr. 3 naar nr. 1 of B4; prijsgrens 3 nalopen; Reviewclaims 31 met claim_check --fix.
+- Voorraad: check_stock (na de deploy klaar) gaf 25 producten zonder aanbod, 4 op plek 1; volgende ronde eerst die nr. 1's.
 - Voor Nick: niets.

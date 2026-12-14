@@ -63,9 +63,9 @@
       "low_price": 49.99,
       "ph_ean": "8712876105285",
       "rating": 4.6,
-      "synced": "2026-12-13",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13"
+      "synced": "2026-12-14",
+      "levering": "",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Tristar",
@@ -103,14 +103,15 @@
         "2026-12-10": 43.99,
         "2026-12-11": 43.99,
         "2026-12-12": 43.99,
-        "2026-12-13": 43.99
+        "2026-12-13": 43.99,
+        "2026-12-14": 43.99
       },
       "low_price": 43.99,
       "ph_ean": "8711387998416",
       "rating": 4.5,
-      "synced": "2026-12-13",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13"
+      "synced": "2026-12-14",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Princess",
@@ -148,14 +149,15 @@
         "2026-12-10": 44.99,
         "2026-12-11": 44.99,
         "2026-12-12": 44.99,
-        "2026-12-13": 44.99
+        "2026-12-13": 44.99,
+        "2026-12-14": 44.99
       },
       "low_price": 44.99,
       "ph_ean": "8712836998773",
       "rating": 4.5,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "KitchenBrothers",
@@ -193,14 +195,15 @@
         "2026-12-10": 49.99,
         "2026-12-11": 49.99,
         "2026-12-12": 49.99,
-        "2026-12-13": 49.99
+        "2026-12-13": 49.99,
+        "2026-12-14": 49.99
       },
       "low_price": 49.99,
       "ph_ean": "8720195254195",
       "rating": 4.5,
-      "synced": "2026-12-13",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13"
+      "synced": "2026-12-14",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Turbotronic",
@@ -237,19 +240,20 @@
         "2026-12-10": 49.95,
         "2026-12-11": 49.95,
         "2026-12-12": 49.95,
-        "2026-12-13": 49.95
+        "2026-12-13": 49.95,
+        "2026-12-14": 49.95
       },
       "low_price": 49.95,
       "ph_ean": "4260563038421",
       "rating": 4.3,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Princess",
       "name": "Digital Airfryer 182463 6L",
-      "price": 44.99,
+      "price": 54.99,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -281,14 +285,17 @@
         "2026-12-10": 44.99,
         "2026-12-11": 44.99,
         "2026-12-12": 44.99,
-        "2026-12-13": 44.99
+        "2026-12-13": 44.99,
+        "2026-12-14": 54.99
       },
       "low_price": 44.99,
       "ph_ean": "8712836994966",
       "rating": 4.5,
-      "synced": "2026-12-13",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13"
+      "synced": "2026-12-14",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2026-12-14",
+      "prev_price": 44.99,
+      "prev_date": "2026-12-13"
     },
     {
       "brand": "Princess",
@@ -325,14 +332,15 @@
         "2026-12-10": 42.99,
         "2026-12-11": 42.99,
         "2026-12-12": 42.99,
-        "2026-12-13": 42.99
+        "2026-12-13": 42.99,
+        "2026-12-14": 42.99
       },
       "low_price": 42.99,
       "ph_ean": "8713016099549",
       "rating": 4.5,
-      "synced": "2026-12-13",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13"
+      "synced": "2026-12-14",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Inventum",
@@ -373,9 +381,9 @@
       "low_price": 37.99,
       "ph_ean": "8712876105278",
       "rating": 4.5,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Tomado",
@@ -412,14 +420,15 @@
         "2026-12-10": 33.99,
         "2026-12-11": 33.99,
         "2026-12-12": 33.99,
-        "2026-12-13": 33.99
+        "2026-12-13": 33.99,
+        "2026-12-14": 33.99
       },
       "low_price": 33.99,
       "ph_ean": "8712876502428",
       "rating": 4.5,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "Uiterlijk 16 december in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Tristar",
@@ -456,14 +465,15 @@
         "2026-12-10": 28.99,
         "2026-12-11": 28.99,
         "2026-12-12": 28.99,
-        "2026-12-13": 28.99
+        "2026-12-13": 28.99,
+        "2026-12-14": 28.99
       },
       "low_price": 28.99,
       "ph_ean": "8712836988606",
       "rating": 4.7,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     }
   ],
   "guide": [

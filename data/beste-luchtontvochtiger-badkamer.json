@@ -61,9 +61,9 @@
       "low_price": 109.99,
       "ph_ean": "8438639001266",
       "rating": 4.7,
-      "synced": "2026-12-13",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13"
+      "synced": "2026-12-14",
+      "levering": "",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Auronic",
@@ -98,19 +98,20 @@
       "ph": {
         "2026-12-11": 124.99,
         "2026-12-12": 124.99,
-        "2026-12-13": 124.99
+        "2026-12-13": 124.99,
+        "2026-12-14": 124.99
       },
       "low_price": 124.99,
       "ph_ean": "8720195254744",
       "rating": 4.6,
-      "synced": "2026-12-13",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13"
+      "synced": "2026-12-14",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "LEENON",
       "name": "Luchtontvochtiger 10L",
-      "price": 89.99,
+      "price": 87.69,
       "score": 8.9,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,9 van 5",
@@ -140,19 +141,22 @@
       "ph": {
         "2026-12-11": 89.99,
         "2026-12-12": 89.99,
-        "2026-12-13": 89.99
+        "2026-12-13": 89.99,
+        "2026-12-14": 87.69
       },
-      "low_price": 89.99,
+      "low_price": 87.69,
       "ph_ean": "0788856597720",
       "rating": 4.9,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "Uiterlijk 21 december in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14",
+      "prev_price": 89.99,
+      "prev_date": "2026-12-13"
     },
     {
       "brand": "MeacoDry",
       "name": "Arete One 6L",
-      "price": 201.51,
+      "price": 222.0,
       "score": 8.8,
       "label": "Beste premium",
       "reviews": "bol-score 4,8 van 5",
@@ -182,16 +186,17 @@
       "ph": {
         "2026-12-11": 248.0,
         "2026-12-12": 248.0,
-        "2026-12-13": 201.51
+        "2026-12-13": 201.51,
+        "2026-12-14": 222.0
       },
       "low_price": 201.51,
       "ph_ean": "5060409605768",
       "rating": 4.8,
-      "synced": "2026-12-13",
-      "levering": "1 - 2 weken",
-      "levering_check": "2026-12-13",
-      "prev_price": 248.0,
-      "prev_date": "2026-12-12"
+      "synced": "2026-12-14",
+      "levering": "Uiterlijk 24 december in huis",
+      "levering_check": "2026-12-14",
+      "prev_price": 201.51,
+      "prev_date": "2026-12-13"
     },
     {
       "brand": "Tristar",
@@ -226,14 +231,15 @@
       "ph": {
         "2026-12-11": 89.99,
         "2026-12-12": 89.99,
-        "2026-12-13": 89.99
+        "2026-12-13": 89.99,
+        "2026-12-14": 89.99
       },
       "low_price": 89.99,
       "ph_ean": "8711658522593",
       "rating": 4.5,
-      "synced": "2026-12-13",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13"
+      "synced": "2026-12-14",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Erikssøn",
@@ -268,19 +274,20 @@
       "ph": {
         "2026-12-11": 139.99,
         "2026-12-12": 139.99,
-        "2026-12-13": 139.99
+        "2026-12-13": 139.99,
+        "2026-12-14": 139.99
       },
       "low_price": 139.99,
       "ph_ean": "8720828027219",
       "rating": 4.6,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Qlima",
       "name": "D 812 Smart",
-      "price": 189.99,
+      "price": 186.37,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -310,21 +317,22 @@
       "ph": {
         "2026-12-11": 189.99,
         "2026-12-12": 189.99,
-        "2026-12-13": 189.99
+        "2026-12-13": 189.99,
+        "2026-12-14": 186.37
       },
-      "low_price": 187.27,
+      "low_price": 186.37,
       "ph_ean": "8713508793023",
       "rating": 4.3,
-      "synced": "2026-12-13",
-      "prev_price": 187.27,
-      "prev_date": "2026-12-11",
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13"
+      "synced": "2026-12-14",
+      "prev_price": 189.99,
+      "prev_date": "2026-12-13",
+      "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Pro Breeze",
       "name": "OmniDry 20L",
-      "price": 185.36,
+      "price": 229.99,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -354,14 +362,17 @@
       "ph": {
         "2026-12-11": 185.36,
         "2026-12-12": 185.36,
-        "2026-12-13": 185.36
+        "2026-12-13": 185.36,
+        "2026-12-14": 229.99
       },
       "low_price": 185.36,
       "ph_ean": "5060596026124",
       "rating": 4.5,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14",
+      "prev_price": 185.36,
+      "prev_date": "2026-12-13"
     },
     {
       "brand": "Dynter",
@@ -396,19 +407,20 @@
       "ph": {
         "2026-12-11": 82.95,
         "2026-12-12": 82.95,
-        "2026-12-13": 82.95
+        "2026-12-13": 82.95,
+        "2026-12-14": 82.95
       },
       "low_price": 82.95,
       "ph_ean": "8721325892157",
       "rating": 4.6,
-      "synced": "2026-12-13",
-      "levering": "Uiterlijk 15 december in huis",
-      "levering_check": "2026-12-13"
+      "synced": "2026-12-14",
+      "levering": "Op voorraad. Voor 22:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "AtmosPure",
       "name": "AirDry Elite 16L",
-      "price": 139.99,
+      "price": 129.99,
       "score": 7.9,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -438,14 +450,17 @@
       "ph": {
         "2026-12-11": 139.99,
         "2026-12-12": 139.99,
-        "2026-12-13": 139.99
+        "2026-12-13": 139.99,
+        "2026-12-14": 129.99
       },
-      "low_price": 139.99,
+      "low_price": 129.99,
       "ph_ean": "8720892262844",
       "rating": 4.3,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14",
+      "prev_price": 139.99,
+      "prev_date": "2026-12-13"
     }
   ],
   "guide": [

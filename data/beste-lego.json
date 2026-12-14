@@ -85,21 +85,22 @@
         "2026-12-10": 44.99,
         "2026-12-11": 44.99,
         "2026-12-12": 51.16,
-        "2026-12-13": 44.99
+        "2026-12-13": 44.99,
+        "2026-12-14": 44.99
       },
       "low_price": 43.99,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "ph_ean": "5702017815206",
       "prev_price": 51.16,
       "prev_date": "2026-12-12",
       "rating": 4.7,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "LEGO",
       "name": "City Politiegevangeniseiland (60419)",
-      "price": 92.99,
+      "price": 94.0,
       "score": 9.2,
       "label": null,
       "reviews": "bol-score 4,9 van 5",
@@ -157,16 +158,17 @@
         "2026-12-09": 74.99,
         "2026-12-11": 96.99,
         "2026-12-12": 96.99,
-        "2026-12-13": 92.99
+        "2026-12-13": 92.99,
+        "2026-12-14": 94.0
       },
       "low_price": 62.99,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "ph_ean": "5702017583716",
       "rating": 4.9,
-      "prev_price": 96.99,
-      "prev_date": "2026-12-12",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13"
+      "prev_price": 92.99,
+      "prev_date": "2026-12-13",
+      "levering": "Uiterlijk 16 december in huis",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "LEGO",
@@ -231,16 +233,17 @@
         "2026-12-10": 35.59,
         "2026-12-11": 35.99,
         "2026-12-12": 35.99,
-        "2026-12-13": 35.99
+        "2026-12-13": 35.99,
+        "2026-12-14": 35.99
       },
       "low_price": 29.99,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "ph_ean": "5702015357197",
       "prev_price": 35.59,
       "prev_date": "2026-12-11",
       "rating": 4.7,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "LEGO",
@@ -287,16 +290,17 @@
         "2026-12-10": 80.98,
         "2026-12-11": 83.99,
         "2026-12-12": 83.99,
-        "2026-12-13": 83.99
+        "2026-12-13": 83.99,
+        "2026-12-14": 83.99
       },
       "low_price": 80.98,
       "ph_ean": "5702017822433",
       "rating": 4.7,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "prev_price": 80.98,
       "prev_date": "2026-12-10",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "LEGO",
@@ -361,16 +365,17 @@
         "2026-12-10": 33.99,
         "2026-12-11": 33.99,
         "2026-12-12": 33.99,
-        "2026-12-13": 33.99
+        "2026-12-13": 33.99,
+        "2026-12-14": 33.99
       },
       "low_price": 29.99,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "ph_ean": "5702017812847",
       "prev_price": 38.49,
       "prev_date": "2026-12-11",
       "rating": 4.9,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "LEGO",
@@ -405,14 +410,15 @@
       "ph": {
         "2026-12-11": 42.0,
         "2026-12-12": 42.0,
-        "2026-12-13": 42.0
+        "2026-12-13": 42.0,
+        "2026-12-14": 42.0
       },
       "low_price": 42.0,
       "ph_ean": "5702017584447",
       "rating": 5.0,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "LEGO",
@@ -479,13 +485,13 @@
         "2026-12-12": 52.95
       },
       "low_price": 37.99,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "ph_ean": "5702017424842",
       "rating": 4.8,
       "prev_price": 45.99,
       "prev_date": "2026-12-11",
       "levering": "",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "LEGO",
@@ -550,16 +556,17 @@
         "2026-12-10": 24.99,
         "2026-12-11": 20.99,
         "2026-12-12": 20.99,
-        "2026-12-13": 20.99
+        "2026-12-13": 20.99,
+        "2026-12-14": 20.99
       },
       "low_price": 19.99,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "ph_ean": "5702017815435",
       "prev_price": 24.99,
       "prev_date": "2026-12-11",
       "rating": 4.9,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "LEGO",
@@ -624,16 +631,17 @@
         "2026-12-10": 37.69,
         "2026-12-11": 39.99,
         "2026-12-12": 37.69,
-        "2026-12-13": 37.69
+        "2026-12-13": 37.69,
+        "2026-12-14": 37.69
       },
       "low_price": 37.69,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "prev_price": 39.99,
       "prev_date": "2026-12-11",
       "ph_ean": "5702017583518",
       "rating": 4.7,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13"
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "LEGO",
@@ -698,16 +706,17 @@
         "2026-12-10": 34.99,
         "2026-12-11": 33.74,
         "2026-12-12": 33.74,
-        "2026-12-13": 33.74
+        "2026-12-13": 33.74,
+        "2026-12-14": 33.74
       },
       "low_price": 33.74,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "prev_price": 34.99,
       "prev_date": "2026-12-10",
       "ph_ean": "5702016617757",
       "rating": 4.9,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     }
   ],
   "guide": [

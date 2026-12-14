@@ -33,7 +33,7 @@
     {
       "brand": "Auronic",
       "name": "Olieradiator 2000 W met thermostaat",
-      "price": 89.99,
+      "price": 84.99,
       "score": 9.2,
       "label": "Beste keuze",
       "reviews": "bol-score 4,3 van 5",
@@ -67,21 +67,22 @@
         "2026-12-10": 87.99,
         "2026-12-11": 89.99,
         "2026-12-12": 89.99,
-        "2026-12-13": 89.99
+        "2026-12-13": 89.99,
+        "2026-12-14": 84.99
       },
-      "low_price": 87.99,
+      "low_price": 84.99,
       "ph_ean": "8720195253853",
       "rating": 4.3,
-      "synced": "2026-12-13",
-      "prev_price": 87.99,
-      "prev_date": "2026-12-10",
+      "synced": "2026-12-14",
+      "prev_price": 89.99,
+      "prev_date": "2026-12-13",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Tristar",
       "name": "KA-5104 convectorkachel met timer",
-      "price": 38.99,
+      "price": 33.99,
       "score": 8.8,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,2 van 5",
@@ -114,19 +115,22 @@
         "2026-12-10": 38.99,
         "2026-12-11": 38.99,
         "2026-12-12": 38.99,
-        "2026-12-13": 38.99
+        "2026-12-13": 38.99,
+        "2026-12-14": 33.99
       },
-      "low_price": 38.99,
+      "low_price": 33.99,
       "ph_ean": "8711658523002",
       "rating": 4.2,
-      "synced": "2026-12-13",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13"
+      "synced": "2026-12-14",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2026-12-14",
+      "prev_price": 38.99,
+      "prev_date": "2026-12-13"
     },
     {
       "brand": "Dimplex",
       "name": "ECO Edge olievrije radiator 2400 W",
-      "price": 149.99,
+      "price": 119.99,
       "score": 9.0,
       "label": "Beste premium",
       "reviews": "bol-score 4,4 van 5",
@@ -160,19 +164,22 @@
         "2026-12-10": 149.99,
         "2026-12-11": 149.99,
         "2026-12-12": 149.99,
-        "2026-12-13": 149.99
+        "2026-12-13": 149.99,
+        "2026-12-14": 119.99
       },
-      "low_price": 149.99,
+      "low_price": 119.99,
       "ph_ean": "8716412237164",
       "rating": 4.4,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14",
+      "prev_price": 149.99,
+      "prev_date": "2026-12-13"
     },
     {
       "brand": "Princess",
       "name": "Keramische kachel 2200 W met oscillatie",
-      "price": 67.99,
+      "price": 59.99,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,1 van 5",
@@ -206,14 +213,17 @@
         "2026-12-10": 67.99,
         "2026-12-11": 67.99,
         "2026-12-12": 67.99,
-        "2026-12-13": 67.99
+        "2026-12-13": 67.99,
+        "2026-12-14": 59.99
       },
-      "low_price": 67.99,
+      "low_price": 59.99,
       "ph_ean": "8711658531762",
       "rating": 4.1,
-      "synced": "2026-12-13",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13"
+      "synced": "2026-12-14",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2026-12-14",
+      "prev_price": 67.99,
+      "prev_date": "2026-12-13"
     },
     {
       "brand": "VONROC",
@@ -252,19 +262,20 @@
         "2026-12-10": 79.95,
         "2026-12-11": 79.95,
         "2026-12-12": 79.95,
-        "2026-12-13": 79.95
+        "2026-12-13": 79.95,
+        "2026-12-14": 79.95
       },
       "low_price": 79.95,
       "ph_ean": "8717479101061",
       "rating": 4.5,
-      "synced": "2026-12-13",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13"
+      "synced": "2026-12-14",
+      "levering": "Op voorraad. Voor 20:30 uur besteld, morgen in huis",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Vivid Green",
       "name": "Keramische ventilatorkachel 1500 W",
-      "price": 39.99,
+      "price": 38.99,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,8 van 5",
@@ -297,14 +308,17 @@
         "2026-12-10": 39.99,
         "2026-12-11": 39.99,
         "2026-12-12": 39.99,
-        "2026-12-13": 39.99
+        "2026-12-13": 39.99,
+        "2026-12-14": 38.99
       },
-      "low_price": 39.99,
+      "low_price": 38.99,
       "ph_ean": "8720989002797",
       "rating": 4.8,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14",
+      "prev_price": 39.99,
+      "prev_date": "2026-12-13"
     },
     {
       "brand": "Duux",
@@ -342,14 +356,15 @@
         "2026-12-10": 94.95,
         "2026-12-11": 94.95,
         "2026-12-12": 94.95,
-        "2026-12-13": 94.95
+        "2026-12-13": 94.95,
+        "2026-12-14": 94.95
       },
       "low_price": 94.95,
       "ph_ean": "8716164992144",
       "rating": 3.6,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Emerio",
@@ -387,19 +402,20 @@
         "2026-12-10": 49.99,
         "2026-12-11": 49.99,
         "2026-12-12": 49.99,
-        "2026-12-13": 49.99
+        "2026-12-13": 49.99,
+        "2026-12-14": 49.99
       },
       "low_price": 49.99,
       "ph_ean": "7333282021726",
       "rating": 5.0,
-      "synced": "2026-12-13",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13"
+      "synced": "2026-12-14",
+      "levering": "Op voorraad. Voor 19:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Auronic",
       "name": "Slimme olieradiator 2200 W met display",
-      "price": 114.99,
+      "price": 109.99,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -433,21 +449,22 @@
         "2026-12-10": 109.99,
         "2026-12-11": 114.99,
         "2026-12-12": 114.99,
-        "2026-12-13": 114.99
+        "2026-12-13": 114.99,
+        "2026-12-14": 109.99
       },
       "low_price": 109.99,
       "ph_ean": "8718001003334",
       "rating": 4.3,
-      "synced": "2026-12-13",
-      "prev_price": 109.99,
-      "prev_date": "2026-12-11",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13"
+      "synced": "2026-12-14",
+      "prev_price": 114.99,
+      "prev_date": "2026-12-13",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Princess",
       "name": "Elektrische paneelverwarming 2000 W wifi",
-      "price": 94.99,
+      "price": 89.99,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 4,1 van 5",
@@ -480,14 +497,17 @@
         "2026-12-10": 94.99,
         "2026-12-11": 94.99,
         "2026-12-12": 94.99,
-        "2026-12-13": 94.99
+        "2026-12-13": 94.99,
+        "2026-12-14": 89.99
       },
-      "low_price": 94.99,
+      "low_price": 89.99,
       "ph_ean": "8711658531823",
       "rating": 4.1,
-      "synced": "2026-12-13",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13"
+      "synced": "2026-12-14",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2026-12-14",
+      "prev_price": 94.99,
+      "prev_date": "2026-12-13"
     }
   ],
   "guide": [

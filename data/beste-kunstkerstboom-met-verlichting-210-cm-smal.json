@@ -69,14 +69,14 @@
       "low_price": 194.03,
       "ph_ean": "8717931858052",
       "rating": 5.0,
-      "synced": "2026-12-13",
-      "levering": "Uiterlijk 16 december in huis",
-      "levering_check": "2026-12-13"
+      "synced": "2026-12-14",
+      "levering": "",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "vidaXL",
       "name": "Kunstkerstboom met verlichting en sneeuw smal 210 cm",
-      "price": 79.99,
+      "price": 52.99,
       "score": 8.9,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 5,0 van 5",
@@ -105,14 +105,18 @@
       "image": "https://media.s-bol.com/po5MJZWwzKMX/AX1wK3/250x200.jpg",
       "ph": {
         "2026-12-11": 79.99,
-        "2026-12-12": 79.99
+        "2026-12-12": 79.99,
+        "2026-12-13": 79.99,
+        "2026-12-14": 52.99
       },
-      "low_price": 79.99,
+      "low_price": 52.99,
       "ph_ean": "8720286498446",
       "rating": 5.0,
-      "synced": "2026-12-13",
-      "levering": "",
-      "levering_check": "2026-12-13"
+      "synced": "2026-12-14",
+      "levering": "Uiterlijk 21 december in huis",
+      "levering_check": "2026-12-14",
+      "prev_price": 79.99,
+      "prev_date": "2026-12-13"
     },
     {
       "brand": "Minnesota",
@@ -147,13 +151,14 @@
       "ph": {
         "2026-12-11": 219.0,
         "2026-12-12": 219.0,
-        "2026-12-13": 219.0
+        "2026-12-13": 219.0,
+        "2026-12-14": 219.0
       },
       "low_price": 219.0,
       "ph_ean": "8721632740547",
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "Uiterlijk 17 december in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "COSTWAY",
@@ -188,14 +193,15 @@
       "ph": {
         "2026-12-11": 70.46,
         "2026-12-12": 70.46,
-        "2026-12-13": 70.46
+        "2026-12-13": 70.46,
+        "2026-12-14": 70.46
       },
       "low_price": 70.46,
       "ph_ean": "0602226110053",
       "rating": 3.4,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "Uiterlijk 21 december in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "COSTWAY",
@@ -230,14 +236,15 @@
       "ph": {
         "2026-12-11": 76.87,
         "2026-12-12": 76.87,
-        "2026-12-13": 76.87
+        "2026-12-13": 76.87,
+        "2026-12-14": 76.87
       },
       "low_price": 76.87,
       "ph_ean": "0602226066282",
       "rating": 4.0,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "Uiterlijk 17 december in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Kerstboom",
@@ -272,19 +279,20 @@
       "ph": {
         "2026-12-11": 84.9,
         "2026-12-12": 84.9,
-        "2026-12-13": 84.9
+        "2026-12-13": 84.9,
+        "2026-12-14": 84.9
       },
       "low_price": 84.9,
       "ph_ean": "8720955365109",
       "rating": 4.4,
-      "synced": "2026-12-13",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13"
+      "synced": "2026-12-14",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "vidaXL",
       "name": "Smalle kunstkerstboom met kerstballen 210 cm 300 LED",
-      "price": 83.86,
+      "price": 86.99,
       "score": 8.3,
       "label": null,
       "reviews": "",
@@ -314,15 +322,16 @@
       "ph": {
         "2026-12-11": 80.99,
         "2026-12-12": 80.99,
-        "2026-12-13": 83.86
+        "2026-12-13": 83.86,
+        "2026-12-14": 86.99
       },
       "low_price": 80.99,
       "ph_ean": "8721567801337",
-      "synced": "2026-12-13",
-      "levering": "Uiterlijk 17 december in huis",
-      "levering_check": "2026-12-13",
-      "prev_price": 80.99,
-      "prev_date": "2026-12-12"
+      "synced": "2026-12-14",
+      "levering": "Uiterlijk 21 december in huis",
+      "levering_check": "2026-12-14",
+      "prev_price": 83.86,
+      "prev_date": "2026-12-13"
     },
     {
       "brand": "VHV",
@@ -357,13 +366,14 @@
       "ph": {
         "2026-12-11": 75.97,
         "2026-12-12": 75.97,
-        "2026-12-13": 75.97
+        "2026-12-13": 75.97,
+        "2026-12-14": 75.97
       },
       "low_price": 75.97,
       "ph_ean": "4071571439403",
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "Uiterlijk 21 december in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Kerstboom",
@@ -398,13 +408,14 @@
       "ph": {
         "2026-12-11": 104.8,
         "2026-12-12": 104.8,
-        "2026-12-13": 104.8
+        "2026-12-13": 104.8,
+        "2026-12-14": 104.8
       },
       "low_price": 104.8,
       "ph_ean": "6903015375740",
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "Uiterlijk 21 december in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Kerstboom",
@@ -439,13 +450,14 @@
       "ph": {
         "2026-12-11": 129.99,
         "2026-12-12": 129.99,
-        "2026-12-13": 129.99
+        "2026-12-13": 129.99,
+        "2026-12-14": 129.99
       },
       "low_price": 129.99,
       "ph_ean": "3773474542495",
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "Uiterlijk 17 december in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     }
   ],
   "guide": [

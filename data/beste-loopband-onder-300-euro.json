@@ -67,16 +67,17 @@
         "2026-12-10": 209.95,
         "2026-12-11": 199.95,
         "2026-12-12": 199.95,
-        "2026-12-13": 199.95
+        "2026-12-13": 199.95,
+        "2026-12-14": 199.95
       },
       "low_price": 199.95,
       "ph_ean": "8721022431680",
       "rating": 4.6,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "prev_price": 209.95,
       "prev_date": "2026-12-10",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13"
+      "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "TibaGoods",
@@ -113,16 +114,17 @@
         "2026-12-10": 189.99,
         "2026-12-11": 179.99,
         "2026-12-12": 179.99,
-        "2026-12-13": 179.99
+        "2026-12-13": 179.99,
+        "2026-12-14": 179.99
       },
       "low_price": 179.99,
       "ph_ean": "8721161060925",
       "rating": 4.5,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "prev_price": 189.99,
       "prev_date": "2026-12-10",
       "levering": "Uiterlijk 16 december in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Favy",
@@ -159,14 +161,15 @@
         "2026-12-10": 299.95,
         "2026-12-11": 299.95,
         "2026-12-12": 299.95,
-        "2026-12-13": 299.95
+        "2026-12-13": 299.95,
+        "2026-12-14": 299.95
       },
       "low_price": 299.95,
       "ph_ean": "8721249707223",
       "rating": 4.8,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "ROBORE",
@@ -203,14 +206,15 @@
         "2026-12-10": 289.0,
         "2026-12-11": 289.0,
         "2026-12-12": 289.0,
-        "2026-12-13": 289.0
+        "2026-12-13": 289.0,
+        "2026-12-14": 289.0
       },
       "low_price": 289.0,
       "ph_ean": "0733369170717",
       "rating": 4.4,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "Uiterlijk 21 december in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Stane",
@@ -247,16 +251,17 @@
         "2026-12-10": 173.95,
         "2026-12-11": 169.0,
         "2026-12-12": 169.0,
-        "2026-12-13": 169.0
+        "2026-12-13": 169.0,
+        "2026-12-14": 169.0
       },
       "low_price": 169.0,
       "ph_ean": "8720938925214",
       "rating": 4.6,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "prev_price": 173.95,
       "prev_date": "2026-12-10",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13"
+      "levering": "Op voorraad. Voor 14:30 uur besteld, morgen in huis",
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "TibaGoods",
@@ -293,19 +298,20 @@
         "2026-12-10": 219.99,
         "2026-12-11": 219.99,
         "2026-12-12": 219.99,
-        "2026-12-13": 219.99
+        "2026-12-13": 219.99,
+        "2026-12-14": 219.99
       },
       "low_price": 219.99,
       "ph_ean": "8721593124196",
       "rating": 4.5,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "Uiterlijk 17 december in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "Organess",
       "name": "Loopband 1 tot 12 km/u met Helling",
-      "price": 159.95,
+      "price": 151.95,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -337,19 +343,22 @@
         "2026-12-10": 159.95,
         "2026-12-11": 159.95,
         "2026-12-12": 159.95,
-        "2026-12-13": 159.95
+        "2026-12-13": 159.95,
+        "2026-12-14": 151.95
       },
-      "low_price": 159.95,
+      "low_price": 151.95,
       "ph_ean": "8721325623041",
       "rating": 4.6,
-      "synced": "2026-12-13",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-13"
+      "synced": "2026-12-14",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-14",
+      "prev_price": 159.95,
+      "prev_date": "2026-12-13"
     },
     {
       "brand": "Easystep",
       "name": "One Loopband met 10% Helling",
-      "price": 139.99,
+      "price": 149.99,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 4,4 van 5",
@@ -381,14 +390,17 @@
         "2026-12-10": 139.99,
         "2026-12-11": 139.99,
         "2026-12-12": 139.99,
-        "2026-12-13": 139.99
+        "2026-12-13": 139.99,
+        "2026-12-14": 149.99
       },
       "low_price": 139.99,
       "ph_ean": "8721325629586",
       "rating": 4.4,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14",
+      "prev_price": 139.99,
+      "prev_date": "2026-12-13"
     },
     {
       "brand": "Lion D'or",
@@ -425,21 +437,22 @@
         "2026-12-10": 134.99,
         "2026-12-11": 134.99,
         "2026-12-12": 129.99,
-        "2026-12-13": 129.99
+        "2026-12-13": 129.99,
+        "2026-12-14": 129.99
       },
       "low_price": 129.99,
       "ph_ean": "8721082506274",
       "rating": 4.6,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "prev_price": 134.99,
       "prev_date": "2026-12-11",
       "levering": "Uiterlijk 17 december in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14"
     },
     {
       "brand": "ROBORE",
       "name": "X5FD",
-      "price": 194.0,
+      "price": 199.0,
       "score": 8.0,
       "label": null,
       "reviews": "bol-score 4,4 van 5",
@@ -469,14 +482,17 @@
       "ph": {
         "2026-12-11": 194.0,
         "2026-12-12": 194.0,
-        "2026-12-13": 194.0
+        "2026-12-13": 194.0,
+        "2026-12-14": 199.0
       },
       "low_price": 194.0,
       "ph_ean": "5010065287617",
       "rating": 4.4,
-      "synced": "2026-12-13",
+      "synced": "2026-12-14",
       "levering": "Uiterlijk 21 december in huis",
-      "levering_check": "2026-12-13"
+      "levering_check": "2026-12-14",
+      "prev_price": 194.0,
+      "prev_date": "2026-12-13"
     }
   ],
   "guide": [
