@@ -3373,15 +3373,20 @@
     "paar": true,
     "waarom": "kwam boven de prijsgrens van deze gids",
     "bron": "data"
+   },
+   {
+    "d": "2026-12-14",
+    "t": "vervangen",
+    "uit": "Samsung Galaxy S23 FE 128GB",
+    "in": "Xiaomi Redmi Note 17 4/128GB",
+    "plek": 10,
+    "paar": true,
+    "waarom": "kwam boven de prijsgrens van deze gids",
+    "bron": "data"
    }
   ],
-  "_tot": "d8574ae39c33048ad8476c18452c771aed51a3d4",
+  "_tot": "e91dd0229be0c652f1d58d2dc57b3a306ea6e8df",
   "_ps": [
-   {
-    "brand": "Samsung",
-    "name": "Galaxy S23 FE 128GB",
-    "ean": "8806095137117"
-   },
    {
     "brand": "Google",
     "name": "Pixel 8a 128GB",
@@ -3426,6 +3431,11 @@
     "brand": "Samsung",
     "name": "Galaxy A17 5G 128GB",
     "ean": "8806097640257"
+   },
+   {
+    "brand": "Xiaomi",
+    "name": "Redmi Note 17 4/128GB",
+    "ean": "6939093006696"
    }
   ]
  }
