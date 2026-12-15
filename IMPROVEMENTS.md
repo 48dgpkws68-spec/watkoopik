@@ -768,3 +768,13 @@ Elke avond kiest de verbeterronde 1 tot 3 verbeteringen op basis van Umami, Sear
 - Niet gelukt: nog zonder aanbod op lagere plekken in deze gidsen: Pixel 9a (10) en Pixel 8a (5) in smartphone onder 400, Inventum GF351 en GF502 (9 en 10) in airfryer onder 50, Benza en Luca Lighting (8 en 9) in kerstboomverlichting 240, tweekleurige boom (10) in verlicht 210 smal. Motorola edge 70 fusion staat op 408 euro in smartphone onder 400.
 - Idee voor later: na kerst de kerstgidsen niet meer bijwerken; plek 2 tot 10 in de andere kerstboomgidsen; Reviewclaims met claim_check --fix.
 - Voor Nick: niets.
+
+## 2026-12-15 (avond)
+- Signalen: Umami 7 dagen 550 bezoekers (NL 456, BE 41), 1074 weergaven, bounce 40%, bronnen chatgpt.com 64, bing 8, google 1; 367 bol-kliks (podium 230, tabel 84, kort 47), 48 Coolblue, 41 Amazon.
+- Signalen: Search Console 28 dagen 7 klikken en 27 vertoningen (positie 12,2); 22 pagina's geindexeerd, 265 niet (174 gecrawld, 89 gevonden). bol-cijfers: niet automatisch beschikbaar.
+- Signalen: check_links 0 fout (3883 links), 0 producten zonder foto. Voorraadmeting 21:29: 145 van 3693 EAN's zonder aanbod (14:44 nog 163).
+- Gedaan: Hisense 55E7S (uitverkocht) uit vier tv-gidsen: onder 600 nr. 1 nu 55E7S PRO (top 8), QLED 55 nr. 2 nu CHiQ M55QN9G (top 9), gaming onder 500 nr. 3 en 55 inch onder 1000 nr. 9 nu CHiQ. Verouderde prijzen in die teksten gelijkgezet. Verwacht: werkende koopknoppen in de tv-gidsen.
+- Gedaan: Triumph Forest Frosted 215 (uitverkocht) uit drie kerstboomgidsen; in 210 cm en onder 200 euro nu de Slim Forest Frosted op 1, 210 cm onder 200 is een top 9. Spitsbergen Spruce in 240 cm (nr. 3) naar Everlands Norway Spruce. Flanellen dekbedovertrek nr. 1 naar de leverbare grijze uitvoering van hetzelfde overtrek (79,95).
+- Social: 8 van 8 top 5; 2 bladen bekeken. Fout gevonden: lange eerste regel en label BESTE PRIJS-KWALITEIT liepen van het scherm. Opgelost in reel2.py (backup .bak-20261215-hook), video 180 en 181 opnieuw gemaakt en nagekeken.
+- Idee voor later: nr. 1 zonder aanbod: TCL 65Q7D Pro (mini-led-tv, ook nr. 3 in qled-tv en qled-tv-65-inch) en Cybex Balios S Lux (kinderwagen, andere kleuren 749,95); LEGO abrikoos in sinterklaascadeau onder 25. Plek 2 en 3: zie _voorraad.json. Losse bedragen: 69 via kies_prijs.py. Reviewclaims 20.
+- Voor Nick: niets.
