@@ -371,13 +371,23 @@
  },
  {
   "gids": "beste-kunstkerstboom-210-cm-onder-200-euro",
-  "p": 2,
+  "p": 3,
   "naam": "Excellent Slim 210 cm",
   "veld": "text",
   "soort": "score",
   "claim": 4.2,
   "bol": 4.1,
-  "zin": "oom van 210 cm met deze breedte vraagt 400 tot 500 lampjes. De score bij bol is 4,2 van 5. Wil je een vergelijkbare uitstraling v"
+  "zin": "oom van 210 cm met deze breedte vraagt 400 tot 500 lampjes. De score bij bol is 4,2 van 5. Wil je een vergelijkbare mix van PE en"
+ },
+ {
+  "gids": "beste-kunstkerstboom-210-cm",
+  "p": 3,
+  "naam": "Excellent Slim 210 cm",
+  "veld": "text",
+  "soort": "score",
+  "claim": 4.2,
+  "bol": 4.1,
+  "zin": "oom van 210 cm met deze breedte vraagt 400 tot 500 lampjes. De score bij bol is 4,2 van 5. Wil je een vergelijkbare mix van PE en"
  },
  {
   "gids": "beste-kunstkerstboom-240-cm-smal",
@@ -441,7 +451,7 @@
  },
  {
   "gids": "beste-kunstkerstboom-met-verlichting-210-cm",
-  "p": 6,
+  "p": 5,
   "naam": "Bostoren 215 cm met 350 LED",
   "veld": "text",
   "soort": "score",
@@ -451,7 +461,7 @@
  },
  {
   "gids": "beste-kunstkerstboom-met-verlichting-210-cm",
-  "p": 9,
+  "p": 8,
   "naam": "Charlton smal 215 cm met 160 LED",
   "veld": "text",
   "soort": "score",
@@ -778,6 +788,36 @@
   "claim": 4.4,
   "bol": 4.3,
   "zin": "iken, dan is die voordeliger. Kopers op bol geven de draadloze versie gemiddeld 4,4 sterren."
+ },
+ {
+  "gids": "beste-smartphone-met-goede-camera-onder-300-euro",
+  "p": 7,
+  "naam": "Galaxy A17 5G 128GB",
+  "veld": "text",
+  "soort": "score",
+  "claim": 4.6,
+  "bol": 4.0,
+  "zin": "e, die bol op 30 november alleen nog voor 399,95 euro verkocht. De bol-score is 4,6 van 5."
+ },
+ {
+  "gids": "beste-smartphone-met-goede-camera-onder-300-euro",
+  "p": 7,
+  "naam": "Galaxy A17 5G 128GB",
+  "veld": "pros[3]",
+  "soort": "score",
+  "claim": 4.6,
+  "bol": 4.0,
+  "zin": "Bol-score 4,6 van 5"
+ },
+ {
+  "gids": "beste-smartphone-onder-300-euro",
+  "p": 8,
+  "naam": "Galaxy A17 5G 128GB",
+  "veld": "text",
+  "soort": "score",
+  "claim": 4.6,
+  "bol": 4.0,
+  "zin": "n geen NFC, terwijl Notebookcheck schrijft dat NFC aanwezig is. De bol-score is 4,6 van 5."
  },
  {
   "gids": "beste-smartphone",
