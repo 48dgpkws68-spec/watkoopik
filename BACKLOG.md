@@ -585,3 +585,9 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-kunstkerstboom-met-verlichting-150-cm-smal | wonen | smalle kunstkerstboom met verlichting 150 cm | De 10 beste smalle kunstkerstbomen met verlichting van 150 cm van 2026 | 🎄 (google_wacht)
 [x] beste-dekbed-200x200 | wonen | dekbed 200x200 | De 10 beste dekbedden 200x200 van 2026 | 🛏️ (google_wacht)
 [x] beste-hometrainer-met-rugleuning | sport | hometrainer met rugleuning | De 10 beste hometrainers met rugleuning van 2026 | 🚴 (google_wacht)
+
+# ChatGPT-spoor nachtrun 15 dec 2026 (nieuwe productsoorten, regel 14 dec)
+[x] beste-gourmetstel | keuken | gourmetstel | De 10 beste gourmetstellen van 2026 | 🍳 (google_wacht)
+[x] beste-yogamat | sport | yogamat | De 10 beste yogamatten van 2026 | 🧘 (google_wacht)
+[x] beste-draagzak | kind | draagzak baby | De 10 beste draagzakken van 2026 | 👶 (google_wacht)
+[x] beste-hondenmand | wonen | hondenmand | De 10 beste hondenmanden van 2026 | 🐕 (google_wacht)

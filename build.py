@@ -1172,7 +1172,7 @@ def seizoen_sec(root=""):
 <div class="gl">%s</div></div></section>''' % (root, "".join(gcard(g, root) for g in seizoen[:8]))
 home_deals = ('''<section data-hue="1" style="padding-bottom:0"><div class="wrap">
 <div class="sec-head rv"><div><span class="kick">Prijsdalingen</span><h2>Nu <span class="grad">echt goedkoper</span></h2></div><a class="more" href="aanbiedingen/">Alle %d aanbiedingen →</a></div>
-<div class="deals">%s</div><p class="muted" style="font-size:.9rem;margin-top:14px"><a href="black-friday/echte-kortingen-2026.html">Black Friday 2026: zoveel kortingen zijn echt</a> · onze eigen dagelijkse prijsmetingen bij bol</p></div></section>''' % (len(DEALS), "".join(deal_row(g, p, d, "") for g, p, d in DEALS[:4]))) if DEALS else '''<section data-hue="1" style="padding-bottom:0"><div class="wrap"><p class="muted"><a href="aanbiedingen/">Aanbiedingen</a>: hier verschijnen producten uit onze top 10's die minstens 10%% goedkoper zijn dan eerder gemeten.</p></div></section>'''
+<div class="deals">%s</div><p class="muted" style="font-size:.9rem;margin-top:14px"><a href="uitverkoop/">Uitverkoop: alles onder de laagste prijs van 30 dagen</a> · <a href="black-friday/echte-kortingen-2026.html">Black Friday 2026: zoveel kortingen zijn echt</a> · onze eigen dagelijkse prijsmetingen bij bol</p></div></section>''' % (len(DEALS), "".join(deal_row(g, p, d, "") for g, p, d in DEALS[:4]))) if DEALS else '''<section data-hue="1" style="padding-bottom:0"><div class="wrap"><p class="muted"><a href="aanbiedingen/">Aanbiedingen</a>: hier verschijnen producten uit onze top 10's die minstens 10%% goedkoper zijn dan eerder gemeten.</p></div></section>'''
 home = '''
 <section class="hero" data-hue="0">%s
 <div class="hero-in">
@@ -1487,8 +1487,8 @@ def deals_body(root, kick="Aanbiedingen", h1="Echte prijsdalingen in onze top 10
     else:
         lst = '<div class="deal-empty"><h2>Nu even geen echte aanbiedingen</h2><p>Geen enkel product uit onze top 10\'s is op dit moment minstens 10%% goedkoper dan eerder gemeten. Dat gebeurt: prijzen bewegen per week. Kom later terug of bekijk <a href="%sslimste-koop.html">de slimste koop per productsoort</a>.</p></div>' % root
     return '''<section data-hue="1" style="padding-top:34px"><div class="wrap"><nav class="crumbs"><a href="%s">Home</a> › %s</nav><span class="kick" style="margin-top:14px">%s</span><h1 class="split" style="font-size:clamp(1.9rem,5vw,3.2rem)">%s</h1>
-<p class="muted" style="max-width:720px">%s</p><p class="muted" style="font-size:.85rem">%d producten met een gemeten prijsdaling · bijgewerkt %s · <a href="%sblack-friday/echte-kortingen-2026.html">Zoveel Black Friday-kortingen zijn echt</a> · <a href="%sprijs/">prijsverloop per model</a> · wij ontvangen mogelijk een vergoeding als je via onze links koopt.</p>%s</div></section>''' % (
-        root or "./", kick, kick, h1, lead, len(DEALS), nldate(TODAY.isoformat()), root, root, lst)
+<p class="muted" style="max-width:720px">%s</p><p class="muted" style="font-size:.85rem">%d producten met een gemeten prijsdaling · bijgewerkt %s · <a href="%sblack-friday/echte-kortingen-2026.html">Zoveel Black Friday-kortingen zijn echt</a> · <a href="%sprijs/">prijsverloop per model</a> · <a href="%suitverkoop/">alles onder de laagste prijs van 30 dagen</a> · wij ontvangen mogelijk een vergoeding als je via onze links koopt.</p>%s</div></section>''' % (
+        root or "./", kick, kick, h1, lead, len(DEALS), nldate(TODAY.isoformat()), root, root, root, lst)
 page("aanbiedingen/index.html", "Aanbiedingen: echte prijsdalingen bij bol | watkoopik", "Producten uit onze top 10-gidsen die nu minstens 10% goedkoper zijn dan hun laagste bol-prijs van de 30 dagen ervoor. Dagelijks bijgewerkt, alleen eigen metingen.",
      deals_body("../"), "aanbiedingen/", root="../")
 # ---------- S45 uitverkoop (15 dec 2026) ----------
@@ -1520,6 +1520,7 @@ for g in sorted(guides, key=lambda g: g["url"] in NOINDEX):
         d = uitv_of(p)
         if d: _useen.add(key); UITV.append((g, p, d))
 UITV.sort(key=lambda x: (-x[2]["drop"], x[1]["rank"]))
+UITV_N = len(UITV); UITV = UITV[:100]  # nacht 15 dec: pagina was 470 KB, toon de 100 grootste dalingen
 def uitv_row(g, p, d, root):
     return '''<div class="deal rv"><a class="deal-img" href="%s%s#p%d">%s</a><div class="deal-bd"><span class="deal-pct">%d%% lager · %s minder</span><h3><a href="%s%s#p%d">%s %s</a></h3><small>Nr. %d in <a href="%s%s">%s</a></small>
 <div class="deal-pr"><b>%s</b><span>laagste 30 dagen ervoor %s</span></div><small class="chk">Deze prijs gemeten sinds %s</small></div><div class="deal-buy">%s</div></div>''' % (
@@ -1531,7 +1532,7 @@ _ulst = '<div class="deals">%s</div>' % "".join(uitv_row(g, p, d, "../") for g, 
 page("uitverkoop/index.html", "Uitverkoop: nu onder de laagste prijs van 30 dagen | watkoopik", "Producten uit onze gidsen die nu goedkoper zijn dan hun laagste gemeten bol-prijs van de 30 dagen ervoor. Elke dag opnieuw gemeten, alleen eigen metingen.",
      '''<section data-hue="1" style="padding-top:34px"><div class="wrap"><nav class="crumbs"><a href="../">Home</a> › Uitverkoop</nav><span class="kick" style="margin-top:14px">Uitverkoop</span><h1 class="split" style="font-size:clamp(1.9rem,5vw,3.2rem)">Nu onder de laagste prijs van 30 dagen</h1>
 <p class="muted" style="max-width:720px">%s</p><p class="muted" style="font-size:.85rem">%d %s · bijgewerkt %s · <a href="../aanbiedingen/">dalingen van 10%% of meer</a> · <a href="../prijs/">prijsverloop per model</a> · wij ontvangen mogelijk een vergoeding als je via onze links koopt.</p>%s</div></section>''' % (
-     _uintro, len(UITV), "product" if len(UITV) == 1 else "producten", nldate(TODAY.isoformat()), _ulst), "aanbiedingen/", root="../")
+     _uintro, UITV_N, "product" if UITV_N == 1 else "producten" + (" (hier de 100 grootste dalingen)" if UITV_N > 100 else ""), nldate(TODAY.isoformat()), _ulst), "aanbiedingen/", root="../")
 # ---------- N51 tv-deals (24 nov 2026) ----------
 def _tvd_page():
     bf = TODAY <= datetime.date(2026, 12, 1)
@@ -2045,7 +2046,8 @@ if not PREVIEW:
          "- [Over ons](%s/over-ons.html): wie watkoopik maakt" % SITE,
          "- [Cadeaus](%s/cadeaus/): cadeaugidsen per budget voor Sinterklaas en kerst" % SITE,
          "- [Keuzehulp](%s/keuzehulp.html): drie vragen naar het product dat bij je budget past" % SITE,
-         "- [Slimste koop](%s/slimste-koop.html): per productsoort het model met de beste prijs-kwaliteitverhouding" % SITE, ""]
+         "- [Slimste koop](%s/slimste-koop.html): per productsoort het model met de beste prijs-kwaliteitverhouding" % SITE,
+         "- [Uitverkoop](%s/uitverkoop/): producten die nu goedkoper zijn dan hun laagste gemeten bol-prijs van de 30 dagen ervoor, dagelijks gemeten" % SITE, ""]
     # groeimotor 21 nov 2026 (uit E22 verloren): eigen prijsdata bovenaan voor AI-zoekmachines, Black Friday-regel tot en met 1 dec
     L += ["## Eigen prijsmetingen", ""]
     if BF_N and TODAY <= datetime.date(2026, 12, 1):
