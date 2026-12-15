@@ -3167,15 +3167,26 @@
     "in": "Merry Tree Premium 210 cm met houten voet",
     "plek": 8,
     "paar": true
+   },
+   {
+    "d": "2026-12-15",
+    "t": "vervangen",
+    "uit": "Triumph Tree Forest Frosted 215 cm",
+    "in": "Everlands Grandis Fir Prelit Snowy 210 cm met 550 LED",
+    "plek": 5,
+    "paar": true,
+    "waarom": "niet meer leverbaar bij bol; de Slim Forest Frosted ging van 2 naar 1",
+    "bron": "data"
+   },
+   {
+    "d": "2026-12-15",
+    "t": "nr1",
+    "van": "Triumph Tree Forest Frosted 215 cm",
+    "naar": "Triumph Tree Slim Forest Frosted 215 x 117 cm"
    }
   ],
-  "_tot": "7db017fe831124c40aba4f464abe5a434d722458",
+  "_tot": "1b8ac5c4580a505193eb44626fa88ef058bb6189",
   "_ps": [
-   {
-    "brand": "Triumph Tree",
-    "name": "Forest Frosted 215 cm",
-    "ean": "0756770520346"
-   },
    {
     "brand": "Triumph Tree",
     "name": "Slim Forest Frosted 215 x 117 cm",
@@ -3195,6 +3206,11 @@
     "brand": "Triumph Tree",
     "name": "Forrester 215 cm",
     "ean": "8718861510645"
+   },
+   {
+    "brand": "Everlands",
+    "name": "Grandis Fir Prelit Snowy 210 cm met 550 LED",
+    "ean": "8720093398526"
    },
    {
     "brand": "Maison Noelle",
