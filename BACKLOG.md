@@ -591,3 +591,4 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-yogamat | sport | yogamat | De 10 beste yogamatten van 2026 | 🧘 (google_wacht)
 [x] beste-draagzak | kind | draagzak baby | De 10 beste draagzakken van 2026 | 👶 (google_wacht)
 [x] beste-hondenmand | wonen | hondenmand | De 10 beste hondenmanden van 2026 | 🐕 (google_wacht)
+[x] beste-trilplaat | sport | trilplaat | De 10 beste trilplaten van 2026 | 📳 (google_wacht)

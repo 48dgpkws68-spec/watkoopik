@@ -430,7 +430,6 @@
 [ ] beste-kinderbureau | kind | kinderbureau | De 10 beste kinderbureaus van 2026 | ✏️
 [ ] beste-drinkfontein-kat | huisdieren | drinkfontein kat | De 10 beste drinkfonteinen van 2026 | 💧
 [ ] beste-ijsmachine | keuken | ijsmachine | De 10 beste ijsmachines van 2026 | 🍦
-[ ] beste-vibratieplaat | sport | trilplaat | De 10 beste trilplaten van 2026 | 📳
 [ ] beste-zitkussen | gezondheid | ergonomisch zitkussen | De 10 beste ergonomische zitkussens van 2026 | 🪑
 [ ] beste-soundbar-met-subwoofer | audio | soundbar met subwoofer | De 10 beste soundbars met subwoofer van 2026 | 🔊
 [ ] beste-leeslamp | wonen | leeslamp | De 10 beste leeslampen van 2026 | 📖
