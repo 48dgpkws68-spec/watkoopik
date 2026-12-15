@@ -1491,6 +1491,47 @@ def deals_body(root, kick="Aanbiedingen", h1="Echte prijsdalingen in onze top 10
         root or "./", kick, kick, h1, lead, len(DEALS), nldate(TODAY.isoformat()), root, root, lst)
 page("aanbiedingen/index.html", "Aanbiedingen: echte prijsdalingen bij bol | watkoopik", "Producten uit onze top 10-gidsen die nu minstens 10% goedkoper zijn dan hun laagste bol-prijs van de 30 dagen ervoor. Dagelijks bijgewerkt, alleen eigen metingen.",
      deals_body("../"), "aanbiedingen/", root="../")
+# ---------- S45 uitverkoop (15 dec 2026) ----------
+# Elke gemeten daling onder de laagste bol-prijs van de 30 dagen ervoor (ook kleiner dan de 10% van /aanbiedingen/).
+# Zelfde meetregel als deal_of: referentie = laagste meting in de 30 dagen voordat de huidige prijs inging, min. 2 metingen.
+# Minimaal 1% en 1 euro lager (afrondingsruis telt niet), max. 60% (andere verkoper), huidige prijs hooguit 21 dagen oud,
+# en het product moet nu leverbaar zijn bij bol. Geen meting = niet tonen.
+def uitv_of(p):
+    ph = p.get("ph") or {}
+    if len(ph) < 3 or not p.get("price") or not p.get("image"): return None
+    if beschikbaar(p) == "https://schema.org/OutOfStock": return None
+    days = sorted(ph); cur = p["price"]
+    i = len(days)
+    while i > 0 and abs(ph[days[i - 1]] - cur) < 0.01: i -= 1
+    if i == len(days) or i == 0: return None
+    since = days[i]
+    start = (datetime.date.fromisoformat(since) - datetime.timedelta(days=30)).isoformat()
+    prev = [ph[d] for d in days[:i] if d >= start]
+    if len(prev) < 2: return None
+    ref = min(prev); drop = 1 - cur / ref
+    if drop < 0.01 or ref - cur < 1 or drop > 0.60: return None
+    if since < (TODAY - datetime.timedelta(days=21)).isoformat(): return None
+    return {"ref": ref, "drop": drop, "since": since}
+UITV = []; _useen = set()
+for g in sorted(guides, key=lambda g: g["url"] in NOINDEX):
+    for p in g["products"]:
+        key = str(p.get("ean") or p["brand"] + p["name"])
+        if key in _useen: continue
+        d = uitv_of(p)
+        if d: _useen.add(key); UITV.append((g, p, d))
+UITV.sort(key=lambda x: (-x[2]["drop"], x[1]["rank"]))
+def uitv_row(g, p, d, root):
+    return '''<div class="deal rv"><a class="deal-img" href="%s%s#p%d">%s</a><div class="deal-bd"><span class="deal-pct">%d%% lager · %s minder</span><h3><a href="%s%s#p%d">%s %s</a></h3><small>Nr. %d in <a href="%s%s">%s</a></small>
+<div class="deal-pr"><b>%s</b><span>laagste 30 dagen ervoor %s</span></div><small class="chk">Deze prijs gemeten sinds %s</small></div><div class="deal-buy">%s</div></div>''' % (
+        root, g["url"], p["rank"], img_of(p), round(d["drop"] * 100), eur(round(d["ref"] - p["price"], 2)), root, g["url"], p["rank"], e(p["brand"]), e(p["name"]), p["rank"], root, g["url"], e(g["short"].lower()),
+        eur(p["price"]), eur(round(d["ref"], 2)), e(nldate(d["since"])), shop_a(p, g, "btn btn-buy btn-sm", "uitverkoop"))
+_uintro = "Wij meten elke dag de bol-prijs van alle %d producten in onze gidsen. Op deze pagina staat elk product dat nu goedkoper is dan de laagste prijs die wij in de dertig dagen daarvoor maten. Dus geen adviesprijs of van-prijs van een winkel, alleen onze eigen metingen. Producten zonder genoeg metingen laten we weg." % N_PROD
+if 0 < len(UITV) < 5: _uintro += " Vlak voor kerst zakken weinig prijzen echt onder hun laagste stand, daarom staan hier nu maar %d %s." % (len(UITV), "product" if len(UITV) == 1 else "producten")
+_ulst = '<div class="deals">%s</div>' % "".join(uitv_row(g, p, d, "../") for g, p, d in UITV) if UITV else '<div class="deal-empty"><h2>Vandaag geen product onder zijn laagste prijs</h2><p>Geen enkel product uit onze gidsen is nu goedkoper dan de laagste prijs van de dertig dagen ervoor. Morgen meten we opnieuw. Bekijk intussen <a href="../slimste-koop.html">de slimste koop per productsoort</a>.</p></div>'
+page("uitverkoop/index.html", "Uitverkoop: nu onder de laagste prijs van 30 dagen | watkoopik", "Producten uit onze gidsen die nu goedkoper zijn dan hun laagste gemeten bol-prijs van de 30 dagen ervoor. Elke dag opnieuw gemeten, alleen eigen metingen.",
+     '''<section data-hue="1" style="padding-top:34px"><div class="wrap"><nav class="crumbs"><a href="../">Home</a> › Uitverkoop</nav><span class="kick" style="margin-top:14px">Uitverkoop</span><h1 class="split" style="font-size:clamp(1.9rem,5vw,3.2rem)">Nu onder de laagste prijs van 30 dagen</h1>
+<p class="muted" style="max-width:720px">%s</p><p class="muted" style="font-size:.85rem">%d %s · bijgewerkt %s · <a href="../aanbiedingen/">dalingen van 10%% of meer</a> · <a href="../prijs/">prijsverloop per model</a> · wij ontvangen mogelijk een vergoeding als je via onze links koopt.</p>%s</div></section>''' % (
+     _uintro, len(UITV), "product" if len(UITV) == 1 else "producten", nldate(TODAY.isoformat()), _ulst), "aanbiedingen/", root="../")
 # ---------- N51 tv-deals (24 nov 2026) ----------
 def _tvd_page():
     bf = TODAY <= datetime.date(2026, 12, 1)
@@ -1970,7 +2011,7 @@ prose("bedankt.html", "Bedankt", "Bedankt voor je bericht.", '<h1 style="font-si
 wr("stats.html", '<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta http-equiv="refresh" content="0;url=https://cloud.umami.is/share/sSKhb6j4KMk4E28R/watkoopik.nl"><title>Statistieken</title></head><body><p>Doorsturen naar het dashboard: cloud.umami.is/share/sSKhb6j4KMk4E28R/watkoopik.nl</p></body></html>')
 # lastmod volgt echte wijzigingen (nieuwste gids), niet de bouwdatum, zodat Google het signaal blijft vertrouwen
 LAST = max(gmod(g) for g in guides)
-urls = [("", LAST, "1.0"), ("gidsen.html", LAST, "0.8"), ("aanbiedingen/", TODAY.isoformat(), "0.8"), ("keuzehulp.html", LAST, "0.7"), ("slimste-koop.html", LAST, "0.7"),
+urls = [("", LAST, "1.0"), ("gidsen.html", LAST, "0.8"), ("aanbiedingen/", TODAY.isoformat(), "0.8"), ("uitverkoop/", TODAY.isoformat(), "0.7"), ("keuzehulp.html", LAST, "0.7"), ("slimste-koop.html", LAST, "0.7"),
         ("zo-kiezen-wij.html", "2026-11-25", "0.4"), ("over-ons.html", "2026-10-13", "0.3"), ("contact.html", "2026-10-13", "0.3")]
 urls += [("categorie/%s.html" % k if k != "cadeaus" else "cadeaus/", max(gmod(g) for g in by_cat[k]), "0.7") for k in CATS if by_cat.get(k)]
 urls += [("black-friday/", TODAY.isoformat(), "0.8")] + ([("black-friday/echte-kortingen-2026.html", TODAY.isoformat(), "0.8")] if BF_N else [])
