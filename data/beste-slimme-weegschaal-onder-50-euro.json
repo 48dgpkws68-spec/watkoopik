@@ -64,22 +64,23 @@
         "2026-12-11": 29.99,
         "2026-12-12": 29.99,
         "2026-12-13": 29.99,
-        "2026-12-14": 29.99
+        "2026-12-14": 29.99,
+        "2026-12-15": 29.99
       },
       "low_price": 29.99,
       "ph_ean": "4897122208386",
       "rating": 5.0,
-      "synced": "2026-12-14",
-      "levering": "Uiterlijk 16 december in huis",
-      "levering_check": "2026-12-14"
+      "synced": "2026-12-15",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "e.volve",
       "name": "S5x",
-      "price": 13.99,
+      "price": 12.99,
       "score": 8.9,
       "label": "Beste prijs-kwaliteit",
-      "reviews": "bol-score 4,7 van 5",
+      "reviews": "bol-score 4,8 van 5",
       "oneliner": "Twintig metingen voor nog geen 15 euro.",
       "specs": {
         "Metingen": "20",
@@ -111,19 +112,22 @@
         "2026-12-11": 13.99,
         "2026-12-12": 13.99,
         "2026-12-13": 13.99,
-        "2026-12-14": 13.99
+        "2026-12-14": 13.99,
+        "2026-12-15": 12.99
       },
-      "low_price": 13.99,
+      "low_price": 12.99,
       "ph_ean": "8720828067529",
-      "rating": 4.7,
-      "synced": "2026-12-14",
+      "rating": 4.8,
+      "synced": "2026-12-15",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14"
+      "levering_check": "2026-12-15",
+      "prev_price": 13.99,
+      "prev_date": "2026-12-14"
     },
     {
       "brand": "Renpho",
       "name": "Elis 1",
-      "price": 34.99,
+      "price": 36.99,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,8 van 5",
@@ -162,14 +166,17 @@
         "2026-12-11": 37.24,
         "2026-12-12": 37.24,
         "2026-12-13": 34.99,
-        "2026-12-14": 34.99
+        "2026-12-14": 34.99,
+        "2026-12-15": 36.99
       },
       "low_price": 34.99,
       "ph_ean": "4897122200014",
       "rating": 4.8,
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14"
+      "levering_check": "2026-12-15",
+      "prev_price": 34.99,
+      "prev_date": "2026-12-14"
     },
     {
       "brand": "Eufy",
@@ -208,14 +215,15 @@
         "2026-12-11": 44.99,
         "2026-12-12": 44.99,
         "2026-12-13": 44.99,
-        "2026-12-14": 44.99
+        "2026-12-14": 44.99,
+        "2026-12-15": 44.99
       },
       "low_price": 44.99,
       "ph_ean": "0848061058161",
       "rating": 5.0,
-      "synced": "2026-12-14",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
-      "levering_check": "2026-12-14"
+      "synced": "2026-12-15",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Beurer",
@@ -254,14 +262,15 @@
         "2026-12-11": 34.99,
         "2026-12-12": 34.99,
         "2026-12-13": 34.99,
-        "2026-12-14": 34.99
+        "2026-12-14": 34.99,
+        "2026-12-15": 34.99
       },
       "low_price": 34.99,
       "ph_ean": "4211125104887",
       "rating": 4.3,
-      "synced": "2026-12-14",
-      "levering": "Uiterlijk 21 december in huis",
-      "levering_check": "2026-12-14"
+      "synced": "2026-12-15",
+      "levering": "Uiterlijk 22 december in huis",
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Renpho",
@@ -300,14 +309,15 @@
         "2026-12-11": 39.99,
         "2026-12-12": 39.99,
         "2026-12-13": 39.99,
-        "2026-12-14": 39.99
+        "2026-12-14": 39.99,
+        "2026-12-15": 39.99
       },
       "low_price": 39.99,
       "ph_ean": "4897122205996",
       "rating": 4.3,
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14"
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Nedis",
@@ -346,16 +356,17 @@
         "2026-12-11": 31.95,
         "2026-12-12": 24.95,
         "2026-12-13": 24.95,
-        "2026-12-14": 24.95
+        "2026-12-14": 24.95,
+        "2026-12-15": 24.95
       },
       "low_price": 24.95,
       "ph_ean": "5412810450831",
       "rating": 5.0,
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "prev_price": 31.95,
       "prev_date": "2026-12-11",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14"
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Sacoma",
@@ -394,16 +405,17 @@
         "2026-12-11": 29.95,
         "2026-12-12": 29.95,
         "2026-12-13": 29.95,
-        "2026-12-14": 27.95
+        "2026-12-14": 27.95,
+        "2026-12-15": 27.95
       },
       "low_price": 27.95,
       "ph_ean": "8719326957937",
       "rating": 4.6,
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "prev_price": 29.95,
       "prev_date": "2026-12-13",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14"
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "FITAGE",
@@ -442,19 +454,20 @@
         "2026-12-11": 29.99,
         "2026-12-12": 29.99,
         "2026-12-13": 29.99,
-        "2026-12-14": 29.99
+        "2026-12-14": 29.99,
+        "2026-12-15": 29.99
       },
       "low_price": 29.99,
       "ph_ean": "8719992433902",
       "rating": 4.6,
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14"
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Rossmax",
       "name": "WF262",
-      "price": 42.42,
+      "price": 49.9,
       "score": 7.9,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -488,14 +501,17 @@
         "2026-12-11": 42.42,
         "2026-12-12": 42.42,
         "2026-12-13": 42.42,
-        "2026-12-14": 42.42
+        "2026-12-14": 42.42,
+        "2026-12-15": 49.9
       },
       "low_price": 42.42,
       "ph_ean": "4715139600422",
       "rating": 5.0,
-      "synced": "2026-12-14",
-      "levering": "Uiterlijk 17 december in huis",
-      "levering_check": "2026-12-14"
+      "synced": "2026-12-15",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-15",
+      "prev_price": 42.42,
+      "prev_date": "2026-12-14"
     }
   ],
   "guide": [

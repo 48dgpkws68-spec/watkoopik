@@ -1,4 +1,29 @@
 {
  "datum": "2026-12-15",
- "overtreders": []
+ "overtreders": [
+  {
+   "slug": "beste-loopband-onder-300-euro",
+   "grens": 300,
+   "plek": 6,
+   "product": "TibaGoods Loopband 130 kg",
+   "prijs": 349.99,
+   "ean": "8721593124196",
+   "laagste_30d": 219.99,
+   "dagen_boven": 1,
+   "dagen_gemeten": 8,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-smartphone-onder-400-euro",
+   "grens": 400,
+   "plek": 7,
+   "product": "Motorola edge 70 fusion 8/256GB",
+   "prijs": 408.0,
+   "ean": "0840493621722",
+   "laagste_30d": 349.0,
+   "dagen_boven": 1,
+   "dagen_gemeten": 20,
+   "reden": "boven grens"
+  }
+ ]
 }

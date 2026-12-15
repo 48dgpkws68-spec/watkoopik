@@ -74,16 +74,17 @@
         "2026-12-11": 327.42,
         "2026-12-12": 327.42,
         "2026-12-13": 327.42,
-        "2026-12-14": 327.42
+        "2026-12-14": 327.42,
+        "2026-12-15": 327.42
       },
       "low_price": 314.99,
       "ph_ean": "6979463770543",
       "rating": 5.0,
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "prev_price": 349.95,
       "prev_date": "2026-12-11",
       "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14"
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Dreame",
@@ -130,12 +131,13 @@
         "2026-12-11": 399.0,
         "2026-12-12": 399.0,
         "2026-12-13": 399.0,
-        "2026-12-14": 399.0
+        "2026-12-14": 399.0,
+        "2026-12-15": 399.0
       },
       "low_price": 399.0,
-      "synced": "2026-12-14",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
-      "levering_check": "2026-12-14"
+      "synced": "2026-12-15",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, donderdag in huis",
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "MOVA",
@@ -180,21 +182,22 @@
         "2026-12-11": 309.0,
         "2026-12-12": 309.0,
         "2026-12-13": 309.0,
-        "2026-12-14": 309.0
+        "2026-12-14": 309.0,
+        "2026-12-15": 309.0
       },
       "low_price": 279.0,
       "ph_ean": "6977728945088",
       "rating": 4.7,
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "prev_price": 279.0,
       "prev_date": "2026-12-10",
       "levering": "Op voorraad. Voor 16:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14"
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Ecovacs",
       "name": "Deebot X9 Pro Omni",
-      "price": 329.99,
+      "price": 329.0,
       "score": 8.7,
       "label": null,
       "ean": "6970135036400",
@@ -234,16 +237,17 @@
         "2026-12-11": 329.99,
         "2026-12-12": 329.99,
         "2026-12-13": 329.99,
-        "2026-12-14": 329.99
+        "2026-12-14": 329.99,
+        "2026-12-15": 329.0
       },
-      "low_price": 329.99,
+      "low_price": 329.0,
       "ph_ean": "6970135036400",
       "rating": 3.9,
-      "synced": "2026-12-14",
-      "prev_price": 335.0,
-      "prev_date": "2026-12-10",
+      "synced": "2026-12-15",
+      "prev_price": 329.99,
+      "prev_date": "2026-12-14",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14"
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Xiaomi",
@@ -290,14 +294,15 @@
         "2026-12-11": 379.95,
         "2026-12-12": 366.71,
         "2026-12-13": 379.75,
-        "2026-12-14": 379.75
+        "2026-12-14": 379.75,
+        "2026-12-15": 379.75
       },
       "low_price": 366.71,
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "prev_price": 366.71,
       "prev_date": "2026-12-12",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14"
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Roborock",
@@ -344,14 +349,15 @@
         "2026-12-11": 359.0,
         "2026-12-12": 359.0,
         "2026-12-13": 359.0,
-        "2026-12-14": 339.99
+        "2026-12-14": 339.99,
+        "2026-12-15": 339.99
       },
       "low_price": 339.99,
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "prev_price": 359.0,
       "prev_date": "2026-12-13",
-      "levering": "Uiterlijk 21 december in huis",
-      "levering_check": "2026-12-14"
+      "levering": "Uiterlijk 22 december in huis",
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Dreame",
@@ -398,19 +404,20 @@
         "2026-12-11": 289.0,
         "2026-12-12": 289.0,
         "2026-12-13": 289.0,
-        "2026-12-14": 279.0
+        "2026-12-14": 279.0,
+        "2026-12-15": 279.0
       },
       "low_price": 279.0,
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "prev_price": 289.0,
       "prev_date": "2026-12-13",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14"
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Ecovacs",
       "name": "Deebot T30e Omni",
-      "price": 287.0,
+      "price": 271.99,
       "score": 8.3,
       "label": null,
       "ean": "6979463770871",
@@ -448,16 +455,17 @@
         "2026-12-11": 287.0,
         "2026-12-12": 289.95,
         "2026-12-13": 287.0,
-        "2026-12-14": 287.0
+        "2026-12-14": 287.0,
+        "2026-12-15": 271.99
       },
       "low_price": 243.99,
       "ph_ean": "6979463770871",
-      "synced": "2026-12-14",
-      "prev_price": 289.95,
-      "prev_date": "2026-12-12",
+      "synced": "2026-12-15",
+      "prev_price": 287.0,
+      "prev_date": "2026-12-14",
       "rating": 5.0,
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Roborock",
@@ -499,18 +507,19 @@
         "2026-12-11": 199.99,
         "2026-12-12": 199.99,
         "2026-12-13": 199.99,
-        "2026-12-14": 309.0
+        "2026-12-14": 309.0,
+        "2026-12-15": 309.0
       },
       "low_price": 199.99,
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "rating": 4.3,
       "reviews": "bol-score 4,3 van 5",
       "search": "Roborock Q10 S5+",
       "score": 8.1,
       "prev_price": 199.99,
       "prev_date": "2026-12-13",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
-      "levering_check": "2026-12-14"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "MOVA",
@@ -554,14 +563,15 @@
         "2026-12-11": 249.0,
         "2026-12-12": 249.0,
         "2026-12-13": 249.0,
-        "2026-12-14": 327.0
+        "2026-12-14": 327.0,
+        "2026-12-15": 327.0
       },
       "low_price": 249.0,
       "ph_ean": "6976233679983",
       "rating": 4.7,
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14",
+      "levering_check": "2026-12-15",
       "prev_price": 249.0,
       "prev_date": "2026-12-13"
     }

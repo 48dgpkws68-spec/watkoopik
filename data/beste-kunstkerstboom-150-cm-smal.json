@@ -30,7 +30,7 @@
     {
       "brand": "Black Box Trees",
       "name": "Charlton smal 155 cm",
-      "price": 35.63,
+      "price": 33.0,
       "score": 9.2,
       "label": "Beste keuze",
       "reviews": "bol-score 5,0 van 5",
@@ -65,16 +65,17 @@
         "2026-12-11": 38.5,
         "2026-12-12": 36.22,
         "2026-12-13": 38.67,
-        "2026-12-14": 35.63
+        "2026-12-14": 35.63,
+        "2026-12-15": 33.0
       },
-      "low_price": 34.37,
+      "low_price": 33.0,
       "ph_ean": "8720967840205",
       "rating": 5.0,
-      "synced": "2026-12-14",
-      "prev_price": 38.67,
-      "prev_date": "2026-12-13",
-      "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14"
+      "synced": "2026-12-15",
+      "prev_price": 35.63,
+      "prev_date": "2026-12-14",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Treb",
@@ -114,22 +115,23 @@
         "2026-12-11": 25.5,
         "2026-12-12": 25.5,
         "2026-12-13": 25.5,
-        "2026-12-14": 25.5
+        "2026-12-14": 25.5,
+        "2026-12-15": 25.5
       },
       "low_price": 25.5,
       "ph_ean": "8718533070828",
       "rating": 4.7,
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14"
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "HOOMstyle",
       "name": "Excellent Slim 150 cm",
-      "price": 105.0,
+      "price": 125.0,
       "score": 8.8,
       "label": "Beste premium",
-      "reviews": "bol-score 4,2 van 5",
+      "reviews": "bol-score 4,1 van 5",
       "oneliner": "Slanke spar met PE-naalden en paraplusysteem voor een echte look.",
       "specs": {
         "Hoogte": "150 cm",
@@ -158,14 +160,18 @@
       "ph": {
         "2026-12-11": 105.0,
         "2026-12-12": 105.0,
-        "2026-12-13": 105.0
+        "2026-12-13": 105.0,
+        "2026-12-14": 105.0,
+        "2026-12-15": 125.0
       },
       "low_price": 105.0,
       "ph_ean": "8720955640930",
-      "rating": 4.2,
-      "synced": "2026-12-14",
-      "levering": "",
-      "levering_check": "2026-12-14"
+      "rating": 4.1,
+      "synced": "2026-12-15",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-15",
+      "prev_price": 105.0,
+      "prev_date": "2026-12-14"
     },
     {
       "brand": "Triumph Tree",
@@ -204,21 +210,22 @@
         "2026-12-11": 107.99,
         "2026-12-12": 107.99,
         "2026-12-13": 107.95,
-        "2026-12-14": 107.95
+        "2026-12-14": 107.95,
+        "2026-12-15": 107.95
       },
       "low_price": 107.95,
       "ph_ean": "8712799685215",
       "rating": 4.5,
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "prev_price": 107.99,
       "prev_date": "2026-12-12",
       "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14"
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Black Box Trees",
       "name": "Charlton Slim 155 cm met LED en frosted takken",
-      "price": 41.95,
+      "price": 38.95,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,0 van 5",
@@ -249,14 +256,17 @@
       "ph": {
         "2026-12-12": 41.95,
         "2026-12-13": 41.95,
-        "2026-12-14": 41.95
+        "2026-12-14": 41.95,
+        "2026-12-15": 38.95
       },
-      "low_price": 41.95,
+      "low_price": 38.95,
       "ph_ean": "8720983042850",
-      "levering": "Uiterlijk 16 december in huis",
-      "levering_check": "2026-12-14",
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-15",
       "rating": 4.0,
-      "synced": "2026-12-14"
+      "synced": "2026-12-15",
+      "prev_price": 41.95,
+      "prev_date": "2026-12-14"
     },
     {
       "brand": "Cheqo",
@@ -295,18 +305,19 @@
         "2026-12-11": 64.99,
         "2026-12-12": 64.99,
         "2026-12-13": 64.99,
-        "2026-12-14": 64.99
+        "2026-12-14": 64.99,
+        "2026-12-15": 64.99
       },
       "low_price": 64.99,
       "ph_ean": "8721458035360",
-      "synced": "2026-12-14",
-      "levering": "Uiterlijk 16 december in huis",
-      "levering_check": "2026-12-14"
+      "synced": "2026-12-15",
+      "levering": "Uiterlijk 17 december in huis",
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Everlands",
       "name": "Pencil Pine besneeuwd 150 cm",
-      "price": 35.99,
+      "price": 35.0,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -340,19 +351,22 @@
         "2026-12-11": 35.99,
         "2026-12-12": 35.99,
         "2026-12-13": 35.99,
-        "2026-12-14": 35.99
+        "2026-12-14": 35.99,
+        "2026-12-15": 35.0
       },
-      "low_price": 35.99,
+      "low_price": 35.0,
       "ph_ean": "8718533661361",
       "rating": 5.0,
-      "synced": "2026-12-14",
-      "levering": "Uiterlijk 16 december in huis",
-      "levering_check": "2026-12-14"
+      "synced": "2026-12-15",
+      "levering": "Uiterlijk 17 december in huis",
+      "levering_check": "2026-12-15",
+      "prev_price": 35.99,
+      "prev_date": "2026-12-14"
     },
     {
       "brand": "Black Box Trees",
       "name": "Charlton smal met sneeuw 155 cm",
-      "price": 38.36,
+      "price": 34.59,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -386,16 +400,17 @@
         "2026-12-11": 36.97,
         "2026-12-12": 36.87,
         "2026-12-13": 37.65,
-        "2026-12-14": 38.36
+        "2026-12-14": 38.36,
+        "2026-12-15": 34.59
       },
-      "low_price": 36.87,
+      "low_price": 34.59,
       "ph_ean": "8720967840304",
       "rating": 4.5,
-      "synced": "2026-12-14",
-      "prev_price": 37.65,
-      "prev_date": "2026-12-13",
-      "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14"
+      "synced": "2026-12-15",
+      "prev_price": 38.36,
+      "prev_date": "2026-12-14",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "COSTWAY",
@@ -434,14 +449,15 @@
         "2026-12-11": 58.49,
         "2026-12-12": 58.49,
         "2026-12-13": 58.49,
-        "2026-12-14": 58.49
+        "2026-12-14": 58.49,
+        "2026-12-15": 58.49
       },
       "low_price": 58.49,
       "ph_ean": "0602226142344",
       "rating": 3.4,
-      "synced": "2026-12-14",
-      "levering": "Uiterlijk 21 december in huis",
-      "levering_check": "2026-12-14"
+      "synced": "2026-12-15",
+      "levering": "Uiterlijk 22 december in huis",
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Spar SLIM",
@@ -481,13 +497,14 @@
         "2026-12-11": 82.99,
         "2026-12-12": 82.99,
         "2026-12-13": 82.99,
-        "2026-12-14": 82.99
+        "2026-12-14": 82.99,
+        "2026-12-15": 82.99
       },
       "low_price": 82.99,
       "ph_ean": "5906599647679",
-      "synced": "2026-12-14",
-      "levering": "Uiterlijk 21 december in huis",
-      "levering_check": "2026-12-14"
+      "synced": "2026-12-15",
+      "levering": "Uiterlijk 22 december in huis",
+      "levering_check": "2026-12-15"
     }
   ],
   "guide": [

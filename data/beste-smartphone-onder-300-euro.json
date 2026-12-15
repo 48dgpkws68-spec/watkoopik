@@ -50,7 +50,7 @@
       "text": "De Google Pixel 8a kost vandaag ongeveer 220 euro bij bol in zwart met 8 GB werkgeheugen en 128 GB opslag. De chip is een Google Tensor G3. Het OLED-scherm van 6,1 inch ververst op 120 Hz, al staat het volgens Notebookcheck standaard op 60 Hz. De site mat maximaal 1.556 cd/m² op een wit scherm. De hoofdcamera heeft 64 megapixel met OIS, de groothoek 13 megapixel.\n\nNotebookcheck geeft 82%, de hoogste score in deze lijst. Google schrijft dat de Pixel 8 en nieuwer zeven jaar OS- en beveiligingsupdates krijgen vanaf het moment dat het toestel beschikbaar kwam. Het kwam in mei 2024 uit, dus dat loopt tot mei 2031. Bol noemt juni 2031. Daarom staat hij op 1. Let wel op: de accu van 4.492 mAh is de kleinste in deze lijst, laden gaat met maximaal 18 watt en van de 128 GB is volgens Notebookcheck 110 GB vrij, zonder geheugenkaart. Draadloos laden kan volgens bol wel en de behuizing is IP67. De bol-score is 4,2 van 5.",
       "ean": "0840244707941",
       "rating": 4.2,
-      "levering": "Uiterlijk 19 december in huis",
+      "levering": "",
       "bol_title": "Google Pixel 8a - 8/128GB - Wit",
       "url": "https://www.bol.com/nl/nl/p/google-pixel-8a-8-128gb-wit/9300000179545269/",
       "image": "https://media.s-bol.com/Kl3zppPlo4J8/k5D8jWE/429x840.jpg",
@@ -59,8 +59,8 @@
       },
       "low_price": 222.0,
       "ph_ean": "0840244707941",
-      "levering_check": "2026-12-14",
-      "synced": "2026-12-14"
+      "levering_check": "2026-12-15",
+      "synced": "2026-12-15"
     },
     {
       "brand": "Xiaomi",
@@ -115,19 +115,20 @@
         "2026-12-11": 274.9,
         "2026-12-12": 274.9,
         "2026-12-13": 273.99,
-        "2026-12-14": 273.99
+        "2026-12-14": 273.99,
+        "2026-12-15": 273.99
       },
       "low_price": 258.0,
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "prev_price": 274.9,
       "prev_date": "2026-12-12",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14"
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Samsung",
       "name": "Galaxy A27 5G 128GB",
-      "price": 299.0,
+      "price": 283.4,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -164,16 +165,17 @@
         "2026-12-11": 282.0,
         "2026-12-12": 282.0,
         "2026-12-13": 290.45,
-        "2026-12-14": 299.0
+        "2026-12-14": 299.0,
+        "2026-12-15": 283.4
       },
       "low_price": 273.9,
       "ph_ean": "8806099353476",
       "rating": 4.6,
-      "synced": "2026-12-14",
-      "prev_price": 290.45,
-      "prev_date": "2026-12-13",
-      "levering": "Op voorraad. Voor 21:30 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14"
+      "synced": "2026-12-15",
+      "prev_price": 299.0,
+      "prev_date": "2026-12-14",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, donderdag in huis",
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Motorola",
@@ -211,19 +213,20 @@
         "2026-12-11": 274.0,
         "2026-12-12": 274.0,
         "2026-12-13": 274.0,
-        "2026-12-14": 274.0
+        "2026-12-14": 274.0,
+        "2026-12-15": 274.0
       },
       "low_price": 274.0,
       "ph_ean": "0840493617206",
       "rating": 4.6,
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "levering": "Op voorraad. Voor 21:30 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14"
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Nothing",
       "name": "Phone (3a) Lite 8/256GB",
-      "price": 269.0,
+      "price": 275.0,
       "score": 8.5,
       "label": null,
       "reviews": "",
@@ -255,13 +258,16 @@
         "2026-12-11": 269.0,
         "2026-12-12": 269.0,
         "2026-12-13": 269.0,
-        "2026-12-14": 269.0
+        "2026-12-14": 269.0,
+        "2026-12-15": 275.0
       },
       "low_price": 269.0,
       "ph_ean": "6974434227040",
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14"
+      "levering_check": "2026-12-15",
+      "prev_price": 269.0,
+      "prev_date": "2026-12-14"
     },
     {
       "brand": "Motorola",
@@ -299,14 +305,15 @@
         "2026-12-11": 259.95,
         "2026-12-12": 259.95,
         "2026-12-13": 259.95,
-        "2026-12-14": 259.95
+        "2026-12-14": 259.95,
+        "2026-12-15": 259.95
       },
       "low_price": 259.95,
       "ph_ean": "0840023249549",
       "rating": 4.7,
-      "synced": "2026-12-14",
-      "levering": "Uiterlijk 24 december in huis",
-      "levering_check": "2026-12-14"
+      "synced": "2026-12-15",
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Motorola",
@@ -344,14 +351,15 @@
         "2026-12-11": 259.0,
         "2026-12-12": 259.0,
         "2026-12-13": 259.0,
-        "2026-12-14": 259.0
+        "2026-12-14": 259.0,
+        "2026-12-15": 259.0
       },
       "low_price": 259.0,
       "ph_ean": "0840023292156",
       "rating": 4.5,
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "levering": "Op voorraad. Voor 21:30 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14"
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Honor",
@@ -412,15 +420,16 @@
         "2026-12-11": 299.0,
         "2026-12-12": 299.0,
         "2026-12-13": 299.0,
-        "2026-12-14": 299.0
+        "2026-12-14": 299.0,
+        "2026-12-15": 299.0
       },
       "low_price": 262.28,
       "ph_ean": "6936520891986",
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "prev_price": 289.0,
       "prev_date": "2026-12-03",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14"
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Samsung",
@@ -500,18 +509,18 @@
         "2026-12-14": 212.0
       },
       "low_price": 199.0,
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "prev_price": 223.0,
       "prev_date": "2026-12-11",
       "ph_ean": "8806097640257",
       "rating": 4.6,
-      "levering": "Uiterlijk 16 december in huis",
-      "levering_check": "2026-12-14"
+      "levering": "",
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Xiaomi",
       "name": "Redmi Note 17 4/128GB",
-      "price": 199.0,
+      "price": 197.9,
       "score": 7.9,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -548,14 +557,17 @@
         "2026-12-11": 188.0,
         "2026-12-12": 188.0,
         "2026-12-13": 188.0,
-        "2026-12-14": 199.0
+        "2026-12-14": 199.0,
+        "2026-12-15": 197.9
       },
       "low_price": 188.0,
       "ph_ean": "6939093006696",
       "rating": 5.0,
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14"
+      "levering_check": "2026-12-15",
+      "prev_price": 199.0,
+      "prev_date": "2026-12-14"
     }
   ],
   "guide": [

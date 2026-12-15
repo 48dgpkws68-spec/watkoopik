@@ -69,19 +69,19 @@
       "low_price": 139.0,
       "ph_ean": "8717591884897",
       "rating": 4.4,
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "prev_price": 149.0,
       "prev_date": "2026-12-03",
-      "levering": "Uiterlijk 17 december in huis",
-      "levering_check": "2026-12-14"
+      "levering": "",
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Black Box Trees",
       "name": "Charlton smal 215 cm met LED",
-      "price": 74.06,
+      "price": 74.16,
       "score": 8.9,
       "label": "Beste prijs-kwaliteit",
-      "reviews": "bol-score 4,3 van 5",
+      "reviews": "bol-score 4,4 van 5",
       "oneliner": "Ruim twee meter hoog en maar 56 cm breed, lampjes inbegrepen.",
       "specs": {
         "Hoogte": "215 cm",
@@ -117,16 +117,17 @@
         "2026-12-11": 74.06,
         "2026-12-12": 74.06,
         "2026-12-13": 74.06,
-        "2026-12-14": 74.06
+        "2026-12-14": 74.06,
+        "2026-12-15": 74.16
       },
       "low_price": 68.0,
       "ph_ean": "8720967840274",
-      "rating": 4.3,
-      "synced": "2026-12-14",
-      "prev_price": 81.86,
-      "prev_date": "2026-12-10",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
-      "levering_check": "2026-12-14"
+      "rating": 4.4,
+      "synced": "2026-12-15",
+      "prev_price": 74.06,
+      "prev_date": "2026-12-14",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, donderdag in huis",
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Royal Christmas",
@@ -174,11 +175,11 @@
       "low_price": 194.03,
       "ph_ean": "8717931858052",
       "rating": 5.0,
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "prev_price": 199.0,
       "prev_date": "2026-12-06",
       "levering": "",
-      "levering_check": "2026-12-14"
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Royal Christmas",
@@ -227,16 +228,16 @@
       "low_price": 99.0,
       "ph_ean": "8717591880431",
       "rating": 5.0,
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "prev_price": 159.0,
       "prev_date": "2026-12-08",
-      "levering": "Uiterlijk 17 december in huis",
-      "levering_check": "2026-12-14"
+      "levering": "",
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Black Box Trees",
       "name": "Harma smal 260 cm met 300 LED",
-      "price": 93.95,
+      "price": 88.95,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,1 van 5",
@@ -267,14 +268,17 @@
         "2026-12-11": 93.95,
         "2026-12-12": 93.95,
         "2026-12-13": 93.95,
-        "2026-12-14": 93.95
+        "2026-12-14": 93.95,
+        "2026-12-15": 88.95
       },
-      "low_price": 93.95,
+      "low_price": 88.95,
       "ph_ean": "8720983084706",
       "rating": 4.1,
-      "synced": "2026-12-14",
-      "levering": "Uiterlijk 16 december in huis",
-      "levering_check": "2026-12-14"
+      "synced": "2026-12-15",
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-15",
+      "prev_price": 93.95,
+      "prev_date": "2026-12-14"
     },
     {
       "brand": "Black Box Trees",
@@ -318,14 +322,15 @@
         "2026-12-11": 153.99,
         "2026-12-12": 153.99,
         "2026-12-13": 149.0,
-        "2026-12-14": 149.0
+        "2026-12-14": 149.0,
+        "2026-12-15": 149.0
       },
       "low_price": 149.0,
       "ph_ean": "8718861279825",
       "rating": 4.0,
-      "synced": "2026-12-14",
-      "levering": "Uiterlijk 16 december in huis",
-      "levering_check": "2026-12-14",
+      "synced": "2026-12-15",
+      "levering": "Uiterlijk 17 december in huis",
+      "levering_check": "2026-12-15",
       "prev_price": 153.99,
       "prev_date": "2026-12-12"
     },
@@ -363,14 +368,15 @@
       "ph": {
         "2026-12-12": 69.99,
         "2026-12-13": 69.99,
-        "2026-12-14": 69.99
+        "2026-12-14": 69.99,
+        "2026-12-15": 69.99
       },
       "low_price": 69.99,
       "ph_ean": "0602226069931",
-      "levering": "Uiterlijk 24 december in huis",
-      "levering_check": "2026-12-14",
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-15",
       "rating": 3.4,
-      "synced": "2026-12-14"
+      "synced": "2026-12-15"
     },
     {
       "brand": "Costway",
@@ -409,13 +415,14 @@
         "2026-12-11": 70.46,
         "2026-12-12": 70.46,
         "2026-12-13": 70.46,
-        "2026-12-14": 70.46
+        "2026-12-14": 70.46,
+        "2026-12-15": 70.46
       },
       "low_price": 70.46,
       "rating": 3.4,
-      "synced": "2026-12-14",
-      "levering": "Uiterlijk 21 december in huis",
-      "levering_check": "2026-12-14"
+      "synced": "2026-12-15",
+      "levering": "Uiterlijk 22 december in huis",
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Costway",
@@ -459,16 +466,17 @@
         "2026-12-11": 80.0,
         "2026-12-12": 80.0,
         "2026-12-13": 80.0,
-        "2026-12-14": 80.0
+        "2026-12-14": 80.0,
+        "2026-12-15": 80.0
       },
       "low_price": 80.0,
       "ph_ean": "0015706651173",
       "rating": 3.4,
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "prev_price": 87.99,
       "prev_date": "2026-12-05",
-      "levering": "Uiterlijk 17 december in huis",
-      "levering_check": "2026-12-14"
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Costway",
@@ -512,14 +520,15 @@
         "2026-12-11": 49.99,
         "2026-12-12": 49.99,
         "2026-12-13": 49.99,
-        "2026-12-14": 49.99
+        "2026-12-14": 49.99,
+        "2026-12-15": 49.99
       },
       "low_price": 49.99,
       "ph_ean": "0015706651159",
       "rating": 3.4,
-      "synced": "2026-12-14",
-      "levering": "Uiterlijk 21 december in huis",
-      "levering_check": "2026-12-14"
+      "synced": "2026-12-15",
+      "levering": "Uiterlijk 22 december in huis",
+      "levering_check": "2026-12-15"
     }
   ],
   "guide": [

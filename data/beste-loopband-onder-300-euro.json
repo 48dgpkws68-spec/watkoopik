@@ -68,16 +68,17 @@
         "2026-12-11": 199.95,
         "2026-12-12": 199.95,
         "2026-12-13": 199.95,
-        "2026-12-14": 199.95
+        "2026-12-14": 199.95,
+        "2026-12-15": 199.95
       },
       "low_price": 199.95,
       "ph_ean": "8721022431680",
       "rating": 4.6,
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "prev_price": 209.95,
       "prev_date": "2026-12-10",
       "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14"
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "TibaGoods",
@@ -115,16 +116,17 @@
         "2026-12-11": 179.99,
         "2026-12-12": 179.99,
         "2026-12-13": 179.99,
-        "2026-12-14": 179.99
+        "2026-12-14": 179.99,
+        "2026-12-15": 179.99
       },
       "low_price": 179.99,
       "ph_ean": "8721161060925",
       "rating": 4.5,
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "prev_price": 189.99,
       "prev_date": "2026-12-10",
-      "levering": "Uiterlijk 16 december in huis",
-      "levering_check": "2026-12-14"
+      "levering": "Uiterlijk 17 december in huis",
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Favy",
@@ -162,14 +164,15 @@
         "2026-12-11": 299.95,
         "2026-12-12": 299.95,
         "2026-12-13": 299.95,
-        "2026-12-14": 299.95
+        "2026-12-14": 299.95,
+        "2026-12-15": 299.95
       },
       "low_price": 299.95,
       "ph_ean": "8721249707223",
       "rating": 4.8,
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14"
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "ROBORE",
@@ -177,7 +180,7 @@
       "price": 289.0,
       "score": 8.7,
       "label": null,
-      "reviews": "bol-score 4,4 van 5",
+      "reviews": "bol-score 4,2 van 5",
       "oneliner": "Krachtige borstelloze motor en helling tot 15 procent.",
       "specs": {
         "Snelheid": "1 tot 14 km/u",
@@ -207,14 +210,15 @@
         "2026-12-11": 289.0,
         "2026-12-12": 289.0,
         "2026-12-13": 289.0,
-        "2026-12-14": 289.0
+        "2026-12-14": 289.0,
+        "2026-12-15": 289.0
       },
       "low_price": 289.0,
       "ph_ean": "0733369170717",
-      "rating": 4.4,
-      "synced": "2026-12-14",
-      "levering": "Uiterlijk 21 december in huis",
-      "levering_check": "2026-12-14"
+      "rating": 4.2,
+      "synced": "2026-12-15",
+      "levering": "Uiterlijk 22 december in huis",
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Stane",
@@ -252,21 +256,22 @@
         "2026-12-11": 169.0,
         "2026-12-12": 169.0,
         "2026-12-13": 169.0,
-        "2026-12-14": 169.0
+        "2026-12-14": 169.0,
+        "2026-12-15": 169.0
       },
       "low_price": 169.0,
       "ph_ean": "8720938925214",
       "rating": 4.6,
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "prev_price": 173.95,
       "prev_date": "2026-12-10",
       "levering": "Op voorraad. Voor 14:30 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14"
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "TibaGoods",
       "name": "Loopband 130 kg",
-      "price": 219.99,
+      "price": 349.99,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -299,19 +304,22 @@
         "2026-12-11": 219.99,
         "2026-12-12": 219.99,
         "2026-12-13": 219.99,
-        "2026-12-14": 219.99
+        "2026-12-14": 219.99,
+        "2026-12-15": 349.99
       },
       "low_price": 219.99,
       "ph_ean": "8721593124196",
       "rating": 4.5,
-      "synced": "2026-12-14",
-      "levering": "Uiterlijk 17 december in huis",
-      "levering_check": "2026-12-14"
+      "synced": "2026-12-15",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-15",
+      "prev_price": 219.99,
+      "prev_date": "2026-12-14"
     },
     {
       "brand": "Organess",
       "name": "Loopband 1 tot 12 km/u met Helling",
-      "price": 151.95,
+      "price": 149.95,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -344,21 +352,22 @@
         "2026-12-11": 159.95,
         "2026-12-12": 159.95,
         "2026-12-13": 159.95,
-        "2026-12-14": 151.95
+        "2026-12-14": 151.95,
+        "2026-12-15": 149.95
       },
-      "low_price": 151.95,
+      "low_price": 149.95,
       "ph_ean": "8721325623041",
       "rating": 4.6,
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14",
-      "prev_price": 159.95,
-      "prev_date": "2026-12-13"
+      "levering_check": "2026-12-15",
+      "prev_price": 151.95,
+      "prev_date": "2026-12-14"
     },
     {
       "brand": "Easystep",
       "name": "One Loopband met 10% Helling",
-      "price": 149.99,
+      "price": 159.99,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 4,4 van 5",
@@ -391,21 +400,22 @@
         "2026-12-11": 139.99,
         "2026-12-12": 139.99,
         "2026-12-13": 139.99,
-        "2026-12-14": 149.99
+        "2026-12-14": 149.99,
+        "2026-12-15": 159.99
       },
       "low_price": 139.99,
       "ph_ean": "8721325629586",
       "rating": 4.4,
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14",
-      "prev_price": 139.99,
-      "prev_date": "2026-12-13"
+      "levering_check": "2026-12-15",
+      "prev_price": 149.99,
+      "prev_date": "2026-12-14"
     },
     {
       "brand": "Lion D'or",
       "name": "Loopband Inklapbaar met App en Speaker",
-      "price": 129.99,
+      "price": 134.99,
       "score": 8.1,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -438,24 +448,25 @@
         "2026-12-11": 134.99,
         "2026-12-12": 129.99,
         "2026-12-13": 129.99,
-        "2026-12-14": 129.99
+        "2026-12-14": 129.99,
+        "2026-12-15": 134.99
       },
       "low_price": 129.99,
       "ph_ean": "8721082506274",
       "rating": 4.6,
-      "synced": "2026-12-14",
-      "prev_price": 134.99,
-      "prev_date": "2026-12-11",
-      "levering": "Uiterlijk 17 december in huis",
-      "levering_check": "2026-12-14"
+      "synced": "2026-12-15",
+      "prev_price": 129.99,
+      "prev_date": "2026-12-14",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "ROBORE",
       "name": "X5FD",
-      "price": 199.0,
+      "price": 178.0,
       "score": 8.0,
       "label": null,
-      "reviews": "bol-score 4,4 van 5",
+      "reviews": "bol-score 4,2 van 5",
       "oneliner": "Handmatige helling tot 40 procent en 159 kilo draaglast.",
       "specs": {
         "Snelheid": "1 tot 10 km/u",
@@ -483,16 +494,17 @@
         "2026-12-11": 194.0,
         "2026-12-12": 194.0,
         "2026-12-13": 194.0,
-        "2026-12-14": 199.0
+        "2026-12-14": 199.0,
+        "2026-12-15": 178.0
       },
-      "low_price": 194.0,
+      "low_price": 178.0,
       "ph_ean": "5010065287617",
-      "rating": 4.4,
-      "synced": "2026-12-14",
-      "levering": "Uiterlijk 21 december in huis",
-      "levering_check": "2026-12-14",
-      "prev_price": 194.0,
-      "prev_date": "2026-12-13"
+      "rating": 4.2,
+      "synced": "2026-12-15",
+      "levering": "Uiterlijk 22 december in huis",
+      "levering_check": "2026-12-15",
+      "prev_price": 199.0,
+      "prev_date": "2026-12-14"
     }
   ],
   "guide": [

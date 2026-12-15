@@ -34,7 +34,7 @@
     {
       "brand": "Black Box Trees",
       "name": "Toronto Deluxe 155 cm",
-      "price": 78.95,
+      "price": 72.95,
       "score": 9.1,
       "label": "Beste keuze",
       "reviews": "bol-score 4,8 van 5",
@@ -66,14 +66,17 @@
         "2026-12-11": 78.95,
         "2026-12-12": 78.95,
         "2026-12-13": 78.95,
-        "2026-12-14": 78.95
+        "2026-12-14": 78.95,
+        "2026-12-15": 72.95
       },
-      "low_price": 78.95,
+      "low_price": 72.95,
       "ph_ean": "8718861334708",
       "rating": 4.8,
-      "synced": "2026-12-14",
-      "levering": "Uiterlijk 16 december in huis",
-      "levering_check": "2026-12-14"
+      "synced": "2026-12-15",
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-15",
+      "prev_price": 78.95,
+      "prev_date": "2026-12-14"
     },
     {
       "brand": "Black Box Trees",
@@ -81,7 +84,7 @@
       "price": 70.0,
       "score": 8.9,
       "label": null,
-      "reviews": "bol-score 4,8 van 5",
+      "reviews": "bol-score 4,7 van 5",
       "oneliner": "Natuurgetrouwe vorm met scharniertakken voor 70 euro.",
       "specs": {
         "Hoogte": "155 cm",
@@ -111,15 +114,15 @@
       },
       "low_price": 70.0,
       "ph_ean": "8718861334555",
-      "rating": 4.8,
-      "synced": "2026-12-14",
+      "rating": 4.7,
+      "synced": "2026-12-15",
       "levering": "",
-      "levering_check": "2026-12-14"
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Everlands",
       "name": "Canada Spruce 150 cm",
-      "price": 79.0,
+      "price": 78.75,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -150,14 +153,17 @@
         "2026-12-11": 79.0,
         "2026-12-12": 79.0,
         "2026-12-13": 79.0,
-        "2026-12-14": 79.0
+        "2026-12-14": 79.0,
+        "2026-12-15": 78.75
       },
-      "low_price": 79.0,
+      "low_price": 78.75,
       "ph_ean": "8717427575197",
       "rating": 5.0,
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14"
+      "levering_check": "2026-12-15",
+      "prev_price": 79.0,
+      "prev_date": "2026-12-14"
     },
     {
       "brand": "Everlands",
@@ -193,19 +199,20 @@
         "2026-12-11": 88.0,
         "2026-12-12": 88.0,
         "2026-12-13": 88.0,
-        "2026-12-14": 88.0
+        "2026-12-14": 88.0,
+        "2026-12-15": 88.0
       },
       "low_price": 88.0,
       "ph_ean": "8718532571241",
       "rating": 4.7,
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14"
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Everlands",
       "name": "Allison Pine 150 cm",
-      "price": 61.03,
+      "price": 64.57,
       "score": 8.6,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,1 van 5",
@@ -235,16 +242,18 @@
       "ph": {
         "2026-12-11": 56.31,
         "2026-12-12": 58.08,
-        "2026-12-13": 61.03
+        "2026-12-13": 61.03,
+        "2026-12-14": 61.03,
+        "2026-12-15": 64.57
       },
       "low_price": 49.99,
       "ph_ean": "8718532572057",
       "rating": 4.1,
-      "synced": "2026-12-14",
-      "prev_price": 58.08,
-      "prev_date": "2026-12-12",
-      "levering": "",
-      "levering_check": "2026-12-14"
+      "synced": "2026-12-15",
+      "prev_price": 61.03,
+      "prev_date": "2026-12-14",
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "COSTWAY",
@@ -280,14 +289,15 @@
         "2026-12-11": 70.87,
         "2026-12-12": 70.87,
         "2026-12-13": 70.87,
-        "2026-12-14": 70.87
+        "2026-12-14": 70.87,
+        "2026-12-15": 70.87
       },
       "low_price": 70.87,
       "ph_ean": "0602226109422",
       "rating": 5.0,
-      "synced": "2026-12-14",
-      "levering": "Uiterlijk 17 december in huis",
-      "levering_check": "2026-12-14"
+      "synced": "2026-12-15",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Premfy",
@@ -323,21 +333,22 @@
         "2026-12-11": 47.99,
         "2026-12-12": 47.99,
         "2026-12-13": 46.99,
-        "2026-12-14": 44.99
+        "2026-12-14": 44.99,
+        "2026-12-15": 44.99
       },
       "low_price": 44.99,
       "ph_ean": "8720387377046",
       "rating": 3.9,
-      "synced": "2026-12-14",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
-      "levering_check": "2026-12-14",
+      "synced": "2026-12-15",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, donderdag in huis",
+      "levering_check": "2026-12-15",
       "prev_price": 46.99,
       "prev_date": "2026-12-13"
     },
     {
       "brand": "Blooming",
       "name": "Kunstkerstboom 150 cm",
-      "price": 33.33,
+      "price": 30.49,
       "score": 8.1,
       "label": null,
       "reviews": "bol-score 4,0 van 5",
@@ -368,16 +379,17 @@
         "2026-12-11": 37.12,
         "2026-12-12": 33.37,
         "2026-12-13": 35.52,
-        "2026-12-14": 33.33
+        "2026-12-14": 33.33,
+        "2026-12-15": 30.49
       },
-      "low_price": 33.33,
+      "low_price": 30.49,
       "ph_ean": "3560237287102",
       "rating": 4.0,
-      "synced": "2026-12-14",
-      "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14",
-      "prev_price": 35.52,
-      "prev_date": "2026-12-13"
+      "synced": "2026-12-15",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-15",
+      "prev_price": 33.33,
+      "prev_date": "2026-12-14"
     },
     {
       "brand": "HOMAVO",
@@ -418,9 +430,9 @@
       "low_price": 39.99,
       "ph_ean": "8712111361964",
       "rating": 5.0,
-      "synced": "2026-12-14",
-      "levering": "Uiterlijk 21 december in huis",
-      "levering_check": "2026-12-14"
+      "synced": "2026-12-15",
+      "levering": "",
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Black Box Trees",
@@ -456,14 +468,15 @@
         "2026-12-11": 28.99,
         "2026-12-12": 28.99,
         "2026-12-13": 28.99,
-        "2026-12-14": 28.99
+        "2026-12-14": 28.99,
+        "2026-12-15": 28.99
       },
       "low_price": 28.99,
       "ph_ean": "8718861279344",
       "rating": 4.1,
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14"
+      "levering_check": "2026-12-15"
     }
   ],
   "guide": [

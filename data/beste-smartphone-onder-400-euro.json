@@ -65,11 +65,11 @@
       "low_price": 354.2,
       "ph_ean": "8806095726236",
       "rating": 4.7,
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "prev_price": 366.07,
       "prev_date": "2026-12-11",
-      "levering": "Uiterlijk 17 december in huis",
-      "levering_check": "2026-12-14"
+      "levering": "",
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "OnePlus",
@@ -124,11 +124,11 @@
       },
       "low_price": 365.5,
       "ph_ean": "6921815629856",
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "prev_price": 385.0,
       "prev_date": "2026-12-09",
       "levering": "",
-      "levering_check": "2026-12-14"
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Google",
@@ -185,11 +185,11 @@
       },
       "low_price": 349.0,
       "ph_ean": "0840353922372",
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "prev_price": 359.9,
       "prev_date": "2026-12-02",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
-      "levering_check": "2026-12-14"
+      "levering": "",
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Samsung",
@@ -235,21 +235,22 @@
         "2026-12-11": 339.0,
         "2026-12-12": 339.0,
         "2026-12-13": 339.0,
-        "2026-12-14": 339.0
+        "2026-12-14": 339.0,
+        "2026-12-15": 339.0
       },
       "low_price": 339.0,
       "ph_ean": "8806097739944",
       "rating": 4.7,
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "prev_price": 349.0,
       "prev_date": "2026-12-09",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14"
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Nothing",
       "name": "Phone (3a) Lite 8/256GB",
-      "price": 269.0,
+      "price": 275.0,
       "score": 8.7,
       "label": null,
       "reviews": "",
@@ -282,13 +283,16 @@
         "2026-12-11": 269.0,
         "2026-12-12": 269.0,
         "2026-12-13": 269.0,
-        "2026-12-14": 269.0
+        "2026-12-14": 269.0,
+        "2026-12-15": 275.0
       },
       "low_price": 269.0,
       "ph_ean": "6974434227040",
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14"
+      "levering_check": "2026-12-15",
+      "prev_price": 269.0,
+      "prev_date": "2026-12-14"
     },
     {
       "brand": "Google",
@@ -321,7 +325,7 @@
       "ean": "0840244707934",
       "rating": 4.2,
       "levering": "",
-      "levering_check": "2026-12-14",
+      "levering_check": "2026-12-15",
       "bol_title": "Google Pixel 8a - 8/128GB - Zwart",
       "url": "https://www.bol.com/nl/nl/p/google-pixel-8a-8-128gb-zwart/9300000179545228/",
       "image": "https://media.s-bol.com/j9zpWrymnLGv/2ROxqpN/550x649.jpg",
@@ -331,12 +335,12 @@
       },
       "low_price": 219.9,
       "ph_ean": "0840244707934",
-      "synced": "2026-12-14"
+      "synced": "2026-12-15"
     },
     {
       "brand": "Motorola",
       "name": "edge 70 fusion 8/256GB",
-      "price": 379.0,
+      "price": 408.0,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 3,9 van 5",
@@ -385,15 +389,16 @@
         "2026-12-11": 379.0,
         "2026-12-12": 379.0,
         "2026-12-13": 379.0,
-        "2026-12-14": 379.0
+        "2026-12-14": 379.0,
+        "2026-12-15": 408.0
       },
       "low_price": 349.0,
       "ph_ean": "0840493621722",
-      "synced": "2026-12-14",
-      "prev_price": 369.0,
-      "prev_date": "2026-12-07",
-      "levering": "Op voorraad. Voor 21:30 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14"
+      "synced": "2026-12-15",
+      "prev_price": 379.0,
+      "prev_date": "2026-12-14",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Samsung",
@@ -447,15 +452,16 @@
         "2026-12-11": 369.99,
         "2026-12-12": 369.99,
         "2026-12-13": 369.99,
-        "2026-12-14": 369.99
+        "2026-12-14": 369.99,
+        "2026-12-15": 369.99
       },
       "low_price": 341.0,
       "ph_ean": "8806095982885",
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "prev_price": 341.0,
       "prev_date": "2026-12-02",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14"
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "OnePlus",
@@ -509,20 +515,21 @@
         "2026-12-11": 379.0,
         "2026-12-12": 379.0,
         "2026-12-13": 379.0,
-        "2026-12-14": 379.0
+        "2026-12-14": 379.0,
+        "2026-12-15": 379.0
       },
       "low_price": 369.0,
       "ph_ean": "6921815631972",
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "prev_price": 369.0,
       "prev_date": "2026-12-03",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14"
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Xiaomi",
       "name": "Redmi Note 17 Pro Max 5G 8/256GB",
-      "price": 358.79,
+      "price": 354.0,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -570,16 +577,17 @@
         "2026-12-11": 358.79,
         "2026-12-12": 358.79,
         "2026-12-13": 358.79,
-        "2026-12-14": 358.79
+        "2026-12-14": 358.79,
+        "2026-12-15": 354.0
       },
       "low_price": 343.76,
       "ph_ean": "6939093012178",
-      "synced": "2026-12-14",
-      "prev_price": 357.99,
-      "prev_date": "2026-12-11",
+      "synced": "2026-12-15",
+      "prev_price": 358.79,
+      "prev_date": "2026-12-14",
       "rating": 5.0,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14"
+      "levering_check": "2026-12-15"
     }
   ],
   "guide": [

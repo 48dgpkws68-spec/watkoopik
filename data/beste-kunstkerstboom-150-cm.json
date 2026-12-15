@@ -142,16 +142,16 @@
       },
       "low_price": 81.99,
       "ph_ean": "0756770520322",
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "prev_price": 89.99,
       "prev_date": "2026-12-07",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14"
+      "levering": "",
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Triumph Tree",
       "name": "Sherwood Deluxe 155 cm",
-      "price": 91.95,
+      "price": 185.04,
       "score": 9.2,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -183,19 +183,22 @@
         "2026-12-11": 91.95,
         "2026-12-12": 91.95,
         "2026-12-13": 91.95,
-        "2026-12-14": 91.95
+        "2026-12-14": 91.95,
+        "2026-12-15": 185.04
       },
       "low_price": 91.95,
       "ph_ean": "8711473288407",
       "rating": 5.0,
-      "synced": "2026-12-14",
-      "levering": "Uiterlijk 16 december in huis",
-      "levering_check": "2026-12-14"
+      "synced": "2026-12-15",
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-15",
+      "prev_price": 91.95,
+      "prev_date": "2026-12-14"
     },
     {
       "brand": "Everlands",
       "name": "Allison Pine 150 cm",
-      "price": 61.03,
+      "price": 64.57,
       "score": 9.0,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,1 van 5",
@@ -226,16 +229,18 @@
         "2026-12-10": 49.99,
         "2026-12-11": 56.31,
         "2026-12-12": 58.08,
-        "2026-12-13": 61.03
+        "2026-12-13": 61.03,
+        "2026-12-14": 61.03,
+        "2026-12-15": 64.57
       },
       "low_price": 49.99,
       "ph_ean": "8718532572057",
       "rating": 4.1,
-      "synced": "2026-12-14",
-      "prev_price": 58.08,
-      "prev_date": "2026-12-12",
-      "levering": "",
-      "levering_check": "2026-12-14"
+      "synced": "2026-12-15",
+      "prev_price": 61.03,
+      "prev_date": "2026-12-14",
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Everlands",
@@ -272,13 +277,14 @@
         "2026-12-11": 119.99,
         "2026-12-12": 119.99,
         "2026-12-13": 119.99,
-        "2026-12-14": 119.99
+        "2026-12-14": 119.99,
+        "2026-12-15": 119.99
       },
       "low_price": 119.99,
       "ph_ean": "8719538775008",
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14"
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Triumph Tree",
@@ -333,20 +339,21 @@
         "2026-12-11": 107.99,
         "2026-12-12": 107.99,
         "2026-12-13": 107.95,
-        "2026-12-14": 107.95
+        "2026-12-14": 107.95,
+        "2026-12-15": 107.95
       },
       "low_price": 107.95,
       "ph_ean": "8712799685215",
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "prev_price": 107.99,
       "prev_date": "2026-12-12",
       "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14"
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Black Box Trees",
       "name": "Toronto Deluxe 155 cm",
-      "price": 78.95,
+      "price": 72.95,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,8 van 5",
@@ -393,20 +400,21 @@
         "2026-12-11": 78.95,
         "2026-12-12": 78.95,
         "2026-12-13": 78.95,
-        "2026-12-14": 78.95
+        "2026-12-14": 78.95,
+        "2026-12-15": 72.95
       },
-      "low_price": 73.95,
+      "low_price": 72.95,
       "ph_ean": "8718861334708",
-      "synced": "2026-12-14",
-      "prev_price": 90.95,
-      "prev_date": "2026-12-03",
-      "levering": "Uiterlijk 16 december in huis",
-      "levering_check": "2026-12-14"
+      "synced": "2026-12-15",
+      "prev_price": 78.95,
+      "prev_date": "2026-12-14",
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Black Box Trees",
       "name": "Charlton smal 155 cm",
-      "price": 35.63,
+      "price": 33.0,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -456,15 +464,16 @@
         "2026-12-11": 38.5,
         "2026-12-12": 36.22,
         "2026-12-13": 38.67,
-        "2026-12-14": 35.63
+        "2026-12-14": 35.63,
+        "2026-12-15": 33.0
       },
-      "low_price": 34.29,
+      "low_price": 33.0,
       "ph_ean": "8720967840205",
-      "synced": "2026-12-14",
-      "prev_price": 38.67,
-      "prev_date": "2026-12-13",
-      "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14"
+      "synced": "2026-12-15",
+      "prev_price": 35.63,
+      "prev_date": "2026-12-14",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Triumph Tree",
@@ -511,15 +520,16 @@
         "2026-12-11": 52.95,
         "2026-12-12": 52.95,
         "2026-12-13": 52.95,
-        "2026-12-14": 52.95
+        "2026-12-14": 52.95,
+        "2026-12-15": 52.95
       },
       "low_price": 48.69,
       "ph_ean": "0756770533124",
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "prev_price": 75.77,
       "prev_date": "2026-12-06",
-      "levering": "Uiterlijk 16 december in huis",
-      "levering_check": "2026-12-14"
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Black Box Trees",
@@ -556,19 +566,20 @@
         "2026-12-11": 28.99,
         "2026-12-12": 28.99,
         "2026-12-13": 28.99,
-        "2026-12-14": 28.99
+        "2026-12-14": 28.99,
+        "2026-12-15": 28.99
       },
       "low_price": 28.99,
       "ph_ean": "8718861279344",
       "rating": 4.1,
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14"
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Everlands",
       "name": "Pencil Pine besneeuwd 150 cm",
-      "price": 35.99,
+      "price": 35.0,
       "score": 8.0,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -618,13 +629,16 @@
         "2026-12-11": 35.99,
         "2026-12-12": 35.99,
         "2026-12-13": 35.99,
-        "2026-12-14": 35.99
+        "2026-12-14": 35.99,
+        "2026-12-15": 35.0
       },
-      "low_price": 35.99,
+      "low_price": 35.0,
       "ph_ean": "8718533661361",
-      "synced": "2026-12-14",
-      "levering": "Uiterlijk 16 december in huis",
-      "levering_check": "2026-12-14"
+      "synced": "2026-12-15",
+      "levering": "Uiterlijk 17 december in huis",
+      "levering_check": "2026-12-15",
+      "prev_price": 35.99,
+      "prev_date": "2026-12-14"
     }
   ],
   "wissels": [

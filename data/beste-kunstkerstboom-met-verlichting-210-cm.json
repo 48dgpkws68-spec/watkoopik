@@ -133,9 +133,9 @@
       "low_price": 189.0,
       "ph_ean": "8717591887034",
       "rating": 3.3,
-      "synced": "2026-12-14",
-      "levering": "Uiterlijk 17 december in huis",
-      "levering_check": "2026-12-14"
+      "synced": "2026-12-15",
+      "levering": "",
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "PristinePine",
@@ -190,14 +190,15 @@
         "2026-12-11": 189.95,
         "2026-12-12": 189.95,
         "2026-12-13": 189.95,
-        "2026-12-14": 189.95
+        "2026-12-14": 189.95,
+        "2026-12-15": 189.95
       },
       "low_price": 189.95,
       "ph_ean": "8720929477654",
       "rating": 4.9,
-      "synced": "2026-12-14",
-      "levering": "Uiterlijk 17 december in huis",
-      "levering_check": "2026-12-14"
+      "synced": "2026-12-15",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "HOOMstyle",
@@ -230,14 +231,15 @@
       "url": "https://www.bol.com/nl/nl/p/kunstkerstboom-excellent-slim-led-210-kerstboom-smal-met-led-verlichting-h210-x-o90-cm-groen-mix-pvc-pe/9300000189678751/",
       "image": "https://media.s-bol.com/4M6K4rgzPVwn/PjNK1Qy/550x687.jpg",
       "ph": {
-        "2026-12-14": 239.0
+        "2026-12-14": 239.0,
+        "2026-12-15": 239.0
       },
       "low_price": 239.0,
       "ph_ean": "8720955641609",
       "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14",
+      "levering_check": "2026-12-15",
       "rating": 5.0,
-      "synced": "2026-12-14"
+      "synced": "2026-12-15"
     },
     {
       "brand": "Maison Noelle",
@@ -245,7 +247,7 @@
       "price": 107.95,
       "score": 9.0,
       "label": "Beste prijs-kwaliteit",
-      "reviews": "bol-score 4,4 van 5",
+      "reviews": "bol-score 4,5 van 5",
       "oneliner": "Volle boom met 1.316 takpunten en 450 led voor ruim 100 euro.",
       "specs": {
         "Hoogte": "210 cm",
@@ -291,16 +293,17 @@
         "2026-12-11": 107.95,
         "2026-12-12": 107.95,
         "2026-12-13": 107.95,
-        "2026-12-14": 107.95
+        "2026-12-14": 107.95,
+        "2026-12-15": 107.95
       },
       "low_price": 104.95,
       "ph_ean": "8721569480424",
-      "rating": 4.4,
-      "synced": "2026-12-14",
+      "rating": 4.5,
+      "synced": "2026-12-15",
       "prev_price": 104.95,
       "prev_date": "2026-11-30",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
-      "levering_check": "2026-12-14"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Ozocozy",
@@ -337,14 +340,15 @@
         "2026-12-11": 119.99,
         "2026-12-12": 119.99,
         "2026-12-13": 99.99,
-        "2026-12-14": 119.99
+        "2026-12-14": 119.99,
+        "2026-12-15": 119.99
       },
       "low_price": 99.99,
       "ph_ean": "8721008069210",
       "rating": 4.5,
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14",
+      "levering_check": "2026-12-15",
       "prev_price": 99.99,
       "prev_date": "2026-12-13"
     },
@@ -396,16 +400,17 @@
         "2026-12-11": 125.0,
         "2026-12-12": 125.0,
         "2026-12-13": 125.0,
-        "2026-12-14": 125.0
+        "2026-12-14": 125.0,
+        "2026-12-15": 125.0
       },
       "low_price": 125.0,
       "ph_ean": "8717591889571",
       "rating": 4.3,
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "prev_price": 129.0,
       "prev_date": "2026-12-08",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14"
+      "levering": "Uiterlijk 17 december in huis",
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "VANKEL",
@@ -413,7 +418,7 @@
       "price": 89.87,
       "score": 8.6,
       "label": null,
-      "reviews": "bol-score 4,0 van 5",
+      "reviews": "bol-score 3,7 van 5",
       "oneliner": "Klassieke groene PVC-boom met 1050 takpunten en 350 lichtpunten.",
       "specs": {
         "Hoogte": "215 cm",
@@ -459,16 +464,17 @@
         "2026-12-11": 89.87,
         "2026-12-12": 89.87,
         "2026-12-13": 89.87,
-        "2026-12-14": 89.87
+        "2026-12-14": 89.87,
+        "2026-12-15": 89.87
       },
       "low_price": 89.87,
       "ph_ean": "0716627128309",
-      "rating": 4.0,
-      "synced": "2026-12-14",
+      "rating": 3.7,
+      "synced": "2026-12-15",
       "prev_price": 101.49,
       "prev_date": "2026-12-11",
-      "levering": "Uiterlijk 21 december in huis",
-      "levering_check": "2026-12-14"
+      "levering": "Uiterlijk 22 december in huis",
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Everlands",
@@ -507,15 +513,16 @@
         "2026-12-11": 179.99,
         "2026-12-12": 179.99,
         "2026-12-13": 179.99,
-        "2026-12-14": 179.99
+        "2026-12-14": 179.99,
+        "2026-12-15": 179.99
       },
       "low_price": 179.99,
       "rating": 5.0,
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "prev_price": 181.0,
       "prev_date": "2026-12-11",
       "levering": "Op voorraad. Voor 23:30 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14"
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Black Box Trees",
@@ -569,23 +576,24 @@
         "2026-12-11": 149.0,
         "2026-12-12": 149.0,
         "2026-12-13": 149.0,
-        "2026-12-14": 149.0
+        "2026-12-14": 149.0,
+        "2026-12-15": 149.0
       },
       "low_price": 145.35,
       "ph_ean": "8720983308956",
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "prev_price": 154.0,
       "prev_date": "2026-12-06",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14"
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Black Box Trees",
       "name": "Charlton smal 215 cm met 160 LED",
-      "price": 74.06,
+      "price": 74.16,
       "score": 8.2,
       "label": null,
-      "reviews": "bol-score 4,3 van 5",
+      "reviews": "bol-score 4,4 van 5",
       "oneliner": "Zuilvormige boom van 56 cm breed met dimmer en timer.",
       "specs": {
         "Hoogte": "215 cm",
@@ -631,16 +639,17 @@
         "2026-12-11": 74.06,
         "2026-12-12": 74.06,
         "2026-12-13": 74.06,
-        "2026-12-14": 74.06
+        "2026-12-14": 74.06,
+        "2026-12-15": 74.16
       },
       "low_price": 68.0,
       "ph_ean": "8720967840274",
-      "rating": 4.3,
-      "synced": "2026-12-14",
-      "prev_price": 81.86,
-      "prev_date": "2026-12-10",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
-      "levering_check": "2026-12-14"
+      "rating": 4.4,
+      "synced": "2026-12-15",
+      "prev_price": 74.06,
+      "prev_date": "2026-12-14",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, donderdag in huis",
+      "levering_check": "2026-12-15"
     }
   ],
   "wissels": [

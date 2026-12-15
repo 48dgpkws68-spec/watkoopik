@@ -71,13 +71,14 @@
         "2026-12-11": 999.0,
         "2026-12-12": 999.0,
         "2026-12-13": 999.0,
-        "2026-12-14": 999.0
+        "2026-12-14": 999.0,
+        "2026-12-15": 999.0
       },
       "low_price": 999.0,
       "ph_ean": "8806096361924",
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-14"
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Philips",
@@ -115,22 +116,23 @@
         "2026-12-11": 899.0,
         "2026-12-12": 899.0,
         "2026-12-13": 899.0,
-        "2026-12-14": 899.0
+        "2026-12-14": 899.0,
+        "2026-12-15": 899.0
       },
       "low_price": 899.0,
       "ph_ean": "8718863037133",
       "rating": 4.8,
-      "synced": "2026-12-14",
-      "levering": "Uiterlijk 21 december in huis",
-      "levering_check": "2026-12-14"
+      "synced": "2026-12-15",
+      "levering": "Uiterlijk 22 december in huis",
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Samsung",
       "name": "QE65S95H",
-      "price": 1990.0,
+      "price": 1995.0,
       "score": 9.3,
       "label": "Beste premium",
-      "reviews": "bol-score 4,5 van 5",
+      "reviews": "bol-score 4,6 van 5",
       "oneliner": "Het QD-OLED-topmodel van Samsung met reflectievrij scherm.",
       "specs": {
         "Formaat": "65 inch",
@@ -156,9 +158,8 @@
       "bol_title": "Samsung QE65S95H - 65 inch - 4K QD-OLED - 2026 - Smart TV",
       "url": "https://www.bol.com/nl/nl/p/samsung-qe65s95hftxxn-qd-oled-65-inch/9300000278246901/",
       "image": "https://media.s-bol.com/R3lkYEER70GO/J86WLy2/550x344.jpg",
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "ph": {
-        "2026-10-15": 2233.3,
         "2026-10-16": 2210.97,
         "2026-10-17": 2210.97,
         "2026-10-18": 2249.0,
@@ -216,15 +217,16 @@
         "2026-12-11": 1995.0,
         "2026-12-12": 1995.0,
         "2026-12-13": 1969.0,
-        "2026-12-14": 1990.0
+        "2026-12-14": 1990.0,
+        "2026-12-15": 1995.0
       },
       "low_price": 1879.0,
-      "prev_price": 1969.0,
-      "prev_date": "2026-12-13",
+      "prev_price": 1990.0,
+      "prev_date": "2026-12-14",
       "ph_ean": "8806099136116",
-      "rating": 4.5,
-      "levering": "Uiterlijk 16 december in huis",
-      "levering_check": "2026-12-14"
+      "rating": 4.6,
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Samsung",
@@ -258,9 +260,8 @@
       "bol_title": "Samsung QE65QN83H - 65 inch - 4K Neo QLED - 2026 - Smart TV",
       "url": "https://www.bol.com/nl/nl/p/samsung-qe65qn83hauxxn-neo-qled-65-inch/9300000294982187/",
       "image": "https://media.s-bol.com/JmBMkZ4rwVXl/mQm9pLG/550x334.jpg",
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "ph": {
-        "2026-10-15": 1299.0,
         "2026-10-16": 1299.0,
         "2026-10-17": 1299.0,
         "2026-10-18": 1299.0,
@@ -318,14 +319,15 @@
         "2026-12-11": 1199.0,
         "2026-12-12": 1199.0,
         "2026-12-13": 1199.0,
-        "2026-12-14": 1199.0
+        "2026-12-14": 1199.0,
+        "2026-12-15": 1199.0
       },
       "low_price": 1019.0,
       "prev_price": 1099.0,
       "prev_date": "2026-12-11",
       "ph_ean": "8806099129613",
       "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14"
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Sony",
@@ -358,10 +360,9 @@
       "ean": "4548736178335",
       "url": "https://www.bol.com/nl/nl/p/sony-bravia-7-ii-65-inch-4k-rgb-miniled-2026-smart-tv/9300000301594038/",
       "image": "https://media.s-bol.com/mr76KxAlrvyp/GR08vN3/550x346.jpg",
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "bol_title": "Sony BRAVIA 7 II - 65 inch - 4K RGB-LED TV - 2026 - Smart TV - True RGB",
       "ph": {
-        "2026-10-15": 2299.0,
         "2026-10-16": 2299.0,
         "2026-10-17": 2299.0,
         "2026-10-18": 2299.0,
@@ -419,7 +420,8 @@
         "2026-12-11": 1999.0,
         "2026-12-12": 1999.0,
         "2026-12-13": 1999.0,
-        "2026-12-14": 1999.0
+        "2026-12-14": 1999.0,
+        "2026-12-15": 1999.0
       },
       "low_price": 1899.0,
       "prev_price": 2089.0,
@@ -427,7 +429,7 @@
       "ph_ean": "4548736178335",
       "rating": 4.0,
       "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-14"
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Philips",
@@ -479,15 +481,16 @@
         "2026-12-11": 999.0,
         "2026-12-12": 999.0,
         "2026-12-13": 999.0,
-        "2026-12-14": 999.0
+        "2026-12-14": 999.0,
+        "2026-12-15": 999.0
       },
       "low_price": 899.0,
       "ph_ean": "8718863052037",
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "prev_price": 1099.0,
       "prev_date": "2026-12-06",
       "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-14"
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Philips",
@@ -550,16 +553,17 @@
         "2026-12-11": 575.93,
         "2026-12-12": 569.0,
         "2026-12-13": 569.0,
-        "2026-12-14": 569.0
+        "2026-12-14": 569.0,
+        "2026-12-15": 569.0
       },
       "low_price": 549.0,
       "ph_ean": "8718863051689",
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "rating": 4.0,
       "prev_price": 575.93,
       "prev_date": "2026-12-11",
-      "levering": "Uiterlijk 16 december in huis",
-      "levering_check": "2026-12-14"
+      "levering": "Uiterlijk 17 december in huis",
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "TCL",
@@ -613,14 +617,15 @@
         "2026-12-11": 509.0,
         "2026-12-12": 509.0,
         "2026-12-13": 509.0,
-        "2026-12-14": 509.0
+        "2026-12-14": 509.0,
+        "2026-12-15": 509.0
       },
       "low_price": 509.0,
       "ph_ean": "5901292526986",
       "rating": 4.4,
-      "synced": "2026-12-14",
-      "levering": "Uiterlijk 17 december in huis",
-      "levering_check": "2026-12-14"
+      "synced": "2026-12-15",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Samsung",
@@ -628,7 +633,7 @@
       "price": 579.0,
       "score": 8.3,
       "label": null,
-      "reviews": "bol-score 4,7 van 5",
+      "reviews": "bol-score 4,8 van 5",
       "oneliner": "Betaalbare 55 inch mini-led van Samsung uit 2026.",
       "specs": {
         "Formaat": "55 inch",
@@ -654,9 +659,8 @@
       "bol_title": "Samsung UE55M74H - 55 inch - 4K MiniLED - 2026 + 3 jaar extra garantie - Smart TV",
       "url": "https://www.bol.com/nl/nl/p/samsung-55m74h-55-inch-4k-miniled-2026-smart-tv/9300000284690212/",
       "image": "https://media.s-bol.com/R9MJzoXloMmK/oVRMzrA/550x358.jpg",
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "ph": {
-        "2026-10-15": 579.0,
         "2026-10-16": 579.0,
         "2026-10-17": 579.0,
         "2026-10-18": 579.0,
@@ -714,15 +718,16 @@
         "2026-12-11": 579.0,
         "2026-12-12": 579.0,
         "2026-12-13": 579.0,
-        "2026-12-14": 579.0
+        "2026-12-14": 579.0,
+        "2026-12-15": 579.0
       },
       "low_price": 479.0,
       "prev_price": 519.0,
       "prev_date": "2026-12-05",
       "ph_ean": "8806099134334",
-      "rating": 4.7,
+      "rating": 4.8,
       "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-14"
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Hisense",
@@ -797,16 +802,17 @@
         "2026-12-11": 569.0,
         "2026-12-12": 569.0,
         "2026-12-13": 569.0,
-        "2026-12-14": 569.0
+        "2026-12-14": 569.0,
+        "2026-12-15": 569.0
       },
       "low_price": 499.0,
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "prev_price": 599.0,
       "prev_date": "2026-12-06",
       "ph_ean": "6942351432779",
       "rating": 4.8,
       "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-14"
+      "levering_check": "2026-12-15"
     }
   ],
   "guide": [

@@ -36,7 +36,7 @@
       "price": 239.99,
       "score": 9.3,
       "label": "Beste keuze",
-      "reviews": "bol-score 4,5 van 5",
+      "reviews": "bol-score 4,6 van 5",
       "oneliner": "Hoogste CADR van de lijst, ook voor een woonkamer met open keuken.",
       "specs": {
         "CADR": "713 m³/u",
@@ -87,21 +87,22 @@
         "2026-12-11": 239.99,
         "2026-12-12": 239.99,
         "2026-12-13": 239.99,
-        "2026-12-14": 239.99
+        "2026-12-14": 239.99,
+        "2026-12-15": 239.99
       },
       "low_price": 229.99,
       "ph_ean": "8809825509505",
-      "rating": 4.5,
-      "synced": "2026-12-14",
+      "rating": 4.6,
+      "synced": "2026-12-15",
       "prev_price": 349.99,
       "prev_date": "2026-12-06",
-      "levering": "Uiterlijk 16 december in huis",
-      "levering_check": "2026-12-14"
+      "levering": "Uiterlijk 17 december in huis",
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Philips",
       "name": "PureProtect 3200 AC3220/10",
-      "price": 259.0,
+      "price": 275.0,
       "score": 9.1,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -155,21 +156,22 @@
         "2026-12-11": 259.0,
         "2026-12-12": 259.0,
         "2026-12-13": 259.0,
-        "2026-12-14": 259.0
+        "2026-12-14": 259.0,
+        "2026-12-15": 275.0
       },
       "low_price": 239.0,
       "ph_ean": "8720389039317",
       "rating": 4.7,
-      "synced": "2026-12-14",
-      "prev_price": 274.0,
-      "prev_date": "2026-12-06",
-      "levering": "Uiterlijk 16 december in huis",
-      "levering_check": "2026-12-14"
+      "synced": "2026-12-15",
+      "prev_price": 259.0,
+      "prev_date": "2026-12-14",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Duux",
       "name": "Bright 2",
-      "price": 149.0,
+      "price": 154.0,
       "score": 8.3,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,5 van 5",
@@ -222,15 +224,16 @@
         "2026-12-11": 149.99,
         "2026-12-12": 149.99,
         "2026-12-13": 149.0,
-        "2026-12-14": 149.0
+        "2026-12-14": 149.0,
+        "2026-12-15": 154.0
       },
       "low_price": 132.99,
       "ph_ean": "8716164992243",
-      "synced": "2026-12-14",
-      "prev_price": 149.99,
-      "prev_date": "2026-12-12",
+      "synced": "2026-12-15",
+      "prev_price": 149.0,
+      "prev_date": "2026-12-14",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14"
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Levoit",
@@ -285,12 +288,13 @@
         "2026-12-11": 399.0,
         "2026-12-12": 399.0,
         "2026-12-13": 399.0,
-        "2026-12-14": 399.0
+        "2026-12-14": 399.0,
+        "2026-12-15": 399.0
       },
       "low_price": 399.0,
-      "synced": "2026-12-14",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, donderdag in huis",
-      "levering_check": "2026-12-14"
+      "synced": "2026-12-15",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, vrijdag in huis",
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Xiaomi",
@@ -349,14 +353,15 @@
         "2026-12-11": 349.0,
         "2026-12-12": 349.0,
         "2026-12-13": 349.0,
-        "2026-12-14": 349.0
+        "2026-12-14": 349.0,
+        "2026-12-15": 349.0
       },
       "low_price": 349.0,
       "ph_ean": "6934177793394",
       "rating": 5.0,
-      "synced": "2026-12-14",
-      "levering": "Uiterlijk 21 december in huis",
-      "levering_check": "2026-12-14"
+      "synced": "2026-12-15",
+      "levering": "Uiterlijk 22 december in huis",
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Coway",
@@ -364,7 +369,7 @@
       "price": 239.99,
       "score": 8.7,
       "label": null,
-      "reviews": "bol-score 4,6 van 5",
+      "reviews": "bol-score 4,7 van 5",
       "oneliner": "Eenvoudige allrounder met 421 m³/u en filters voor een jaar.",
       "specs": {
         "CADR": "421 m³/u",
@@ -415,16 +420,17 @@
         "2026-12-11": 239.99,
         "2026-12-12": 239.99,
         "2026-12-13": 239.99,
-        "2026-12-14": 239.99
+        "2026-12-14": 239.99,
+        "2026-12-15": 239.99
       },
       "low_price": 159.99,
       "ph_ean": "8809825509802",
-      "rating": 4.6,
-      "synced": "2026-12-14",
+      "rating": 4.7,
+      "synced": "2026-12-15",
       "prev_price": 159.99,
       "prev_date": "2026-11-19",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14"
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Rolfstone",
@@ -482,16 +488,17 @@
         "2026-12-11": 249.0,
         "2026-12-12": 249.0,
         "2026-12-13": 249.0,
-        "2026-12-14": 249.0
+        "2026-12-14": 249.0,
+        "2026-12-15": 249.0
       },
       "low_price": 219.0,
       "ph_ean": "8719327716229",
       "rating": 4.5,
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "prev_price": 219.0,
       "prev_date": "2026-11-30",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14"
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Philips",
@@ -528,19 +535,20 @@
         "2026-12-11": 189.0,
         "2026-12-12": 189.0,
         "2026-12-13": 189.0,
-        "2026-12-14": 189.0
+        "2026-12-14": 189.0,
+        "2026-12-15": 189.0
       },
       "low_price": 189.0,
       "ph_ean": "8720389064678",
       "rating": 4.6,
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14"
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Xiaomi",
       "name": "Smart Air Purifier 4 Pro",
-      "price": 261.33,
+      "price": 249.0,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 4,4 van 5",
@@ -593,16 +601,17 @@
         "2026-12-11": 262.94,
         "2026-12-12": 249.0,
         "2026-12-13": 262.93,
-        "2026-12-14": 261.33
+        "2026-12-14": 261.33,
+        "2026-12-15": 249.0
       },
       "low_price": 219.0,
       "ph_ean": "6934177743665",
       "rating": 4.4,
-      "synced": "2026-12-14",
-      "prev_price": 262.93,
-      "prev_date": "2026-12-13",
+      "synced": "2026-12-15",
+      "prev_price": 261.33,
+      "prev_date": "2026-12-14",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14"
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Rowenta",
@@ -660,14 +669,15 @@
         "2026-12-11": 139.99,
         "2026-12-12": 139.99,
         "2026-12-13": 139.99,
-        "2026-12-14": 139.99
+        "2026-12-14": 139.99,
+        "2026-12-15": 139.99
       },
       "low_price": 139.99,
       "ph_ean": "3121047260800",
       "rating": 4.2,
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14"
+      "levering_check": "2026-12-15"
     }
   ],
   "guide": [

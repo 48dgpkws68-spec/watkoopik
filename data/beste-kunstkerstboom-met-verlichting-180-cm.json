@@ -89,11 +89,11 @@
       },
       "low_price": 125.78,
       "ph_ean": "8717591889298",
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "prev_price": 129.0,
       "prev_date": "2026-12-08",
-      "levering": "Uiterlijk 17 december in huis",
-      "levering_check": "2026-12-14"
+      "levering": "",
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Royal Christmas",
@@ -145,11 +145,11 @@
       "low_price": 223.28,
       "ph_ean": "8717591888642",
       "rating": 5.0,
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "prev_price": 223.28,
       "prev_date": "2026-12-02",
-      "levering": "Uiterlijk 17 december in huis",
-      "levering_check": "2026-12-14"
+      "levering": "",
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Maison Noelle",
@@ -157,7 +157,7 @@
       "price": 88.95,
       "score": 9.1,
       "label": "Beste prijs-kwaliteit",
-      "reviews": "bol-score 4,4 van 5",
+      "reviews": "bol-score 4,5 van 5",
       "oneliner": "Volle verlichte boom met 350 LED en 920 takken onder 90 euro.",
       "specs": {
         "Hoogte": "180 cm",
@@ -195,21 +195,22 @@
         "2026-12-11": 88.95,
         "2026-12-12": 88.95,
         "2026-12-13": 88.95,
-        "2026-12-14": 88.95
+        "2026-12-14": 88.95,
+        "2026-12-15": 88.95
       },
       "low_price": 88.95,
       "ph_ean": "8721569480417",
-      "rating": 4.4,
-      "synced": "2026-12-14",
+      "rating": 4.5,
+      "synced": "2026-12-15",
       "prev_price": 89.95,
       "prev_date": "2026-12-02",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
-      "levering_check": "2026-12-14"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Excellent Trees",
       "name": "LED Stavanger 180 cm met 350 LED",
-      "price": 198.0,
+      "price": 179.0,
       "score": 9.0,
       "label": "Beste premium",
       "reviews": "bol-score 4,3 van 5",
@@ -244,13 +245,16 @@
         "2026-12-11": 198.0,
         "2026-12-12": 198.0,
         "2026-12-13": 198.0,
-        "2026-12-14": 198.0
+        "2026-12-14": 198.0,
+        "2026-12-15": 179.0
       },
-      "low_price": 198.0,
+      "low_price": 179.0,
       "rating": 4.3,
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14"
+      "levering_check": "2026-12-15",
+      "prev_price": 198.0,
+      "prev_date": "2026-12-14"
     },
     {
       "brand": "PristinePine",
@@ -307,13 +311,14 @@
         "2026-12-11": 169.95,
         "2026-12-12": 169.95,
         "2026-12-13": 169.95,
-        "2026-12-14": 169.95
+        "2026-12-14": 169.95,
+        "2026-12-15": 169.95
       },
       "low_price": 169.95,
       "ph_ean": "8720929477647",
-      "synced": "2026-12-14",
-      "levering": "Uiterlijk 17 december in huis",
-      "levering_check": "2026-12-14"
+      "synced": "2026-12-15",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Royal Christmas",
@@ -367,14 +372,15 @@
         "2026-12-11": 109.0,
         "2026-12-12": 109.0,
         "2026-12-13": 109.0,
-        "2026-12-14": 109.0
+        "2026-12-14": 109.0,
+        "2026-12-15": 109.0
       },
       "low_price": 97.0,
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "prev_price": 97.0,
       "prev_date": "2026-12-08",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14"
+      "levering": "Uiterlijk 17 december in huis",
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Royal Christmas",
@@ -414,10 +420,10 @@
       },
       "low_price": 99.0,
       "ph_ean": "8717591889038",
-      "levering": "Uiterlijk 17 december in huis",
-      "levering_check": "2026-12-14",
+      "levering": "",
+      "levering_check": "2026-12-15",
       "rating": 4.0,
-      "synced": "2026-12-14"
+      "synced": "2026-12-15"
     },
     {
       "brand": "Royal Christmas",
@@ -458,9 +464,9 @@
       "low_price": 139.0,
       "ph_ean": "8717591884897",
       "rating": 4.4,
-      "synced": "2026-12-14",
-      "levering": "Uiterlijk 17 december in huis",
-      "levering_check": "2026-12-14"
+      "synced": "2026-12-15",
+      "levering": "",
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Buxibo",
@@ -516,15 +522,16 @@
         "2026-12-11": 54.99,
         "2026-12-12": 54.99,
         "2026-12-13": 54.99,
-        "2026-12-14": 54.99
+        "2026-12-14": 54.99,
+        "2026-12-15": 54.99
       },
       "low_price": 54.99,
       "ph_ean": "8720701734838",
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "prev_price": 69.99,
       "prev_date": "2026-12-06",
-      "levering": "Uiterlijk 16 december in huis",
-      "levering_check": "2026-12-14"
+      "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-15"
     },
     {
       "brand": "Black Box Trees",
@@ -581,15 +588,16 @@
         "2026-12-11": 53.99,
         "2026-12-12": 53.99,
         "2026-12-13": 53.99,
-        "2026-12-14": 53.99
+        "2026-12-14": 53.99,
+        "2026-12-15": 53.99
       },
       "low_price": 53.99,
       "ph_ean": "8718861279399",
-      "synced": "2026-12-14",
+      "synced": "2026-12-15",
       "prev_price": 54.99,
       "prev_date": "2026-12-07",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-14"
+      "levering_check": "2026-12-15"
     }
   ],
   "guide": [
