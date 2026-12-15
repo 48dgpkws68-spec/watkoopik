@@ -117,7 +117,7 @@
     "bron": "data"
    }
   ],
-  "_tot": "f621948345f6436ff808d72a7d171702cd66e54e",
+  "_tot": "fc5dc68f0d57e755c60d306283bae0adb2333e06",
   "_ps": [
    {
     "brand": "LG",
@@ -341,7 +341,7 @@
     "bron": "data"
    }
   ],
-  "_tot": "f621948345f6436ff808d72a7d171702cd66e54e",
+  "_tot": "fc5dc68f0d57e755c60d306283bae0adb2333e06",
   "_ps": [
    {
     "brand": "LG",
@@ -790,7 +790,7 @@
     "bron": "data"
    }
   ],
-  "_tot": "f621948345f6436ff808d72a7d171702cd66e54e",
+  "_tot": "fc5dc68f0d57e755c60d306283bae0adb2333e06",
   "_ps": [
    {
     "brand": "CHiQ",
@@ -1505,7 +1505,7 @@
     "bron": "data"
    }
   ],
-  "_tot": "f621948345f6436ff808d72a7d171702cd66e54e",
+  "_tot": "fc5dc68f0d57e755c60d306283bae0adb2333e06",
   "_ps": [
    {
     "brand": "Hisense",
@@ -1767,7 +1767,7 @@
     "paar": true
    }
   ],
-  "_tot": "32703aa3cb9d64ba3d2f50a02994b7def70c0bf6",
+  "_tot": "fc5dc68f0d57e755c60d306283bae0adb2333e06",
   "_ps": [
    {
     "brand": "Scan",
@@ -2022,7 +2022,7 @@
     "bron": "data"
    }
   ],
-  "_tot": "f621948345f6436ff808d72a7d171702cd66e54e",
+  "_tot": "fc5dc68f0d57e755c60d306283bae0adb2333e06",
   "_ps": [
    {
     "brand": "Samsung",
@@ -3095,9 +3095,35 @@
     "paar": true,
     "waarom": "niet meer leverbaar bij bol",
     "bron": "data"
+   },
+   {
+    "d": "2026-12-15",
+    "t": "vervangen",
+    "uit": "Royal Christmas Bergen 210 cm",
+    "in": "HOOMstyle Excellent Slim 210 cm",
+    "plek": 4,
+    "paar": false,
+    "waarom": "niet meer leverbaar bij bol",
+    "bron": "data"
+   },
+   {
+    "d": "2026-12-15",
+    "t": "vervangen",
+    "uit": "Royal Christmas Royal Vermont Spruce 210 cm",
+    "in": "Maison Noelle Kunstkerstboom 210 cm met 450 LED",
+    "plek": 6,
+    "paar": false
+   },
+   {
+    "d": "2026-12-15",
+    "t": "vervangen",
+    "uit": "Royal Christmas Cypress 210 cm smal",
+    "in": "Merry Tree Premium 210 cm met houten voet",
+    "plek": 8,
+    "paar": true
    }
   ],
-  "_tot": "f621948345f6436ff808d72a7d171702cd66e54e",
+  "_tot": "fc5dc68f0d57e755c60d306283bae0adb2333e06",
   "_ps": [
    {
     "brand": "Triumph Tree",
@@ -3105,19 +3131,9 @@
     "ean": "0756770520346"
    },
    {
-    "brand": "Royal Christmas",
-    "name": "Bergen 210 cm",
-    "ean": "8717591888970"
-   },
-   {
     "brand": "Triumph Tree",
     "name": "Slim Forest Frosted 215 x 117 cm",
     "ean": "8712799685239"
-   },
-   {
-    "brand": "Royal Christmas",
-    "name": "Royal Vermont Spruce 210 cm",
-    "ean": "8717591888376"
    },
    {
     "brand": "Everlands",
@@ -3125,9 +3141,19 @@
     "ean": "8718532241526"
    },
    {
+    "brand": "HOOMstyle",
+    "name": "Excellent Slim 210 cm",
+    "ean": "8720955640954"
+   },
+   {
     "brand": "Triumph Tree",
     "name": "Forrester 215 cm",
     "ean": "8718861510645"
+   },
+   {
+    "brand": "Maison Noelle",
+    "name": "Kunstkerstboom 210 cm met 450 LED",
+    "ean": "8721569480424"
    },
    {
     "brand": "Ozocozy",
@@ -3135,9 +3161,9 @@
     "ean": "8721008069210"
    },
    {
-    "brand": "Royal Christmas",
-    "name": "Cypress 210 cm smal",
-    "ean": "8717931858014"
+    "brand": "Merry Tree",
+    "name": "Premium 210 cm met houten voet",
+    "ean": "4251897590655"
    },
    {
     "brand": "Royal Christmas",
@@ -3383,29 +3409,39 @@
     "paar": true,
     "waarom": "kwam boven de prijsgrens van deze gids",
     "bron": "data"
+   },
+   {
+    "d": "2026-12-15",
+    "t": "vervangen",
+    "uit": "Google Pixel 8a 128GB",
+    "in": "Motorola moto g86 5G 8/256GB",
+    "plek": 2,
+    "paar": true,
+    "waarom": "niet meer leverbaar bij bol",
+    "bron": "data"
    }
   ],
-  "_tot": "f621948345f6436ff808d72a7d171702cd66e54e",
+  "_tot": "fc5dc68f0d57e755c60d306283bae0adb2333e06",
   "_ps": [
-   {
-    "brand": "Google",
-    "name": "Pixel 8a 128GB",
-    "ean": "0840244707941"
-   },
    {
     "brand": "Xiaomi",
     "name": "Redmi Note 17 Pro 5G 6/256GB",
     "ean": "6939093009383"
    },
    {
-    "brand": "Samsung",
-    "name": "Galaxy A27 5G 128GB",
-    "ean": "8806099353476"
+    "brand": "Motorola",
+    "name": "moto g86 5G 8/256GB",
+    "ean": "0840023294891"
    },
    {
     "brand": "Motorola",
     "name": "moto g77 5G 8/256GB Black Olive",
     "ean": "0840493617206"
+   },
+   {
+    "brand": "Samsung",
+    "name": "Galaxy A27 5G 128GB",
+    "ean": "8806099353476"
    },
    {
     "brand": "Nothing",
@@ -3430,7 +3466,7 @@
    {
     "brand": "Samsung",
     "name": "Galaxy A17 5G 128GB",
-    "ean": "8806097640257"
+    "ean": "8806097640240"
    },
    {
     "brand": "Xiaomi",

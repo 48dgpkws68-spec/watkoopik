@@ -754,3 +754,10 @@ Elke avond kiest de verbeterronde 1 tot 3 verbeteringen op basis van Umami, Sear
 - Social: niet gecontroleerd deze ronde.
 - Idee voor later: Reviewclaims 37 met claim_check --fix; Samsung S83H-tekst noemt 1249 euro, prijs nu 1315; check_stock (later klaar) toont o.a. nr. 1 zonder aanbod in beste-winterdekbed en beste-winterdekbed-240x220 (Nordic Paradise 240x220, januari-gids, eerst doen) en LG B4 nog in beste-tv-onder-1500-euro.
 - Voor Nick: niets.
+
+## 2026-12-15 (ochtend, voorraad plek 1 tot 3)
+- Signalen: check_stock 06:27 gaf 204 plekken zonder aanbod. Hercontrole via de bol-API: de genoemde nummers 1 (Nordic Paradise Premium Luxe 240x220, iPad Air M3 blauw, JBL Go 5) en alle slaapproducten op plek 1 tot 3 waren echt niet leverbaar.
+- Gedaan (8 gidsen): winterdekbed en winterdekbed 240x220 nr. 1 naar Nordic Paradise Lightweight winter 240x220 (295, EAN 3800235191026, bol-score 4,4); tablet nr. 1 naar dezelfde iPad Air M3 in Space Grey (649); tech-cadeau onder 100 nr. 1 naar JBL Clip 5 zwart (59,95), want de Go 5 en Go 4 zijn in geen enkele kleur te koop; 4-seizoenendekbed nr. 2 Castella Sirius naar 240x220 (339); dekbed 140x200 nr. 2 naar HUSH Living (29,99); matras 140x200 onder 300 nr. 1 naar Maan Pocketvering Hybrid (199,95, was 5) met Lexzurn koudschuim 25 cm (169,72) nieuw op 2; pocketveringmatras nr. 1 naar Lexzurn koudschuim 26 cm (174,56, was 6) met Maan op 6. De oude Lexzurn met traagschuim had bol-score 2,8 terwijl de tekst een hoge score noemde.
+- Rechtgezet: in dekbed 140x200 stond voor synthetische dekbedden 60 graden, bol noemt 40. Verouderde prijzen in de dekbedteksten gelijkgezet met bol. Backup: _backups-20261215-ochtend/.
+- Idee voor later: JBL Go 5 nog in vijf cadeaugidsen (nr. 1 in cadeau voor hem onder 50; onder 50 euro past de Clip 5 niet); Nordic Paradise Premium Luxe 240x220 nog op 5 in dekbed koude slaper; Redmi Pad 2 op 8 in beste-tablet zonder leverbare 11 inch-variant; de andere nummers 1 zonder aanbod uit _stock.json.
+- Voor Nick: niets.
