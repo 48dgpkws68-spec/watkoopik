@@ -32,3 +32,6 @@ Extra regel (24 okt 2026): eigen merken van Nick mogen alleen in het aparte, gem
 ## Auteur (sinds 4 nov 2026)
 - Auteur van alle gidsen is Nick van Straaten (oprichter en eindredacteur); hij leest de gidsen na. Byline en Article-schema staan in build.py, bio op over-ons.html#nick.
 - Schrijf nooit dat Nick of watkoopik producten zelf getest heeft; wij vergelijken specificaties, prijzen en ervaringen van kopers. Geen verzonnen persoonlijke ervaringen in zijn naam.
+
+
+LENGTE (15 dec 2026, Nick: "zorg er vanaf nu voor dat alle gidsen minimaal 4500 woorden hebben"): elke gids heeft MINIMAAL 4.500 zichtbare woorden (mik op 4.600 tot 5.000; alles in <main> samen: producten, specs, koopadvies, FAQ). Meten na de build: python3 ~/dev/landensites/tools/woorden.py <gebouwde html>. Onder de 4.500 gaat een nieuwe gids NIET live: eerst verder uitzoeken en aanvullen. Haal de lengte uit echte inhoud: specificaties uitgelegd, voor wie wel en niet, verschillen tussen modellen, onafhankelijke bronnen bij naam, gebruikskosten, veelgemaakte fouten, vragen van kopers. Nooit herhalen, opvullen of feiten verzinnen. Lukt 4.500 niet met echte informatie: onderwerp overslaan en in het rapport melden.
