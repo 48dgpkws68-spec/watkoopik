@@ -289,7 +289,7 @@
     "meervoud": "hometrainers, crosstrainers en loopbanden",
     "cat": "sport",
     "main": "beste-hometrainer",
-    "match": "^(hometrainer.*|loopband.*|crosstrainer.*|roeitrainer.*)$",
+    "match": "^(hometrainer.*|spinningfiets.*|loopband.*|crosstrainer.*|roeitrainer.*)$",
     "intro": "Thuis sporten werkt het best met een apparaat dat in je ruimte past. Een hometrainer is stil en compact, een loopband geeft de meest natuurlijke beweging en een walking pad schuif je onder je bureau. Let op de maximale belasting en of hij inklapbaar is. Hieronder staan al onze gidsen naast elkaar."
   },
   {
@@ -298,7 +298,7 @@
     "meervoud": "banken en fauteuils",
     "cat": "wonen",
     "main": "beste-bank",
-    "match": "^(bank|hoekbank(-onder-1000-euro)?|relaxfauteuil)$",
+    "match": "^(bank|slaapbank|hoekbank(-onder-1000-euro)?|relaxfauteuil)$",
     "intro": "Een bank gaat jaren mee, dus zitcomfort en stof wegen zwaar. Meet de ruimte goed op en let op de zitdiepte: diep is lekker hangen, minder diep zit rechter. Een hoekbank biedt veel zitplekken. Een relaxfauteuil is fijn voor wie graag met de benen omhoog zit. Hieronder staan al onze gidsen naast elkaar."
   },
   {
@@ -477,10 +477,11 @@
   {
     "key": "halterset",
     "enkel": "halterset",
-    "meervoud": "haltersets",
+    "meervoud": "haltersets en fitnessbanken",
     "cat": "sport",
     "main": "beste-halterset",
-    "match": "^(verstelbare-)?halterset.*$",
-    "welk": false
+    "match": "^((verstelbare-)?halterset.*|fitnessbank)$",
+    "welk": false,
+    "intro": "Thuis krachttraining doen begint met gewichten die bij je passen. Een vaste set is goedkoop en meteen klaar voor gebruik. Met verstelbare halters wissel je van gewicht zonder een heel rek vol schijven. Een fitnessbank geeft steun bij drukken en roeien, zodat je meer oefeningen veilig kunt doen. Kijk vooraf hoeveel vloerruimte je hebt en hoeveel kilo je over een jaar wilt tillen. Hieronder staan al onze gidsen naast elkaar."
   }
 ]

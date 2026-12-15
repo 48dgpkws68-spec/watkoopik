@@ -20,6 +20,12 @@ Formaat: slug | cat | query | titel | emoji
 #  1. Slapen en wonen (dekbed, topper, matras, kussen, plaid, kerst): 5,8% bij bol en 26-112 euro commissie per categorie. 2. Sport en fitness (loopband, drinkfles, luchtbed): 5,8-6,6%. 3. Dure elektronica en witgoed (tv, robotstofzuiger, koelkast, kachel, luchtreiniger): 3,3% maar hoge bonnen (tv 80,89 uit 6 regels). 4. Speelgoed 4,1%, verzorging 5%: alleen als ChatGPT-vraag sterk is. Telefoon, tablet en gaming-accessoires: geen nieuwe gidsen (3,3% op bonnen onder 30 euro).
 # Telefoonaccessoires geschrapt (winstplan 11 dec 2026): geen gidsen over hoesjes, screenprotectors, opladers, snelladers, powerbanks of oplaadstations (0,02 euro per klik). Niet opnieuw toevoegen.
 
+# ChatGPT-spoor ochtend 15 dec 2026 (07:13): vier verschillende productsoorten (Nick 14 dec: geen bijna gelijke gidsen), laptopladder is af of geblokkeerd door bol-aanbod
+[x] beste-matrasbeschermer | slapen | matrasbeschermer | De 10 beste matrasbeschermers van 2026 | 🛏️ (google_wacht)
+[x] beste-spinningfiets | sport | spinningfiets | De 10 beste spinningfietsen van 2026 | 🚴 (google_wacht)
+[x] beste-fitnessbank | sport | fitnessbank | De 10 beste fitnessbanken van 2026 | 🏋️ (google_wacht)
+# (en beste-slaapbank, stond al verderop)
+
 # ChatGPT-spoor middag 14 dec 2026 (14:13)
 [x] beste-dekbed-260x220 | wonen | dekbed 260x220 | De 10 beste dekbedden 260x220 van 2026 | 🛏️ (google_wacht)
 [x] beste-topper-onder-200-euro | wonen | topper | De 10 beste toppers onder 200 euro van 2026 | 🛏️ (google_wacht)
@@ -219,7 +225,7 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-tv-onder-300-euro | elektronica | tv onder 300 euro | De 10 beste tv's onder 300 euro van 2026 | 📺
 [ ] beste-stoomgenerator | huishouden | stoomgenerator | De 10 beste stoomgenerators van 2026 | ♨️
 [x] beste-fleece-plaid | wonen | fleece plaid | De 10 beste fleece plaids van 2026 | 🛋️
-[ ] beste-slaapbank | wonen | slaapbank | De 10 beste slaapbanken van 2026 | 🛋️
+[x] beste-slaapbank | wonen | slaapbank | De 10 beste slaapbanken van 2026 | 🛋️
 [x] beste-luchtreiniger-slaapkamer | wonen | luchtreiniger slaapkamer | De 10 beste stille luchtreinigers voor de slaapkamer van 2026 | 🛏️
 [x] beste-luchtreiniger-katten | wonen | luchtreiniger kattenallergie | De 10 beste luchtreinigers bij kattenallergie van 2026 | 🐈
 [x] beste-tv-onder-1000-euro | elektronica | tv onder 1000 euro | De 10 beste tv's onder 1000 euro van 2026 | 📺

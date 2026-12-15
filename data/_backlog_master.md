@@ -83,7 +83,6 @@
 [ ] beste-verticuteermachine | klussen | verticuteermachine | De 10 beste verticuteermachines van 2026 | 🌱
 [ ] beste-gaming-bureau | gaming | gaming bureau | De 10 beste gaming bureaus van 2026 | 🖥️
 [ ] beste-oliegevulde-radiator | wonen | oliegevulde radiator | De 10 beste oliegevulde radiatoren van 2026 | 🔥
-[ ] beste-matrasbeschermer | slapen | matrasbeschermer | De 10 beste matrasbeschermers van 2026 | 🛏️
 [ ] beste-kinderfiets | auto | kinderfiets | De 10 beste kinderfietsen van 2026 | 🚲
 [ ] beste-decoupeerzaag | klussen | decoupeerzaag | De 10 beste decoupeerzagen van 2026 | 🪚
 [ ] beste-stylus-pen | computer | stylus pen | De 10 beste stylus pennen van 2026 | ✏️
@@ -179,7 +178,6 @@
 [ ] beste-drone | foto | drone met camera | De 10 beste drones van 2026 | 🚁
 [ ] beste-open-ear-oordopjes | audio | open ear oordopjes | De 10 beste open-ear oordopjes van 2026 | 🎧
 [ ] beste-snijplank | keuken | snijplank | De 10 beste snijplanken van 2026 | 🪵
-[ ] beste-spinningfiets | sport | spinningfiets | De 10 beste spinningfietsen van 2026 | 🚴
 [ ] beste-bloeddrukmeter | gezondheid | bloeddrukmeter | De 10 beste bloeddrukmeters van 2026 | ❤️
 [ ] beste-stijlborstel | verzorging | stijlborstel | De 10 beste stijlborstels van 2026 | 💇
 [ ] beste-koolmonoxidemelder | wonen | koolmonoxidemelder | De 10 beste koolmonoxidemelders van 2026 | 🚨
