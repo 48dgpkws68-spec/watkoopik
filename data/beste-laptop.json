@@ -13,7 +13,7 @@
     "goedkope laptop"
   ],
   "ico": "💻",
-  "updated": "2026-12-11",
+  "updated": "2026-12-16",
   "reviews_total": "19.400",
   "intro": "Een laptop koop je voor jaren, dus de keuze is belangrijk. Wij vergeleken laptops op processor, werkgeheugen, opslag, scherm, accuduur, gewicht en bouwkwaliteit. Per product staat de score bij bol erbij. Het resultaat zijn tien laptops voor elk type gebruiker: een budgetmodel voor school en mail, allrounders voor thuis en werk, MacBooks voor wie in het Apple-systeem zit en gaminglaptops met een losse videokaart.",
   "verdict": "De Apple MacBook Air 13 inch met M5-chip is de beste laptop van 2026: snel, stil zonder ventilator, licht en met een accu die een volle werkdag en meer meegaat. De Lenovo IdeaPad Slim 3 15ABR8 is de beste prijs-kwaliteit voor wie Windows wil met een vlotte processor en 16 GB. Zoek je de krachtigste laptop voor creatief werk, dan is de MacBook Pro 14 inch met M4 Pro de beste premium keuze.",
@@ -202,46 +202,43 @@
     },
     {
       "brand": "Microsoft",
-      "name": "Surface Laptop 8e editie 13,8 inch Snapdragon X2 Plus 16 GB 512 GB zwart",
-      "price": 1449.0,
+      "name": "Surface Laptop 13 inch Snapdragon X Plus 16 GB 512 GB Platinum",
+      "price": 1299.0,
       "score": 8.8,
       "label": null,
       "reviews": "",
-      "oneliner": "Elegante Windows-laptop met de nieuwe Snapdragon X2 Plus.",
+      "oneliner": "Compacte Windows-laptop met aanraakscherm en accu tot 23 uur.",
       "specs": {
-        "Processor": "Snapdragon X2 Plus",
+        "Processor": "Snapdragon X Plus (8-core)",
         "Geheugen": "16 GB",
         "Opslag": "512 GB SSD",
-        "Scherm": "13,8 inch touch",
-        "Gewicht": "Circa 1,3 kg"
+        "Scherm": "13 inch touch, 3:2",
+        "Gewicht": "1,25 kg"
       },
       "pros": [
-        "Zeer lange accuduur",
-        "Sneller dan de vorige generatie",
-        "Scherp aanraakscherm",
-        "Fijn toetsenbord en groot trackpad"
+        "Accu tot 23 uur volgens Microsoft",
+        "Licht en compact met 1,25 kilo",
+        "Aanraakscherm in 3:2-verhouding",
+        "Minimaal 60 maanden updates volgens bol"
       ],
       "cons": [
         "Sommige oudere programma's werken niet",
-        "Hoge prijs"
+        "Oplader koop je apart",
+        "Geen HDMI-poort"
       ],
-      "ideal": "Zakelijke gebruikers die een stille Windows-laptop met lange accu zoeken.",
-      "text": "De Surface Laptop van de achtste generatie draait op de nieuwe Snapdragon X2 Plus-chip met tien kernen. Die processor werkt zuiniger dan klassieke Intel-chips en is merkbaar sneller dan de X Plus uit het vorige model. Het resultaat is een Windows-laptop die een hele werkdag en meer op één acculading meegaat. Hij blijft koel en de ventilator hoor je bij kantoorwerk vrijwel nooit.\n\nDeze uitvoering heeft een zwarte behuizing. Het 13,8-inch aanraakscherm is scherp en helder. Het toetsenbord typt prettig en het grote trackpad werkt nauwkeurig. Copilot+-functies van Windows draaien lokaal op de chip, wat sneller en privacyvriendelijker is. Let wel op: omdat de chip een andere architectuur heeft, werken sommige oudere programma's, printerstuurprogramma's en games niet of trager. Voor Office, Teams en browsen is dat zelden een probleem. Wie een stijlvolle en stille Windows-laptop zoekt voor onderweg zit hier goed.",
-      "ean": "0196388733613",
-      "bol_title": "Microsoft Surface - Laptop 8e Editie - 13,8 Inch - X2 Plus - 16 GB RAM - 512 GB SSD - QWERTY - Zwart",
-      "url": "https://www.bol.com/nl/nl/p/microsoft-surface-laptop-13-8-inch-snapdragon-x2-plus-16-gb-ram-512-gb-ssd-black-8e-editie-qwerty/9300000319805141/",
-      "image": "https://media.s-bol.com/P4N6KrJv3jPl/0VWk2nv/550x473.jpg",
+      "ideal": "Studenten en zakelijke gebruikers die een lichte Windows-laptop met lange accuduur zoeken.",
+      "text": "De Surface Laptop 13 inch is volgens Microsoft de meest draagbare laptop uit de serie. Hij weegt 1,25 kilo en is 1,56 centimeter dik. Binnenin zit een Snapdragon X Plus met acht kernen en 16 GB werkgeheugen. Microsoft noemt een accuduur tot 23 uur. In de praktijk haal je die alleen bij licht gebruik, maar een werkdag zonder stopcontact is goed haalbaar. Het aanraakscherm van 13 inch heeft een verhouding van 3:2. Daardoor zie je meer regels van een document dan op een breedbeeldscherm.\n\nJe logt in met je vingerafdruk en het toetsenbord heeft verlichting. De chip haalt 45 TOPS voor AI-functies, dus dit is een Copilot+ PC. Let wel op: omdat de chip een andere architectuur heeft, werken sommige oudere programma's, printerstuurprogramma's en games niet of trager. Voor Office, Teams en browsen is dat zelden een probleem. Er zijn twee usb-c-poorten en één gewone usb-poort, HDMI ontbreekt. De oplader zit niet in de doos. Elke usb-c-lader van minstens 27 watt werkt. Bij bol kost hij 1.299 euro.",
+      "ean": "0196388549993",
+      "bol_title": "Microsoft Surface - Copilot + Laptop - 13 inch Touchscreen - X Plus - 16GB RAM/ 512GB SSD - Platinum",
+      "url": "https://www.bol.com/nl/nl/p/microsoft-surface-copilot-laptop-13-inch-touchscreen-x-plus-16gb-ram-512gb-ssd-platinum/9300000232586793/",
+      "image": "https://media.s-bol.com/yGQ8MgO6llzn/DRQNXOK/550x440.jpg",
       "ph": {
-        "2026-12-11": 1449.0,
-        "2026-12-12": 1449.0,
-        "2026-12-13": 1449.0,
-        "2026-12-14": 1449.0,
-        "2026-12-15": 1449.0
+        "2026-12-16": 1299.0
       },
-      "low_price": 1449.0,
-      "ph_ean": "0196388733613",
+      "low_price": 1299.0,
+      "ph_ean": "0196388549993",
       "synced": "2026-12-16",
-      "levering": "",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
       "levering_check": "2026-12-16"
     },
     {
@@ -752,7 +749,7 @@
     },
     {
       "q": "Wat is een goede laptop voor studenten?",
-      "a": "Een lichte laptop met minimaal 16 GB werkgeheugen en een lange accuduur. De MacBook Air M5, Surface Laptop 8e editie en ASUS Zenbook 14 zijn populaire keuzes. Check ook welke software je opleiding vraagt."
+      "a": "Een lichte laptop met minimaal 16 GB werkgeheugen en een lange accuduur. De MacBook Air M5, Surface Laptop 13 inch en ASUS Zenbook 14 zijn populaire keuzes. Check ook welke software je opleiding vraagt."
     },
     {
       "q": "Hoeveel moet je uitgeven aan een laptop?",
@@ -768,7 +765,7 @@
     },
     {
       "q": "Wat is een Copilot+-pc?",
-      "a": "Dat is een Windows-laptop met een krachtige NPU voor AI-functies die lokaal draaien, zoals livevertaling en slim zoeken. De Surface Laptop 8e editie en laptops met Intel Lunar Lake of AMD Ryzen AI-chips vallen hieronder."
+      "a": "Dat is een Windows-laptop met een krachtige NPU voor AI-functies die lokaal draaien, zoals livevertaling en slim zoeken. De Surface Laptop 13 inch en laptops met Intel Lunar Lake of AMD Ryzen AI-chips vallen hieronder."
     }
   ],
   "published": "2026-10-14",
@@ -781,6 +778,12 @@
     "beste-gaming-laptop"
   ],
   "wissels": [
+    {
+      "d": "2026-12-16",
+      "uit": "Microsoft Surface Laptop 8e editie 13,8 inch Snapdragon X2 Plus 16 GB 512 GB zwart",
+      "in": "Microsoft Surface Laptop 13 inch Snapdragon X Plus 16 GB 512 GB Platinum",
+      "waarom": "niet meer leverbaar bij bol"
+    },
     {
       "d": "2026-12-11",
       "uit": "Dell XPS 13 9350 Intel Core Ultra 7 258V",

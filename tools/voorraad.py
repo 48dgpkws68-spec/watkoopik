@@ -33,13 +33,23 @@ def main():
             r = b.get(tok, "/products/%s" % ean, {"country-code": "NL", "include-offer": "true"})
         except Exception:
             return ean, None  # onbekend: niet meetellen
+        if r is None: return ean, "leeg"  # 404 of vastgelopen op de snelheidslimiet (429): hieronder rustig opnieuw vragen
         o = (r or {}).get("offer") or {}
         return ean, {"aanbod": bool(o.get("price")), "prijs": o.get("price")}
-    res, fout = {}, 0
+    res, fout, leeg = {}, 0, []
     with cf.ThreadPoolExecutor(6) as ex:
         for ean, v in ex.map(een, sorted(eans)):
             if v is None: fout += 1
+            elif v == "leeg": leeg.append(ean)
             else: res[ean] = v
+    # 16 dec 2026: b.get geeft ook None na vier keer 429, dat telde als "geen aanbod" (leverbare producten leken uitverkocht).
+    # Daarom elk leeg antwoord een voor een opnieuw; blijft het leeg, dan bestaat het product niet meer bij bol (404).
+    for ean in leeg:
+        time.sleep(0.4); v = een(ean)[1]
+        if v == "leeg": time.sleep(3); v = een(ean)[1]
+        if v is None: fout += 1
+        else: res[ean] = {"aanbod": False, "prijs": None} if v == "leeg" else v
+    if leeg: print("voorraad: %d lege antwoorden opnieuw gevraagd, %d daarvan toch leverbaar" % (len(leeg), sum(1 for e in leeg if (res.get(e) or {}).get("aanbod"))))
     if len(res) < 0.8 * len(eans):
         print("voorraad: maar %d van %d EAN's gemeten, vorige meting blijft staan" % (len(res), len(eans))); return
     os.makedirs(os.path.dirname(OUT), exist_ok=True)

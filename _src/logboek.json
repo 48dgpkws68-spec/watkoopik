@@ -115,9 +115,19 @@
     "paar": true,
     "waarom": "niet meer leverbaar bij bol",
     "bron": "data"
+   },
+   {
+    "d": "2026-12-16",
+    "t": "vervangen",
+    "uit": "LG G5 OLED55G56LS",
+    "in": "Samsung QE55S95H",
+    "plek": 3,
+    "paar": true,
+    "waarom": "niet meer leverbaar bij bol",
+    "bron": "data"
    }
   ],
-  "_tot": "8862792dc911c946ec8b48780f4b7872309adf02",
+  "_tot": "696e5d474b249e9ce7109a3e519af8321ccd4003",
   "_ps": [
    {
     "brand": "LG",
@@ -130,9 +140,9 @@
     "ean": "8718863037133"
    },
    {
-    "brand": "LG",
-    "name": "G5 OLED55G56LS",
-    "ean": "8806096363683"
+    "brand": "Samsung",
+    "name": "QE55S95H",
+    "ean": "8806099136109"
    },
    {
     "brand": "Sony",
@@ -843,7 +853,7 @@
   "start": "2026-10-17",
   "n": 10,
   "events": [],
-  "_tot": "8862792dc911c946ec8b48780f4b7872309adf02",
+  "_tot": "696e5d474b249e9ce7109a3e519af8321ccd4003",
   "_ps": [
    {
     "brand": "Roborock",
@@ -857,8 +867,8 @@
    },
    {
     "brand": "Dreame",
-    "name": "Matrix10 Ultra Black",
-    "ean": "6978515252556"
+    "name": "Matrix10 Ultra White",
+    "ean": "6978515252549"
    },
    {
     "brand": "Roborock",
@@ -1505,7 +1515,7 @@
     "bron": "data"
    }
   ],
-  "_tot": "8862792dc911c946ec8b48780f4b7872309adf02",
+  "_tot": "696e5d474b249e9ce7109a3e519af8321ccd4003",
   "_ps": [
    {
     "brand": "Hisense",
@@ -1767,7 +1777,7 @@
     "paar": true
    }
   ],
-  "_tot": "8862792dc911c946ec8b48780f4b7872309adf02",
+  "_tot": "696e5d474b249e9ce7109a3e519af8321ccd4003",
   "_ps": [
    {
     "brand": "Scan",
@@ -2022,7 +2032,7 @@
     "bron": "data"
    }
   ],
-  "_tot": "8862792dc911c946ec8b48780f4b7872309adf02",
+  "_tot": "696e5d474b249e9ce7109a3e519af8321ccd4003",
   "_ps": [
    {
     "brand": "Samsung",
@@ -2338,9 +2348,19 @@
     "paar": true,
     "waarom": "niet meer leverbaar bij bol",
     "bron": "data"
+   },
+   {
+    "d": "2026-12-16",
+    "t": "vervangen",
+    "uit": "LG G5 OLED55G56LS 55 inch",
+    "in": "LG G5 OLED65G56LS 65 inch",
+    "plek": 4,
+    "paar": true,
+    "waarom": "niet meer leverbaar bij bol",
+    "bron": "data"
    }
   ],
-  "_tot": "8862792dc911c946ec8b48780f4b7872309adf02",
+  "_tot": "696e5d474b249e9ce7109a3e519af8321ccd4003",
   "_ps": [
    {
     "brand": "LG",
@@ -2359,8 +2379,8 @@
    },
    {
     "brand": "LG",
-    "name": "G5 OLED55G56LS 55 inch",
-    "ean": "8806096363683"
+    "name": "G5 OLED65G56LS 65 inch",
+    "ean": "8806096363591"
    },
    {
     "brand": "Sony",
@@ -3044,24 +3064,44 @@
     "t": "nr1",
     "van": "Royal Christmas Bergen 210 cm",
     "naar": "Everlands Grandis Fir 210 cm"
+   },
+   {
+    "d": "2026-12-16",
+    "t": "vervangen",
+    "uit": "Everlands Grandis Fir 210 cm",
+    "in": "Black Box Trees Grimshaw 215 x 152 cm",
+    "plek": 3,
+    "paar": false,
+    "waarom": "niet meer leverbaar bij bol; de Royal Christmas Bergen ging van 2 naar 1",
+    "bron": "data"
+   },
+   {
+    "d": "2026-12-16",
+    "t": "vervangen",
+    "uit": "Royal Christmas Royal Vermont Spruce 210 cm",
+    "in": "Royal Christmas Vermont Spruce 180 cm met 300 LED",
+    "plek": 4,
+    "paar": false,
+    "waarom": "niet meer leverbaar bij bol",
+    "bron": "data"
+   },
+   {
+    "d": "2026-12-16",
+    "t": "vervangen",
+    "uit": "Triumph Tree Forest Frosted 215 cm",
+    "in": "Triumph Tree Slim Forest Frosted 215 x 117 cm",
+    "plek": 8,
+    "paar": true,
+    "waarom": "niet meer leverbaar bij bol",
+    "bron": "data"
    }
   ],
-  "_tot": "8862792dc911c946ec8b48780f4b7872309adf02",
+  "_tot": "696e5d474b249e9ce7109a3e519af8321ccd4003",
   "_ps": [
-   {
-    "brand": "Everlands",
-    "name": "Grandis Fir 210 cm",
-    "ean": "8718532241526"
-   },
    {
     "brand": "Royal Christmas",
     "name": "Bergen 210 cm",
     "ean": "8717591888970"
-   },
-   {
-    "brand": "Royal Christmas",
-    "name": "Royal Vermont Spruce 210 cm",
-    "ean": "8717591888376"
    },
    {
     "brand": "Triumph Tree",
@@ -3069,9 +3109,19 @@
     "ean": "8718861510638"
    },
    {
+    "brand": "Black Box Trees",
+    "name": "Grimshaw 215 x 152 cm",
+    "ean": "8720362940777"
+   },
+   {
+    "brand": "Royal Christmas",
+    "name": "Vermont Spruce 180 cm met 300 LED",
+    "ean": "8717591890157"
+   },
+   {
     "brand": "Everlands",
-    "name": "Grandis Fir 180 cm met 400 LED",
-    "ean": "8720093398496"
+    "name": "Grandis Fir besneeuwd 180 cm met 400 LED",
+    "ean": "8720093398519"
    },
    {
     "brand": "Royal Christmas",
@@ -3080,13 +3130,13 @@
    },
    {
     "brand": "Black Box Trees",
-    "name": "Charlton smal 215 cm",
-    "ean": "8720967840229"
+    "name": "Charlton smal 215 cm frosted",
+    "ean": "8720967840328"
    },
    {
     "brand": "Triumph Tree",
-    "name": "Forest Frosted 215 cm",
-    "ean": "0756770520346"
+    "name": "Slim Forest Frosted 215 x 117 cm",
+    "ean": "8712799685239"
    },
    {
     "brand": "Everlands",
@@ -3183,9 +3233,19 @@
     "t": "nr1",
     "van": "Triumph Tree Forest Frosted 215 cm",
     "naar": "Triumph Tree Slim Forest Frosted 215 x 117 cm"
+   },
+   {
+    "d": "2026-12-16",
+    "t": "vervangen",
+    "uit": "Everlands Grandis Fir 210 cm",
+    "in": "Black Box Trees Grimshaw 215 x 152 cm",
+    "plek": 3,
+    "paar": true,
+    "waarom": "niet meer leverbaar bij bol; de HOOMstyle Excellent Slim ging van 3 naar 2",
+    "bron": "data"
    }
   ],
-  "_tot": "8862792dc911c946ec8b48780f4b7872309adf02",
+  "_tot": "696e5d474b249e9ce7109a3e519af8321ccd4003",
   "_ps": [
    {
     "brand": "Triumph Tree",
@@ -3193,14 +3253,14 @@
     "ean": "8712799685239"
    },
    {
-    "brand": "Everlands",
-    "name": "Grandis Fir 210 cm",
-    "ean": "8718532241526"
-   },
-   {
     "brand": "HOOMstyle",
     "name": "Excellent Slim 210 cm",
     "ean": "8720955640954"
+   },
+   {
+    "brand": "Black Box Trees",
+    "name": "Grimshaw 215 x 152 cm",
+    "ean": "8720362940777"
    },
    {
     "brand": "Triumph Tree",
@@ -3292,7 +3352,7 @@
     "bron": "data"
    }
   ],
-  "_tot": "8862792dc911c946ec8b48780f4b7872309adf02",
+  "_tot": "696e5d474b249e9ce7109a3e519af8321ccd4003",
   "_ps": [
    {
     "brand": "Ducky Dons",
@@ -3337,7 +3397,7 @@
    {
     "brand": "Sleep Comfy",
     "name": "Thermo Balance 4 Seizoenen Dekbed 240x220",
-    "ean": "8720813992065"
+    "ean": "8720813990207"
    },
    {
     "brand": "HUSH Living",

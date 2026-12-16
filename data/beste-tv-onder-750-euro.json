@@ -16,7 +16,7 @@
   ],
   "ico": "📺",
   "color": "#1b3fb3",
-  "updated": "2026-12-11",
+  "updated": "2026-12-16",
   "published": "2026-11-16",
   "reviews_total": "0",
   "rel": [
@@ -42,11 +42,11 @@
     },
     {
       "h": "Let op HDR-formaten",
-      "p": "Dolby Vision gebruiken Netflix, Disney+ en Apple TV+. HDR10+ zie je bij Prime Video. Samsung ondersteunt geen Dolby Vision, Sony geen HDR10+ op de modellen in deze lijst. TCL, Hisense en Xiaomi ondersteunen meestal beide. Kijk je veel op één dienst, kies dan een tv die het formaat van die dienst ondersteunt."
+      "p": "Dolby Vision gebruiken Netflix, Disney+ en Apple TV+. HDR10+ zie je bij Prime Video. Samsung ondersteunt geen Dolby Vision. TCL, Hisense en Xiaomi ondersteunen meestal beide. Kijk je veel op één dienst, kies dan een tv die het formaat van die dienst ondersteunt."
     },
     {
       "h": "Gamen met een PS5 of Xbox",
-      "p": "Voor 120 fps-games heb je een tv met minstens 120 Hz en HDMI 2.1 nodig. In deze lijst is dat de Xiaomi TV S Pro Mini LED. Een 65 inch met 144 Hz, zoals de Hisense 65E7S PRO, kost bij bol na Black Friday 799 euro en valt nu buiten deze gids. VRR voorkomt haperingen en ALLM zet de gamemodus automatisch aan. Tv's met 60 Hz zijn prima voor wie af en toe speelt."
+      "p": "Voor 120 fps-games heb je een tv met minstens 120 Hz en HDMI 2.1 nodig. In deze lijst zijn dat de Xiaomi TV S Pro Mini LED op 55 inch en de Hisense 65E8S van 699 euro op 65 inch. VRR voorkomt haperingen en ALLM zet de gamemodus automatisch aan. Tv's met 60 Hz zijn prima voor wie af en toe speelt."
     },
     {
       "h": "Black Friday: kijk naar de prijsgeschiedenis",
@@ -60,7 +60,7 @@
     },
     {
       "q": "Welke 65 inch tv is de beste onder 750 euro?",
-      "a": "Voor films in het donker geeft de CHiQ M65QN9G met Mini LED het meeste contrast. Wil je zo weinig mogelijk uitgeven, dan is de TCL 65P71K van 509 euro de beste prijs-kwaliteit. Die heeft wel geen Mini LED. Voor gamen op 120 Hz is er op 65 inch nu niets onder 750 euro."
+      "a": "Voor films in het donker geeft de CHiQ M65QN9G met Mini LED het meeste contrast. Wil je zo weinig mogelijk uitgeven, dan is de TCL 65P71K van 509 euro de beste prijs-kwaliteit. Die heeft wel geen Mini LED. Voor gamen op 120 Hz of meer kies je op 65 inch de Hisense 65E8S van 699 euro."
     },
     {
       "q": "Kun je een OLED-tv kopen onder 750 euro?",
@@ -68,7 +68,7 @@
     },
     {
       "q": "Is een tv onder 750 euro goed voor de PS5?",
-      "a": "Zeker. De Xiaomi TV S Pro Mini LED heeft 144 Hz met HDMI 2.1. Daarmee speel je games op 120 fps met VRR. De TCL 65P71K blijft op 60 Hz, maar heeft wel VRR en ALLM. De TCL 65T69C heeft drie HDMI 2.1-poorten met VRR, maar ook een paneel van 60 Hz. De Philips-tv's, de Samsung en de Sony in deze lijst draaien op 60 Hz en zijn geschikter voor wie af en toe gamet."
+      "a": "Zeker. De Xiaomi TV S Pro Mini LED heeft 144 Hz met HDMI 2.1. Daarmee speel je games op 120 fps met VRR. De TCL 65P71K blijft op 60 Hz, maar heeft wel VRR en ALLM. De TCL 65T69C heeft drie HDMI 2.1-poorten met VRR, maar ook een paneel van 60 Hz. Op 65 inch haalt de Hisense 65E8S ook 144 Hz. De Philips-tv's en de Samsung in deze lijst draaien op 60 Hz en zijn geschikter voor wie af en toe gamet."
     },
     {
       "q": "Wanneer koop je een tv onder 750 euro het voordeligst?",
@@ -87,7 +87,7 @@
       "score": 9.0,
       "label": "Beste keuze",
       "reviews": "bol-score 4,8 van 5",
-      "oneliner": "65 inch Mini LED met Dolby Vision en Google TV voor onder de 600 euro.",
+      "oneliner": "65 inch Mini LED met Dolby Vision en Google TV voor 649 euro.",
       "specs": {
         "Formaat": "65 inch",
         "Paneel": "QLED Mini LED",
@@ -100,7 +100,7 @@
         "Mini LED met local dimming op 65 inch",
         "Dolby Vision en Dolby Atmos",
         "Google TV met Chromecast",
-        "Ruim 160 euro onder de grens"
+        "Ruim 100 euro onder de grens"
       ],
       "cons": [
         "Paneel van 60 Hz",
@@ -469,75 +469,45 @@
       "prev_date": "2026-12-13"
     },
     {
-      "brand": "Sony",
-      "name": "BRAVIA 2 II 55 inch",
-      "price": 599.0,
+      "brand": "Hisense",
+      "name": "65E8S",
+      "price": 699.0,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
-      "oneliner": "Sony-beeldverwerking met Google TV in een eenvoudig 55 inch-paneel.",
+      "oneliner": "65 inch Mini LED met native 144 Hz voor 699 euro.",
       "specs": {
-        "Formaat": "55 inch",
-        "Paneel": "LED",
-        "Verversing": "60 Hz",
-        "HDR": "HDR10, HLG",
-        "Smart-tv": "Google TV",
-        "Stroomverbruik (SDR)": "65 W · klasse E (EU-label)"
+        "Formaat": "65 inch",
+        "Paneel": "Hi-QLED Mini LED",
+        "Verversing": "144 Hz",
+        "HDR": "Dolby Vision, HDR10+",
+        "Smart-tv": "VIDAA",
+        "Stroomverbruik (SDR)": "klasse E (opgave bol)"
       },
       "pros": [
-        "Natuurlijke kleuren en goede opschaling",
-        "Google TV met alle apps",
-        "Dolby Atmos en DTS:X",
-        "Vier HDMI-poorten"
+        "Native 144 Hz met AMD FreeSync Premium",
+        "Mini LED met meer dan honderd dimzones volgens Hisense",
+        "Vier HDMI 2.1-poorten met VRR",
+        "Subwoofer ingebouwd, samen 40 watt"
       ],
       "cons": [
-        "Geen Mini LED of quantum dots",
-        "Je betaalt vooral voor het merk"
+        "De app van KPN ontbreekt op VIDAA",
+        "Geen antireflectielaag"
       ],
-      "ideal": "Wie per se een Sony wil en vooral tv-zenders en series kijkt.",
-      "text": "De Sony BRAVIA 2 II is de instap-tv van Sony en staat in deze lijst voor wie aan het merk hecht. Sony staat bekend om natuurlijke kleuren en goede beeldverwerking. De 4K X-Reality PRO-techniek schaalt HD-zenders op naar bijna 4K, waardoor gewone tv er rustig en scherp uitziet. Het Live Colour-scherm houdt huidtinten realistisch.\n\nGoogle TV geeft je alle apps en Chromecast. Dolby Atmos en DTS:X zitten erin en er zijn vier HDMI-poorten. Toch moet je eerlijk vergelijken. Voor hetzelfde geld krijg je bij CHiQ een 65 inch Mini LED met Dolby Vision. De Sony heeft een gewoon led-paneel van 55 inch, draait op 60 Hz en ondersteunt alleen HDR10 en HLG. Kopers op bol geven hem gemiddeld 4,5 sterren. Kijk je vooral nieuws, sport op tv en series, dan doet hij dat prima.",
-      "ean": "4548736180048",
-      "bol_title": "Sony BRAVIA 2 II - 55 inch - 4K LED - 2026",
-      "url": "https://www.bol.com/nl/nl/p/sony-bravia-2-ii-55-inch-4k-led-2026/9300000269397849/",
-      "image": "https://media.s-bol.com/JmKAqgNKLOvo/kZDj3mK/550x346.jpg",
+      "ideal": "Gamers die 65 inch, Mini LED en 144 Hz onder 750 euro zoeken.",
+      "text": "De Hisense 65E8S is nu de enige 65 inch tv in deze lijst met een paneel van 144 Hz. Hij kost bij bol 699 euro, zo'n 50 euro onder de grens. Een PlayStation 5 of Xbox Series X haalt er 120 beelden per seconde op, een gaming-pc de volle 144. VRR en AMD FreeSync Premium voorkomen haperingen. Alle vier de HDMI-poorten zijn HDMI 2.1.\n\nDe Mini LED-verlichting is volgens Hisense verdeeld over meer dan honderd zones. Donkere scènes krijgen daardoor meer diepte dan op een gewone led-tv. De opgegeven helderheid is 600 nits. Dolby Vision, HDR10+ en HLG worden ondersteund. Het geluid valt op in deze prijsklasse: drie luidsprekers met een ingebouwde subwoofer leveren samen 40 watt. VIDAA start snel op, maar volgens bol ontbreekt de app van KPN. Bol vermeldt minimaal 60 maanden updates. De bol-score is 4,5 van 5. Kijk je vooral films en series, dan is de CHiQ bovenaan met Google TV een voordeliger keuze.",
+      "ean": "6942351434773",
+      "bol_title": "Hisense 65E8S Smart TV - 65 inch - 4K Hi-QLED MiniLED - 2026 - 600 nits - Native 144Hz Game Mode - Built-in Subwoofer - Hi-View AI Engine - Hi-QLED Colour - Dolby Vision Atmos",
+      "url": "https://www.bol.com/nl/nl/p/hisense-65e8s-smart-tv-65-inch-4k-hi-qled-miniled-2026-600-nits-native-144hz-game-mode-built-in-subwoofer-hi-view-ai-engine-hi-qled-colour-dolby-vision-atmos/9300000269685074/",
+      "image": "https://media.s-bol.com/E38q77j2ozWK/qQRgpAk/550x350.jpg",
       "ph": {
-        "2026-11-16": 699.0,
-        "2026-11-17": 699.0,
-        "2026-11-18": 699.0,
-        "2026-11-19": 699.0,
-        "2026-11-20": 599.0,
-        "2026-11-21": 599.0,
-        "2026-11-22": 599.0,
-        "2026-11-23": 599.0,
-        "2026-11-24": 599.0,
-        "2026-11-25": 599.0,
-        "2026-11-26": 599.0,
-        "2026-11-27": 599.0,
-        "2026-11-28": 599.0,
-        "2026-11-29": 599.0,
-        "2026-11-30": 599.0,
-        "2026-12-01": 651.0,
-        "2026-12-02": 651.0,
-        "2026-12-03": 659.0,
-        "2026-12-04": 651.0,
-        "2026-12-05": 644.0,
-        "2026-12-06": 644.0,
-        "2026-12-07": 599.0,
-        "2026-12-08": 599.0,
-        "2026-12-09": 599.0,
-        "2026-12-10": 599.0,
-        "2026-12-11": 599.0,
-        "2026-12-12": 599.0,
-        "2026-12-13": 599.0,
-        "2026-12-14": 599.0
+        "2026-12-16": 699.0
       },
-      "low_price": 599.0,
-      "ph_ean": "4548736180048",
-      "synced": "2026-12-16",
+      "low_price": 699.0,
+      "ph_ean": "6942351434773",
       "rating": 4.5,
-      "prev_price": 644.0,
-      "prev_date": "2026-12-06",
-      "levering": "",
+      "synced": "2026-12-16",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
       "levering_check": "2026-12-16"
     },
     {
@@ -567,7 +537,7 @@
         "Titan OS heeft minder apps dan Google TV"
       ],
       "ideal": "Wie series en sport wil kijken op een groot scherm zonder veel uit te geven.",
-      "text": "De Philips 65PQS7801/12 is een instap-QLED uit 2026, kost bij bol 610,92 euro en is de veilige keuze voor wie vooral series, sport en films streamt op een groot scherm. Quantum dots zorgen voor vollere kleuren dan bij een gewone led-tv en Philips staat bekend om een rustige beeldverwerking zonder overdreven scherpte. HDR10+ wordt ondersteund, Dolby Vision niet.\n\nHet systeem is Titan OS. Dat start snel op en heeft Netflix, YouTube, Prime Video, NPO Start en Videoland, maar de appwinkel is kleiner dan die van Google TV. Controleer dus even of je kleinere apps erop staan. Het geluid ondersteunt Dolby Atmos en DTS:X, al blijft een soundbar bij 65 inch een goed idee. Er is geen local dimming en het paneel draait op 60 Hz, dus voor films in het donker en voor gamen zijn de Mini LED-modellen hoger in deze lijst beter. Kopers op bol geven hem gemiddeld 4,2 uit 5.",
+      "text": "De Philips 65PQS7801/12 is een instap-QLED uit 2026, kost bij bol rond 570 euro en is de veilige keuze voor wie vooral series, sport en films streamt op een groot scherm. Quantum dots zorgen voor vollere kleuren dan bij een gewone led-tv en Philips staat bekend om een rustige beeldverwerking zonder overdreven scherpte. HDR10+ wordt ondersteund, Dolby Vision niet.\n\nHet systeem is Titan OS. Dat start snel op en heeft Netflix, YouTube, Prime Video, NPO Start en Videoland, maar de appwinkel is kleiner dan die van Google TV. Controleer dus even of je kleinere apps erop staan. Het geluid ondersteunt Dolby Atmos en DTS:X, al blijft een soundbar bij 65 inch een goed idee. Er is geen local dimming en het paneel draait op 60 Hz, dus voor films in het donker en voor gamen zijn de Mini LED-modellen hoger in deze lijst beter. Kopers op bol geven hem gemiddeld 4,2 uit 5.",
       "ean": "8718863051689",
       "bol_title": "Philips 65PQS7801/12 - 65 inch - 4K QLED - 2026",
       "url": "https://www.bol.com/nl/nl/p/philips-65pqs7801-12-65-inch-4k-qled-2026/9300000354155808/",
@@ -679,7 +649,7 @@
       "score": 8.1,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
-      "oneliner": "Dolby Vision en HDR10+ op 65 inch voor 549 euro.",
+      "oneliner": "Dolby Vision en HDR10+ op 65 inch voor 499 euro.",
       "specs": {
         "Formaat": "65 inch",
         "Paneel": "LED (direct-led)",
@@ -699,7 +669,7 @@
         "Geen KPN-app op VIDAA"
       ],
       "ideal": "Wie voor zo min mogelijk geld een 65 inch met Dolby Vision zoekt.",
-      "text": "De Hisense 65A6S is een gewone led-tv uit 2026 en de goedkoopste 65 inch in deze lijst: 549 euro. Je krijgt een direct-led paneel zonder quantum dots, dus kleuren zijn minder verzadigd dan bij de TCL 65P71K. Daar staat tegenover dat hij Dolby Vision, HDR10+ en HLG ondersteunt. Dat zie je zelden bij een basis-tv van deze maat.\n\nVoor gamers is de invoervertraging van ongeveer 8 milliseconden opvallend laag. Met VRR via HDMI 2.1 haperen games minder, al blijft het paneel op 60 Hz. Er zijn drie HDMI-poorten met eARC voor een soundbar. VIDAA heeft de grote streamingapps, maar de KPN-app ontbreekt. Met energielabel E is hij zuiniger dan de meeste 65 inch tv's in deze prijsklasse. Bij bol heeft hij nog geen score. Wil je vooral series en films streamen op een groot scherm, dan haal je hier veel beeld voor weinig geld.",
+      "text": "De Hisense 65A6S is een gewone led-tv uit 2026 en de goedkoopste 65 inch in deze lijst: 499 euro. Je krijgt een direct-led paneel zonder quantum dots, dus kleuren zijn minder verzadigd dan bij de TCL 65P71K. Daar staat tegenover dat hij Dolby Vision, HDR10+ en HLG ondersteunt. Dat zie je zelden bij een basis-tv van deze maat.\n\nVoor gamers is de invoervertraging van ongeveer 8 milliseconden opvallend laag. Met VRR via HDMI 2.1 haperen games minder, al blijft het paneel op 60 Hz. Er zijn drie HDMI-poorten met eARC voor een soundbar. VIDAA heeft de grote streamingapps, maar de KPN-app ontbreekt. Met energielabel E is hij zuiniger dan de meeste 65 inch tv's in deze prijsklasse. Bij bol heeft hij nog geen score. Wil je vooral series en films streamen op een groot scherm, dan haal je hier veel beeld voor weinig geld.",
       "ean": "6942351430751",
       "bol_title": "Hisense 65A6S - 65 inch SmartTV - 4K DLED - 2026 - Dolby Vision - AI 4K Upscaler - AI Smooth Motion - Game Mode Plus - Voice Control - DTS Virtual: X",
       "url": "https://www.bol.com/nl/nl/p/hisense-65a6s-65-inch-smarttv-4k-dled-2026-dolby-vision-ai-4k-upscaler-ai-smooth-motion-game-mode-plus-voice-control-dts-virtual-x/9300000272063069/",
@@ -740,6 +710,12 @@
     }
   ],
   "wissels": [
+    {
+      "d": "2026-12-16",
+      "uit": "Sony BRAVIA 2 II 55 inch",
+      "in": "Hisense 65E8S",
+      "waarom": "niet meer leverbaar bij bol"
+    },
     {
       "d": "2026-12-11",
       "uit": "Xiaomi TV A Pro 2026 65 inch",

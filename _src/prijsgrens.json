@@ -1,41 +1,4 @@
 {
  "datum": "2026-12-16",
- "overtreders": [
-  {
-   "slug": "beste-cadeau-voor-haar-onder-50-euro",
-   "grens": 50,
-   "plek": 8,
-   "product": "Stanley Quencher H2.0 FlowState Tumbler 1,18 l Ash",
-   "prijs": 59.99,
-   "ean": "1210001965416",
-   "laagste_30d": 41.43,
-   "dagen_boven": 3,
-   "dagen_gemeten": 35,
-   "reden": "boven grens"
-  },
-  {
-   "slug": "beste-tv-onder-1500-euro",
-   "grens": 1500,
-   "plek": 5,
-   "product": "Samsung QE55S93H",
-   "prijs": 1599.0,
-   "ean": "8806099124212",
-   "laagste_30d": 1249.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 26,
-   "reden": "boven grens"
-  },
-  {
-   "slug": "beste-warmtepompdroger-onder-600-euro",
-   "grens": 600,
-   "plek": 3,
-   "product": "AEG 7000 Serie TR7386T4B",
-   "prijs": 699.0,
-   "ean": "7333394037080",
-   "laagste_30d": 579.0,
-   "dagen_boven": 2,
-   "dagen_gemeten": 15,
-   "reden": "boven grens"
-  }
- ]
+ "overtreders": []
 }

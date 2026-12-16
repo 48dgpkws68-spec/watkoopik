@@ -778,3 +778,17 @@ Elke avond kiest de verbeterronde 1 tot 3 verbeteringen op basis van Umami, Sear
 - Social: 8 van 8 top 5; 2 bladen bekeken. Fout gevonden: lange eerste regel en label BESTE PRIJS-KWALITEIT liepen van het scherm. Opgelost in reel2.py (backup .bak-20261215-hook), video 180 en 181 opnieuw gemaakt en nagekeken.
 - Idee voor later: nr. 1 zonder aanbod: TCL 65Q7D Pro (mini-led-tv, ook nr. 3 in qled-tv en qled-tv-65-inch) en Cybex Balios S Lux (kinderwagen, andere kleuren 749,95); LEGO abrikoos in sinterklaascadeau onder 25. Plek 2 en 3: zie _voorraad.json. Losse bedragen: 69 via kies_prijs.py. Reviewclaims 20. Prijsgrens 2 (TibaGoods loopband 349,99 in onder 300, Motorola edge 70 fusion 408 in onder 400), laten staan.
 - Voor Nick: niets.
+
+## 2026-12-16 (nacht, groeimotor 04:35)
+- Signalen: voorraadmeting 04:50: 158 van 3.733 EAN's zonder aanbod bij bol.
+- Gedaan: in 62 gidsen (16 kerst, 14 tv, 14 laptop/telefoon/horloge/cadeau, 18 slapen/huishouden) uitverkochte of te dure producten vervangen, verdict, FAQ en prijzen meegenomen. Commit 696e5d474. Kerstverlichting binnen: prijs-kwaliteit nu de Giftmas-mantel, want de Nordlandia is duurder dan nummer 1 geworden. _backups-* staat voortaan in .gitignore (was openbaar op de site).
+- Idee voor later: resterende gidsen staan in groeimotor/NACHTWERK.md bovenaan; 65 losse bedragen in kies (kies_prijs.py); Reviewclaims 22.
+- Voor Nick: niets.
+
+## 2026-12-16 (ochtend, groeimotor)
+- Signalen: voorraadmeting 06:32: 84 van 3.717 EAN's zonder aanbod bij bol. De oude meting telde te hoog (vannacht 158): tools/voorraad.py zag een leeg antwoord door de snelheidslimiet van bol als "geen aanbod". Nu wordt elk leeg antwoord een voor een opnieuw gevraagd. De wissels van vannacht zijn nagelopen: 84 van de 91 vervangen EAN's hebben echt geen aanbod, de andere 7 kosten te veel voor hun gids of maakten plaats voor een beter product.
+- Gedaan (tv): tv 55 inch onder 400 (Samsung M70H Mini LED in plaats van Horizon Diamant, blijft 6 door de titel), tv 55 inch onder 750 (TCL 55Q6C in plaats van Sony, LG 55QNED86B6B erbij: weer 10), tv onder 750 (Hisense 65E8S), QLED 65 inch (TCL 65T8D, Hisense 65E8S), tv onder 1500 (LG C5 65 inch, Samsung QE55S83H, Philips 65OLED801), tv voor sport (TCL 65T8D, Hisense 65E8S).
+- Gedaan (overig): warmtepompdroger onder 600 nr. 3 (LG RHX1009NWK), relaxfauteuil nr. 7 (Zenda Palermo), kleine kunstkerstboom nr. 5 (Black Box Trees Brampton), wake-up light onder 100 nr. 7 (Swiftvein Solara), laptop nr. 4 (Surface Laptop 13 inch), laptop onder 500 nr. 4 (Lenovo 14e Chromebook), laptop onder 1000 nr. 6 (Acer Aspire 17), tablet en tablet ouderen (Tab A11+ andere EAN, Idea Tab Pro 128 GB), zomerdekbed onder 100 nr. 4 (Eurobed katoen), twee sinterklaasgidsen (Sony SRS-XB100 in plaats van JBL Go 5), Stanley Quencher in donkerblauw in twee cadeaugidsen. Oordeel, FAQ, koopadvies en verouderde prijzen in deze gidsen meegenomen. Sporthorloge onder 100 en kerstcadeau voor ouders boven 4.500 woorden.
+- Slaapgidsen: dekbed, matras en topper plek 1 tot 10 zijn leverbaar, alleen het LINNICK zomerdekbed was weg.
+- Idee voor later: nog zonder aanbod met ChatGPT-bezoek: kunstkerstboom 180 cm (2 en 6), kunstkerstboom 150 cm (2), Reolink D340W in drie deurbelgidsen, steelstofzuiger (2 en 5), kinderwagen (1 en 7), LEGO abrikoos (1) in sinterklaascadeau onder 25.
+- Voor Nick: niets.
