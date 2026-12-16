@@ -931,6 +931,18 @@ def cl_nav(g, root="../"):
         if x is g: items.append('<span class="on" aria-current="page">%s</span>' % e(x["short"]))
         else: items.append('<a href="%s%s">%s</a>' % (root, x["url"], e(x["short"])))
     return '<nav class="clnav" aria-label="Alle %s">%s%s</nav>' % (e(c["meervoud"]), first, "".join(items))
+# 16 dec 2026 (Nick: ja): handvol passende links naar de eigen sites wattgas en leasekenner. Alleen waar het de lezer echt helpt; niet uitbreiden naar alle gidsen.
+ZUS_TIPS = {
+    "beste-wasdroger": ("Benieuwd wat al je apparaten samen kosten? Op onze zustersite Wattgas lees je", "wattgas.nl/energie/energiekosten-per-maand/", "wat energie per maand kost voor 1, 2 of meer personen"),
+    "beste-warmtepompdroger": ("Wil je meer besparen dan alleen op je droger? Op onze zustersite Wattgas lees je", "wattgas.nl/energie/energierekening-verlagen/", "hoe je je energierekening verlaagt"),
+    "beste-elektrische-kachel": ("Wat een kachel kost, hangt af van je stroomprijs. Op onze zustersite Wattgas kun je", "wattgas.nl/energie/vergelijken/", "stroom- en gastarieven vergelijken"),
+    "beste-slimme-thermostaat": ("Een thermostaat is een van de manieren om te besparen. Op onze zustersite Wattgas staat", "wattgas.nl/energie/energierekening-verlagen/", "hoe je je energierekening verder verlaagt"),
+    "beste-smartphone": ("Koop je een los toestel? Vergelijk dan op onze zustersite Wattgas ook", "wattgas.nl/sim-only/vergelijken/", "sim only-abonnementen"),
+    "beste-autostoel": ("Ben je ook toe aan een ruimere auto? Op onze zustersite leasekenner vergelijken we", "leasekenner.nl/beste-private-lease-gezinsauto.html", "gezinsauto's in private lease"),
+}
+def zus_tip(g):
+    t = ZUS_TIPS.get(g["slug"])
+    return '<p class="cl-more">%s <a href="https://%s">%s</a>.</p>' % (e(t[0]), t[1], e(t[2])) if t else ""
 def cl_more(g, root="../"):
     """Alinea onder de koopgids met tekstlinks naar de andere gidsen uit de hoofdfamilie."""
     cs = CL_OF.get(g["slug"])
@@ -1365,7 +1377,7 @@ for g in guides:
         eur(p["price"]), stars(p["score"]), p["score"], ('<span>%s</span>' % e(rev_txt(p))) if rev_txt(p) else "", lever_chip(p, g) + bars(p, g), "".join("<span><b>%s:</b> %s</span>" % (e(k), e(str(v))) for k, v in p["specs"].items()),
         "".join("<p>%s</p>" % e(t) for t in p["text"].split("\n\n")), "".join("<li>%s</li>" % e(x) for x in p["pros"]), "".join("<li>%s</li>" % e(x) for x in p["cons"]),
         hist_box(p), e(p["ideal"]), shop_a(p, g), amazon_a(p, g), e(chk_date(p, g)), pa_html(p, g), upgrade_tip(g) if p["rank"] == 1 else "") for p in ps)
-    guide_html = "".join("<h3>%s</h3>%s" % (e(s["h"]), "".join("<p>%s</p>" % e(t) for t in s["p"].split("\n\n"))) for s in g["guide"]) + cl_more(g)
+    guide_html = "".join("<h3>%s</h3>%s" % (e(s["h"]), "".join("<p>%s</p>" % e(t) for t in s["p"].split("\n\n"))) for s in g["guide"]) + cl_more(g) + zus_tip(g)
     # optioneel veld "kies" (groeimotor N6, 6 nov 2026): beslispunten + wanneer nr. 2 of 3, met eigen koopknop
     kq = g.get("kies") or {}
     byr = {p["rank"]: p for p in ps}
