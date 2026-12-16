@@ -15,7 +15,7 @@
   ],
   "ico": "🏃",
   "color": "#c2410c",
-  "updated": "2026-12-06",
+  "updated": "2026-12-16",
   "published": "2026-12-06",
   "google_wacht": true,
   "reviews_total": "",
@@ -23,7 +23,7 @@
   "meta_desc": "De beste inklapbare loopband is de {top}. Tien opvouwbare loopbanden vergeleken op snelheid, helling, klapsysteem en dagprijs bij bol.",
   "kort_reden": "Waarom: echte loopband tot 16 km/u met 15% helling die je na het trainen rechtop tegen de muur klapt.",
   "intro": "Een inklapbare loopband kies je als je geen vaste plek voor een loopband hebt. Wil je hardlopen boven 12 km/u, kies dan een opklapbare band die rechtop tegen de muur gaat en tot 16 of 20 km/u loopt. Wandel je vooral, dan is een dubbel opvouwbare band tot 8 of 12 km/u compacter en past hij onder een bank. Wij vergeleken de inklapbare loopbanden die nu bij bol te koop zijn op snelheid, helling, klapsysteem en prijs.",
-  "verdict": "De VirtuFit TR90i is de beste inklapbare loopband: 16 km/u, 15 procent helling en toch rechtop op te bergen. De Stane is de beste prijs-kwaliteit met helling voor rond 200 euro. Train je serieus, dan is de VirtuFit TR500i met 20 km/u de premiumkeuze. Wil je de loopband echt uit het zicht, kies dan de compacte, dubbel opvouwbare KingSmith WalkingPad X21. Die past ingeklapt in een kast.",
+  "verdict": "De VirtuFit TR90i is de beste inklapbare loopband: 16 km/u, 15 procent helling en toch rechtop op te bergen. De Stane is de beste prijs-kwaliteit met helling voor rond 170 euro. Train je serieus, dan is de VirtuFit TR500i met 20 km/u de premiumkeuze. Wil je de loopband echt uit het zicht, kies dan de compacte, dubbel opvouwbare KingSmith WalkingPad X21. Die past ingeklapt in een kast.",
   "products": [
     {
       "brand": "VirtuFit",
@@ -84,7 +84,7 @@
       "score": 8.8,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,6 van 5",
-      "oneliner": "Plat opvouwbare loopband met helling voor rond 200 euro.",
+      "oneliner": "Plat opvouwbare loopband met helling voor rond 170 euro.",
       "specs": {
         "Snelheid": "1 tot 12 km/u",
         "Helling": "10%",
@@ -92,7 +92,7 @@
         "Geschikt voor": "wandelen en joggen"
       },
       "pros": [
-        "Helling voor rond 200 euro",
+        "Helling voor rond 170 euro",
         "Plat op te bergen",
         "Ook als walking pad te gebruiken"
       ],
@@ -229,50 +229,43 @@
     },
     {
       "brand": "KingSmith",
-      "name": "WalkingPad R2",
+      "name": "WalkingPad R2B",
       "price": 749.0,
       "score": 8.7,
       "label": null,
-      "reviews": "bol-score 4,8 van 5",
-      "oneliner": "Opvouwbare wandel- en hardloopband met fluisterstille motor.",
+      "reviews": "bol-score 5,0 van 5",
+      "oneliner": "Opvouwbare wandel- en hardloopband met aparte wandelmodus.",
       "specs": {
-        "Snelheid": "tot 12 km/u",
+        "Snelheid": "0,5 tot 12 km/u",
         "Helling": "geen",
         "Klapsysteem": "dubbel opvouwen",
         "Geschikt voor": "wandelen en joggen"
       },
       "pros": [
-        "Compact dubbel opvouwbaar",
-        "Fluisterstille motor",
-        "Snel uit en in te klappen"
+        "Dubbel opvouwbaar, staand minder dan 0,2 m²",
+        "Wandelmodus tot 6 km/u en hardloopmodus tot 12 km/u",
+        "App, afstandsbediening en voetsensor"
       ],
       "cons": [
         "Geen helling",
+        "Maximaal gebruikersgewicht van 110 kg",
         "Duurder dan vergelijkbare budgetbanden"
       ],
       "ideal": "Wie een stille, compacte band wil voor wandelen en rustig joggen.",
-      "text": "De WalkingPad R2 is de iets voordeligere broer van de X21. Ook deze band vouw je dubbel, waardoor hij in een kast of achter de bank past. Je wandelt of jogt tot 12 km/u en de motor staat bekend als erg stil, wat telt als je onder een bureau loopt of als er iemand naast je tv kijkt.\n\nBij bol krijgt hij 4,8 van 5. Net als de X21 heeft hij geen hellingfunctie, dus voor intensieve heuveltraining kijk je beter naar de VirtuFit TR90i. Voor rond 750 euro betaal je vooral voor bouwkwaliteit en het vouwmechanisme van een merk dat de walking pad bekend maakte. Wie geen helling nodig heeft en op ruimte wil besparen, kiest hier goed. Je bedient de band met een afstandsbediening of de app, wat handig is als je onder je bureau loopt en niet steeds naar een display wilt bukken om de snelheid te wijzigen.",
-      "ean": "8719925050190",
-      "bol_title": "KingSmith WalkingPad R2 - Inklapbare Loopband - Compact & Ruimtebesparend Design - Fluisterstille Motor - Snelheid tot 12 km/u - LED Display met Afstandsbediening - Geschikt voor Wandelen & Hardlopen Thuis",
-      "url": "https://www.bol.com/nl/nl/p/walkingpad-r2-opvouwbare-hardloopband-inklapbare-loopband-12km-h-voor-hardlopen-en-onder-bureau/9300000080545482/",
-      "image": "https://media.s-bol.com/JR8yvK4ENE5P/ABNO67/550x412.jpg",
+      "text": "De WalkingPad R2B is de iets voordeligere broer van de X21. Ook deze band vouw je dubbel. Rechtop neemt hij volgens KingSmith minder dan 0,2 vierkante meter in en plat schuift hij onder een bank of bed. Hij heeft twee standen. Met de leuning omlaag wandel je tot 6 km/u, bijvoorbeeld achter een sta-bureau. Zet je de leuning omhoog, dan gaat hij tot 12 km/u.\n\nBij bol krijgt hij 5,0 van 5. De borstelloze motor draait volgens de fabrikant rond de 65 dB. Net als de X21 heeft hij geen hellingfunctie, dus voor intensieve heuveltraining kijk je beter naar de VirtuFit TR90i. Voor rond 750 euro betaal je vooral voor het vouwmechanisme van een merk dat de walking pad bekend maakte. Je bedient de band met een afstandsbediening of de KS Fit-app. In de wandelmodus kan het ook met je voeten: stap je naar voren, dan versnelt hij. Let op het maximale gewicht van 110 kg. De band weegt 36 kg, maar heeft wieltjes om hem weg te rollen.",
+      "ean": "6970492713587",
+      "bol_title": "KingSmith WalkingPad R2B – 2-in-1 Opvouwbare Loopband voor Wandelen en Hardlopen",
+      "url": "https://www.bol.com/nl/nl/p/treadmill-xiaomi-walkingpad-r2b-kingsmith/9300000083718662/",
+      "image": "https://media.s-bol.com/RrxwM47oDDwK/mvBOwG/550x496.jpg",
       "ph": {
-        "2026-12-06": 749.0,
-        "2026-12-07": 749.0,
-        "2026-12-08": 749.0,
-        "2026-12-09": 749.0,
-        "2026-12-10": 749.0,
-        "2026-12-11": 749.0,
-        "2026-12-12": 749.0,
-        "2026-12-13": 749.0,
-        "2026-12-14": 749.0
+        "2026-12-16": 749.0
       },
       "low_price": 749.0,
-      "ph_ean": "8719925050190",
-      "rating": 4.8,
-      "synced": "2026-12-16",
-      "levering": "",
-      "levering_check": "2026-12-16"
+      "ph_ean": "6970492713587",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-16",
+      "rating": 5.0,
+      "synced": "2026-12-16"
     },
     {
       "brand": "Flow Fitness",
@@ -561,11 +554,11 @@
     },
     {
       "q": "Is een inklapbare loopband met helling de moeite waard?",
-      "a": "Ja. Bergop wandelen verbrandt meer energie en spaart je gewrichten. De Stane heeft al een helling van 10 procent voor rond 200 euro."
+      "a": "Ja. Bergop wandelen verbrandt meer energie en spaart je gewrichten. De Stane heeft al een helling van 10 procent voor rond 170 euro."
     },
     {
       "q": "Kan een inklapbare loopband onder een bureau?",
-      "a": "Ja, dubbel opvouwbare banden zoals de Moov Walk Plus en de KingSmith WalkingPad R2 zijn geschikt om onder een sta-bureau te wandelen."
+      "a": "Ja, dubbel opvouwbare banden zoals de Moov Walk Plus en de KingSmith WalkingPad R2B zijn geschikt om onder een sta-bureau te wandelen."
     },
     {
       "q": "Hoe zwaar is een inklapbare loopband?",

@@ -16,11 +16,11 @@
   ],
   "ico": "🎥",
   "color": "#1f3a5f",
-  "updated": "2026-12-11",
+  "updated": "2026-12-16",
   "published": "2026-11-12",
   "reviews_total": "",
   "intro": "Een actiecamera gaat mee waar je telefoon thuisblijft: op de helm, onder water of aan het stuur van je mountainbike. De verschillen zitten in de sensor, de stabilisatie, de accuduur en hoe diep hij zonder behuizing mag. Wij vergeleken de modellen van GoPro, DJI, Insta360 en AKASO op specificaties, prijs en ervaringen van kopers. Dit zijn de tien beste actiecamera's die je nu bij bol bestelt, van een instapper onder 200 euro tot een 360 graden-camera die alles om je heen filmt.",
-  "verdict": "De GoPro HERO13 Black is nu de beste actiecamera die je bij bol bestelt: overdag het scherpste beeld met 5,3K, sterke stabilisatie en het grootste aanbod aan houders. De DJI Osmo Action 6 is bij bol te koop als Standard Combo, maar kost met rond 409 euro ruim twee keer zoveel als de Action 4. De slimste koop is de DJI Osmo Action 4: voor rond 200 euro krijg je een grote sensor die ook bij weinig licht goed filmt. Wil je alles rondom filmen en later je kader kiezen, dan is de Insta360 X5 de beste premium keuze. Vloggers kijken naar de Insta360 Ace Pro 2 met klapscherm.",
+  "verdict": "De GoPro HERO13 Black is nu de beste actiecamera die je bij bol bestelt: overdag het scherpste beeld met 5,3K, sterke stabilisatie en het grootste aanbod aan houders. De beste prijs-kwaliteit is de Insta360 Ace Pro 2: voor rond 290 euro krijg je 8K-video, een klapscherm en een grote sensor die ook bij weinig licht goed filmt. Liever een DJI, kies dan de Osmo Action 5 Pro van 329 euro, waterdicht tot 20 meter en met 47 GB intern geheugen. Wil je alles rondom filmen en later je kader kiezen, dan is de Insta360 X5 de beste premium keuze. Vloggers zitten ook goed met het klapscherm van de Ace Pro 2.",
   "products": [
     {
       "brand": "GoPro",
@@ -104,7 +104,7 @@
       "name": "Ace Pro 2 Standard",
       "price": 291.53,
       "score": 9.0,
-      "label": null,
+      "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,2 van 5",
       "oneliner": "8K-video, Leica-lens en een handig klapscherm.",
       "specs": {
@@ -253,77 +253,46 @@
       "levering_check": "2026-12-16"
     },
     {
+      "label": null,
       "brand": "DJI",
-      "name": "Osmo Action 4 Standard Combo",
-      "price": 189.0,
-      "score": 8.8,
-      "label": "Beste prijs-kwaliteit",
-      "reviews": "bol-score 4,9 van 5",
-      "oneliner": "Grote sensor en 4K met 120 fps voor onder de 200 euro.",
+      "name": "Osmo Action 5 Pro",
+      "price": 329.0,
+      "ean": "6941565981066",
+      "oneliner": "Grote sensor, 47 GB intern geheugen en waterdicht tot 20 meter.",
       "specs": {
         "Video": "4K met 120 fps",
         "Sensor": "1/1,3 inch",
-        "Waterdicht": "18 m zonder behuizing",
-        "Accuduur": "tot 160 min",
-        "Gewicht": "145 gram"
+        "Waterdicht": "20 m zonder behuizing",
+        "Accuduur": "tot 240 min",
+        "Gewicht": "146 gram"
       },
       "pros": [
-        "Sensor van 1/1,3 inch voor deze prijs is uniek",
-        "Waterdicht tot 18 meter zonder behuizing",
-        "Magnetische snelkoppeling om snel te wisselen van houder",
-        "Blijft werken tot 20 graden onder nul"
+        "Sensor van 1/1,3 inch, sterk bij weinig licht",
+        "47 GB intern geheugen, handig als je kaartje vol zit",
+        "Waterdicht tot 20 meter zonder behuizing",
+        "Twee OLED-touchscreens, voor en achter"
       ],
       "cons": [
-        "Foto's van maar 10 megapixel",
-        "Geen intern geheugen",
-        "Ouder model, minder lang updates"
+        "Geen 5,3K of 8K zoals bij GoPro en Insta360",
+        "Eén accu in de doos",
+        "Geen gps in de camera"
       ],
-      "ideal": "Wie voor het eerst een serieuze actiecamera koopt en geen 350 euro wil uitgeven.",
-      "text": "De Osmo Action 4 is een paar jaar oud en juist daardoor de slimste koop van dit moment. Voor minder dan 200 euro krijg je een sensor van 1/1,3 inch, groter dan die in de nieuwste GoPro. In de praktijk betekent dat rustig beeld in het bos, onder water en in de avond. Video gaat tot 4K op 120 beelden per seconde en met 10 bit kleur heb je ruimte om achteraf te bewerken.\n\nKopers op bol geven hem gemiddeld een 4,9 en noemen vooral de accu en de eenvoudige bediening. De accu van 1770 mAh haalt tot 160 minuten en blijft ook in de kou werken, prettig op wintersport. Met de magnetische snelkoppeling klik je de camera in een seconde van borstband naar stuurhouder. Wat je inlevert: foto's zijn maar 10 megapixel en er zit geen intern geheugen in. Voor video op vakantie en tijdens het sporten merk je daar weinig van.",
-      "ean": "6941565965073",
-      "bol_title": "DJI Osmo Action 4 - Standard Combo - Action cam",
-      "url": "https://www.bol.com/nl/nl/p/dji-osmo-action-4-standard-combo-action-cam/9300000155881826/",
-      "image": "https://media.s-bol.com/vzoPkWKQQpmm/0JgklL/550x348.jpg",
+      "ideal": "Wie één actiecamera zoekt die overdag en in de schemering goed filmt, van skipiste tot snorkeltrip.",
+      "text": "De Osmo Action 5 Pro is de beste klassieke actiecamera van DJI die je nu bij bol bestelt. Hij heeft een sensor van 1/1,3 inch, groter dan die in de nieuwste GoPro. In de praktijk betekent dat rustiger beeld in het bos, onder water en in de avond. Video gaat tot 4K op 120 beelden per seconde, dus je kunt mooi vertragen. Met 10 bit D-Log M heb je ruimte om kleuren achteraf te bewerken. Foto's maak je tot 40 megapixel.\n\nDe behuizing is zonder extra hoes waterdicht tot 20 meter. Voor en achter zit een OLED-touchscreen, zodat je jezelf goed in beeld houdt. De accu van 1950 mAh gaat volgens DJI tot vier uur mee in de zuinigste stand. Film je in hoge kwaliteit, reken dan op veel minder: bol noemt 1 uur. Met 47 GB intern geheugen kun je ook zonder kaartje filmen. Voor 329 euro kost hij bijna 90 euro minder dan de GoPro HERO13. Een tweede accu koop je los. Kopers op bol geven hem een 5,0 van 5.",
+      "reviews": "bol-score 5,0 van 5",
+      "score": 8.8,
+      "bol_title": "DJI - Osmo Action 5 Pro - Actioncam",
+      "url": "https://www.bol.com/nl/nl/p/dji-osmo-action-5-pro-actioncam/9300000190427605/",
+      "image": "https://media.s-bol.com/DKnBrVGWRYR5/gJMokxD/550x346.jpg",
       "ph": {
-        "2026-11-12": 189.0,
-        "2026-11-13": 189.0,
-        "2026-11-14": 189.0,
-        "2026-11-16": 189.0,
-        "2026-11-17": 189.0,
-        "2026-11-18": 189.0,
-        "2026-11-19": 189.0,
-        "2026-11-20": 189.0,
-        "2026-11-21": 189.0,
-        "2026-11-22": 189.0,
-        "2026-11-23": 205.0,
-        "2026-11-24": 205.0,
-        "2026-11-25": 205.0,
-        "2026-11-26": 205.0,
-        "2026-11-27": 226.0,
-        "2026-11-28": 205.0,
-        "2026-11-29": 205.0,
-        "2026-11-30": 205.0,
-        "2026-12-01": 205.0,
-        "2026-12-02": 205.0,
-        "2026-12-03": 205.0,
-        "2026-12-04": 226.0,
-        "2026-12-05": 226.0,
-        "2026-12-06": 226.0,
-        "2026-12-07": 189.0,
-        "2026-12-08": 189.0,
-        "2026-12-09": 189.0,
-        "2026-12-10": 189.0,
-        "2026-12-11": 189.0,
-        "2026-12-12": 189.0
+        "2026-12-16": 329.0
       },
-      "low_price": 189.0,
-      "ph_ean": "6941565965073",
-      "synced": "2026-12-16",
-      "rating": 4.9,
-      "prev_price": 226.0,
-      "prev_date": "2026-12-06",
-      "levering": "",
-      "levering_check": "2026-12-16"
+      "low_price": 329.0,
+      "ph_ean": "6941565981066",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-16",
+      "rating": 5.0,
+      "synced": "2026-12-16"
     },
     {
       "brand": "DJI",
@@ -505,7 +474,7 @@
         "Minder meegeleverde houders"
       ],
       "ideal": "Wie een draagbare minicamera wil, maar geen concessies doet aan beeldkwaliteit in de avond.",
-      "text": "De Osmo Nano is het antwoord van DJI op de Insta360 GO 3S en pakt het anders aan. Het cameraatje weegt 52 gram, iets meer dan de GO, maar heeft een sensor van 1/1,3 inch. Dat is dezelfde maat als in de volwaardige Osmo Action 4. Je ziet het verschil zodra het licht minder wordt: minder ruis en meer detail in schaduwen. Video gaat tot 4K op 60 beelden per seconde, met slow motion op 120.\n\nHet losse scherm klikt magnetisch aan de voor- of achterkant, zodat je zowel jezelf als de omgeving kunt filmen. In het dock laadt de camera in ongeveer 20 minuten tot 80 procent. Samen halen ze tot 200 minuten. Het interne geheugen van 128 GB is ruim en via het dock zet je bestanden over op een microSD-kaart. Hij is wel duurder dan de GO 3S. Op bol heeft dit model nog geen beoordelingen, dus we wegen hier vooral de specificaties.",
+      "text": "De Osmo Nano is het antwoord van DJI op de Insta360 GO 3S en pakt het anders aan. Het cameraatje weegt 52 gram, iets meer dan de GO, maar heeft een sensor van 1/1,3 inch. Dat is dezelfde maat als in de volwaardige Osmo Action 5 Pro. Je ziet het verschil zodra het licht minder wordt: minder ruis en meer detail in schaduwen. Video gaat tot 4K op 60 beelden per seconde, met slow motion op 120.\n\nHet losse scherm klikt magnetisch aan de voor- of achterkant, zodat je zowel jezelf als de omgeving kunt filmen. In het dock laadt de camera in ongeveer 20 minuten tot 80 procent. Samen halen ze tot 200 minuten. Het interne geheugen van 128 GB is ruim en via het dock zet je bestanden over op een microSD-kaart. Hij is wel duurder dan de GO 3S. Op bol heeft dit model nog geen beoordelingen, dus we wegen hier vooral de specificaties.",
       "ean": "6937224115453",
       "bol_title": "DJI Osmo Nano - Actioncam - Standard combo - 128GB - Zwart",
       "url": "https://www.bol.com/nl/nl/p/dji-osmo-nano-actioncam-standard-combo-128gb-zwart/9300000241991199/",
@@ -581,7 +550,7 @@
         "Matig bij weinig licht"
       ],
       "ideal": "GoPro-liefhebbers die het bekende beeld willen en de lenzen van de HERO13 niet nodig hebben.",
-      "text": "De HERO12 Black is de voorganger van de HERO13 en filmt met exact dezelfde sensor. Je krijgt dus 5,3K op 60 beelden per seconde, HDR-video en de stabilisatie HyperSmooth 6.0. Leg je de beelden van beide camera's naast elkaar, dan zie je overdag geen verschil. Daarom is dit model interessant zolang hij ruim 60 euro goedkoper is.\n\nWat mis je dan? De accu is met 1720 mAh iets kleiner, goed voor ongeveer 70 minuten op de hoogste kwaliteit. Er zit geen gps in, dus snelheid en route kun je niet in beeld zetten. De verwisselbare HB-lenzen en de magnetische bevestiging van de HERO13 ontbreken ook. Handig is wel dat je geluid kunt opnemen via bluetooth-oordopjes, bijvoorbeeld onder een motorhelm. Kopers op bol geven hem een 4,5. Wie vaak in het donker filmt, kiest beter de Osmo Action 4. Die is goedkoper en heeft een grotere sensor.",
+      "text": "De HERO12 Black is de voorganger van de HERO13 en filmt met exact dezelfde sensor. Je krijgt dus 5,3K op 60 beelden per seconde, HDR-video en de stabilisatie HyperSmooth 6.0. Leg je de beelden van beide camera's naast elkaar, dan zie je overdag geen verschil. Daarom is dit model interessant zolang hij ruim 60 euro goedkoper is.\n\nWat mis je dan? De accu is met 1720 mAh iets kleiner, goed voor ongeveer 70 minuten op de hoogste kwaliteit. Er zit geen gps in, dus snelheid en route kun je niet in beeld zetten. De verwisselbare HB-lenzen en de magnetische bevestiging van de HERO13 ontbreken ook. Handig is wel dat je geluid kunt opnemen via bluetooth-oordopjes, bijvoorbeeld onder een motorhelm. Kopers op bol geven hem een 4,5. Wie vaak in het donker filmt, kiest beter de Osmo Action 5 Pro. Die kost ongeveer evenveel en heeft een grotere sensor.",
       "ean": "0810116380282",
       "bol_title": "GoPro HERO12 - Black - Actioncam",
       "url": "https://www.bol.com/nl/nl/p/gopro-hero-12-black/9300000159103197/",
@@ -658,7 +627,7 @@
         "App werkt minder soepel"
       ],
       "ideal": "Beginners en tieners die willen ontdekken of een actiecamera iets voor hen is.",
-      "text": "De AKASO Brave 7 LE is de camera voor wie eerst wil proberen of filmen tijdens het sporten bevalt. In de doos zit bijna alles: twee accu's, een lader, een afstandsbediening voor om je pols, een waterdichte behuizing en een hele zak houders. Bij de grote merken koop je dat allemaal los. Het tweede scherm aan de voorkant is handig om jezelf in beeld te houden.\n\nOp papier filmt hij 4K op 30 beelden per seconde met elektronische stabilisatie. In de praktijk is het beeld minder scherp en schokkeriger dan bij de Osmo Action 4, zeker op een fiets of bij weinig licht. Zonder behuizing kan hij tegen regen, voor zwemmen en snorkelen gebruik je de meegeleverde behuizing tot 40 meter. Kopers op bol geven een 4,0 en zijn vooral tevreden over wat je voor de prijs krijgt. Kun je 20 euro extra missen, dan is de Osmo Action 4 de betere koop.",
+      "text": "De AKASO Brave 7 LE is de camera voor wie eerst wil proberen of filmen tijdens het sporten bevalt. In de doos zit bijna alles: twee accu's, een lader, een afstandsbediening voor om je pols, een waterdichte behuizing en een hele zak houders. Bij de grote merken koop je dat allemaal los. Het tweede scherm aan de voorkant is handig om jezelf in beeld te houden.\n\nOp papier filmt hij 4K op 30 beelden per seconde met elektronische stabilisatie. In de praktijk is het beeld minder scherp en schokkeriger dan bij de Osmo Action 5 Pro, zeker op een fiets of bij weinig licht. Zonder behuizing kan hij tegen regen, voor zwemmen en snorkelen gebruik je de meegeleverde behuizing tot 40 meter. Kopers op bol geven een 4,0 en zijn vooral tevreden over wat je voor de prijs krijgt. Kun je ruim 100 euro extra missen, dan is de Insta360 Ace Pro 2 de betere koop.",
       "ean": "0810035151796",
       "bol_title": "AKASO Brave 7 LE Action Camera 4K – Dubbel Touchscreen – IPX7 Waterdicht – Onderwatercamera tot 40 m – EIS – WiFi – Afstandsbediening – Inclusief Accessoireset",
       "url": "https://www.bol.com/nl/nl/p/akaso-brave-7-le-action-camera-waterdicht-4k/9300000120876237/",
@@ -709,50 +678,46 @@
       "levering_check": "2026-12-16"
     },
     {
-      "brand": "DJI",
-      "name": "Osmo Action 6 Standard Combo",
-      "price": 409.0,
-      "score": 7.8,
-      "label": null,
-      "reviews": "bol-score 5,0 van 5",
-      "oneliner": "Grote sensor, variabel diafragma en vier uur accu.",
+      "brand": "Insta360",
+      "name": "X3",
+      "price": 252.53,
+      "ean": "6970357853922",
+      "oneliner": "Voordelige 360 graden-camera met scherm en 5,7K-video.",
       "specs": {
-        "Video": "4K met 120 fps",
-        "Sensor": "1/1,1 inch",
-        "Waterdicht": "20 m zonder behuizing",
-        "Accuduur": "tot 240 min",
-        "Gewicht": "149 gram"
+        "Video": "5,7K rondom, 4K met één lens",
+        "Sensor": "1/2 inch, twee stuks",
+        "Waterdicht": "10 m zonder behuizing",
+        "Accuduur": "ca. 80 min",
+        "Gewicht": "180 gram"
       },
       "pros": [
-        "Grootste sensor van de klassieke actiecamera's, sterk bij weinig licht",
-        "Variabel diafragma van f/2.0 tot f/4.0",
-        "50 GB intern geheugen, handig als je kaartje vol zit",
-        "Waterdicht tot 20 meter zonder extra behuizing"
+        "Filmt alles rondom, je kiest later je kader",
+        "Goedkoper dan de X5",
+        "Waterdicht tot 10 meter",
+        "Automatisch kader kiezen in de Insta360-app"
       ],
       "cons": [
-        "Met rond 409 euro ruim twee keer zo duur als de Osmo Action 4",
-        "Geen 5,3K of 8K zoals bij GoPro en Insta360",
-        "In de Standard Combo zit één accu"
+        "Ouder model met kleinere sensoren, dus meer ruis in het donker",
+        "Accu houdt het ongeveer 80 minuten vol",
+        "Bewerken kost meer tijd dan bij een gewone actiecamera"
       ],
-      "ideal": "Wie één actiecamera zoekt die overdag en in de schemering goed filmt, van skipiste tot snorkeltrip.",
-      "text": "De Osmo Action 6 is de actiecamera die je in 2026 het minst vaak teleurstelt. Dat komt vooral door de vierkante sensor van 1/1,1 inch, de grootste in een gewone actiecamera. Daardoor blijft beeld in het bos, bij zonsondergang of onder water rustiger en minder korrelig dan bij concurrenten. Nieuw is het variabele diafragma: bij weinig licht gaat het open naar f/2.0, in fel zonlicht knijpt het tot f/4.0 voor meer scherpte.\n\nDoor de vierkante sensor film je één keer en snijd je achteraf zowel een liggende als een staande video uit, handig voor YouTube en TikTok tegelijk. De accu houdt het volgens DJI tot vier uur vol. Met 50 GB intern geheugen kun je ook zonder kaartje filmen. Bij bol is hij nu te koop als Standard Combo met één accu, voor rond 409 euro. Dat is ruim twee keer de prijs van de Osmo Action 4, die ook een grote sensor heeft. Wil je het beste beeld bij weinig licht, dan is het extra geld goed besteed.",
-      "ean": "6937224126060",
-      "bol_title": "DJI Osmo Action 6 Standard Combo",
-      "url": "https://www.bol.com/nl/nl/p/dji-osmo-action-6-standard-combo/9300000247725827/",
-      "image": "https://media.s-bol.com/VE9EjoBxjJ1z/P1OWBOw/550x394.jpg",
+      "ideal": "Wie 360 graden-video wil proberen zonder de prijs van de X5 te betalen.",
+      "text": "De Insta360 X3 is het oudere broertje van de X5 op nr. 3 en een betaalbare manier om 360 graden-video te proberen. Twee lenzen filmen samen alles om je heen in 5,7K. Thuis kies je in de app welke kant je laat zien, dus je hoeft tijdens het fietsen of skiën niet op je kader te letten. Wil je gewoon recht vooruit filmen, dan gebruik je één lens in 4K met 30 beelden per seconde. Foto's gaan tot 72 megapixel.\n\nDe accu van 1800 mAh gaat volgens bol ongeveer 80 minuten mee. Zonder behuizing mag de camera tot 10 meter onder water. Met de functie voor opnemen vooraf bewaart hij ook de seconden voordat je op de knop drukt, handig als je een sprong of golf net wilt vangen. Het verschil met de X5 zie je vooral als het licht minder wordt, want de sensoren zijn kleiner. Wees ook voorzichtig met de bolle lenzen. Kopers op bol geven hem een 4,3 van 5. Film je vaak in de avond, dan is de X5 het extra geld waard.",
+      "reviews": "bol-score 4,3 van 5",
+      "score": 7.8,
+      "label": null,
+      "bol_title": "Insta360 X3 - Actioncam - 4K - 360 graden",
+      "url": "https://www.bol.com/nl/nl/p/insta360-x3-panorama-actioncam-waterproof/9300000123097126/",
+      "image": "https://media.s-bol.com/l4LkP1j5gKr1/k5ooX0J/353x840.jpg",
       "ph": {
-        "2026-12-11": 409.0,
-        "2026-12-12": 409.0,
-        "2026-12-13": 409.0,
-        "2026-12-14": 409.0,
-        "2026-12-15": 409.0
+        "2026-12-16": 252.53
       },
-      "low_price": 409.0,
-      "ph_ean": "6937224126060",
-      "rating": 5.0,
-      "synced": "2026-12-16",
-      "levering": "",
-      "levering_check": "2026-12-16"
+      "low_price": 252.53,
+      "ph_ean": "6970357853922",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-16",
+      "rating": 4.3,
+      "synced": "2026-12-16"
     }
   ],
   "guide": [
@@ -784,7 +749,7 @@
   "faq": [
     {
       "q": "Wat is de beste actiecamera van 2026?",
-      "a": "In onze vergelijking is de GoPro HERO13 Black nu de beste actiecamera die je bij bol bestelt. Hij filmt in 5,3K, heeft sterke stabilisatie en de meeste accessoires. De DJI Osmo Action 6 met zijn grotere sensor is bij bol te koop als Standard Combo voor rond 409 euro. Voor de beste prijs-kwaliteit kies je de DJI Osmo Action 4 van rond 200 euro."
+      "a": "In onze vergelijking is de GoPro HERO13 Black nu de beste actiecamera die je bij bol bestelt. Hij filmt in 5,3K, heeft sterke stabilisatie en de meeste accessoires. Voor de beste prijs-kwaliteit kies je de Insta360 Ace Pro 2 van rond 290 euro. Liever een DJI, dan is de Osmo Action 5 Pro met zijn grote sensor te koop voor 329 euro."
     },
     {
       "q": "Is een GoPro nog de beste keuze?",
@@ -804,11 +769,25 @@
     },
     {
       "q": "Hoe lang gaat de accu van een actiecamera mee?",
-      "a": "Reken in 4K op één tot drie uur per lading. De DJI Osmo Action 6 houdt het het langst vol, tot ongeveer vier uur op lagere resolutie. Kou verkort de accuduur merkbaar, dus neem op wintersport een tweede accu mee en bewaar die in een binnenzak."
+      "a": "Reken in 4K op één tot drie uur per lading. De DJI Osmo Action 5 Pro houdt het het langst vol, tot ongeveer vier uur op lagere resolutie. Kou verkort de accuduur merkbaar, dus neem op wintersport een tweede accu mee en bewaar die in een binnenzak."
     }
   ],
   "rel": [
     "beste-drone",
     "beste-instant-camera"
+  ],
+  "wissels": [
+    {
+      "d": "2026-12-16",
+      "uit": "DJI Osmo Action 6 Standard Combo",
+      "in": "Insta360 X3",
+      "waarom": "niet meer leverbaar bij bol"
+    },
+    {
+      "d": "2026-12-16",
+      "uit": "DJI Osmo Action 4 Standard Combo",
+      "in": "DJI Osmo Action 5 Pro",
+      "waarom": "niet meer leverbaar bij bol"
+    }
   ]
 }
