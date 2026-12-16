@@ -99,13 +99,13 @@
         "2026-12-15": 999.0
       },
       "low_price": 929.0,
-      "synced": "2026-12-15",
+      "synced": "2026-12-16",
       "prev_price": 1399.0,
       "prev_date": "2026-12-06",
       "ph_ean": "5901292531775",
       "rating": 5.0,
-      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-15"
+      "levering": "",
+      "levering_check": "2026-12-16"
     },
     {
       "brand": "Hisense",
@@ -180,21 +180,22 @@
         "2026-12-12": 573.5,
         "2026-12-13": 573.5,
         "2026-12-14": 573.5,
-        "2026-12-15": 579.0
+        "2026-12-15": 579.0,
+        "2026-12-16": 579.0
       },
       "low_price": 549.0,
-      "synced": "2026-12-15",
+      "synced": "2026-12-16",
       "ph_ean": "6942351434582",
       "rating": 4.5,
       "prev_price": 573.5,
       "prev_date": "2026-12-14",
       "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-15"
+      "levering_check": "2026-12-16"
     },
     {
       "brand": "TCL",
       "name": "85X11K",
-      "price": 4065.0,
+      "price": 4047.0,
       "score": 9.2,
       "label": "Beste premium",
       "reviews": "",
@@ -267,15 +268,16 @@
         "2026-12-12": 4341.0,
         "2026-12-13": 4341.0,
         "2026-12-14": 4344.0,
-        "2026-12-15": 4065.0
+        "2026-12-15": 4065.0,
+        "2026-12-16": 4047.0
       },
       "low_price": 2999.0,
-      "synced": "2026-12-15",
-      "prev_price": 4344.0,
-      "prev_date": "2026-12-14",
+      "synced": "2026-12-16",
+      "prev_price": 4065.0,
+      "prev_date": "2026-12-15",
       "ph_ean": "5901292525255",
       "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-15"
+      "levering_check": "2026-12-16"
     },
     {
       "brand": "Samsung",
@@ -351,15 +353,16 @@
         "2026-12-12": 1199.0,
         "2026-12-13": 1199.0,
         "2026-12-14": 1199.0,
-        "2026-12-15": 1199.0
+        "2026-12-15": 1199.0,
+        "2026-12-16": 1199.0
       },
       "low_price": 1019.0,
-      "synced": "2026-12-15",
+      "synced": "2026-12-16",
       "prev_price": 1099.0,
       "prev_date": "2026-12-11",
       "ph_ean": "8806099129613",
       "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-15"
+      "levering_check": "2026-12-16"
     },
     {
       "brand": "Hisense",
@@ -422,14 +425,15 @@
         "2026-12-12": 1338.0,
         "2026-12-13": 1338.0,
         "2026-12-14": 1338.0,
-        "2026-12-15": 1338.0
+        "2026-12-15": 1338.0,
+        "2026-12-16": 1338.0
       },
       "low_price": 1338.0,
       "ph_ean": "6942351416250",
       "rating": 4.4,
-      "synced": "2026-12-15",
+      "synced": "2026-12-16",
       "levering": "1 - 2 weken",
-      "levering_check": "2026-12-15"
+      "levering_check": "2026-12-16"
     },
     {
       "brand": "LG",
@@ -487,16 +491,17 @@
         "2026-12-12": 699.0,
         "2026-12-13": 699.0,
         "2026-12-14": 699.0,
-        "2026-12-15": 699.0
+        "2026-12-15": 699.0,
+        "2026-12-16": 699.0
       },
       "low_price": 699.0,
       "ph_ean": "8806096694138",
-      "synced": "2026-12-15",
+      "synced": "2026-12-16",
       "prev_price": 799.0,
       "prev_date": "2026-12-10",
       "rating": 5.0,
       "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-15"
+      "levering_check": "2026-12-16"
     },
     {
       "brand": "Hisense",
@@ -573,21 +578,22 @@
         "2026-12-12": 999.0,
         "2026-12-13": 999.0,
         "2026-12-14": 999.0,
-        "2026-12-15": 999.0
+        "2026-12-15": 999.0,
+        "2026-12-16": 999.0
       },
       "low_price": 699.0,
-      "synced": "2026-12-15",
+      "synced": "2026-12-16",
       "ph_ean": "6942351437149",
       "prev_price": 899.0,
       "prev_date": "2026-12-02",
       "rating": 5.0,
       "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-15"
+      "levering_check": "2026-12-16"
     },
     {
       "brand": "Philips",
       "name": "55MLED910",
-      "price": 749.0,
+      "price": 689.0,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,1 van 5",
@@ -658,16 +664,17 @@
         "2026-12-12": 749.0,
         "2026-12-13": 749.0,
         "2026-12-14": 749.0,
-        "2026-12-15": 749.0
+        "2026-12-15": 749.0,
+        "2026-12-16": 689.0
       },
       "low_price": 689.0,
-      "synced": "2026-12-15",
-      "prev_price": 899.0,
-      "prev_date": "2026-12-02",
+      "synced": "2026-12-16",
+      "prev_price": 749.0,
+      "prev_date": "2026-12-15",
       "ph_ean": "8718863048658",
       "rating": 4.1,
       "levering": "Op voorraad. Voor 14:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-15"
+      "levering_check": "2026-12-16"
     },
     {
       "brand": "Xiaomi",
@@ -710,9 +717,9 @@
       "low_price": 829.0,
       "ph_ean": "6941948707689",
       "rating": 5.0,
-      "synced": "2026-12-15",
+      "synced": "2026-12-16",
       "levering": "",
-      "levering_check": "2026-12-15"
+      "levering_check": "2026-12-16"
     },
     {
       "brand": "TCL",
@@ -751,14 +758,15 @@
         "2026-12-12": 1399.0,
         "2026-12-13": 1399.0,
         "2026-12-14": 1399.0,
-        "2026-12-15": 1399.0
+        "2026-12-15": 1399.0,
+        "2026-12-16": 1399.0
       },
       "low_price": 1399.0,
       "ph_ean": "5901292526641",
       "rating": 4.8,
-      "synced": "2026-12-15",
+      "synced": "2026-12-16",
       "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-15"
+      "levering_check": "2026-12-16"
     }
   ],
   "guide": [

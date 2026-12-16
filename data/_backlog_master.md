@@ -60,7 +60,6 @@
 [ ] beste-klopboormachine | klussen | klopboormachine | De 10 beste klopboormachines van 2026 | 🔨
 [ ] beste-tablet-onder-200-euro | computer | tablet goedkoop | De 10 beste tablets onder 200 euro van 2026 | 📱
 [ ] beste-buggy | kind | buggy | De 10 beste buggy's van 2026 | 👶
-[ ] beste-slowcooker | keuken | slowcooker | De 10 beste slowcookers van 2026 | 🍲
 [ ] beste-robotstofzuiger-onder-200-euro | huishouden | robotstofzuiger goedkoop | De 10 beste robotstofzuigers onder 200 euro van 2026 | 🤖
 [ ] beste-tv-meubel | wonen | tv meubel | De 10 beste tv-meubels van 2026 | 📺
 [ ] beste-kettingzaag | klussen | kettingzaag | De 10 beste kettingzagen van 2026 | 🪚
@@ -157,7 +156,6 @@
 [ ] beste-nekmassage-apparaat | gezondheid | nekmassage apparaat | De 10 beste nekmassage-apparaten van 2026 | 💆
 [ ] beste-warmeluchtborstel | verzorging | warmeluchtborstel | De 10 beste warmeluchtborstels van 2026 | 💇
 [ ] beste-co2-meter | wonen | co2 meter | De 10 beste CO2-meters van 2026 | 🌡️
-[ ] beste-luchtbed | slapen | luchtbed | De 10 beste luchtbedden van 2026 | 🛏️
 [ ] beste-snoeischaar | klussen | snoeischaar | De 10 beste snoeischaren van 2026 | ✂️
 [ ] beste-fietspomp | auto | fietspomp | De 10 beste fietspompen van 2026 | 🚲
 [ ] beste-bovenfrees | klussen | bovenfrees | De 10 beste bovenfrezen van 2026 | 🪵
@@ -398,7 +396,6 @@
 [ ] beste-kattenluik | huisdieren | kattenluik | De 10 beste kattenluiken van 2026 | 🚪
 [ ] beste-mp3-speler | audio | mp3 speler | De 10 beste mp3-spelers van 2026 | 🎵
 [ ] beste-teppanyaki-plaat | keuken | teppanyaki bakplaat | De 10 beste teppanyaki-platen van 2026 | 🥩
-[ ] beste-bokszak | sport | bokszak | De 10 beste bokszakken van 2026 | 🥊
 [ ] beste-orthopedische-inlegzolen | gezondheid | inlegzolen | De 10 beste inlegzolen van 2026 | 👣
 [ ] beste-shampoo | verzorging | shampoo | De 10 beste shampoos van 2026 | 🧴
 [ ] beste-lichtsnoer | wonen | lichtsnoer buiten | De 10 beste lichtsnoeren van 2026 | ✨
@@ -557,7 +554,6 @@
 [ ] beste-inductie-kookplaat-2-pits | keuken | inductie kookplaat 2 pits | De 10 beste 2-pits inductiekookplaten van 2026 | 🔥
 [ ] beste-monitorarm | kantoor | monitorarm | De 10 beste monitorarmen van 2026 | 🖥️
 [ ] beste-tafeltennistafel | sport | tafeltennistafel | De 10 beste tafeltennistafels van 2026 | 🏓
-[ ] beste-naaimachine | hobby | naaimachine | De 10 beste naaimachines van 2026 | 🧵
 [ ] beste-wandklok | wonen | wandklok | De 10 beste wandklokken van 2026 | 🕰️
 [ ] beste-elektrische-barbecue | klussen | elektrische barbecue | De 10 beste elektrische barbecues van 2026 | 🔥
 [ ] beste-outdoor-gps | outdoor | outdoor gps | De 10 beste outdoor-gps'en van 2026 | 🗺️

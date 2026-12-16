@@ -65,14 +65,15 @@
       "ph": {
         "2026-12-13": 43.99,
         "2026-12-14": 43.99,
-        "2026-12-15": 41.99
+        "2026-12-15": 41.99,
+        "2026-12-16": 41.99
       },
       "low_price": 41.99,
       "ph_ean": "8720389001390",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-15",
+      "levering_check": "2026-12-16",
       "rating": 4.4,
-      "synced": "2026-12-15",
+      "synced": "2026-12-16",
       "prev_price": 43.99,
       "prev_date": "2026-12-14"
     },
@@ -109,14 +110,15 @@
       "ph": {
         "2026-12-13": 39.95,
         "2026-12-14": 39.95,
-        "2026-12-15": 39.95
+        "2026-12-15": 39.95,
+        "2026-12-16": 39.95
       },
       "low_price": 39.95,
       "ph_ean": "8720828011515",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-15",
+      "levering_check": "2026-12-16",
       "rating": 4.5,
-      "synced": "2026-12-15"
+      "synced": "2026-12-16"
     },
     {
       "brand": "Olvy Kitchen",
@@ -151,14 +153,15 @@
       "ph": {
         "2026-12-13": 44.99,
         "2026-12-14": 44.99,
-        "2026-12-15": 44.99
+        "2026-12-15": 44.99,
+        "2026-12-16": 44.99
       },
       "low_price": 44.99,
       "ph_ean": "8721008788838",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-15",
+      "levering_check": "2026-12-16",
       "rating": 4.4,
-      "synced": "2026-12-15"
+      "synced": "2026-12-16"
     },
     {
       "brand": "Bourgini",
@@ -193,14 +196,15 @@
       "ph": {
         "2026-12-13": 49.99,
         "2026-12-14": 49.99,
-        "2026-12-15": 49.99
+        "2026-12-15": 49.99,
+        "2026-12-16": 49.99
       },
       "low_price": 49.99,
       "ph_ean": "8719979275136",
-      "levering": "Uiterlijk 17 december in huis",
-      "levering_check": "2026-12-15",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-16",
       "rating": 4.1,
-      "synced": "2026-12-15"
+      "synced": "2026-12-16"
     },
     {
       "brand": "Magic Bullet",
@@ -239,15 +243,15 @@
       },
       "low_price": 46.95,
       "ph_ean": "8720663020581",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-15",
+      "levering": "",
+      "levering_check": "2026-12-16",
       "rating": 4.1,
-      "synced": "2026-12-15"
+      "synced": "2026-12-16"
     },
     {
       "brand": "Tefal",
       "name": "Lightmix BL1C04",
-      "price": 34.95,
+      "price": 35.0,
       "score": 8.3,
       "label": "Beste draagbare",
       "reviews": "bol-score 4,8 van 5",
@@ -277,14 +281,17 @@
       "ph": {
         "2026-12-13": 34.95,
         "2026-12-14": 34.95,
-        "2026-12-15": 34.95
+        "2026-12-15": 34.95,
+        "2026-12-16": 35.0
       },
       "low_price": 34.95,
       "ph_ean": "3016661178146",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-15",
+      "levering_check": "2026-12-16",
       "rating": 4.8,
-      "synced": "2026-12-15"
+      "synced": "2026-12-16",
+      "prev_price": 34.95,
+      "prev_date": "2026-12-15"
     },
     {
       "brand": "Princess",
@@ -319,14 +326,15 @@
       "ph": {
         "2026-12-13": 31.99,
         "2026-12-14": 31.99,
-        "2026-12-15": 31.99
+        "2026-12-15": 31.99,
+        "2026-12-16": 31.99
       },
       "low_price": 31.99,
       "ph_ean": "8713016104397",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-15",
+      "levering_check": "2026-12-16",
       "rating": 3.9,
-      "synced": "2026-12-15"
+      "synced": "2026-12-16"
     },
     {
       "brand": "Tristar",
@@ -361,19 +369,20 @@
       "ph": {
         "2026-12-13": 29.99,
         "2026-12-14": 29.99,
-        "2026-12-15": 29.99
+        "2026-12-15": 29.99,
+        "2026-12-16": 29.99
       },
       "low_price": 29.99,
       "ph_ean": "8711658520414",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-15",
+      "levering_check": "2026-12-16",
       "rating": 4.1,
-      "synced": "2026-12-15"
+      "synced": "2026-12-16"
     },
     {
       "brand": "Philips",
       "name": "3000-serie Mini blender HR2510/90",
-      "price": 32.99,
+      "price": 30.0,
       "score": 7.8,
       "label": "Beste kleine",
       "reviews": "bol-score 4,3 van 5",
@@ -403,16 +412,17 @@
       "ph": {
         "2026-12-13": 29.99,
         "2026-12-14": 30.0,
-        "2026-12-15": 32.99
+        "2026-12-15": 32.99,
+        "2026-12-16": 30.0
       },
       "low_price": 29.99,
       "ph_ean": "8720389063350",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-15",
+      "levering_check": "2026-12-16",
       "rating": 4.3,
-      "synced": "2026-12-15",
-      "prev_price": 30.0,
-      "prev_date": "2026-12-14"
+      "synced": "2026-12-16",
+      "prev_price": 32.99,
+      "prev_date": "2026-12-15"
     },
     {
       "brand": "Tomado",
@@ -447,14 +457,15 @@
       "ph": {
         "2026-12-13": 22.99,
         "2026-12-14": 22.99,
-        "2026-12-15": 22.99
+        "2026-12-15": 22.99,
+        "2026-12-16": 22.99
       },
       "low_price": 22.99,
       "ph_ean": "8712876501568",
       "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-15",
+      "levering_check": "2026-12-16",
       "rating": 3.8,
-      "synced": "2026-12-15"
+      "synced": "2026-12-16"
     }
   ],
   "guide": [

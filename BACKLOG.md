@@ -20,6 +20,12 @@ Formaat: slug | cat | query | titel | emoji
 #  1. Slapen en wonen (dekbed, topper, matras, kussen, plaid, kerst): 5,8% bij bol en 26-112 euro commissie per categorie. 2. Sport en fitness (loopband, drinkfles, luchtbed): 5,8-6,6%. 3. Dure elektronica en witgoed (tv, robotstofzuiger, koelkast, kachel, luchtreiniger): 3,3% maar hoge bonnen (tv 80,89 uit 6 regels). 4. Speelgoed 4,1%, verzorging 5%: alleen als ChatGPT-vraag sterk is. Telefoon, tablet en gaming-accessoires: geen nieuwe gidsen (3,3% op bonnen onder 30 euro).
 # Telefoonaccessoires geschrapt (winstplan 11 dec 2026): geen gidsen over hoesjes, screenprotectors, opladers, snelladers, powerbanks of oplaadstations (0,02 euro per klik). Niet opnieuw toevoegen.
 
+# ChatGPT-spoor nachtrun 16 dec 2026: vier verschillende productsoorten
+[x] beste-luchtbed | slapen | luchtbed | De 10 beste luchtbedden van 2026 | 🛏️ (google_wacht)
+[x] beste-bokszak | sport | bokszak | De 10 beste bokszakken van 2026 | 🥊 (google_wacht)
+[x] beste-naaimachine | hobby | naaimachine | De 10 beste naaimachines van 2026 | 🧵 (google_wacht)
+[x] beste-slowcooker | keuken | slowcooker | De 10 beste slowcookers van 2026 | 🍲 (google_wacht)
+
 # ChatGPT-spoor middag 15 dec 2026 (14:13): vier verschillende productsoorten
 [x] beste-opklapbed | slapen | opklapbed | De 10 beste opklapbedden van 2026 | 🛏️ (google_wacht)
 [x] beste-hoeslaken | slapen | hoeslaken | De 10 beste hoeslakens van 2026 | 🛏️ (google_wacht)

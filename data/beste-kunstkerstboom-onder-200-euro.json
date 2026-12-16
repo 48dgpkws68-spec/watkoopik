@@ -118,14 +118,15 @@
         "2026-12-12": 174.49,
         "2026-12-13": 174.49,
         "2026-12-14": 174.49,
-        "2026-12-15": 174.49
+        "2026-12-15": 174.49,
+        "2026-12-16": 174.49
       },
       "low_price": 174.49,
       "ph_ean": "8712799685239",
-      "levering": "Uiterlijk 17 december in huis",
-      "levering_check": "2026-12-15",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-16",
       "rating": 5.0,
-      "synced": "2026-12-15"
+      "synced": "2026-12-16"
     },
     {
       "brand": "Everlands",
@@ -179,11 +180,11 @@
       },
       "low_price": 105.0,
       "ph_ean": "8718532241526",
-      "synced": "2026-12-15",
+      "synced": "2026-12-16",
       "prev_price": 135.95,
       "prev_date": "2026-12-06",
-      "levering": "Uiterlijk 22 december in huis",
-      "levering_check": "2026-12-15"
+      "levering": "",
+      "levering_check": "2026-12-16"
     },
     {
       "brand": "HOOMstyle",
@@ -217,19 +218,20 @@
       "url": "https://www.bol.com/nl/nl/p/kerstboom-excellent-slim-kunstkerstboom-smal-mix-pvc-pe-h210-x-o121-cm/9300000165886042/",
       "image": "https://media.s-bol.com/J38XQnAKoBoK/K8rEWvY/550x687.jpg",
       "ph": {
-        "2026-12-15": 189.0
+        "2026-12-15": 189.0,
+        "2026-12-16": 189.0
       },
       "low_price": 189.0,
       "ph_ean": "8720955640954",
       "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-15",
-      "synced": "2026-12-15",
+      "levering_check": "2026-12-16",
+      "synced": "2026-12-16",
       "rating": 4.1
     },
     {
       "brand": "Everlands",
       "name": "Grandis Fir Prelit Snowy 210 cm met 550 LED",
-      "price": 179.99,
+      "price": 178.0,
       "score": 9.0,
       "label": null,
       "oneliner": "Grote besneeuwde boom met 550 LED en afstandsbediening.",
@@ -260,14 +262,17 @@
       "url": "https://www.bol.com/nl/nl/p/everlands-grandis-fir-prelit-snowy-groen-kerstboom-o152xh210-cm-550-led/9300000125590462/",
       "image": "https://media.s-bol.com/qpRqwVZw8RA2/zB39MZ/550x774.jpg",
       "ph": {
-        "2026-12-15": 179.99
+        "2026-12-15": 179.99,
+        "2026-12-16": 178.0
       },
-      "low_price": 179.99,
+      "low_price": 178.0,
       "ph_ean": "8720093398526",
-      "levering": "Op voorraad. Voor 23:30 uur besteld, morgen in huis",
-      "levering_check": "2026-12-15",
-      "synced": "2026-12-15",
-      "rating": 5.0
+      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-16",
+      "synced": "2026-12-16",
+      "rating": 5.0,
+      "prev_price": 179.99,
+      "prev_date": "2026-12-15"
     },
     {
       "brand": "Excellent Trees",
@@ -302,19 +307,20 @@
       "url": "https://www.bol.com/nl/nl/p/kerstboom-excellent-trees-led-stavanger-green-180-cm-met-verlichting/9200000082600592/",
       "image": "https://media.s-bol.com/7xWJYYLDNR7B/jRMMRNP/550x824.jpg",
       "ph": {
-        "2026-12-15": 179.0
+        "2026-12-15": 179.0,
+        "2026-12-16": 179.0
       },
       "low_price": 179.0,
       "ph_ean": "8719323084391",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-15",
-      "synced": "2026-12-15",
+      "levering_check": "2026-12-16",
+      "synced": "2026-12-16",
       "rating": 4.3
     },
     {
       "brand": "Everlands",
       "name": "Grandis Fir 240 cm",
-      "price": 140.4,
+      "price": 143.99,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -360,15 +366,16 @@
         "2026-12-12": 145.8,
         "2026-12-13": 145.8,
         "2026-12-14": 145.8,
-        "2026-12-15": 140.4
+        "2026-12-15": 140.4,
+        "2026-12-16": 143.99
       },
       "low_price": 140.4,
       "ph_ean": "8718532241533",
-      "synced": "2026-12-15",
-      "prev_price": 143.99,
+      "synced": "2026-12-16",
+      "prev_price": 140.4,
       "prev_date": "2026-12-15",
-      "levering": "Op voorraad. Voor 20:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-15"
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-16"
     },
     {
       "brand": "Royal Christmas",
@@ -418,15 +425,16 @@
         "2026-12-12": 119.0,
         "2026-12-13": 119.0,
         "2026-12-14": 119.0,
-        "2026-12-15": 119.0
+        "2026-12-15": 119.0,
+        "2026-12-16": 119.0
       },
       "low_price": 99.0,
       "ph_ean": "8717931854382",
-      "synced": "2026-12-15",
+      "synced": "2026-12-16",
       "prev_price": 99.0,
       "prev_date": "2026-12-08",
-      "levering": "Uiterlijk 17 december in huis",
-      "levering_check": "2026-12-15"
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-16"
     },
     {
       "brand": "Maison Noelle",
@@ -461,13 +469,14 @@
       "url": "https://www.bol.com/nl/nl/p/maison-noelle-kunstkerstboom-met-verlichting-210-cm-kerstboom-1316-tips-450-led-lichtpunten-8-lichtfuncties-luxe-volle-kerstboom-met-led-verlichting-groen/9300000446409597/",
       "image": "https://media.s-bol.com/qyRg4vOPRGrp/LZkDxlW/550x687.jpg",
       "ph": {
-        "2026-12-15": 107.95
+        "2026-12-15": 107.95,
+        "2026-12-16": 107.95
       },
       "low_price": 107.95,
       "ph_ean": "8721569480424",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-15",
-      "synced": "2026-12-15",
+      "levering_check": "2026-12-16",
+      "synced": "2026-12-16",
       "rating": 4.5
     },
     {
@@ -529,15 +538,16 @@
         "2026-12-12": 86.95,
         "2026-12-13": 86.95,
         "2026-12-14": 86.95,
-        "2026-12-15": 80.95
+        "2026-12-15": 80.95,
+        "2026-12-16": 80.95
       },
       "low_price": 69.99,
       "ph_ean": "8718861510645",
-      "synced": "2026-12-15",
+      "synced": "2026-12-16",
       "prev_price": 86.95,
       "prev_date": "2026-12-14",
       "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-15"
+      "levering_check": "2026-12-16"
     },
     {
       "brand": "Black Box Trees",
@@ -583,16 +593,17 @@
         "2026-12-12": 99.0,
         "2026-12-13": 99.0,
         "2026-12-14": 99.0,
-        "2026-12-15": 81.95
+        "2026-12-15": 81.95,
+        "2026-12-16": 81.95
       },
       "low_price": 81.95,
       "ph_ean": "8720362914112",
       "rating": 3.9,
-      "synced": "2026-12-15",
+      "synced": "2026-12-16",
       "prev_price": 99.0,
       "prev_date": "2026-12-14",
       "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-15"
+      "levering_check": "2026-12-16"
     }
   ],
   "wissels": [

@@ -28,7 +28,7 @@
       "price": 219.99,
       "score": 9.3,
       "label": "Beste keuze",
-      "reviews": "bol-score 4,1 van 5",
+      "reviews": "bol-score 4,2 van 5",
       "oneliner": "Olieradiator van 1500 watt met nachtmodus en maximaal 40 dB.",
       "specs": {
         "Type": "Oliegevuld",
@@ -105,21 +105,22 @@
         "2026-12-12": 219.99,
         "2026-12-13": 219.99,
         "2026-12-14": 219.99,
-        "2026-12-15": 219.99
+        "2026-12-15": 219.99,
+        "2026-12-16": 219.99
       },
       "low_price": 219.99,
-      "synced": "2026-12-15",
+      "synced": "2026-12-16",
       "prev_price": 223.3,
       "prev_date": "2026-11-10",
       "ph_ean": "8716164989038",
-      "rating": 4.1,
-      "levering": "Uiterlijk 17 december in huis",
-      "levering_check": "2026-12-15"
+      "rating": 4.2,
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-16"
     },
     {
       "brand": "Eurom",
       "name": "Alutherm 1000 WiFi",
-      "price": 107.6,
+      "price": 107.8,
       "score": 9.0,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,2 van 5",
@@ -170,15 +171,16 @@
         "2026-12-12": 102.4,
         "2026-12-13": 106.2,
         "2026-12-14": 106.6,
-        "2026-12-15": 107.6
+        "2026-12-15": 107.6,
+        "2026-12-16": 107.8
       },
       "low_price": 101.6,
       "ph_ean": "8713415360707",
-      "synced": "2026-12-15",
-      "prev_price": 106.6,
-      "prev_date": "2026-12-14",
+      "synced": "2026-12-16",
+      "prev_price": 107.6,
+      "prev_date": "2026-12-15",
       "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-15"
+      "levering_check": "2026-12-16"
     },
     {
       "brand": "Adax",
@@ -263,14 +265,15 @@
         "2026-12-12": 209.0,
         "2026-12-13": 209.0,
         "2026-12-14": 209.0,
-        "2026-12-15": 209.0
+        "2026-12-15": 209.0,
+        "2026-12-16": 209.0
       },
       "low_price": 209.0,
-      "synced": "2026-12-15",
+      "synced": "2026-12-16",
       "ph_ean": "7040664100442",
       "rating": 4.9,
-      "levering": "Uiterlijk 17 december in huis",
-      "levering_check": "2026-12-15"
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-16"
     },
     {
       "brand": "Mill",
@@ -342,16 +345,17 @@
         "2026-12-12": 195.0,
         "2026-12-13": 195.0,
         "2026-12-14": 195.0,
-        "2026-12-15": 219.0
+        "2026-12-15": 219.0,
+        "2026-12-16": 219.0
       },
       "low_price": 175.0,
-      "synced": "2026-12-15",
+      "synced": "2026-12-16",
       "ph_ean": "7090019822000",
       "prev_price": 195.0,
       "prev_date": "2026-12-14",
       "rating": 4.4,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, donderdag in huis",
-      "levering_check": "2026-12-15"
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-16"
     },
     {
       "brand": "Mill",
@@ -436,16 +440,17 @@
         "2026-12-12": 209.99,
         "2026-12-13": 209.99,
         "2026-12-14": 209.99,
-        "2026-12-15": 209.99
+        "2026-12-15": 209.99,
+        "2026-12-16": 209.99
       },
       "low_price": 156.0,
-      "synced": "2026-12-15",
+      "synced": "2026-12-16",
       "prev_price": 164.0,
       "prev_date": "2026-12-11",
       "ph_ean": "7090019824691",
       "rating": 4.8,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-15"
+      "levering_check": "2026-12-16"
     },
     {
       "brand": "Princess",
@@ -530,16 +535,17 @@
         "2026-12-12": 84.99,
         "2026-12-13": 84.99,
         "2026-12-14": 79.99,
-        "2026-12-15": 79.99
+        "2026-12-15": 79.99,
+        "2026-12-16": 79.99
       },
       "low_price": 79.99,
-      "synced": "2026-12-15",
+      "synced": "2026-12-16",
       "prev_price": 84.99,
       "prev_date": "2026-12-13",
       "ph_ean": "8711658531809",
       "rating": 4.1,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-15"
+      "levering_check": "2026-12-16"
     },
     {
       "brand": "Dimplex",
@@ -624,16 +630,17 @@
         "2026-12-12": 104.99,
         "2026-12-13": 104.99,
         "2026-12-14": 89.99,
-        "2026-12-15": 89.99
+        "2026-12-15": 89.99,
+        "2026-12-16": 89.99
       },
       "low_price": 87.5,
-      "synced": "2026-12-15",
+      "synced": "2026-12-16",
       "prev_price": 104.99,
       "prev_date": "2026-12-13",
       "ph_ean": "8716412237225",
       "rating": 4.3,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-15"
+      "levering_check": "2026-12-16"
     },
     {
       "brand": "Quality Heating",
@@ -673,14 +680,15 @@
         "2026-12-12": 99.0,
         "2026-12-13": 99.0,
         "2026-12-14": 99.0,
-        "2026-12-15": 99.0
+        "2026-12-15": 99.0,
+        "2026-12-16": 99.0
       },
       "low_price": 99.0,
       "ph_ean": "8720813382590",
       "rating": 4.4,
-      "synced": "2026-12-15",
-      "levering": "Uiterlijk 17 december in huis",
-      "levering_check": "2026-12-15"
+      "synced": "2026-12-16",
+      "levering": "Uiterlijk 18 december in huis",
+      "levering_check": "2026-12-16"
     },
     {
       "brand": "Auronic",
@@ -765,16 +773,17 @@
         "2026-12-12": 74.99,
         "2026-12-13": 74.99,
         "2026-12-14": 71.99,
-        "2026-12-15": 69.99
+        "2026-12-15": 69.99,
+        "2026-12-16": 69.99
       },
       "low_price": 67.99,
-      "synced": "2026-12-15",
+      "synced": "2026-12-16",
       "prev_price": 71.99,
       "prev_date": "2026-12-14",
       "ph_ean": "8720195258599",
       "rating": 4.3,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-15"
+      "levering_check": "2026-12-16"
     },
     {
       "brand": "Heinner",
@@ -814,14 +823,15 @@
         "2026-12-12": 59.99,
         "2026-12-13": 59.99,
         "2026-12-14": 59.99,
-        "2026-12-15": 59.99
+        "2026-12-15": 59.99,
+        "2026-12-16": 59.99
       },
       "low_price": 59.99,
       "ph_ean": "5949088543762",
       "rating": 4.5,
-      "synced": "2026-12-15",
+      "synced": "2026-12-16",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-15"
+      "levering_check": "2026-12-16"
     }
   ],
   "guide": [
