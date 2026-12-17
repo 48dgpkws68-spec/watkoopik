@@ -597,7 +597,7 @@ NOINDEX = {g["url"] for g in guides if g.get("noindex") or g.get("google_wacht")
 # (78% van het bezoek) mogen ze blijven opnemen; ze blijven wel uit sitemap.xml. Google volgt de strengste van robots + googlebot.
 def robots_meta(path):
     if PREVIEW: return "noindex,follow"
-    if path in NOINDEX: return 'index,follow,max-image-preview:large"><meta name="googlebot" content="noindex,follow'
+    if path in NOINDEX or (path.rstrip("/") in ("black-friday", "black-friday/index.html") and TODAY.month not in (10, 11)): return 'index,follow,max-image-preview:large"><meta name="googlebot" content="noindex,follow'
     return "index,follow,max-image-preview:large"
 N_PROD = sum(len(g["products"]) for g in guides)
 N_REV = sum(len(p.get("ph") or {}) for g in guides for p in g["products"])  # echte prijsmetingen bij bol (reviews_total was een schatting, 17 nov)
@@ -2027,7 +2027,7 @@ LAST = max(gmod(g) for g in guides)
 urls = [("", LAST, "1.0"), ("gidsen.html", LAST, "0.8"), ("aanbiedingen/", TODAY.isoformat(), "0.8"), ("uitverkoop/", TODAY.isoformat(), "0.7"), ("keuzehulp.html", LAST, "0.7"), ("slimste-koop.html", LAST, "0.7"),
         ("zo-kiezen-wij.html", "2026-11-25", "0.4"), ("over-ons.html", "2026-10-13", "0.3"), ("contact.html", "2026-10-13", "0.3")]
 urls += [("categorie/%s.html" % k if k != "cadeaus" else "cadeaus/", max(gmod(g) for g in by_cat[k]), "0.7") for k in CATS if by_cat.get(k)]
-urls += [("black-friday/", TODAY.isoformat(), "0.8")] + ([("black-friday/echte-kortingen-2026.html", TODAY.isoformat(), "0.8")] if BF_N else [])
+urls += ([("black-friday/", TODAY.isoformat(), "0.8")] if TODAY.month in (10, 11) else []) + ([("black-friday/echte-kortingen-2026.html", TODAY.isoformat(), "0.8")] if BF_N else [])
 # hubs niet meer in de sitemap (Google-plan 23 nov 2026)
 urls += [(g["url"], gmod(g), "0.9") for g in guides if g["url"] not in NOINDEX]
 def _pp_mod(x):  # lastmod = laatste dag dat de gemeten prijs veranderde (of de gids bijgewerkt werd)
