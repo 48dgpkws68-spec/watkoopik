@@ -74,16 +74,17 @@
         "2026-12-14": 240.99,
         "2026-12-15": 245.0,
         "2026-12-16": 245.0,
-        "2026-12-18": 245.0
+        "2026-12-18": 245.0,
+        "2026-12-19": 245.0
       },
       "low_price": 227.69,
       "ph_ean": "8713415361919",
       "rating": 5.0,
-      "synced": "2026-12-18",
+      "synced": "2026-12-19",
       "prev_price": 240.99,
       "prev_date": "2026-12-14",
-      "levering": "Op voorraad. Voor 22:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-18"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-19"
     },
     {
       "brand": "Könighaus",
@@ -146,14 +147,15 @@
         "2026-12-14": 229.9,
         "2026-12-15": 229.9,
         "2026-12-16": 229.9,
-        "2026-12-18": 229.9
+        "2026-12-18": 229.9,
+        "2026-12-19": 229.9
       },
       "low_price": 229.9,
       "ph_ean": "4063724063184",
       "rating": 5.0,
-      "synced": "2026-12-18",
-      "levering": "Uiterlijk 28 december in huis",
-      "levering_check": "2026-12-18"
+      "synced": "2026-12-19",
+      "levering": "Uiterlijk 29 december in huis",
+      "levering_check": "2026-12-19"
     },
     {
       "brand": "Quality Heating",
@@ -185,7 +187,7 @@
       "bol_title": "Slimme Quality Heating - QH-FR Serie infrarood verwarmingspaneel - infrarood paneel - infrarood heater - 90 x 119 cm - 1100Watt - wand en plafond montage - Wifi bedienbaar met bijgeleverde afstandsbediening - 5 Jaar garantie",
       "url": "https://www.bol.com/nl/nl/p/slimme-quality-heating-qh-fr-serie-infrarood-verwarmingspaneel-infrarood-paneel-infrarood-heater-90-x-119-cm-1100watt-wand-en-plafond-montage-wifi-bedienbaar-met-bijgeleverde-afstandsbediening-5-jaar-garantie/9300000163333405/",
       "image": "https://media.s-bol.com/Yn12PBO2kyxM/Xy7k5l/550x425.jpg",
-      "synced": "2026-12-18",
+      "synced": "2026-12-19",
       "ph": {
         "2026-10-20": 399.0,
         "2026-10-21": 399.0,
@@ -243,13 +245,14 @@
         "2026-12-14": 399.0,
         "2026-12-15": 399.0,
         "2026-12-16": 399.0,
-        "2026-12-18": 399.0
+        "2026-12-18": 399.0,
+        "2026-12-19": 399.0
       },
       "low_price": 399.0,
       "ph_ean": "8720813382439",
       "rating": 4.6,
-      "levering": "Uiterlijk 22 december in huis",
-      "levering_check": "2026-12-18"
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-19"
     },
     {
       "brand": "Quality Heating",
@@ -309,14 +312,15 @@
         "2026-12-14": 239.0,
         "2026-12-15": 239.0,
         "2026-12-16": 239.0,
-        "2026-12-18": 239.0
+        "2026-12-18": 239.0,
+        "2026-12-19": 239.0
       },
       "low_price": 239.0,
       "ph_ean": "8720813382477",
       "rating": 1.0,
-      "synced": "2026-12-18",
-      "levering": "Uiterlijk 22 december in huis",
-      "levering_check": "2026-12-18"
+      "synced": "2026-12-19",
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-19"
     },
     {
       "brand": "Eurom",
@@ -393,15 +397,16 @@
         "2026-12-14": 190.58,
         "2026-12-15": 189.94,
         "2026-12-16": 189.31,
-        "2026-12-18": 187.4
+        "2026-12-18": 187.4,
+        "2026-12-19": 187.4
       },
       "low_price": 187.4,
-      "synced": "2026-12-18",
+      "synced": "2026-12-19",
       "ph_ean": "8713415361711",
       "prev_price": 189.31,
       "prev_date": "2026-12-16",
-      "levering": "Uiterlijk 22 december in huis",
-      "levering_check": "2026-12-18"
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-19"
     },
     {
       "brand": "Quality Heating",
@@ -440,19 +445,20 @@
         "2026-12-14": 99.0,
         "2026-12-15": 99.0,
         "2026-12-16": 99.0,
-        "2026-12-18": 99.0
+        "2026-12-18": 99.0,
+        "2026-12-19": 99.0
       },
       "low_price": 99.0,
       "ph_ean": "8720813382590",
       "rating": 4.4,
-      "synced": "2026-12-18",
-      "levering": "Uiterlijk 22 december in huis",
-      "levering_check": "2026-12-18"
+      "synced": "2026-12-19",
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-19"
     },
     {
       "brand": "Eurom",
       "name": "Sani 600 Comfort Wi-Fi",
-      "price": 291.89,
+      "price": 265.69,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 3,8 van 5",
@@ -479,7 +485,7 @@
       "bol_title": "Eurom Sani Comfort infraroodpaneel - 46.5x115cm - elektrisch - 600 watt - met wifi - glans wit",
       "url": "https://www.bol.com/nl/nl/p/sani-600-wifi-infrarood-badkamerkachel-wit-600-w-ip24/9300000098231679/",
       "image": "https://media.s-bol.com/NKmq5EoQAEj6/nJ2xqD/387x840.jpg",
-      "synced": "2026-12-18",
+      "synced": "2026-12-19",
       "ph": {
         "2026-10-20": 264.99,
         "2026-10-21": 264.99,
@@ -537,20 +543,21 @@
         "2026-12-14": 274.79,
         "2026-12-15": 279.19,
         "2026-12-16": 283.29,
-        "2026-12-18": 291.89
+        "2026-12-18": 291.89,
+        "2026-12-19": 265.69
       },
       "low_price": 252.54,
-      "prev_price": 283.29,
-      "prev_date": "2026-12-16",
+      "prev_price": 291.89,
+      "prev_date": "2026-12-18",
       "ph_ean": "8713415350333",
       "rating": 3.8,
-      "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-18"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-19"
     },
     {
       "brand": "Eurom",
       "name": "Sani 600 Mirror Wi-Fi",
-      "price": 221.29,
+      "price": 215.49,
       "score": 8.2,
       "label": null,
       "reviews": "",
@@ -577,7 +584,7 @@
       "bol_title": "Eurom Sani 600 Mirror Infraroodpaneel met spiegel 80x60cm - WiFi - 600 watt",
       "url": "https://www.bol.com/nl/nl/p/eurom-sani-600-mirror-infraroodpaneel-spiegel-80x60cm-wifi-600-watt/9300000071105019/",
       "image": "https://media.s-bol.com/xwP5v4vy2nkr/mw2M2Bp/550x414.jpg",
-      "synced": "2026-12-18",
+      "synced": "2026-12-19",
       "ph": {
         "2026-10-20": 229.8,
         "2026-10-21": 221.0,
@@ -635,19 +642,20 @@
         "2026-12-14": 221.09,
         "2026-12-15": 220.79,
         "2026-12-16": 220.79,
-        "2026-12-18": 221.29
+        "2026-12-18": 221.29,
+        "2026-12-19": 215.49
       },
       "low_price": 214.69,
-      "prev_price": 220.79,
-      "prev_date": "2026-12-16",
+      "prev_price": 221.29,
+      "prev_date": "2026-12-18",
       "ph_ean": "8713415350432",
-      "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-18"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-19"
     },
     {
       "brand": "Quality Heating",
       "name": "QH-HL 700 W met LED-verlichting",
-      "price": 239.0,
+      "price": 329.0,
       "score": 8.1,
       "label": null,
       "reviews": "bol-score 4,2 van 5",
@@ -674,7 +682,7 @@
       "bol_title": "QH remote control infrarood paneel wit met led verlichting 70 x 110 cm 680Watt",
       "url": "https://www.bol.com/nl/nl/p/infrarood-paneel-wit-met-led-verlichting-70-x-110-cm-680watt-infrarood-verwarming-dimbaar-en-met-thermostaat-met-stekker-quality-heating/9300000085264155/",
       "image": "https://media.s-bol.com/3L0kADqzV93p/Rl53L5R/550x550.jpg",
-      "synced": "2026-12-18",
+      "synced": "2026-12-19",
       "ph": {
         "2026-10-20": 299.0,
         "2026-10-21": 289.0,
@@ -731,15 +739,17 @@
         "2026-12-13": 239.0,
         "2026-12-14": 239.0,
         "2026-12-15": 239.0,
-        "2026-12-16": 239.0
+        "2026-12-16": 239.0,
+        "2026-12-18": 239.0,
+        "2026-12-19": 329.0
       },
       "low_price": 239.0,
-      "prev_price": 299.0,
-      "prev_date": "2026-12-06",
+      "prev_price": 239.0,
+      "prev_date": "2026-12-18",
       "ph_ean": "8720726073783",
       "rating": 4.2,
-      "levering": "",
-      "levering_check": "2026-12-18"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-19"
     },
     {
       "brand": "Tristar",
@@ -783,14 +793,15 @@
         "2026-12-14": 79.99,
         "2026-12-15": 79.99,
         "2026-12-16": 79.99,
-        "2026-12-18": 79.99
+        "2026-12-18": 79.99,
+        "2026-12-19": 79.99
       },
       "low_price": 79.99,
       "ph_ean": "8712836995208",
       "rating": 3.4,
-      "synced": "2026-12-18",
-      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-18"
+      "synced": "2026-12-19",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-19"
     }
   ],
   "guide": [
