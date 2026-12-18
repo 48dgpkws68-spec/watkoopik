@@ -792,3 +792,11 @@ Elke avond kiest de verbeterronde 1 tot 3 verbeteringen op basis van Umami, Sear
 - Slaapgidsen: dekbed, matras en topper plek 1 tot 10 zijn leverbaar, alleen het LINNICK zomerdekbed was weg.
 - Idee voor later: nog zonder aanbod met ChatGPT-bezoek: kunstkerstboom 180 cm (2 en 6), kunstkerstboom 150 cm (2), Reolink D340W in drie deurbelgidsen, steelstofzuiger (2 en 5), kinderwagen (1 en 7), LEGO abrikoos (1) in sinterklaascadeau onder 25.
 - Voor Nick: niets.
+
+## 2026-12-18 (avond)
+- Signalen: Umami en Search Console niet opgehaald (lokaal gewerkt, geen browser); bol-cijfers: niet automatisch beschikbaar.
+- Signalen: build OK (502 gidsen, 4997 producten), check_links 0 fout in 4011 partnerlinks, Reviewclaims 135 in 81 gidsen, Prijsgrens 5.
+- Gedaan: claim_check --fix: 105 bol-scores in gidsteksten, voor- en nadelen gelijkgezet met de echte bol-score; Reviewclaims nu 30 in 22 gidsen. Verwacht: geen onjuiste scores meer in de meeste gidsen, betrouwbaarder voor bezoekers en ChatGPT.
+- Social: niet gecontroleerd deze ronde.
+- Idee voor later: 30 resterende claims met vergelijkende zinnen ("de laagste in deze lijst") met de hand; Prijsgrens 5 nalopen; vanaf 20 dec C1 januari-gidsen.
+- Voor Nick: niets.
