@@ -67,14 +67,15 @@
         "2026-12-13": 45.12,
         "2026-12-14": 45.12,
         "2026-12-15": 45.12,
-        "2026-12-16": 49.99
+        "2026-12-16": 49.99,
+        "2026-12-18": 49.99
       },
       "low_price": 45.12,
       "ph_ean": "0785396531795",
       "rating": 4.8,
-      "synced": "2026-12-16",
-      "levering": "Uiterlijk 23 december in huis",
-      "levering_check": "2026-12-16",
+      "synced": "2026-12-18",
+      "levering": "Uiterlijk 25 december in huis",
+      "levering_check": "2026-12-18",
       "prev_price": 45.12,
       "prev_date": "2026-12-15"
     },
@@ -115,14 +116,15 @@
         "2026-12-13": 38.3,
         "2026-12-14": 38.3,
         "2026-12-15": 38.3,
-        "2026-12-16": 38.3
+        "2026-12-16": 38.3,
+        "2026-12-18": 38.3
       },
       "low_price": 38.3,
       "ph_ean": "8720845472498",
       "rating": 4.7,
-      "synced": "2026-12-16",
-      "levering": "Uiterlijk 21 december in huis",
-      "levering_check": "2026-12-16",
+      "synced": "2026-12-18",
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-18",
       "prev_price": 38.99,
       "prev_date": "2026-12-12"
     },
@@ -163,14 +165,15 @@
         "2026-12-13": 46.99,
         "2026-12-14": 46.99,
         "2026-12-15": 46.99,
-        "2026-12-16": 46.99
+        "2026-12-16": 46.99,
+        "2026-12-18": 46.99
       },
       "low_price": 46.99,
       "ph_ean": "8718861279382",
       "rating": 4.0,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "NAIZY",
@@ -206,22 +209,23 @@
         "2026-12-13": 47.49,
         "2026-12-14": 47.49,
         "2026-12-15": 47.49,
-        "2026-12-16": 47.49
+        "2026-12-16": 47.49,
+        "2026-12-18": 47.49
       },
       "low_price": 47.49,
       "ph_ean": "0751203549840",
-      "levering": "Uiterlijk 23 december in huis",
-      "levering_check": "2026-12-16",
+      "levering": "Uiterlijk 25 december in huis",
+      "levering_check": "2026-12-18",
       "rating": 3.5,
-      "synced": "2026-12-16"
+      "synced": "2026-12-18"
     },
     {
       "brand": "Black Box Trees",
       "name": "Charlton Slim 155 cm met 90 LED",
-      "price": 38.95,
+      "price": 34.95,
       "score": 8.6,
       "label": null,
-      "reviews": "bol-score 4,3 van 5",
+      "reviews": "bol-score 4,4 van 5",
       "oneliner": "Pilaarboom van 48 cm breed met dimbare lampjes en timer.",
       "specs": {
         "Hoogte": "155 cm",
@@ -247,14 +251,17 @@
       "url": "https://www.bol.com/nl/nl/p/black-box-trees-charlton-smalle-kunstkerstboom-met-warm-witte-led-verlichting-h155-x-o48-cm-groen-frosted/9300000190378303/",
       "image": "https://media.s-bol.com/W4yqBlEjoqGE/NLRX2Xm/260x840.jpg",
       "ph": {
-        "2026-12-16": 38.95
+        "2026-12-16": 38.95,
+        "2026-12-18": 34.95
       },
-      "low_price": 38.95,
+      "low_price": 34.95,
       "ph_ean": "8720983042850",
       "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
-      "rating": 4.3,
-      "synced": "2026-12-16"
+      "levering_check": "2026-12-18",
+      "rating": 4.4,
+      "synced": "2026-12-18",
+      "prev_price": 38.95,
+      "prev_date": "2026-12-16"
     },
     {
       "brand": "vidaXL",
@@ -293,16 +300,17 @@
         "2026-12-13": 44.2,
         "2026-12-14": 44.2,
         "2026-12-15": 44.2,
-        "2026-12-16": 44.2
+        "2026-12-16": 44.2,
+        "2026-12-18": 44.2
       },
       "low_price": 30.99,
       "ph_ean": "8721567851103",
       "rating": 4.0,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "prev_price": 44.99,
       "prev_date": "2026-12-12",
-      "levering": "Uiterlijk 21 december in huis",
-      "levering_check": "2026-12-16"
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "vidaXL",
@@ -341,13 +349,14 @@
         "2026-12-13": 36.05,
         "2026-12-14": 36.05,
         "2026-12-15": 36.05,
-        "2026-12-16": 35.99
+        "2026-12-16": 35.99,
+        "2026-12-18": 35.99
       },
       "low_price": 35.99,
       "ph_ean": "8721567801214",
-      "synced": "2026-12-16",
-      "levering": "Uiterlijk 22 december in huis",
-      "levering_check": "2026-12-16",
+      "synced": "2026-12-18",
+      "levering": "Uiterlijk 24 december in huis",
+      "levering_check": "2026-12-18",
       "prev_price": 36.05,
       "prev_date": "2026-12-15"
     },
@@ -388,13 +397,14 @@
         "2026-12-13": 39.23,
         "2026-12-14": 39.23,
         "2026-12-15": 39.23,
-        "2026-12-16": 39.23
+        "2026-12-16": 39.23,
+        "2026-12-18": 39.23
       },
       "low_price": 39.23,
       "ph_ean": "8721567730057",
-      "synced": "2026-12-16",
-      "levering": "Uiterlijk 21 december in huis",
-      "levering_check": "2026-12-16",
+      "synced": "2026-12-18",
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-18",
       "prev_price": 39.99,
       "prev_date": "2026-12-12"
     },
@@ -435,16 +445,17 @@
         "2026-12-13": 38.67,
         "2026-12-14": 38.67,
         "2026-12-15": 38.67,
-        "2026-12-16": 38.67
+        "2026-12-16": 38.67,
+        "2026-12-18": 38.67
       },
       "low_price": 38.67,
       "ph_ean": "8718475948766",
       "rating": 3.8,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "prev_price": 45.49,
       "prev_date": "2026-12-10",
       "levering": "1 - 2 weken",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Arvioo",
@@ -483,13 +494,14 @@
         "2026-12-13": 28.0,
         "2026-12-14": 28.0,
         "2026-12-15": 28.0,
-        "2026-12-16": 28.0
+        "2026-12-16": 28.0,
+        "2026-12-18": 28.0
       },
       "low_price": 28.0,
       "ph_ean": "6927516808019",
-      "synced": "2026-12-16",
-      "levering": "Uiterlijk 23 december in huis",
-      "levering_check": "2026-12-16"
+      "synced": "2026-12-18",
+      "levering": "Uiterlijk 25 december in huis",
+      "levering_check": "2026-12-18"
     }
   ],
   "guide": [

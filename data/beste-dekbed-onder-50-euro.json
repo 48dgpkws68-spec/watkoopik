@@ -64,14 +64,15 @@
       "ph": {
         "2026-12-14": 29.99,
         "2026-12-15": 29.99,
-        "2026-12-16": 29.99
+        "2026-12-16": 29.99,
+        "2026-12-18": 29.99
       },
       "low_price": 29.99,
       "ph_ean": "8721339407606",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
+      "levering_check": "2026-12-18",
       "rating": 4.8,
-      "synced": "2026-12-16"
+      "synced": "2026-12-18"
     },
     {
       "brand": "Sleep Comfy",
@@ -105,14 +106,15 @@
       "ph": {
         "2026-12-14": 33.95,
         "2026-12-15": 28.97,
-        "2026-12-16": 28.97
+        "2026-12-16": 28.97,
+        "2026-12-18": 28.97
       },
       "low_price": 28.97,
       "ph_ean": "8720813990153",
       "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
+      "levering_check": "2026-12-18",
       "rating": 4.5,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "prev_price": 33.95,
       "prev_date": "2026-12-14"
     },
@@ -148,14 +150,15 @@
       "ph": {
         "2026-12-14": 34.95,
         "2026-12-15": 34.95,
-        "2026-12-16": 34.95
+        "2026-12-16": 34.95,
+        "2026-12-18": 34.95
       },
       "low_price": 34.95,
       "ph_ean": "8719425800172",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-18",
       "rating": 4.7,
-      "synced": "2026-12-16"
+      "synced": "2026-12-18"
     },
     {
       "brand": "Bafra",
@@ -189,19 +192,20 @@
       "ph": {
         "2026-12-14": 19.99,
         "2026-12-15": 19.99,
-        "2026-12-16": 19.99
+        "2026-12-16": 19.99,
+        "2026-12-18": 19.99
       },
       "low_price": 19.99,
       "ph_ean": "8721161251002",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-18",
       "rating": 4.6,
-      "synced": "2026-12-16"
+      "synced": "2026-12-18"
     },
     {
       "brand": "sleepling",
       "name": "Basic 100 4-seizoenen 140x200",
-      "price": 31.39,
+      "price": 35.99,
       "score": 8.5,
       "label": "Wasbaar op 60 graden",
       "reviews": "bol-score 4,4 van 5",
@@ -230,14 +234,17 @@
       "ph": {
         "2026-12-14": 31.39,
         "2026-12-15": 31.39,
-        "2026-12-16": 31.39
+        "2026-12-16": 31.39,
+        "2026-12-18": 35.99
       },
       "low_price": 31.39,
       "ph_ean": "4251342701728",
-      "levering": "Uiterlijk 23 december in huis",
-      "levering_check": "2026-12-16",
+      "levering": "Uiterlijk 28 december in huis",
+      "levering_check": "2026-12-18",
       "rating": 4.4,
-      "synced": "2026-12-16"
+      "synced": "2026-12-18",
+      "prev_price": 31.39,
+      "prev_date": "2026-12-16"
     },
     {
       "brand": "Sleeptime",
@@ -271,14 +278,15 @@
       "ph": {
         "2026-12-14": 39.95,
         "2026-12-15": 39.95,
-        "2026-12-16": 39.95
+        "2026-12-16": 39.95,
+        "2026-12-18": 39.95
       },
       "low_price": 39.95,
       "ph_ean": "8720578197569",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
+      "levering_check": "2026-12-18",
       "rating": 5.0,
-      "synced": "2026-12-16"
+      "synced": "2026-12-18"
     },
     {
       "brand": "Eleganzzz",
@@ -312,14 +320,15 @@
       "ph": {
         "2026-12-14": 29.95,
         "2026-12-15": 29.95,
-        "2026-12-16": 29.95
+        "2026-12-16": 29.95,
+        "2026-12-18": 29.95
       },
       "low_price": 29.95,
       "ph_ean": "8719727238888",
       "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
+      "levering_check": "2026-12-18",
       "rating": 4.7,
-      "synced": "2026-12-16"
+      "synced": "2026-12-18"
     },
     {
       "brand": "Princess",
@@ -352,14 +361,15 @@
       "ph": {
         "2026-12-14": 34.95,
         "2026-12-15": 34.95,
-        "2026-12-16": 34.95
+        "2026-12-16": 34.95,
+        "2026-12-18": 34.95
       },
       "low_price": 34.95,
       "ph_ean": "8721122462317",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-18",
       "rating": 4.7,
-      "synced": "2026-12-16"
+      "synced": "2026-12-18"
     },
     {
       "brand": "Sleep Comfy",
@@ -393,14 +403,15 @@
       "ph": {
         "2026-12-14": 47.95,
         "2026-12-15": 47.95,
-        "2026-12-16": 47.95
+        "2026-12-16": 47.95,
+        "2026-12-18": 47.95
       },
       "low_price": 47.95,
       "ph_ean": "8720813990177",
       "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
+      "levering_check": "2026-12-18",
       "rating": 4.5,
-      "synced": "2026-12-16"
+      "synced": "2026-12-18"
     },
     {
       "brand": "sleepling",
@@ -434,14 +445,15 @@
       "ph": {
         "2026-12-14": 31.99,
         "2026-12-15": 31.99,
-        "2026-12-16": 31.99
+        "2026-12-16": 31.99,
+        "2026-12-18": 31.99
       },
       "low_price": 31.99,
       "ph_ean": "4029427009898",
-      "levering": "Uiterlijk 23 december in huis",
-      "levering_check": "2026-12-16",
+      "levering": "Uiterlijk 28 december in huis",
+      "levering_check": "2026-12-18",
       "rating": 4.4,
-      "synced": "2026-12-16"
+      "synced": "2026-12-18"
     }
   ],
   "guide": [

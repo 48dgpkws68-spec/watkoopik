@@ -22,7 +22,7 @@
     {
       "brand": "KitchenAid",
       "name": "Artisan 5KSM175PS",
-      "price": 429.0,
+      "price": 458.47,
       "score": 9.3,
       "label": "Beste keuze",
       "reviews": "bol-score 4,9 van 5",
@@ -50,11 +50,9 @@
       "ean": "5413184200466",
       "url": "https://www.bol.com/nl/nl/p/kitchenaid-artisan-5ksm175psebk-keukenmachine-vulkaanzwart/9200000068046291/",
       "image": "https://media.s-bol.com/3DynJpEGlJXA/AnM4Eyp/550x356.jpg",
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "bol_title": "Kitchenaid Artisan 5KSM175PSEBK - Keukenmachine - Vulkaanzwart - 6 accessoires",
       "ph": {
-        "2026-10-17": 458.47,
-        "2026-10-18": 481.0,
         "2026-10-19": 481.0,
         "2026-10-20": 458.47,
         "2026-10-21": 458.47,
@@ -111,15 +109,16 @@
         "2026-12-13": 429.0,
         "2026-12-14": 429.0,
         "2026-12-15": 429.0,
-        "2026-12-16": 429.0
+        "2026-12-16": 429.0,
+        "2026-12-18": 458.47
       },
       "low_price": 429.0,
-      "prev_price": 465.0,
-      "prev_date": "2026-12-06",
+      "prev_price": 429.0,
+      "prev_date": "2026-12-16",
       "ph_ean": "5413184200466",
       "rating": 4.9,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering": "Op voorraad. Voor 14:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Bosch",
@@ -158,19 +157,20 @@
         "2026-12-13": 222.0,
         "2026-12-14": 222.0,
         "2026-12-15": 222.0,
-        "2026-12-16": 222.0
+        "2026-12-16": 222.0,
+        "2026-12-18": 222.0
       },
       "low_price": 222.0,
       "ph_ean": "4242002909585",
       "rating": 4.3,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Kenwood",
       "name": "Titanium Chef Patissier XL KWL90.124SI",
-      "price": 689.0,
+      "price": 579.0,
       "score": 9.2,
       "label": "Beste premium",
       "reviews": "",
@@ -224,20 +224,21 @@
         "2026-12-13": 769.0,
         "2026-12-14": 739.0,
         "2026-12-15": 739.0,
-        "2026-12-16": 689.0
+        "2026-12-16": 689.0,
+        "2026-12-18": 579.0
       },
-      "low_price": 689.0,
+      "low_price": 579.0,
       "ph_ean": "5011423206158",
-      "synced": "2026-12-16",
-      "prev_price": 739.0,
-      "prev_date": "2026-12-15",
+      "synced": "2026-12-18",
+      "prev_price": 689.0,
+      "prev_date": "2026-12-16",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Kenwood",
       "name": "kMix KMX750BK",
-      "price": 329.0,
+      "price": 304.0,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -286,15 +287,16 @@
         "2026-12-13": 304.0,
         "2026-12-14": 329.0,
         "2026-12-15": 304.0,
-        "2026-12-16": 329.0
+        "2026-12-16": 329.0,
+        "2026-12-18": 304.0
       },
       "low_price": 239.5,
       "ph_ean": "5011423190143",
-      "synced": "2026-12-16",
-      "prev_price": 304.0,
-      "prev_date": "2026-12-15",
+      "synced": "2026-12-18",
+      "prev_price": 329.0,
+      "prev_date": "2026-12-16",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Magimix",
@@ -328,10 +330,8 @@
       "bol_title": "Magimix CS 5200 XL Foodprocessor - Keukenmachine - Zwart",
       "url": "https://www.bol.com/nl/nl/p/magimix-cs-5200-xl-foodprocessor-keukenmachine-zwart/9200000009886018/",
       "image": "https://media.s-bol.com/RXAJ11KxgRRz/ZNnn4g/402x840.jpg",
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "ph": {
-        "2026-10-17": 549.0,
-        "2026-10-18": 549.0,
         "2026-10-19": 549.0,
         "2026-10-20": 549.0,
         "2026-10-21": 549.0,
@@ -388,18 +388,19 @@
         "2026-12-13": 549.0,
         "2026-12-14": 549.0,
         "2026-12-15": 549.0,
-        "2026-12-16": 549.0
+        "2026-12-16": 549.0,
+        "2026-12-18": 549.0
       },
       "low_price": 549.0,
       "ph_ean": "3519280016757",
       "rating": 4.8,
-      "levering": "Uiterlijk 18 december in huis",
-      "levering_check": "2026-12-16"
+      "levering": "Uiterlijk 22 december in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Bosch",
       "name": "MultiTalent 8 MC812M844",
-      "price": 187.4,
+      "price": 194.0,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,0 van 5",
@@ -427,11 +428,9 @@
       "ean": "4242005109340",
       "url": "https://www.bol.com/nl/nl/p/bosch-multitalent-8-mc812m844-foodprocessor-zwart-rvs/9200000098451837/",
       "image": "https://media.s-bol.com/7NAmEG5qE91/550x381.jpg",
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "bol_title": "Bosch MultiTalent 8 MC812M844 - Foodprocessor - Zwart/RVS",
       "ph": {
-        "2026-10-17": 144.95,
-        "2026-10-18": 144.95,
         "2026-10-19": 144.95,
         "2026-10-20": 144.95,
         "2026-10-21": 144.95,
@@ -488,15 +487,16 @@
         "2026-12-13": 195.0,
         "2026-12-14": 195.0,
         "2026-12-15": 194.0,
-        "2026-12-16": 187.4
+        "2026-12-16": 187.4,
+        "2026-12-18": 194.0
       },
       "low_price": 144.95,
-      "prev_price": 194.0,
-      "prev_date": "2026-12-15",
+      "prev_price": 187.4,
+      "prev_date": "2026-12-16",
       "ph_ean": "4242005109340",
       "rating": 4.0,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Smeg",
@@ -530,10 +530,8 @@
       "bol_title": "SMEG SMF03WHEU Keukenmachine - Stand Mixer - 4,8 Liter - 800 Watt - 10 Snelheden - Planetaire Mengwerking - Inclusief 5 Accessoires - '50s Style - Wit",
       "url": "https://www.bol.com/nl/nl/p/smeg-smf03wheu-keukenmachine-wit-800-w-full-color/9300000020594367/",
       "image": "https://media.s-bol.com/2BqQvkjXEngP/RgL6QBE/550x640.jpg",
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "ph": {
-        "2026-10-17": 422.61,
-        "2026-10-18": 435.47,
         "2026-10-19": 422.56,
         "2026-10-20": 422.44,
         "2026-10-21": 420.27,
@@ -590,20 +588,21 @@
         "2026-12-13": 415.0,
         "2026-12-14": 415.0,
         "2026-12-15": 419.0,
-        "2026-12-16": 419.0
+        "2026-12-16": 419.0,
+        "2026-12-18": 419.0
       },
       "low_price": 409.92,
       "prev_price": 415.0,
       "prev_date": "2026-12-14",
       "ph_ean": "8017709277697",
       "rating": 4.2,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Kenwood",
       "name": "Prospero+ KHC29.W0SI",
-      "price": 160.91,
+      "price": 159.0,
       "score": 8.3,
       "label": null,
       "reviews": "",
@@ -632,10 +631,8 @@
       "bol_title": "Kenwood KHC29.A0WH keukenmachine 1000 W 4,3 l Roestvrijstaal, Wit",
       "url": "https://www.bol.com/nl/nl/p/kenwood-khc29-a0wh-keukenmachine-1000-w-4-3-l-roestvrijstaal-wit/9300000139585243/",
       "image": "https://media.s-bol.com/k37Zvvg3kzmr/g5zrlk9/550x732.jpg",
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "ph": {
-        "2026-10-17": 160.91,
-        "2026-10-18": 154.27,
         "2026-10-19": 154.52,
         "2026-10-20": 154.52,
         "2026-10-21": 154.52,
@@ -692,14 +689,15 @@
         "2026-12-13": 159.0,
         "2026-12-14": 152.73,
         "2026-12-15": 152.73,
-        "2026-12-16": 160.91
+        "2026-12-16": 160.91,
+        "2026-12-18": 159.0
       },
       "low_price": 152.73,
-      "prev_price": 152.73,
-      "prev_date": "2026-12-15",
+      "prev_price": 160.91,
+      "prev_date": "2026-12-16",
       "ph_ean": "5011423206394",
-      "levering": "Op voorraad. Voor 14:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering": "Op voorraad. Voor 15:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "KitchenAid",
@@ -732,11 +730,9 @@
       "ean": "5413184602710",
       "url": "https://www.bol.com/nl/nl/p/kitchenaid-5k45ssebm-classic-keukenmachine-mat-zwart/9300000038342437/",
       "image": "https://media.s-bol.com/9VgN3By9Dl68/K8qYk0R/550x562.jpg",
-      "synced": "2026-12-16",
-      "bol_title": "KitchenAid 5K45SSEBM Classic - Keukenmachine - Mat Zwart",
+      "synced": "2026-12-18",
+      "bol_title": "KitchenAid Classic Keukenmachine 4,3 L - 5K45SS - Mat zwart",
       "ph": {
-        "2026-10-17": 366.6,
-        "2026-10-18": 369.0,
         "2026-10-19": 371.4,
         "2026-10-20": 373.7,
         "2026-10-21": 376.2,
@@ -793,14 +789,15 @@
         "2026-12-13": 309.0,
         "2026-12-14": 309.0,
         "2026-12-15": 309.0,
-        "2026-12-16": 309.0
+        "2026-12-16": 309.0,
+        "2026-12-18": 309.0
       },
       "low_price": 309.0,
       "prev_price": 314.3,
       "prev_date": "2026-11-19",
       "ph_ean": "5413184602710",
       "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Philips",
@@ -834,10 +831,8 @@
       "bol_title": "Philips Viva Collection - Keukenmachine - HR7510/10 - Zwart",
       "url": "https://www.bol.com/nl/nl/p/philips-viva-collection-compacte-keukenmachine-800-w-met-29-functies/9200000121137477/",
       "image": "https://media.s-bol.com/V6gnnNgnVBn5/WLgqkzJ/387x840.jpg",
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "ph": {
-        "2026-10-17": 109.0,
-        "2026-10-18": 109.0,
         "2026-10-19": 109.0,
         "2026-10-20": 109.0,
         "2026-10-21": 96.0,
@@ -894,7 +889,8 @@
         "2026-12-13": 106.0,
         "2026-12-14": 106.0,
         "2026-12-15": 106.0,
-        "2026-12-16": 108.0
+        "2026-12-16": 108.0,
+        "2026-12-18": 108.0
       },
       "low_price": 96.0,
       "prev_price": 106.0,
@@ -902,7 +898,7 @@
       "ph_ean": "8710103904939",
       "rating": 4.4,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     }
   ],
   "guide": [

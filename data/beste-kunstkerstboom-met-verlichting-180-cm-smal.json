@@ -65,13 +65,14 @@
       "image": "https://media.s-bol.com/xMBq4BDLP8Dn/xGj2YZ9/550x733.jpg",
       "ph": {
         "2026-12-15": 160.95,
-        "2026-12-16": 160.95
+        "2026-12-16": 160.95,
+        "2026-12-18": 160.95
       },
       "low_price": 160.95,
       "ph_ean": "8721325475091",
       "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
-      "synced": "2026-12-16"
+      "levering_check": "2026-12-18",
+      "synced": "2026-12-18"
     },
     {
       "brand": "Fameilleur",
@@ -110,13 +111,14 @@
         "2026-12-13": 181.95,
         "2026-12-14": 181.95,
         "2026-12-15": 181.95,
-        "2026-12-16": 181.95
+        "2026-12-16": 181.95,
+        "2026-12-18": 181.95
       },
       "low_price": 181.95,
       "ph_ean": "8721699232320",
-      "synced": "2026-12-16",
-      "levering": "Uiterlijk 23 december in huis",
-      "levering_check": "2026-12-16"
+      "synced": "2026-12-18",
+      "levering": "Uiterlijk 25 december in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Black Box Trees",
@@ -124,7 +126,7 @@
       "price": 64.95,
       "score": 8.7,
       "label": "Beste prijs-kwaliteit",
-      "reviews": "bol-score 4,4 van 5",
+      "reviews": "bol-score 4,5 van 5",
       "oneliner": "Smalle merkboom van 185 cm, 53 cm breed, met ingebouwde LED.",
       "specs": {
         "Hoogte": "185 cm",
@@ -154,14 +156,15 @@
         "2026-12-13": 64.95,
         "2026-12-14": 66.26,
         "2026-12-15": 64.95,
-        "2026-12-16": 64.95
+        "2026-12-16": 64.95,
+        "2026-12-18": 64.95
       },
       "low_price": 64.95,
       "ph_ean": "8720967840267",
-      "levering": "1 - 2 weken",
-      "levering_check": "2026-12-16",
-      "rating": 4.4,
-      "synced": "2026-12-16",
+      "levering": "Uiterlijk 30 december in huis",
+      "levering_check": "2026-12-18",
+      "rating": 4.5,
+      "synced": "2026-12-18",
       "prev_price": 66.26,
       "prev_date": "2026-12-14"
     },
@@ -199,13 +202,14 @@
       "image": "https://media.s-bol.com/J3NxNzvqDKxK/lRO57W1/550x825.jpg",
       "ph": {
         "2026-12-15": 110.0,
-        "2026-12-16": 110.0
+        "2026-12-16": 110.0,
+        "2026-12-18": 110.0
       },
       "low_price": 110.0,
       "ph_ean": "4250873727818",
-      "levering": "Uiterlijk 21 december in huis",
-      "levering_check": "2026-12-16",
-      "synced": "2026-12-16"
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-18",
+      "synced": "2026-12-18"
     },
     {
       "brand": "vidaXL",
@@ -243,15 +247,16 @@
         "2026-12-13": 79.79,
         "2026-12-14": 79.79,
         "2026-12-15": 79.79,
-        "2026-12-16": 79.79
+        "2026-12-16": 79.79,
+        "2026-12-18": 79.79
       },
       "low_price": 75.99,
       "ph_ean": "8721567801320",
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "prev_price": 75.99,
       "prev_date": "2026-12-12",
-      "levering": "Uiterlijk 21 december in huis",
-      "levering_check": "2026-12-16"
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Costway",
@@ -259,7 +264,7 @@
       "price": 69.99,
       "score": 8.4,
       "label": null,
-      "reviews": "bol-score 3,4 van 5",
+      "reviews": "bol-score 3,5 van 5",
       "oneliner": "Potloodboom met 500 takken, sneeuw en 250 LED.",
       "specs": {
         "Hoogte": "180 cm",
@@ -289,14 +294,15 @@
         "2026-12-13": 69.99,
         "2026-12-14": 69.99,
         "2026-12-15": 69.99,
-        "2026-12-16": 69.99
+        "2026-12-16": 69.99,
+        "2026-12-18": 69.99
       },
       "low_price": 69.99,
       "ph_ean": "0602226069931",
-      "rating": 3.4,
-      "synced": "2026-12-16",
-      "levering": "Uiterlijk 28 december in huis",
-      "levering_check": "2026-12-16"
+      "rating": 3.5,
+      "synced": "2026-12-18",
+      "levering": "Uiterlijk 30 december in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Costway",
@@ -304,7 +310,7 @@
       "price": 79.99,
       "score": 8.3,
       "label": null,
-      "reviews": "bol-score 3,4 van 5",
+      "reviews": "bol-score 3,5 van 5",
       "oneliner": "Smalle boom met 250 gekleurde LED en lichtstanden.",
       "specs": {
         "Hoogte": "180 cm",
@@ -338,10 +344,10 @@
       },
       "low_price": 79.99,
       "ph_ean": "0602226109477",
-      "rating": 3.4,
-      "synced": "2026-12-16",
-      "levering": "Uiterlijk 21 december in huis",
-      "levering_check": "2026-12-16"
+      "rating": 3.5,
+      "synced": "2026-12-18",
+      "levering": "",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "COSTWAY",
@@ -377,13 +383,14 @@
       "image": "https://media.s-bol.com/oxk4gqYwGkLA/x68vxJr/250x200.jpg",
       "ph": {
         "2026-12-15": 58.99,
-        "2026-12-16": 58.99
+        "2026-12-16": 58.99,
+        "2026-12-18": 58.99
       },
       "low_price": 58.99,
       "ph_ean": "0602226066275",
-      "levering": "Uiterlijk 21 december in huis",
-      "levering_check": "2026-12-16",
-      "synced": "2026-12-16",
+      "levering": "Uiterlijk 22 december in huis",
+      "levering_check": "2026-12-18",
+      "synced": "2026-12-18",
       "rating": 4.0
     },
     {
@@ -392,7 +399,7 @@
       "price": 52.15,
       "score": 8.1,
       "label": null,
-      "reviews": "bol-score 3,4 van 5",
+      "reviews": "bol-score 3,5 van 5",
       "oneliner": "Goedkope besneeuwde smalle boom met 140 LED.",
       "specs": {
         "Hoogte": "180 cm",
@@ -422,14 +429,15 @@
         "2026-12-13": 52.15,
         "2026-12-14": 52.15,
         "2026-12-15": 52.15,
-        "2026-12-16": 52.15
+        "2026-12-16": 52.15,
+        "2026-12-18": 52.15
       },
       "low_price": 52.15,
       "ph_ean": "0602226109811",
-      "rating": 3.4,
-      "synced": "2026-12-16",
-      "levering": "Uiterlijk 28 december in huis",
-      "levering_check": "2026-12-16"
+      "rating": 3.5,
+      "synced": "2026-12-18",
+      "levering": "Uiterlijk 30 december in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Costway",
@@ -437,7 +445,7 @@
       "price": 64.99,
       "score": 7.9,
       "label": null,
-      "reviews": "bol-score 3,4 van 5",
+      "reviews": "bol-score 3,5 van 5",
       "oneliner": "Slanke hoekboom met 120 warmwitte LED.",
       "specs": {
         "Hoogte": "180 cm",
@@ -467,14 +475,15 @@
         "2026-12-13": 64.99,
         "2026-12-14": 64.99,
         "2026-12-15": 64.99,
-        "2026-12-16": 64.99
+        "2026-12-16": 64.99,
+        "2026-12-18": 64.99
       },
       "low_price": 64.99,
       "ph_ean": "0602226066213",
-      "rating": 3.4,
-      "synced": "2026-12-16",
-      "levering": "Uiterlijk 28 december in huis",
-      "levering_check": "2026-12-16"
+      "rating": 3.5,
+      "synced": "2026-12-18",
+      "levering": "Uiterlijk 30 december in huis",
+      "levering_check": "2026-12-18"
     }
   ],
   "guide": [

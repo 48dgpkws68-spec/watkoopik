@@ -25,7 +25,7 @@
     {
       "brand": "Aigostar",
       "name": "Pangpang olieradiator 2300 W",
-      "price": 99.99,
+      "price": 109.99,
       "score": 9.1,
       "label": "Beste keuze",
       "reviews": "bol-score 4,6 van 5",
@@ -61,14 +61,17 @@
         "2026-12-13": 99.99,
         "2026-12-14": 99.99,
         "2026-12-15": 99.99,
-        "2026-12-16": 99.99
+        "2026-12-16": 99.99,
+        "2026-12-18": 109.99
       },
       "low_price": 99.99,
       "ph_ean": "8719138877850",
       "rating": 4.6,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18",
+      "prev_price": 99.99,
+      "prev_date": "2026-12-16"
     },
     {
       "brand": "ROWI",
@@ -109,22 +112,23 @@
         "2026-12-13": 89.0,
         "2026-12-14": 89.0,
         "2026-12-15": 89.0,
-        "2026-12-16": 89.0
+        "2026-12-16": 89.0,
+        "2026-12-18": 89.0
       },
       "low_price": 89.0,
       "ph_ean": "4903462803300",
       "rating": 4.5,
-      "synced": "2026-12-16",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "synced": "2026-12-18",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Auronic",
       "name": "Olieradiator 2000 W",
-      "price": 79.99,
+      "price": 69.99,
       "score": 8.8,
       "label": null,
-      "reviews": "bol-score 4,3 van 5",
+      "reviews": "bol-score 4,4 van 5",
       "oneliner": "Solide 2000 W olieradiator met thermostaat voor tot 30 m².",
       "specs": {
         "Vermogen": "2000 W",
@@ -157,16 +161,17 @@
         "2026-12-13": 84.99,
         "2026-12-14": 82.49,
         "2026-12-15": 79.99,
-        "2026-12-16": 79.99
+        "2026-12-16": 79.99,
+        "2026-12-18": 69.99
       },
-      "low_price": 79.99,
+      "low_price": 69.99,
       "ph_ean": "8720195253860",
-      "rating": 4.3,
-      "synced": "2026-12-16",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
-      "prev_price": 82.49,
-      "prev_date": "2026-12-14"
+      "rating": 4.4,
+      "synced": "2026-12-18",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-18",
+      "prev_price": 79.99,
+      "prev_date": "2026-12-16"
     },
     {
       "brand": "Kumtel",
@@ -205,14 +210,15 @@
         "2026-12-13": 71.89,
         "2026-12-14": 71.89,
         "2026-12-15": 71.89,
-        "2026-12-16": 71.89
+        "2026-12-16": 71.89,
+        "2026-12-18": 71.89
       },
       "low_price": 71.89,
       "ph_ean": "8694740507107",
       "rating": 4.5,
-      "synced": "2026-12-16",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-16"
+      "synced": "2026-12-18",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, woensdag in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Heinner",
@@ -253,21 +259,22 @@
         "2026-12-13": 59.99,
         "2026-12-14": 59.99,
         "2026-12-15": 59.99,
-        "2026-12-16": 59.99
+        "2026-12-16": 59.99,
+        "2026-12-18": 59.99
       },
       "low_price": 54.99,
       "ph_ean": "5949088543762",
       "rating": 4.5,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "prev_price": 54.99,
       "prev_date": "2026-12-10",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Aigostar",
       "name": "Cozy 2300 W",
-      "price": 79.99,
+      "price": 99.99,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,0 van 5",
@@ -302,14 +309,17 @@
         "2026-12-13": 79.99,
         "2026-12-14": 79.99,
         "2026-12-15": 79.99,
-        "2026-12-16": 79.99
+        "2026-12-16": 79.99,
+        "2026-12-18": 99.99
       },
       "low_price": 79.99,
       "ph_ean": "8433325385507",
       "rating": 4.0,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18",
+      "prev_price": 79.99,
+      "prev_date": "2026-12-16"
     },
     {
       "brand": "Aigostar",
@@ -349,24 +359,25 @@
         "2026-12-13": 79.99,
         "2026-12-14": 79.99,
         "2026-12-15": 75.99,
-        "2026-12-16": 75.99
+        "2026-12-16": 75.99,
+        "2026-12-18": 75.99
       },
       "low_price": 75.99,
       "ph_ean": "8433325215989",
       "rating": 4.0,
-      "synced": "2026-12-16",
-      "levering": "Uiterlijk 21 december in huis",
-      "levering_check": "2026-12-16",
+      "synced": "2026-12-18",
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-18",
       "prev_price": 79.99,
       "prev_date": "2026-12-14"
     },
     {
       "brand": "Auronic",
       "name": "Olieradiator 1500 W",
-      "price": 69.99,
+      "price": 59.99,
       "score": 8.1,
       "label": null,
-      "reviews": "bol-score 4,3 van 5",
+      "reviews": "bol-score 4,4 van 5",
       "oneliner": "Kleinere 1500 W variant voor slaapkamer en werkplek.",
       "specs": {
         "Vermogen": "1500 W",
@@ -398,16 +409,17 @@
         "2026-12-13": 74.99,
         "2026-12-14": 71.99,
         "2026-12-15": 69.99,
-        "2026-12-16": 69.99
+        "2026-12-16": 69.99,
+        "2026-12-18": 59.99
       },
-      "low_price": 69.99,
+      "low_price": 59.99,
       "ph_ean": "8720195258599",
-      "rating": 4.3,
-      "synced": "2026-12-16",
+      "rating": 4.4,
+      "synced": "2026-12-18",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
-      "prev_price": 71.99,
-      "prev_date": "2026-12-14"
+      "levering_check": "2026-12-18",
+      "prev_price": 69.99,
+      "prev_date": "2026-12-16"
     },
     {
       "brand": "Tristar",
@@ -447,14 +459,15 @@
         "2026-12-13": 54.99,
         "2026-12-14": 46.24,
         "2026-12-15": 46.24,
-        "2026-12-16": 46.24
+        "2026-12-16": 46.24,
+        "2026-12-18": 46.24
       },
       "low_price": 46.24,
       "ph_ean": "8711658522425",
       "rating": 4.1,
-      "synced": "2026-12-16",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
+      "synced": "2026-12-18",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-18",
       "prev_price": 54.99,
       "prev_date": "2026-12-13"
     },
@@ -496,14 +509,15 @@
         "2026-12-13": 84.99,
         "2026-12-14": 84.99,
         "2026-12-15": 84.99,
-        "2026-12-16": 84.99
+        "2026-12-16": 84.99,
+        "2026-12-18": 84.99
       },
       "low_price": 84.99,
       "ph_ean": "8721325170804",
       "rating": 5.0,
-      "synced": "2026-12-16",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "synced": "2026-12-18",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-18"
     }
   ],
   "guide": [

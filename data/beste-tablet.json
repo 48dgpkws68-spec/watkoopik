@@ -21,7 +21,7 @@
     {
       "brand": "Apple",
       "name": "iPad Air M3 (2025) 11 inch Wi-Fi 128 GB Space Grey",
-      "price": 649.0,
+      "price": 679.0,
       "score": 9.3,
       "label": "Beste keuze",
       "reviews": "bol-score 4,8 van 5",
@@ -52,19 +52,22 @@
       "bol_title": "Apple iPad Air M3 (2025) - 11 inch - Wi-Fi - 128GB - Space Grey - 7e generatie",
       "ph_ean": "0195949997341",
       "rating": 4.8,
-      "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 21:30 uur besteld, morgen in huis",
       "ph": {
         "2026-12-15": 649.0,
-        "2026-12-16": 649.0
+        "2026-12-16": 649.0,
+        "2026-12-18": 679.0
       },
       "low_price": 649.0,
-      "levering_check": "2026-12-16",
-      "synced": "2026-12-16"
+      "levering_check": "2026-12-18",
+      "synced": "2026-12-18",
+      "prev_price": 649.0,
+      "prev_date": "2026-12-16"
     },
     {
       "brand": "Apple",
       "name": "iPad 11 (2025) Wi-Fi 128 GB",
-      "price": 479.0,
+      "price": 478.0,
       "score": 9.0,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,8 van 5",
@@ -93,10 +96,8 @@
       "bol_title": "Apple iPad (2025) - 11 inch - Wi-Fi - 128GB - Silver - 11e generatie",
       "url": "https://www.bol.com/nl/nl/p/apple-ipad-a16-11-inch-wi-fi-128gb-silver/9300000226757635/",
       "image": "https://media.s-bol.com/Wyw9mNzNqMGn/M8PzZo1/550x624.jpg",
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "ph": {
-        "2026-10-17": 455.0,
-        "2026-10-18": 457.0,
         "2026-10-19": 455.0,
         "2026-10-20": 455.0,
         "2026-10-21": 448.0,
@@ -153,15 +154,16 @@
         "2026-12-13": 479.0,
         "2026-12-14": 449.0,
         "2026-12-15": 469.0,
-        "2026-12-16": 479.0
+        "2026-12-16": 479.0,
+        "2026-12-18": 478.0
       },
       "low_price": 429.0,
-      "prev_price": 469.0,
-      "prev_date": "2026-12-15",
+      "prev_price": 479.0,
+      "prev_date": "2026-12-16",
       "ph_ean": "0195950086317",
       "rating": 4.8,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Apple",
@@ -231,21 +233,22 @@
         "2026-12-13": 1549.99,
         "2026-12-14": 1589.95,
         "2026-12-15": 1636.7,
-        "2026-12-16": 1579.99
+        "2026-12-16": 1579.99,
+        "2026-12-18": 1579.99
       },
       "low_price": 1499.99,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "ph_ean": "0195950398168",
       "rating": 4.1,
       "prev_price": 1636.7,
       "prev_date": "2026-12-15",
       "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Samsung",
       "name": "Galaxy Tab S11 Wi-Fi 256 GB",
-      "price": 919.0,
+      "price": 879.0,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -274,10 +277,8 @@
       "bol_title": "Samsung Galaxy Tab S11 - WiFi - 256GB - Grijs",
       "url": "https://www.bol.com/nl/nl/p/samsung-galaxy-tab-s11-wifi-256gb-grijs/9300000239737611/",
       "image": "https://media.s-bol.com/xM72jm5RRYWn/lOXyMlJ/550x382.jpg",
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "ph": {
-        "2026-10-17": 819.0,
-        "2026-10-18": 819.0,
         "2026-10-19": 819.0,
         "2026-10-20": 819.0,
         "2026-10-21": 819.0,
@@ -334,15 +335,16 @@
         "2026-12-13": 919.0,
         "2026-12-14": 919.0,
         "2026-12-15": 919.0,
-        "2026-12-16": 919.0
+        "2026-12-16": 919.0,
+        "2026-12-18": 879.0
       },
       "low_price": 819.0,
-      "prev_price": 899.0,
-      "prev_date": "2026-12-01",
+      "prev_price": 919.0,
+      "prev_date": "2026-12-16",
       "ph_ean": "8806097712282",
       "rating": 4.5,
-      "levering": "Op voorraad. Voor 21:30 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Xiaomi",
@@ -383,13 +385,14 @@
         "2026-12-13": 409.0,
         "2026-12-14": 405.0,
         "2026-12-15": 403.0,
-        "2026-12-16": 402.0
+        "2026-12-16": 402.0,
+        "2026-12-18": 402.0
       },
       "low_price": 402.0,
       "ph_ean": "6932554473464",
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
+      "levering_check": "2026-12-18",
       "prev_price": 403.0,
       "prev_date": "2026-12-15"
     },
@@ -425,10 +428,8 @@
       "bol_title": "Samsung Galaxy Tab S10 FE - WiFi - 128GB - Gray + 1 jaar extra garantie",
       "url": "https://www.bol.com/nl/nl/p/samsung-galaxy-tab-s10-fe-wifi-128gb-gray-1-jaar-extra-garantie/9300000231520123/",
       "image": "https://media.s-bol.com/g4V97xrgZJWl/0g9DAVV/550x382.jpg",
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "ph": {
-        "2026-10-17": 479.0,
-        "2026-10-18": 479.0,
         "2026-10-19": 479.0,
         "2026-10-20": 479.0,
         "2026-10-21": 479.0,
@@ -485,7 +486,8 @@
         "2026-12-13": 529.0,
         "2026-12-14": 399.0,
         "2026-12-15": 549.0,
-        "2026-12-16": 469.0
+        "2026-12-16": 469.0,
+        "2026-12-18": 469.0
       },
       "low_price": 399.0,
       "prev_price": 549.0,
@@ -493,7 +495,7 @@
       "ph_ean": "8806097698043",
       "rating": 4.8,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "OnePlus",
@@ -533,14 +535,15 @@
         "2026-12-13": 319.0,
         "2026-12-14": 319.0,
         "2026-12-15": 319.0,
-        "2026-12-16": 319.0
+        "2026-12-16": 319.0,
+        "2026-12-18": 319.0
       },
       "low_price": 319.0,
       "ph_ean": "6921815630838",
       "rating": 4.5,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Xiaomi",
@@ -581,20 +584,21 @@
         "2026-12-13": 185.0,
         "2026-12-14": 185.0,
         "2026-12-15": 185.0,
-        "2026-12-16": 209.0
+        "2026-12-16": 209.0,
+        "2026-12-18": 209.0
       },
       "low_price": 185.0,
       "ph_ean": "6932554433383",
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
+      "levering_check": "2026-12-18",
       "prev_price": 185.0,
       "prev_date": "2026-12-15"
     },
     {
       "brand": "Samsung",
       "name": "Galaxy Tab A11+ Wi-Fi 128 GB Gray",
-      "price": 224.09,
+      "price": 224.0,
       "score": 8.1,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -624,14 +628,17 @@
       "url": "https://www.bol.com/nl/nl/p/tablet-samsung-tab-a11-plus-sm-x230n-11-6-gb-ram-128-gb-grijs/9300000245926252/",
       "image": "https://media.s-bol.com/75jAkDkXELDB/G5j6k2r/550x365.jpg",
       "ph": {
-        "2026-12-16": 224.09
+        "2026-12-16": 224.09,
+        "2026-12-18": 224.0
       },
-      "low_price": 224.09,
+      "low_price": 224.0,
       "ph_ean": "8806097855040",
       "rating": 4.5,
-      "synced": "2026-12-16",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "synced": "2026-12-18",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-18",
+      "prev_price": 224.09,
+      "prev_date": "2026-12-16"
     },
     {
       "brand": "Lenovo",
@@ -665,7 +672,7 @@
       "bol_title": "Lenovo Idea Tab - 11 inch - 8GB/128GB - Grijs - met Tab Pen",
       "url": "https://www.bol.com/nl/nl/p/lenovo-idea-tab-8gb-ram-128gb-opslag-incl-tab-pen/9300000232643618/",
       "image": "https://media.s-bol.com/p35LVgJ0gQop/kZQxVrJ/550x363.jpg",
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "ph_ean": "0198157039940",
       "rating": 4.4,
       "ph": {
@@ -687,13 +694,14 @@
         "2026-12-13": 269.0,
         "2026-12-14": 269.0,
         "2026-12-15": 275.0,
-        "2026-12-16": 275.0
+        "2026-12-16": 275.0,
+        "2026-12-18": 275.0
       },
       "low_price": 195.0,
       "prev_price": 269.0,
       "prev_date": "2026-12-14",
-      "levering": "Uiterlijk 18 december in huis",
-      "levering_check": "2026-12-16"
+      "levering": "Uiterlijk 22 december in huis",
+      "levering_check": "2026-12-18"
     }
   ],
   "guide": [

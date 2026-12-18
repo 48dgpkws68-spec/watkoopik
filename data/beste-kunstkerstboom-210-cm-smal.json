@@ -103,7 +103,7 @@
     {
       "brand": "HOOMstyle",
       "name": "Excellent Slim 210 cm",
-      "price": 189.0,
+      "price": 150.0,
       "ean": "8720955640954",
       "score": 8.8,
       "label": "Beste keuze",
@@ -145,21 +145,22 @@
         "2026-12-13": 160.0,
         "2026-12-14": 189.0,
         "2026-12-15": 189.0,
-        "2026-12-16": 189.0
+        "2026-12-16": 189.0,
+        "2026-12-18": 150.0
       },
-      "low_price": 160.0,
+      "low_price": 150.0,
       "ph_ean": "8720955640954",
       "rating": 4.1,
-      "synced": "2026-12-16",
-      "prev_price": 160.0,
-      "prev_date": "2026-12-13",
+      "synced": "2026-12-18",
+      "prev_price": 189.0,
+      "prev_date": "2026-12-16",
       "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "HOOMstyle",
       "name": "Excellent Slim Led 210 cm",
-      "price": 239.0,
+      "price": 170.0,
       "ean": "8720955641609",
       "score": 8.7,
       "label": "Beste premium",
@@ -189,14 +190,17 @@
       "ph": {
         "2026-12-14": 239.0,
         "2026-12-15": 239.0,
-        "2026-12-16": 239.0
+        "2026-12-16": 239.0,
+        "2026-12-18": 170.0
       },
-      "low_price": 239.0,
+      "low_price": 170.0,
       "ph_ean": "8720955641609",
       "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
+      "levering_check": "2026-12-18",
       "rating": 5.0,
-      "synced": "2026-12-16"
+      "synced": "2026-12-18",
+      "prev_price": 239.0,
+      "prev_date": "2026-12-16"
     },
     {
       "brand": "Merkloos",
@@ -243,16 +247,17 @@
         "2026-12-13": 84.9,
         "2026-12-14": 84.9,
         "2026-12-15": 84.9,
-        "2026-12-16": 79.99
+        "2026-12-16": 79.99,
+        "2026-12-18": 79.99
       },
       "low_price": 79.99,
       "ph_ean": "8720955365109",
       "rating": 4.4,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "prev_price": 84.9,
       "prev_date": "2026-12-15",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Everlands",
@@ -314,15 +319,16 @@
         "2026-12-13": 63.33,
         "2026-12-14": 63.33,
         "2026-12-15": 63.33,
-        "2026-12-16": 57.99
+        "2026-12-16": 57.99,
+        "2026-12-18": 57.99
       },
       "low_price": 43.99,
       "ph_ean": "8718533661392",
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "prev_price": 63.33,
       "prev_date": "2026-12-15",
-      "levering": "Uiterlijk 23 december in huis",
-      "levering_check": "2026-12-16"
+      "levering": "Uiterlijk 28 december in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Merkloos",
@@ -363,14 +369,15 @@
         "2026-12-13": 104.8,
         "2026-12-14": 104.8,
         "2026-12-15": 104.8,
-        "2026-12-16": 104.8
+        "2026-12-16": 104.8,
+        "2026-12-18": 104.8
       },
       "low_price": 104.8,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "prev_price": 106.0,
       "prev_date": "2026-12-10",
-      "levering": "Uiterlijk 23 december in huis",
-      "levering_check": "2026-12-16"
+      "levering": "Uiterlijk 25 december in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "COSTWAY",
@@ -379,7 +386,7 @@
       "ean": "0602226110053",
       "score": 8.3,
       "label": null,
-      "reviews": "bol-score 3,4 van 5",
+      "reviews": "bol-score 3,5 van 5",
       "oneliner": "Smalle potloodboom met sneeuweffect en 250 warmwitte leds.",
       "specs": {
         "Hoogte": "210 cm",
@@ -417,16 +424,17 @@
         "2026-12-13": 70.46,
         "2026-12-14": 70.46,
         "2026-12-15": 70.46,
-        "2026-12-16": 70.46
+        "2026-12-16": 70.46,
+        "2026-12-18": 70.46
       },
       "low_price": 70.46,
       "ph_ean": "0602226110053",
-      "rating": 3.4,
-      "synced": "2026-12-16",
+      "rating": 3.5,
+      "synced": "2026-12-18",
       "prev_price": 79.99,
       "prev_date": "2026-12-05",
-      "levering": "Uiterlijk 23 december in huis",
-      "levering_check": "2026-12-16"
+      "levering": "Uiterlijk 25 december in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "vidaXL",
@@ -473,14 +481,15 @@
         "2026-12-13": 79.99,
         "2026-12-14": 52.99,
         "2026-12-15": 52.99,
-        "2026-12-16": 52.99
+        "2026-12-16": 52.99,
+        "2026-12-18": 52.99
       },
       "low_price": 52.99,
       "ph_ean": "8720286498446",
       "rating": 3.6,
-      "synced": "2026-12-16",
-      "levering": "Uiterlijk 22 december in huis",
-      "levering_check": "2026-12-16",
+      "synced": "2026-12-18",
+      "levering": "Uiterlijk 24 december in huis",
+      "levering_check": "2026-12-18",
       "prev_price": 79.99,
       "prev_date": "2026-12-13"
     },
@@ -529,14 +538,15 @@
         "2026-12-13": 64.99,
         "2026-12-14": 64.99,
         "2026-12-15": 64.99,
-        "2026-12-16": 64.99
+        "2026-12-16": 64.99,
+        "2026-12-18": 64.99
       },
       "low_price": 64.99,
       "ph_ean": "6090437039036",
       "rating": 4.0,
-      "synced": "2026-12-16",
-      "levering": "Uiterlijk 23 december in huis",
-      "levering_check": "2026-12-16"
+      "synced": "2026-12-18",
+      "levering": "Uiterlijk 25 december in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Merkloos",
@@ -583,16 +593,17 @@
         "2026-12-13": 50.51,
         "2026-12-14": 50.51,
         "2026-12-15": 50.51,
-        "2026-12-16": 49.99
+        "2026-12-16": 49.99,
+        "2026-12-18": 49.99
       },
       "low_price": 49.99,
       "ph_ean": "8720955360975",
       "rating": 4.5,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "prev_price": 50.51,
       "prev_date": "2026-12-15",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Merkloos",
@@ -639,13 +650,14 @@
         "2026-12-13": 219.0,
         "2026-12-14": 219.0,
         "2026-12-15": 219.0,
-        "2026-12-16": 219.0
+        "2026-12-16": 219.0,
+        "2026-12-18": 219.0
       },
       "low_price": 219.0,
       "ph_ean": "8721632740547",
-      "synced": "2026-12-16",
-      "levering": "Uiterlijk 21 december in huis",
-      "levering_check": "2026-12-16"
+      "synced": "2026-12-18",
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-18"
     }
   ]
 }

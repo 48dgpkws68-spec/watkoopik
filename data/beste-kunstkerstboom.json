@@ -78,16 +78,16 @@
       "low_price": 132.05,
       "ph_ean": "8717591888970",
       "rating": 5.0,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "prev_price": 159.0,
       "prev_date": "2026-12-10",
-      "levering": "Uiterlijk 21 december in huis",
-      "levering_check": "2026-12-16"
+      "levering": "",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Triumph Tree",
       "name": "Forrester 185 cm",
-      "price": 72.95,
+      "price": 67.95,
       "score": 9.0,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,0 van 5",
@@ -122,14 +122,17 @@
         "2026-12-13": 72.95,
         "2026-12-14": 72.95,
         "2026-12-15": 72.95,
-        "2026-12-16": 72.95
+        "2026-12-16": 72.95,
+        "2026-12-18": 67.95
       },
-      "low_price": 72.95,
+      "low_price": 67.95,
       "ph_ean": "8718861510638",
       "rating": 4.0,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18",
+      "prev_price": 72.95,
+      "prev_date": "2026-12-16"
     },
     {
       "brand": "Black Box Trees",
@@ -164,14 +167,15 @@
       "url": "https://www.bol.com/nl/nl/p/black-box-trees-grimshaw-kunstkerstboom-groen-2-15-m-x-1-52-m/9300000192708254/",
       "image": "https://media.s-bol.com/3Wxl5q6NxEQR/ANrP26B/540x840.jpg",
       "ph": {
-        "2026-12-16": 144.99
+        "2026-12-16": 144.99,
+        "2026-12-18": 144.99
       },
       "low_price": 144.99,
       "ph_ean": "8720362940777",
-      "levering": "Uiterlijk 18 december in huis",
-      "levering_check": "2026-12-16",
+      "levering": "Uiterlijk 22 december in huis",
+      "levering_check": "2026-12-18",
       "rating": 4.7,
-      "synced": "2026-12-16"
+      "synced": "2026-12-18"
     },
     {
       "brand": "Royal Christmas",
@@ -210,15 +214,15 @@
       },
       "low_price": 189.05,
       "ph_ean": "8717591890157",
-      "levering": "Uiterlijk 21 december in huis",
-      "levering_check": "2026-12-16",
+      "levering": "",
+      "levering_check": "2026-12-18",
       "rating": 5.0,
-      "synced": "2026-12-16"
+      "synced": "2026-12-18"
     },
     {
       "brand": "Everlands",
       "name": "Grandis Fir besneeuwd 180 cm met 400 LED",
-      "price": 134.99,
+      "price": 134.95,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -248,14 +252,17 @@
       "url": "https://www.bol.com/nl/nl/p/everlands-grandis-fir-prelit-snowy-groen-kerstboom-o132xh180-cm-400-led/9300000125590467/",
       "image": "https://media.s-bol.com/BElygO9ovnXo/JYn1v2/550x774.jpg",
       "ph": {
-        "2026-12-16": 134.99
+        "2026-12-16": 134.99,
+        "2026-12-18": 134.95
       },
-      "low_price": 134.99,
+      "low_price": 134.95,
       "ph_ean": "8720093398519",
-      "levering": "Uiterlijk 18 december in huis",
-      "levering_check": "2026-12-16",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-18",
       "rating": 5.0,
-      "synced": "2026-12-16"
+      "synced": "2026-12-18",
+      "prev_price": 134.99,
+      "prev_date": "2026-12-16"
     },
     {
       "brand": "Royal Christmas",
@@ -263,7 +270,7 @@
       "price": 89.0,
       "score": 8.6,
       "label": null,
-      "reviews": "bol-score 4,5 van 5",
+      "reviews": "bol-score 4,4 van 5",
       "oneliner": "Stevige PVC-boom met spitse takken die veel versiering dragen.",
       "specs": {
         "Hoogte": "180 cm",
@@ -329,16 +336,17 @@
         "2026-12-13": 89.0,
         "2026-12-14": 89.0,
         "2026-12-15": 89.0,
-        "2026-12-16": 89.0
+        "2026-12-16": 89.0,
+        "2026-12-18": 89.0
       },
       "low_price": 79.99,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "prev_price": 79.99,
       "prev_date": "2026-12-08",
       "ph_ean": "8717931854375",
-      "rating": 4.5,
-      "levering": "Uiterlijk 18 december in huis",
-      "levering_check": "2026-12-16"
+      "rating": 4.4,
+      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Black Box Trees",
@@ -372,14 +380,15 @@
       "url": "https://www.bol.com/nl/nl/p/black-box-trees-charlton-pilar-kerstboom-groen-frosted-tips-362-h215xd56cm/9300000186169381/",
       "image": "https://media.s-bol.com/74B65xABEv4A/D1x97rq/260x840.jpg",
       "ph": {
-        "2026-12-16": 46.98
+        "2026-12-16": 46.98,
+        "2026-12-18": 46.98
       },
       "low_price": 46.98,
       "ph_ean": "8720967840328",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-18",
       "rating": 4.5,
-      "synced": "2026-12-16"
+      "synced": "2026-12-18"
     },
     {
       "brand": "Triumph Tree",
@@ -414,14 +423,15 @@
       "url": "https://www.bol.com/nl/nl/p/triumph-tree-forest-frosted-kunstkerstboom-smal-h215-x-o117-cm-groen/9200000030876061/",
       "image": "https://media.s-bol.com/50DP244qK3kB/5W8xRY/466x840.jpg",
       "ph": {
-        "2026-12-16": 174.49
+        "2026-12-16": 174.49,
+        "2026-12-18": 174.49
       },
       "low_price": 174.49,
       "ph_ean": "8712799685239",
-      "levering": "Uiterlijk 18 december in huis",
-      "levering_check": "2026-12-16",
+      "levering": "Uiterlijk 22 december in huis",
+      "levering_check": "2026-12-18",
       "rating": 5.0,
-      "synced": "2026-12-16"
+      "synced": "2026-12-18"
     },
     {
       "brand": "Everlands",
@@ -494,21 +504,22 @@
         "2026-12-13": 69.99,
         "2026-12-14": 69.99,
         "2026-12-15": 69.99,
-        "2026-12-16": 69.99
+        "2026-12-16": 69.99,
+        "2026-12-18": 69.99
       },
       "low_price": 50.99,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "ph_ean": "8718533661408",
       "rating": 4.9,
       "prev_price": 65.3,
       "prev_date": "2026-12-12",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering": "Op voorraad. Voor 23:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Triumph Tree",
       "name": "Sherwood Slim 185 cm",
-      "price": 160.99,
+      "price": 82.95,
       "score": 8.0,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -543,16 +554,17 @@
         "2026-12-13": 206.1,
         "2026-12-14": 206.1,
         "2026-12-15": 160.99,
-        "2026-12-16": 160.99
+        "2026-12-16": 160.99,
+        "2026-12-18": 82.95
       },
-      "low_price": 160.99,
+      "low_price": 82.95,
       "ph_ean": "8712799685918",
       "rating": 4.3,
-      "synced": "2026-12-16",
-      "prev_price": 206.1,
-      "prev_date": "2026-12-14",
-      "levering": "Uiterlijk 18 december in huis",
-      "levering_check": "2026-12-16"
+      "synced": "2026-12-18",
+      "prev_price": 160.99,
+      "prev_date": "2026-12-16",
+      "levering": "Uiterlijk 25 december in huis",
+      "levering_check": "2026-12-18"
     }
   ],
   "guide": [

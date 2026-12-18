@@ -16,7 +16,7 @@
   ],
   "ico": "📺",
   "color": "#1b3fb3",
-  "updated": "2026-12-16",
+  "updated": "2026-12-18",
   "published": "2026-11-26",
   "google_wacht": true,
   "reviews_total": "",
@@ -30,12 +30,12 @@
   ],
   "kort_reden": "Waarom: Dolby Vision IQ én HDR10+ op een Hi-QLED-paneel uit 2026, met VRR en ALLM. Een ander model loont alleen voor Ambilight, webOS of Tizen.",
   "intro": "Kies een 43 inch tv als je op 1,5 tot 2,5 meter van het scherm zit, bijvoorbeeld in een slaapkamer of kleine woonkamer. Tot 300 euro krijg je al 4K en vaak QLED. Tussen 300 en 400 euro betaal je vooral voor een bekend merk, webOS of Tizen, vier HDMI-poorten of meer HDR-formaten. Een echt paneel van 144 Hz kost op 43 inch nu meer dan 400 euro. Wij vergeleken de 43 inch tv's die nu bij bol onder 400 euro te koop zijn op paneel, HDR, aansluitingen, smart-tv-systeem en dagprijs.",
-  "verdict": "De Hisense 43E7S is de beste 43 inch tv onder 400 euro: Hi-QLED, Dolby Vision IQ en HDR10+ voor rond 349 euro. De Philips 43PUS7001/12 is de beste prijs-kwaliteit: een A-merk uit 2026 met HDR10+, VRR en ALLM voor 315 euro. Kijk je veel films, dan is de Hisense 43E7Q met Dolby Vision IQ en HDR10+ voor 379 euro de premium keuze. Wil je Ambilight, kies dan de Philips 43PUS8001. Wil je Tizen, kies dan de Samsung UE43U8070F.",
+  "verdict": "De Hisense 43E7S is de beste 43 inch tv onder 400 euro: Hi-QLED, Dolby Vision IQ en HDR10+ voor rond 349 euro. De Hisense 43A6S is de beste prijs-kwaliteit: 4K met Dolby Vision voor 297 euro. Kijk je veel films, dan is de Hisense 43E7Q met Dolby Vision IQ en HDR10+ voor 379 euro de premium keuze. Wil je Ambilight, kies dan de Philips 43PUS8001. Wil je Tizen, kies dan de Samsung UE43U8070F.",
   "products": [
     {
       "brand": "Hisense",
       "name": "43E7S",
-      "price": 349.0,
+      "price": 319.0,
       "score": 8.9,
       "label": "Beste keuze",
       "reviews": "bol-score 4,4 van 5",
@@ -86,66 +86,58 @@
         "2026-12-13": 349.0,
         "2026-12-14": 349.0,
         "2026-12-15": 349.0,
-        "2026-12-16": 349.0
+        "2026-12-16": 349.0,
+        "2026-12-18": 319.0
       },
       "low_price": 299.0,
       "ph_ean": "6942351430973",
       "rating": 4.4,
-      "synced": "2026-12-16",
-      "prev_price": 359.0,
-      "prev_date": "2026-12-06",
+      "synced": "2026-12-18",
+      "prev_price": 349.0,
+      "prev_date": "2026-12-16",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
-      "brand": "Philips",
-      "name": "43PUS7001/12",
-      "price": 315.0,
-      "score": 8.5,
+      "brand": "Hisense",
+      "name": "43A6S",
+      "price": 297.0,
+      "score": 8.4,
       "label": "Beste prijs-kwaliteit",
-      "reviews": "bol-score 3,7 van 5",
-      "oneliner": "Philips uit 2026 met HDR10+, VRR en ALLM voor 315 euro.",
+      "reviews": "bol-score 5,0 van 5",
+      "oneliner": "4K met Dolby Vision en AI-upscaler voor 297 euro.",
       "specs": {
-        "Paneel": "LED, direct led",
+        "Paneel": "4K led",
         "Verversing": "60 Hz",
-        "HDR": "HDR10+, HLG",
-        "HDMI en VRR": "3x HDMI 2.1, eARC, VRR en ALLM",
-        "Smart-tv": "Titan OS",
-        "Stroomverbruik (SDR)": "klasse E (opgave bol)"
+        "HDR": "Dolby Vision, HDR10, HLG",
+        "Beeldverwerking": "AI 4K Upscaler",
+        "Smart-tv": "VIDAA"
       },
       "pros": [
-        "Goedkoopste A-merk in deze lijst",
-        "HDMI 2.1 met VRR, ALLM en eARC",
-        "HDR10+ en Dolby Atmos",
-        "Model uit 2026"
+        "Goedkoopste tv in deze lijst",
+        "Dolby Vision voor films en series",
+        "AI-upscaler maakt HD-beeld scherper op 4K"
       ],
       "cons": [
         "Gewoon led-paneel zonder quantum dots",
-        "Speakers van 10 watt",
-        "Titan OS mist KPN, Ziggo GO en Spotify"
+        "60 Hz, dus minder geschikt voor fanatieke gamers",
+        "VIDAA heeft minder apps dan Google TV"
       ],
-      "ideal": "Wie een A-merk uit 2026 zoekt en ruim onder de 400 euro wil blijven.",
-      "text": "De Philips 43PUS7001/12 is het instapmodel van Philips op 43 inch en kost 315 euro. Daarmee is hij de goedkoopste tv van een A-merk in deze lijst en houd je 85 euro van je budget over. Het is een 4K led-tv uit 2026 zonder quantum dots. Kleuren zijn daardoor iets minder vol dan bij de Philips 43PQS7801 met QLED, die bol duurder verkoopt. De Pixel Precise Ultra HD-processor regelt scherpte en beweging. HDR10+, HDR10 en HLG worden ondersteund, Dolby Vision niet.\n\nVoor een console zijn er VRR en ALLM via HDMI 2.1. Er zijn drie HDMI-poorten, waarvan een met eARC voor een soundbar. Die is aan te raden, want de speakers leveren 10 watt, wel met Dolby Atmos en DTS:X. Titan OS heeft de grote streamingdiensten en AirPlay, maar bol rekent het tot de systemen met een beperkt aantal apps: KPN, Ziggo GO en Spotify ontbreken. Bol noemt energieklasse E.",
-      "ean": "8718863051603",
-      "bol_title": "Philips 43PUS7001/12 - 43 inch - 4K LED - 2026",
-      "url": "https://www.bol.com/nl/nl/p/philips-43pus7001-12-43-inch-4k-led-2026/9300000292271699/",
-      "image": "https://media.s-bol.com/zGJmqM8G3GkO/nrW175R/550x251.jpg",
+      "ideal": "Wie een goede 4K-tv voor de woon- of slaapkamer zoekt en zo weinig mogelijk wil uitgeven.",
+      "text": "De Hisense 43A6S kost 297 euro en is daarmee de goedkoopste tv in deze lijst: je houdt ruim 100 euro van je budget over. Het is een 4K led-tv zonder quantum dots, dus kleuren zijn minder vol dan bij de Hisense 43E7S met Hi-QLED. Daar staat tegenover dat hij wel Dolby Vision heeft, wat je bij veel tv's in deze prijsklasse niet vindt. Films en series op Netflix en Disney+ zien er daardoor beter uit.\n\nDe AI 4K Upscaler rekent gewone tv-zenders en HD-streams op naar 4K. Het paneel draait op 60 Hz, prima voor tv kijken en af en toe gamen. Als smart-tv gebruikt hij VIDAA van Hisense, met de grote streamingdiensten maar minder apps dan Google TV. De ingebouwde speakers zijn eenvoudig: voor films is een soundbar aan te raden.",
+      "ean": "6942351430102",
+      "bol_title": "Hisense 43A6S - 43 inch 4K Smart TV - AI-beeldverwerking met Dolby Vision - AI 4K Upscaler",
+      "url": "https://www.bol.com/nl/nl/p/hisense-43a6s-smarttv-43-inch-4k-dled-2026-dolby-vision-ai-4k-upscaler-ai-smooth-motion-game-mode-plus-voice-control-dts-virtual-x/9300000264072486/",
+      "image": "https://media.s-bol.com/4MAB6APQX3rn/DqOZmjB/550x359.jpg",
       "ph": {
-        "2026-12-11": 313.0,
-        "2026-12-12": 309.0,
-        "2026-12-13": 309.0,
-        "2026-12-14": 309.0,
-        "2026-12-15": 309.0,
-        "2026-12-16": 315.0
+        "2026-12-18": 297.0
       },
-      "low_price": 309.0,
-      "ph_ean": "8718863051603",
-      "rating": 3.7,
-      "synced": "2026-12-16",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
-      "prev_price": 309.0,
-      "prev_date": "2026-12-15"
+      "low_price": 297.0,
+      "ph_ean": "6942351430102",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-18",
+      "rating": 5.0,
+      "synced": "2026-12-18"
     },
     {
       "brand": "Hisense",
@@ -186,14 +178,15 @@
         "2026-12-13": 340.0,
         "2026-12-14": 379.0,
         "2026-12-15": 379.0,
-        "2026-12-16": 379.0
+        "2026-12-16": 379.0,
+        "2026-12-18": 379.0
       },
       "low_price": 340.0,
       "ph_ean": "6942351418407",
       "rating": 4.1,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
+      "levering_check": "2026-12-18",
       "prev_price": 340.0,
       "prev_date": "2026-12-13"
     },
@@ -225,7 +218,7 @@
         "Titan OS heeft een beperkt aantal apps"
       ],
       "ideal": "Wie een Philips met QLED zoekt en Ambilight niet mist.",
-      "text": "De Philips 43PQS7801/12 is de QLED van Philips zonder Ambilight en kost 359 euro. Het is een model uit 2026 met quantum dots voor volle kleuren en de Pixel Precise Ultra HD-processor voor scherpte en beweging. HDR10+ en HLG worden ondersteund, Dolby Vision niet. Vergeleken met de Philips 43PUS7001 op nummer 2 betaal je extra voor het QLED-paneel.\n\nHet paneel draait op 60 Hz. Voor een console zijn er VRR, ALLM en de Gamebar 2.0. Bol noemt drie HDMI-poorten met eARC. Bij de HDMI-versie spreekt bol zichzelf tegen: er staat HDMI 2.0, maar ook VRR via HDMI 2.1. De speakers leveren 20 watt met Dolby Atmos en DTS:X. Titan OS heeft de grote streamingdiensten en AirPlay voor een iPhone, maar minder apps dan webOS of Tizen. De bol-score is 4,2 van 5. Twijfel je met de Hisense 43E7S: die is 10 euro goedkoper en heeft Dolby Vision. Kies de Philips als je Titan OS of het merk prettiger vindt.",
+      "text": "De Philips 43PQS7801/12 is de QLED van Philips zonder Ambilight en kost 359 euro. Het is een model uit 2026 met quantum dots voor volle kleuren en de Pixel Precise Ultra HD-processor voor scherpte en beweging. HDR10+ en HLG worden ondersteund, Dolby Vision niet. Vergeleken met de Hisense 43A6S op nummer 2 betaal je extra voor het QLED-paneel.\n\nHet paneel draait op 60 Hz. Voor een console zijn er VRR, ALLM en de Gamebar 2.0. Bol noemt drie HDMI-poorten met eARC. Bij de HDMI-versie spreekt bol zichzelf tegen: er staat HDMI 2.0, maar ook VRR via HDMI 2.1. De speakers leveren 20 watt met Dolby Atmos en DTS:X. Titan OS heeft de grote streamingdiensten en AirPlay voor een iPhone, maar minder apps dan webOS of Tizen. De bol-score is 4,2 van 5. Twijfel je met de Hisense 43E7S: die is 10 euro goedkoper en heeft Dolby Vision. Kies de Philips als je Titan OS of het merk prettiger vindt.",
       "ean": "8718863051658",
       "bol_title": "Philips 43PQS7801/12 - 43 inch - 4K QLED - 2026",
       "url": "https://www.bol.com/nl/nl/p/philips-43pqs7801-12-43-inch-4k-qled-2026/9300000301588086/",
@@ -251,16 +244,17 @@
         "2026-12-13": 359.0,
         "2026-12-14": 359.0,
         "2026-12-15": 359.0,
-        "2026-12-16": 359.0
+        "2026-12-16": 359.0,
+        "2026-12-18": 359.0
       },
       "low_price": 349.0,
       "ph_ean": "8718863051658",
       "rating": 4.2,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "prev_price": 399.0,
       "prev_date": "2026-12-09",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Samsung",
@@ -309,14 +303,15 @@
         "2026-12-13": 399.0,
         "2026-12-14": 399.0,
         "2026-12-15": 399.0,
-        "2026-12-16": 399.0
+        "2026-12-16": 399.0,
+        "2026-12-18": 399.0
       },
       "low_price": 399.0,
       "ph_ean": "8806097090366",
       "rating": 4.8,
-      "synced": "2026-12-16",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-16"
+      "synced": "2026-12-18",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, woensdag in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Philips",
@@ -346,25 +341,26 @@
         "Titan OS mist KPN, Ziggo GO en Spotify"
       ],
       "ideal": "Wie 's avonds in een donkere kamer kijkt en Ambilight belangrijker vindt dan een QLED-paneel.",
-      "text": "De Philips 43PUS8001/12 is de enige tv in deze lijst met Ambilight. Leds aan drie kanten van de achterkant laten de muur meekleuren met het beeld. Juist bij een kleiner scherm helpt dat: de gloed maakt het beeld optisch groter en in een donkere slaapkamer kijkt het rustiger. Hij kost nu 379 euro. De prijs van dit model schommelt, want begin december stond hij nog op 449 euro.\n\nVoor Ambilight lever je iets in op het scherm zelf. Het is een gewoon led-paneel met direct led, zonder quantum dots. Kleuren zijn daardoor minder vol dan bij de Philips 43PQS7801 met QLED, die 20 euro minder kost. HDR10+ wordt ondersteund, Dolby Vision niet. Voor een console zijn er VRR en een gamemodus. Bol noemt drie HDMI 2.1-poorten met eARC, een optische uitgang en een koptelefoonaansluiting. De speakers leveren 20 watt, twee keer zoveel als bij de 43PUS7001. Titan OS heeft de grote streamingdiensten, maar volgens bol ontbreken KPN, Ziggo GO en Spotify. De bol-score is 5,0 van 5.",
+      "text": "De Philips 43PUS8001/12 is de enige tv in deze lijst met Ambilight. Leds aan drie kanten van de achterkant laten de muur meekleuren met het beeld. Juist bij een kleiner scherm helpt dat: de gloed maakt het beeld optisch groter en in een donkere slaapkamer kijkt het rustiger. Hij kost nu 379 euro. De prijs van dit model schommelt, want begin december stond hij nog op 449 euro.\n\nVoor Ambilight lever je iets in op het scherm zelf. Het is een gewoon led-paneel met direct led, zonder quantum dots. Kleuren zijn daardoor minder vol dan bij de Philips 43PQS7801 met QLED, die 20 euro minder kost. HDR10+ wordt ondersteund, Dolby Vision niet. Voor een console zijn er VRR en een gamemodus. Bol noemt drie HDMI 2.1-poorten met eARC, een optische uitgang en een koptelefoonaansluiting. De speakers leveren 20 watt, twee keer zoveel als bij het instapmodel 43PUS7001 van Philips. Titan OS heeft de grote streamingdiensten, maar volgens bol ontbreken KPN, Ziggo GO en Spotify. De bol-score is 5,0 van 5.",
       "ean": "8718863051702",
       "bol_title": "Philips Ambilight 43PUS8001/12 - 43 inch - 4K LED - 2026",
       "url": "https://www.bol.com/nl/nl/p/philips-43pus8001-12-43-inch-full-hd-led-2026/9300000300813340/",
-      "image": "https://media.s-bol.com/qNKqLJAJRDk3/K1wOKkG/550x421.jpg",
+      "image": "https://media.s-bol.com/xXRAL0YZwEDB/K1wOKkG/550x361.jpg",
       "ph": {
-        "2026-12-16": 379.0
+        "2026-12-16": 379.0,
+        "2026-12-18": 379.0
       },
       "low_price": 379.0,
       "ph_ean": "8718863051702",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
+      "levering_check": "2026-12-18",
       "rating": 5.0,
-      "synced": "2026-12-16"
+      "synced": "2026-12-18"
     },
     {
       "brand": "CHiQ",
       "name": "U43QM10V",
-      "price": 309.0,
+      "price": 289.0,
       "score": 7.8,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -415,14 +411,17 @@
         "2026-12-13": 309.0,
         "2026-12-14": 309.0,
         "2026-12-15": 309.0,
-        "2026-12-16": 309.0
+        "2026-12-16": 309.0,
+        "2026-12-18": 289.0
       },
-      "low_price": 309.0,
+      "low_price": 289.0,
       "ph_ean": "8592344205804",
       "rating": 4.3,
-      "synced": "2026-12-16",
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "synced": "2026-12-18",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-18",
+      "prev_price": 309.0,
+      "prev_date": "2026-12-16"
     },
     {
       "brand": "Samsung",
@@ -430,7 +429,7 @@
       "price": 349.0,
       "score": 7.7,
       "label": null,
-      "reviews": "bol-score 4,7 van 5",
+      "reviews": "bol-score 4,6 van 5",
       "oneliner": "4K-tv van Samsung uit 2026 met drie jaar extra garantie.",
       "specs": {
         "Paneel": "LED, direct led",
@@ -478,16 +477,17 @@
         "2026-12-13": 349.0,
         "2026-12-14": 349.0,
         "2026-12-15": 349.0,
-        "2026-12-16": 349.0
+        "2026-12-16": 349.0,
+        "2026-12-18": 349.0
       },
       "low_price": 329.0,
       "ph_ean": "8806099138912",
-      "rating": 4.7,
-      "synced": "2026-12-16",
+      "rating": 4.6,
+      "synced": "2026-12-18",
       "prev_price": 329.0,
       "prev_date": "2026-11-30",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "LG",
@@ -543,15 +543,16 @@
         "2026-12-13": 349.0,
         "2026-12-14": 349.0,
         "2026-12-15": 349.0,
-        "2026-12-16": 349.0
+        "2026-12-16": 349.0,
+        "2026-12-18": 349.0
       },
       "low_price": 318.0,
       "ph_ean": "8806096738856",
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "prev_price": 379.0,
       "prev_date": "2026-12-03",
       "levering": "Op voorraad. Voor 14:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Salora",
@@ -607,16 +608,17 @@
         "2026-12-13": 359.0,
         "2026-12-14": 359.0,
         "2026-12-15": 359.0,
-        "2026-12-16": 359.0
+        "2026-12-16": 359.0,
+        "2026-12-18": 359.0
       },
       "low_price": 350.0,
       "ph_ean": "8720085001755",
       "rating": 4.5,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "prev_price": 350.0,
       "prev_date": "2026-11-30",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     }
   ],
   "guide": [
@@ -634,7 +636,7 @@
     },
     {
       "h": "QLED, NanoCell of gewone led?",
-      "p": "QLED gebruikt quantum dots voor vollere kleuren: je vindt ze op de Hisense-modellen, de Philips 43PQS7801, de CHiQ en de Salora. NanoCell van LG is een filterlaag zonder quantum dots. De Samsung UE43U7090H en UE43U8070F, de Philips 43PUS7001 en de 43PUS8001 met Ambilight zijn gewone led-tv's."
+      "p": "QLED gebruikt quantum dots voor vollere kleuren: je vindt ze op de Hisense-modellen, de Philips 43PQS7801, de CHiQ en de Salora. NanoCell van LG is een filterlaag zonder quantum dots. De Samsung UE43U7090H en UE43U8070F en de Philips 43PUS8001 met Ambilight zijn gewone led-tv's, net als de Hisense 43A6S."
     },
     {
       "h": "Welk smart-tv-systeem kies je?",
@@ -648,7 +650,7 @@
   "faq": [
     {
       "q": "Wat is de beste 43 inch tv onder 400 euro?",
-      "a": "De Hisense 43E7S is de beste 43 inch tv onder 400 euro. Hij kost rond 349 euro en heeft Dolby Vision IQ én HDR10+, met een Hi-QLED-paneel en VRR. Wil je een A-merk voor minder geld, kies dan de Philips 43PUS7001/12 met HDR10+, VRR en ALLM voor 315 euro."
+      "a": "De Hisense 43E7S is de beste 43 inch tv onder 400 euro. Hij kost rond 349 euro en heeft Dolby Vision IQ én HDR10+, met een Hi-QLED-paneel en VRR. Wil je minder uitgeven, kies dan de Hisense 43A6S met Dolby Vision voor 297 euro."
     },
     {
       "q": "Wat krijg je extra bij een 43 inch tv onder 400 euro vergeleken met onder 300 euro?",
@@ -672,6 +674,12 @@
     }
   ],
   "wissels": [
+    {
+      "d": "2026-12-18",
+      "uit": "Philips 43PUS7001/12",
+      "in": "Hisense 43A6S",
+      "waarom": "niet meer leverbaar bij bol"
+    },
     {
       "d": "2026-12-16",
       "uit": "LG 43UA73006LA",

@@ -101,14 +101,15 @@
         "2026-12-13": 23.76,
         "2026-12-14": 23.76,
         "2026-12-15": 23.76,
-        "2026-12-16": 23.76
+        "2026-12-16": 23.76,
+        "2026-12-18": 23.76
       },
       "low_price": 23.76,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "ph_ean": "7611160100092",
       "rating": 4.8,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Xiaomi",
@@ -182,21 +183,22 @@
         "2026-12-13": 18.95,
         "2026-12-14": 18.95,
         "2026-12-15": 14.99,
-        "2026-12-16": 14.99
+        "2026-12-16": 14.99,
+        "2026-12-18": 14.99
       },
       "low_price": 14.99,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "ph_ean": "6941812758663",
       "rating": 4.2,
       "prev_price": 18.95,
       "prev_date": "2026-12-14",
-      "levering": "Uiterlijk 23 december in huis",
-      "levering_check": "2026-12-16"
+      "levering": "Uiterlijk 25 december in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Black Diamond",
       "name": "Astro 300 hoofdlamp",
-      "price": 22.0,
+      "price": 22.65,
       "score": 9.0,
       "label": "Beste premium",
       "oneliner": "Lichte hoofdlamp voor hardlopen, kamperen of klussen in het donker.",
@@ -257,16 +259,17 @@
         "2026-12-13": 22.0,
         "2026-12-14": 22.0,
         "2026-12-15": 22.0,
-        "2026-12-16": 22.0
+        "2026-12-16": 22.0,
+        "2026-12-18": 22.65
       },
       "low_price": 18.7,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "ph_ean": "0793661519881",
-      "prev_price": 22.65,
-      "prev_date": "2026-11-27",
+      "prev_price": 22.0,
+      "prev_date": "2026-12-16",
       "rating": 5.0,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering": "Uiterlijk 22 december in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Exploding Kittens",
@@ -340,16 +343,17 @@
         "2026-12-13": 19.19,
         "2026-12-14": 19.19,
         "2026-12-15": 19.19,
-        "2026-12-16": 19.19
+        "2026-12-16": 19.19,
+        "2026-12-18": 19.19
       },
       "low_price": 18.89,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "prev_price": 19.99,
       "prev_date": "2026-12-11",
       "ph_ean": "0810083040387",
       "rating": 4.6,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Bialetti",
@@ -416,14 +420,15 @@
         "2026-12-13": 23.95,
         "2026-12-14": 23.95,
         "2026-12-15": 23.95,
-        "2026-12-16": 23.95
+        "2026-12-16": 23.95,
+        "2026-12-18": 23.95
       },
       "low_price": 23.95,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "ph_ean": "8006363011686",
       "rating": 4.6,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Jumbo",
@@ -471,16 +476,17 @@
         "2026-12-13": 19.0,
         "2026-12-14": 19.0,
         "2026-12-15": 19.0,
-        "2026-12-16": 19.0
+        "2026-12-16": 19.0,
+        "2026-12-18": 19.0
       },
       "low_price": 18.19,
       "ph_ean": "4060539123942",
       "rating": 4.7,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "prev_price": 18.19,
       "prev_date": "2026-12-03",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "LEGO",
@@ -518,14 +524,15 @@
         "2026-12-13": 21.99,
         "2026-12-14": 21.99,
         "2026-12-15": 21.99,
-        "2026-12-16": 21.99
+        "2026-12-16": 21.99,
+        "2026-12-18": 21.99
       },
       "low_price": 21.99,
       "ph_ean": "5702018035023",
       "rating": 4.9,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Contigo",
@@ -570,14 +577,15 @@
         "2026-12-13": 24.99,
         "2026-12-14": 24.99,
         "2026-12-15": 24.99,
-        "2026-12-16": 24.99
+        "2026-12-16": 24.99,
+        "2026-12-18": 24.99
       },
       "low_price": 24.99,
       "ph_ean": "0840276159916",
       "rating": 4.4,
-      "synced": "2026-12-16",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-16"
+      "synced": "2026-12-18",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, woensdag in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Mancor",
@@ -619,14 +627,15 @@
         "2026-12-13": 15.99,
         "2026-12-14": 15.99,
         "2026-12-15": 15.99,
-        "2026-12-16": 15.99
+        "2026-12-16": 15.99,
+        "2026-12-18": 15.99
       },
       "low_price": 15.99,
       "ph_ean": "8720165029075",
       "rating": 4.6,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Whisiskey",
@@ -654,7 +663,7 @@
       "ideal": "Mannen die graag een glas whisky of rum drinken en dat liever puur houden.",
       "text": "Whiskeystenen zijn kleine blokjes natuursteen die je in de vriezer legt en daarna in het glas doet. Ze koelen de drank zonder dat er water bij komt, zoals bij ijsblokjes. Deze set van Whisiskey bevat 18 stenen, een roestvrijstalen ijstang en een fluwelen zakje, verpakt in een houten cadeaudoos. Daarmee ziet hij er meteen als cadeau uit.\n\nOp bol scoort de set 4,6 sterren. Kopers noemen de verpakking en de afwerking netjes voor de prijs. Wees wel eerlijk over de werking: stenen koelen minder sterk dan ijs, dus een drankje wordt fris in plaats van ijskoud. Voor een whisky die je langzaam drinkt is dat juist prettig. Na gebruik spoel je ze af en leg je ze terug in de vriezer. Voor 16 euro houd je ruimte over om er een kleine fles of een mooi glas bij te doen. Zo blijf je samen nog steeds onder 25 euro, afhankelijk van de fles.",
       "ean": "8720174772405",
-      "reviews": "bol-score 4,6 van 5",
+      "reviews": "bol-score 4,5 van 5",
       "bol_title": "Whisiskey Luxe Whiskey Stones Set - 18 stuks - Natuursteen Whiskey Stenen Voor Glazen - IJsblokjes - Ijstang - Fluwelen Opbergzak - Herbruikbare IJsblokjes - IJsklontjes Steen - Ice Cube",
       "url": "https://www.bol.com/nl/nl/p/whisiskey-luxe-whiskey-stones-set-rvs-12-stuks-fluwelen-opbergzak-flessenstopper-ijstang-herbruikbare-ijsblokjes-rvs-whiskey-stenen-voor-glazen-accessoires-ijsklontjes-metaal-drank-koeler-cadeau-voor-man/9300000021707236/",
       "image": "https://media.s-bol.com/B0pKxwGJwKEQ/nZzNRME/550x550.jpg",
@@ -700,14 +709,15 @@
         "2026-12-13": 15.99,
         "2026-12-14": 15.99,
         "2026-12-15": 15.99,
-        "2026-12-16": 13.59
+        "2026-12-16": 13.59,
+        "2026-12-18": 13.59
       },
       "low_price": 13.59,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "ph_ean": "8720174772405",
-      "rating": 4.6,
+      "rating": 4.5,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
+      "levering_check": "2026-12-18",
       "prev_price": 15.99,
       "prev_date": "2026-12-15"
     }

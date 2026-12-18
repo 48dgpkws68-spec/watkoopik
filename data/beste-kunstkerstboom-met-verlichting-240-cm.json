@@ -200,15 +200,16 @@
         "2026-12-13": 249.0,
         "2026-12-14": 249.0,
         "2026-12-15": 249.0,
-        "2026-12-16": 249.0
+        "2026-12-16": 249.0,
+        "2026-12-18": 249.0
       },
       "low_price": 219.0,
       "ph_ean": "8720093253733",
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "prev_price": 219.0,
       "prev_date": "2026-12-06",
-      "levering": "Op voorraad. Voor 20:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering": "Op voorraad. Voor 20:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Excellent Trees",
@@ -250,20 +251,21 @@
         "2026-12-13": 315.0,
         "2026-12-14": 315.0,
         "2026-12-15": 515.0,
-        "2026-12-16": 515.0
+        "2026-12-16": 515.0,
+        "2026-12-18": 515.0
       },
       "low_price": 315.0,
       "rating": 4.3,
-      "synced": "2026-12-16",
-      "levering": "Uiterlijk 23 december in huis",
-      "levering_check": "2026-12-16",
+      "synced": "2026-12-18",
+      "levering": "Uiterlijk 25 december in huis",
+      "levering_check": "2026-12-18",
       "prev_price": 315.0,
       "prev_date": "2026-12-14"
     },
     {
       "brand": "Everlands",
       "name": "Norway Spruce 240 cm met 1100 lampjes",
-      "price": 398.9,
+      "price": 499.0,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -299,20 +301,21 @@
         "2026-12-13": 390.9,
         "2026-12-14": 390.9,
         "2026-12-15": 499.0,
-        "2026-12-16": 398.9
+        "2026-12-16": 398.9,
+        "2026-12-18": 499.0
       },
       "low_price": 390.9,
       "rating": 5.0,
-      "synced": "2026-12-16",
-      "prev_price": 499.0,
-      "prev_date": "2026-12-15",
-      "levering": "Uiterlijk 18 december in huis",
-      "levering_check": "2026-12-16"
+      "synced": "2026-12-18",
+      "prev_price": 398.9,
+      "prev_date": "2026-12-16",
+      "levering": "Uiterlijk 22 december in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Aufun",
       "name": "Kunstkerstboom 240 cm met 440 LED en sneeuw",
-      "price": 100.69,
+      "price": 105.99,
       "score": 8.4,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,8 van 5",
@@ -357,13 +360,16 @@
         "2026-12-13": 100.69,
         "2026-12-14": 100.69,
         "2026-12-15": 100.69,
-        "2026-12-16": 100.69
+        "2026-12-16": 100.69,
+        "2026-12-18": 105.99
       },
       "low_price": 100.69,
       "ph_ean": "0785396531849",
-      "synced": "2026-12-16",
-      "levering": "Uiterlijk 23 december in huis",
-      "levering_check": "2026-12-16"
+      "synced": "2026-12-18",
+      "levering": "Uiterlijk 25 december in huis",
+      "levering_check": "2026-12-18",
+      "prev_price": 100.69,
+      "prev_date": "2026-12-16"
     },
     {
       "brand": "KJ Kunstkerstbomen",
@@ -371,7 +377,7 @@
       "price": 299.0,
       "score": 8.3,
       "label": null,
-      "reviews": "",
+      "reviews": "bol-score 5,0 van 5",
       "oneliner": "Besneeuwde boom met 500 lampjes die je met een app bedient.",
       "specs": {
         "Hoogte": "240 cm",
@@ -405,12 +411,14 @@
         "2026-12-13": 299.0,
         "2026-12-14": 299.0,
         "2026-12-15": 299.0,
-        "2026-12-16": 299.0
+        "2026-12-16": 299.0,
+        "2026-12-18": 299.0
       },
       "low_price": 299.0,
-      "synced": "2026-12-16",
-      "levering": "Uiterlijk 21 december in huis",
-      "levering_check": "2026-12-16"
+      "synced": "2026-12-18",
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-18",
+      "rating": 5.0
     },
     {
       "brand": "KJ Kunstkerstbomen",
@@ -452,12 +460,13 @@
         "2026-12-13": 399.0,
         "2026-12-14": 399.0,
         "2026-12-15": 399.0,
-        "2026-12-16": 399.0
+        "2026-12-16": 399.0,
+        "2026-12-18": 399.0
       },
       "low_price": 399.0,
-      "synced": "2026-12-16",
-      "levering": "Uiterlijk 21 december in huis",
-      "levering_check": "2026-12-16"
+      "synced": "2026-12-18",
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "KJ Kunstkerstbomen",
@@ -491,18 +500,19 @@
       "image": "https://media.s-bol.com/jpVBGEq6V184/k2OV1YJ/440x840.jpg",
       "ph": {
         "2026-12-15": 249.0,
-        "2026-12-16": 249.0
+        "2026-12-16": 249.0,
+        "2026-12-18": 249.0
       },
       "low_price": 249.0,
       "ph_ean": "8721632740554",
-      "levering": "Uiterlijk 21 december in huis",
-      "levering_check": "2026-12-16",
-      "synced": "2026-12-16"
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-18",
+      "synced": "2026-12-18"
     },
     {
       "brand": "Sinaopus",
       "name": "Kunstkerstboom 240 cm met 410 LED en dennenappels",
-      "price": 169.99,
+      "price": 109.32,
       "score": 8.0,
       "label": null,
       "reviews": "bol-score 4,0 van 5",
@@ -547,15 +557,16 @@
         "2026-12-13": 179.99,
         "2026-12-14": 179.99,
         "2026-12-15": 179.99,
-        "2026-12-16": 169.99
+        "2026-12-16": 169.99,
+        "2026-12-18": 109.32
       },
-      "low_price": 169.99,
+      "low_price": 109.32,
       "ph_ean": "0717931613482",
-      "synced": "2026-12-16",
-      "prev_price": 179.99,
-      "prev_date": "2026-12-15",
-      "levering": "Uiterlijk 23 december in huis",
-      "levering_check": "2026-12-16"
+      "synced": "2026-12-18",
+      "prev_price": 169.99,
+      "prev_date": "2026-12-16",
+      "levering": "Uiterlijk 25 december in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Everlands",
@@ -605,15 +616,16 @@
         "2026-12-13": 219.99,
         "2026-12-14": 219.99,
         "2026-12-15": 219.99,
-        "2026-12-16": 219.99
+        "2026-12-16": 219.99,
+        "2026-12-18": 219.99
       },
       "low_price": 219.99,
       "ph_ean": "8717427634184",
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "prev_price": 225.99,
       "prev_date": "2026-12-07",
       "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Black Box Trees",
@@ -662,13 +674,14 @@
         "2026-12-13": 206.1,
         "2026-12-14": 206.1,
         "2026-12-15": 206.1,
-        "2026-12-16": 206.1
+        "2026-12-16": 206.1,
+        "2026-12-18": 206.1
       },
       "low_price": 206.1,
       "ph_ean": "8720983344565",
-      "synced": "2026-12-16",
-      "levering": "Uiterlijk 18 december in huis",
-      "levering_check": "2026-12-16"
+      "synced": "2026-12-18",
+      "levering": "Uiterlijk 22 december in huis",
+      "levering_check": "2026-12-18"
     }
   ]
 }

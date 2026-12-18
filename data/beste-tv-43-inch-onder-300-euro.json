@@ -90,14 +90,15 @@
         "2026-12-13": 297.0,
         "2026-12-14": 297.0,
         "2026-12-15": 297.0,
-        "2026-12-16": 297.0
+        "2026-12-16": 297.0,
+        "2026-12-18": 297.0
       },
       "low_price": 297.0,
       "ph_ean": "6942351430102",
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "rating": 5.0,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "CHiQ",
@@ -154,14 +155,15 @@
         "2026-12-13": 249.0,
         "2026-12-14": 249.0,
         "2026-12-15": 249.0,
-        "2026-12-16": 249.0
+        "2026-12-16": 249.0,
+        "2026-12-18": 249.0
       },
       "low_price": 249.0,
       "ph_ean": "8592344205651",
       "rating": 4.6,
-      "synced": "2026-12-16",
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
+      "synced": "2026-12-18",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-18",
       "label": "Beste prijs-kwaliteit"
     },
     {
@@ -212,13 +214,14 @@
         "2026-12-13": 279.95,
         "2026-12-14": 279.95,
         "2026-12-15": 279.95,
-        "2026-12-16": 279.95
+        "2026-12-16": 279.95,
+        "2026-12-18": 279.95
       },
       "low_price": 279.95,
       "ph_ean": "4061275250664",
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "MEDION",
@@ -254,14 +257,15 @@
       "url": "https://www.bol.com/nl/nl/p/medion-108-cm-qled-ultra-hd-tv/9300000251394192/",
       "image": "https://media.s-bol.com/RNy78zWwWDRw/Z4MABmR/550x365.jpg",
       "ph": {
-        "2026-12-16": 239.95
+        "2026-12-16": 239.95,
+        "2026-12-18": 239.95
       },
       "low_price": 239.95,
       "ph_ean": "4061275246360",
-      "levering": "Uiterlijk 23 december in huis",
-      "levering_check": "2026-12-16",
+      "levering": "Uiterlijk 25 december in huis",
+      "levering_check": "2026-12-18",
       "rating": 4.0,
-      "synced": "2026-12-16"
+      "synced": "2026-12-18"
     },
     {
       "brand": "CHiQ",
@@ -317,15 +321,16 @@
         "2026-12-13": 239.99,
         "2026-12-14": 239.99,
         "2026-12-15": 239.99,
-        "2026-12-16": 239.99
+        "2026-12-16": 239.99,
+        "2026-12-18": 239.99
       },
       "low_price": 229.99,
       "ph_ean": "8592344206047",
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "prev_price": 249.99,
       "prev_date": "2026-12-06",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Horizon",
@@ -361,14 +366,15 @@
       "url": "https://www.bol.com/nl/nl/p/horizon-smart-tv-43-inch-4k-ultra-hd-led-xt-line-google-tv-wifi-voice-assistant-frameless-slim-design/9300000197763230/",
       "image": "https://media.s-bol.com/RqX1QDx4qrAR/QWpj86Y/550x362.jpg",
       "ph": {
-        "2026-12-16": 289.0
+        "2026-12-16": 289.0,
+        "2026-12-18": 289.0
       },
       "low_price": 289.0,
       "ph_ean": "5949494026293",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-18",
       "rating": 5.0,
-      "synced": "2026-12-16"
+      "synced": "2026-12-18"
     },
     {
       "brand": "Koorui",
@@ -405,7 +411,7 @@
       "low_price": 229.0,
       "ph_ean": "6940017328787",
       "rating": 3.7,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "ph": {
         "2026-12-03": 229.0,
         "2026-12-04": 229.0,
@@ -420,10 +426,11 @@
         "2026-12-13": 229.0,
         "2026-12-14": 229.0,
         "2026-12-15": 229.0,
-        "2026-12-16": 229.0
+        "2026-12-16": 229.0,
+        "2026-12-18": 229.0
       },
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Horizon",
@@ -483,13 +490,14 @@
         "2026-12-13": 279.0,
         "2026-12-14": 279.0,
         "2026-12-15": 279.0,
-        "2026-12-16": 279.0
+        "2026-12-16": 279.0,
+        "2026-12-18": 279.0
       },
       "low_price": 279.0,
       "ph_ean": "5949494018205",
-      "synced": "2026-12-16",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "synced": "2026-12-18",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "TuTu",
@@ -525,14 +533,15 @@
       "url": "https://www.bol.com/nl/nl/p/tutu-43-inch-4k-uhd-android-smart-tv-ultra-dun-frameless-design-dolby-vision-hdr10-ingebouwde-chromecast-google-assistant-netflix-youtube-disney-3x-hdmi-2x-usb-zwart-tuq43un1/9300000249055715/",
       "image": "https://media.s-bol.com/DvnxvNkZEON5/AnpLw3z/550x362.jpg",
       "ph": {
-        "2026-12-16": 235.99
+        "2026-12-16": 235.99,
+        "2026-12-18": 235.99
       },
       "low_price": 235.99,
       "ph_ean": "6940017325472",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
+      "levering_check": "2026-12-18",
       "rating": 4.0,
-      "synced": "2026-12-16"
+      "synced": "2026-12-18"
     },
     {
       "brand": "Salora",
@@ -569,7 +578,7 @@
       "image": "https://media.s-bol.com/8REZvMP4qO5l/ywNJDrV/550x354.jpg",
       "low_price": 279.0,
       "ph_ean": "8720085004732",
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "ph": {
         "2026-12-03": 279.0,
         "2026-12-04": 279.0,
@@ -584,10 +593,11 @@
         "2026-12-13": 279.0,
         "2026-12-14": 279.0,
         "2026-12-15": 279.0,
-        "2026-12-16": 279.0
+        "2026-12-16": 279.0,
+        "2026-12-18": 279.0
       },
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     }
   ],
   "guide": [

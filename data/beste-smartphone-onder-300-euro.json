@@ -197,14 +197,15 @@
         "2026-12-13": 273.99,
         "2026-12-14": 273.99,
         "2026-12-15": 273.99,
-        "2026-12-16": 273.0
+        "2026-12-16": 273.0,
+        "2026-12-18": 273.0
       },
       "low_price": 258.0,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "prev_price": 273.99,
       "prev_date": "2026-12-15",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Motorola",
@@ -259,21 +260,22 @@
         "2026-12-13": 291.53,
         "2026-12-14": 291.53,
         "2026-12-15": 291.53,
-        "2026-12-16": 291.53
+        "2026-12-16": 291.53,
+        "2026-12-18": 291.53
       },
       "low_price": 291.53,
       "ph_ean": "0840023294891",
       "rating": 4.5,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "prev_price": 299.0,
       "prev_date": "2026-12-07",
       "levering": "Op voorraad. Voor 21:30 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Motorola",
       "name": "moto g77 5G 8/256GB Black Olive",
-      "price": 274.0,
+      "price": 299.0,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -308,19 +310,22 @@
         "2026-12-13": 274.0,
         "2026-12-14": 274.0,
         "2026-12-15": 274.0,
-        "2026-12-16": 274.0
+        "2026-12-16": 274.0,
+        "2026-12-18": 299.0
       },
       "low_price": 274.0,
       "ph_ean": "0840493617206",
       "rating": 4.6,
-      "synced": "2026-12-16",
-      "levering": "Op voorraad. Voor 21:30 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "synced": "2026-12-18",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-18",
+      "prev_price": 274.0,
+      "prev_date": "2026-12-16"
     },
     {
       "brand": "Samsung",
       "name": "Galaxy A27 5G 128GB",
-      "price": 283.4,
+      "price": 312.0,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -359,16 +364,17 @@
         "2026-12-13": 290.45,
         "2026-12-14": 299.0,
         "2026-12-15": 283.4,
-        "2026-12-16": 283.4
+        "2026-12-16": 283.4,
+        "2026-12-18": 312.0
       },
       "low_price": 273.9,
       "ph_ean": "8806099353476",
       "rating": 4.7,
-      "synced": "2026-12-16",
-      "prev_price": 299.0,
-      "prev_date": "2026-12-14",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "synced": "2026-12-18",
+      "prev_price": 283.4,
+      "prev_date": "2026-12-16",
+      "levering": "Op voorraad. Voor 21:30 uur besteld, morgen in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Nothing",
@@ -407,13 +413,14 @@
         "2026-12-13": 269.0,
         "2026-12-14": 269.0,
         "2026-12-15": 275.0,
-        "2026-12-16": 275.0
+        "2026-12-16": 275.0,
+        "2026-12-18": 275.0
       },
       "low_price": 269.0,
       "ph_ean": "6974434227040",
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
+      "levering_check": "2026-12-18",
       "prev_price": 269.0,
       "prev_date": "2026-12-14"
     },
@@ -455,14 +462,15 @@
         "2026-12-13": 259.95,
         "2026-12-14": 259.95,
         "2026-12-15": 259.95,
-        "2026-12-16": 259.95
+        "2026-12-16": 259.95,
+        "2026-12-18": 259.95
       },
       "low_price": 259.95,
       "ph_ean": "0840023249549",
       "rating": 4.7,
-      "synced": "2026-12-16",
-      "levering": "1 - 2 weken",
-      "levering_check": "2026-12-16"
+      "synced": "2026-12-18",
+      "levering": "Uiterlijk 30 december in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Motorola",
@@ -502,14 +510,15 @@
         "2026-12-13": 259.0,
         "2026-12-14": 259.0,
         "2026-12-15": 259.0,
-        "2026-12-16": 259.0
+        "2026-12-16": 259.0,
+        "2026-12-18": 259.0
       },
       "low_price": 259.0,
       "ph_ean": "0840023292156",
       "rating": 4.5,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "levering": "Op voorraad. Voor 21:30 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Honor",
@@ -572,15 +581,16 @@
         "2026-12-13": 299.0,
         "2026-12-14": 299.0,
         "2026-12-15": 299.0,
-        "2026-12-16": 299.0
+        "2026-12-16": 299.0,
+        "2026-12-18": 299.0
       },
       "low_price": 262.28,
       "ph_ean": "6936520891986",
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "prev_price": 289.0,
       "prev_date": "2026-12-03",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Samsung",
@@ -616,14 +626,15 @@
       "image": "https://media.s-bol.com/ZJLJqAzj05k6/KZjkV48/550x664.jpg",
       "ph": {
         "2026-12-15": 213.0,
-        "2026-12-16": 204.99
+        "2026-12-16": 204.99,
+        "2026-12-18": 204.99
       },
       "low_price": 204.99,
       "ph_ean": "8806097640240",
       "levering": "Op voorraad. Voor 16:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
+      "levering_check": "2026-12-18",
       "rating": 4.0,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "prev_price": 213.0,
       "prev_date": "2026-12-15"
     },
@@ -669,14 +680,15 @@
         "2026-12-13": 188.0,
         "2026-12-14": 199.0,
         "2026-12-15": 197.9,
-        "2026-12-16": 183.3
+        "2026-12-16": 183.3,
+        "2026-12-18": 183.3
       },
       "low_price": 183.3,
       "ph_ean": "6939093006696",
       "rating": 5.0,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
+      "levering_check": "2026-12-18",
       "prev_price": 197.9,
       "prev_date": "2026-12-15"
     }

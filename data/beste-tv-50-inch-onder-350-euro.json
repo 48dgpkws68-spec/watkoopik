@@ -122,14 +122,15 @@
         "2026-12-13": 299.95,
         "2026-12-14": 299.95,
         "2026-12-15": 299.95,
-        "2026-12-16": 299.95
+        "2026-12-16": 299.95,
+        "2026-12-18": 299.95
       },
       "low_price": 299.95,
       "ph_ean": "4061275250602",
       "rating": 5.0,
-      "synced": "2026-12-16",
-      "levering": "Uiterlijk 23 december in huis",
-      "levering_check": "2026-12-16"
+      "synced": "2026-12-18",
+      "levering": "Uiterlijk 25 december in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Samsung",
@@ -179,14 +180,15 @@
         "2026-12-13": 349.99,
         "2026-12-14": 349.99,
         "2026-12-15": 349.99,
-        "2026-12-16": 349.99
+        "2026-12-16": 349.99,
+        "2026-12-18": 349.99
       },
       "low_price": 349.99,
       "ph_ean": "8806095478357",
       "rating": 4.4,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "ANTTEQ",
@@ -236,14 +238,15 @@
         "2026-12-13": 299.99,
         "2026-12-14": 299.99,
         "2026-12-15": 299.99,
-        "2026-12-16": 299.99
+        "2026-12-16": 299.99,
+        "2026-12-18": 299.99
       },
       "low_price": 299.99,
       "ph_ean": "6940017309007",
       "rating": 5.0,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "MEDION",
@@ -283,19 +286,20 @@
         "2026-12-13": 329.95,
         "2026-12-14": 329.95,
         "2026-12-15": 329.95,
-        "2026-12-16": 329.95
+        "2026-12-16": 329.95,
+        "2026-12-18": 329.95
       },
       "low_price": 329.95,
       "ph_ean": "4061275250893",
       "rating": 5.0,
-      "synced": "2026-12-16",
-      "levering": "Uiterlijk 23 december in huis",
-      "levering_check": "2026-12-16"
+      "synced": "2026-12-18",
+      "levering": "Uiterlijk 25 december in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "CHiQ",
       "name": "U50QST",
-      "price": 339.0,
+      "price": 329.0,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -330,14 +334,17 @@
         "2026-12-13": 339.0,
         "2026-12-14": 339.0,
         "2026-12-15": 339.0,
-        "2026-12-16": 339.0
+        "2026-12-16": 339.0,
+        "2026-12-18": 329.0
       },
-      "low_price": 339.0,
+      "low_price": 329.0,
       "ph_ean": "8592344206108",
       "rating": 4.3,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18",
+      "prev_price": 339.0,
+      "prev_date": "2026-12-16"
     },
     {
       "brand": "Q.2",
@@ -387,14 +394,15 @@
         "2026-12-13": 349.95,
         "2026-12-14": 349.95,
         "2026-12-15": 349.95,
-        "2026-12-16": 349.95
+        "2026-12-16": 349.95,
+        "2026-12-18": 349.95
       },
       "low_price": 349.95,
       "ph_ean": "8720844109296",
       "rating": 5.0,
-      "synced": "2026-12-16",
-      "levering": "Uiterlijk 23 december in huis",
-      "levering_check": "2026-12-16"
+      "synced": "2026-12-18",
+      "levering": "Uiterlijk 25 december in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Salora",
@@ -444,14 +452,15 @@
         "2026-12-13": 349.0,
         "2026-12-14": 349.0,
         "2026-12-15": 349.0,
-        "2026-12-16": 349.0
+        "2026-12-16": 349.0,
+        "2026-12-18": 349.0
       },
       "low_price": 349.0,
       "ph_ean": "8720085001779",
       "rating": 4.5,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Samsung",
@@ -497,14 +506,15 @@
         "2026-12-13": 349.99,
         "2026-12-14": 349.99,
         "2026-12-15": 349.99,
-        "2026-12-16": 349.99
+        "2026-12-16": 349.99,
+        "2026-12-18": 349.99
       },
       "low_price": 349.99,
       "ph_ean": "8806094853438",
       "rating": 4.0,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Salora",
@@ -553,14 +563,15 @@
         "2026-12-13": 329.0,
         "2026-12-14": 329.0,
         "2026-12-15": 329.0,
-        "2026-12-16": 329.0
+        "2026-12-16": 329.0,
+        "2026-12-18": 329.0
       },
       "low_price": 329.0,
       "ph_ean": "8720085002493",
       "rating": 4.8,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "MEDION",
@@ -592,7 +603,7 @@
       "ean": "4061275250817",
       "bol_title": "MEDION 4K Smart TV 125,7 cm (50 inch) - MD 850401 | Dolby Vision HDR, Prime Video, Disney+, compatibel met Google TV, PVR, Bluetooth",
       "url": "https://www.bol.com/nl/nl/p/medion-125-7-cm-50-ultra-hd-tv-smart-tv-4k-dolby-vision-hdr-prime-video-disney-compatibel-met-google-tv-pvr-bluetooth-md850401-dolby-vision-hdr-prime-video-disney-kompatibel-mit-google-tv-pv/9300000336405206/",
-      "image": "https://media.s-bol.com/B4kxGAqgEwvN/1WKYOg0/550x447.jpg",
+      "image": "https://media.s-bol.com/N4lL0vvPPMrL/JyvmOqy/550x446.jpg",
       "ph": {
         "2026-12-01": 319.95,
         "2026-12-02": 349.95,
@@ -609,16 +620,17 @@
         "2026-12-13": 349.95,
         "2026-12-14": 349.95,
         "2026-12-15": 349.95,
-        "2026-12-16": 349.95
+        "2026-12-16": 349.95,
+        "2026-12-18": 349.95
       },
       "low_price": 319.95,
       "ph_ean": "4061275250817",
       "rating": 3.0,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "prev_price": 319.95,
       "prev_date": "2026-12-01",
-      "levering": "Uiterlijk 23 december in huis",
-      "levering_check": "2026-12-16"
+      "levering": "Uiterlijk 25 december in huis",
+      "levering_check": "2026-12-18"
     }
   ],
   "wissels": [

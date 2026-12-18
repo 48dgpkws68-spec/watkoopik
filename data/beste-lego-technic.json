@@ -91,16 +91,17 @@
         "2026-12-13": 211.0,
         "2026-12-14": 205.16,
         "2026-12-15": 199.99,
-        "2026-12-16": 215.0
+        "2026-12-16": 215.0,
+        "2026-12-18": 215.0
       },
       "low_price": 139.99,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "ph_ean": "5702017584119",
       "prev_price": 199.99,
       "prev_date": "2026-12-15",
       "rating": 4.8,
-      "levering": "Uiterlijk 19 december in huis",
-      "levering_check": "2026-12-16"
+      "levering": "Uiterlijk 22 december in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "LEGO",
@@ -169,21 +170,23 @@
         "2026-12-10": 149.99,
         "2026-12-11": 149.99,
         "2026-12-12": 149.99,
-        "2026-12-13": 149.99
+        "2026-12-13": 149.99,
+        "2026-12-16": 149.99,
+        "2026-12-18": 149.99
       },
       "low_price": 131.99,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "ph_ean": "5702017816296",
       "prev_price": 149.49,
       "prev_date": "2026-12-01",
       "rating": 4.9,
-      "levering": "",
-      "levering_check": "2026-12-16"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "LEGO",
       "name": "Technic Ferrari Daytona SP3 42143",
-      "price": 421.5,
+      "price": 429.5,
       "score": 9.1,
       "label": "Beste premium",
       "reviews": "bol-score 4,7 van 5",
@@ -251,16 +254,17 @@
         "2026-12-13": 460.5,
         "2026-12-14": 449.99,
         "2026-12-15": 424.75,
-        "2026-12-16": 421.5
+        "2026-12-16": 421.5,
+        "2026-12-18": 429.5
       },
       "low_price": 410.0,
-      "synced": "2026-12-16",
-      "prev_price": 424.75,
-      "prev_date": "2026-12-15",
+      "synced": "2026-12-18",
+      "prev_price": 421.5,
+      "prev_date": "2026-12-16",
       "ph_ean": "5702017159041",
       "rating": 4.7,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "LEGO",
@@ -331,21 +335,22 @@
         "2026-12-13": 309.99,
         "2026-12-14": 309.99,
         "2026-12-15": 309.99,
-        "2026-12-16": 309.99
+        "2026-12-16": 309.99,
+        "2026-12-18": 309.99
       },
       "low_price": 249.99,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "ph_ean": "5702017595672",
       "rating": 4.9,
       "prev_price": 299.99,
       "prev_date": "2026-12-07",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "LEGO",
       "name": "Technic Ford GT 2022 42154",
-      "price": 84.95,
+      "price": 84.94,
       "score": 8.9,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,8 van 5",
@@ -412,21 +417,22 @@
         "2026-12-13": 93.79,
         "2026-12-14": 99.99,
         "2026-12-15": 99.99,
-        "2026-12-16": 84.95
+        "2026-12-16": 84.95,
+        "2026-12-18": 84.94
       },
       "low_price": 69.99,
-      "synced": "2026-12-16",
-      "prev_price": 99.99,
-      "prev_date": "2026-12-15",
+      "synced": "2026-12-18",
+      "prev_price": 84.95,
+      "prev_date": "2026-12-16",
       "ph_ean": "5702017424965",
       "rating": 4.8,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "LEGO",
       "name": "Technic Volvo FMX Truck en EC230 Electric Excavator 42175",
-      "price": 178.0,
+      "price": 186.0,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -485,21 +491,22 @@
         "2026-12-11": 169.0,
         "2026-12-12": 169.0,
         "2026-12-15": 169.0,
-        "2026-12-16": 178.0
+        "2026-12-16": 178.0,
+        "2026-12-18": 186.0
       },
       "low_price": 114.99,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "ph_ean": "5702017584096",
       "rating": 5.0,
-      "prev_price": 169.0,
-      "prev_date": "2026-12-15",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "prev_price": 178.0,
+      "prev_date": "2026-12-16",
+      "levering": "Uiterlijk 28 december in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "LEGO",
       "name": "Technic BMW M4 GT3 EVO racewagen 42226",
-      "price": 44.64,
+      "price": 46.93,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,9 van 5",
@@ -533,21 +540,22 @@
         "2026-12-13": 46.97,
         "2026-12-14": 46.96,
         "2026-12-15": 46.96,
-        "2026-12-16": 44.64
+        "2026-12-16": 44.64,
+        "2026-12-18": 46.93
       },
       "low_price": 44.64,
       "ph_ean": "5702018067680",
       "rating": 4.9,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
-      "prev_price": 46.96,
-      "prev_date": "2026-12-15"
+      "levering_check": "2026-12-18",
+      "prev_price": 44.64,
+      "prev_date": "2026-12-16"
     },
     {
       "brand": "LEGO",
       "name": "Technic Koenigsegg Jesko Absolut witte hypercar 42184",
-      "price": 60.0,
+      "price": 69.95,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,9 van 5",
@@ -609,20 +617,21 @@
         "2026-12-13": 64.0,
         "2026-12-14": 60.0,
         "2026-12-15": 60.0,
-        "2026-12-16": 60.0
+        "2026-12-16": 60.0,
+        "2026-12-18": 69.95
       },
       "low_price": 58.99,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "rating": 4.9,
-      "prev_price": 64.0,
-      "prev_date": "2026-12-13",
-      "levering": "Uiterlijk 18 december in huis",
-      "levering_check": "2026-12-16"
+      "prev_price": 60.0,
+      "prev_date": "2026-12-16",
+      "levering": "Op voorraad. Voor 16:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "LEGO",
       "name": "Technic Mack LR Electric Vuilniswagen 42167",
-      "price": 46.49,
+      "price": 49.99,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 4,9 van 5",
@@ -689,21 +698,22 @@
         "2026-12-13": 46.49,
         "2026-12-14": 46.49,
         "2026-12-15": 48.99,
-        "2026-12-16": 46.49
+        "2026-12-16": 46.49,
+        "2026-12-18": 49.99
       },
       "low_price": 40.98,
-      "synced": "2026-12-16",
-      "prev_price": 48.99,
-      "prev_date": "2026-12-15",
+      "synced": "2026-12-18",
+      "prev_price": 46.49,
+      "prev_date": "2026-12-16",
       "ph_ean": "5702017583525",
       "rating": 4.9,
-      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "LEGO",
       "name": "Technic NEOM McLaren Extreme E racewagen 42166",
-      "price": 39.99,
+      "price": 43.27,
       "score": 8.0,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -770,16 +780,17 @@
         "2026-12-13": 37.69,
         "2026-12-14": 37.69,
         "2026-12-15": 37.69,
-        "2026-12-16": 39.99
+        "2026-12-16": 39.99,
+        "2026-12-18": 43.27
       },
       "low_price": 37.69,
-      "synced": "2026-12-16",
-      "prev_price": 37.69,
-      "prev_date": "2026-12-15",
+      "synced": "2026-12-18",
+      "prev_price": 39.99,
+      "prev_date": "2026-12-16",
       "ph_ean": "5702017583518",
       "rating": 4.7,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     }
   ],
   "guide": [

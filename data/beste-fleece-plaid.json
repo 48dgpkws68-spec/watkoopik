@@ -57,14 +57,15 @@
         "2026-12-13": 26.99,
         "2026-12-14": 26.99,
         "2026-12-15": 26.99,
-        "2026-12-16": 26.99
+        "2026-12-16": 26.99,
+        "2026-12-18": 26.99
       },
       "low_price": 26.99,
       "ph_ean": "4255684900313",
       "rating": 4.6,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Atmosphera",
@@ -141,16 +142,17 @@
         "2026-12-13": 23.25,
         "2026-12-14": 29.0,
         "2026-12-15": 29.0,
-        "2026-12-16": 29.95
+        "2026-12-16": 29.95,
+        "2026-12-18": 29.95
       },
       "low_price": 19.5,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "prev_price": 29.0,
       "prev_date": "2026-12-15",
       "ph_ean": "3560231091903",
       "rating": 4.7,
       "levering": "Op voorraad. Voor 18:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Beautissu",
@@ -210,14 +212,15 @@
         "2026-12-13": 22.99,
         "2026-12-14": 22.99,
         "2026-12-15": 22.99,
-        "2026-12-16": 22.99
+        "2026-12-16": 22.99,
+        "2026-12-18": 22.99
       },
       "low_price": 22.99,
       "ph_ean": "4054673411768",
       "rating": 4.6,
-      "synced": "2026-12-16",
-      "levering": "Uiterlijk 21 december in huis",
-      "levering_check": "2026-12-16"
+      "synced": "2026-12-18",
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Heckett & Lane",
@@ -293,13 +296,14 @@
         "2026-12-13": 35.0,
         "2026-12-14": 35.0,
         "2026-12-15": 35.0,
-        "2026-12-16": 35.0
+        "2026-12-16": 35.0,
+        "2026-12-18": 35.0
       },
       "low_price": 35.0,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "ph_ean": "8718518132312",
-      "levering": "Op voorraad. Voor 19:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering": "Op voorraad. Voor 19:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Ceruzo",
@@ -375,21 +379,22 @@
         "2026-12-13": 26.99,
         "2026-12-14": 26.99,
         "2026-12-15": 27.99,
-        "2026-12-16": 27.99
+        "2026-12-16": 27.99,
+        "2026-12-18": 27.99
       },
       "low_price": 21.85,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "prev_price": 26.99,
       "prev_date": "2026-12-14",
       "ph_ean": "8719001873385",
       "rating": 4.9,
-      "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Unique Living",
       "name": "Plaid Lars Fleece 150x200 cm",
-      "price": 34.95,
+      "price": 36.95,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -460,16 +465,17 @@
         "2026-12-13": 24.0,
         "2026-12-14": 33.95,
         "2026-12-15": 36.95,
-        "2026-12-16": 34.95
+        "2026-12-16": 34.95,
+        "2026-12-18": 36.95
       },
       "low_price": 23.95,
-      "synced": "2026-12-16",
-      "prev_price": 36.95,
-      "prev_date": "2026-12-15",
+      "synced": "2026-12-18",
+      "prev_price": 34.95,
+      "prev_date": "2026-12-16",
       "ph_ean": "8714503190749",
       "rating": 4.7,
-      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-16"
+      "levering": "Uiterlijk 22 december in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Dutch Decor",
@@ -506,16 +512,17 @@
         "2026-12-13": 31.19,
         "2026-12-14": 31.19,
         "2026-12-15": 31.19,
-        "2026-12-16": 31.19
+        "2026-12-16": 31.19,
+        "2026-12-18": 31.19
       },
       "low_price": 31.19,
       "ph_ean": "8720367916975",
       "rating": 4.5,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "prev_price": 33.5,
       "prev_date": "2026-12-11",
-      "levering": "Op voorraad. Voor 14:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering": "Op voorraad. Voor 13:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Nice Dreams",
@@ -571,11 +578,11 @@
       },
       "low_price": 29.99,
       "rating": 4.7,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "prev_price": 29.99,
       "prev_date": "2026-11-30",
       "levering": "",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "LINNICK",
@@ -651,16 +658,17 @@
         "2026-12-13": 24.95,
         "2026-12-14": 24.95,
         "2026-12-15": 24.95,
-        "2026-12-16": 24.95
+        "2026-12-16": 24.95,
+        "2026-12-18": 24.95
       },
       "low_price": 22.95,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "prev_price": 22.95,
       "prev_date": "2026-11-30",
       "ph_ean": "8719727207716",
       "rating": 4.6,
       "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Blumtal",
@@ -723,14 +731,15 @@
         "2026-12-13": 15.99,
         "2026-12-14": 15.99,
         "2026-12-15": 15.99,
-        "2026-12-16": 15.99
+        "2026-12-16": 15.99,
+        "2026-12-18": 15.99
       },
       "low_price": 13.59,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "prev_price": 13.59,
       "prev_date": "2026-12-06",
-      "levering": "Uiterlijk 21 december in huis",
-      "levering_check": "2026-12-16"
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-18"
     }
   ],
   "guide": [

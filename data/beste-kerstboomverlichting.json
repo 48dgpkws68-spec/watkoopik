@@ -67,16 +67,17 @@
         "2026-12-13": 23.7,
         "2026-12-14": 23.7,
         "2026-12-15": 23.7,
-        "2026-12-16": 23.7
+        "2026-12-16": 23.7,
+        "2026-12-18": 23.7
       },
       "low_price": 23.7,
       "ph_ean": "8720986036931",
       "rating": 4.5,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "prev_price": 29.95,
       "prev_date": "2026-12-11",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Giftmas",
@@ -123,21 +124,22 @@
         "2026-12-13": 14.95,
         "2026-12-14": 14.95,
         "2026-12-15": 15.95,
-        "2026-12-16": 15.95
+        "2026-12-16": 15.95,
+        "2026-12-18": 15.95
       },
       "low_price": 14.95,
       "ph_ean": "8720986032940",
       "rating": 4.5,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "prev_price": 14.95,
       "prev_date": "2026-12-14",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Lighto",
       "name": "Kerstverlichting Ring 240 LED voor boom van 2 m",
-      "price": 24.95,
+      "price": 19.95,
       "score": 8.9,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 3,9 van 5",
@@ -179,14 +181,17 @@
         "2026-12-13": 24.95,
         "2026-12-14": 24.95,
         "2026-12-15": 24.95,
-        "2026-12-16": 24.95
+        "2026-12-16": 24.95,
+        "2026-12-18": 19.95
       },
-      "low_price": 24.95,
+      "low_price": 19.95,
       "ph_ean": "8721649100358",
       "rating": 3.9,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18",
+      "prev_price": 24.95,
+      "prev_date": "2026-12-16"
     },
     {
       "brand": "Nordlandia",
@@ -233,21 +238,22 @@
         "2026-12-13": 34.95,
         "2026-12-14": 34.95,
         "2026-12-15": 34.95,
-        "2026-12-16": 37.95
+        "2026-12-16": 37.95,
+        "2026-12-18": 37.95
       },
       "low_price": 29.95,
       "ph_ean": "8721022433066",
       "rating": 4.3,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "prev_price": 34.95,
       "prev_date": "2026-12-15",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Ceruzo",
       "name": "Kerstverlichting Micro Cluster 1000 LED 20 m",
-      "price": 26.99,
+      "price": 23.75,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -289,16 +295,17 @@
         "2026-12-13": 24.99,
         "2026-12-14": 24.99,
         "2026-12-15": 24.99,
-        "2026-12-16": 26.99
+        "2026-12-16": 26.99,
+        "2026-12-18": 23.75
       },
-      "low_price": 24.99,
+      "low_price": 23.75,
       "ph_ean": "8719001259974",
       "rating": 4.3,
-      "synced": "2026-12-16",
-      "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
-      "prev_price": 24.99,
-      "prev_date": "2026-12-15"
+      "synced": "2026-12-18",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-18",
+      "prev_price": 26.99,
+      "prev_date": "2026-12-16"
     },
     {
       "brand": "Anna's Collection",
@@ -345,16 +352,17 @@
         "2026-12-13": 38.75,
         "2026-12-14": 38.75,
         "2026-12-15": 38.75,
-        "2026-12-16": 38.75
+        "2026-12-16": 38.75,
+        "2026-12-18": 38.75
       },
       "low_price": 33.62,
       "ph_ean": "8713619332630",
       "rating": 4.6,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "prev_price": 33.62,
       "prev_date": "2026-12-06",
       "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Luca Lighting",
@@ -401,18 +409,19 @@
         "2026-12-13": 29.99,
         "2026-12-14": 29.99,
         "2026-12-15": 29.99,
-        "2026-12-16": 29.99
+        "2026-12-16": 29.99,
+        "2026-12-18": 29.99
       },
       "low_price": 29.99,
       "ph_ean": "8720362027096",
-      "synced": "2026-12-16",
-      "levering": "1 - 2 weken",
-      "levering_check": "2026-12-16"
+      "synced": "2026-12-18",
+      "levering": "Uiterlijk 28 december in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Levano",
       "name": "Clusterverlichting 1000 LED 20 m extra warm wit",
-      "price": 36.99,
+      "price": 38.99,
       "score": 8.3,
       "label": "Beste premium",
       "reviews": "",
@@ -446,13 +455,16 @@
         "2026-12-13": 36.99,
         "2026-12-14": 36.99,
         "2026-12-15": 36.99,
-        "2026-12-16": 36.99
+        "2026-12-16": 36.99,
+        "2026-12-18": 38.99
       },
       "low_price": 36.99,
       "ph_ean": "4745010993244",
-      "synced": "2026-12-16",
-      "levering": "Uiterlijk 18 december in huis",
-      "levering_check": "2026-12-16"
+      "synced": "2026-12-18",
+      "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-18",
+      "prev_price": 36.99,
+      "prev_date": "2026-12-16"
     },
     {
       "brand": "Lomera",
@@ -499,13 +511,14 @@
         "2026-12-13": 28.99,
         "2026-12-14": 28.99,
         "2026-12-15": 28.99,
-        "2026-12-16": 28.99
+        "2026-12-16": 28.99,
+        "2026-12-18": 28.99
       },
       "low_price": 28.99,
       "ph_ean": "8721046094700",
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Levano",
@@ -552,13 +565,14 @@
         "2026-12-13": 42.99,
         "2026-12-14": 41.99,
         "2026-12-15": 41.99,
-        "2026-12-16": 41.99
+        "2026-12-16": 41.99,
+        "2026-12-18": 41.99
       },
       "low_price": 41.99,
       "ph_ean": "4745010993343",
-      "synced": "2026-12-16",
-      "levering": "Uiterlijk 18 december in huis",
-      "levering_check": "2026-12-16",
+      "synced": "2026-12-18",
+      "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-18",
       "prev_price": 42.99,
       "prev_date": "2026-12-13"
     }

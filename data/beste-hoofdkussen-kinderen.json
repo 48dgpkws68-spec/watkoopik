@@ -37,7 +37,7 @@
     {
       "brand": "Ella",
       "name": "Kinderkussen Traagschuim Groeikussen 40x60",
-      "price": 37.95,
+      "price": 39.99,
       "score": 9.3,
       "label": "Beste keuze",
       "reviews": "bol-score 4,6 van 5",
@@ -69,14 +69,17 @@
       "ph": {
         "2026-12-14": 37.95,
         "2026-12-15": 37.95,
-        "2026-12-16": 37.95
+        "2026-12-16": 37.95,
+        "2026-12-18": 39.99
       },
       "low_price": 37.95,
       "ph_ean": "8720618853189",
-      "levering": "Uiterlijk 18 december in huis",
-      "levering_check": "2026-12-16",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-18",
       "rating": 4.6,
-      "synced": "2026-12-16"
+      "synced": "2026-12-18",
+      "prev_price": 37.95,
+      "prev_date": "2026-12-16"
     },
     {
       "brand": "CozySense",
@@ -112,14 +115,15 @@
       "ph": {
         "2026-12-14": 55.99,
         "2026-12-15": 55.99,
-        "2026-12-16": 55.99
+        "2026-12-16": 55.99,
+        "2026-12-18": 55.99
       },
       "low_price": 55.99,
       "ph_ean": "8720387894505",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
+      "levering_check": "2026-12-18",
       "rating": 4.7,
-      "synced": "2026-12-16"
+      "synced": "2026-12-18"
     },
     {
       "brand": "Mikoala",
@@ -156,13 +160,14 @@
       "ph": {
         "2026-12-14": 74.99,
         "2026-12-15": 74.99,
-        "2026-12-16": 74.99
+        "2026-12-16": 74.99,
+        "2026-12-18": 74.99
       },
       "low_price": 74.99,
       "ph_ean": "8720892191939",
-      "levering": "Uiterlijk 18 december in huis",
-      "levering_check": "2026-12-16",
-      "synced": "2026-12-16"
+      "levering": "Uiterlijk 22 december in huis",
+      "levering_check": "2026-12-18",
+      "synced": "2026-12-18"
     },
     {
       "brand": "Princess Line",
@@ -199,14 +204,15 @@
       "ph": {
         "2026-12-14": 19.95,
         "2026-12-15": 19.95,
-        "2026-12-16": 19.95
+        "2026-12-16": 19.95,
+        "2026-12-18": 19.95
       },
       "low_price": 19.95,
       "ph_ean": "8438476417411",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-18",
       "rating": 4.5,
-      "synced": "2026-12-16"
+      "synced": "2026-12-18"
     },
     {
       "brand": "Polydaun",
@@ -243,14 +249,15 @@
       "ph": {
         "2026-12-14": 28.6,
         "2026-12-15": 28.95,
-        "2026-12-16": 28.95
+        "2026-12-16": 28.95,
+        "2026-12-18": 28.95
       },
       "low_price": 28.6,
       "ph_ean": "8714736518297",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-18",
       "rating": 4.4,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "prev_price": 28.6,
       "prev_date": "2026-12-14"
     },
@@ -288,14 +295,15 @@
       "ph": {
         "2026-12-14": 24.95,
         "2026-12-15": 24.95,
-        "2026-12-16": 24.95
+        "2026-12-16": 24.95,
+        "2026-12-18": 24.95
       },
       "low_price": 24.95,
       "ph_ean": "8718889138456",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
+      "levering_check": "2026-12-18",
       "rating": 4.5,
-      "synced": "2026-12-16"
+      "synced": "2026-12-18"
     },
     {
       "brand": "Klaas Vaak",
@@ -332,14 +340,15 @@
       "ph": {
         "2026-12-14": 19.99,
         "2026-12-15": 19.99,
-        "2026-12-16": 19.99
+        "2026-12-16": 19.99,
+        "2026-12-18": 19.99
       },
       "low_price": 19.99,
       "ph_ean": "8715944140591",
-      "levering": "Uiterlijk 18 december in huis",
-      "levering_check": "2026-12-16",
+      "levering": "Uiterlijk 22 december in huis",
+      "levering_check": "2026-12-18",
       "rating": 4.2,
-      "synced": "2026-12-16"
+      "synced": "2026-12-18"
     },
     {
       "brand": "Zavelo",
@@ -347,7 +356,7 @@
       "price": 19.95,
       "score": 8.2,
       "label": null,
-      "reviews": "bol-score 4,0 van 5",
+      "reviews": "bol-score 4,1 van 5",
       "oneliner": "Extra plat kussen voor kinderen van 2 tot 7 jaar.",
       "specs": {
         "Leeftijd": "2 tot 7 jaar",
@@ -375,14 +384,15 @@
       "ph": {
         "2026-12-14": 19.95,
         "2026-12-15": 19.95,
-        "2026-12-16": 19.95
+        "2026-12-16": 19.95,
+        "2026-12-18": 19.95
       },
       "low_price": 19.95,
       "ph_ean": "8718889136308",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
-      "rating": 4.0,
-      "synced": "2026-12-16"
+      "levering_check": "2026-12-18",
+      "rating": 4.1,
+      "synced": "2026-12-18"
     },
     {
       "brand": "Snoozing",
@@ -418,14 +428,15 @@
       "ph": {
         "2026-12-14": 24.95,
         "2026-12-15": 24.95,
-        "2026-12-16": 24.95
+        "2026-12-16": 24.95,
+        "2026-12-18": 24.95
       },
       "low_price": 24.95,
       "ph_ean": "8719151006671",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
+      "levering_check": "2026-12-18",
       "rating": 4.1,
-      "synced": "2026-12-16"
+      "synced": "2026-12-18"
     },
     {
       "brand": "Decoware",
@@ -461,14 +472,15 @@
       "ph": {
         "2026-12-14": 19.95,
         "2026-12-15": 19.95,
-        "2026-12-16": 19.95
+        "2026-12-16": 19.95,
+        "2026-12-18": 19.95
       },
       "low_price": 19.95,
       "ph_ean": "8720929061471",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-18",
       "rating": 4.0,
-      "synced": "2026-12-16"
+      "synced": "2026-12-18"
     }
   ],
   "guide": [

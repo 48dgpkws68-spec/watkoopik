@@ -54,13 +54,14 @@
       "image": "https://media.s-bol.com/x3xk5yyrB6QJ/r0LDqOp/550x723.jpg",
       "ph": {
         "2026-12-15": 59.95,
-        "2026-12-16": 59.95
+        "2026-12-16": 59.95,
+        "2026-12-18": 59.95
       },
       "low_price": 59.95,
       "ph_ean": "1200130010170",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
-      "synced": "2026-12-16",
+      "levering_check": "2026-12-18",
+      "synced": "2026-12-18",
       "rating": 4.9
     },
     {
@@ -99,21 +100,22 @@
         "2026-12-13": 59.95,
         "2026-12-14": 59.95,
         "2026-12-15": 48.99,
-        "2026-12-16": 48.99
+        "2026-12-16": 48.99,
+        "2026-12-18": 48.99
       },
       "low_price": 48.99,
       "ph_ean": "0194644320881",
       "rating": 4.5,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
+      "levering_check": "2026-12-18",
       "prev_price": 59.95,
       "prev_date": "2026-12-14"
     },
     {
       "brand": "Apple",
       "name": "AirTag 2e generatie (1 stuk)",
-      "price": 31.49,
+      "price": 31.99,
       "score": 8.9,
       "label": null,
       "oneliner": "Vindt sleutels en tassen terug via het netwerk van Apple.",
@@ -192,17 +194,18 @@
         "2026-12-13": 31.49,
         "2026-12-14": 31.99,
         "2026-12-15": 31.49,
-        "2026-12-16": 31.49
+        "2026-12-16": 31.49,
+        "2026-12-18": 31.99
       },
       "low_price": 28.79,
-      "synced": "2026-12-16",
-      "reviews": "bol-score 4,7 van 5",
+      "synced": "2026-12-18",
+      "reviews": "bol-score 4,6 van 5",
       "ph_ean": "0195950667363",
-      "rating": 4.7,
-      "prev_price": 31.99,
-      "prev_date": "2026-12-14",
+      "rating": 4.6,
+      "prev_price": 31.49,
+      "prev_date": "2026-12-16",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Philips Hue",
@@ -286,22 +289,23 @@
         "2026-12-13": 68.0,
         "2026-12-14": 65.0,
         "2026-12-15": 74.99,
-        "2026-12-16": 74.99
+        "2026-12-16": 74.99,
+        "2026-12-18": 74.99
       },
       "low_price": 65.0,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "reviews": "bol-score 4,6 van 5",
       "prev_price": 65.0,
       "prev_date": "2026-12-14",
       "ph_ean": "8718696170717",
       "rating": 4.6,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Ring",
       "name": "Battery Video Doorbell 2K",
-      "price": 49.99,
+      "price": 48.9,
       "score": 8.5,
       "label": null,
       "oneliner": "Draadloze videodeurbel met scherp 2K-beeld en melding op je telefoon.",
@@ -380,23 +384,24 @@
         "2026-12-13": 66.29,
         "2026-12-14": 49.99,
         "2026-12-15": 49.99,
-        "2026-12-16": 49.99
+        "2026-12-16": 49.99,
+        "2026-12-18": 48.9
       },
-      "low_price": 49.99,
-      "synced": "2026-12-16",
+      "low_price": 48.9,
+      "synced": "2026-12-18",
       "reviews": "bol-score 4,6 van 5",
-      "prev_price": 66.29,
-      "prev_date": "2026-12-13",
+      "prev_price": 49.99,
+      "prev_date": "2026-12-16",
       "ph_ean": "0840414681798",
       "rating": 4.6,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Xiaomi",
       "name": "Smart Band 10 Pro",
       "price": 73.99,
-      "reviews": "bol-score 4,9 van 5",
+      "reviews": "bol-score 4,5 van 5",
       "ean": "6932554487522",
       "oneliner": "Slanke activity tracker met AMOLED-scherm, eigen gps en een accu tot drie weken.",
       "specs": {
@@ -426,21 +431,22 @@
         "2026-12-13": 74.99,
         "2026-12-14": 74.23,
         "2026-12-15": 74.23,
-        "2026-12-16": 73.99
+        "2026-12-16": 73.99,
+        "2026-12-18": 73.99
       },
       "low_price": 73.99,
       "ph_ean": "6932554487522",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
-      "rating": 4.9,
-      "synced": "2026-12-16",
+      "levering_check": "2026-12-18",
+      "rating": 4.5,
+      "synced": "2026-12-18",
       "prev_price": 74.23,
       "prev_date": "2026-12-15"
     },
     {
       "brand": "JBL",
       "name": "Tune 530BT",
-      "price": 49.89,
+      "price": 49.27,
       "score": 8.3,
       "label": null,
       "oneliner": "Lichte draadloze koptelefoon met 50 uur accuduur.",
@@ -519,22 +525,23 @@
         "2026-12-13": 49.93,
         "2026-12-14": 49.93,
         "2026-12-15": 49.91,
-        "2026-12-16": 49.89
+        "2026-12-16": 49.89,
+        "2026-12-18": 49.27
       },
-      "low_price": 49.79,
-      "synced": "2026-12-16",
+      "low_price": 49.27,
+      "synced": "2026-12-18",
       "reviews": "bol-score 4,5 van 5",
-      "prev_price": 49.91,
-      "prev_date": "2026-12-15",
+      "prev_price": 49.89,
+      "prev_date": "2026-12-16",
       "ph_ean": "1200130029967",
       "rating": 4.5,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Nintendo",
       "name": "Switch 2 Pro Controller",
-      "price": 77.99,
+      "price": 79.99,
       "score": 8.6,
       "label": null,
       "oneliner": "Officiële controller voor wie veel op de Switch 2 speelt.",
@@ -613,17 +620,18 @@
         "2026-12-13": 78.99,
         "2026-12-14": 78.99,
         "2026-12-15": 78.99,
-        "2026-12-16": 77.99
+        "2026-12-16": 77.99,
+        "2026-12-18": 79.99
       },
       "low_price": 69.99,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "reviews": "bol-score 4,9 van 5",
-      "prev_price": 78.99,
-      "prev_date": "2026-12-15",
+      "prev_price": 77.99,
+      "prev_date": "2026-12-16",
       "ph_ean": "0045496321475",
       "rating": 4.9,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Polaroid",
@@ -675,15 +683,16 @@
         "2026-12-13": 77.99,
         "2026-12-14": 77.99,
         "2026-12-15": 77.99,
-        "2026-12-16": 77.99
+        "2026-12-16": 77.99,
+        "2026-12-18": 77.99
       },
       "low_price": 77.0,
       "ph_ean": "9120134285843",
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "prev_price": 79.99,
       "prev_date": "2026-12-11",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "JBL",
@@ -767,17 +776,18 @@
         "2026-12-13": 57.99,
         "2026-12-14": 57.99,
         "2026-12-15": 58.99,
-        "2026-12-16": 57.99
+        "2026-12-16": 57.99,
+        "2026-12-18": 57.99
       },
       "low_price": 57.97,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "reviews": "bol-score 3,9 van 5",
       "ph_ean": "1200130015380",
       "prev_price": 58.99,
       "prev_date": "2026-12-15",
       "rating": 3.9,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     }
   ],
   "guide": [

@@ -77,15 +77,16 @@
         "2026-12-13": 349.0,
         "2026-12-14": 349.0,
         "2026-12-15": 349.0,
-        "2026-12-16": 349.9
+        "2026-12-16": 349.9,
+        "2026-12-18": 349.9
       },
       "low_price": 349.0,
       "ph_ean": "0840353922372",
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "prev_price": 349.0,
       "prev_date": "2026-12-15",
-      "levering": "Uiterlijk 23 december in huis",
-      "levering_check": "2026-12-16"
+      "levering": "Uiterlijk 25 december in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Samsung",
@@ -138,11 +139,11 @@
       "low_price": 339.0,
       "ph_ean": "8806097739944",
       "rating": 4.7,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "prev_price": 349.0,
       "prev_date": "2026-12-09",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering": "",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "POCO",
@@ -177,14 +178,15 @@
       "url": "https://www.bol.com/nl/nl/p/xiaomi-poco-x8-pro-5g-256gb-zwart/9300000269845062/",
       "image": "https://media.s-bol.com/35x0G1kDlM8x/N9BEyL2/550x655.jpg",
       "ph": {
-        "2026-12-16": 379.0
+        "2026-12-16": 379.0,
+        "2026-12-18": 379.0
       },
       "low_price": 379.0,
       "ph_ean": "6932554488345",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
+      "levering_check": "2026-12-18",
       "rating": 5.0,
-      "synced": "2026-12-16"
+      "synced": "2026-12-18"
     },
     {
       "brand": "Nothing",
@@ -224,20 +226,21 @@
         "2026-12-13": 269.0,
         "2026-12-14": 269.0,
         "2026-12-15": 275.0,
-        "2026-12-16": 275.0
+        "2026-12-16": 275.0,
+        "2026-12-18": 275.0
       },
       "low_price": 269.0,
       "ph_ean": "6974434227040",
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
+      "levering_check": "2026-12-18",
       "prev_price": 269.0,
       "prev_date": "2026-12-14"
     },
     {
       "brand": "Google",
       "name": "Pixel 8a 128GB",
-      "price": 224.9,
+      "price": 259.0,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,2 van 5",
@@ -267,14 +270,17 @@
       "url": "https://www.bol.com/nl/nl/p/google-pixel-8a-8-128gb-wit/9300000179545269/",
       "image": "https://media.s-bol.com/Kl3zppPlo4J8/k5D8jWE/429x840.jpg",
       "ph": {
-        "2026-12-16": 224.9
+        "2026-12-16": 224.9,
+        "2026-12-18": 259.0
       },
       "low_price": 224.9,
       "ph_ean": "0840244707941",
-      "levering": "Uiterlijk 23 december in huis",
-      "levering_check": "2026-12-16",
+      "levering": "Uiterlijk 25 december in huis",
+      "levering_check": "2026-12-18",
       "rating": 4.2,
-      "synced": "2026-12-16"
+      "synced": "2026-12-18",
+      "prev_price": 224.9,
+      "prev_date": "2026-12-16"
     },
     {
       "brand": "Motorola",
@@ -330,20 +336,21 @@
         "2026-12-13": 379.0,
         "2026-12-14": 379.0,
         "2026-12-15": 408.0,
-        "2026-12-16": 379.0
+        "2026-12-16": 379.0,
+        "2026-12-18": 379.0
       },
       "low_price": 349.0,
       "ph_ean": "0840493621722",
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "prev_price": 408.0,
       "prev_date": "2026-12-15",
       "levering": "Op voorraad. Voor 21:30 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Samsung",
       "name": "Galaxy A56 5G 128GB",
-      "price": 369.89,
+      "price": 359.0,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -394,15 +401,16 @@
         "2026-12-13": 369.99,
         "2026-12-14": 369.99,
         "2026-12-15": 369.99,
-        "2026-12-16": 369.89
+        "2026-12-16": 369.89,
+        "2026-12-18": 359.0
       },
       "low_price": 341.0,
       "ph_ean": "8806095982885",
-      "synced": "2026-12-16",
-      "prev_price": 369.99,
-      "prev_date": "2026-12-15",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "synced": "2026-12-18",
+      "prev_price": 369.89,
+      "prev_date": "2026-12-16",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "OnePlus",
@@ -458,20 +466,21 @@
         "2026-12-13": 379.0,
         "2026-12-14": 379.0,
         "2026-12-15": 379.0,
-        "2026-12-16": 379.0
+        "2026-12-16": 379.0,
+        "2026-12-18": 379.0
       },
       "low_price": 369.0,
       "ph_ean": "6921815631972",
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "prev_price": 369.0,
       "prev_date": "2026-12-03",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Xiaomi",
       "name": "Redmi Note 17 Pro Max 5G 8/256GB",
-      "price": 354.0,
+      "price": 355.0,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -499,7 +508,7 @@
       "ean": "6939093012178",
       "bol_title": "REDMI Note 17 Pro Max 5G - Cloud Blush - 8G RAM -256GB - 9210 mAh-batterij met 100 W HyperCharge - 6,83-inch 1.5K CrystalRes AMOLED display - Krachtige Snapdragon® 6 Gen 5",
       "url": "https://www.bol.com/nl/nl/p/brussels-eu/9300000346209697/",
-      "image": "https://media.s-bol.com/jpMp5GDNoONv/6Wz8O1L/550x623.jpg",
+      "image": "https://media.s-bol.com/Y372Avlq3Yj0/mqZ5lzr/550x591.jpg",
       "ph": {
         "2026-11-26": 350.0,
         "2026-11-27": 343.76,
@@ -521,16 +530,17 @@
         "2026-12-13": 358.79,
         "2026-12-14": 358.79,
         "2026-12-15": 354.0,
-        "2026-12-16": 354.0
+        "2026-12-16": 354.0,
+        "2026-12-18": 355.0
       },
       "low_price": 343.76,
       "ph_ean": "6939093012178",
-      "synced": "2026-12-16",
-      "prev_price": 358.79,
-      "prev_date": "2026-12-14",
+      "synced": "2026-12-18",
+      "prev_price": 354.0,
+      "prev_date": "2026-12-16",
       "rating": 5.0,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Honor",
@@ -565,14 +575,15 @@
       "url": "https://www.bol.com/nl/nl/p/honor-400-16-6-cm-hybride-dual-sim-magicos-9-0-5g-usb-type-c-8-gb-512-gb-6000-mah-goud/9300000231833883/",
       "image": "https://media.s-bol.com/Y3x3V1QjpqxY/k2ORxBE/550x656.jpg",
       "ph": {
-        "2026-12-16": 325.0
+        "2026-12-16": 325.0,
+        "2026-12-18": 325.0
       },
       "low_price": 325.0,
       "ph_ean": "6936520867615",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
+      "levering_check": "2026-12-18",
       "rating": 4.8,
-      "synced": "2026-12-16"
+      "synced": "2026-12-18"
     }
   ],
   "guide": [

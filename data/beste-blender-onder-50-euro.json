@@ -66,14 +66,15 @@
         "2026-12-13": 43.99,
         "2026-12-14": 43.99,
         "2026-12-15": 41.99,
-        "2026-12-16": 41.99
+        "2026-12-16": 41.99,
+        "2026-12-18": 41.99
       },
       "low_price": 41.99,
       "ph_ean": "8720389001390",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
+      "levering_check": "2026-12-18",
       "rating": 4.4,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "prev_price": 43.99,
       "prev_date": "2026-12-14"
     },
@@ -111,14 +112,15 @@
         "2026-12-13": 39.95,
         "2026-12-14": 39.95,
         "2026-12-15": 39.95,
-        "2026-12-16": 39.95
+        "2026-12-16": 39.95,
+        "2026-12-18": 39.95
       },
       "low_price": 39.95,
       "ph_ean": "8720828011515",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-18",
       "rating": 4.5,
-      "synced": "2026-12-16"
+      "synced": "2026-12-18"
     },
     {
       "brand": "Olvy Kitchen",
@@ -154,14 +156,15 @@
         "2026-12-13": 44.99,
         "2026-12-14": 44.99,
         "2026-12-15": 44.99,
-        "2026-12-16": 44.99
+        "2026-12-16": 44.99,
+        "2026-12-18": 44.99
       },
       "low_price": 44.99,
       "ph_ean": "8721008788838",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
+      "levering": "Op voorraad. Voor 22:30 uur besteld, morgen in huis",
+      "levering_check": "2026-12-18",
       "rating": 4.4,
-      "synced": "2026-12-16"
+      "synced": "2026-12-18"
     },
     {
       "brand": "Bourgini",
@@ -197,14 +200,15 @@
         "2026-12-13": 49.99,
         "2026-12-14": 49.99,
         "2026-12-15": 49.99,
-        "2026-12-16": 49.99
+        "2026-12-16": 49.99,
+        "2026-12-18": 49.99
       },
       "low_price": 49.99,
       "ph_ean": "8719979275136",
-      "levering": "Uiterlijk 18 december in huis",
-      "levering_check": "2026-12-16",
+      "levering": "Uiterlijk 21 december in huis",
+      "levering_check": "2026-12-18",
       "rating": 4.1,
-      "synced": "2026-12-16"
+      "synced": "2026-12-18"
     },
     {
       "brand": "Magic Bullet",
@@ -239,14 +243,16 @@
       "ph": {
         "2026-12-13": 46.95,
         "2026-12-14": 46.95,
-        "2026-12-15": 46.95
+        "2026-12-15": 46.95,
+        "2026-12-16": 46.95,
+        "2026-12-18": 46.95
       },
       "low_price": 46.95,
       "ph_ean": "8720663020581",
-      "levering": "",
-      "levering_check": "2026-12-16",
+      "levering": "Op voorraad. Voor 14:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-18",
       "rating": 4.1,
-      "synced": "2026-12-16"
+      "synced": "2026-12-18"
     },
     {
       "brand": "Tefal",
@@ -282,14 +288,15 @@
         "2026-12-13": 34.95,
         "2026-12-14": 34.95,
         "2026-12-15": 34.95,
-        "2026-12-16": 35.0
+        "2026-12-16": 35.0,
+        "2026-12-18": 35.0
       },
       "low_price": 34.95,
       "ph_ean": "3016661178146",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
+      "levering_check": "2026-12-18",
       "rating": 4.8,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "prev_price": 34.95,
       "prev_date": "2026-12-15"
     },
@@ -327,14 +334,15 @@
         "2026-12-13": 31.99,
         "2026-12-14": 31.99,
         "2026-12-15": 31.99,
-        "2026-12-16": 31.99
+        "2026-12-16": 31.99,
+        "2026-12-18": 31.99
       },
       "low_price": 31.99,
       "ph_ean": "8713016104397",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
+      "levering_check": "2026-12-18",
       "rating": 3.9,
-      "synced": "2026-12-16"
+      "synced": "2026-12-18"
     },
     {
       "brand": "Tristar",
@@ -342,7 +350,7 @@
       "price": 29.99,
       "score": 7.9,
       "label": "Beste prijs-kwaliteit",
-      "reviews": "bol-score 4,1 van 5",
+      "reviews": "bol-score 3,9 van 5",
       "oneliner": "1000 watt en glazen kan voor 30 euro.",
       "specs": {
         "Vermogen": "1000 W",
@@ -370,14 +378,15 @@
         "2026-12-13": 29.99,
         "2026-12-14": 29.99,
         "2026-12-15": 29.99,
-        "2026-12-16": 29.99
+        "2026-12-16": 29.99,
+        "2026-12-18": 29.99
       },
       "low_price": 29.99,
       "ph_ean": "8711658520414",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
-      "rating": 4.1,
-      "synced": "2026-12-16"
+      "levering_check": "2026-12-18",
+      "rating": 3.9,
+      "synced": "2026-12-18"
     },
     {
       "brand": "Philips",
@@ -413,14 +422,15 @@
         "2026-12-13": 29.99,
         "2026-12-14": 30.0,
         "2026-12-15": 32.99,
-        "2026-12-16": 30.0
+        "2026-12-16": 30.0,
+        "2026-12-18": 30.0
       },
       "low_price": 29.99,
       "ph_ean": "8720389063350",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
+      "levering_check": "2026-12-18",
       "rating": 4.3,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "prev_price": 32.99,
       "prev_date": "2026-12-15"
     },
@@ -458,14 +468,15 @@
         "2026-12-13": 22.99,
         "2026-12-14": 22.99,
         "2026-12-15": 22.99,
-        "2026-12-16": 22.99
+        "2026-12-16": 22.99,
+        "2026-12-18": 22.99
       },
       "low_price": 22.99,
       "ph_ean": "8712876501568",
-      "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
+      "levering": "Op voorraad. Voor 16:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-18",
       "rating": 3.8,
-      "synced": "2026-12-16"
+      "synced": "2026-12-18"
     }
   ],
   "guide": [

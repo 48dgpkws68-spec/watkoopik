@@ -61,14 +61,15 @@
         "2026-12-13": 799.0,
         "2026-12-14": 799.0,
         "2026-12-15": 799.0,
-        "2026-12-16": 799.0
+        "2026-12-16": 799.0,
+        "2026-12-18": 799.0
       },
       "low_price": 799.0,
       "ph_ean": "0199275385353",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
+      "levering_check": "2026-12-18",
       "rating": 5.0,
-      "synced": "2026-12-16"
+      "synced": "2026-12-18"
     },
     {
       "brand": "ASUS",
@@ -105,14 +106,15 @@
         "2026-12-13": 899.0,
         "2026-12-14": 899.0,
         "2026-12-15": 899.0,
-        "2026-12-16": 899.0
+        "2026-12-16": 899.0,
+        "2026-12-18": 899.0
       },
       "low_price": 899.0,
       "ph_ean": "4711636506687",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
+      "levering_check": "2026-12-18",
       "rating": 5.0,
-      "synced": "2026-12-16"
+      "synced": "2026-12-18"
     },
     {
       "brand": "Lenovo",
@@ -149,19 +151,20 @@
         "2026-12-13": 769.0,
         "2026-12-14": 769.0,
         "2026-12-15": 769.0,
-        "2026-12-16": 769.0
+        "2026-12-16": 769.0,
+        "2026-12-18": 769.0
       },
       "low_price": 769.0,
       "ph_ean": "0199275623264",
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
-      "synced": "2026-12-16"
+      "levering": "Op voorraad. Voor 21:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-18",
+      "synced": "2026-12-18"
     },
     {
       "brand": "Acer",
       "name": "Aspire Go 15 AG15-71P-76S2 Core 7 16 GB 1 TB",
       "ean": "4711474975799",
-      "price": 849.0,
+      "price": 899.0,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -192,16 +195,17 @@
         "2026-12-13": 899.0,
         "2026-12-14": 899.0,
         "2026-12-15": 849.0,
-        "2026-12-16": 849.0
+        "2026-12-16": 849.0,
+        "2026-12-18": 899.0
       },
       "low_price": 849.0,
       "ph_ean": "4711474975799",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
+      "levering_check": "2026-12-18",
       "rating": 4.5,
-      "synced": "2026-12-16",
-      "prev_price": 899.0,
-      "prev_date": "2026-12-14"
+      "synced": "2026-12-18",
+      "prev_price": 849.0,
+      "prev_date": "2026-12-16"
     },
     {
       "brand": "ASUS",
@@ -238,19 +242,20 @@
         "2026-12-13": 899.0,
         "2026-12-14": 899.0,
         "2026-12-15": 899.0,
-        "2026-12-16": 899.0
+        "2026-12-16": 899.0,
+        "2026-12-18": 899.0
       },
       "low_price": 899.0,
       "ph_ean": "4711636402422",
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
+      "levering": "Op voorraad. Voor 21:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-18",
       "rating": 4.8,
-      "synced": "2026-12-16"
+      "synced": "2026-12-18"
     },
     {
       "brand": "Acer",
       "name": "Aspire 17 A17-51M-5367 Core 5 16 GB 1 TB",
-      "price": 844.0,
+      "price": 949.0,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,8 van 5",
@@ -280,14 +285,17 @@
       "url": "https://www.bol.com/nl/nl/p/aspire-17-a17-51m-5367-laptop-17-inch-core-5-16gb-1tb-ssd-verlicht-toetsenbord-grijs/9300000266612084/",
       "image": "https://media.s-bol.com/qNBpzBZRE767/gZ9PXQY/550x390.jpg",
       "ph": {
-        "2026-12-16": 844.0
+        "2026-12-16": 844.0,
+        "2026-12-18": 949.0
       },
       "low_price": 844.0,
       "ph_ean": "4711721015308",
       "rating": 4.8,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18",
+      "prev_price": 844.0,
+      "prev_date": "2026-12-16"
     },
     {
       "brand": "ASUS",
@@ -296,7 +304,7 @@
       "price": 889.0,
       "score": 8.6,
       "label": null,
-      "reviews": "bol-score 4,8 van 5",
+      "reviews": "bol-score 4,7 van 5",
       "oneliner": "17,3 inch scherm met Core 7 en 1 TB SSD.",
       "specs": {
         "Processor": "Intel Core 7 150U",
@@ -328,10 +336,10 @@
       },
       "low_price": 829.0,
       "ph_ean": "4711636476973",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, vrijdag in huis",
-      "levering_check": "2026-12-16",
-      "rating": 4.8,
-      "synced": "2026-12-16",
+      "levering": "",
+      "levering_check": "2026-12-18",
+      "rating": 4.7,
+      "synced": "2026-12-18",
       "prev_price": 829.0,
       "prev_date": "2026-12-13"
     },
@@ -370,20 +378,21 @@
         "2026-12-13": 859.0,
         "2026-12-14": 859.0,
         "2026-12-15": 859.0,
-        "2026-12-16": 859.0
+        "2026-12-16": 859.0,
+        "2026-12-18": 859.0
       },
       "low_price": 859.0,
       "ph_ean": "0199274022099",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
+      "levering_check": "2026-12-18",
       "rating": 4.2,
-      "synced": "2026-12-16"
+      "synced": "2026-12-18"
     },
     {
       "brand": "HP",
       "name": "OmniBook 3 14-hz0710ndx Snapdragon X 8 GB 512 GB",
       "ean": "0826581670322",
-      "price": 779.0,
+      "price": 849.0,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -414,16 +423,17 @@
         "2026-12-13": 849.0,
         "2026-12-14": 849.0,
         "2026-12-15": 779.0,
-        "2026-12-16": 779.0
+        "2026-12-16": 779.0,
+        "2026-12-18": 849.0
       },
       "low_price": 779.0,
       "ph_ean": "0826581670322",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
+      "levering_check": "2026-12-18",
       "rating": 4.6,
-      "synced": "2026-12-16",
-      "prev_price": 849.0,
-      "prev_date": "2026-12-14"
+      "synced": "2026-12-18",
+      "prev_price": 779.0,
+      "prev_date": "2026-12-16"
     },
     {
       "brand": "Acer",
@@ -460,13 +470,14 @@
         "2026-12-13": 729.0,
         "2026-12-14": 729.0,
         "2026-12-15": 722.0,
-        "2026-12-16": 722.0
+        "2026-12-16": 722.0,
+        "2026-12-18": 722.0
       },
       "low_price": 722.0,
       "ph_ean": "4711474725516",
-      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
-      "synced": "2026-12-16",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-18",
+      "synced": "2026-12-18",
       "prev_price": 729.0,
       "prev_date": "2026-12-14"
     }

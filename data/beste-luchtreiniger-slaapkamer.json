@@ -24,7 +24,7 @@
     {
       "brand": "Philips",
       "name": "PureProtect 3200 AC3220/10",
-      "price": 275.0,
+      "price": 296.54,
       "score": 9.3,
       "label": "Beste keuze",
       "reviews": "bol-score 4,7 van 5",
@@ -85,19 +85,20 @@
         "2026-12-13": 259.0,
         "2026-12-14": 259.0,
         "2026-12-15": 275.0,
-        "2026-12-16": 275.0
+        "2026-12-16": 275.0,
+        "2026-12-18": 296.54
       },
       "low_price": 239.0,
-      "synced": "2026-12-16",
-      "prev_price": 259.0,
-      "prev_date": "2026-12-14",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "synced": "2026-12-18",
+      "prev_price": 275.0,
+      "prev_date": "2026-12-16",
+      "levering": "Op voorraad. Voor 14:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Vibrix",
       "name": "PureFlow30",
-      "price": 99.95,
+      "price": 79.0,
       "score": 9.1,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -164,16 +165,17 @@
         "2026-12-13": 99.95,
         "2026-12-14": 99.95,
         "2026-12-15": 99.95,
-        "2026-12-16": 99.95
+        "2026-12-16": 99.95,
+        "2026-12-18": 79.0
       },
-      "low_price": 99.95,
-      "synced": "2026-12-16",
-      "prev_price": 109.95,
-      "prev_date": "2026-12-10",
+      "low_price": 79.0,
+      "synced": "2026-12-18",
+      "prev_price": 99.95,
+      "prev_date": "2026-12-16",
       "ph_ean": "8721082170000",
       "rating": 4.6,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Coway",
@@ -234,15 +236,16 @@
         "2026-12-13": 359.99,
         "2026-12-14": 359.99,
         "2026-12-15": 359.99,
-        "2026-12-16": 359.99
+        "2026-12-16": 359.99,
+        "2026-12-18": 359.99
       },
       "low_price": 349.99,
       "ph_ean": "8809825509604",
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "prev_price": 499.99,
       "prev_date": "2026-12-06",
-      "levering": "Uiterlijk 18 december in huis",
-      "levering_check": "2026-12-16"
+      "levering": "Uiterlijk 22 december in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Coway",
@@ -326,24 +329,25 @@
         "2026-12-13": 83.99,
         "2026-12-14": 83.99,
         "2026-12-15": 83.99,
-        "2026-12-16": 83.99
+        "2026-12-16": 83.99,
+        "2026-12-18": 83.99
       },
       "low_price": 83.99,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "ph_ean": "8809825508829",
       "rating": 4.6,
       "prev_price": 124.99,
       "prev_date": "2026-12-06",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering": "Uiterlijk 22 december in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Philips",
       "name": "PureProtect Mini 900 AC0921/14",
-      "price": 121.0,
+      "price": 127.49,
       "score": 8.8,
       "label": null,
-      "reviews": "bol-score 4,2 van 5",
+      "reviews": "bol-score 4,3 van 5",
       "oneliner": "Klein en stil met verrassend veel vermogen voor zijn formaat.",
       "specs": {
         "CADR": "250 m³/u",
@@ -419,21 +423,22 @@
         "2026-12-13": 121.0,
         "2026-12-14": 121.0,
         "2026-12-15": 121.0,
-        "2026-12-16": 121.0
+        "2026-12-16": 121.0,
+        "2026-12-18": 127.49
       },
       "low_price": 99.99,
-      "synced": "2026-12-16",
-      "prev_price": 122.0,
-      "prev_date": "2026-12-11",
+      "synced": "2026-12-18",
+      "prev_price": 121.0,
+      "prev_date": "2026-12-16",
       "ph_ean": "8720389039416",
-      "rating": 4.2,
+      "rating": 4.3,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Levoit",
       "name": "Core 400S",
-      "price": 259.0,
+      "price": 269.0,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -495,16 +500,17 @@
         "2026-12-13": 259.0,
         "2026-12-14": 259.0,
         "2026-12-15": 259.0,
-        "2026-12-16": 259.0
+        "2026-12-16": 259.0,
+        "2026-12-18": 269.0
       },
       "low_price": 259.0,
       "ph_ean": "0810043373685",
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "rating": 4.3,
-      "prev_price": 269.0,
-      "prev_date": "2026-12-07",
+      "prev_price": 259.0,
+      "prev_date": "2026-12-16",
       "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Philips",
@@ -588,16 +594,17 @@
         "2026-12-13": 80.0,
         "2026-12-14": 80.0,
         "2026-12-15": 80.0,
-        "2026-12-16": 80.0
+        "2026-12-16": 80.0,
+        "2026-12-18": 80.0
       },
       "low_price": 59.99,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "prev_price": 84.99,
       "prev_date": "2026-12-05",
       "ph_ean": "8720389025396",
       "rating": 4.4,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Xiaomi",
@@ -629,7 +636,7 @@
       "ean": "6934177775345",
       "bol_title": "Xiaomi Smart Air Purifier 4 Compact | Luchtreiniger | 230 m³/u CADR | 16 tot 27 m² | App bediening | Automatische modus | Stil en compact",
       "url": "https://www.bol.com/nl/nl/p/xiaomi-mi-luchtreiniger-4-compact-wit/9300000126727304/",
-      "image": "https://media.s-bol.com/LoO6JwQYVgAX/kZ0l9QJ/506x840.jpg",
+      "image": "https://media.s-bol.com/JmMDQrOY9ZEJ/kZ0l9QJ/550x550.jpg",
       "ph": {
         "2026-10-26": 99.95,
         "2026-10-27": 94.72,
@@ -681,16 +688,17 @@
         "2026-12-13": 89.99,
         "2026-12-14": 89.99,
         "2026-12-15": 89.99,
-        "2026-12-16": 89.99
+        "2026-12-16": 89.99,
+        "2026-12-18": 89.99
       },
       "low_price": 74.99,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "prev_price": 96.39,
       "prev_date": "2026-12-12",
       "ph_ean": "6934177775345",
       "rating": 5.0,
-      "levering": "Uiterlijk 23 december in huis",
-      "levering_check": "2026-12-16"
+      "levering": "Uiterlijk 25 december in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Levoit",
@@ -774,16 +782,17 @@
         "2026-12-13": 79.95,
         "2026-12-14": 79.95,
         "2026-12-15": 79.95,
-        "2026-12-16": 79.95
+        "2026-12-16": 79.95,
+        "2026-12-18": 79.95
       },
       "low_price": 79.95,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "prev_price": 89.95,
       "prev_date": "2026-11-02",
       "ph_ean": "8721569480523",
       "rating": 4.6,
-      "levering": "Uiterlijk 23 december in huis",
-      "levering_check": "2026-12-16"
+      "levering": "Uiterlijk 25 december in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Philips",
@@ -817,7 +826,7 @@
       "bol_title": "Philips PureProtect 500 Series, Luchtreiniger - CADR 60 m3/u, Ruimtes tot 25m2, 3 Laags HEPA Filtratie, Ultrastil, Aromatherapie - Wit, AC0520/10",
       "url": "https://www.bol.com/nl/nl/p/philips-pureprotect-500-series-luchtreiniger-cadr-60-m3-u-ruimtes-tot-25m2-3-laags-hepa-filtratie-ultrastil-aromatherapie-wit-ac0520-10/9300000330994904/",
       "image": "https://media.s-bol.com/W4yVD4KER7l4/Mw6Y3V5/550x830.jpg",
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "ph_ean": "8720389080739",
       "ph": {
         "2026-11-27": 52.9,
@@ -837,14 +846,15 @@
         "2026-12-13": 53.0,
         "2026-12-14": 52.99,
         "2026-12-15": 52.99,
-        "2026-12-16": 52.99
+        "2026-12-16": 52.99,
+        "2026-12-18": 52.99
       },
       "low_price": 52.9,
       "prev_price": 53.1,
       "prev_date": "2026-12-09",
       "rating": 4.6,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     }
   ],
   "guide": [

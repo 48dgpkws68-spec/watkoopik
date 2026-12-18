@@ -60,21 +60,22 @@
         "2026-12-13": 39.99,
         "2026-12-14": 38.99,
         "2026-12-15": 34.99,
-        "2026-12-16": 34.99
+        "2026-12-16": 34.99,
+        "2026-12-18": 34.99
       },
       "low_price": 34.99,
       "ph_ean": "8720989002797",
       "rating": 4.8,
-      "synced": "2026-12-16",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
+      "synced": "2026-12-18",
+      "levering": "Op voorraad. Voor 22:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-18",
       "prev_price": 38.99,
       "prev_date": "2026-12-14"
     },
     {
       "brand": "Eurom",
       "name": "VK 2002",
-      "price": 23.65,
+      "price": 22.5,
       "score": 8.3,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,3 van 5",
@@ -110,16 +111,17 @@
         "2026-12-13": 22.65,
         "2026-12-14": 22.65,
         "2026-12-15": 22.78,
-        "2026-12-16": 23.65
+        "2026-12-16": 23.65,
+        "2026-12-18": 22.5
       },
       "low_price": 21.29,
       "ph_ean": "8713415350265",
       "rating": 4.3,
-      "synced": "2026-12-16",
-      "prev_price": 22.78,
-      "prev_date": "2026-12-15",
-      "levering": "Op voorraad. Voor 16:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "synced": "2026-12-18",
+      "prev_price": 23.65,
+      "prev_date": "2026-12-16",
+      "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "HeatSense",
@@ -159,14 +161,15 @@
         "2026-12-13": 49.95,
         "2026-12-14": 49.95,
         "2026-12-15": 49.95,
-        "2026-12-16": 46.2
+        "2026-12-16": 46.2,
+        "2026-12-18": 46.2
       },
       "low_price": 46.2,
       "ph_ean": "8721325067289",
       "rating": 4.5,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
+      "levering_check": "2026-12-18",
       "prev_price": 49.95,
       "prev_date": "2026-12-15"
     },
@@ -208,16 +211,17 @@
         "2026-12-13": 34.99,
         "2026-12-14": 33.99,
         "2026-12-15": 31.99,
-        "2026-12-16": 31.99
+        "2026-12-16": 31.99,
+        "2026-12-18": 31.99
       },
       "low_price": 31.99,
       "ph_ean": "8720195255628",
       "rating": 4.3,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "prev_price": 33.99,
       "prev_date": "2026-12-14",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Tristar",
@@ -257,14 +261,15 @@
         "2026-12-13": 24.99,
         "2026-12-14": 23.75,
         "2026-12-15": 23.75,
-        "2026-12-16": 23.75
+        "2026-12-16": 23.75,
+        "2026-12-18": 23.75
       },
       "low_price": 23.75,
       "ph_ean": "8713016059116",
       "rating": 4.2,
-      "synced": "2026-12-16",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
+      "synced": "2026-12-18",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-18",
       "prev_price": 24.99,
       "prev_date": "2026-12-13"
     },
@@ -306,16 +311,17 @@
         "2026-12-13": 36.95,
         "2026-12-14": 36.95,
         "2026-12-15": 36.95,
-        "2026-12-16": 36.95
+        "2026-12-16": 36.95,
+        "2026-12-18": 36.95
       },
       "low_price": 36.95,
       "ph_ean": "8717479083374",
       "rating": 4.5,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "prev_price": 37.95,
       "prev_date": "2026-12-10",
-      "levering": "Op voorraad. Voor 20:30 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Ateroll",
@@ -323,7 +329,7 @@
       "price": 38.99,
       "score": 8.6,
       "label": null,
-      "reviews": "bol-score 4,6 van 5",
+      "reviews": "bol-score 4,7 van 5",
       "oneliner": "Keramische ventilatorkachel met drie standen en hoge bol-score.",
       "specs": {
         "Type": "Keramisch, ventilator",
@@ -355,21 +361,22 @@
         "2026-12-13": 39.99,
         "2026-12-14": 38.99,
         "2026-12-15": 38.99,
-        "2026-12-16": 38.99
+        "2026-12-16": 38.99,
+        "2026-12-18": 38.99
       },
       "low_price": 38.99,
       "ph_ean": "0788856597515",
-      "rating": 4.6,
-      "synced": "2026-12-16",
-      "levering": "Uiterlijk 23 december in huis",
-      "levering_check": "2026-12-16",
+      "rating": 4.7,
+      "synced": "2026-12-18",
+      "levering": "Uiterlijk 25 december in huis",
+      "levering_check": "2026-12-18",
       "prev_price": 39.99,
       "prev_date": "2026-12-13"
     },
     {
       "brand": "Eurom",
       "name": "Straalkachel badkamer IP24",
-      "price": 37.5,
+      "price": 37.8,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -404,16 +411,17 @@
         "2026-12-13": 40.0,
         "2026-12-14": 38.8,
         "2026-12-15": 37.3,
-        "2026-12-16": 37.5
+        "2026-12-16": 37.5,
+        "2026-12-18": 37.8
       },
       "low_price": 35.49,
       "ph_ean": "8713415351224",
       "rating": 4.6,
-      "synced": "2026-12-16",
-      "prev_price": 37.3,
-      "prev_date": "2026-12-15",
+      "synced": "2026-12-18",
+      "prev_price": 37.5,
+      "prev_date": "2026-12-16",
       "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Blokker",
@@ -453,22 +461,23 @@
         "2026-12-13": 24.99,
         "2026-12-14": 24.99,
         "2026-12-15": 24.99,
-        "2026-12-16": 24.99
+        "2026-12-16": 24.99,
+        "2026-12-18": 24.99
       },
       "low_price": 24.99,
       "ph_ean": "8718827397693",
       "rating": 4.3,
-      "synced": "2026-12-16",
+      "synced": "2026-12-18",
       "levering": "Op voorraad. Voor 19:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16"
+      "levering_check": "2026-12-18"
     },
     {
       "brand": "Vulpes Goods",
       "name": "Elektrische Kachel Pro",
-      "price": 28.95,
+      "price": 29.0,
       "score": 8.1,
       "label": null,
-      "reviews": "bol-score 4,2 van 5",
+      "reviews": "bol-score 4,3 van 5",
       "oneliner": "Kleine keramische ventilatorkachel voor op het bureau.",
       "specs": {
         "Type": "Keramisch, ventilator",
@@ -500,16 +509,17 @@
         "2026-12-13": 29.95,
         "2026-12-14": 29.95,
         "2026-12-15": 29.95,
-        "2026-12-16": 28.95
+        "2026-12-16": 28.95,
+        "2026-12-18": 29.0
       },
       "low_price": 28.95,
       "ph_ean": "8720828099353",
-      "rating": 4.2,
-      "synced": "2026-12-16",
+      "rating": 4.3,
+      "synced": "2026-12-18",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-16",
-      "prev_price": 29.95,
-      "prev_date": "2026-12-15"
+      "levering_check": "2026-12-18",
+      "prev_price": 28.95,
+      "prev_date": "2026-12-16"
     }
   ],
   "guide": [

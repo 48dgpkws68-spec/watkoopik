@@ -1,4 +1,65 @@
 {
- "datum": "2026-12-17",
- "overtreders": []
+ "datum": "2026-12-18",
+ "overtreders": [
+  {
+   "slug": "beste-gaming-stoel-onder-200-euro",
+   "grens": 200,
+   "plek": 6,
+   "product": "Genesis Nitro 660",
+   "prijs": 203.2,
+   "ean": "5901969445596",
+   "laagste_30d": 177.73,
+   "dagen_boven": 5,
+   "dagen_gemeten": 24,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-oliegevulde-radiator-onder-100-euro",
+   "grens": 100,
+   "plek": 1,
+   "product": "Aigostar Pangpang olieradiator 2300 W",
+   "prijs": 109.99,
+   "ean": "8719138877850",
+   "laagste_30d": 99.99,
+   "dagen_boven": 1,
+   "dagen_gemeten": 9,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-smartphone-met-goede-camera-onder-300-euro",
+   "grens": 300,
+   "plek": 4,
+   "product": "Samsung Galaxy A27 5G 128GB",
+   "prijs": 312.0,
+   "ean": "8806099353476",
+   "laagste_30d": 273.9,
+   "dagen_boven": 1,
+   "dagen_gemeten": 11,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-smartphone-onder-300-euro",
+   "grens": 300,
+   "plek": 4,
+   "product": "Samsung Galaxy A27 5G 128GB",
+   "prijs": 312.0,
+   "ean": "8806099353476",
+   "laagste_30d": 273.9,
+   "dagen_boven": 1,
+   "dagen_gemeten": 11,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-stoomreiniger-onder-100-euro",
+   "grens": 100,
+   "plek": 10,
+   "product": "Kärcher SC 1 EasyFix",
+   "prijs": 105.0,
+   "ean": "4054278975733",
+   "laagste_30d": 89.99,
+   "dagen_boven": 1,
+   "dagen_gemeten": 21,
+   "reden": "boven grens"
+  }
+ ]
 }
