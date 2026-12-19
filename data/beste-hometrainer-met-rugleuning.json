@@ -59,14 +59,15 @@
         "2026-12-14": 399.0,
         "2026-12-15": 399.0,
         "2026-12-16": 399.0,
-        "2026-12-18": 399.0
+        "2026-12-18": 399.0,
+        "2026-12-19": 399.0
       },
       "low_price": 399.0,
       "ph_ean": "8718627096857",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, maandag in huis",
-      "levering_check": "2026-12-18",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-19",
       "rating": 4.3,
-      "synced": "2026-12-18"
+      "synced": "2026-12-19"
     },
     {
       "brand": "MERACH",
@@ -105,14 +106,15 @@
         "2026-12-14": 229.99,
         "2026-12-15": 229.99,
         "2026-12-16": 229.99,
-        "2026-12-18": 229.99
+        "2026-12-18": 229.99,
+        "2026-12-19": 229.99
       },
       "low_price": 229.99,
       "ph_ean": "6976326388884",
-      "levering": "Uiterlijk 25 december in huis",
-      "levering_check": "2026-12-18",
+      "levering": "Uiterlijk 28 december in huis",
+      "levering_check": "2026-12-19",
       "rating": 5.0,
-      "synced": "2026-12-18"
+      "synced": "2026-12-19"
     },
     {
       "brand": "Schwinn",
@@ -151,14 +153,15 @@
         "2026-12-14": 1149.0,
         "2026-12-15": 1149.0,
         "2026-12-16": 1149.0,
-        "2026-12-18": 1149.0
+        "2026-12-18": 1149.0,
+        "2026-12-19": 1149.0
       },
       "low_price": 1149.0,
       "ph_ean": "0708447914736",
-      "levering": "Uiterlijk 30 december in huis",
-      "levering_check": "2026-12-18",
+      "levering": "Uiterlijk 31 december in huis",
+      "levering_check": "2026-12-19",
       "rating": 5.0,
-      "synced": "2026-12-18"
+      "synced": "2026-12-19"
     },
     {
       "brand": "MERACH",
@@ -197,19 +200,20 @@
         "2026-12-14": 279.99,
         "2026-12-15": 279.99,
         "2026-12-16": 279.99,
-        "2026-12-18": 279.99
+        "2026-12-18": 279.99,
+        "2026-12-19": 279.99
       },
       "low_price": 279.99,
       "ph_ean": "6978235145343",
-      "levering": "Uiterlijk 25 december in huis",
-      "levering_check": "2026-12-18",
+      "levering": "Uiterlijk 28 december in huis",
+      "levering_check": "2026-12-19",
       "rating": 4.7,
-      "synced": "2026-12-18"
+      "synced": "2026-12-19"
     },
     {
       "brand": "WENOKER",
       "name": "JC503 Semi-Ligfiets",
-      "price": 189.99,
+      "price": 180.49,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -243,14 +247,17 @@
         "2026-12-14": 189.99,
         "2026-12-15": 189.99,
         "2026-12-16": 189.99,
-        "2026-12-18": 189.99
+        "2026-12-18": 189.99,
+        "2026-12-19": 180.49
       },
-      "low_price": 189.99,
+      "low_price": 180.49,
       "ph_ean": "8711727816196",
-      "levering": "Uiterlijk 25 december in huis",
-      "levering_check": "2026-12-18",
+      "levering": "Uiterlijk 28 december in huis",
+      "levering_check": "2026-12-19",
       "rating": 5.0,
-      "synced": "2026-12-18"
+      "synced": "2026-12-19",
+      "prev_price": 189.99,
+      "prev_date": "2026-12-18"
     },
     {
       "brand": "Hop Sport",
@@ -288,13 +295,14 @@
         "2026-12-14": 449.99,
         "2026-12-15": 449.99,
         "2026-12-16": 449.99,
-        "2026-12-18": 449.99
+        "2026-12-18": 449.99,
+        "2026-12-19": 449.99
       },
       "low_price": 449.99,
       "ph_ean": "5902308240285",
-      "levering": "Uiterlijk 25 december in huis",
-      "levering_check": "2026-12-18",
-      "synced": "2026-12-18"
+      "levering": "Uiterlijk 28 december in huis",
+      "levering_check": "2026-12-19",
+      "synced": "2026-12-19"
     },
     {
       "brand": "ZIPRO",
@@ -332,14 +340,15 @@
         "2026-12-14": 198.99,
         "2026-12-15": 198.99,
         "2026-12-16": 198.99,
-        "2026-12-18": 198.99
+        "2026-12-18": 198.99,
+        "2026-12-19": 198.99
       },
       "low_price": 198.99,
       "ph_ean": "5905669153867",
-      "levering": "Uiterlijk 25 december in huis",
-      "levering_check": "2026-12-18",
+      "levering": "Uiterlijk 28 december in huis",
+      "levering_check": "2026-12-19",
       "rating": 4.0,
-      "synced": "2026-12-18"
+      "synced": "2026-12-19"
     },
     {
       "brand": "VirtuFit",
@@ -378,19 +387,20 @@
         "2026-12-14": 179.0,
         "2026-12-15": 179.0,
         "2026-12-16": 179.0,
-        "2026-12-18": 179.0
+        "2026-12-18": 179.0,
+        "2026-12-19": 179.0
       },
       "low_price": 179.0,
       "ph_ean": "8718591685507",
-      "levering": "Uiterlijk 22 december in huis",
-      "levering_check": "2026-12-18",
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-19",
       "rating": 4.2,
-      "synced": "2026-12-18"
+      "synced": "2026-12-19"
     },
     {
       "brand": "Tunturi",
       "name": "Cardio Fit B25 X Bike",
-      "price": 159.99,
+      "price": 151.99,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -424,14 +434,17 @@
         "2026-12-14": 159.99,
         "2026-12-15": 159.99,
         "2026-12-16": 159.99,
-        "2026-12-18": 159.99
+        "2026-12-18": 159.99,
+        "2026-12-19": 151.99
       },
-      "low_price": 159.99,
+      "low_price": 151.99,
       "ph_ean": "8717842028919",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-18",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-19",
       "rating": 4.3,
-      "synced": "2026-12-18"
+      "synced": "2026-12-19",
+      "prev_price": 159.99,
+      "prev_date": "2026-12-18"
     },
     {
       "brand": "FitBike",
@@ -470,14 +483,15 @@
         "2026-12-14": 119.0,
         "2026-12-15": 119.0,
         "2026-12-16": 119.0,
-        "2026-12-18": 119.0
+        "2026-12-18": 119.0,
+        "2026-12-19": 119.0
       },
       "low_price": 119.0,
       "ph_ean": "8718627098158",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, maandag in huis",
-      "levering_check": "2026-12-18",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-19",
       "rating": 4.4,
-      "synced": "2026-12-18"
+      "synced": "2026-12-19"
     }
   ],
   "guide": [

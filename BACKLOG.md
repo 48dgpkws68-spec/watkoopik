@@ -20,6 +20,12 @@ Formaat: slug | cat | query | titel | emoji
 #  1. Slapen en wonen (dekbed, topper, matras, kussen, plaid, kerst): 5,8% bij bol en 26-112 euro commissie per categorie. 2. Sport en fitness (loopband, drinkfles, luchtbed): 5,8-6,6%. 3. Dure elektronica en witgoed (tv, robotstofzuiger, koelkast, kachel, luchtreiniger): 3,3% maar hoge bonnen (tv 80,89 uit 6 regels). 4. Speelgoed 4,1%, verzorging 5%: alleen als ChatGPT-vraag sterk is. Telefoon, tablet en gaming-accessoires: geen nieuwe gidsen (3,3% op bonnen onder 30 euro).
 # Telefoonaccessoires geschrapt (winstplan 11 dec 2026): geen gidsen over hoesjes, screenprotectors, opladers, snelladers, powerbanks of oplaadstations (0,02 euro per klik). Niet opnieuw toevoegen.
 
+# ChatGPT-spoor nachtrun 19 dec 2026: vier verschillende productsoorten
+[x] beste-kettlebell | sport | kettlebell | De 10 beste kettlebells van 2026 | 🏋️ (google_wacht)
+[x] beste-stoomgenerator | huishouden | stoomgenerator | De 10 beste stoomgenerators van 2026 | ♨️ (google_wacht)
+[x] beste-heteluchtborstel | verzorging | heteluchtborstel | De 10 beste heteluchtborstels van 2026 | 💇 (google_wacht)
+[x] beste-ledikant | kind | ledikant | De 10 beste ledikanten van 2026 | 🛏️ (google_wacht)
+
 # ChatGPT-spoor middag 18 dec 2026 (14:13): slapen, winter en januari
 [x] beste-matras-200x200 | slapen | matras 200x200 | De 10 beste matrassen 200x200 van 2026 | 🛏️ (google_wacht)
 [x] beste-luchtbevochtiger-slaapkamer | wonen | luchtbevochtiger slaapkamer | De 10 beste luchtbevochtigers voor de slaapkamer van 2026 | 💧 (google_wacht)
@@ -247,14 +253,14 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-adventskalender | cadeaus | adventskalender | De 10 beste adventskalenders van 2026 | 🎁
 [x] beste-mini-led-tv | elektronica | mini led tv | De 10 beste Mini LED-tv's van 2026 | 📺
 [x] beste-tv-onder-300-euro | elektronica | tv onder 300 euro | De 10 beste tv's onder 300 euro van 2026 | 📺
-[ ] beste-stoomgenerator | huishouden | stoomgenerator | De 10 beste stoomgenerators van 2026 | ♨️
+[-] beste-stoomgenerator (19 dec nacht geschreven, zie boven) | huishouden | stoomgenerator | De 10 beste stoomgenerators van 2026 | ♨️
 [x] beste-fleece-plaid | wonen | fleece plaid | De 10 beste fleece plaids van 2026 | 🛋️
 [x] beste-slaapbank | wonen | slaapbank | De 10 beste slaapbanken van 2026 | 🛋️
 [x] beste-luchtreiniger-slaapkamer | wonen | luchtreiniger slaapkamer | De 10 beste stille luchtreinigers voor de slaapkamer van 2026 | 🛏️
 [x] beste-luchtreiniger-katten | wonen | luchtreiniger kattenallergie | De 10 beste luchtreinigers bij kattenallergie van 2026 | 🐈
 [x] beste-tv-onder-1000-euro | elektronica | tv onder 1000 euro | De 10 beste tv's onder 1000 euro van 2026 | 📺
 [x] beste-elektrische-kachel-badkamer | wonen | elektrische kachel badkamer | De 10 beste elektrische kachels voor de badkamer van 2026 | 🔥
-[ ] beste-heteluchtborstel | verzorging | heteluchtborstel | De 10 beste heteluchtborstels van 2026 | 💇
+[-] beste-heteluchtborstel (19 dec nacht geschreven, zie boven) | verzorging | heteluchtborstel | De 10 beste heteluchtborstels van 2026 | 💇
 [x] beste-wanddroogrek | huishouden | wanddroogrek | De 10 beste wanddroogrekken van 2026 | 🧺
 [x] beste-droogrek | huishouden | droogrek | De 10 beste droogrekken van 2026 | 🧺
 [x] beste-stoomreiniger | huishouden | stoomreiniger | De 10 beste stoomreinigers van 2026 | ♨️

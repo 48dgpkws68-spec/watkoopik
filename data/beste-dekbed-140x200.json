@@ -67,14 +67,15 @@
         "2026-12-14": 59.0,
         "2026-12-15": 59.0,
         "2026-12-16": 59.0,
-        "2026-12-18": 59.0
+        "2026-12-18": 59.0,
+        "2026-12-19": 59.0
       },
       "low_price": 39.0,
       "ph_ean": "8719425809922",
       "rating": 4.7,
-      "synced": "2026-12-18",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-18",
+      "synced": "2026-12-19",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-19",
       "prev_price": 39.0,
       "prev_date": "2026-12-13"
     },
@@ -113,13 +114,14 @@
       "ph": {
         "2026-12-15": 29.99,
         "2026-12-16": 29.99,
-        "2026-12-18": 29.99
+        "2026-12-18": 29.99,
+        "2026-12-19": 29.99
       },
       "low_price": 29.99,
       "ph_ean": "8721339407606",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-18",
-      "synced": "2026-12-18",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-19",
+      "synced": "2026-12-19",
       "rating": 4.8
     },
     {
@@ -167,16 +169,17 @@
         "2026-12-14": 179.0,
         "2026-12-15": 179.0,
         "2026-12-16": 179.0,
-        "2026-12-18": 179.0
+        "2026-12-18": 179.0,
+        "2026-12-19": 179.0
       },
       "low_price": 179.0,
       "ph_ean": "8720701885431",
       "rating": 4.7,
-      "synced": "2026-12-18",
+      "synced": "2026-12-19",
       "prev_price": 179.9,
       "prev_date": "2026-12-12",
-      "levering": "Uiterlijk 22 december in huis",
-      "levering_check": "2026-12-18"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2026-12-19"
     },
     {
       "brand": "Fabiola",
@@ -222,21 +225,22 @@
         "2026-12-14": 99.0,
         "2026-12-15": 99.0,
         "2026-12-16": 99.0,
-        "2026-12-18": 99.0
+        "2026-12-18": 99.0,
+        "2026-12-19": 99.0
       },
       "low_price": 79.95,
       "ph_ean": "8720618169693",
       "rating": 4.7,
-      "synced": "2026-12-18",
-      "levering": "Op voorraad. Voor 15:30 uur besteld, morgen in huis",
-      "levering_check": "2026-12-18",
+      "synced": "2026-12-19",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-19",
       "prev_price": 79.95,
       "prev_date": "2026-12-13"
     },
     {
       "brand": "Polydaun",
       "name": "Liv 4-Seizoenen Dekbed 140x200",
-      "price": 129.95,
+      "price": 128.8,
       "ean": "8717874001737",
       "score": 8.9,
       "label": null,
@@ -277,16 +281,17 @@
         "2026-12-14": 129.03,
         "2026-12-15": 129.95,
         "2026-12-16": 129.95,
-        "2026-12-18": 129.95
+        "2026-12-18": 129.95,
+        "2026-12-19": 128.8
       },
       "low_price": 128.0,
       "ph_ean": "8717874001737",
       "rating": 4.7,
-      "synced": "2026-12-18",
-      "prev_price": 129.03,
-      "prev_date": "2026-12-14",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-18"
+      "synced": "2026-12-19",
+      "prev_price": 129.95,
+      "prev_date": "2026-12-18",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-19"
     },
     {
       "brand": "Terschellinger",
@@ -332,21 +337,22 @@
         "2026-12-14": 129.0,
         "2026-12-15": 129.0,
         "2026-12-16": 129.0,
-        "2026-12-18": 129.0
+        "2026-12-18": 129.0,
+        "2026-12-19": 129.0
       },
       "low_price": 105.0,
       "ph_ean": "8720256479390",
       "rating": 4.7,
-      "synced": "2026-12-18",
-      "levering": "Op voorraad. Voor 15:30 uur besteld, morgen in huis",
-      "levering_check": "2026-12-18",
+      "synced": "2026-12-19",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-19",
       "prev_price": 105.0,
       "prev_date": "2026-12-13"
     },
     {
       "brand": "Texels Comfort",
       "name": "Luxe 4-Seizoenen Wollen Dekbed 140x200",
-      "price": 89.95,
+      "price": 83.77,
       "ean": "8721067012004",
       "score": 8.7,
       "label": null,
@@ -387,14 +393,17 @@
         "2026-12-14": 89.95,
         "2026-12-15": 89.95,
         "2026-12-16": 89.95,
-        "2026-12-18": 89.95
+        "2026-12-18": 89.95,
+        "2026-12-19": 83.77
       },
-      "low_price": 89.95,
+      "low_price": 83.77,
       "ph_ean": "8721067012004",
       "rating": 5.0,
-      "synced": "2026-12-18",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-18"
+      "synced": "2026-12-19",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-19",
+      "prev_price": 89.95,
+      "prev_date": "2026-12-18"
     },
     {
       "brand": "Terschellinger",
@@ -433,21 +442,22 @@
         "2026-12-14": 89.0,
         "2026-12-15": 89.0,
         "2026-12-16": 89.0,
-        "2026-12-18": 89.0
+        "2026-12-18": 89.0,
+        "2026-12-19": 89.0
       },
       "low_price": 72.95,
       "ph_ean": "8720256479468",
       "rating": 4.7,
-      "synced": "2026-12-18",
-      "levering": "Op voorraad. Voor 15:30 uur besteld, morgen in huis",
-      "levering_check": "2026-12-18",
+      "synced": "2026-12-19",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-19",
       "prev_price": 72.95,
       "prev_date": "2026-12-13"
     },
     {
       "brand": "Slaapspeciaal",
       "name": "Essential White All Year Dekbed 140x200",
-      "price": 34.95,
+      "price": 29.82,
       "ean": "8719425800172",
       "score": 8.3,
       "label": null,
@@ -488,16 +498,17 @@
         "2026-12-14": 34.95,
         "2026-12-15": 34.95,
         "2026-12-16": 34.95,
-        "2026-12-18": 34.95
+        "2026-12-18": 34.95,
+        "2026-12-19": 29.82
       },
-      "low_price": 30.58,
+      "low_price": 29.82,
       "ph_ean": "8719425800172",
       "rating": 4.7,
-      "synced": "2026-12-18",
-      "prev_price": 30.58,
-      "prev_date": "2026-12-13",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-18"
+      "synced": "2026-12-19",
+      "prev_price": 34.95,
+      "prev_date": "2026-12-18",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-19"
     },
     {
       "brand": "Bafra",
@@ -543,14 +554,15 @@
         "2026-12-14": 19.99,
         "2026-12-15": 19.99,
         "2026-12-16": 19.99,
-        "2026-12-18": 19.99
+        "2026-12-18": 19.99,
+        "2026-12-19": 19.99
       },
       "low_price": 19.99,
       "ph_ean": "8721161251002",
       "rating": 4.6,
-      "synced": "2026-12-18",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-18"
+      "synced": "2026-12-19",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-19"
     }
   ],
   "guide": [

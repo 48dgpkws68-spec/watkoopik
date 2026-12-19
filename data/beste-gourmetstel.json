@@ -28,7 +28,7 @@
       "price": 84.99,
       "score": 9.4,
       "label": "Beste keuze",
-      "reviews": "bol-score 4,8 van 5",
+      "reviews": "bol-score 4,6 van 5",
       "oneliner": "Stijlvol gourmetstel van beukenhout en staal voor acht man.",
       "specs": {
         "Personen": "8",
@@ -56,14 +56,15 @@
       "ph": {
         "2026-12-15": 79.99,
         "2026-12-16": 79.99,
-        "2026-12-18": 84.99
+        "2026-12-18": 84.99,
+        "2026-12-19": 84.99
       },
       "low_price": 79.99,
       "ph_ean": "8713638060750",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-18",
-      "rating": 4.8,
-      "synced": "2026-12-18",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-19",
+      "rating": 4.6,
+      "synced": "2026-12-19",
       "prev_price": 79.99,
       "prev_date": "2026-12-16"
     },
@@ -101,14 +102,15 @@
       "ph": {
         "2026-12-15": 85.99,
         "2026-12-16": 85.99,
-        "2026-12-18": 85.99
+        "2026-12-18": 85.99,
+        "2026-12-19": 85.99
       },
       "low_price": 85.99,
       "ph_ean": "8713016072351",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-18",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-19",
       "rating": 4.8,
-      "synced": "2026-12-18"
+      "synced": "2026-12-19"
     },
     {
       "brand": "Bourgini",
@@ -144,19 +146,20 @@
       "ph": {
         "2026-12-15": 189.99,
         "2026-12-16": 189.99,
-        "2026-12-18": 189.99
+        "2026-12-18": 189.99,
+        "2026-12-19": 189.99
       },
       "low_price": 189.99,
       "ph_ean": "8721154800668",
-      "levering": "Uiterlijk 21 december in huis",
-      "levering_check": "2026-12-18",
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-19",
       "rating": 4.7,
-      "synced": "2026-12-18"
+      "synced": "2026-12-19"
     },
     {
       "brand": "Bourgini",
       "name": "Gourmette Raclette Pure 8 personen",
-      "price": 49.99,
+      "price": 46.99,
       "score": 9.0,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,6 van 5",
@@ -187,14 +190,17 @@
       "ph": {
         "2026-12-15": 49.99,
         "2026-12-16": 49.99,
-        "2026-12-18": 49.99
+        "2026-12-18": 49.99,
+        "2026-12-19": 46.99
       },
-      "low_price": 49.99,
+      "low_price": 46.99,
       "ph_ean": "8719979276591",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-18",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-19",
       "rating": 4.6,
-      "synced": "2026-12-18"
+      "synced": "2026-12-19",
+      "prev_price": 49.99,
+      "prev_date": "2026-12-18"
     },
     {
       "brand": "Princess",
@@ -230,14 +236,15 @@
       "ph": {
         "2026-12-15": 41.49,
         "2026-12-16": 41.49,
-        "2026-12-18": 41.49
+        "2026-12-18": 41.49,
+        "2026-12-19": 41.49
       },
       "low_price": 41.49,
       "ph_ean": "8711658533636",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-18",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-19",
       "rating": 4.5,
-      "synced": "2026-12-18"
+      "synced": "2026-12-19"
     },
     {
       "brand": "Princess",
@@ -273,19 +280,20 @@
       "ph": {
         "2026-12-15": 46.99,
         "2026-12-16": 46.99,
-        "2026-12-18": 46.99
+        "2026-12-18": 46.99,
+        "2026-12-19": 46.99
       },
       "low_price": 46.99,
       "ph_ean": "8712836970618",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-18",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-19",
       "rating": 4.5,
-      "synced": "2026-12-18"
+      "synced": "2026-12-19"
     },
     {
       "brand": "COOK-IT",
       "name": "Gourmetstel met afzuiging 8 personen",
-      "price": 84.99,
+      "price": 86.99,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,4 van 5",
@@ -316,14 +324,17 @@
       "ph": {
         "2026-12-15": 84.99,
         "2026-12-16": 84.99,
-        "2026-12-18": 84.99
+        "2026-12-18": 84.99,
+        "2026-12-19": 86.99
       },
       "low_price": 84.99,
       "ph_ean": "8721352840541",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-18",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-19",
       "rating": 4.4,
-      "synced": "2026-12-18"
+      "synced": "2026-12-19",
+      "prev_price": 84.99,
+      "prev_date": "2026-12-18"
     },
     {
       "brand": "Tristar",
@@ -359,14 +370,15 @@
       "ph": {
         "2026-12-15": 45.99,
         "2026-12-16": 45.99,
-        "2026-12-18": 45.99
+        "2026-12-18": 45.99,
+        "2026-12-19": 45.99
       },
       "low_price": 45.99,
       "ph_ean": "8711658533223",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-18",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-19",
       "rating": 4.0,
-      "synced": "2026-12-18"
+      "synced": "2026-12-19"
     },
     {
       "brand": "Princess",
@@ -402,14 +414,15 @@
       "ph": {
         "2026-12-15": 32.99,
         "2026-12-16": 32.99,
-        "2026-12-18": 32.99
+        "2026-12-18": 32.99,
+        "2026-12-19": 32.99
       },
       "low_price": 32.99,
       "ph_ean": "8712836320802",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-18",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-19",
       "rating": 4.5,
-      "synced": "2026-12-18"
+      "synced": "2026-12-19"
     },
     {
       "brand": "GreenPan",
@@ -445,14 +458,15 @@
       "ph": {
         "2026-12-15": 89.9,
         "2026-12-16": 89.9,
-        "2026-12-18": 82.9
+        "2026-12-18": 82.9,
+        "2026-12-19": 82.9
       },
       "low_price": 82.9,
       "ph_ean": "4894871031401",
-      "levering": "Uiterlijk 22 december in huis",
-      "levering_check": "2026-12-18",
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-19",
       "rating": 4.5,
-      "synced": "2026-12-18",
+      "synced": "2026-12-19",
       "prev_price": 89.9,
       "prev_date": "2026-12-16"
     }
