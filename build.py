@@ -288,7 +288,7 @@ def bol_link(p):
 # Verdeling vast op slug (md5 even = "prijs", oneven = "controle"); alleen op gidspagina-plekken, Umami-eigenschap "variant".
 AB_PLEKKEN = ("kaart", "podium", "tabel", "eindoordeel", "sticky")
 # 19 nov 2026: E10 verloren (prijs 0,486 tegen controle 0,564 kliks per gidsbezoeker), alle gidsen terug naar de controleknop.
-PODIUM_PRIJS_AAN = True
+PODIUM_PRIJS_AAN = False  # E59 verloren 19 dec 2026
 def ab_variant(slug):
     return "controle"
 def shop_a(p, g, cls="btn btn-buy magnet", plek="kaart"):
