@@ -25,7 +25,7 @@
     {
       "brand": "Black Box Trees",
       "name": "Charlton smal 215 cm met LED",
-      "price": 80.0,
+      "price": 75.3,
       "score": 9.3,
       "label": "Beste keuze",
       "oneliner": "Ruim twee meter hoog en maar 56 cm breed, met timer en dimmer.",
@@ -57,16 +57,17 @@
       "ph": {
         "2026-12-15": 74.16,
         "2026-12-16": 74.16,
-        "2026-12-18": 80.0
+        "2026-12-18": 80.0,
+        "2026-12-19": 75.3
       },
       "low_price": 74.16,
       "ph_ean": "8720967840274",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-18",
-      "synced": "2026-12-18",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-19",
+      "synced": "2026-12-19",
       "rating": 4.5,
-      "prev_price": 74.16,
-      "prev_date": "2026-12-16"
+      "prev_price": 80.0,
+      "prev_date": "2026-12-18"
     },
     {
       "brand": "XMS-Trees",
@@ -104,13 +105,14 @@
       "ph": {
         "2026-12-15": 160.95,
         "2026-12-16": 160.95,
-        "2026-12-18": 160.95
+        "2026-12-18": 160.95,
+        "2026-12-19": 160.95
       },
       "low_price": 160.95,
       "ph_ean": "8721325475091",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-18",
-      "synced": "2026-12-18"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-19",
+      "synced": "2026-12-19"
     },
     {
       "brand": "Kerstboom",
@@ -148,13 +150,14 @@
       "ph": {
         "2026-12-15": 84.9,
         "2026-12-16": 79.99,
-        "2026-12-18": 79.99
+        "2026-12-18": 79.99,
+        "2026-12-19": 79.99
       },
       "low_price": 79.99,
       "ph_ean": "8720955365109",
-      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-18",
-      "synced": "2026-12-18",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-19",
+      "synced": "2026-12-19",
       "rating": 4.4,
       "prev_price": 84.9,
       "prev_date": "2026-12-15"
@@ -162,7 +165,7 @@
     {
       "brand": "HOOMstyle",
       "name": "Excellent Slim Led 210 cm",
-      "price": 170.0,
+      "price": 165.0,
       "score": 8.8,
       "label": null,
       "oneliner": "Volle boom van 210 cm en 121 cm breed met 300 ingebouwde leds.",
@@ -194,16 +197,17 @@
       "ph": {
         "2026-12-15": 239.0,
         "2026-12-16": 239.0,
-        "2026-12-18": 170.0
+        "2026-12-18": 170.0,
+        "2026-12-19": 165.0
       },
-      "low_price": 170.0,
+      "low_price": 165.0,
       "ph_ean": "8720955641609",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-18",
-      "synced": "2026-12-18",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-19",
+      "synced": "2026-12-19",
       "rating": 5.0,
-      "prev_price": 239.0,
-      "prev_date": "2026-12-16"
+      "prev_price": 170.0,
+      "prev_date": "2026-12-18"
     },
     {
       "brand": "Black Box Trees",
@@ -242,14 +246,15 @@
         "2026-12-14": 93.95,
         "2026-12-15": 88.95,
         "2026-12-16": 88.95,
-        "2026-12-18": 83.95
+        "2026-12-18": 83.95,
+        "2026-12-19": 83.95
       },
       "low_price": 83.95,
       "ph_ean": "8720983084706",
       "rating": 4.2,
-      "synced": "2026-12-18",
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-18",
+      "synced": "2026-12-19",
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-19",
       "prev_price": 88.95,
       "prev_date": "2026-12-16"
     },
@@ -259,7 +264,7 @@
       "price": 149.0,
       "score": 8.5,
       "label": null,
-      "reviews": "bol-score 4,0 van 5",
+      "reviews": "bol-score 4,2 van 5",
       "oneliner": "Slanke boom met scharnierconstructie en 180 lampjes.",
       "specs": {
         "Hoogte": "zie bol",
@@ -298,14 +303,15 @@
         "2026-12-14": 149.0,
         "2026-12-15": 149.0,
         "2026-12-16": 149.0,
-        "2026-12-18": 149.0
+        "2026-12-18": 149.0,
+        "2026-12-19": 149.0
       },
       "low_price": 149.0,
       "ph_ean": "8718861279825",
-      "rating": 4.0,
-      "synced": "2026-12-18",
-      "levering": "Uiterlijk 22 december in huis",
-      "levering_check": "2026-12-18",
+      "rating": 4.2,
+      "synced": "2026-12-19",
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-19",
       "prev_price": 153.99,
       "prev_date": "2026-12-12"
     },
@@ -346,19 +352,20 @@
         "2026-12-14": 69.99,
         "2026-12-15": 69.99,
         "2026-12-16": 69.99,
-        "2026-12-18": 69.99
+        "2026-12-18": 69.99,
+        "2026-12-19": 69.99
       },
       "low_price": 69.99,
       "ph_ean": "0602226069931",
-      "levering": "Uiterlijk 30 december in huis",
-      "levering_check": "2026-12-18",
+      "levering": "Uiterlijk 31 december in huis",
+      "levering_check": "2026-12-19",
       "rating": 3.5,
-      "synced": "2026-12-18"
+      "synced": "2026-12-19"
     },
     {
       "brand": "Costway",
       "name": "Smalle kunstkerstboom 225 cm met 350 LED en sneeuw",
-      "price": 79.99,
+      "price": 72.99,
       "score": 8.1,
       "label": null,
       "reviews": "bol-score 3,5 van 5",
@@ -400,16 +407,17 @@
         "2026-12-14": 80.0,
         "2026-12-15": 80.0,
         "2026-12-16": 80.0,
-        "2026-12-18": 79.99
+        "2026-12-18": 79.99,
+        "2026-12-19": 72.99
       },
-      "low_price": 79.99,
+      "low_price": 72.99,
       "ph_ean": "0015706651173",
       "rating": 3.5,
-      "synced": "2026-12-18",
-      "prev_price": 80.0,
-      "prev_date": "2026-12-16",
-      "levering": "Uiterlijk 22 december in huis",
-      "levering_check": "2026-12-18"
+      "synced": "2026-12-19",
+      "prev_price": 79.99,
+      "prev_date": "2026-12-18",
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-19"
     },
     {
       "brand": "Costway",
@@ -451,13 +459,14 @@
         "2026-12-14": 70.46,
         "2026-12-15": 70.46,
         "2026-12-16": 70.46,
-        "2026-12-18": 70.46
+        "2026-12-18": 70.46,
+        "2026-12-19": 70.46
       },
       "low_price": 70.46,
       "rating": 3.5,
-      "synced": "2026-12-18",
-      "levering": "Uiterlijk 25 december in huis",
-      "levering_check": "2026-12-18"
+      "synced": "2026-12-19",
+      "levering": "Uiterlijk 28 december in huis",
+      "levering_check": "2026-12-19"
     },
     {
       "brand": "Costway",
@@ -504,14 +513,15 @@
         "2026-12-14": 49.99,
         "2026-12-15": 49.99,
         "2026-12-16": 49.99,
-        "2026-12-18": 45.99
+        "2026-12-18": 45.99,
+        "2026-12-19": 45.99
       },
       "low_price": 45.99,
       "ph_ean": "0015706651159",
       "rating": 3.5,
-      "synced": "2026-12-18",
-      "levering": "Uiterlijk 22 december in huis",
-      "levering_check": "2026-12-18",
+      "synced": "2026-12-19",
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-19",
       "prev_price": 49.99,
       "prev_date": "2026-12-16"
     }

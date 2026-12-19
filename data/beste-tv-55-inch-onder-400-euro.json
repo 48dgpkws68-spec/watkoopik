@@ -164,14 +164,15 @@
         "2026-12-14": 379.99,
         "2026-12-15": 379.99,
         "2026-12-16": 379.99,
-        "2026-12-18": 379.99
+        "2026-12-18": 379.99,
+        "2026-12-19": 379.99
       },
       "low_price": 379.99,
       "ph_ean": "3700638501906",
       "rating": 4.7,
-      "synced": "2026-12-18",
-      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-18"
+      "synced": "2026-12-19",
+      "levering": "Op voorraad. Nu besteld, maandag 21 december in huis",
+      "levering_check": "2026-12-19"
     },
     {
       "brand": "Horizon",
@@ -226,21 +227,22 @@
         "2026-12-14": 399.0,
         "2026-12-15": 399.0,
         "2026-12-16": 399.0,
-        "2026-12-18": 399.0
+        "2026-12-18": 399.0,
+        "2026-12-19": 399.0
       },
       "low_price": 389.1,
       "ph_ean": "5949494027795",
       "rating": 5.0,
-      "synced": "2026-12-18",
+      "synced": "2026-12-19",
       "prev_price": 389.1,
       "prev_date": "2026-11-30",
-      "levering": "Op voorraad. Voor 22:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-18"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-19"
     },
     {
       "brand": "TuTu",
       "name": "TUQ55UN1",
-      "price": 319.99,
+      "price": 289.0,
       "score": 8.6,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,0 van 5",
@@ -290,16 +292,17 @@
         "2026-12-14": 319.99,
         "2026-12-15": 319.99,
         "2026-12-16": 319.99,
-        "2026-12-18": 319.99
+        "2026-12-18": 319.99,
+        "2026-12-19": 289.0
       },
-      "low_price": 311.0,
+      "low_price": 289.0,
       "ph_ean": "6940017325496",
       "rating": 4.0,
-      "synced": "2026-12-18",
-      "prev_price": 311.0,
-      "prev_date": "2026-11-30",
-      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-18"
+      "synced": "2026-12-19",
+      "prev_price": 319.99,
+      "prev_date": "2026-12-18",
+      "levering": "Uiterlijk 23 december in huis",
+      "levering_check": "2026-12-19"
     },
     {
       "brand": "Samsung",
@@ -339,9 +342,9 @@
       },
       "low_price": 389.0,
       "ph_ean": "8806097977674",
-      "synced": "2026-12-18",
+      "synced": "2026-12-19",
       "levering": "",
-      "levering_check": "2026-12-18"
+      "levering_check": "2026-12-19"
     },
     {
       "brand": "Salora",
@@ -391,14 +394,15 @@
         "2026-12-14": 389.0,
         "2026-12-15": 389.0,
         "2026-12-16": 389.0,
-        "2026-12-18": 389.0
+        "2026-12-18": 389.0,
+        "2026-12-19": 389.0
       },
       "low_price": 389.0,
       "ph_ean": "8720085002509",
       "rating": 4.3,
-      "synced": "2026-12-18",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-18"
+      "synced": "2026-12-19",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-19"
     },
     {
       "brand": "Philips",
@@ -406,7 +410,7 @@
       "price": 399.0,
       "score": 8.3,
       "label": null,
-      "reviews": "bol-score 3,7 van 5",
+      "reviews": "bol-score 5,0 van 5",
       "oneliner": "Groot merk onder 400 euro, met HDR10+ en VRR.",
       "specs": {
         "Paneel": "Led (direct-led)",
@@ -436,14 +440,15 @@
       "image": "https://media.s-bol.com/mopw7J28RQZr/jqW15R5/550x251.jpg",
       "ph": {
         "2026-12-16": 399.0,
-        "2026-12-18": 399.0
+        "2026-12-18": 399.0,
+        "2026-12-19": 399.0
       },
       "low_price": 399.0,
       "ph_ean": "8718863051627",
-      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-18",
-      "rating": 3.7,
-      "synced": "2026-12-18"
+      "levering": "Op voorraad. Nu besteld, maandag 21 december in huis",
+      "levering_check": "2026-12-19",
+      "rating": 5.0,
+      "synced": "2026-12-19"
     }
   ],
   "wissels": [

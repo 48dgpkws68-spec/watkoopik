@@ -22,7 +22,7 @@
     {
       "brand": "Apple",
       "name": "MacBook Air 13 inch M5 (2026) 16 GB 512 GB",
-      "price": 1285.0,
+      "price": 1299.0,
       "score": 9.3,
       "label": "Beste keuze",
       "reviews": "bol-score 4,8 van 5",
@@ -79,15 +79,16 @@
         "2026-12-14": 1299.0,
         "2026-12-15": 1289.0,
         "2026-12-16": 1289.0,
-        "2026-12-18": 1285.0
+        "2026-12-18": 1285.0,
+        "2026-12-19": 1299.0
       },
       "low_price": 1235.0,
       "ph_ean": "0195950687408",
-      "synced": "2026-12-18",
-      "prev_price": 1289.0,
-      "prev_date": "2026-12-16",
-      "levering": "Op voorraad. Voor 21:00 uur besteld, maandag in huis",
-      "levering_check": "2026-12-18"
+      "synced": "2026-12-19",
+      "prev_price": 1285.0,
+      "prev_date": "2026-12-18",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-19"
     },
     {
       "brand": "Lenovo",
@@ -120,9 +121,8 @@
       "bol_title": "Lenovo ThinkPad E14 Gen 7 (Intel) - Zakelijke Laptop - 14 inch - Core Ultra 5 - 16GB/512GB - Windows 11 Pro",
       "url": "https://www.bol.com/nl/nl/p/lenovo-thinkpad-e14-gen-7-zakelijke-laptop-14-inch-core-ultra-5-16gb-512gb-windows-11-pro/9300000259641193/",
       "image": "https://media.s-bol.com/YG5EkE4OyKMK/Q0O34x9/550x385.jpg",
-      "synced": "2026-12-18",
+      "synced": "2026-12-19",
       "ph": {
-        "2026-10-19": 1149.0,
         "2026-10-20": 1149.0,
         "2026-10-21": 1149.0,
         "2026-10-23": 1299.0,
@@ -179,20 +179,21 @@
         "2026-12-14": 1499.0,
         "2026-12-15": 1499.0,
         "2026-12-16": 1499.0,
-        "2026-12-18": 1499.0
+        "2026-12-18": 1499.0,
+        "2026-12-19": 1499.0
       },
       "low_price": 1149.0,
       "prev_price": 1299.0,
       "prev_date": "2026-10-29",
       "ph_ean": "0198156941664",
       "rating": 5.0,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-18"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-19"
     },
     {
       "brand": "Lenovo",
       "name": "ThinkBook 14 G8 IRL Core 5 210H 16 GB 512 GB",
-      "price": 839.0,
+      "price": 879.0,
       "score": 8.8,
       "label": "Beste prijs-kwaliteit",
       "reviews": "",
@@ -245,17 +246,20 @@
         "2026-12-14": 839.0,
         "2026-12-15": 839.0,
         "2026-12-16": 839.0,
-        "2026-12-18": 839.0
+        "2026-12-18": 839.0,
+        "2026-12-19": 879.0
       },
       "low_price": 839.0,
-      "synced": "2026-12-18",
-      "levering": "Op voorraad. Voor 16:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-18"
+      "synced": "2026-12-19",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-19",
+      "prev_price": 839.0,
+      "prev_date": "2026-12-18"
     },
     {
       "brand": "Microsoft",
       "name": "Surface Laptop 7 13,8 inch Core Ultra 5 236V 16 GB 256 GB",
-      "price": 1601.66,
+      "price": 1657.95,
       "score": 8.9,
       "label": null,
       "reviews": "",
@@ -284,7 +288,7 @@
       "bol_title": "Microsoft Surface Laptop 7 Copilot+ PC Intel Core Ultra 5 236V 35 cm (13.8\") Touchscreen 16 GB LPDDR5x-SDRAM 256 GB SSD Wi-Fi 7 (802.11be) Windows 11 Pro Zwart",
       "url": "https://www.bol.com/nl/nl/p/microsoft-surface-laptop-7-intel-core-ultra-5-236v-35-cm-touchscreen-16-gb-lpddr5x-sdram-256-gb-ssd-wi-fi-7-windows-11-pro-zwart/9300000224609804/",
       "image": "https://media.s-bol.com/vG5Gpj82zM70/K85OoJz/550x378.jpg",
-      "synced": "2026-12-18",
+      "synced": "2026-12-19",
       "ph": {
         "2026-10-24": 1643.22,
         "2026-10-25": 1643.22,
@@ -339,14 +343,15 @@
         "2026-12-14": 1649.25,
         "2026-12-15": 1565.92,
         "2026-12-16": 1410.29,
-        "2026-12-18": 1601.66
+        "2026-12-18": 1601.66,
+        "2026-12-19": 1657.95
       },
       "low_price": 1410.29,
-      "prev_price": 1410.29,
-      "prev_date": "2026-12-16",
+      "prev_price": 1601.66,
+      "prev_date": "2026-12-18",
       "ph_ean": "0196388464180",
-      "levering": "Op voorraad. Voor 22:30 uur besteld, morgen in huis",
-      "levering_check": "2026-12-18"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-19"
     },
     {
       "brand": "Lenovo",
@@ -379,7 +384,7 @@
       "bol_title": "Lenovo ThinkPad T14 Gen 6 (Intel) Copilot+ PC Intel Core Ultra 5 226V Laptop 35,6 cm (14\") WUXGA 16 GB LPDDR5x-SDRAM 512 GB SSD Wi-Fi 7 (802.11be) Windows 11 Pro Zwart Engels",
       "url": "https://www.bol.com/nl/nl/p/lenovo-thinkpad-t14-gen-6-copilot-pc-intel-core-ultra-5-226v-laptop-35-6-cm-wuxga-16-gb-lpddr5x-sdram-512-gb-ssd-wi-fi-7-windows-11-pro-engels-zwart/9300000251805813/",
       "image": "https://media.s-bol.com/Mr3r2rPkX9wA/oQ2pjM3/550x451.jpg",
-      "synced": "2026-12-18",
+      "synced": "2026-12-19",
       "ph": {
         "2026-10-19": 1749.95,
         "2026-10-20": 1749.95,
@@ -444,8 +449,8 @@
       "prev_price": 1724.99,
       "prev_date": "2026-12-08",
       "ph_ean": "0199273947980",
-      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-18"
+      "levering": "",
+      "levering_check": "2026-12-19"
     },
     {
       "brand": "HP",
@@ -526,21 +531,22 @@
         "2026-12-14": 1199.0,
         "2026-12-15": 1059.0,
         "2026-12-16": 1059.0,
-        "2026-12-18": 1199.0
+        "2026-12-18": 1199.0,
+        "2026-12-19": 1199.0
       },
       "low_price": 974.0,
-      "synced": "2026-12-18",
+      "synced": "2026-12-19",
       "prev_price": 1059.0,
       "prev_date": "2026-12-16",
       "ph_ean": "0199485111728",
       "rating": 4.9,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-18"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-19"
     },
     {
       "brand": "ASUS",
       "name": "Zenbook A14 UX3407QA-QD479W Snapdragon X 16 GB 512 GB",
-      "price": 899.0,
+      "price": 895.0,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -568,9 +574,8 @@
       "bol_title": "ASUS Zenbook A14 UX3407QA-QD479W - Copilot+ Laptop - 14 inch - Snapdragon X - 16GB/512GB",
       "url": "https://www.bol.com/nl/nl/p/asus-zenbook-a14-ux3407qa-qd479w-copilot-laptop-14-inch-snapdragon-x-16gb-512gb/9300000275890881/",
       "image": "https://media.s-bol.com/p0XojJN821WX/mQ7Gmyp/550x346.jpg",
-      "synced": "2026-12-18",
+      "synced": "2026-12-19",
       "ph": {
-        "2026-10-19": 1125.01,
         "2026-10-20": 1125.01,
         "2026-10-21": 1125.01,
         "2026-10-23": 1125.01,
@@ -626,15 +631,16 @@
         "2026-12-14": 899.0,
         "2026-12-15": 899.0,
         "2026-12-16": 899.0,
-        "2026-12-18": 899.0
+        "2026-12-18": 899.0,
+        "2026-12-19": 895.0
       },
-      "low_price": 899.0,
-      "prev_price": 969.0,
-      "prev_date": "2026-12-08",
+      "low_price": 895.0,
+      "prev_price": 899.0,
+      "prev_date": "2026-12-18",
       "ph_ean": "4711636506687",
       "rating": 5.0,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-18"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-19"
     },
     {
       "brand": "HP",
@@ -710,15 +716,16 @@
         "2026-12-14": 1258.47,
         "2026-12-15": 1281.44,
         "2026-12-16": 1246.42,
-        "2026-12-18": 1253.98
+        "2026-12-18": 1253.98,
+        "2026-12-19": 1253.98
       },
       "low_price": 1049.0,
-      "synced": "2026-12-18",
+      "synced": "2026-12-19",
       "prev_price": 1246.42,
       "prev_date": "2026-12-16",
       "ph_ean": "0199642758858",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-18"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-19"
     },
     {
       "brand": "Lenovo",
@@ -752,7 +759,7 @@
       "bol_title": "Lenovo IdeaPad Slim 5 16AKP10 - Laptop - 16 inch WUXGA - AMD Ryzen AI 5 330 - 16GB/512GB",
       "url": "https://www.bol.com/nl/nl/p/lenovo-ideapad-slim-5-16akp10-laptop-16-inch-wuxga-amd-ryzen-ai-5-330-16gb-512gb/9300000263613481/",
       "image": "https://media.s-bol.com/Ow3wxz4NW79L/Q0WZvZG/550x462.jpg",
-      "synced": "2026-12-18",
+      "synced": "2026-12-19",
       "ph": {
         "2026-10-24": 949.0,
         "2026-10-25": 949.0,
@@ -807,15 +814,16 @@
         "2026-12-14": 799.0,
         "2026-12-15": 799.0,
         "2026-12-16": 799.0,
-        "2026-12-18": 799.0
+        "2026-12-18": 799.0,
+        "2026-12-19": 799.0
       },
       "low_price": 799.0,
       "prev_price": 899.0,
       "prev_date": "2026-12-11",
       "ph_ean": "0199275385353",
       "rating": 5.0,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-18"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-19"
     },
     {
       "brand": "Lenovo",
@@ -848,9 +856,8 @@
       "bol_title": "Lenovo Yoga Slim 7 14ILL10 - Creator Laptop - 14 inch - Copilot+ - Core Ultra 7 - 16GB/512GB",
       "url": "https://www.bol.com/nl/nl/p/lenovo-yoga-slim-7-14ill10-copilot-pc-intel-core-ultra-7-256v-laptop-35-6-cm-wuxga-16-gb-lpddr5x-sdram-512-gb-ssd-wi-fi-7-windows-11-home-engels-grijs/9300000273842434/",
       "image": "https://media.s-bol.com/oqV2J332WgnY/4RL7M7k/550x357.jpg",
-      "synced": "2026-12-18",
+      "synced": "2026-12-19",
       "ph": {
-        "2026-10-19": 1249.0,
         "2026-10-20": 1249.0,
         "2026-10-21": 1249.0,
         "2026-10-23": 1249.0,
@@ -907,14 +914,15 @@
         "2026-12-14": 1249.0,
         "2026-12-15": 1179.0,
         "2026-12-16": 1179.0,
-        "2026-12-18": 1249.0
+        "2026-12-18": 1249.0,
+        "2026-12-19": 1249.0
       },
       "low_price": 1149.0,
       "prev_price": 1179.0,
       "prev_date": "2026-12-16",
       "ph_ean": "0199275444869",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-18"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-19"
     }
   ],
   "guide": [
