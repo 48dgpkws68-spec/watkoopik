@@ -800,3 +800,11 @@ Elke avond kiest de verbeterronde 1 tot 3 verbeteringen op basis van Umami, Sear
 - Social: niet gecontroleerd deze ronde.
 - Idee voor later: 30 resterende claims met vergelijkende zinnen ("de laagste in deze lijst") met de hand; Prijsgrens 5 nalopen; vanaf 20 dec C1 januari-gidsen.
 - Voor Nick: niets.
+
+## 2026-12-19 (avond)
+- Signalen: Umami en Search Console niet opgehaald (lokaal gewerkt, geen browser); bol-cijfers: niet automatisch beschikbaar.
+- Signalen: build OK (514 gidsen, 5117 producten), check_links 0 fout in 4097 partnerlinks, Prijsgrens 5 naar 4, Reviewclaims 33.
+- Gedaan: beste-gaming-stoel-onder-200-euro nr. 6 Genesis Nitro 660 (6 van 25 dagen boven 200, nu 200,19) vervangen door SENSE7 Devon met voetensteun (99,95, bol-score 4,0), FAQ en koopadvies bijgewerkt, regel in wissels. Verwacht: gids klopt weer met zijn titel.
+- Social: niet gecontroleerd deze ronde.
+- Idee voor later: vanaf 20 dec C1 januari-gidsen (4 per ronde); Prijsgrens 4 (kerstboom, oled, smartphone, stoomreiniger) zijn 1 of 2 dagen boven, laten staan; 53 losse bedragen in kies.
+- Voor Nick: niets.
