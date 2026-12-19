@@ -2125,7 +2125,7 @@
     "paar": true
    }
   ],
-  "_tot": "219f7b9843f6b9191386c39a44664d5eec12fdce",
+  "_tot": "62534933e841ad1d2e15c60e2aca0fbacfeb84cf",
   "_ps": [
    {
     "brand": "Dimplex",
@@ -2695,9 +2695,39 @@
     "in": "Stove Industry MARINA 6",
     "plek": 5,
     "paar": true
+   },
+   {
+    "d": "2026-12-19",
+    "t": "vervangen",
+    "uit": "THUNDER Karmen 9 kW rood",
+    "in": "Qlima Fiorina 90 S-line Grey",
+    "plek": 6,
+    "paar": true,
+    "waarom": "niet meer leverbaar bij bol",
+    "bron": "data"
+   },
+   {
+    "d": "2026-12-19",
+    "t": "vervangen",
+    "uit": "THUNDER Leyla 6 kW",
+    "in": "Livn Skomo 6",
+    "plek": 7,
+    "paar": true,
+    "waarom": "niet meer leverbaar bij bol",
+    "bron": "data"
+   },
+   {
+    "d": "2026-12-19",
+    "t": "vervangen",
+    "uit": "THUNDER Aria 11 kW",
+    "in": "Stove Industry PAOLA 12",
+    "plek": 10,
+    "paar": true,
+    "waarom": "niet meer leverbaar bij bol",
+    "bron": "data"
    }
   ],
-  "_tot": "219f7b9843f6b9191386c39a44664d5eec12fdce",
+  "_tot": "62534933e841ad1d2e15c60e2aca0fbacfeb84cf",
   "_ps": [
    {
     "brand": "Livn",
@@ -2725,14 +2755,14 @@
     "ean": "3760366604034"
    },
    {
-    "brand": "THUNDER",
-    "name": "Karmen 9 kW rood",
-    "ean": "5904161759874"
+    "brand": "Qlima",
+    "name": "Fiorina 90 S-line Grey",
+    "ean": "8713508765945"
    },
    {
-    "brand": "THUNDER",
-    "name": "Leyla 6 kW",
-    "ean": "5906765561273"
+    "brand": "Livn",
+    "name": "Skomo 6",
+    "ean": "8712757499151"
    },
    {
     "brand": "Fair",
@@ -2745,9 +2775,9 @@
     "ean": "8029906029429"
    },
    {
-    "brand": "THUNDER",
-    "name": "Aria 11 kW",
-    "ean": "5904161759843"
+    "brand": "Stove Industry",
+    "name": "PAOLA 12",
+    "ean": "3760366600364"
    }
   ]
  },
