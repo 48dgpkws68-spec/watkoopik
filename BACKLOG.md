@@ -20,6 +20,12 @@ Formaat: slug | cat | query | titel | emoji
 #  1. Slapen en wonen (dekbed, topper, matras, kussen, plaid, kerst): 5,8% bij bol en 26-112 euro commissie per categorie. 2. Sport en fitness (loopband, drinkfles, luchtbed): 5,8-6,6%. 3. Dure elektronica en witgoed (tv, robotstofzuiger, koelkast, kachel, luchtreiniger): 3,3% maar hoge bonnen (tv 80,89 uit 6 regels). 4. Speelgoed 4,1%, verzorging 5%: alleen als ChatGPT-vraag sterk is. Telefoon, tablet en gaming-accessoires: geen nieuwe gidsen (3,3% op bonnen onder 30 euro).
 # Telefoonaccessoires geschrapt (winstplan 11 dec 2026): geen gidsen over hoesjes, screenprotectors, opladers, snelladers, powerbanks of oplaadstations (0,02 euro per klik). Niet opnieuw toevoegen.
 
+# ChatGPT-spoor ochtend 19 dec 2026 (07:13): slapen, sport en winter
+[x] beste-lichtwekker | slapen | lichtwekker | De 10 beste lichtwekkers van 2026 | 🌅 (google_wacht, stond al verderop)
+[x] beste-wollen-dekbed | slapen | wollen dekbed | De 10 beste wollen dekbedden van 2026 | 🛏️ (google_wacht)
+[x] beste-stepper | sport | stepper fitness | De 10 beste steppers voor thuis van 2026 | 🦵 (google_wacht)
+[x] beste-elektrische-kachel-garage | wonen | kachel garage | De 10 beste kachels voor garage en schuur van 2026 | 🔥 (google_wacht)
+
 # ChatGPT-spoor nachtrun 19 dec 2026: vier verschillende productsoorten
 [x] beste-kettlebell | sport | kettlebell | De 10 beste kettlebells van 2026 | 🏋️ (google_wacht)
 [x] beste-stoomgenerator | huishouden | stoomgenerator | De 10 beste stoomgenerators van 2026 | ♨️ (google_wacht)
@@ -442,7 +448,7 @@ Formaat: slug | cat | query | titel | emoji
 [ ] beste-dolce-gusto | keuken | dolce gusto apparaat | De 10 beste Dolce Gusto-apparaten van 2026 | ☕
 [ ] beste-strijkplank | huishouden | strijkplank | De 10 beste strijkplanken van 2026 | 👕
 [ ] beste-tuinset | klussen | tuinset | De 10 beste tuinsets van 2026 | 🌿
-[ ] beste-lichtwekker | slapen | lichtwekker | De 10 beste lichtwekkers van 2026 | 🌅
+[x] beste-lichtwekker | slapen | lichtwekker | De 10 beste lichtwekkers van 2026 | 🌅
 [ ] beste-webcam | computer | webcam | De 10 beste webcams van 2026 | 📷
 [x] beste-keramische-kachel | wonen | keramische kachel | De 10 beste keramische kachels van 2026 | 🔥
 [x] beste-warmtekussen | verzorging | elektrisch warmtekussen | De 10 beste elektrische warmtekussens van 2026 | 🔥
