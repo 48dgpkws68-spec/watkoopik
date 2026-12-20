@@ -20,6 +20,12 @@ Formaat: slug | cat | query | titel | emoji
 #  1. Slapen en wonen (dekbed, topper, matras, kussen, plaid, kerst): 5,8% bij bol en 26-112 euro commissie per categorie. 2. Sport en fitness (loopband, drinkfles, luchtbed): 5,8-6,6%. 3. Dure elektronica en witgoed (tv, robotstofzuiger, koelkast, kachel, luchtreiniger): 3,3% maar hoge bonnen (tv 80,89 uit 6 regels). 4. Speelgoed 4,1%, verzorging 5%: alleen als ChatGPT-vraag sterk is. Telefoon, tablet en gaming-accessoires: geen nieuwe gidsen (3,3% op bonnen onder 30 euro).
 # Telefoonaccessoires geschrapt (winstplan 11 dec 2026): geen gidsen over hoesjes, screenprotectors, opladers, snelladers, powerbanks of oplaadstations (0,02 euro per klik). Niet opnieuw toevoegen.
 
+# ChatGPT-spoor middag 20 dec 2026 (14:13): slapen, januari en huishouden
+[x] beste-robotstofzuiger-goedkoop | huishouden | robotstofzuiger goedkoop | De 10 beste goedkope robotstofzuigers van 2026 | 🤖 (google_wacht, stond al verderop)
+[x] beste-loopband-ouderen | sport | loopband ouderen | De 10 beste loopbanden voor ouderen van 2026 | 🏃 (google_wacht)
+[x] beste-airfryer-onder-150-euro | keuken | airfryer | De 10 beste airfryers onder 150 euro van 2026 | 🍟 (google_wacht)
+[x] beste-donzen-hoofdkussen | slapen | donzen hoofdkussen | De 10 beste donzen hoofdkussens van 2026 | 🛏️ (google_wacht)
+
 # ChatGPT-spoor nachtrun 20 dec 2026: vier verschillende productsoorten
 [x] beste-foamroller | sport | foam roller | De 10 beste foam rollers van 2026 | 🧘 (google_wacht)
 [x] beste-handmixer | keuken | handmixer | De 10 beste handmixers van 2026 | 🥣 (google_wacht)
@@ -257,7 +263,7 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-nintendo-switch | gaming | nintendo switch 2 console | De 10 beste Nintendo Switch-bundels van 2026 | 🎮
 [x] beste-kerstverlichting-buiten | wonen | kerstverlichting buiten | De 10 beste kerstlampjes voor buiten van 2026 | ✨
 [x] beste-gaming-tv | elektronica | gaming tv 120hz | De 10 beste gaming-tv's van 2026 | 🎮
-[ ] beste-robotstofzuiger-goedkoop | huishouden | robotstofzuiger goedkoop | De 10 beste goedkope robotstofzuigers van 2026 | 🤖
+[x] beste-robotstofzuiger-goedkoop | huishouden | robotstofzuiger goedkoop | De 10 beste goedkope robotstofzuigers van 2026 | 🤖
 [x] beste-kunstkerstboom-met-verlichting | wonen | kunstkerstboom met verlichting | De 10 beste kunstkerstbomen met verlichting van 2026 | 🎄
 [ ] beste-xbox | gaming | xbox series console | De 10 beste Xbox-consoles en bundels van 2026 | 🎮
 [x] beste-drone | elektronica | drone met camera | De 10 beste drones met camera van 2026 | 🚁
