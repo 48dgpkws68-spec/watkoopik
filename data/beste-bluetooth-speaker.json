@@ -117,7 +117,7 @@
       "prev_date": "2026-11-23",
       "ph_ean": "1200130019555",
       "rating": 4.7,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
       "levering_check": "2026-12-20"
     },
     {
@@ -255,13 +255,13 @@
       "synced": "2026-12-20",
       "prev_price": 216.0,
       "prev_date": "2026-12-15",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
       "levering_check": "2026-12-20"
     },
     {
       "brand": "Ultimate Ears",
       "name": "MINIROLL",
-      "price": 55.55,
+      "price": 55.47,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -299,16 +299,16 @@
         "2026-12-16": 68.89,
         "2026-12-18": 68.99,
         "2026-12-19": 72.5,
-        "2026-12-20": 55.55
+        "2026-12-20": 55.47
       },
-      "low_price": 55.55,
+      "low_price": 55.47,
       "ph_ean": "5099206127104",
       "rating": 5.0,
       "synced": "2026-12-20",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
       "levering_check": "2026-12-20",
-      "prev_price": 72.5,
-      "prev_date": "2026-12-19"
+      "prev_price": 55.55,
+      "prev_date": "2026-12-20"
     },
     {
       "brand": "JBL",
@@ -610,7 +610,7 @@
       "price": 59.0,
       "score": 8.4,
       "label": null,
-      "reviews": "bol-score 4,8 van 5",
+      "reviews": "bol-score 4,7 van 5",
       "oneliner": "ULT-knop voor extra bas, stevig en 12 uur accuduur.",
       "specs": {
         "Accuduur": "tot 12 uur",
@@ -649,7 +649,7 @@
       },
       "low_price": 59.0,
       "ph_ean": "4548736157095",
-      "rating": 4.8,
+      "rating": 4.7,
       "synced": "2026-12-20",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
       "levering_check": "2026-12-20"

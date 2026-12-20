@@ -391,7 +391,7 @@
     {
       "brand": "AirSleeperz",
       "name": "Joost Premium 140x200",
-      "price": 219.0,
+      "price": 190.53,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 4,9 van 5",
@@ -425,14 +425,16 @@
         "2026-12-16": 219.0,
         "2026-12-18": 219.0,
         "2026-12-19": 219.0,
-        "2026-12-20": 219.0
+        "2026-12-20": 190.53
       },
-      "low_price": 219.0,
+      "low_price": 190.53,
       "ph_ean": "8721082815215",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering": "Uiterlijk 31 december in huis",
       "levering_check": "2026-12-20",
       "rating": 4.9,
-      "synced": "2026-12-20"
+      "synced": "2026-12-20",
+      "prev_price": 219.0,
+      "prev_date": "2026-12-20"
     },
     {
       "brand": "vidaXL",

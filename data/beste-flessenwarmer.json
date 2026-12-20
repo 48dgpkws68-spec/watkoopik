@@ -389,7 +389,7 @@
       "prev_date": "2026-12-19",
       "ph_ean": "8711902087809",
       "rating": 4.0,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
       "levering_check": "2026-12-20"
     },
     {
@@ -622,7 +622,6 @@
       "image": "https://media.s-bol.com/xX0ymMyg0zGP/xnNDxnz/550x568.jpg",
       "synced": "2026-12-20",
       "ph": {
-        "2026-10-20": 71.99,
         "2026-10-21": 71.99,
         "2026-10-23": 79.0,
         "2026-10-24": 71.99,
@@ -679,20 +678,21 @@
         "2026-12-15": 79.0,
         "2026-12-16": 79.0,
         "2026-12-18": 79.0,
-        "2026-12-19": 79.0
+        "2026-12-19": 79.0,
+        "2026-12-20": 79.0
       },
       "low_price": 71.95,
       "prev_price": 71.95,
       "prev_date": "2026-11-30",
       "ph_ean": "8718546348105",
       "rating": 4.1,
-      "levering": "",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
       "levering_check": "2026-12-20"
     },
     {
       "brand": "Alecto",
       "name": "BW1000 Draagbare Flessenwarmer",
-      "price": 58.99,
+      "price": 67.99,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,0 van 5",
@@ -729,7 +729,7 @@
         "2026-12-16": 59.99,
         "2026-12-18": 58.99,
         "2026-12-19": 58.99,
-        "2026-12-20": 58.99
+        "2026-12-20": 67.99
       },
       "low_price": 58.99,
       "ph_ean": "8711902085652",
@@ -737,8 +737,8 @@
       "synced": "2026-12-20",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
       "levering_check": "2026-12-20",
-      "prev_price": 59.99,
-      "prev_date": "2026-12-16"
+      "prev_price": 58.99,
+      "prev_date": "2026-12-20"
     },
     {
       "brand": "Kluvaro",

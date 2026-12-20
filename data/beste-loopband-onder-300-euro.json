@@ -15,7 +15,7 @@
   ],
   "ico": "🏃",
   "color": "#1f6b4a",
-  "updated": "2026-12-16",
+  "updated": "2026-12-20",
   "published": "2026-12-08",
   "google_wacht": true,
   "reviews_total": "",
@@ -291,7 +291,7 @@
     {
       "brand": "TibaGoods",
       "name": "Loopband 130 kg met 12 programma's",
-      "price": 189.99,
+      "price": 199.99,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -323,14 +323,16 @@
         "2026-12-16": 189.99,
         "2026-12-18": 189.99,
         "2026-12-19": 189.99,
-        "2026-12-20": 189.99
+        "2026-12-20": 199.99
       },
       "low_price": 189.99,
       "ph_ean": "8721161060710",
       "levering": "Uiterlijk 23 december in huis",
       "levering_check": "2026-12-20",
       "rating": 4.5,
-      "synced": "2026-12-20"
+      "synced": "2026-12-20",
+      "prev_price": 189.99,
+      "prev_date": "2026-12-20"
     },
     {
       "brand": "Organess",

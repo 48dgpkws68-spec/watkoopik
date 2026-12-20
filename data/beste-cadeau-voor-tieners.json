@@ -558,7 +558,7 @@
       },
       "low_price": 59.99,
       "ph_ean": "6942103150364",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
       "levering_check": "2026-12-20",
       "rating": 4.1,
       "synced": "2026-12-20"
@@ -657,7 +657,7 @@
     {
       "brand": "BaByliss",
       "name": "Smooth Pro 235 stijltang",
-      "price": 54.9,
+      "price": 52.9,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -734,12 +734,12 @@
         "2026-12-16": 47.5,
         "2026-12-18": 47.99,
         "2026-12-19": 54.9,
-        "2026-12-20": 54.9
+        "2026-12-20": 52.9
       },
       "low_price": 39.9,
       "synced": "2026-12-20",
-      "prev_price": 47.99,
-      "prev_date": "2026-12-18",
+      "prev_price": 54.9,
+      "prev_date": "2026-12-20",
       "ph_ean": "3030050185782",
       "rating": 4.5,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
@@ -748,7 +748,7 @@
     {
       "brand": "Razer",
       "name": "BlackShark V2 X gaming headset",
-      "price": 43.99,
+      "price": 42.99,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 4,1 van 5",
@@ -779,7 +779,7 @@
         "2026-12-16": 49.49,
         "2026-12-18": 59.95,
         "2026-12-19": 42.99,
-        "2026-12-20": 43.99
+        "2026-12-20": 42.99
       },
       "low_price": 42.99,
       "ph_ean": "8886419378396",
@@ -787,8 +787,8 @@
       "levering_check": "2026-12-20",
       "rating": 4.1,
       "synced": "2026-12-20",
-      "prev_price": 42.99,
-      "prev_date": "2026-12-19"
+      "prev_price": 43.99,
+      "prev_date": "2026-12-20"
     }
   ],
   "guide": [

@@ -24,7 +24,7 @@
     {
       "brand": "Jan van Haasteren",
       "name": "Adventskalender 2026",
-      "price": 34.6,
+      "price": 34.5,
       "score": 9.3,
       "label": "Beste keuze",
       "reviews": "bol-score 4,8 van 5",
@@ -98,13 +98,13 @@
         "2026-12-16": 34.96,
         "2026-12-18": 34.6,
         "2026-12-19": 34.5,
-        "2026-12-20": 34.6
+        "2026-12-20": 34.5
       },
       "low_price": 19.99,
       "synced": "2026-12-20",
       "ph_ean": "8721017608868",
-      "prev_price": 34.5,
-      "prev_date": "2026-12-19",
+      "prev_price": 34.6,
+      "prev_date": "2026-12-20",
       "rating": 4.8,
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
       "levering_check": "2026-12-20"
@@ -194,13 +194,13 @@
       "prev_date": "2026-12-18",
       "ph_ean": "5702018054697",
       "rating": 4.8,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, donderdag in huis",
+      "levering": "",
       "levering_check": "2026-12-20"
     },
     {
       "brand": "LEGO",
       "name": "Star Wars Adventskalender 2026 (75456)",
-      "price": 37.31,
+      "price": 39.99,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 4,9 van 5",
@@ -233,7 +233,7 @@
         "2026-12-16": 37.02,
         "2026-12-18": 44.5,
         "2026-12-19": 39.99,
-        "2026-12-20": 37.31
+        "2026-12-20": 39.99
       },
       "low_price": 29.69,
       "ph_ean": "5702018062470",
@@ -241,8 +241,8 @@
       "synced": "2026-12-20",
       "levering": "Uiterlijk 24 december in huis",
       "levering_check": "2026-12-20",
-      "prev_price": 39.99,
-      "prev_date": "2026-12-19"
+      "prev_price": 37.31,
+      "prev_date": "2026-12-20"
     },
     {
       "brand": "Revolution",
@@ -692,7 +692,7 @@
       "synced": "2026-12-20",
       "prev_price": 15.45,
       "prev_date": "2026-12-18",
-      "levering": "Op voorraad. Voor 20:30 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
       "levering_check": "2026-12-20"
     },
     {

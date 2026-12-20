@@ -289,7 +289,7 @@
     {
       "brand": "Kärcher",
       "name": "WD 4 S V-20/5/22",
-      "price": 117.14,
+      "price": 118.0,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -375,11 +375,11 @@
         "2026-12-16": 117.14,
         "2026-12-18": 117.14,
         "2026-12-19": 108.28,
-        "2026-12-20": 117.14
+        "2026-12-20": 118.0
       },
       "low_price": 106.94,
-      "prev_price": 108.28,
-      "prev_date": "2026-12-19",
+      "prev_price": 117.14,
+      "prev_date": "2026-12-20",
       "ph_ean": "4066529027887",
       "rating": 5.0,
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
@@ -481,7 +481,7 @@
       "prev_date": "2026-12-12",
       "ph_ean": "5715492173365",
       "rating": 5.0,
-      "levering": "Op voorraad. Voor 17:30 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
       "levering_check": "2026-12-20"
     },
     {
@@ -661,7 +661,7 @@
     {
       "brand": "Einhell",
       "name": "TC-VC 1820 S",
-      "price": 68.64,
+      "price": 74.99,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 4,1 van 5",
@@ -747,13 +747,13 @@
         "2026-12-16": 56.99,
         "2026-12-18": 59.5,
         "2026-12-19": 68.64,
-        "2026-12-20": 68.64
+        "2026-12-20": 74.99
       },
       "low_price": 56.99,
       "ph_ean": "4006825585162",
       "rating": 4.1,
-      "prev_price": 59.5,
-      "prev_date": "2026-12-18",
+      "prev_price": 68.64,
+      "prev_date": "2026-12-20",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
       "levering_check": "2026-12-20"
     },
@@ -939,7 +939,7 @@
       "prev_date": "2026-12-14",
       "ph_ean": "4006825640274",
       "rating": 4.6,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
       "levering_check": "2026-12-20"
     }
   ],

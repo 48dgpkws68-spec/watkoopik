@@ -397,7 +397,7 @@
       "low_price": 402.0,
       "ph_ean": "6932554473464",
       "synced": "2026-12-20",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
       "levering_check": "2026-12-20",
       "prev_price": 403.0,
       "prev_date": "2026-12-15"
@@ -550,7 +550,7 @@
       "ph_ean": "6921815630838",
       "rating": 4.5,
       "synced": "2026-12-20",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
       "levering_check": "2026-12-20"
     },
     {
@@ -600,7 +600,7 @@
       "low_price": 185.0,
       "ph_ean": "6932554433383",
       "synced": "2026-12-20",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
       "levering_check": "2026-12-20",
       "prev_price": 185.0,
       "prev_date": "2026-12-15"
@@ -655,10 +655,10 @@
     {
       "brand": "Lenovo",
       "name": "Idea Tab 8 GB 128 GB met Tab Pen",
-      "price": 219.0,
+      "price": 275.0,
       "score": 7.9,
       "label": null,
-      "reviews": "bol-score 4,4 van 5",
+      "reviews": "bol-score 4,5 van 5",
       "oneliner": "Budgettablet met pen in de doos voor aantekeningen en tekenen.",
       "specs": {
         "Scherm": "11 inch, 2560 x 1600",
@@ -686,7 +686,7 @@
       "image": "https://media.s-bol.com/p35LVgJ0gQop/kZQxVrJ/550x363.jpg",
       "synced": "2026-12-20",
       "ph_ean": "0198157039940",
-      "rating": 4.4,
+      "rating": 4.5,
       "ph": {
         "2026-11-27": 195.0,
         "2026-11-28": 195.0,
@@ -708,12 +708,13 @@
         "2026-12-15": 275.0,
         "2026-12-16": 275.0,
         "2026-12-18": 275.0,
-        "2026-12-19": 219.0
+        "2026-12-19": 219.0,
+        "2026-12-20": 275.0
       },
       "low_price": 195.0,
-      "prev_price": 275.0,
-      "prev_date": "2026-12-18",
-      "levering": "",
+      "prev_price": 219.0,
+      "prev_date": "2026-12-20",
+      "levering": "Uiterlijk 23 december in huis",
       "levering_check": "2026-12-20"
     }
   ],

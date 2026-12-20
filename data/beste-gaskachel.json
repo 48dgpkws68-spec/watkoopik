@@ -261,7 +261,7 @@
     {
       "brand": "Qlima",
       "name": "GH 8034 design gaskachel",
-      "price": 263.8,
+      "price": 267.0,
       "score": 8.9,
       "label": "Beste premium",
       "reviews": "bol-score 4,3 van 5",
@@ -341,12 +341,12 @@
         "2026-12-16": 266.8,
         "2026-12-18": 265.1,
         "2026-12-19": 261.4,
-        "2026-12-20": 263.8
+        "2026-12-20": 267.0
       },
       "low_price": 260.7,
       "synced": "2026-12-20",
-      "prev_price": 261.4,
-      "prev_date": "2026-12-19",
+      "prev_price": 263.8,
+      "prev_date": "2026-12-20",
       "ph_ean": "8713508782034",
       "rating": 4.3,
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
@@ -759,7 +759,7 @@
     {
       "brand": "Manhattan",
       "name": "Mobiele sfeerhaard gaskachel 3,4 kW",
-      "price": 299.0,
+      "price": 275.08,
       "score": 8.0,
       "reviews": "bol-score 4,4 van 5",
       "oneliner": "Design gaskachel met open vuureffect, geplaatst op een gasfles.",
@@ -828,14 +828,16 @@
         "2026-12-16": 299.0,
         "2026-12-18": 299.0,
         "2026-12-19": 299.0,
-        "2026-12-20": 299.0
+        "2026-12-20": 275.08
       },
-      "low_price": 299.0,
+      "low_price": 275.08,
       "synced": "2026-12-20",
       "ph_ean": "7435112679647",
       "rating": 4.4,
-      "levering": "Uiterlijk 24 december in huis",
-      "levering_check": "2026-12-20"
+      "levering": "Uiterlijk 31 december in huis",
+      "levering_check": "2026-12-20",
+      "prev_price": 299.0,
+      "prev_date": "2026-12-20"
     }
   ],
   "guide": [

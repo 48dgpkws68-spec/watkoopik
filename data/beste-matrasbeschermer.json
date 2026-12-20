@@ -246,7 +246,7 @@
       },
       "low_price": 39.95,
       "ph_ean": "8720847190987",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering": "",
       "levering_check": "2026-12-20",
       "rating": 4.3,
       "synced": "2026-12-20"
@@ -337,7 +337,7 @@
       },
       "low_price": 16.99,
       "ph_ean": "8721325913142",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, donderdag in huis",
+      "levering": "",
       "levering_check": "2026-12-20",
       "rating": 4.8,
       "synced": "2026-12-20"
@@ -435,7 +435,7 @@
     {
       "brand": "Cinderella",
       "name": "Molton hoeslaken 90x200",
-      "price": 23.95,
+      "price": 17.0,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 4,4 van 5",
@@ -467,16 +467,17 @@
       "ph": {
         "2026-12-15": 17.0,
         "2026-12-16": 23.95,
-        "2026-12-18": 23.95
+        "2026-12-18": 23.95,
+        "2026-12-20": 17.0
       },
       "low_price": 17.0,
       "ph_ean": "8719002053298",
-      "levering": "",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
       "levering_check": "2026-12-20",
       "rating": 4.4,
       "synced": "2026-12-20",
-      "prev_price": 17.0,
-      "prev_date": "2026-12-15"
+      "prev_price": 23.95,
+      "prev_date": "2026-12-20"
     }
   ],
   "guide": [

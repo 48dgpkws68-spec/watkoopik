@@ -218,7 +218,7 @@
       "prev_date": "2026-11-30",
       "ph_ean": "8721325352927",
       "rating": 4.3,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
       "levering_check": "2026-12-20"
     },
     {
@@ -455,7 +455,6 @@
       "image": "https://media.s-bol.com/3qKvLgWW5gDp/lYLLW3V/550x514.jpg",
       "synced": "2026-12-20",
       "ph": {
-        "2026-10-20": 134.99,
         "2026-10-21": 134.99,
         "2026-10-23": 159.0,
         "2026-10-24": 159.0,
@@ -512,14 +511,15 @@
         "2026-12-15": 159.0,
         "2026-12-16": 159.0,
         "2026-12-18": 159.0,
-        "2026-12-19": 159.0
+        "2026-12-19": 159.0,
+        "2026-12-20": 159.0
       },
       "low_price": 134.99,
       "prev_price": 149.0,
       "prev_date": "2026-12-08",
       "ph_ean": "8720106335982",
       "rating": 4.2,
-      "levering": "",
+      "levering": "Uiterlijk 24 december in huis",
       "levering_check": "2026-12-20"
     },
     {
@@ -528,7 +528,7 @@
       "price": 149.0,
       "score": 8.5,
       "label": null,
-      "reviews": "bol-score 4,5 van 5",
+      "reviews": "bol-score 4,6 van 5",
       "oneliner": "Luxe donzen kussen van Auping dat zich zacht om je hoofd vouwt.",
       "specs": {
         "Vulling": "Ganzendons",
@@ -619,7 +619,7 @@
       "prev_price": 119.2,
       "prev_date": "2026-11-30",
       "ph_ean": "8720289810382",
-      "rating": 4.5,
+      "rating": 4.6,
       "levering": "Uiterlijk 24 december in huis",
       "levering_check": "2026-12-20"
     },

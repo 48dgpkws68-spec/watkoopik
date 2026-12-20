@@ -317,7 +317,7 @@
     {
       "brand": "Princess",
       "name": "Blender Glas 1000",
-      "price": 31.99,
+      "price": 32.99,
       "score": 8.0,
       "label": "Goedkoop met glas",
       "reviews": "bol-score 3,9 van 5",
@@ -351,7 +351,7 @@
         "2026-12-16": 31.99,
         "2026-12-18": 31.99,
         "2026-12-19": 32.99,
-        "2026-12-20": 31.99
+        "2026-12-20": 32.99
       },
       "low_price": 31.99,
       "ph_ean": "8713016104397",
@@ -359,13 +359,13 @@
       "levering_check": "2026-12-20",
       "rating": 3.9,
       "synced": "2026-12-20",
-      "prev_price": 32.99,
-      "prev_date": "2026-12-19"
+      "prev_price": 31.99,
+      "prev_date": "2026-12-20"
     },
     {
       "brand": "Tristar",
       "name": "BL-4489",
-      "price": 29.99,
+      "price": 31.99,
       "score": 7.9,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 3,9 van 5",
@@ -399,14 +399,16 @@
         "2026-12-16": 29.99,
         "2026-12-18": 29.99,
         "2026-12-19": 29.99,
-        "2026-12-20": 29.99
+        "2026-12-20": 31.99
       },
       "low_price": 29.99,
       "ph_ean": "8711658520414",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
       "levering_check": "2026-12-20",
       "rating": 3.9,
-      "synced": "2026-12-20"
+      "synced": "2026-12-20",
+      "prev_price": 29.99,
+      "prev_date": "2026-12-20"
     },
     {
       "brand": "Philips",

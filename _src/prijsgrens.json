@@ -2,11 +2,23 @@
  "datum": "2026-12-20",
  "overtreders": [
   {
+   "slug": "beste-airfryer-onder-150-euro",
+   "grens": 150,
+   "plek": 4,
+   "product": "Cosori TurboBlaze Airfryer XXL 6 liter",
+   "prijs": 210.0,
+   "ean": "0810123671519",
+   "laagste_30d": 210.0,
+   "dagen_boven": 1,
+   "dagen_gemeten": 1,
+   "reden": "boven grens"
+  },
+  {
    "slug": "beste-cadeau-voor-hem-onder-25-euro",
    "grens": 25,
    "plek": 3,
    "product": "Black Diamond Astro 300 hoofdlamp",
-   "prijs": 25.23,
+   "prijs": 25.93,
    "ean": "0793661519881",
    "laagste_30d": 18.7,
    "dagen_boven": 1,
@@ -23,6 +35,18 @@
    "laagste_30d": 82.95,
    "dagen_boven": 2,
    "dagen_gemeten": 5,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-massagepistool-onder-100-euro",
+   "grens": 100,
+   "plek": 5,
+   "product": "Maicura GO SE",
+   "prijs": 149.0,
+   "ean": "8720892514219",
+   "laagste_30d": 44.99,
+   "dagen_boven": 1,
+   "dagen_gemeten": 12,
    "reden": "boven grens"
   },
   {

@@ -117,7 +117,7 @@
     {
       "brand": "Philips",
       "name": "OneBlade 360 Face QP2724/23",
-      "price": 32.95,
+      "price": 35.6,
       "score": 8.9,
       "label": "Beste prijs-kwaliteit",
       "oneliner": "Trimmen, scheren en contouren met één apparaat.",
@@ -189,12 +189,12 @@
         "2026-12-16": 31.99,
         "2026-12-18": 37.99,
         "2026-12-19": 32.95,
-        "2026-12-20": 32.95
+        "2026-12-20": 35.6
       },
       "low_price": 30.99,
       "synced": "2026-12-20",
-      "prev_price": 37.99,
-      "prev_date": "2026-12-18",
+      "prev_price": 32.95,
+      "prev_date": "2026-12-20",
       "ph_ean": "8720689029094",
       "rating": 4.6,
       "levering": "Op voorraad. Voor 23:59 uur besteld, donderdag in huis",
@@ -305,7 +305,7 @@
     {
       "brand": "Philips",
       "name": "Shaver 1000 Series S1141/00 scheerapparaat",
-      "price": 47.0,
+      "price": 43.48,
       "score": 8.6,
       "label": null,
       "oneliner": "Waterdicht scheerapparaat voor nat en droog scheren.",
@@ -358,13 +358,13 @@
         "2026-12-16": 47.9,
         "2026-12-18": 47.9,
         "2026-12-19": 47.0,
-        "2026-12-20": 47.0
+        "2026-12-20": 43.48
       },
       "low_price": 38.99,
       "ph_ean": "8720689018814",
       "synced": "2026-12-20",
-      "prev_price": 47.9,
-      "prev_date": "2026-12-18",
+      "prev_price": 47.0,
+      "prev_date": "2026-12-20",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
       "levering_check": "2026-12-20"
     },
@@ -747,7 +747,7 @@
       "prev_date": "2026-12-13",
       "ph_ean": "1200130029981",
       "rating": 4.5,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering": "",
       "levering_check": "2026-12-20"
     },
     {
@@ -795,7 +795,7 @@
       "ph_ean": "0642337976452",
       "rating": 4.3,
       "synced": "2026-12-20",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
       "levering_check": "2026-12-20"
     }
   ],

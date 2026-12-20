@@ -126,7 +126,7 @@
     {
       "brand": "Aiidoits",
       "name": "Pocketvering Matras 160x200 25 cm",
-      "price": 199.99,
+      "price": 189.99,
       "score": 9.0,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 5,0 van 5",
@@ -164,14 +164,16 @@
         "2026-12-16": 199.99,
         "2026-12-18": 199.99,
         "2026-12-19": 199.99,
-        "2026-12-20": 199.99
+        "2026-12-20": 189.99
       },
-      "low_price": 199.99,
+      "low_price": 189.99,
       "ph_ean": "4897156010214",
       "rating": 5.0,
       "synced": "2026-12-20",
-      "levering": "Uiterlijk 28 december in huis",
-      "levering_check": "2026-12-20"
+      "levering": "Uiterlijk 31 december in huis",
+      "levering_check": "2026-12-20",
+      "prev_price": 199.99,
+      "prev_date": "2026-12-20"
     },
     {
       "brand": "Maan matras",
@@ -375,7 +377,7 @@
       "price": 174.0,
       "score": 8.3,
       "label": null,
-      "reviews": "bol-score 4,7 van 5",
+      "reviews": "bol-score 4,6 van 5",
       "oneliner": "Koudschuim met bamboe tijk, koel en veerkrachtig.",
       "specs": {
         "Type kern": "HR koudschuim",
@@ -414,7 +416,7 @@
       },
       "low_price": 174.0,
       "ph_ean": "8721264682208",
-      "rating": 4.7,
+      "rating": 4.6,
       "synced": "2026-12-20",
       "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
       "levering_check": "2026-12-20"

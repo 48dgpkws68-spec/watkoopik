@@ -808,3 +808,11 @@ Elke avond kiest de verbeterronde 1 tot 3 verbeteringen op basis van Umami, Sear
 - Social: niet gecontroleerd deze ronde.
 - Idee voor later: vanaf 20 dec C1 januari-gidsen (4 per ronde); Prijsgrens 4 (kerstboom, oled, smartphone, stoomreiniger) zijn 1 of 2 dagen boven, laten staan; 53 losse bedragen in kies.
 - Voor Nick: niets.
+
+## 2026-12-20 (avond)
+- Signalen: Umami en Search Console niet opgehaald (lokaal gewerkt, geen browser); bol-cijfers: niet automatisch beschikbaar.
+- Signalen: build OK (526 gidsen, 5237 producten), bol_sync --all 5237 bijgewerkt, kies_prijs 3 bijgewerkt en 54 losse bedragen.
+- Gedaan: C1 januari-gidsen (winstplan) ronde 1: beste-hometrainer, beste-loopband, beste-loopband-onder-300-euro, beste-airfryer. Zonder aanbod en vervangen door een leverbare EAN van hetzelfde model: Cosori Airfryer XL (nr. 2, 99,99), Xiaomi Smart Air Fryer 6,5 l (nr. 8, 98,80), Flow Fitness Perform T2i (nr. 3 loopband, nu 1999). Prijzen in de teksten bijgewerkt, updated op vandaag. Verwacht: werkende koopknoppen in de januaripiek.
+- Social: niet gecontroleerd deze ronde.
+- Idee voor later: volgende C1-ronde airfryer-onder-100-euro, weegschaal, slimme weegschaal, smartwatch; TRETMANN Bureaufiets Pro (nr. 7 hometrainer-ouderen) en Inventum GF502 (nr. 10 airfryer onder 50) zonder aanbod.
+- Voor Nick: niets.

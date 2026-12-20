@@ -122,7 +122,7 @@
     {
       "brand": "SodaStream",
       "name": "Terra",
-      "price": 69.86,
+      "price": 69.67,
       "score": 8.9,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,5 van 5",
@@ -209,11 +209,11 @@
         "2026-12-16": 64.0,
         "2026-12-18": 69.75,
         "2026-12-19": 67.7,
-        "2026-12-20": 69.86
+        "2026-12-20": 69.67
       },
       "low_price": 64.0,
-      "prev_price": 67.7,
-      "prev_date": "2026-12-19",
+      "prev_price": 69.86,
+      "prev_date": "2026-12-20",
       "ph_ean": "7290113763784",
       "rating": 4.5,
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
@@ -521,7 +521,7 @@
     {
       "brand": "WMF",
       "name": "Element One",
-      "price": 151.0,
+      "price": 136.63,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -605,12 +605,12 @@
         "2026-12-16": 151.0,
         "2026-12-18": 151.0,
         "2026-12-19": 151.0,
-        "2026-12-20": 151.0
+        "2026-12-20": 136.63
       },
       "low_price": 99.74,
       "synced": "2026-12-20",
-      "prev_price": 153.95,
-      "prev_date": "2026-12-08",
+      "prev_price": 151.0,
+      "prev_date": "2026-12-20",
       "ph_ean": "4000530758835",
       "rating": 4.5,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
@@ -619,7 +619,7 @@
     {
       "brand": "Philips",
       "name": "GoZero Soda Maker",
-      "price": 70.0,
+      "price": 71.0,
       "score": 8.3,
       "label": null,
       "reviews": "",
@@ -700,14 +700,14 @@
         "2026-12-16": 66.65,
         "2026-12-18": 69.0,
         "2026-12-19": 70.0,
-        "2026-12-20": 70.0
+        "2026-12-20": 71.0
       },
       "low_price": 65.3,
       "synced": "2026-12-20",
-      "prev_price": 69.0,
-      "prev_date": "2026-12-18",
+      "prev_price": 70.0,
+      "prev_date": "2026-12-20",
       "ph_ean": "4897099301479",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
       "levering_check": "2026-12-20"
     },
     {

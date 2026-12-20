@@ -188,7 +188,7 @@
       "prev_date": "2026-10-29",
       "ph_ean": "0198156941664",
       "rating": 5.0,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
       "levering_check": "2026-12-20"
     },
     {
@@ -543,13 +543,13 @@
       "prev_date": "2026-12-16",
       "ph_ean": "0199485111728",
       "rating": 4.9,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
       "levering_check": "2026-12-20"
     },
     {
       "brand": "ASUS",
       "name": "Zenbook A14 UX3407QA-QD479W Snapdragon X 16 GB 512 GB",
-      "price": 899.0,
+      "price": 895.0,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -635,20 +635,20 @@
         "2026-12-16": 899.0,
         "2026-12-18": 899.0,
         "2026-12-19": 895.0,
-        "2026-12-20": 899.0
+        "2026-12-20": 895.0
       },
       "low_price": 895.0,
-      "prev_price": 895.0,
-      "prev_date": "2026-12-19",
+      "prev_price": 899.0,
+      "prev_date": "2026-12-20",
       "ph_ean": "4711636506687",
       "rating": 5.0,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
       "levering_check": "2026-12-20"
     },
     {
       "brand": "HP",
       "name": "ProBook 4 G1i 16 AI Core Ultra 5 16 GB 512 GB",
-      "price": 1253.98,
+      "price": 1233.93,
       "score": 8.4,
       "label": null,
       "reviews": "",
@@ -721,14 +721,14 @@
         "2026-12-16": 1246.42,
         "2026-12-18": 1253.98,
         "2026-12-19": 1253.98,
-        "2026-12-20": 1253.98
+        "2026-12-20": 1233.93
       },
       "low_price": 1049.0,
       "synced": "2026-12-20",
-      "prev_price": 1246.42,
-      "prev_date": "2026-12-16",
+      "prev_price": 1253.98,
+      "prev_date": "2026-12-20",
       "ph_ean": "0199642758858",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
       "levering_check": "2026-12-20"
     },
     {
@@ -827,7 +827,7 @@
       "prev_date": "2026-12-11",
       "ph_ean": "0199275385353",
       "rating": 5.0,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
       "levering_check": "2026-12-20"
     },
     {
@@ -926,7 +926,7 @@
       "prev_price": 1179.0,
       "prev_date": "2026-12-16",
       "ph_ean": "0199275444869",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
       "levering_check": "2026-12-20"
     }
   ],

@@ -60,7 +60,7 @@
       },
       "low_price": 134.99,
       "ph_ean": "8710103783367",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
       "levering_check": "2026-12-20",
       "rating": 4.5,
       "synced": "2026-12-20"
@@ -110,7 +110,7 @@
     {
       "brand": "Philips",
       "name": "Wake-up Light HF3519/01",
-      "price": 123.0,
+      "price": 133.9,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -140,14 +140,16 @@
       "image": "https://media.s-bol.com/r7J39B8w183k/m2RQB0/550x395.jpg",
       "ph": {
         "2026-12-19": 123.0,
-        "2026-12-20": 123.0
+        "2026-12-20": 133.9
       },
       "low_price": 123.0,
       "ph_ean": "8710103945338",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
       "levering_check": "2026-12-20",
       "rating": 4.5,
-      "synced": "2026-12-20"
+      "synced": "2026-12-20",
+      "prev_price": 123.0,
+      "prev_date": "2026-12-20"
     },
     {
       "brand": "Philips",
@@ -186,7 +188,7 @@
       },
       "low_price": 134.0,
       "ph_ean": "8710103783732",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
       "levering_check": "2026-12-20",
       "rating": 4.6,
       "synced": "2026-12-20"
@@ -281,7 +283,7 @@
       "price": 49.99,
       "score": 8.4,
       "label": null,
-      "reviews": "bol-score 4,6 van 5",
+      "reviews": "bol-score 4,7 van 5",
       "ean": "8720892386090",
       "oneliner": "Lichtwekker die je vanaf je telefoon instelt, met radio en speaker.",
       "specs": {
@@ -314,7 +316,7 @@
       "ph_ean": "8720892386090",
       "levering": "Uiterlijk 29 december in huis",
       "levering_check": "2026-12-20",
-      "rating": 4.6,
+      "rating": 4.7,
       "synced": "2026-12-20",
       "prev_price": 54.99,
       "prev_date": "2026-12-19"

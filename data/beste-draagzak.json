@@ -77,7 +77,7 @@
     {
       "brand": "BabyBjörn",
       "name": "Harmony 3D Mesh",
-      "price": 179.95,
+      "price": 179.32,
       "score": 9.1,
       "label": "Beste premium",
       "reviews": "bol-score 5,0 van 5",
@@ -110,16 +110,16 @@
         "2026-12-16": 182.46,
         "2026-12-18": 180.58,
         "2026-12-19": 180.58,
-        "2026-12-20": 179.95
+        "2026-12-20": 179.32
       },
-      "low_price": 179.95,
+      "low_price": 179.32,
       "ph_ean": "7317680880888",
       "levering": "Uiterlijk 23 december in huis",
       "levering_check": "2026-12-20",
       "rating": 5.0,
       "synced": "2026-12-20",
-      "prev_price": 180.58,
-      "prev_date": "2026-12-19"
+      "prev_price": 179.95,
+      "prev_date": "2026-12-20"
     },
     {
       "brand": "Tula",
@@ -341,7 +341,7 @@
       },
       "low_price": 49.95,
       "ph_ean": "8721516693334",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
       "levering_check": "2026-12-20",
       "rating": 4.9,
       "synced": "2026-12-20"
@@ -386,7 +386,7 @@
       },
       "low_price": 57.95,
       "ph_ean": "8721325569011",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
       "levering_check": "2026-12-20",
       "rating": 4.4,
       "synced": "2026-12-20",
@@ -441,10 +441,10 @@
     {
       "brand": "Deryan",
       "name": "Ergonomische 4-in-1 Babydraagzak",
-      "price": 39.95,
+      "price": 39.99,
       "score": 7.9,
       "label": null,
-      "reviews": "bol-score 4,0 van 5",
+      "reviews": "bol-score 4,1 van 5",
       "oneliner": "Instapdraagzak met vier posities voor een paar tientjes.",
       "specs": {
         "Gewicht kind": "3 tot 15 kg",
@@ -474,16 +474,16 @@
         "2026-12-16": 29.95,
         "2026-12-18": 39.95,
         "2026-12-19": 39.95,
-        "2026-12-20": 39.95
+        "2026-12-20": 39.99
       },
       "low_price": 29.95,
       "ph_ean": "8720865676401",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
       "levering_check": "2026-12-20",
-      "rating": 4.0,
+      "rating": 4.1,
       "synced": "2026-12-20",
-      "prev_price": 29.95,
-      "prev_date": "2026-12-16"
+      "prev_price": 39.95,
+      "prev_date": "2026-12-20"
     }
   ],
   "guide": [

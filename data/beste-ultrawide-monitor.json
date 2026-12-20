@@ -321,7 +321,7 @@
     {
       "brand": "MSI",
       "name": "MAG 341CQP QD-OLED",
-      "price": 569.0,
+      "price": 669.95,
       "score": 9.0,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -358,14 +358,16 @@
         "2026-12-16": 569.0,
         "2026-12-18": 569.0,
         "2026-12-19": 569.0,
-        "2026-12-20": 569.0
+        "2026-12-20": 669.95
       },
       "low_price": 569.0,
       "ph_ean": "4711377135702",
       "rating": 4.7,
       "synced": "2026-12-20",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-20"
+      "levering": "1 - 3 weken",
+      "levering_check": "2026-12-20",
+      "prev_price": 569.0,
+      "prev_date": "2026-12-20"
     },
     {
       "brand": "LG",
@@ -661,7 +663,7 @@
       "prev_date": "2026-12-18",
       "ph_ean": "5397184962510",
       "rating": 4.7,
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering": "",
       "levering_check": "2026-12-20"
     },
     {

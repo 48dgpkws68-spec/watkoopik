@@ -98,7 +98,7 @@
         "2026-12-20": 58.49
       },
       "low_price": 58.49,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
       "levering_check": "2026-12-20",
       "rating": 4.4,
       "synced": "2026-12-20"
@@ -138,7 +138,7 @@
         "2026-12-20": 97.99
       },
       "low_price": 97.99,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
       "levering_check": "2026-12-20",
       "rating": 3.9,
       "synced": "2026-12-20"
@@ -178,7 +178,7 @@
         "2026-12-20": 54.95
       },
       "low_price": 54.95,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
       "levering_check": "2026-12-20",
       "rating": 4.3,
       "synced": "2026-12-20"
@@ -218,7 +218,7 @@
         "2026-12-20": 46.95
       },
       "low_price": 46.95,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
       "levering_check": "2026-12-20",
       "rating": 4.6,
       "synced": "2026-12-20"
@@ -338,7 +338,7 @@
         "2026-12-20": 29.99
       },
       "low_price": 29.99,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
       "levering_check": "2026-12-20",
       "rating": 4.1,
       "synced": "2026-12-20"
@@ -346,7 +346,7 @@
     {
       "brand": "Beurer",
       "name": "FB 21 Elektrisch voetenbad",
-      "price": 47.99,
+      "price": 41.99,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 3,9 van 5",
@@ -375,18 +375,20 @@
       "image": "https://media.s-bol.com/WmVYGmxr9V7o/NkG2kx8/550x630.jpg",
       "ph_ean": "4211125636067",
       "ph": {
-        "2026-12-20": 47.99
+        "2026-12-20": 41.99
       },
-      "low_price": 47.99,
+      "low_price": 41.99,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
       "levering_check": "2026-12-20",
       "rating": 3.9,
-      "synced": "2026-12-20"
+      "synced": "2026-12-20",
+      "prev_price": 47.99,
+      "prev_date": "2026-12-20"
     },
     {
       "brand": "medisana",
       "name": "FS 300 Voetenbad",
-      "price": 42.95,
+      "price": 41.99,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -414,13 +416,15 @@
       "image": "https://media.s-bol.com/5YW1R1WWZw98/gZY8NMZ/550x683.jpg",
       "ph_ean": "4015588883637",
       "ph": {
-        "2026-12-20": 42.95
+        "2026-12-20": 41.99
       },
-      "low_price": 42.95,
+      "low_price": 41.99,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
       "levering_check": "2026-12-20",
       "rating": 4.7,
-      "synced": "2026-12-20"
+      "synced": "2026-12-20",
+      "prev_price": 42.95,
+      "prev_date": "2026-12-20"
     }
   ],
   "guide": [

@@ -385,7 +385,8 @@
         "2026-12-15": 349.55,
         "2026-12-16": 349.55,
         "2026-12-18": 349.55,
-        "2026-12-19": 349.1
+        "2026-12-19": 349.1,
+        "2026-12-20": 349.1
       },
       "low_price": 289.0,
       "ph_ean": "0198158815987",
@@ -393,7 +394,7 @@
       "synced": "2026-12-20",
       "prev_price": 349.55,
       "prev_date": "2026-12-18",
-      "levering": "",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
       "levering_check": "2026-12-20"
     },
     {
@@ -461,13 +462,13 @@
       "synced": "2026-12-20",
       "prev_price": 279.0,
       "prev_date": "2026-12-16",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
       "levering_check": "2026-12-20"
     },
     {
       "brand": "Lenovo",
       "name": "Idea Tab Pro 8 GB 128 GB met Tab Pen Plus en Moto Buds",
-      "price": 389.99,
+      "price": 376.99,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -499,16 +500,16 @@
         "2026-12-16": 388.99,
         "2026-12-18": 369.0,
         "2026-12-19": 376.99,
-        "2026-12-20": 389.99
+        "2026-12-20": 376.99
       },
       "low_price": 369.0,
       "ph_ean": "0198155095337",
       "rating": 4.7,
       "synced": "2026-12-20",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
       "levering_check": "2026-12-20",
-      "prev_price": 376.99,
-      "prev_date": "2026-12-19"
+      "prev_price": 389.99,
+      "prev_date": "2026-12-20"
     },
     {
       "brand": "Samsung",
@@ -602,10 +603,10 @@
     {
       "brand": "Lenovo",
       "name": "Idea Tab 8 GB 128 GB met Tab Pen",
-      "price": 219.0,
+      "price": 275.0,
       "score": 8.3,
       "label": null,
-      "reviews": "bol-score 4,4 van 5",
+      "reviews": "bol-score 4,5 van 5",
       "oneliner": "Betaalbare 11 inch tablet met pen voor eenvoudig dagelijks gebruik.",
       "specs": {
         "Scherm": "11 inch, 2560 x 1600",
@@ -631,7 +632,7 @@
       "image": "https://media.s-bol.com/p35LVgJ0gQop/kZQxVrJ/550x363.jpg",
       "synced": "2026-12-20",
       "ph_ean": "0198157039940",
-      "rating": 4.4,
+      "rating": 4.5,
       "ph": {
         "2026-11-27": 195.0,
         "2026-11-28": 195.0,
@@ -653,12 +654,13 @@
         "2026-12-15": 275.0,
         "2026-12-16": 275.0,
         "2026-12-18": 275.0,
-        "2026-12-19": 219.0
+        "2026-12-19": 219.0,
+        "2026-12-20": 275.0
       },
       "low_price": 195.0,
-      "prev_price": 275.0,
-      "prev_date": "2026-12-18",
-      "levering": "",
+      "prev_price": 219.0,
+      "prev_date": "2026-12-20",
+      "levering": "Uiterlijk 23 december in huis",
       "levering_check": "2026-12-20"
     },
     {

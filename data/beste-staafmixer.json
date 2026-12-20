@@ -214,7 +214,7 @@
       "prev_date": "2026-12-06",
       "ph_ean": "8021098003980",
       "rating": 4.7,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
       "levering_check": "2026-12-20"
     },
     {
@@ -478,7 +478,7 @@
       "prev_price": 51.0,
       "prev_date": "2026-12-16",
       "ph_ean": "8710103898757",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
       "levering_check": "2026-12-20"
     },
     {
@@ -558,7 +558,7 @@
       "rating": 4.9,
       "prev_price": 142.0,
       "prev_date": "2026-12-06",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
       "levering_check": "2026-12-20"
     },
     {
@@ -665,7 +665,7 @@
     {
       "brand": "Smeg",
       "name": "HBF03WHEU",
-      "price": 98.5,
+      "price": 92.95,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -739,14 +739,14 @@
         "2026-12-16": 92.95,
         "2026-12-18": 92.95,
         "2026-12-19": 94.81,
-        "2026-12-20": 98.5
+        "2026-12-20": 92.95
       },
       "low_price": 92.95,
       "synced": "2026-12-20",
       "ph_ean": "8017709343811",
       "rating": 4.5,
-      "prev_price": 94.81,
-      "prev_date": "2026-12-19",
+      "prev_price": 98.5,
+      "prev_date": "2026-12-20",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
       "levering_check": "2026-12-20"
     },
@@ -848,7 +848,7 @@
       "prev_date": "2026-12-15",
       "ph_ean": "5038061162929",
       "rating": 4.9,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering": "",
       "levering_check": "2026-12-20"
     },
     {
@@ -948,7 +948,7 @@
       "rating": 4.2,
       "prev_price": 58.41,
       "prev_date": "2026-12-15",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
       "levering_check": "2026-12-20"
     }
   ],

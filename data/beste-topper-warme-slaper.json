@@ -74,7 +74,7 @@
     {
       "brand": "Kameo",
       "name": "Essence Topper 160x200",
-      "price": 450.0,
+      "price": 225.0,
       "score": 9.1,
       "label": "Beste premium",
       "reviews": "",
@@ -107,13 +107,15 @@
         "2026-12-16": 450.0,
         "2026-12-18": 450.0,
         "2026-12-19": 450.0,
-        "2026-12-20": 450.0
+        "2026-12-20": 225.0
       },
-      "low_price": 450.0,
+      "low_price": 225.0,
       "ph_ean": "8721398082332",
       "levering": "Uiterlijk 24 december in huis",
       "levering_check": "2026-12-20",
-      "synced": "2026-12-20"
+      "synced": "2026-12-20",
+      "prev_price": 450.0,
+      "prev_date": "2026-12-20"
     },
     {
       "brand": "Ellington",
@@ -253,7 +255,7 @@
     {
       "brand": "Topdekmatras",
       "name": "Topper HR60 Koudschuim Cooltouch 10 cm 160x200",
-      "price": 73.9,
+      "price": 74.9,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,1 van 5",
@@ -286,14 +288,16 @@
         "2026-12-16": 73.9,
         "2026-12-18": 73.9,
         "2026-12-19": 73.9,
-        "2026-12-20": 73.9
+        "2026-12-20": 74.9
       },
       "low_price": 73.9,
       "ph_ean": "7442148364317",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
       "levering_check": "2026-12-20",
       "rating": 4.1,
-      "synced": "2026-12-20"
+      "synced": "2026-12-20",
+      "prev_price": 73.9,
+      "prev_date": "2026-12-20"
     },
     {
       "brand": "SwissTop",

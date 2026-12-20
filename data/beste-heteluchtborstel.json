@@ -236,7 +236,7 @@
       },
       "low_price": 49.99,
       "ph_ean": "3030050190915",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
       "levering_check": "2026-12-20",
       "rating": 4.4,
       "synced": "2026-12-20"
@@ -289,7 +289,7 @@
       "price": 52.64,
       "score": 8.4,
       "label": null,
-      "reviews": "bol-score 4,3 van 5",
+      "reviews": "bol-score 4,4 van 5",
       "oneliner": "Sterkste Remington-föhnborstel met roterende opzet voor elke haarlengte.",
       "specs": {
         "Vermogen": "1200 W",
@@ -322,13 +322,13 @@
       "ph_ean": "5038061142266",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
       "levering_check": "2026-12-20",
-      "rating": 4.3,
+      "rating": 4.4,
       "synced": "2026-12-20"
     },
     {
       "brand": "Remington",
       "name": "Sapphire Luxe AS5805",
-      "price": 32.14,
+      "price": 39.8,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -358,16 +358,16 @@
       "image": "https://media.s-bol.com/mp1JVymzr9E3/769Y711/550x580.jpg",
       "ph": {
         "2026-12-19": 39.8,
-        "2026-12-20": 32.14
+        "2026-12-20": 39.8
       },
       "low_price": 32.14,
       "ph_ean": "5038061154696",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
       "levering_check": "2026-12-20",
       "rating": 4.5,
       "synced": "2026-12-20",
-      "prev_price": 39.8,
-      "prev_date": "2026-12-19"
+      "prev_price": 32.14,
+      "prev_date": "2026-12-20"
     },
     {
       "brand": "Remington",
@@ -414,7 +414,7 @@
     {
       "brand": "BaByliss",
       "name": "Shape & Smooth",
-      "price": 29.9,
+      "price": 30.99,
       "score": 8.0,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -444,14 +444,16 @@
       "image": "https://media.s-bol.com/mv6x63lnAn0R/16VxYyV/550x594.jpg",
       "ph": {
         "2026-12-19": 29.9,
-        "2026-12-20": 29.9
+        "2026-12-20": 30.99
       },
       "low_price": 29.9,
       "ph_ean": "3030050153347",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
       "levering_check": "2026-12-20",
       "rating": 4.3,
-      "synced": "2026-12-20"
+      "synced": "2026-12-20",
+      "prev_price": 29.9,
+      "prev_date": "2026-12-20"
     }
   ],
   "guide": [

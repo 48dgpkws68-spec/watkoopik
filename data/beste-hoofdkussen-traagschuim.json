@@ -235,7 +235,7 @@
       "price": 79.0,
       "score": 8.9,
       "label": null,
-      "reviews": "bol-score 4,5 van 5",
+      "reviews": "bol-score 4,6 van 5",
       "oneliner": "Tempur-kwaliteit in een klassieke kussenvorm voor 79 euro.",
       "specs": {
         "Vulling": "Tempur-traagschuim",
@@ -273,7 +273,7 @@
       },
       "low_price": 79.0,
       "ph_ean": "5714714543290",
-      "rating": 4.5,
+      "rating": 4.6,
       "synced": "2026-12-20",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
       "levering_check": "2026-12-20"
@@ -317,13 +317,14 @@
         "2026-12-15": 159.0,
         "2026-12-16": 159.0,
         "2026-12-18": 159.0,
-        "2026-12-19": 159.0
+        "2026-12-19": 159.0,
+        "2026-12-20": 159.0
       },
       "low_price": 159.0,
       "ph_ean": "8720106335975",
       "rating": 4.2,
       "synced": "2026-12-20",
-      "levering": "",
+      "levering": "Uiterlijk 24 december in huis",
       "levering_check": "2026-12-20"
     },
     {
@@ -519,7 +520,7 @@
       "ph_ean": "8720828504574",
       "rating": 4.3,
       "synced": "2026-12-20",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
       "levering_check": "2026-12-20"
     }
   ],

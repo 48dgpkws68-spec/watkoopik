@@ -79,7 +79,7 @@
       "synced": "2026-12-20",
       "prev_price": 187.95,
       "prev_date": "2026-12-11",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
       "levering_check": "2026-12-20"
     },
     {
@@ -185,7 +185,7 @@
       "ph_ean": "6932554463397",
       "rating": 5.0,
       "synced": "2026-12-20",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
       "levering_check": "2026-12-20"
     },
     {
@@ -233,7 +233,7 @@
       "ph_ean": "6921815628613",
       "rating": 4.4,
       "synced": "2026-12-20",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
       "levering_check": "2026-12-20"
     },
     {
@@ -284,7 +284,7 @@
       "ph_ean": "0753759324902",
       "rating": 4.4,
       "synced": "2026-12-20",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
       "levering_check": "2026-12-20",
       "prev_price": 170.0,
       "prev_date": "2026-12-16"
@@ -344,7 +344,7 @@
     {
       "brand": "Huawei",
       "name": "Watch Fit 5",
-      "price": 174.86,
+      "price": 174.17,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -383,14 +383,14 @@
         "2026-12-16": 154.0,
         "2026-12-18": 154.0,
         "2026-12-19": 154.0,
-        "2026-12-20": 174.86
+        "2026-12-20": 174.17
       },
       "low_price": 154.0,
       "ph_ean": "6942103189685",
       "rating": 4.7,
       "synced": "2026-12-20",
-      "prev_price": 154.0,
-      "prev_date": "2026-12-19",
+      "prev_price": 174.86,
+      "prev_date": "2026-12-20",
       "levering": "Uiterlijk 28 december in huis",
       "levering_check": "2026-12-20"
     },
@@ -448,7 +448,7 @@
     {
       "brand": "OnePlus",
       "name": "Watch 2 Black Steel",
-      "price": 128.0,
+      "price": 116.81,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -487,14 +487,16 @@
         "2026-12-16": 128.0,
         "2026-12-18": 128.0,
         "2026-12-19": 128.0,
-        "2026-12-20": 128.0
+        "2026-12-20": 116.81
       },
-      "low_price": 128.0,
+      "low_price": 116.81,
       "ph_ean": "6921815625766",
       "rating": 4.7,
       "synced": "2026-12-20",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-20"
+      "levering": "Uiterlijk 24 december in huis",
+      "levering_check": "2026-12-20",
+      "prev_price": 128.0,
+      "prev_date": "2026-12-20"
     },
     {
       "brand": "Xiaomi",
@@ -546,7 +548,7 @@
       "synced": "2026-12-20",
       "prev_price": 121.85,
       "prev_date": "2026-12-11",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
       "levering_check": "2026-12-20"
     }
   ],

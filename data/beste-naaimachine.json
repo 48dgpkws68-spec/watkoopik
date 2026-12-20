@@ -63,7 +63,7 @@
       },
       "low_price": 279.0,
       "ph_ean": "4977766808385",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
       "levering_check": "2026-12-20",
       "rating": 4.9,
       "synced": "2026-12-20",
@@ -110,7 +110,7 @@
       },
       "low_price": 163.0,
       "ph_ean": "4977766808361",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
       "levering_check": "2026-12-20",
       "rating": 4.7,
       "synced": "2026-12-20"
@@ -163,7 +163,7 @@
     {
       "brand": "Singer",
       "name": "HD 4423",
-      "price": 208.99,
+      "price": 219.99,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -196,7 +196,7 @@
         "2026-12-16": 182.0,
         "2026-12-18": 208.99,
         "2026-12-19": 208.99,
-        "2026-12-20": 208.99
+        "2026-12-20": 219.99
       },
       "low_price": 182.0,
       "ph_ean": "7393033154653",
@@ -204,8 +204,8 @@
       "levering_check": "2026-12-20",
       "rating": 4.6,
       "synced": "2026-12-20",
-      "prev_price": 182.0,
-      "prev_date": "2026-12-16"
+      "prev_price": 208.99,
+      "prev_date": "2026-12-20"
     },
     {
       "brand": "Bernette",
@@ -302,7 +302,7 @@
       "price": 118.0,
       "score": 8.5,
       "label": null,
-      "reviews": "bol-score 4,9 van 5",
+      "reviews": "bol-score 4,8 van 5",
       "oneliner": "De goedkoopste van deze lijst, met zo min mogelijk instellingen.",
       "specs": {
         "Bediening": "Mechanisch, draaiknoppen",
@@ -335,9 +335,9 @@
       },
       "low_price": 118.0,
       "ph_ean": "4977766771153",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
       "levering_check": "2026-12-20",
-      "rating": 4.9,
+      "rating": 4.8,
       "synced": "2026-12-20"
     },
     {
@@ -432,7 +432,7 @@
     {
       "brand": "Singer",
       "name": "Promise F1412",
-      "price": 129.0,
+      "price": 139.0,
       "score": 7.9,
       "label": null,
       "reviews": "bol-score 4,4 van 5",
@@ -464,14 +464,16 @@
         "2026-12-16": 129.0,
         "2026-12-18": 129.0,
         "2026-12-19": 129.0,
-        "2026-12-20": 129.0
+        "2026-12-20": 139.0
       },
       "low_price": 129.0,
       "ph_ean": "0374318843742",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
       "levering_check": "2026-12-20",
       "rating": 4.4,
-      "synced": "2026-12-20"
+      "synced": "2026-12-20",
+      "prev_price": 129.0,
+      "prev_date": "2026-12-20"
     }
   ],
   "guide": [

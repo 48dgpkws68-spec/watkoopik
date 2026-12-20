@@ -60,7 +60,7 @@
       },
       "low_price": 169.0,
       "ph_ean": "8720389001208",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
       "levering_check": "2026-12-20",
       "rating": 4.2,
       "synced": "2026-12-20"
@@ -68,7 +68,7 @@
     {
       "brand": "Braun",
       "name": "CareStyle 7 Pro IS7286BK",
-      "price": 265.0,
+      "price": 279.99,
       "score": 9.0,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -98,14 +98,16 @@
       "image": "https://media.s-bol.com/RA7PwB5GZD4R/66Vvx2z/550x532.jpg",
       "ph": {
         "2026-12-19": 265.0,
-        "2026-12-20": 265.0
+        "2026-12-20": 279.99
       },
       "low_price": 265.0,
       "ph_ean": "8021098001023",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
       "levering_check": "2026-12-20",
       "rating": 4.5,
-      "synced": "2026-12-20"
+      "synced": "2026-12-20",
+      "prev_price": 265.0,
+      "prev_date": "2026-12-20"
     },
     {
       "brand": "Philips",
@@ -145,7 +147,7 @@
       },
       "low_price": 408.0,
       "ph_ean": "8720389066481",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
       "levering_check": "2026-12-20",
       "rating": 4.5,
       "synced": "2026-12-20"
@@ -237,7 +239,7 @@
     {
       "brand": "Tefal",
       "name": "Express Power SV8111",
-      "price": 143.31,
+      "price": 149.0,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -267,7 +269,7 @@
       "image": "https://media.s-bol.com/gVrBq58MOn5k/P3L04z/550x446.jpg",
       "ph": {
         "2026-12-19": 144.36,
-        "2026-12-20": 143.31
+        "2026-12-20": 149.0
       },
       "low_price": 143.31,
       "ph_ean": "3121040086216",
@@ -275,13 +277,13 @@
       "levering_check": "2026-12-20",
       "rating": 4.6,
       "synced": "2026-12-20",
-      "prev_price": 144.36,
-      "prev_date": "2026-12-19"
+      "prev_price": 143.31,
+      "prev_date": "2026-12-20"
     },
     {
       "brand": "Philips",
       "name": "PerfectCare Compact Essential GC6842/30",
-      "price": 153.5,
+      "price": 139.99,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -311,16 +313,16 @@
       "image": "https://media.s-bol.com/JPKDOlKOVPwy/550x296.jpg",
       "ph": {
         "2026-12-19": 139.99,
-        "2026-12-20": 153.5
+        "2026-12-20": 139.99
       },
       "low_price": 139.99,
       "ph_ean": "8710103963226",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
       "levering_check": "2026-12-20",
       "rating": 4.6,
       "synced": "2026-12-20",
-      "prev_price": 139.99,
-      "prev_date": "2026-12-19"
+      "prev_price": 153.5,
+      "prev_date": "2026-12-20"
     },
     {
       "brand": "Braun",

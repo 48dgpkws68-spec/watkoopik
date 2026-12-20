@@ -520,7 +520,7 @@
       "prev_date": "2026-12-11",
       "ph_ean": "8720689007832",
       "rating": 4.2,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
       "levering_check": "2026-12-20"
     },
     {
@@ -620,13 +620,13 @@
       "prev_date": "2026-12-18",
       "ph_ean": "5025232831265",
       "rating": 4.6,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
       "levering_check": "2026-12-20"
     },
     {
       "brand": "Philips",
       "name": "Series 3000 S3244",
-      "price": 77.4,
+      "price": 77.5,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -714,20 +714,20 @@
         "2026-12-16": 76.6,
         "2026-12-18": 79.99,
         "2026-12-19": 77.4,
-        "2026-12-20": 77.4
+        "2026-12-20": 77.5
       },
       "low_price": 75.7,
-      "prev_price": 79.99,
-      "prev_date": "2026-12-18",
+      "prev_price": 77.4,
+      "prev_date": "2026-12-20",
       "ph_ean": "8720689018593",
       "rating": 4.5,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
       "levering_check": "2026-12-20"
     },
     {
       "brand": "Braun",
       "name": "Series 5 51-M1200s",
-      "price": 98.0,
+      "price": 95.9,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -815,11 +815,11 @@
         "2026-12-16": 91.18,
         "2026-12-18": 97.5,
         "2026-12-19": 95.9,
-        "2026-12-20": 98.0
+        "2026-12-20": 95.9
       },
       "low_price": 77.11,
-      "prev_price": 95.9,
-      "prev_date": "2026-12-19",
+      "prev_price": 98.0,
+      "prev_date": "2026-12-20",
       "ph_ean": "4210201432654",
       "rating": 4.3,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
@@ -828,10 +828,10 @@
     {
       "brand": "Philips",
       "name": "OneBlade Pro 360 QP6651",
-      "price": 90.89,
+      "price": 95.0,
       "score": 8.6,
       "label": null,
-      "reviews": "bol-score 4,3 van 5",
+      "reviews": "bol-score 4,4 van 5",
       "oneliner": "Trimmen, stylen en scheren met één mesje, ideaal voor stoppels.",
       "specs": {
         "Systeem": "Hybride mesje, 360 graden",
@@ -916,13 +916,13 @@
         "2026-12-16": 79.99,
         "2026-12-18": 88.59,
         "2026-12-19": 90.89,
-        "2026-12-20": 90.89
+        "2026-12-20": 95.0
       },
       "low_price": 79.99,
-      "prev_price": 88.59,
-      "prev_date": "2026-12-18",
+      "prev_price": 90.89,
+      "prev_date": "2026-12-20",
       "ph_ean": "8720689027298",
-      "rating": 4.3,
+      "rating": 4.4,
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
       "levering_check": "2026-12-20"
     },
