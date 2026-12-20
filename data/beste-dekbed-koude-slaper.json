@@ -35,7 +35,7 @@
     {
       "brand": "Zavelo",
       "name": "Dik Hollands Donzen Dekbed 4-Seizoenen Lits-jumeaux",
-      "price": 199.95,
+      "price": 207.54,
       "score": 9.3,
       "label": "Beste keuze",
       "reviews": "bol-score 4,7 van 5",
@@ -68,14 +68,17 @@
         "2026-12-15": 199.95,
         "2026-12-16": 199.95,
         "2026-12-18": 199.95,
-        "2026-12-19": 199.95
+        "2026-12-19": 199.95,
+        "2026-12-20": 207.54
       },
       "low_price": 199.95,
       "ph_ean": "8718889109579",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-19",
+      "levering_check": "2026-12-20",
       "rating": 4.7,
-      "synced": "2026-12-19"
+      "synced": "2026-12-20",
+      "prev_price": 199.95,
+      "prev_date": "2026-12-19"
     },
     {
       "brand": "Fabiola",
@@ -113,14 +116,15 @@
         "2026-12-15": 169.0,
         "2026-12-16": 169.0,
         "2026-12-18": 169.0,
-        "2026-12-19": 169.0
+        "2026-12-19": 169.0,
+        "2026-12-20": 169.0
       },
       "low_price": 139.0,
       "ph_ean": "8720256479932",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-19",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-20",
       "rating": 4.7,
-      "synced": "2026-12-19",
+      "synced": "2026-12-20",
       "prev_price": 139.0,
       "prev_date": "2026-12-13"
     },
@@ -130,7 +134,7 @@
       "price": 599.0,
       "score": 9.0,
       "label": "Beste premium",
-      "reviews": "bol-score 4,3 van 5",
+      "reviews": "bol-score 4,4 van 5",
       "oneliner": "Hoog volume ganzendons voor de koudste slaapkamers.",
       "specs": {
         "Vulling": "90% ganzendons",
@@ -160,14 +164,15 @@
         "2026-12-15": 599.0,
         "2026-12-16": 599.0,
         "2026-12-18": 599.0,
-        "2026-12-19": 599.0
+        "2026-12-19": 599.0,
+        "2026-12-20": 599.0
       },
       "low_price": 599.0,
       "ph_ean": "3800235197097",
       "levering": "Uiterlijk 23 december in huis",
-      "levering_check": "2026-12-19",
-      "rating": 4.3,
-      "synced": "2026-12-19"
+      "levering_check": "2026-12-20",
+      "rating": 4.4,
+      "synced": "2026-12-20"
     },
     {
       "brand": "Balette",
@@ -205,14 +210,15 @@
         "2026-12-15": 458.59,
         "2026-12-16": 458.59,
         "2026-12-18": 458.59,
-        "2026-12-19": 458.59
+        "2026-12-19": 458.59,
+        "2026-12-20": 458.59
       },
       "low_price": 458.59,
       "ph_ean": "4022108829365",
       "levering": "Uiterlijk 24 december in huis",
-      "levering_check": "2026-12-19",
+      "levering_check": "2026-12-20",
       "rating": 4.7,
-      "synced": "2026-12-19"
+      "synced": "2026-12-20"
     },
     {
       "brand": "Nordic Paradise",
@@ -248,14 +254,15 @@
       "ph": {
         "2026-12-16": 395.0,
         "2026-12-18": 395.0,
-        "2026-12-19": 395.0
+        "2026-12-19": 395.0,
+        "2026-12-20": 395.0
       },
       "low_price": 395.0,
       "ph_ean": "3800235197011",
       "levering": "Uiterlijk 23 december in huis",
-      "levering_check": "2026-12-19",
+      "levering_check": "2026-12-20",
       "rating": 4.9,
-      "synced": "2026-12-19"
+      "synced": "2026-12-20"
     },
     {
       "brand": "Balette",
@@ -293,13 +300,14 @@
         "2026-12-15": 445.0,
         "2026-12-16": 445.0,
         "2026-12-18": 445.0,
-        "2026-12-19": 445.0
+        "2026-12-19": 445.0,
+        "2026-12-20": 445.0
       },
       "low_price": 445.0,
       "ph_ean": "4022108846850",
       "levering": "Uiterlijk 24 december in huis",
-      "levering_check": "2026-12-19",
-      "synced": "2026-12-19"
+      "levering_check": "2026-12-20",
+      "synced": "2026-12-20"
     },
     {
       "brand": "Homescapes",
@@ -340,8 +348,8 @@
       "low_price": 250.99,
       "ph_ean": "5055967478985",
       "levering": "",
-      "levering_check": "2026-12-19",
-      "synced": "2026-12-19"
+      "levering_check": "2026-12-20",
+      "synced": "2026-12-20"
     },
     {
       "brand": "Homescapes",
@@ -382,9 +390,9 @@
       "low_price": 86.99,
       "ph_ean": "5055967420892",
       "levering": "",
-      "levering_check": "2026-12-19",
+      "levering_check": "2026-12-20",
       "rating": 5.0,
-      "synced": "2026-12-19"
+      "synced": "2026-12-20"
     },
     {
       "brand": "FLANDRIA",
@@ -422,13 +430,14 @@
         "2026-12-15": 104.99,
         "2026-12-16": 104.99,
         "2026-12-18": 104.99,
-        "2026-12-19": 104.99
+        "2026-12-19": 104.99,
+        "2026-12-20": 104.99
       },
       "low_price": 104.99,
       "ph_ean": "4895267151215",
       "levering": "Uiterlijk 28 december in huis",
-      "levering_check": "2026-12-19",
-      "synced": "2026-12-19"
+      "levering_check": "2026-12-20",
+      "synced": "2026-12-20"
     },
     {
       "brand": "Zydante",
@@ -466,14 +475,15 @@
         "2026-12-15": 44.95,
         "2026-12-16": 44.95,
         "2026-12-18": 44.95,
-        "2026-12-19": 44.95
+        "2026-12-19": 44.95,
+        "2026-12-20": 44.95
       },
       "low_price": 44.95,
       "ph_ean": "8717752017768",
-      "levering": "Uiterlijk 28 december in huis",
-      "levering_check": "2026-12-19",
+      "levering": "Uiterlijk 29 december in huis",
+      "levering_check": "2026-12-20",
       "rating": 4.7,
-      "synced": "2026-12-19"
+      "synced": "2026-12-20"
     }
   ],
   "guide": [

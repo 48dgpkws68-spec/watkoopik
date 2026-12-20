@@ -102,16 +102,17 @@
         "2026-12-15": 36.08,
         "2026-12-16": 36.08,
         "2026-12-18": 36.08,
-        "2026-12-19": 36.08
+        "2026-12-19": 36.08,
+        "2026-12-20": 36.08
       },
       "low_price": 34.28,
-      "synced": "2026-12-19",
+      "synced": "2026-12-20",
       "ph_ean": "7611160100283",
       "rating": 4.7,
       "prev_price": 34.28,
       "prev_date": "2026-12-06",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-19"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-20"
     },
     {
       "brand": "Philips",
@@ -187,16 +188,17 @@
         "2026-12-15": 34.99,
         "2026-12-16": 31.99,
         "2026-12-18": 37.99,
-        "2026-12-19": 32.95
+        "2026-12-19": 32.95,
+        "2026-12-20": 32.95
       },
       "low_price": 30.99,
-      "synced": "2026-12-19",
+      "synced": "2026-12-20",
       "prev_price": 37.99,
       "prev_date": "2026-12-18",
       "ph_ean": "8720689029094",
       "rating": 4.6,
       "levering": "Op voorraad. Voor 23:59 uur besteld, donderdag in huis",
-      "levering_check": "2026-12-19"
+      "levering_check": "2026-12-20"
     },
     {
       "brand": "Sony",
@@ -233,13 +235,14 @@
         "2026-12-15": 35.0,
         "2026-12-16": 35.0,
         "2026-12-18": 35.0,
-        "2026-12-19": 35.0
+        "2026-12-19": 35.0,
+        "2026-12-20": 35.0
       },
       "low_price": 35.0,
       "ph_ean": "4548736146129",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-19",
-      "synced": "2026-12-19",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-20",
+      "synced": "2026-12-20",
       "rating": 4.3
     },
     {
@@ -293,11 +296,11 @@
       },
       "low_price": 35.99,
       "ph_ean": "5702017816357",
-      "synced": "2026-12-19",
+      "synced": "2026-12-20",
       "prev_price": 45.39,
       "prev_date": "2026-12-15",
       "levering": "",
-      "levering_check": "2026-12-19"
+      "levering_check": "2026-12-20"
     },
     {
       "brand": "Philips",
@@ -354,15 +357,16 @@
         "2026-12-15": 47.9,
         "2026-12-16": 47.9,
         "2026-12-18": 47.9,
-        "2026-12-19": 47.0
+        "2026-12-19": 47.0,
+        "2026-12-20": 47.0
       },
       "low_price": 38.99,
       "ph_ean": "8720689018814",
-      "synced": "2026-12-19",
+      "synced": "2026-12-20",
       "prev_price": 47.9,
       "prev_date": "2026-12-18",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-19"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-20"
     },
     {
       "brand": "Anker",
@@ -442,17 +446,18 @@
         "2026-12-15": 26.99,
         "2026-12-16": 26.99,
         "2026-12-18": 26.99,
-        "2026-12-19": 26.99
+        "2026-12-19": 26.99,
+        "2026-12-20": 26.99
       },
       "low_price": 26.99,
-      "synced": "2026-12-19",
+      "synced": "2026-12-20",
       "reviews": "bol-score 4,7 van 5",
       "prev_price": 33.45,
       "prev_date": "2026-12-14",
       "ph_ean": "0194644038403",
       "rating": 4.7,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-19"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-20"
     },
     {
       "brand": "Bialetti",
@@ -538,22 +543,23 @@
         "2026-12-15": 30.95,
         "2026-12-16": 30.95,
         "2026-12-18": 30.95,
-        "2026-12-19": 30.95
+        "2026-12-19": 30.95,
+        "2026-12-20": 30.95
       },
       "low_price": 27.99,
-      "synced": "2026-12-19",
+      "synced": "2026-12-20",
       "reviews": "bol-score 4,4 van 5",
       "prev_price": 28.63,
       "prev_date": "2026-12-11",
       "ph_ean": "8006363011631",
       "rating": 4.4,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-19"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-20"
     },
     {
       "brand": "Apple",
       "name": "AirTag 2e generatie",
-      "price": 31.49,
+      "price": 31.99,
       "score": 8.3,
       "label": null,
       "oneliner": "Vind je sleutels of tas terug via je iPhone.",
@@ -634,17 +640,18 @@
         "2026-12-15": 31.49,
         "2026-12-16": 31.49,
         "2026-12-18": 31.99,
-        "2026-12-19": 31.49
+        "2026-12-19": 31.49,
+        "2026-12-20": 31.99
       },
       "low_price": 28.79,
-      "synced": "2026-12-19",
+      "synced": "2026-12-20",
       "reviews": "bol-score 4,6 van 5",
       "ph_ean": "0195950667363",
       "rating": 4.6,
-      "prev_price": 31.99,
-      "prev_date": "2026-12-18",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-19"
+      "prev_price": 31.49,
+      "prev_date": "2026-12-19",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-20"
     },
     {
       "brand": "JBL",
@@ -730,17 +737,18 @@
         "2026-12-15": 47.99,
         "2026-12-16": 47.99,
         "2026-12-18": 47.99,
-        "2026-12-19": 47.99
+        "2026-12-19": 47.99,
+        "2026-12-20": 47.99
       },
       "low_price": 47.95,
-      "synced": "2026-12-19",
+      "synced": "2026-12-20",
       "reviews": "bol-score 4,5 van 5",
       "prev_price": 48.49,
       "prev_date": "2026-12-13",
       "ph_ean": "1200130029981",
       "rating": 4.5,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-19"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-20"
     },
     {
       "brand": "Inkbird",
@@ -780,14 +788,15 @@
         "2026-12-15": 34.0,
         "2026-12-16": 34.0,
         "2026-12-18": 34.0,
-        "2026-12-19": 34.0
+        "2026-12-19": 34.0,
+        "2026-12-20": 34.0
       },
       "low_price": 34.0,
       "ph_ean": "0642337976452",
       "rating": 4.3,
-      "synced": "2026-12-19",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-19"
+      "synced": "2026-12-20",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-20"
     }
   ],
   "guide": [
