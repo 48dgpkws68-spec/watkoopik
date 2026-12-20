@@ -33,7 +33,7 @@
     {
       "brand": "Google",
       "name": "Pixel 10a 8GB/128GB",
-      "price": 440.99,
+      "price": 454.0,
       "score": 9.3,
       "label": "Beste keuze",
       "reviews": "bol-score 4,9 van 5",
@@ -83,21 +83,22 @@
         "2026-12-15": 454.0,
         "2026-12-16": 454.0,
         "2026-12-18": 454.0,
-        "2026-12-19": 440.99
+        "2026-12-19": 440.99,
+        "2026-12-20": 454.0
       },
       "low_price": 419.0,
       "ph_ean": "0840353949737",
       "rating": 4.9,
-      "synced": "2026-12-19",
-      "prev_price": 454.0,
-      "prev_date": "2026-12-18",
-      "levering": "Uiterlijk 23 december in huis",
-      "levering_check": "2026-12-19"
+      "synced": "2026-12-20",
+      "prev_price": 440.99,
+      "prev_date": "2026-12-19",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-20"
     },
     {
       "brand": "OnePlus",
       "name": "Nord 6 5G 8/256GB",
-      "price": 485.0,
+      "price": 489.0,
       "score": 9.1,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -147,16 +148,17 @@
         "2026-12-15": 485.0,
         "2026-12-16": 485.0,
         "2026-12-18": 485.0,
-        "2026-12-19": 485.0
+        "2026-12-19": 485.0,
+        "2026-12-20": 489.0
       },
       "low_price": 453.0,
       "ph_ean": "6921815631422",
       "rating": 4.7,
-      "synced": "2026-12-19",
-      "prev_price": 479.0,
-      "prev_date": "2026-12-14",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-19"
+      "synced": "2026-12-20",
+      "prev_price": 485.0,
+      "prev_date": "2026-12-19",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-20"
     },
     {
       "brand": "Nothing",
@@ -206,21 +208,22 @@
         "2026-12-15": 419.0,
         "2026-12-16": 419.0,
         "2026-12-18": 419.0,
-        "2026-12-19": 419.0
+        "2026-12-19": 419.0,
+        "2026-12-20": 419.0
       },
       "low_price": 409.0,
       "ph_ean": "6974434224438",
       "rating": 4.7,
-      "synced": "2026-12-19",
+      "synced": "2026-12-20",
       "prev_price": 409.0,
       "prev_date": "2026-12-03",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-19"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-20"
     },
     {
       "brand": "Samsung",
       "name": "Galaxy A57 5G 128GB",
-      "price": 411.0,
+      "price": 407.0,
       "score": 8.9,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,7 van 5",
@@ -257,16 +260,17 @@
         "2026-12-15": 399.0,
         "2026-12-16": 419.0,
         "2026-12-18": 411.0,
-        "2026-12-19": 411.0
+        "2026-12-19": 411.0,
+        "2026-12-20": 407.0
       },
       "low_price": 390.0,
       "ph_ean": "8806099028305",
       "rating": 4.7,
-      "synced": "2026-12-19",
-      "prev_price": 419.0,
-      "prev_date": "2026-12-16",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-19"
+      "synced": "2026-12-20",
+      "prev_price": 411.0,
+      "prev_date": "2026-12-19",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-20"
     },
     {
       "brand": "POCO",
@@ -316,14 +320,15 @@
         "2026-12-15": 479.99,
         "2026-12-16": 479.99,
         "2026-12-18": 479.99,
-        "2026-12-19": 479.99
+        "2026-12-19": 479.99,
+        "2026-12-20": 479.99
       },
       "low_price": 479.99,
       "ph_ean": "6932554412470",
       "rating": 4.7,
-      "synced": "2026-12-19",
+      "synced": "2026-12-20",
       "levering": "Uiterlijk 24 december in huis",
-      "levering_check": "2026-12-19"
+      "levering_check": "2026-12-20"
     },
     {
       "brand": "OnePlus",
@@ -360,14 +365,15 @@
       "ph": {
         "2026-12-16": 439.0,
         "2026-12-18": 439.0,
-        "2026-12-19": 439.0
+        "2026-12-19": 439.0,
+        "2026-12-20": 439.0
       },
       "low_price": 439.0,
       "ph_ean": "6921815629849",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-19",
+      "levering_check": "2026-12-20",
       "rating": 4.7,
-      "synced": "2026-12-19"
+      "synced": "2026-12-20"
     },
     {
       "brand": "Google",
@@ -422,16 +428,17 @@
         "2026-12-15": 384.0,
         "2026-12-16": 384.9,
         "2026-12-18": 384.9,
-        "2026-12-19": 384.9
+        "2026-12-19": 384.9,
+        "2026-12-20": 384.9
       },
       "low_price": 384.0,
       "ph_ean": "0840353919808",
       "rating": 4.3,
-      "synced": "2026-12-19",
+      "synced": "2026-12-20",
       "prev_price": 384.0,
       "prev_date": "2026-12-15",
       "levering": "Uiterlijk 28 december in huis",
-      "levering_check": "2026-12-19"
+      "levering_check": "2026-12-20"
     },
     {
       "brand": "Motorola",
@@ -486,16 +493,17 @@
         "2026-12-15": 431.5,
         "2026-12-16": 431.5,
         "2026-12-18": 431.5,
-        "2026-12-19": 431.5
+        "2026-12-19": 431.5,
+        "2026-12-20": 431.5
       },
       "low_price": 410.19,
       "ph_ean": "0840493608020",
       "rating": 5.0,
-      "synced": "2026-12-19",
+      "synced": "2026-12-20",
       "prev_price": 429.99,
       "prev_date": "2026-12-13",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-19"
+      "levering_check": "2026-12-20"
     },
     {
       "brand": "Samsung",
@@ -532,19 +540,20 @@
       "ph": {
         "2026-12-16": 469.99,
         "2026-12-18": 469.99,
-        "2026-12-19": 469.99
+        "2026-12-19": 469.99,
+        "2026-12-20": 469.99
       },
       "low_price": 469.99,
       "ph_ean": "8806095726311",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-19",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2026-12-20",
       "rating": 4.7,
-      "synced": "2026-12-19"
+      "synced": "2026-12-20"
     },
     {
       "brand": "Google",
       "name": "Pixel 9a 128GB",
-      "price": 359.9,
+      "price": 349.9,
       "score": 8.1,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -589,16 +598,17 @@
         "2026-12-15": 349.0,
         "2026-12-16": 349.9,
         "2026-12-18": 349.9,
-        "2026-12-19": 359.9
+        "2026-12-19": 359.9,
+        "2026-12-20": 349.9
       },
       "low_price": 349.0,
       "ph_ean": "0840353922372",
       "rating": 4.3,
-      "synced": "2026-12-19",
+      "synced": "2026-12-20",
       "levering": "Uiterlijk 28 december in huis",
-      "levering_check": "2026-12-19",
-      "prev_price": 349.9,
-      "prev_date": "2026-12-18"
+      "levering_check": "2026-12-20",
+      "prev_price": 359.9,
+      "prev_date": "2026-12-19"
     }
   ],
   "guide": [

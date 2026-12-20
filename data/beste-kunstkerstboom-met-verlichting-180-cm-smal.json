@@ -67,13 +67,14 @@
         "2026-12-15": 160.95,
         "2026-12-16": 160.95,
         "2026-12-18": 160.95,
-        "2026-12-19": 160.95
+        "2026-12-19": 160.95,
+        "2026-12-20": 160.95
       },
       "low_price": 160.95,
       "ph_ean": "8721325475091",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-19",
-      "synced": "2026-12-19"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2026-12-20",
+      "synced": "2026-12-20"
     },
     {
       "brand": "Fameilleur",
@@ -114,18 +115,19 @@
         "2026-12-15": 181.95,
         "2026-12-16": 181.95,
         "2026-12-18": 181.95,
-        "2026-12-19": 181.95
+        "2026-12-19": 181.95,
+        "2026-12-20": 181.95
       },
       "low_price": 181.95,
       "ph_ean": "8721699232320",
-      "synced": "2026-12-19",
-      "levering": "Uiterlijk 28 december in huis",
-      "levering_check": "2026-12-19"
+      "synced": "2026-12-20",
+      "levering": "Uiterlijk 29 december in huis",
+      "levering_check": "2026-12-20"
     },
     {
       "brand": "Black Box Trees",
       "name": "Charlton smal 185 cm met LED",
-      "price": 66.26,
+      "price": 64.95,
       "score": 8.7,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,5 van 5",
@@ -160,16 +162,17 @@
         "2026-12-15": 64.95,
         "2026-12-16": 64.95,
         "2026-12-18": 64.95,
-        "2026-12-19": 66.26
+        "2026-12-19": 66.26,
+        "2026-12-20": 64.95
       },
       "low_price": 64.95,
       "ph_ean": "8720967840267",
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-19",
+      "levering": "2 - 3 weken",
+      "levering_check": "2026-12-20",
       "rating": 4.5,
-      "synced": "2026-12-19",
-      "prev_price": 64.95,
-      "prev_date": "2026-12-18"
+      "synced": "2026-12-20",
+      "prev_price": 66.26,
+      "prev_date": "2026-12-19"
     },
     {
       "brand": "Smalle Kunstkerstboom",
@@ -207,13 +210,14 @@
         "2026-12-15": 110.0,
         "2026-12-16": 110.0,
         "2026-12-18": 110.0,
-        "2026-12-19": 110.0
+        "2026-12-19": 110.0,
+        "2026-12-20": 110.0
       },
       "low_price": 110.0,
       "ph_ean": "4250873727818",
       "levering": "Uiterlijk 24 december in huis",
-      "levering_check": "2026-12-19",
-      "synced": "2026-12-19"
+      "levering_check": "2026-12-20",
+      "synced": "2026-12-20"
     },
     {
       "brand": "vidaXL",
@@ -253,15 +257,16 @@
         "2026-12-15": 79.79,
         "2026-12-16": 79.79,
         "2026-12-18": 79.79,
-        "2026-12-19": 79.79
+        "2026-12-19": 79.79,
+        "2026-12-20": 79.79
       },
       "low_price": 75.99,
       "ph_ean": "8721567801320",
-      "synced": "2026-12-19",
+      "synced": "2026-12-20",
       "prev_price": 75.99,
       "prev_date": "2026-12-12",
       "levering": "Uiterlijk 24 december in huis",
-      "levering_check": "2026-12-19"
+      "levering_check": "2026-12-20"
     },
     {
       "brand": "Costway",
@@ -269,7 +274,7 @@
       "price": 69.99,
       "score": 8.4,
       "label": null,
-      "reviews": "bol-score 3,5 van 5",
+      "reviews": "bol-score 3,4 van 5",
       "oneliner": "Potloodboom met 500 takken, sneeuw en 250 LED.",
       "specs": {
         "Hoogte": "180 cm",
@@ -301,14 +306,15 @@
         "2026-12-15": 69.99,
         "2026-12-16": 69.99,
         "2026-12-18": 69.99,
-        "2026-12-19": 69.99
+        "2026-12-19": 69.99,
+        "2026-12-20": 69.99
       },
       "low_price": 69.99,
       "ph_ean": "0602226069931",
-      "rating": 3.5,
-      "synced": "2026-12-19",
+      "rating": 3.4,
+      "synced": "2026-12-20",
       "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-19"
+      "levering_check": "2026-12-20"
     },
     {
       "brand": "Costway",
@@ -316,7 +322,7 @@
       "price": 79.99,
       "score": 8.3,
       "label": null,
-      "reviews": "bol-score 3,5 van 5",
+      "reviews": "bol-score 3,4 van 5",
       "oneliner": "Smalle boom met 250 gekleurde LED en lichtstanden.",
       "specs": {
         "Hoogte": "180 cm",
@@ -350,10 +356,10 @@
       },
       "low_price": 79.99,
       "ph_ean": "0602226109477",
-      "rating": 3.5,
-      "synced": "2026-12-19",
+      "rating": 3.4,
+      "synced": "2026-12-20",
       "levering": "",
-      "levering_check": "2026-12-19"
+      "levering_check": "2026-12-20"
     },
     {
       "brand": "COSTWAY",
@@ -391,13 +397,14 @@
         "2026-12-15": 58.99,
         "2026-12-16": 58.99,
         "2026-12-18": 58.99,
-        "2026-12-19": 58.99
+        "2026-12-19": 58.99,
+        "2026-12-20": 58.99
       },
       "low_price": 58.99,
       "ph_ean": "0602226066275",
       "levering": "Uiterlijk 23 december in huis",
-      "levering_check": "2026-12-19",
-      "synced": "2026-12-19",
+      "levering_check": "2026-12-20",
+      "synced": "2026-12-20",
       "rating": 4.0
     },
     {
@@ -406,7 +413,7 @@
       "price": 52.15,
       "score": 8.1,
       "label": null,
-      "reviews": "bol-score 3,5 van 5",
+      "reviews": "bol-score 3,4 van 5",
       "oneliner": "Goedkope besneeuwde smalle boom met 140 LED.",
       "specs": {
         "Hoogte": "180 cm",
@@ -438,14 +445,15 @@
         "2026-12-15": 52.15,
         "2026-12-16": 52.15,
         "2026-12-18": 52.15,
-        "2026-12-19": 52.15
+        "2026-12-19": 52.15,
+        "2026-12-20": 52.15
       },
       "low_price": 52.15,
       "ph_ean": "0602226109811",
-      "rating": 3.5,
-      "synced": "2026-12-19",
+      "rating": 3.4,
+      "synced": "2026-12-20",
       "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-19"
+      "levering_check": "2026-12-20"
     },
     {
       "brand": "Costway",
@@ -453,7 +461,7 @@
       "price": 64.99,
       "score": 7.9,
       "label": null,
-      "reviews": "bol-score 3,5 van 5",
+      "reviews": "bol-score 3,4 van 5",
       "oneliner": "Slanke hoekboom met 120 warmwitte LED.",
       "specs": {
         "Hoogte": "180 cm",
@@ -485,14 +493,15 @@
         "2026-12-15": 64.99,
         "2026-12-16": 64.99,
         "2026-12-18": 64.99,
-        "2026-12-19": 64.99
+        "2026-12-19": 64.99,
+        "2026-12-20": 64.99
       },
       "low_price": 64.99,
       "ph_ean": "0602226066213",
-      "rating": 3.5,
-      "synced": "2026-12-19",
+      "rating": 3.4,
+      "synced": "2026-12-20",
       "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-19"
+      "levering_check": "2026-12-20"
     }
   ],
   "guide": [

@@ -27,7 +27,7 @@
     {
       "brand": "Google",
       "name": "Pixel 9a 128GB",
-      "price": 359.9,
+      "price": 349.9,
       "score": 9.2,
       "label": "Beste keuze",
       "reviews": "bol-score 4,3 van 5",
@@ -79,15 +79,16 @@
         "2026-12-15": 349.0,
         "2026-12-16": 349.9,
         "2026-12-18": 349.9,
-        "2026-12-19": 359.9
+        "2026-12-19": 359.9,
+        "2026-12-20": 349.9
       },
       "low_price": 349.0,
       "ph_ean": "0840353922372",
-      "synced": "2026-12-19",
-      "prev_price": 349.9,
-      "prev_date": "2026-12-18",
+      "synced": "2026-12-20",
+      "prev_price": 359.9,
+      "prev_date": "2026-12-19",
       "levering": "Uiterlijk 28 december in huis",
-      "levering_check": "2026-12-19"
+      "levering_check": "2026-12-20"
     },
     {
       "brand": "Samsung",
@@ -140,16 +141,16 @@
       "low_price": 339.0,
       "ph_ean": "8806097739944",
       "rating": 4.7,
-      "synced": "2026-12-19",
+      "synced": "2026-12-20",
       "prev_price": 349.0,
       "prev_date": "2026-12-09",
       "levering": "",
-      "levering_check": "2026-12-19"
+      "levering_check": "2026-12-20"
     },
     {
       "brand": "POCO",
       "name": "X8 Pro 5G 8/256GB",
-      "price": 379.0,
+      "price": 399.0,
       "ean": "6932554488345",
       "oneliner": "Snelle Dimensity 8500-Ultra, 6.500 mAh en 100 watt laden.",
       "specs": {
@@ -180,19 +181,23 @@
       "image": "https://media.s-bol.com/35x0G1kDlM8x/N9BEyL2/550x655.jpg",
       "ph": {
         "2026-12-16": 379.0,
-        "2026-12-18": 379.0
+        "2026-12-18": 379.0,
+        "2026-12-19": 379.0,
+        "2026-12-20": 399.0
       },
       "low_price": 379.0,
       "ph_ean": "6932554488345",
-      "levering": "",
-      "levering_check": "2026-12-19",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-20",
       "rating": 5.0,
-      "synced": "2026-12-19"
+      "synced": "2026-12-20",
+      "prev_price": 379.0,
+      "prev_date": "2026-12-19"
     },
     {
       "brand": "Nothing",
       "name": "Phone (3a) Lite 8/256GB",
-      "price": 275.0,
+      "price": 279.0,
       "score": 8.7,
       "label": null,
       "reviews": "",
@@ -229,15 +234,16 @@
         "2026-12-15": 275.0,
         "2026-12-16": 275.0,
         "2026-12-18": 275.0,
-        "2026-12-19": 275.0
+        "2026-12-19": 275.0,
+        "2026-12-20": 279.0
       },
       "low_price": 269.0,
       "ph_ean": "6974434227040",
-      "synced": "2026-12-19",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-19",
-      "prev_price": 269.0,
-      "prev_date": "2026-12-14"
+      "synced": "2026-12-20",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-20",
+      "prev_price": 275.0,
+      "prev_date": "2026-12-19"
     },
     {
       "brand": "Google",
@@ -274,21 +280,22 @@
       "ph": {
         "2026-12-16": 224.9,
         "2026-12-18": 259.0,
-        "2026-12-19": 259.0
+        "2026-12-19": 259.0,
+        "2026-12-20": 259.0
       },
       "low_price": 224.9,
       "ph_ean": "0840244707941",
       "levering": "Uiterlijk 28 december in huis",
-      "levering_check": "2026-12-19",
+      "levering_check": "2026-12-20",
       "rating": 4.2,
-      "synced": "2026-12-19",
+      "synced": "2026-12-20",
       "prev_price": 224.9,
       "prev_date": "2026-12-16"
     },
     {
       "brand": "Motorola",
       "name": "edge 70 fusion 8/256GB",
-      "price": 369.0,
+      "price": 379.0,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 3,9 van 5",
@@ -341,15 +348,16 @@
         "2026-12-15": 408.0,
         "2026-12-16": 379.0,
         "2026-12-18": 379.0,
-        "2026-12-19": 369.0
+        "2026-12-19": 369.0,
+        "2026-12-20": 379.0
       },
       "low_price": 349.0,
       "ph_ean": "0840493621722",
-      "synced": "2026-12-19",
-      "prev_price": 379.0,
-      "prev_date": "2026-12-18",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-19"
+      "synced": "2026-12-20",
+      "prev_price": 369.0,
+      "prev_date": "2026-12-19",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-20"
     },
     {
       "brand": "Samsung",
@@ -407,20 +415,21 @@
         "2026-12-15": 369.99,
         "2026-12-16": 369.89,
         "2026-12-18": 359.0,
-        "2026-12-19": 359.0
+        "2026-12-19": 359.0,
+        "2026-12-20": 359.0
       },
       "low_price": 341.0,
       "ph_ean": "8806095982885",
-      "synced": "2026-12-19",
+      "synced": "2026-12-20",
       "prev_price": 369.89,
       "prev_date": "2026-12-16",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-19"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-20"
     },
     {
       "brand": "OnePlus",
       "name": "Nord CE 6 5G 8/256GB",
-      "price": 379.0,
+      "price": 389.0,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -473,15 +482,16 @@
         "2026-12-15": 379.0,
         "2026-12-16": 379.0,
         "2026-12-18": 379.0,
-        "2026-12-19": 379.0
+        "2026-12-19": 379.0,
+        "2026-12-20": 389.0
       },
       "low_price": 369.0,
       "ph_ean": "6921815631972",
-      "synced": "2026-12-19",
-      "prev_price": 369.0,
-      "prev_date": "2026-12-03",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-19"
+      "synced": "2026-12-20",
+      "prev_price": 379.0,
+      "prev_date": "2026-12-19",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-20"
     },
     {
       "brand": "Xiaomi",
@@ -538,16 +548,17 @@
         "2026-12-15": 354.0,
         "2026-12-16": 354.0,
         "2026-12-18": 355.0,
-        "2026-12-19": 356.0
+        "2026-12-19": 356.0,
+        "2026-12-20": 356.0
       },
       "low_price": 343.76,
       "ph_ean": "6939093012178",
-      "synced": "2026-12-19",
+      "synced": "2026-12-20",
       "prev_price": 355.0,
       "prev_date": "2026-12-18",
       "rating": 5.0,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-19"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-20"
     },
     {
       "brand": "Honor",
@@ -588,9 +599,9 @@
       "low_price": 325.0,
       "ph_ean": "6936520867615",
       "levering": "",
-      "levering_check": "2026-12-19",
+      "levering_check": "2026-12-20",
       "rating": 4.8,
-      "synced": "2026-12-19"
+      "synced": "2026-12-20"
     }
   ],
   "guide": [

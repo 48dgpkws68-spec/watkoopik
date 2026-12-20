@@ -86,14 +86,15 @@
         "2026-12-15": 275.0,
         "2026-12-16": 275.0,
         "2026-12-18": 296.54,
-        "2026-12-19": 275.0
+        "2026-12-19": 275.0,
+        "2026-12-20": 275.0
       },
       "low_price": 239.0,
-      "synced": "2026-12-19",
+      "synced": "2026-12-20",
       "prev_price": 296.54,
       "prev_date": "2026-12-18",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-19"
+      "levering_check": "2026-12-20"
     },
     {
       "brand": "Coway",
@@ -180,16 +181,17 @@
         "2026-12-15": 239.99,
         "2026-12-16": 239.99,
         "2026-12-18": 239.99,
-        "2026-12-19": 239.99
+        "2026-12-19": 239.99,
+        "2026-12-20": 239.99
       },
       "low_price": 229.99,
-      "synced": "2026-12-19",
+      "synced": "2026-12-20",
       "ph_ean": "8809825509505",
       "rating": 4.6,
       "prev_price": 349.99,
       "prev_date": "2026-12-06",
       "levering": "Uiterlijk 23 december in huis",
-      "levering_check": "2026-12-19"
+      "levering_check": "2026-12-20"
     },
     {
       "brand": "Duux",
@@ -251,15 +253,16 @@
         "2026-12-15": 154.0,
         "2026-12-16": 154.0,
         "2026-12-18": 154.0,
-        "2026-12-19": 154.0
+        "2026-12-19": 154.0,
+        "2026-12-20": 154.0
       },
       "low_price": 132.99,
       "ph_ean": "8716164992243",
-      "synced": "2026-12-19",
+      "synced": "2026-12-20",
       "prev_price": 149.0,
       "prev_date": "2026-12-14",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-19"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-20"
     },
     {
       "brand": "Coway",
@@ -345,24 +348,25 @@
         "2026-12-15": 169.99,
         "2026-12-16": 169.99,
         "2026-12-18": 169.99,
-        "2026-12-19": 169.99
+        "2026-12-19": 169.99,
+        "2026-12-20": 169.99
       },
       "low_price": 159.99,
-      "synced": "2026-12-19",
+      "synced": "2026-12-20",
       "prev_price": 239.99,
       "prev_date": "2026-12-06",
       "ph_ean": "8809239758704",
       "rating": 4.7,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-19"
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-20"
     },
     {
       "brand": "Xiaomi",
       "name": "Smart Air Purifier 4 Pro",
-      "price": 239.0,
+      "price": 236.0,
       "score": 8.8,
       "label": null,
-      "reviews": "bol-score 4,4 van 5",
+      "reviews": "bol-score 4,5 van 5",
       "oneliner": "Krachtig en slim, met PM10-sensor die kattenstof meet.",
       "specs": {
         "CADR": "500 m³/u",
@@ -440,16 +444,17 @@
         "2026-12-15": 249.0,
         "2026-12-16": 249.0,
         "2026-12-18": 239.0,
-        "2026-12-19": 239.0
+        "2026-12-19": 239.0,
+        "2026-12-20": 236.0
       },
       "low_price": 219.0,
-      "synced": "2026-12-19",
-      "prev_price": 249.0,
-      "prev_date": "2026-12-16",
+      "synced": "2026-12-20",
+      "prev_price": 239.0,
+      "prev_date": "2026-12-19",
       "ph_ean": "6934177743665",
-      "rating": 4.4,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-19"
+      "rating": 4.5,
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-20"
     },
     {
       "brand": "Shark",
@@ -535,16 +540,17 @@
         "2026-12-15": 179.0,
         "2026-12-16": 179.0,
         "2026-12-18": 179.0,
-        "2026-12-19": 179.0
+        "2026-12-19": 179.0,
+        "2026-12-20": 179.0
       },
       "low_price": 179.0,
-      "synced": "2026-12-19",
+      "synced": "2026-12-20",
       "prev_price": 182.5,
       "prev_date": "2026-12-03",
       "ph_ean": "0622356281096",
       "rating": 4.5,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-19"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-20"
     },
     {
       "brand": "Levoit",
@@ -614,21 +620,22 @@
         "2026-12-15": 259.0,
         "2026-12-16": 259.0,
         "2026-12-18": 269.0,
-        "2026-12-19": 259.0
+        "2026-12-19": 259.0,
+        "2026-12-20": 259.0
       },
       "low_price": 259.0,
       "ph_ean": "0810043373685",
-      "synced": "2026-12-19",
+      "synced": "2026-12-20",
       "rating": 4.3,
       "prev_price": 269.0,
       "prev_date": "2026-12-18",
       "levering": "Op voorraad. Voor 23:59 uur besteld, donderdag in huis",
-      "levering_check": "2026-12-19"
+      "levering_check": "2026-12-20"
     },
     {
       "brand": "Philips",
       "name": "PureProtect Mini 900 Series AC0921/14",
-      "price": 121.0,
+      "price": 127.49,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -709,16 +716,17 @@
         "2026-12-15": 121.0,
         "2026-12-16": 121.0,
         "2026-12-18": 127.49,
-        "2026-12-19": 121.0
+        "2026-12-19": 121.0,
+        "2026-12-20": 127.49
       },
       "low_price": 99.99,
-      "synced": "2026-12-19",
-      "prev_price": 127.49,
-      "prev_date": "2026-12-18",
+      "synced": "2026-12-20",
+      "prev_price": 121.0,
+      "prev_date": "2026-12-19",
       "ph_ean": "8720389039416",
       "rating": 4.3,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-19"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-20"
     },
     {
       "brand": "Coway",
@@ -804,16 +812,17 @@
         "2026-12-15": 83.99,
         "2026-12-16": 83.99,
         "2026-12-18": 83.99,
-        "2026-12-19": 83.99
+        "2026-12-19": 83.99,
+        "2026-12-20": 83.99
       },
       "low_price": 83.99,
-      "synced": "2026-12-19",
+      "synced": "2026-12-20",
       "ph_ean": "8809825508829",
       "rating": 4.6,
       "prev_price": 124.99,
       "prev_date": "2026-12-06",
       "levering": "Uiterlijk 23 december in huis",
-      "levering_check": "2026-12-19"
+      "levering_check": "2026-12-20"
     },
     {
       "brand": "Levoit",
@@ -898,16 +907,17 @@
         "2026-12-15": 107.49,
         "2026-12-16": 107.49,
         "2026-12-18": 107.49,
-        "2026-12-19": 107.49
+        "2026-12-19": 107.49,
+        "2026-12-20": 107.49
       },
       "low_price": 107.0,
-      "synced": "2026-12-19",
+      "synced": "2026-12-20",
       "prev_price": 107.0,
       "prev_date": "2026-12-13",
       "ph_ean": "0810043372190",
       "rating": 5.0,
       "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
-      "levering_check": "2026-12-19"
+      "levering_check": "2026-12-20"
     }
   ],
   "guide": [

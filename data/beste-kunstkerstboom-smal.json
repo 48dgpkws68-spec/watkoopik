@@ -59,13 +59,14 @@
         "2026-12-15": 50.65,
         "2026-12-16": 50.65,
         "2026-12-18": 50.65,
-        "2026-12-19": 50.65
+        "2026-12-19": 50.65,
+        "2026-12-20": 50.65
       },
       "low_price": 50.65,
       "ph_ean": "8720983084713",
       "levering": "Uiterlijk 23 december in huis",
-      "levering_check": "2026-12-19",
-      "synced": "2026-12-19",
+      "levering_check": "2026-12-20",
+      "synced": "2026-12-20",
       "rating": 4.2
     },
     {
@@ -105,13 +106,14 @@
         "2026-12-15": 160.95,
         "2026-12-16": 160.95,
         "2026-12-18": 160.95,
-        "2026-12-19": 160.95
+        "2026-12-19": 160.95,
+        "2026-12-20": 160.95
       },
       "low_price": 160.95,
       "ph_ean": "8721325475091",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-19",
-      "synced": "2026-12-19"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2026-12-20",
+      "synced": "2026-12-20"
     },
     {
       "brand": "Black Box Trees",
@@ -155,12 +157,13 @@
         "2026-12-15": 37.95,
         "2026-12-16": 37.95,
         "2026-12-18": 35.95,
-        "2026-12-19": 35.95
+        "2026-12-19": 35.95,
+        "2026-12-20": 35.95
       },
       "low_price": 35.95,
-      "synced": "2026-12-19",
+      "synced": "2026-12-20",
       "levering": "Uiterlijk 23 december in huis",
-      "levering_check": "2026-12-19",
+      "levering_check": "2026-12-20",
       "prev_price": 37.95,
       "prev_date": "2026-12-16"
     },
@@ -204,8 +207,8 @@
       "low_price": 37.99,
       "ph_ean": "8720648410178",
       "levering": "",
-      "levering_check": "2026-12-19",
-      "synced": "2026-12-19",
+      "levering_check": "2026-12-20",
+      "synced": "2026-12-20",
       "rating": 4.7,
       "prev_price": 39.99,
       "prev_date": "2026-12-15"
@@ -213,7 +216,7 @@
     {
       "brand": "Everlands",
       "name": "Pencil Pine 180 cm met 200 lampjes",
-      "price": 69.08,
+      "price": 73.28,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -264,16 +267,17 @@
         "2026-12-15": 74.67,
         "2026-12-16": 74.67,
         "2026-12-18": 64.95,
-        "2026-12-19": 69.08
+        "2026-12-19": 69.08,
+        "2026-12-20": 73.28
       },
       "low_price": 49.94,
       "ph_ean": "8720194550601",
-      "synced": "2026-12-19",
-      "prev_price": 64.95,
-      "prev_date": "2026-12-18",
+      "synced": "2026-12-20",
+      "prev_price": 69.08,
+      "prev_date": "2026-12-19",
       "rating": 5.0,
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-19"
+      "levering": "2 - 3 weken",
+      "levering_check": "2026-12-20"
     },
     {
       "brand": "Treb",
@@ -311,13 +315,14 @@
         "2026-12-15": 39.99,
         "2026-12-16": 39.99,
         "2026-12-18": 39.99,
-        "2026-12-19": 39.99
+        "2026-12-19": 39.99,
+        "2026-12-20": 39.99
       },
       "low_price": 39.99,
       "ph_ean": "8718533070835",
       "levering": "Uiterlijk 23 december in huis",
-      "levering_check": "2026-12-19",
-      "synced": "2026-12-19",
+      "levering_check": "2026-12-20",
+      "synced": "2026-12-20",
       "rating": 4.6
     },
     {
@@ -326,7 +331,7 @@
       "price": 69.99,
       "score": 8.3,
       "label": null,
-      "reviews": "bol-score 3,5 van 5",
+      "reviews": "bol-score 3,4 van 5",
       "oneliner": "Besneeuwde potloodboom van 60 cm breed met 250 warmwitte LED.",
       "specs": {
         "Hoogte": "180 cm",
@@ -376,16 +381,17 @@
         "2026-12-15": 69.99,
         "2026-12-16": 69.99,
         "2026-12-18": 69.99,
-        "2026-12-19": 69.99
+        "2026-12-19": 69.99,
+        "2026-12-20": 69.99
       },
       "low_price": 69.99,
       "ph_ean": "0602226069931",
-      "synced": "2026-12-19",
+      "synced": "2026-12-20",
       "prev_price": 79.99,
       "prev_date": "2026-11-30",
-      "rating": 3.5,
+      "rating": 3.4,
       "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-19"
+      "levering_check": "2026-12-20"
     },
     {
       "brand": "Black Box Trees",
@@ -429,15 +435,16 @@
         "2026-12-15": 34.59,
         "2026-12-16": 33.39,
         "2026-12-18": 33.39,
-        "2026-12-19": 33.39
+        "2026-12-19": 33.39,
+        "2026-12-20": 33.39
       },
       "low_price": 33.39,
       "rating": 4.5,
-      "synced": "2026-12-19",
+      "synced": "2026-12-20",
       "prev_price": 34.59,
       "prev_date": "2026-12-15",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-19"
+      "levering_check": "2026-12-20"
     },
     {
       "brand": "Kerstkroon",
@@ -481,10 +488,10 @@
         "2026-12-15": 49.95
       },
       "low_price": 49.95,
-      "synced": "2026-12-19",
+      "synced": "2026-12-20",
       "rating": 4.0,
       "levering": "",
-      "levering_check": "2026-12-19"
+      "levering_check": "2026-12-20"
     },
     {
       "brand": "Costway",
@@ -492,7 +499,7 @@
       "price": 51.29,
       "score": 7.7,
       "label": null,
-      "reviews": "bol-score 3,5 van 5",
+      "reviews": "bol-score 3,4 van 5",
       "oneliner": "De smalste boom in deze lijst: 45 cm breed met 130 led.",
       "specs": {
         "Hoogte": "150 cm",
@@ -527,13 +534,14 @@
         "2026-12-15": 51.29,
         "2026-12-16": 51.29,
         "2026-12-18": 51.29,
-        "2026-12-19": 51.29
+        "2026-12-19": 51.29,
+        "2026-12-20": 51.29
       },
       "low_price": 51.29,
-      "rating": 3.5,
-      "synced": "2026-12-19",
+      "rating": 3.4,
+      "synced": "2026-12-20",
       "levering": "Uiterlijk 28 december in huis",
-      "levering_check": "2026-12-19"
+      "levering_check": "2026-12-20"
     }
   ],
   "guide": [

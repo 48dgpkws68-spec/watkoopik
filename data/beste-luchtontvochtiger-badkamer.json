@@ -61,14 +61,15 @@
         "2026-12-15": 114.99,
         "2026-12-16": 114.99,
         "2026-12-18": 106.99,
-        "2026-12-19": 106.99
+        "2026-12-19": 106.99,
+        "2026-12-20": 106.99
       },
       "low_price": 106.99,
       "ph_ean": "8438639001266",
       "rating": 4.7,
-      "synced": "2026-12-19",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-19",
+      "synced": "2026-12-20",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-20",
       "prev_price": 114.99,
       "prev_date": "2026-12-16"
     },
@@ -110,14 +111,15 @@
         "2026-12-15": 119.99,
         "2026-12-16": 116.99,
         "2026-12-18": 111.99,
-        "2026-12-19": 111.99
+        "2026-12-19": 111.99,
+        "2026-12-20": 111.99
       },
       "low_price": 111.99,
       "ph_ean": "8720195254744",
       "rating": 4.6,
-      "synced": "2026-12-19",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-19",
+      "synced": "2026-12-20",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-20",
       "prev_price": 116.99,
       "prev_date": "2026-12-16"
     },
@@ -159,21 +161,22 @@
         "2026-12-15": 87.69,
         "2026-12-16": 87.69,
         "2026-12-18": 87.69,
-        "2026-12-19": 87.69
+        "2026-12-19": 87.69,
+        "2026-12-20": 87.69
       },
       "low_price": 87.69,
       "ph_ean": "0788856597720",
       "rating": 4.9,
-      "synced": "2026-12-19",
+      "synced": "2026-12-20",
       "levering": "Uiterlijk 28 december in huis",
-      "levering_check": "2026-12-19",
+      "levering_check": "2026-12-20",
       "prev_price": 89.99,
       "prev_date": "2026-12-13"
     },
     {
       "brand": "MeacoDry",
       "name": "Arete One 6L",
-      "price": 222.0,
+      "price": 145.0,
       "score": 8.8,
       "label": "Beste premium",
       "reviews": "bol-score 4,8 van 5",
@@ -208,16 +211,17 @@
         "2026-12-15": 222.0,
         "2026-12-16": 201.51,
         "2026-12-18": 222.0,
-        "2026-12-19": 222.0
+        "2026-12-19": 222.0,
+        "2026-12-20": 145.0
       },
-      "low_price": 201.51,
+      "low_price": 145.0,
       "ph_ean": "5060409605768",
       "rating": 4.8,
-      "synced": "2026-12-19",
-      "levering": "1 - 2 weken",
-      "levering_check": "2026-12-19",
-      "prev_price": 201.51,
-      "prev_date": "2026-12-16"
+      "synced": "2026-12-20",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-20",
+      "prev_price": 222.0,
+      "prev_date": "2026-12-19"
     },
     {
       "brand": "Tristar",
@@ -257,14 +261,15 @@
         "2026-12-15": 89.99,
         "2026-12-16": 89.99,
         "2026-12-18": 89.99,
-        "2026-12-19": 99.99
+        "2026-12-19": 99.99,
+        "2026-12-20": 99.99
       },
       "low_price": 89.99,
       "ph_ean": "8711658522593",
       "rating": 4.5,
-      "synced": "2026-12-19",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-19",
+      "synced": "2026-12-20",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-20",
       "prev_price": 89.99,
       "prev_date": "2026-12-18"
     },
@@ -306,19 +311,20 @@
         "2026-12-15": 139.99,
         "2026-12-16": 139.99,
         "2026-12-18": 139.99,
-        "2026-12-19": 139.99
+        "2026-12-19": 139.99,
+        "2026-12-20": 139.99
       },
       "low_price": 139.99,
       "ph_ean": "8720828027219",
       "rating": 4.6,
-      "synced": "2026-12-19",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-19"
+      "synced": "2026-12-20",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-20"
     },
     {
       "brand": "Qlima",
       "name": "D 812 Smart",
-      "price": 187.09,
+      "price": 188.09,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -353,16 +359,17 @@
         "2026-12-15": 186.47,
         "2026-12-16": 186.47,
         "2026-12-18": 186.87,
-        "2026-12-19": 187.09
+        "2026-12-19": 187.09,
+        "2026-12-20": 188.09
       },
       "low_price": 186.37,
       "ph_ean": "8713508793023",
       "rating": 4.3,
-      "synced": "2026-12-19",
-      "prev_price": 186.87,
-      "prev_date": "2026-12-18",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-19"
+      "synced": "2026-12-20",
+      "prev_price": 187.09,
+      "prev_date": "2026-12-19",
+      "levering": "Op voorraad. Voor 18:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-20"
     },
     {
       "brand": "Pro Breeze",
@@ -402,14 +409,15 @@
         "2026-12-15": 180.73,
         "2026-12-16": 180.73,
         "2026-12-18": 229.99,
-        "2026-12-19": 229.99
+        "2026-12-19": 229.99,
+        "2026-12-20": 229.99
       },
       "low_price": 180.73,
       "ph_ean": "5060596026124",
       "rating": 4.5,
-      "synced": "2026-12-19",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-19",
+      "synced": "2026-12-20",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-20",
       "prev_price": 180.73,
       "prev_date": "2026-12-16"
     },
@@ -451,14 +459,15 @@
         "2026-12-15": 82.95,
         "2026-12-16": 82.95,
         "2026-12-18": 82.95,
-        "2026-12-19": 82.95
+        "2026-12-19": 82.95,
+        "2026-12-20": 82.95
       },
       "low_price": 82.95,
       "ph_ean": "8721325892157",
       "rating": 4.6,
-      "synced": "2026-12-19",
+      "synced": "2026-12-20",
       "levering": "Uiterlijk 22 december in huis",
-      "levering_check": "2026-12-19"
+      "levering_check": "2026-12-20"
     },
     {
       "brand": "AtmosPure",
@@ -498,14 +507,15 @@
         "2026-12-15": 129.99,
         "2026-12-16": 129.99,
         "2026-12-18": 129.99,
-        "2026-12-19": 129.99
+        "2026-12-19": 129.99,
+        "2026-12-20": 129.99
       },
       "low_price": 129.99,
       "ph_ean": "8720892262844",
       "rating": 4.3,
-      "synced": "2026-12-19",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-19",
+      "synced": "2026-12-20",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-20",
       "prev_price": 139.99,
       "prev_date": "2026-12-13"
     }
