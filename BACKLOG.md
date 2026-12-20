@@ -21,8 +21,12 @@ Formaat: slug | cat | query | titel | emoji
 # Telefoonaccessoires geschrapt (winstplan 11 dec 2026): geen gidsen over hoesjes, screenprotectors, opladers, snelladers, powerbanks of oplaadstations (0,02 euro per klik). Niet opnieuw toevoegen.
 
 # weekrapport 20 dec 2026: Search Console 7 kliks/22 vertoningen (28 d), enige niet-merk-zoekopdracht "beste robotstofzuiger met dweilfunctie"; januari = goede voornemens + koude nachten (categorie 1 en 2)
-[ ] beste-elektrische-onderdeken | slapen | elektrische onderdeken | De 10 beste elektrische onderdekens van 2026 | 🛏️ (weekrapport 20 dec)
-[ ] beste-dweilrobot | huishouden | dweilrobot | De 10 beste dweilrobots van 2026 | 🤖 (weekrapport 20 dec, buur van dweilfunctie-zoekopdracht)
+[x] beste-elektrische-onderdeken | slapen | elektrische onderdeken | De 10 beste elektrische onderdekens van 2026 | 🛏️ (weekrapport 20 dec)
+[x] beste-dweilrobot | huishouden | dweilrobot | De 10 beste dweilrobots van 2026 | 🤖 (weekrapport 20 dec, buur van dweilfunctie-zoekopdracht)
+
+# ChatGPT-spoor middag 20 dec 2026 (14:13): slapen en januari
+[x] beste-matras-warme-slaper | slapen | matras warme slaper | De 10 beste matrassen voor warme slapers van 2026 | 🛏️ (google_wacht)
+[x] beste-loopband-met-helling | sport | loopband met helling | De 10 beste loopbanden met helling van 2026 | 🏃 (google_wacht)
 
 # ChatGPT-spoor middag 20 dec 2026 (14:13): slapen, januari en huishouden
 [x] beste-robotstofzuiger-goedkoop | huishouden | robotstofzuiger goedkoop | De 10 beste goedkope robotstofzuigers van 2026 | 🤖 (google_wacht, stond al verderop)
