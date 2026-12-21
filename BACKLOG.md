@@ -24,6 +24,11 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-elektrische-onderdeken | slapen | elektrische onderdeken | De 10 beste elektrische onderdekens van 2026 | 🛏️ (weekrapport 20 dec)
 [x] beste-dweilrobot | huishouden | dweilrobot | De 10 beste dweilrobots van 2026 | 🤖 (weekrapport 20 dec, buur van dweilfunctie-zoekopdracht)
 
+# ChatGPT-spoor ochtend 21 dec 2026 (07:13): vier verschillende productsoorten
+[x] beste-zwangerschapskussen | slapen | zwangerschapskussen | De 10 beste zwangerschapskussens van 2026 | 🤰 (google_wacht)
+[x] beste-drinkfles | sport | drinkfles | De 10 beste drinkflessen van 2026 | 💧 (google_wacht)
+[x] beste-nat-droog-vloerreiniger | huishouden | nat droog vloerreiniger | De 10 beste vloerreinigers van 2026 | 🧽 (google_wacht)
+
 # ChatGPT-spoor nachtrun 21 dec 2026: vier verschillende productsoorten
 [x] beste-broodbakmachine | keuken | broodbakmachine | De 10 beste broodbakmachines van 2026 | 🍞 (google_wacht)
 [x] beste-bloeddrukmeter | gezondheid | bloeddrukmeter | De 10 beste bloeddrukmeters van 2026 | ❤️ (google_wacht)
@@ -457,7 +462,7 @@ Formaat: slug | cat | query | titel | emoji
 [ ] beste-nas | computer | nas | De 10 beste NAS-systemen van 2026 | 🗄️
 [ ] beste-smartwatch-dames | telefoon | smartwatch dames | De 10 beste damessmartwatches van 2026 | ⌚
 [ ] beste-blu-ray-speler | elektronica | blu ray speler | De 10 beste blu-rayspelers van 2026 | 💿
-[ ] beste-koffiezetapparaat | keuken | filterkoffiezetapparaat | De 10 beste filterkoffiezetapparaten van 2026 | ☕
+[x] beste-koffiezetapparaat | keuken | filterkoffiezetapparaat | De 10 beste filterkoffiezetapparaten van 2026 | ☕
 [ ] beste-router | computer | wifi router | De 10 beste routers van 2026 | 📡
 [ ] beste-smartwatch-heren | telefoon | smartwatch heren | De 10 beste herensmartwatches van 2026 | ⌚
 [ ] beste-mini-beamer | elektronica | mini beamer | De 10 beste mini-beamers van 2026 | 📽️

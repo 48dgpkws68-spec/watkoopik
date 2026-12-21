@@ -33,14 +33,12 @@
 [ ] beste-matras-140x200 | slapen | matras 140x200 | De 10 beste matrassen 140x200 van 2026 | 🛏️
 [ ] beste-grafische-kaart | computer | videokaart | De 10 beste videokaarten van 2026 | 🖥️
 [ ] beste-dubbele-airfryer | keuken | dubbele airfryer | De 10 beste dubbele airfryers van 2026 | 🍟
-[ ] beste-nat-droog-vloerreiniger | huishouden | wet dry vacuum | De 10 beste nat-droog vloerreinigers van 2026 | 💧
 [ ] beste-pizzaoven | klussen | pizzaoven | De 10 beste pizzaovens van 2026 | 🍕
 [ ] beste-xbox | gaming | xbox series | De 10 beste Xbox consoles van 2026 | 🎮
 [ ] beste-zomerdekbed | slapen | zomerdekbed | De 10 beste zomerdekbedden van 2026 | 🛏️
 [ ] beste-elektrische-step | auto | elektrische step | De 10 beste elektrische steps van 2026 | 🛴
 [ ] beste-ups | computer | ups noodstroom | De 10 beste UPS-systemen van 2026 | 🔋
 [ ] beste-bouwlamp | klussen | bouwlamp led | De 10 beste bouwlampen van 2026 | 💡
-[ ] beste-zwangerschapskussen | kind | zwangerschapskussen | De 10 beste zwangerschapskussens van 2026 | 🤰
 [ ] beste-airfryer-met-kijkvenster | keuken | airfryer met kijkvenster | De 10 beste airfryers met kijkvenster van 2026 | 🍟
 [ ] beste-handstofzuiger | huishouden | handstofzuiger | De 10 beste handstofzuigers van 2026 | 🧹
 [ ] beste-eettafel | wonen | eettafel | De 10 beste eettafels van 2026 | 🍽️
@@ -112,7 +110,6 @@
 [ ] beste-fotoprinter | foto | fotoprinter | De 10 beste fotoprinters van 2026 | 🖨️
 [ ] beste-streaming-microfoon | audio | usb microfoon | De 10 beste USB-microfoons van 2026 | 🎙️
 [ ] beste-wokpan | keuken | wokpan | De 10 beste wokpannen van 2026 | 🥘
-[ ] beste-drinkfles | sport | drinkfles | De 10 beste drinkflessen van 2026 | 🧴
 [ ] beste-droogkast | huishouden | droogkast elektrisch | De 10 beste droogkasten van 2026 | 🧺
 [ ] beste-massagestoel | gezondheid | massagestoel | De 10 beste massagestoelen van 2026 | 💆
 [ ] beste-ipl-apparaat | verzorging | ipl ontharing | De 10 beste IPL-apparaten van 2026 | ✨

@@ -23,7 +23,7 @@
     "meervoud": "stofzuigers",
     "cat": "huishouden",
     "main": "beste-stofzuiger",
-    "match": "^(stofzuiger.*|stille-stofzuiger|steelstofzuiger.*|robotstofzuiger.*|kruimeldief|nat-droogzuiger)$",
+    "match": "^(stofzuiger.*|stille-stofzuiger|steelstofzuiger.*|robotstofzuiger.*|kruimeldief|nat-droogzuiger|nat-droog-vloerreiniger)$",
     "intro": "De juiste stofzuiger hangt af van je huis. Met veel tapijt of een hond werkt een sterke sledestofzuiger vaak beter, voor snel tussendoor is een steelstofzuiger handiger en een robotstofzuiger houdt de vloer dagelijks bij zonder dat jij iets doet. Hieronder vind je al onze stofzuigergidsen naast elkaar, van stil tot extra krachtig. Per gids zie je meteen de nummer 1 en de slimste koop met de prijs van vandaag."
   },
   {
@@ -41,7 +41,7 @@
     "meervoud": "koffiemachines",
     "cat": "keuken",
     "main": "beste-koffiemachine",
-    "match": "^(koffiemachine.*|espressomachine.*)$",
+    "match": "^(koffiemachine.*|espressomachine.*|koffiezetapparaat)$",
     "intro": "Bonen, capsules of zelf een espresso zetten? Een volautomatische bonenmachine maakt met een druk op de knop verse koffie. Een espressomachine met pistonhouder geeft meer controle maar vraagt wat oefening. Hieronder staan al onze koffiegidsen, ook voor beginners en voor een budget onder 500 euro. Per gids zie je de beste keuze en wat die vandaag kost."
   },
   {
