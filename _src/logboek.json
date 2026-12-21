@@ -127,7 +127,7 @@
     "bron": "data"
    }
   ],
-  "_tot": "10fe2d34e2c8830c6e27e463ea3cfab65ea1e36c",
+  "_tot": "01084cda0ea21b2848a36a85579f674a8fdb532a",
   "_ps": [
    {
     "brand": "LG",
@@ -351,7 +351,7 @@
     "bron": "data"
    }
   ],
-  "_tot": "10fe2d34e2c8830c6e27e463ea3cfab65ea1e36c",
+  "_tot": "01084cda0ea21b2848a36a85579f674a8fdb532a",
   "_ps": [
    {
     "brand": "LG",
@@ -529,7 +529,7 @@
     "bron": "data"
    }
   ],
-  "_tot": "10fe2d34e2c8830c6e27e463ea3cfab65ea1e36c",
+  "_tot": "01084cda0ea21b2848a36a85579f674a8fdb532a",
   "_ps": [
    {
     "brand": "Hisense",
@@ -800,7 +800,7 @@
     "bron": "data"
    }
   ],
-  "_tot": "10fe2d34e2c8830c6e27e463ea3cfab65ea1e36c",
+  "_tot": "01084cda0ea21b2848a36a85579f674a8fdb532a",
   "_ps": [
    {
     "brand": "CHiQ",
@@ -853,7 +853,7 @@
   "start": "2026-10-17",
   "n": 10,
   "events": [],
-  "_tot": "10fe2d34e2c8830c6e27e463ea3cfab65ea1e36c",
+  "_tot": "01084cda0ea21b2848a36a85579f674a8fdb532a",
   "_ps": [
    {
     "brand": "Roborock",
@@ -918,9 +918,19 @@
     "in": "TTGO C3 28 inch",
     "plek": 6,
     "paar": true
+   },
+   {
+    "d": "2026-12-21",
+    "t": "vervangen",
+    "uit": "SAXXX Premium Sport Trapez 28 inch",
+    "in": "Maxtron Marathon stadsfiets",
+    "plek": 3,
+    "paar": true,
+    "waarom": "niet meer leverbaar bij bol",
+    "bron": "data"
    }
   ],
-  "_tot": "b5ad377f0543b0fff83ef86a537189c8f3f49c01",
+  "_tot": "01084cda0ea21b2848a36a85579f674a8fdb532a",
   "_ps": [
    {
     "brand": "REX",
@@ -933,9 +943,9 @@
     "ean": "4262508280056"
    },
    {
-    "brand": "SAXXX",
-    "name": "Premium Sport Trapez 28 inch",
-    "ean": "4260416585171"
+    "brand": "Maxtron",
+    "name": "Marathon stadsfiets",
+    "ean": "0762740023441"
    },
    {
     "brand": "Watt",
@@ -1045,7 +1055,7 @@
     "bron": "data"
    }
   ],
-  "_tot": "10fe2d34e2c8830c6e27e463ea3cfab65ea1e36c",
+  "_tot": "01084cda0ea21b2848a36a85579f674a8fdb532a",
   "_ps": [
    {
     "brand": "Philips",
@@ -1103,7 +1113,7 @@
   "start": "2026-10-21",
   "n": 10,
   "events": [],
-  "_tot": "b5ad377f0543b0fff83ef86a537189c8f3f49c01",
+  "_tot": "01084cda0ea21b2848a36a85579f674a8fdb532a",
   "_ps": [
    {
     "brand": "WOOOD",
@@ -1310,7 +1320,7 @@
     "bron": "data"
    }
   ],
-  "_tot": "10fe2d34e2c8830c6e27e463ea3cfab65ea1e36c",
+  "_tot": "01084cda0ea21b2848a36a85579f674a8fdb532a",
   "_ps": [
    {
     "brand": "LG",
@@ -1515,7 +1525,7 @@
     "bron": "data"
    }
   ],
-  "_tot": "10fe2d34e2c8830c6e27e463ea3cfab65ea1e36c",
+  "_tot": "01084cda0ea21b2848a36a85579f674a8fdb532a",
   "_ps": [
    {
     "brand": "Hisense",
@@ -1654,7 +1664,7 @@
     "paar": true
    }
   ],
-  "_tot": "10fe2d34e2c8830c6e27e463ea3cfab65ea1e36c",
+  "_tot": "01084cda0ea21b2848a36a85579f674a8fdb532a",
   "_ps": [
    {
     "brand": "Apple",
@@ -1775,9 +1785,39 @@
     "in": "Lenovo LOQ Tower 26ADR10 91DF004AMH (Ryzen 7 8745HX, RTX 5060)",
     "plek": 9,
     "paar": true
+   },
+   {
+    "d": "2026-12-21",
+    "t": "vervangen",
+    "uit": "HP OMEN 35L GT16-0260nd (Core Ultra 7 265K, RTX 5080)",
+    "in": "Scan 3XS Systems Elite Stage 7 (Ryzen 7 7800X3D, RTX 5080)",
+    "plek": 2,
+    "paar": true,
+    "waarom": "niet meer leverbaar bij bol",
+    "bron": "data"
+   },
+   {
+    "d": "2026-12-21",
+    "t": "vervangen",
+    "uit": "HP OMEN 35L GT16-1773nd (Ryzen 7 7800X3D, RTX 5070)",
+    "in": "AZZA Prime Gaming PC (Ryzen 7 7800X3D, RTX 5070)",
+    "plek": 3,
+    "paar": true,
+    "waarom": "niet meer leverbaar bij bol",
+    "bron": "data"
+   },
+   {
+    "d": "2026-12-21",
+    "t": "vervangen",
+    "uit": "ASUS ROG G700 G700TF-05225F115W (Core Ultra 5 225F, RTX 5060)",
+    "in": "Lenovo Legion T5 30AGB10 90YJ0094MH (Ryzen 5 7600, RTX 5060 Ti)",
+    "plek": 8,
+    "paar": true,
+    "waarom": "niet meer leverbaar bij bol",
+    "bron": "data"
    }
   ],
-  "_tot": "b5ad377f0543b0fff83ef86a537189c8f3f49c01",
+  "_tot": "01084cda0ea21b2848a36a85579f674a8fdb532a",
   "_ps": [
    {
     "brand": "Scan",
@@ -1785,14 +1825,14 @@
     "ean": "5055948963264"
    },
    {
-    "brand": "HP",
-    "name": "OMEN 35L GT16-0260nd (Core Ultra 7 265K, RTX 5080)",
-    "ean": "0198990504735"
+    "brand": "Scan",
+    "name": "3XS Systems Elite Stage 7 (Ryzen 7 7800X3D, RTX 5080)",
+    "ean": "5055948963295"
    },
    {
-    "brand": "HP",
-    "name": "OMEN 35L GT16-1773nd (Ryzen 7 7800X3D, RTX 5070)",
-    "ean": "0199896662338"
+    "brand": "AZZA",
+    "name": "Prime Gaming PC (Ryzen 7 7800X3D, RTX 5070)",
+    "ean": "8721447842030"
    },
    {
     "brand": "Scan",
@@ -1815,9 +1855,9 @@
     "ean": "8721447841965"
    },
    {
-    "brand": "ASUS",
-    "name": "ROG G700 G700TF-05225F115W (Core Ultra 5 225F, RTX 5060)",
-    "ean": "4711636406796"
+    "brand": "Lenovo",
+    "name": "Legion T5 30AGB10 90YJ0094MH (Ryzen 5 7600, RTX 5060 Ti)",
+    "ean": "0199274389871"
    },
    {
     "brand": "Lenovo",
@@ -2032,7 +2072,7 @@
     "bron": "data"
    }
   ],
-  "_tot": "10fe2d34e2c8830c6e27e463ea3cfab65ea1e36c",
+  "_tot": "01084cda0ea21b2848a36a85579f674a8fdb532a",
   "_ps": [
    {
     "brand": "Samsung",
@@ -2125,7 +2165,7 @@
     "paar": true
    }
   ],
-  "_tot": "10fe2d34e2c8830c6e27e463ea3cfab65ea1e36c",
+  "_tot": "01084cda0ea21b2848a36a85579f674a8fdb532a",
   "_ps": [
    {
     "brand": "Dimplex",
@@ -2183,7 +2223,7 @@
   "start": "2026-10-21",
   "n": 10,
   "events": [],
-  "_tot": "b5ad377f0543b0fff83ef86a537189c8f3f49c01",
+  "_tot": "01084cda0ea21b2848a36a85579f674a8fdb532a",
   "_ps": [
    {
     "brand": "Anno 1588",
@@ -2360,7 +2400,7 @@
     "bron": "data"
    }
   ],
-  "_tot": "10fe2d34e2c8830c6e27e463ea3cfab65ea1e36c",
+  "_tot": "01084cda0ea21b2848a36a85579f674a8fdb532a",
   "_ps": [
    {
     "brand": "LG",
@@ -2471,7 +2511,7 @@
     "paar": true
    }
   ],
-  "_tot": "10fe2d34e2c8830c6e27e463ea3cfab65ea1e36c",
+  "_tot": "01084cda0ea21b2848a36a85579f674a8fdb532a",
   "_ps": [
    {
     "brand": "Samsung",
@@ -2622,7 +2662,7 @@
     "bron": "data"
    }
   ],
-  "_tot": "10fe2d34e2c8830c6e27e463ea3cfab65ea1e36c",
+  "_tot": "01084cda0ea21b2848a36a85579f674a8fdb532a",
   "_ps": [
    {
     "brand": "Hisense",
@@ -2727,7 +2767,7 @@
     "bron": "data"
    }
   ],
-  "_tot": "51aaca6839867dd46b9879cc1853f40f76ae3b4a",
+  "_tot": "01084cda0ea21b2848a36a85579f674a8fdb532a",
   "_ps": [
    {
     "brand": "Livn",
@@ -3016,7 +3056,7 @@
     "naar": "PristinePine Nordic Forest Fir 180 cm met 280 LED"
    }
   ],
-  "_tot": "10fe2d34e2c8830c6e27e463ea3cfab65ea1e36c",
+  "_tot": "01084cda0ea21b2848a36a85579f674a8fdb532a",
   "_ps": [
    {
     "brand": "PristinePine",
@@ -3137,7 +3177,7 @@
     "bron": "data"
    }
   ],
-  "_tot": "10fe2d34e2c8830c6e27e463ea3cfab65ea1e36c",
+  "_tot": "01084cda0ea21b2848a36a85579f674a8fdb532a",
   "_ps": [
    {
     "brand": "Royal Christmas",
@@ -3286,7 +3326,7 @@
     "bron": "data"
    }
   ],
-  "_tot": "10fe2d34e2c8830c6e27e463ea3cfab65ea1e36c",
+  "_tot": "01084cda0ea21b2848a36a85579f674a8fdb532a",
   "_ps": [
    {
     "brand": "Triumph Tree",
@@ -3393,7 +3433,7 @@
     "bron": "data"
    }
   ],
-  "_tot": "10fe2d34e2c8830c6e27e463ea3cfab65ea1e36c",
+  "_tot": "01084cda0ea21b2848a36a85579f674a8fdb532a",
   "_ps": [
    {
     "brand": "Ducky Dons",
@@ -3594,7 +3634,7 @@
     "bron": "data"
    }
   ],
-  "_tot": "10fe2d34e2c8830c6e27e463ea3cfab65ea1e36c",
+  "_tot": "01084cda0ea21b2848a36a85579f674a8fdb532a",
   "_ps": [
    {
     "brand": "Xiaomi",
