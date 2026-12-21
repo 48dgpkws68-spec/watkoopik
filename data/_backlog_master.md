@@ -124,7 +124,6 @@
 [ ] beste-braadpan | keuken | gietijzeren braadpan | De 10 beste braadpannen van 2026 | 🍲
 [ ] beste-trapladder | huishouden | trapladder | De 10 beste trapladders van 2026 | 🪜
 [ ] beste-skateboard | sport | skateboard | De 10 beste skateboards van 2026 | 🛹
-[ ] beste-massagekussen | gezondheid | shiatsu massagekussen | De 10 beste shiatsu massagekussens van 2026 | 💆
 [ ] beste-haardroger-met-diffuser | verzorging | fohn met diffuser | De 10 beste föhns met diffuser van 2026 | 💨
 [ ] beste-hottub | klussen | hottub | De 10 beste hottubs van 2026 | 🛁
 [ ] beste-statiefventilator | wonen | statiefventilator | De 10 beste statiefventilatoren van 2026 | 💨
@@ -183,7 +182,6 @@
 [ ] beste-keukenweegschaal | keuken | keukenweegschaal | De 10 beste keukenweegschalen van 2026 | ⚖️
 [ ] beste-instant-camera | foto | instant camera | De 10 beste instant camera's van 2026 | 📸
 [ ] beste-beengeleiding-koptelefoon | audio | bone conduction koptelefoon | De 10 beste beengeleidingskoptelefoons van 2026 | 🎧
-[ ] beste-fietstrainer | sport | fietstrainer | De 10 beste fietstrainers van 2026 | 🚴
 [ ] beste-koortsthermometer | gezondheid | oorthermometer | De 10 beste oorthermometers van 2026 | 🌡️
 [ ] beste-gezichtsreinigingsborstel | verzorging | gezichtsreiniger elektrisch | De 10 beste gezichtsreinigingsborstels van 2026 | 🧖
 [ ] beste-brandblusser | wonen | brandblusser | De 10 beste brandblussers van 2026 | 🧯
@@ -422,7 +420,6 @@
 [ ] beste-zitkussen | gezondheid | ergonomisch zitkussen | De 10 beste ergonomische zitkussens van 2026 | 🪑
 [ ] beste-soundbar-met-subwoofer | audio | soundbar met subwoofer | De 10 beste soundbars met subwoofer van 2026 | 🔊
 [ ] beste-leeslamp | wonen | leeslamp | De 10 beste leeslampen van 2026 | 📖
-[ ] beste-vloerkleed | wonen | vloerkleed | De 10 beste vloerkleden van 2026 | 🟫
 [ ] beste-ligbed | klussen | ligbed | De 10 beste ligbedden van 2026 | ☀️
 [ ] beste-reisstrijkijzer | reizen | reisstrijkijzer | De 10 beste reisstrijkijzers van 2026 | 👕
 [ ] beste-veldbed | outdoor | veldbed | De 10 beste veldbedden van 2026 | 🛏️
@@ -438,7 +435,6 @@
 [ ] beste-stappenteller | gezondheid | stappenteller | De 10 beste stappentellers van 2026 | 🚶
 [ ] beste-waterdichte-speaker | audio | waterdichte speaker | De 10 beste waterdichte speakers van 2026 | 🔊
 [ ] beste-kerstverlichting | wonen | kerstverlichting buiten | De 10 beste kerstverlichting sets van 2026 | 🎄
-[ ] beste-gordijnen | wonen | verduisterende gordijnen | De 10 beste verduisterende gordijnen van 2026 | 🪟
 [ ] beste-hangmat | klussen | hangmat | De 10 beste hangmatten van 2026 | 🌴
 [ ] beste-reisfohn | reizen | reis fohn | De 10 beste reisföhns van 2026 | 💨
 [ ] beste-campingstoel | outdoor | campingstoel | De 10 beste campingstoelen van 2026 | 🪑

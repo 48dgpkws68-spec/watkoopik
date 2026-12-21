@@ -24,6 +24,12 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-elektrische-onderdeken | slapen | elektrische onderdeken | De 10 beste elektrische onderdekens van 2026 | 🛏️ (weekrapport 20 dec)
 [x] beste-dweilrobot | huishouden | dweilrobot | De 10 beste dweilrobots van 2026 | 🤖 (weekrapport 20 dec, buur van dweilfunctie-zoekopdracht)
 
+# ChatGPT-spoor middag 21 dec 2026 (14:13): vier verschillende productsoorten (uit data/_backlog_master.md)
+[x] beste-verduisterende-gordijnen | slapen | verduisterende gordijnen | De 10 beste verduisterende gordijnen van 2026 | 🪟 (google_wacht)
+[x] beste-massagekussen | gezondheid | shiatsu massagekussen | De 10 beste massagekussens van 2026 | 💆 (google_wacht)
+[x] beste-vloerkleed | wonen | vloerkleed | De 10 beste vloerkleden van 2026 | 🟫 (google_wacht)
+[x] beste-fietstrainer | sport | fietstrainer | De 10 beste fietstrainers van 2026 | 🚴 (google_wacht)
+
 # ChatGPT-spoor ochtend 21 dec 2026 (07:13): vier verschillende productsoorten
 [x] beste-zwangerschapskussen | slapen | zwangerschapskussen | De 10 beste zwangerschapskussens van 2026 | 🤰 (google_wacht)
 [x] beste-drinkfles | sport | drinkfles | De 10 beste drinkflessen van 2026 | 💧 (google_wacht)
