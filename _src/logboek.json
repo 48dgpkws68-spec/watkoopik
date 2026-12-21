@@ -349,9 +349,19 @@
     "paar": true,
     "waarom": "niet meer leverbaar bij bol in 65 inch",
     "bron": "data"
+   },
+   {
+    "d": "2026-12-21",
+    "t": "vervangen",
+    "uit": "TCL 65P79L",
+    "in": "Hisense 65E8S",
+    "plek": 10,
+    "paar": true,
+    "waarom": "niet meer leverbaar bij bol",
+    "bron": "data"
    }
   ],
-  "_tot": "01084cda0ea21b2848a36a85579f674a8fdb532a",
+  "_tot": "b45c7aca4dd371015cadfdfa1753046105be486c",
   "_ps": [
    {
     "brand": "LG",
@@ -399,9 +409,9 @@
     "ean": "5901292526986"
    },
    {
-    "brand": "TCL",
-    "name": "65P79L",
-    "ean": "5901292531348"
+    "brand": "Hisense",
+    "name": "65E8S",
+    "ean": "6942351434773"
    }
   ]
  },
@@ -2070,9 +2080,19 @@
     "paar": true,
     "waarom": "niet meer leverbaar bij bol",
     "bron": "data"
+   },
+   {
+    "d": "2026-12-21",
+    "t": "vervangen",
+    "uit": "TCL 65P79L",
+    "in": "Hisense 65E8S",
+    "plek": 9,
+    "paar": true,
+    "waarom": "niet meer leverbaar bij bol",
+    "bron": "data"
    }
   ],
-  "_tot": "01084cda0ea21b2848a36a85579f674a8fdb532a",
+  "_tot": "b45c7aca4dd371015cadfdfa1753046105be486c",
   "_ps": [
    {
     "brand": "Samsung",
@@ -2115,9 +2135,9 @@
     "ean": "5901292526986"
    },
    {
-    "brand": "TCL",
-    "name": "65P79L",
-    "ean": "5901292531348"
+    "brand": "Hisense",
+    "name": "65E8S",
+    "ean": "6942351434773"
    },
    {
     "brand": "Philips",
@@ -3634,7 +3654,7 @@
     "bron": "data"
    }
   ],
-  "_tot": "01084cda0ea21b2848a36a85579f674a8fdb532a",
+  "_tot": "b45c7aca4dd371015cadfdfa1753046105be486c",
   "_ps": [
    {
     "brand": "Xiaomi",
@@ -3658,8 +3678,8 @@
    },
    {
     "brand": "Nothing",
-    "name": "Phone (3a) Lite 8/256GB",
-    "ean": "6974434227040"
+    "name": "Phone (3a) Lite 8/256GB blauw",
+    "ean": "6974434227538"
    },
    {
     "brand": "Motorola",

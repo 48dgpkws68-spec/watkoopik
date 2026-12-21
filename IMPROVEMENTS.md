@@ -816,3 +816,14 @@ Elke avond kiest de verbeterronde 1 tot 3 verbeteringen op basis van Umami, Sear
 - Social: niet gecontroleerd deze ronde.
 - Idee voor later: volgende C1-ronde airfryer-onder-100-euro, weegschaal, slimme weegschaal, smartwatch; TRETMANN Bureaufiets Pro (nr. 7 hometrainer-ouderen) en Inventum GF502 (nr. 10 airfryer onder 50) zonder aanbod.
 - Voor Nick: niets.
+
+## 2026-12-21 (avond)
+- Signalen: Umami 7 dagen 362 bezoekers (NL 297, BE 24; vorige meting 15 dec 550), 664 weergaven, bounce 46%, bronnen chatgpt.com 36, duckduckgo 7, bing 5; 203 bol-kliks (podium 123, tabel 53, kort 16; helft op nummer 1), 42 Coolblue, 22 Amazon.
+- Signalen: Search Console 28 dagen 6 klikken en 21 vertoningen (positie 12,1); 23 pagina's geindexeerd, 261 niet (177 gecrawld, 82 gevonden). bol-cijfers: niet automatisch beschikbaar.
+- Signalen: check_links 0 fout in 4333 partnerlinks, 0 producten zonder foto, build OK (538 gidsen, 5359 producten), Reviewclaims 0.
+- Gedaan: C1 januari-gidsen (winstplan) ronde 2: beste-airfryer-onder-100-euro, beste-weegschaal, beste-slimme-weegschaal, beste-smartwatch. Alle 40 producten hebben aanbod; prijzen in de teksten bijgewerkt. Smartwatch nr. 2 (Amazfit Active 3 Premium) naar de blauwe uitvoering van hetzelfde model: 149,95 in plaats van 201,25.
+- Gedaan: uitverkochte producten vervangen in tien gidsen, teksten, verdict en FAQ mee. Fithlon Apex Auto Incline in loopband-inklapbaar (9), onder-500 (8) en met-helling (6, prijs-kwaliteit); PULSE360 in loopband-onder-300 (4); Amazfit Active 3 Premium in smartwatch-onder-200 (6); Maoo ProWatch in smartwatch-onder-50 (5); Tempur Form Plus in matras (3), matras-140x200 (3) en matras-traagschuim (4); CozySense 7,5 cm en INRE 8 cm in topper-traagschuim (5 en 6). Verwacht: werkende koopknoppen in de januaripiek.
+- Gedaan: prijzen opnieuw opgehaald voor de 12 meldingen van Prijsgrens. Cosori TurboBlaze (stond op 210) en Maicura GO SE (stond op 149) zitten weer onder hun grens.
+- Social: check gaf 8 van 8 top 5, maar 6 keer WORDT VERNIEUWD. Niet herplan gedraaid en geen bladen bekeken: er is sinds 1 dec niets meer geplaatst en de rij staat vol kerstbomen. Eerst herplannen zodra de social weer aan gaat.
+- Idee voor later: volgende C1-ronde elektrische-deken, daglichtlamp, dekbed, donzen-dekbed. Prijsgrens nu 6, belangrijkste is nr. 1 Pro Breeze in oliegevulde-radiator-onder-100 (119,99, sinds vandaag). Nog zonder aanbod op plek 1: LEGO Technic G 500 (42177) in beste-lego-technic en Royal Christmas Bergen 210 in kunstkerstboom; ook dekbed-koude-slaper 7 en 8, monitor 3, smartphone 8.
+- Voor Nick: niets.

@@ -2,18 +2,6 @@
  "datum": "2026-12-21",
  "overtreders": [
   {
-   "slug": "beste-airfryer-onder-150-euro",
-   "grens": 150,
-   "plek": 4,
-   "product": "Cosori TurboBlaze Airfryer XXL 6 liter",
-   "prijs": 210.0,
-   "ean": "0810123671519",
-   "laagste_30d": 210.0,
-   "dagen_boven": 2,
-   "dagen_gemeten": 2,
-   "reden": "boven grens"
-  },
-  {
    "slug": "beste-cadeau-voor-hem-onder-25-euro",
    "grens": 25,
    "plek": 3,
@@ -23,18 +11,6 @@
    "laagste_30d": 18.7,
    "dagen_boven": 2,
    "dagen_gemeten": 38,
-   "reden": "boven grens"
-  },
-  {
-   "slug": "beste-kerstcadeau-onder-25-euro",
-   "grens": 25,
-   "plek": 10,
-   "product": "Happy Socks Classic Mix Giftbox 3-pack maat 36-40",
-   "prijs": 27.95,
-   "ean": "7333102254013",
-   "laagste_30d": 22.95,
-   "dagen_boven": 1,
-   "dagen_gemeten": 10,
    "reden": "boven grens"
   },
   {
@@ -62,18 +38,6 @@
    "reden": "boven grens"
   },
   {
-   "slug": "beste-massagepistool-onder-100-euro",
-   "grens": 100,
-   "plek": 5,
-   "product": "Maicura GO SE",
-   "prijs": 149.0,
-   "ean": "8720892514219",
-   "laagste_30d": 44.99,
-   "dagen_boven": 2,
-   "dagen_gemeten": 13,
-   "reden": "boven grens"
-  },
-  {
    "slug": "beste-oled-tv-onder-1000-euro",
    "grens": 1000,
    "plek": 8,
@@ -98,18 +62,6 @@
    "reden": "boven grens"
   },
   {
-   "slug": "beste-smartphone-met-goede-camera-onder-300-euro",
-   "grens": 300,
-   "plek": 4,
-   "product": "Samsung Galaxy A27 5G 128GB",
-   "prijs": 312.0,
-   "ean": "8806099353476",
-   "laagste_30d": 265.0,
-   "dagen_boven": 3,
-   "dagen_gemeten": 14,
-   "reden": "boven grens"
-  },
-  {
    "slug": "beste-smartphone-onder-200-euro",
    "grens": 200,
    "plek": 9,
@@ -119,30 +71,6 @@
    "laagste_30d": 180.0,
    "dagen_boven": 3,
    "dagen_gemeten": 10,
-   "reden": "boven grens"
-  },
-  {
-   "slug": "beste-smartphone-onder-300-euro",
-   "grens": 300,
-   "plek": 4,
-   "product": "Samsung Galaxy A27 5G 128GB",
-   "prijs": 312.0,
-   "ean": "8806099353476",
-   "laagste_30d": 265.0,
-   "dagen_boven": 3,
-   "dagen_gemeten": 14,
-   "reden": "boven grens"
-  },
-  {
-   "slug": "beste-stoomreiniger-onder-100-euro",
-   "grens": 100,
-   "plek": 10,
-   "product": "Kärcher SC 1 EasyFix",
-   "prijs": 105.0,
-   "ean": "4054278975733",
-   "laagste_30d": 89.99,
-   "dagen_boven": 4,
-   "dagen_gemeten": 24,
    "reden": "boven grens"
   }
  ]

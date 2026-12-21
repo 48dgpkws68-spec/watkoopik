@@ -116,13 +116,13 @@
       "ph_ean": "4903462803300",
       "rating": 4.5,
       "synced": "2026-12-21",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
       "levering_check": "2026-12-21"
     },
     {
       "brand": "Auronic",
       "name": "Olieradiator 2000 W",
-      "price": 69.99,
+      "price": 64.99,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 4,4 van 5",
@@ -162,16 +162,16 @@
         "2026-12-18": 69.99,
         "2026-12-19": 69.99,
         "2026-12-20": 69.99,
-        "2026-12-21": 69.99
+        "2026-12-21": 64.99
       },
-      "low_price": 69.99,
+      "low_price": 64.99,
       "ph_ean": "8720195253860",
       "rating": 4.4,
       "synced": "2026-12-21",
       "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
       "levering_check": "2026-12-21",
-      "prev_price": 79.99,
-      "prev_date": "2026-12-16"
+      "prev_price": 69.99,
+      "prev_date": "2026-12-21"
     },
     {
       "brand": "Kumtel",
@@ -220,7 +220,7 @@
       "ph_ean": "8694740507107",
       "rating": 4.5,
       "synced": "2026-12-21",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, donderdag in huis",
+      "levering": "8 dagen",
       "levering_check": "2026-12-21"
     },
     {
@@ -280,10 +280,10 @@
     {
       "brand": "Aigostar",
       "name": "Cozy 2300 W",
-      "price": 99.99,
+      "price": 79.99,
       "score": 8.4,
       "label": null,
-      "reviews": "bol-score 4,0 van 5",
+      "reviews": "bol-score 3,9 van 5",
       "oneliner": "Elf ribben en 2300 W voor 100 euro.",
       "specs": {
         "Vermogen": "2300 W",
@@ -319,16 +319,16 @@
         "2026-12-18": 99.99,
         "2026-12-19": 99.99,
         "2026-12-20": 99.99,
-        "2026-12-21": 99.99
+        "2026-12-21": 79.99
       },
       "low_price": 79.99,
       "ph_ean": "8433325385507",
-      "rating": 4.0,
+      "rating": 3.9,
       "synced": "2026-12-21",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
       "levering_check": "2026-12-21",
-      "prev_price": 79.99,
-      "prev_date": "2026-12-16"
+      "prev_price": 99.99,
+      "prev_date": "2026-12-21"
     },
     {
       "brand": "Aigostar",
@@ -336,7 +336,7 @@
       "price": 75.99,
       "score": 8.2,
       "label": null,
-      "reviews": "bol-score 4,0 van 5",
+      "reviews": "bol-score 3,9 van 5",
       "oneliner": "Olieradiator met thermostaat voor kamers tot 25 m².",
       "specs": {
         "Vermogen": "2000 W",
@@ -376,7 +376,7 @@
       },
       "low_price": 75.99,
       "ph_ean": "8433325215989",
-      "rating": 4.0,
+      "rating": 3.9,
       "synced": "2026-12-21",
       "levering": "Uiterlijk 24 december in huis",
       "levering_check": "2026-12-21",
@@ -386,7 +386,7 @@
     {
       "brand": "Auronic",
       "name": "Olieradiator 1500 W",
-      "price": 59.99,
+      "price": 54.99,
       "score": 8.1,
       "label": null,
       "reviews": "bol-score 4,4 van 5",
@@ -425,16 +425,16 @@
         "2026-12-18": 59.99,
         "2026-12-19": 59.99,
         "2026-12-20": 59.99,
-        "2026-12-21": 59.99
+        "2026-12-21": 54.99
       },
-      "low_price": 59.99,
+      "low_price": 54.99,
       "ph_ean": "8720195258599",
       "rating": 4.4,
       "synced": "2026-12-21",
       "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
       "levering_check": "2026-12-21",
-      "prev_price": 69.99,
-      "prev_date": "2026-12-16"
+      "prev_price": 59.99,
+      "prev_date": "2026-12-21"
     },
     {
       "brand": "Tristar",
@@ -495,7 +495,7 @@
       "price": 84.99,
       "score": 7.9,
       "label": null,
-      "reviews": "bol-score 4,0 van 5",
+      "reviews": "bol-score 4,3 van 5",
       "oneliner": "2000 W olieradiator met verstelbare thermostaat tot 35 m².",
       "specs": {
         "Vermogen": "2000 W",
@@ -535,9 +535,9 @@
       },
       "low_price": 84.99,
       "ph_ean": "8721325170804",
-      "rating": 4.0,
+      "rating": 4.3,
       "synced": "2026-12-21",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
       "levering_check": "2026-12-21"
     }
   ],

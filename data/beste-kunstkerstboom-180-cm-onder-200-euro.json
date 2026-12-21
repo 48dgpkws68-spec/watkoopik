@@ -34,7 +34,7 @@
     {
       "brand": "Triumph Tree",
       "name": "Forest Frosted 185 cm",
-      "price": 139.95,
+      "price": 134.95,
       "score": 9.2,
       "label": "Beste keuze",
       "oneliner": "Volle boom met 942 takken en berijpte naaldpunten.",
@@ -69,14 +69,16 @@
         "2026-12-18": 139.95,
         "2026-12-19": 139.95,
         "2026-12-20": 139.95,
-        "2026-12-21": 139.95
+        "2026-12-21": 134.95
       },
-      "low_price": 139.95,
+      "low_price": 134.95,
       "ph_ean": "0756770520339",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
       "levering_check": "2026-12-21",
       "synced": "2026-12-21",
-      "rating": 4.8
+      "rating": 4.8,
+      "prev_price": 139.95,
+      "prev_date": "2026-12-21"
     },
     {
       "brand": "PristinePine",
@@ -172,7 +174,7 @@
       "ph_ean": "8717931854375",
       "rating": 4.5,
       "synced": "2026-12-21",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, woensdag in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, donderdag in huis",
       "levering_check": "2026-12-21"
     },
     {
@@ -313,7 +315,7 @@
       },
       "low_price": 97.0,
       "ph_ean": "8717591881742",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, woensdag in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, donderdag in huis",
       "levering_check": "2026-12-21",
       "synced": "2026-12-21",
       "rating": 4.5,
@@ -412,7 +414,7 @@
       },
       "low_price": 102.99,
       "ph_ean": "8719152783106",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
       "levering_check": "2026-12-21",
       "synced": "2026-12-21",
       "rating": 4.1
@@ -420,7 +422,7 @@
     {
       "brand": "Everlands",
       "name": "Killington 180 cm",
-      "price": 71.26,
+      "price": 71.27,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -458,7 +460,7 @@
         "2026-12-18": 71.26,
         "2026-12-19": 71.26,
         "2026-12-20": 71.26,
-        "2026-12-21": 71.26
+        "2026-12-21": 71.27
       },
       "low_price": 61.98,
       "ph_ean": "8720194653227",
@@ -507,13 +509,14 @@
         "2026-12-14": 29.95,
         "2026-12-15": 29.95,
         "2026-12-16": 29.95,
-        "2026-12-18": 29.95
+        "2026-12-18": 29.95,
+        "2026-12-21": 29.95
       },
       "low_price": 29.95,
       "ph_ean": "5907719441733",
       "rating": 4.6,
       "synced": "2026-12-21",
-      "levering": "",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
       "levering_check": "2026-12-21"
     }
   ],
