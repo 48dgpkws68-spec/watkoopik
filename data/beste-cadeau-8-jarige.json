@@ -92,16 +92,17 @@
         "2026-12-18": 36.59,
         "2026-12-19": 36.59,
         "2026-12-20": 36.59,
-        "2026-12-21": 36.59
+        "2026-12-21": 36.59,
+        "2026-12-22": 36.59
       },
       "low_price": 36.59,
-      "synced": "2026-12-21",
+      "synced": "2026-12-22",
       "ph_ean": "4005556275977",
       "prev_price": 42.05,
       "prev_date": "2026-12-06",
       "rating": 4.6,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-21"
+      "levering_check": "2026-12-22"
     },
     {
       "brand": "LEGO",
@@ -172,16 +173,17 @@
         "2026-12-18": 18.99,
         "2026-12-19": 18.99,
         "2026-12-20": 18.99,
-        "2026-12-21": 18.99
+        "2026-12-21": 18.99,
+        "2026-12-22": 18.99
       },
       "low_price": 17.29,
-      "synced": "2026-12-21",
+      "synced": "2026-12-22",
       "ph_ean": "5702017822389",
       "prev_price": 19.19,
       "prev_date": "2026-12-16",
       "rating": 4.9,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-21"
+      "levering_check": "2026-12-22"
     },
     {
       "brand": "Freek Vonk x BRESSER",
@@ -241,90 +243,57 @@
         "2026-12-15": 24.06,
         "2026-12-16": 24.06,
         "2026-12-18": 24.06,
-        "2026-12-19": 42.95
+        "2026-12-19": 42.95,
+        "2026-12-21": 42.95,
+        "2026-12-22": 42.95
       },
       "low_price": 24.06,
       "ph_ean": "4007922083810",
-      "synced": "2026-12-21",
+      "synced": "2026-12-22",
       "prev_price": 24.06,
       "prev_date": "2026-12-18",
-      "levering": "",
-      "levering_check": "2026-12-21"
+      "levering": "Uiterlijk 28 december in huis",
+      "levering_check": "2026-12-22"
     },
     {
-      "brand": "Jumbo",
-      "name": "Stratego Original",
-      "price": 34.66,
       "score": 8.8,
       "label": null,
-      "reviews": "bol-score 4,6 van 5",
-      "oneliner": "Klassiek strategiespel voor twee: verover de vlag van de ander.",
+      "brand": "Jumbo",
+      "name": "Stratego Lost Island",
+      "price": 19.95,
+      "ean": "8710126021958",
+      "oneliner": "Stratego in een nieuw jasje, met tot vier spelers op een eiland.",
       "specs": {
         "Leeftijd fabrikant": "vanaf 8 jaar",
         "Type": "Bordspel",
-        "Speelwijze": "Strategie voor 2 spelers",
+        "Speelwijze": "Strategie voor 2 tot 4 spelers",
         "Batterijen": "Niet nodig"
       },
       "pros": [
-        "Spelregels die een 8-jarige zelf kan lezen",
-        "Elke partij verloopt anders door de geheime opstelling",
-        "Battle Cards geven een extra spelvariant",
-        "Leuk tegen ouders, opa of oma"
+        "Bekend Stratego-idee: verborgen stukken en slim vooruitdenken",
+        "Met 2, 3 of 4 spelers te spelen",
+        "Betaalbaar hoofdcadeau voor rond de 20 euro",
+        "Hoge bol-score van kopers"
       ],
       "cons": [
-        "Alleen met twee spelers te spelen",
-        "Opzetten van 80 stukken kost even tijd"
+        "Regels zijn anders dan bij de klassieke Stratego",
+        "Je hebt minstens een medespeler nodig"
       ],
-      "ideal": "Kinderen van 8 die graag nadenken, bluffen en willen winnen van een volwassene.",
-      "text": "Stratego is al generaties lang het eerste echte strategiespel voor veel kinderen. Jumbo geeft 8 jaar als startleeftijd aan. Twee spelers zetten elk 40 stukken neer zonder dat de ander ziet welke rang waar staat. Daarna probeer je met verkenners, mineurs en de maarschalk de vlag van de tegenstander te vinden, terwijl je zelf bommen en de spion slim verstopt. In deze uitgave zitten ook Battle Cards, waarmee je verrassingsaanvallen of extra verdediging aan het spel toevoegt.\n\nKopers op bol geven Stratego Original gemiddeld 4,6 sterren. Na een paar potjes gaat je kind eigen opstellingen bedenken. Het spel oefent vooruitdenken en onthouden. Het is een spel waarbij een 8-jarige echt van een volwassene kan winnen, wat de lol groot maakt. Je speelt het alleen met zijn tweeën en het opzetten duurt een paar minuten. Voor 30 euro heb je een spel dat tot ver na de basisschool op tafel komt.",
-      "ean": "8710126199572",
-      "bol_title": "Jumbo - Stratego Original - Strategisch Bordspel - Vanaf 8 jaar - Speelgoedboek",
-      "url": "https://www.bol.com/nl/nl/p/jumbo-stratego-original-strategisch-bordspel/9300000150167198/",
-      "image": "https://media.s-bol.com/YnD9gZZDWJBA/vPzQnM/550x365.jpg",
+      "ideal": "Kinderen van 8 jaar en ouder die van spanning en slim plannen houden en samen met broers, zussen of ouders willen spelen.",
+      "text": "Stratego Lost Island is een nieuwe versie van het bekende strategiespel van Jumbo. Het idee blijft hetzelfde: je ziet niet welke stukken je tegenstander heeft, dus je moet raden, bluffen en vooruitdenken. Op Lost Island ga je met je team op ontdekking over een eiland. Het grote verschil met de klassieke Stratego is dat je met twee, drie of vier spelers kunt spelen. Daardoor kan het hele gezin meedoen in plaats van alleen twee kinderen.\n\nJumbo raadt het spel aan vanaf 8 jaar. Een potje duurt ongeveer een half uur, kort genoeg om er na het eten nog een te spelen. Kinderen leren er goed van plannen en geheimen bewaren. Voor rond de 20 euro is het een betaalbaar hoofdcadeau voor een verjaardag. Het minpunt is dat je altijd een medespeler nodig hebt. Zoekt je kind iets om alleen mee bezig te zijn, kies dan de IQ Puzzler Pro.",
+      "bol_title": "Jumbo - Stratego - Lost Island - Bordspel vanaf 8 jaar - Multiplayer 4 spelers - Speelgoedboek",
+      "url": "https://www.bol.com/nl/nl/p/jumbo-stratego-lost-island-bordspel-vanaf-8-jaar/9300000174512287/",
+      "image": "https://media.s-bol.com/7B5X7jwYR331/5y14GOq/550x589.jpg",
       "ph": {
-        "2026-11-11": 29.99,
-        "2026-11-12": 29.99,
-        "2026-11-13": 29.99,
-        "2026-11-14": 25.99,
-        "2026-11-16": 29.99,
-        "2026-11-17": 29.99,
-        "2026-11-18": 29.99,
-        "2026-11-19": 29.99,
-        "2026-11-20": 27.99,
-        "2026-11-21": 27.99,
-        "2026-11-22": 27.99,
-        "2026-11-23": 27.99,
-        "2026-11-24": 27.99,
-        "2026-11-25": 28.99,
-        "2026-11-26": 28.99,
-        "2026-11-27": 28.99,
-        "2026-11-28": 29.99,
-        "2026-11-29": 29.99,
-        "2026-11-30": 29.99,
-        "2026-12-01": 29.99,
-        "2026-12-02": 29.99,
-        "2026-12-03": 29.99,
-        "2026-12-04": 26.83,
-        "2026-12-05": 27.03,
-        "2026-12-06": 29.99,
-        "2026-12-07": 36.0,
-        "2026-12-08": 36.0,
-        "2026-12-09": 36.0,
-        "2026-12-10": 36.0,
-        "2026-12-11": 36.0,
-        "2026-12-12": 29.99,
-        "2026-12-13": 29.99,
-        "2026-12-15": 29.99,
-        "2026-12-16": 34.66
+        "2026-12-22": 19.95
       },
-      "low_price": 25.99,
-      "synced": "2026-12-21",
-      "ph_ean": "8710126199572",
-      "prev_price": 29.99,
-      "prev_date": "2026-12-15",
+      "low_price": 19.95,
+      "ph_ean": "8710126021958",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-22",
       "rating": 4.6,
-      "levering": "",
-      "levering_check": "2026-12-21"
+      "reviews": "bol-score 4,6 van 5",
+      "synced": "2026-12-22"
     },
     {
       "brand": "LEGO",
@@ -384,16 +353,17 @@
         "2026-12-18": 49.99,
         "2026-12-19": 49.99,
         "2026-12-20": 46.0,
-        "2026-12-21": 49.79
+        "2026-12-21": 49.79,
+        "2026-12-22": 49.79
       },
       "low_price": 36.0,
       "ph_ean": "5702017583310",
       "rating": 4.8,
-      "synced": "2026-12-21",
+      "synced": "2026-12-22",
       "prev_price": 46.0,
       "prev_date": "2026-12-20",
       "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-21"
+      "levering_check": "2026-12-22"
     },
     {
       "brand": "Razor",
@@ -450,16 +420,17 @@
         "2026-12-18": 68.3,
         "2026-12-19": 68.3,
         "2026-12-20": 68.3,
-        "2026-12-21": 68.3
+        "2026-12-21": 68.3,
+        "2026-12-22": 68.3
       },
       "low_price": 68.3,
       "ph_ean": "0845423025380",
       "rating": 5.0,
-      "synced": "2026-12-21",
+      "synced": "2026-12-22",
       "prev_price": 84.99,
       "prev_date": "2026-12-16",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-21"
+      "levering_check": "2026-12-22"
     },
     {
       "brand": "SmartGames",
@@ -530,14 +501,15 @@
         "2026-12-18": 10.19,
         "2026-12-19": 10.19,
         "2026-12-20": 10.19,
-        "2026-12-21": 10.19
+        "2026-12-21": 10.19,
+        "2026-12-22": 10.19
       },
       "low_price": 10.19,
-      "synced": "2026-12-21",
+      "synced": "2026-12-22",
       "ph_ean": "5414301518587",
       "rating": 4.8,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-21",
+      "levering_check": "2026-12-22",
       "prev_price": 12.99,
       "prev_date": "2026-12-14"
     },
@@ -610,16 +582,17 @@
         "2026-12-18": 24.99,
         "2026-12-19": 25.99,
         "2026-12-20": 25.99,
-        "2026-12-21": 25.99
+        "2026-12-21": 25.99,
+        "2026-12-22": 25.99
       },
       "low_price": 24.99,
-      "synced": "2026-12-21",
+      "synced": "2026-12-22",
       "ph_ean": "8005125561728",
       "prev_price": 24.99,
       "prev_date": "2026-12-18",
       "rating": 4.5,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-21"
+      "levering_check": "2026-12-22"
     },
     {
       "brand": "Nerf",
@@ -680,14 +653,15 @@
         "2026-12-18": 33.95,
         "2026-12-19": 33.95,
         "2026-12-20": 33.95,
-        "2026-12-21": 33.95
+        "2026-12-21": 33.95,
+        "2026-12-22": 33.95
       },
       "low_price": 33.95,
       "ph_ean": "5010994105518",
       "rating": 4.8,
-      "synced": "2026-12-21",
-      "levering": "Uiterlijk 24 december in huis",
-      "levering_check": "2026-12-21"
+      "synced": "2026-12-22",
+      "levering": "Uiterlijk 28 december in huis",
+      "levering_check": "2026-12-22"
     },
     {
       "brand": "Jumbo",
@@ -753,13 +727,13 @@
         "2026-12-12": 12.69
       },
       "low_price": 11.99,
-      "synced": "2026-12-21",
+      "synced": "2026-12-22",
       "ph_ean": "8710126199121",
       "prev_price": 14.99,
       "prev_date": "2026-12-06",
       "rating": 4.3,
       "levering": "",
-      "levering_check": "2026-12-21"
+      "levering_check": "2026-12-22"
     }
   ],
   "guide": [
@@ -777,7 +751,7 @@
     },
     {
       "h": "Hoeveel geef je uit?",
-      "p": "Voor een kinderfeestje of bij de schoen is 10 tot 20 euro gebruikelijk. Daarvoor koop je een denkspel, een dagboekset of een Creator 3in1-set. Voor het hoofdcadeau met Sinterklaas, kerst of een verjaardag geven de meeste ouders 30 tot 50 euro uit: dan kom je uit bij GraviTrax, Stratego, een microscoop of LEGO Minecraft. Een waveboard van rond de 70 euro is een cadeau om samen met opa en oma te geven."
+      "p": "Voor een kinderfeestje of bij de schoen is 10 tot 20 euro gebruikelijk. Daarvoor koop je een denkspel, een dagboekset of een Creator 3in1-set. Voor het hoofdcadeau met Sinterklaas, kerst of een verjaardag geven de meeste ouders 20 tot 50 euro uit: dan kom je uit bij Stratego, GraviTrax, een microscoop of LEGO Minecraft. Een waveboard van rond de 70 euro is een cadeau om samen met opa en oma te geven."
     },
     {
       "h": "Kies op interesse, niet op jongen of meisje",
@@ -795,7 +769,7 @@
     },
     {
       "q": "Wat geef je een 8-jarige voor Sinterklaas?",
-      "a": "Voor Sinterklaas zijn de GraviTrax Starter Set, Stratego Original en de Freek Vonk x BRESSER microscoop sterke hoofdcadeaus voor een kind van 8 jaar. Voor bij de schoen passen de SmartGames IQ Puzzler Pro en de dagboekset van Jumbo. Wil je groots uitpakken, kies dan de Razor RipStik Air Pro."
+      "a": "Voor Sinterklaas zijn de GraviTrax Starter Set, Stratego Lost Island en de Freek Vonk x BRESSER microscoop sterke hoofdcadeaus voor een kind van 8 jaar. Voor bij de schoen passen de SmartGames IQ Puzzler Pro en de dagboekset van Jumbo. Wil je groots uitpakken, kies dan de Razor RipStik Air Pro."
     },
     {
       "q": "Wat is een goed kerstcadeau voor een 8-jarige?",
@@ -848,6 +822,12 @@
       "d": "2026-11-21",
       "uit": "Nerf Elite 2.0 Commander RD-6",
       "in": "Nerf Elite 2.0 Eaglepoint RD-8",
+      "waarom": "niet meer leverbaar bij bol"
+    },
+    {
+      "d": "2026-12-22",
+      "uit": "Jumbo Stratego Original",
+      "in": "Jumbo Stratego Lost Island",
       "waarom": "niet meer leverbaar bij bol"
     }
   ]

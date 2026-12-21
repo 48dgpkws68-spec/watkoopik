@@ -20,7 +20,7 @@
   "google_wacht": true,
   "reviews_total": "",
   "intro": "Gourmetten hoort voor veel mensen bij kerst. Het juiste stel hangt vooral af van het aantal personen: een set voor 4 past op een kleine tafel, voor 6 tot 8 kies je een standaardmodel met een plaat van circa 42 cm en voor 10 tot 12 een XL of XXL van 49 cm of langer. Wij vergeleken de modellen die nu bij bol te koop zijn op aantal pannetjes, vermogen, plaatsoort, schoonmaakgemak en de score bij bol. Dit zijn de tien beste gourmetstellen voor de feestdagen.",
-  "verdict": "Het BOSKA Gourmet Party is de beste keuze: een omkeerbare plaat, acht pannetjes en een afwerking die op de kersttafel mag blijven staan. De Bourgini Gourmette Raclette Pure geeft voor rond de 50 euro de meeste set voor je geld. Wil je het allerbeste, dan is de Bourgini Chef's Dinner Party met PFAS-vrije coating de premium keuze. Zit je met twaalf man aan tafel, pak dan de Princess XXL.",
+  "verdict": "Het BOSKA Gourmet Party is de beste keuze: een omkeerbare plaat, acht pannetjes en een afwerking die op de kersttafel mag blijven staan. De Bourgini Gourmette Raclette Pure geeft voor rond de 50 euro de meeste set voor je geld. Wil je het allerbeste, dan is de Bourgini Chef's Dinner Party Deluxe met losse bakunits de premium keuze. Zit je met twaalf man aan tafel, pak dan de Princess XXL.",
   "products": [
     {
       "brand": "BOSKA",
@@ -59,21 +59,22 @@
         "2026-12-18": 84.99,
         "2026-12-19": 84.99,
         "2026-12-20": 84.99,
-        "2026-12-21": 84.99
+        "2026-12-21": 84.99,
+        "2026-12-22": 84.99
       },
       "low_price": 79.99,
       "ph_ean": "8713638060750",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-21",
+      "levering_check": "2026-12-22",
       "rating": 4.6,
-      "synced": "2026-12-21",
+      "synced": "2026-12-22",
       "prev_price": 79.99,
       "prev_date": "2026-12-16"
     },
     {
       "brand": "Princess",
       "name": "Dinner4All 4 personen",
-      "price": 85.99,
+      "price": 84.99,
       "score": 9.2,
       "label": null,
       "reviews": "bol-score 4,8 van 5",
@@ -107,59 +108,58 @@
         "2026-12-18": 85.99,
         "2026-12-19": 85.99,
         "2026-12-20": 85.99,
-        "2026-12-21": 85.99
+        "2026-12-21": 85.99,
+        "2026-12-22": 84.99
       },
-      "low_price": 85.99,
+      "low_price": 84.99,
       "ph_ean": "8713016072351",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-21",
+      "levering_check": "2026-12-22",
       "rating": 4.8,
-      "synced": "2026-12-21"
+      "synced": "2026-12-22",
+      "prev_price": 85.99,
+      "prev_date": "2026-12-21"
     },
     {
-      "brand": "Bourgini",
-      "name": "Chef's Dinner Party 8 personen",
-      "price": 189.99,
       "score": 9.1,
       "label": "Beste premium",
-      "reviews": "bol-score 4,7 van 5",
-      "oneliner": "Luxe PFAS-vrij gourmetstel voor acht met vaatwasserbestendige plaat.",
+      "brand": "Bourgini",
+      "name": "Chef's Dinner Party Deluxe 8 personen",
+      "price": 239.99,
+      "ean": "8721154800941",
+      "oneliner": "Luxe set van losse bakunits met raclette en grill voor acht personen.",
       "specs": {
         "Personen": "8",
-        "Type": "Grill + raclette",
-        "Vermogen": "ca. 1500 W",
-        "Plaat": "Bakplaat",
-        "Extra": "PFAS-vrij"
+        "Type": "Losse bakunits met raclette en tafelgrill",
+        "Vermogen": "3520 W in totaal",
+        "Plaat": "Tafelgrill per unit, PFAS-vrij",
+        "Extra": "Zestien pannetjes"
       },
       "pros": [
-        "PFAS-vrije coating",
-        "Bakplaat en pannetjes kunnen in de vaatwasser",
-        "Strak design dat op tafel kan blijven staan",
-        "Ruime plaat voor acht personen"
+        "Losse units, iedereen bakt op zijn eigen plek aan tafel",
+        "Zestien pannetjes, dus nooit wachten op een vrij pannetje",
+        "PFAS-vrije antiaanbaklaag",
+        "Plaat en pannetjes kunnen in de vaatwasser"
       ],
       "cons": [
-        "Duurste set in deze lijst",
-        "Geen geribbelde grillkant"
+        "Duur vergeleken met een klassiek gourmetstel",
+        "Je hebt meerdere stopcontacten of een stekkerdoos nodig"
       ],
-      "ideal": "Wie elk jaar meerdere keren gourmet en een set wil zonder PFAS die lang meegaat.",
-      "text": "De Chef's Dinner Party is het topmodel van Bourgini. Wat hem onderscheidt is de PFAS-vrije coating: veel goedkope gourmetstellen gebruiken nog een klassieke antiaanbaklaag, terwijl Bourgini hier bewust van afstapt. De bakplaat en de pannetjes kunnen in de vaatwasser, wat bij een set voor acht personen veel werk scheelt.\n\nHet design is rustig en modern, zodat hij op een gedekte kersttafel niet misstaat. Kopers bij bol zijn positief over de gelijkmatige warmte en de stevigheid van het geheel. Je betaalt wel ruim het dubbele van een gemiddelde set voor acht. Daar staat tegenover dat dit een gourmetstel is dat je niet na twee winters vervangt omdat de laag loslaat. Gourmet je meerdere keren per jaar of wil je een gezonder alternatief voor een klassieke coating, dan is dit de beste premium keuze.",
-      "ean": "8721154800668",
-      "bol_title": "Bourgini Chef's Dinner Party Gourmetstel – 8 Personen – Bakplaat – PFAS-vrij - Vaatwasserbestendig",
-      "url": "https://www.bol.com/nl/nl/p/bourgini-chef-s-dinner-party-gourmetstel-8-personen-bakplaat-pfas-vrij/9300000247398188/",
-      "image": "https://media.s-bol.com/n1gq6Rn4Y8zp/k5xVKNE/550x368.jpg",
+      "ideal": "Families en gezelschappen die vaak gourmetten en een luxe set willen waarbij niemand hoeft te reiken.",
+      "text": "De Bourgini Chef's Dinner Party Deluxe werkt anders dan een gewoon gourmetstel. In plaats van een lange plaat in het midden krijg je losse bakunits die je over de tafel verdeelt. Iedereen bakt dus op zijn eigen plek en niemand hoeft over de schalen heen te reiken. Elke unit heeft een tafelgrill bovenop en ruimte voor raclettepannetjes eronder. In de set voor acht personen zitten zestien pannetjes, zodat er altijd een vrij is.\n\nDe antiaanbaklaag is PFAS-vrij en de plaat en pannetjes kunnen in de vaatwasser. Samen hebben de units 3520 watt, dus reken op twee stopcontacten of een goede stekkerdoos. Kopers noemen het bakken gelijkmatig en het opruimen snel. Het minpunt is de prijs: rond de 240 euro is veel meer dan voor het BOSKA Gourmet Party. Gourmet je vaak met een grote groep, dan is dit de premium keuze.",
+      "bol_title": "Bourgini Chef's Dinner Party Deluxe - Gourmetstel 8 personen - Raclette en tafelgrill - 16 pannetjes - PFAS-vrije antiaanbaklaag",
+      "url": "https://www.bol.com/nl/nl/p/bourgini-chef-s-dinner-party-deluxe-gourmetstel-8-personen-raclette-en-tafelgrill-16-pannetjes-pfas-vrije-antiaanbaklaag/9300000449415748/",
+      "image": "https://media.s-bol.com/JvNrjjO8jDMg/VvM4kno/550x550.jpg",
       "ph": {
-        "2026-12-15": 189.99,
-        "2026-12-16": 189.99,
-        "2026-12-18": 189.99,
-        "2026-12-19": 189.99,
-        "2026-12-20": 189.99
+        "2026-12-22": 239.99
       },
-      "low_price": 189.99,
-      "ph_ean": "8721154800668",
-      "levering": "",
-      "levering_check": "2026-12-21",
-      "rating": 4.7,
-      "synced": "2026-12-21"
+      "low_price": 239.99,
+      "ph_ean": "8721154800941",
+      "levering": "Uiterlijk 24 december in huis",
+      "levering_check": "2026-12-22",
+      "rating": 4.2,
+      "reviews": "bol-score 4,2 van 5",
+      "synced": "2026-12-22"
     },
     {
       "brand": "Bourgini",
@@ -198,14 +198,15 @@
         "2026-12-18": 49.99,
         "2026-12-19": 46.99,
         "2026-12-20": 46.99,
-        "2026-12-21": 46.99
+        "2026-12-21": 46.99,
+        "2026-12-22": 46.99
       },
       "low_price": 46.99,
       "ph_ean": "8719979276591",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-21",
+      "levering_check": "2026-12-22",
       "rating": 4.6,
-      "synced": "2026-12-21",
+      "synced": "2026-12-22",
       "prev_price": 49.99,
       "prev_date": "2026-12-18"
     },
@@ -246,19 +247,20 @@
         "2026-12-18": 41.49,
         "2026-12-19": 41.49,
         "2026-12-20": 41.49,
-        "2026-12-21": 41.49
+        "2026-12-21": 41.49,
+        "2026-12-22": 41.49
       },
       "low_price": 41.49,
       "ph_ean": "8711658533636",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-21",
+      "levering_check": "2026-12-22",
       "rating": 4.5,
-      "synced": "2026-12-21"
+      "synced": "2026-12-22"
     },
     {
       "brand": "Princess",
       "name": "Gourmetstel XL 10 personen",
-      "price": 46.99,
+      "price": 44.99,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -292,60 +294,58 @@
         "2026-12-18": 46.99,
         "2026-12-19": 46.99,
         "2026-12-20": 46.99,
-        "2026-12-21": 46.99
+        "2026-12-21": 46.99,
+        "2026-12-22": 44.99
       },
-      "low_price": 46.99,
+      "low_price": 44.99,
       "ph_ean": "8712836970618",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-21",
+      "levering_check": "2026-12-22",
       "rating": 4.5,
-      "synced": "2026-12-21"
+      "synced": "2026-12-22",
+      "prev_price": 46.99,
+      "prev_date": "2026-12-21"
     },
     {
-      "brand": "COOK-IT",
-      "name": "Gourmetstel met afzuiging 8 personen",
-      "price": 86.99,
       "score": 8.5,
       "label": null,
-      "reviews": "bol-score 4,2 van 5",
-      "oneliner": "Gourmetstel voor acht met afzuiging tegen geur en walm.",
+      "brand": "Princess",
+      "name": "Purify gourmetstel met afzuiging 8 personen",
+      "price": 102.85,
+      "ean": "8712836997479",
+      "oneliner": "Racletteset met ingebouwde afzuiging tegen etensgeur in huis.",
       "specs": {
         "Personen": "8",
         "Type": "Grill + raclette",
-        "Vermogen": "1400 W",
-        "Plaat": "Grill/bak",
+        "Vermogen": "1500 W",
+        "Plaat": "Geribbelde grillplaat, PFAS-vrij",
         "Extra": "Ingebouwde afzuiging"
       },
       "pros": [
-        "Afzuiging vangt walm en geur op",
-        "Acht pannetjes",
-        "Regelbare temperatuur",
-        "Antiaanbaklaag"
+        "Ingebouwde afzuiging haalt een groot deel van de walm weg",
+        "PFAS-vrije coating",
+        "Handgrepen blijven koel",
+        "Regelbare thermostaat"
       ],
       "cons": [
-        "Ventilator maakt wat geluid",
-        "Filters moet je af en toe vervangen"
+        "Duurder dan een gourmetstel zonder afzuiging",
+        "Het filter moet je af en toe vervangen"
       ],
-      "ideal": "Wie in een open keuken of kleine woonkamer gourmet en geen baklucht in de gordijnen wil.",
-      "text": "Het grootste nadeel van gourmetten is de geur die nog dagen in huis hangt. COOK-IT lost dat op met een ingebouwde afzuiging: een ventilator trekt walm door een filter voordat die de kamer in gaat. Het werkt niet zo goed als een afzuigkap, maar het verschil is goed te merken, zeker in een appartement of een woonkamer met open keuken.\n\nVerder is het een complete set voor acht personen met 1400 watt, een regelbare temperatuur en een plaat met antiaanbaklaag. De ventilator maakt een zacht zoemend geluid dat je bij een gezellige tafel nauwelijks hoort. Houd er rekening mee dat de filters na een aantal keer gourmetten vervangen moeten worden. Ben je gevoelig voor baklucht, dan is de meerprijs ten opzichte van een gewone set het waard. Voor kerstavond in een klein appartement is dit daarom een slimme keuze.",
-      "ean": "8721352840541",
-      "bol_title": "COOK-IT Gourmetstel met Afzuiging – 8 Gourmetpannetjes – 1400W – Regelbare Temperatuur – Antiaanbaklaag",
-      "url": "https://www.bol.com/nl/nl/p/cook-it-gourmetstel-met-afzuiging-8-gourmetpannetjes-1400w-regelbare-temperatuur-antiaanbaklaag-raclette-grill/9300000389625949/",
-      "image": "https://media.s-bol.com/J3WqLkjmW912/lR7zZg6/550x264.jpg",
+      "ideal": "Wie in een open keuken of klein huis gourmet en de geur van vlees en kaas niet dagen in huis wil hebben.",
+      "text": "De Princess Purify is een gourmetstel voor acht personen met een ingebouwde afzuiging. Onder de grillplaat zit een ventilator die de walm van bakken vlees en smeltende kaas aanzuigt en door een filter leidt. Kopers merken dat er na het eten duidelijk minder geur in huis hangt dan bij een gewoon gourmetstel, al haalt hij niet alles weg. Vooral in een open keuken of een klein appartement maakt dat verschil.\n\nDe geribbelde grillplaat en de raclettepannetjes hebben een PFAS-vrije coating. Het vermogen is 1500 watt en met de thermostaat regel je de hitte. De handgrepen blijven koel, wat prettig is met kinderen aan tafel. Het apparaat weegt 3,5 kilo. Voor rond de 103 euro betaal je ongeveer twee keer zoveel als voor een Princess zonder afzuiging. Stoort de geur je niet, kies dan de Bourgini Gourmette Raclette Pure.",
+      "bol_title": "Princess Purify - Geurloos gourmetten - Met ingebouwde afzuiging - Raclette 8 personen - 1500 W - regelbare thermostaat - 2 meter snoer - vaatwasmachinebestendig - 162660",
+      "url": "https://www.bol.com/nl/nl/p/princess-162660-raclette-purify-8-personen-met-ingebouwde-afzuiging-1500-w/9300000189956808/",
+      "image": "https://media.s-bol.com/mxWVjgnBO3Mp/qjp6Kvy/550x428.jpg",
       "ph": {
-        "2026-12-15": 84.99,
-        "2026-12-16": 84.99,
-        "2026-12-18": 84.99,
-        "2026-12-19": 86.99
+        "2026-12-22": 102.85
       },
-      "low_price": 84.99,
-      "ph_ean": "8721352840541",
-      "levering": "",
-      "levering_check": "2026-12-21",
-      "rating": 4.2,
-      "synced": "2026-12-21",
-      "prev_price": 84.99,
-      "prev_date": "2026-12-18"
+      "low_price": 102.85,
+      "ph_ean": "8712836997479",
+      "levering": "Uiterlijk 30 december in huis",
+      "levering_check": "2026-12-22",
+      "rating": 4.1,
+      "reviews": "bol-score 4,1 van 5",
+      "synced": "2026-12-22"
     },
     {
       "brand": "Tristar",
@@ -384,19 +384,20 @@
         "2026-12-18": 45.99,
         "2026-12-19": 45.99,
         "2026-12-20": 45.99,
-        "2026-12-21": 45.99
+        "2026-12-21": 45.99,
+        "2026-12-22": 45.99
       },
       "low_price": 45.99,
       "ph_ean": "8711658533223",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-21",
+      "levering_check": "2026-12-22",
       "rating": 4.1,
-      "synced": "2026-12-21"
+      "synced": "2026-12-22"
     },
     {
       "brand": "Princess",
       "name": "Raclette 8 personen Grill & Bakplaat",
-      "price": 32.99,
+      "price": 31.99,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -430,14 +431,17 @@
         "2026-12-18": 32.99,
         "2026-12-19": 32.99,
         "2026-12-20": 32.99,
-        "2026-12-21": 32.99
+        "2026-12-21": 32.99,
+        "2026-12-22": 31.99
       },
-      "low_price": 32.99,
+      "low_price": 31.99,
       "ph_ean": "8712836320802",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-21",
+      "levering_check": "2026-12-22",
       "rating": 4.5,
-      "synced": "2026-12-21"
+      "synced": "2026-12-22",
+      "prev_price": 32.99,
+      "prev_date": "2026-12-21"
     },
     {
       "brand": "GreenPan",
@@ -476,14 +480,15 @@
         "2026-12-18": 82.9,
         "2026-12-19": 82.9,
         "2026-12-20": 82.9,
-        "2026-12-21": 82.9
+        "2026-12-21": 82.9,
+        "2026-12-22": 82.9
       },
       "low_price": 82.9,
       "ph_ean": "4894871031401",
-      "levering": "Uiterlijk 23 december in huis",
-      "levering_check": "2026-12-21",
+      "levering": "Uiterlijk 24 december in huis",
+      "levering_check": "2026-12-22",
       "rating": 4.5,
-      "synced": "2026-12-21",
+      "synced": "2026-12-22",
       "prev_price": 89.9,
       "prev_date": "2026-12-16"
     }
@@ -533,7 +538,7 @@
     },
     {
       "q": "Kan een gourmetstel in de vaatwasser?",
-      "a": "Het apparaat zelf niet. Bij sommige sets, zoals de Princess Dinner4All en de Bourgini Chef's Dinner Party, kunnen de plaat en de pannetjes wel in de vaatwasser."
+      "a": "Het apparaat zelf niet. Bij sommige sets, zoals de Princess Dinner4All en de Bourgini Chef's Dinner Party Deluxe, kunnen de plaat en de pannetjes wel in de vaatwasser."
     },
     {
       "q": "Wat is het verschil tussen gourmet en raclette?",
@@ -544,5 +549,19 @@
     "beste-contactgrill",
     "beste-airfryer",
     "beste-airfryer-groot-gezin"
+  ],
+  "wissels": [
+    {
+      "d": "2026-12-22",
+      "uit": "Bourgini Chef's Dinner Party 8 personen",
+      "in": "Bourgini Chef's Dinner Party Deluxe 8 personen",
+      "waarom": "niet meer leverbaar bij bol"
+    },
+    {
+      "d": "2026-12-22",
+      "uit": "COOK-IT Gourmetstel met afzuiging 8 personen",
+      "in": "Princess Purify gourmetstel met afzuiging 8 personen",
+      "waarom": "niet meer leverbaar bij bol"
+    }
   ]
 }
