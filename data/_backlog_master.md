@@ -176,7 +176,6 @@
 [ ] beste-drone | foto | drone met camera | De 10 beste drones van 2026 | 🚁
 [ ] beste-open-ear-oordopjes | audio | open ear oordopjes | De 10 beste open-ear oordopjes van 2026 | 🎧
 [ ] beste-snijplank | keuken | snijplank | De 10 beste snijplanken van 2026 | 🪵
-[ ] beste-bloeddrukmeter | gezondheid | bloeddrukmeter | De 10 beste bloeddrukmeters van 2026 | ❤️
 [ ] beste-stijlborstel | verzorging | stijlborstel | De 10 beste stijlborstels van 2026 | 💇
 [ ] beste-koolmonoxidemelder | wonen | koolmonoxidemelder | De 10 beste koolmonoxidemelders van 2026 | 🚨
 [ ] beste-hoogslaper | slapen | hoogslaper | De 10 beste hoogslapers van 2026 | 🛏️
@@ -277,7 +276,6 @@
 [ ] beste-powerstation | outdoor | powerstation draagbaar | De 10 beste draagbare powerstations van 2026 | 🔋
 [ ] beste-regenton | klussen | regenton | De 10 beste regentonnen van 2026 | 🛢️
 [ ] beste-haarknipper | verzorging | haartrimmer | De 10 beste haartrimmers van 2026 | 💇
-[ ] beste-handbagage-koffer | reizen | handbagage koffer | De 10 beste handbagagekoffers van 2026 | 🧳
 [ ] beste-dakfietsendrager | auto | fietsendrager dak | De 10 beste dakfietsendragers van 2026 | 🚲
 [ ] beste-dopsleutelset | klussen | dopsleutelset | De 10 beste dopsleutelsets van 2026 | 🔧
 [ ] beste-babynestje | kind | babynest | De 10 beste babynestjes van 2026 | 👶
@@ -311,7 +309,6 @@
 [ ] beste-sneeuwschuiver | auto | sneeuwschuiver | De 10 beste sneeuwschuivers van 2026 | ❄️
 [ ] beste-loopstoeltje | kind | loopwagen baby | De 10 beste loopwagens van 2026 | 🚶
 [ ] beste-party-speaker | audio | party speaker | De 10 beste partyspeakers van 2026 | 🎉
-[ ] beste-broodbakmachine | keuken | broodbakmachine | De 10 beste broodbakmachines van 2026 | 🍞
 [ ] beste-yogamat | sport | yogamat | De 10 beste yogamatten van 2026 | 🧘
 [ ] beste-ehbo-kit | gezondheid | ehbo kit | De 10 beste EHBO-kits van 2026 | 🩹
 [ ] beste-parfum-dames | verzorging | parfum dames | De 10 beste damesparfums van 2026 | 🌸

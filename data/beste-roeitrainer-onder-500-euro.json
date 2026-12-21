@@ -16,7 +16,7 @@
   ],
   "ico": "🚣",
   "color": "#1b7a3f",
-  "updated": "2026-12-11",
+  "updated": "2026-12-21",
   "published": "2026-12-03",
   "google_wacht": true,
   "reviews_total": "",
@@ -80,14 +80,15 @@
         "2026-12-16": 349.0,
         "2026-12-18": 349.0,
         "2026-12-19": 349.0,
-        "2026-12-20": 349.0
+        "2026-12-20": 349.0,
+        "2026-12-21": 349.0
       },
       "low_price": 349.0,
       "ph_ean": "8719689982485",
       "rating": 4.4,
-      "synced": "2026-12-20",
+      "synced": "2026-12-21",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-20"
+      "levering_check": "2026-12-21"
     },
     {
       "brand": "Flowsense",
@@ -137,14 +138,15 @@
         "2026-12-16": 450.0,
         "2026-12-18": 450.0,
         "2026-12-19": 450.0,
-        "2026-12-20": 450.0
+        "2026-12-20": 450.0,
+        "2026-12-21": 450.0
       },
       "low_price": 450.0,
       "ph_ean": "8721249393563",
       "rating": 4.6,
-      "synced": "2026-12-20",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-20"
+      "synced": "2026-12-21",
+      "levering": "Op voorraad. Voor 13:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-21"
     },
     {
       "brand": "Thryve",
@@ -194,14 +196,15 @@
         "2026-12-16": 229.95,
         "2026-12-18": 229.95,
         "2026-12-19": 229.95,
-        "2026-12-20": 229.95
+        "2026-12-20": 229.95,
+        "2026-12-21": 229.95
       },
       "low_price": 229.95,
       "ph_ean": "8720598012972",
       "rating": 4.8,
-      "synced": "2026-12-20",
+      "synced": "2026-12-21",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-20"
+      "levering_check": "2026-12-21"
     },
     {
       "brand": "MERACH",
@@ -250,16 +253,17 @@
         "2026-12-16": 289.99,
         "2026-12-18": 289.99,
         "2026-12-19": 289.99,
-        "2026-12-20": 289.99
+        "2026-12-20": 289.99,
+        "2026-12-21": 289.99
       },
       "low_price": 289.99,
       "ph_ean": "6978235141604",
       "rating": 4.4,
-      "synced": "2026-12-20",
+      "synced": "2026-12-21",
       "prev_price": 299.99,
       "prev_date": "2026-12-08",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-20"
+      "levering_check": "2026-12-21"
     },
     {
       "brand": "MERACH",
@@ -308,14 +312,15 @@
         "2026-12-16": 229.99,
         "2026-12-18": 229.99,
         "2026-12-19": 229.99,
-        "2026-12-20": 229.99
+        "2026-12-20": 229.99,
+        "2026-12-21": 229.99
       },
       "low_price": 229.99,
       "ph_ean": "6978235140911",
       "rating": 4.8,
-      "synced": "2026-12-20",
+      "synced": "2026-12-21",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-20"
+      "levering_check": "2026-12-21"
     },
     {
       "brand": "FITAGE",
@@ -364,14 +369,15 @@
         "2026-12-16": 289.0,
         "2026-12-18": 289.0,
         "2026-12-19": 289.0,
-        "2026-12-20": 289.0
+        "2026-12-20": 289.0,
+        "2026-12-21": 289.0
       },
       "low_price": 289.0,
       "ph_ean": "8719992433940",
       "rating": 4.4,
-      "synced": "2026-12-20",
+      "synced": "2026-12-21",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-20"
+      "levering_check": "2026-12-21"
     },
     {
       "brand": "Tunturi",
@@ -420,72 +426,55 @@
         "2026-12-16": 159.0,
         "2026-12-18": 159.0,
         "2026-12-19": 159.0,
-        "2026-12-20": 159.0
+        "2026-12-20": 159.0,
+        "2026-12-21": 159.0
       },
       "low_price": 159.0,
       "ph_ean": "8717842029534",
       "rating": 4.1,
-      "synced": "2026-12-20",
+      "synced": "2026-12-21",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-20"
+      "levering_check": "2026-12-21"
     },
     {
-      "brand": "Sportfloww",
-      "name": "Roeitrainer met App",
-      "price": 174.95,
+      "brand": "LaCardia",
+      "name": "Magnetische Roeitrainer met display",
+      "price": 219.95,
       "score": 8.1,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
-      "oneliner": "Inklapbare magnetische roeier voor sporters tot 195 cm.",
+      "oneliner": "Inklapbare magnetische roeier die tot 130 kilo draagt.",
       "specs": {
         "Weerstand": "Magnetisch",
         "Niveaus": "16",
         "Inklapbaar": "Ja",
-        "App of Bluetooth": "Ja, app",
-        "Geschikt voor": "Lange sporters"
+        "App of Bluetooth": "Nee, wel telefoonhouder",
+        "Geschikt voor": "Rustig opbouwen"
       },
       "pros": [
-        "Geschikt voor gebruikers tot 195 cm",
-        "16 niveaus voor minder dan 170 euro",
-        "Koppelt met een app"
+        "Belastbaar tot 130 kg",
+        "16 niveaus met magnetische weerstand",
+        "Bol-score van 4,7 uit 5"
       ],
       "cons": [
-        "Lichter frame dan de duurdere modellen",
-        "Onbekend merk in Nederland"
+        "Tot 190 cm lichaamslengte",
+        "1 jaar garantie"
       ],
-      "ideal": "Lange sporters die een betaalbare magnetische roeitrainer zoeken.",
-      "text": "De Sportfloww roeitrainer is een magnetische roeier met 16 weerstandsniveaus en een app voor 169,95 euro. Een belangrijk punt voor lange mensen: de verkoper geeft aan dat de trainer geschikt is tot een lengte van 195 cm. Bij goedkope roeitrainers is de rail vaak te kort, waardoor je bij het uitstrekken van je benen tegen het einde aan schuift.\n\nVoor de prijs krijg je veel. Zestien niveaus geven ruimte om op te bouwen en de magnetische weerstand is stil genoeg voor een appartement. De trainer klapt in en neemt opgeborgen weinig ruimte in. Het frame is lichter dan bij de VirtuFit of de MERACH waterroeier. Voor gebruikers tot gemiddeld gewicht is dat geen probleem. De score bij bol is goed en kopers noemen de eenvoudige montage. Sportfloww is een minder bekend merk, dus kijk bij twijfel naar de garantievoorwaarden van de verkoper op bol.",
-      "ean": "8721325623584",
-      "bol_title": "Sportfloww Roeitrainer - Roeimachine Met App - Roeitrainer Inklapbaar - 16 Weerstandniveaus - Tot 195cm",
-      "url": "https://www.bol.com/nl/nl/p/sportfloww-roeitrainer-roeimachine-met-app-inklapbaar-roeiapparaat-16-weerstandniveaus-geschikt-tot-195cm/9300000277704343/",
-      "image": "https://media.s-bol.com/B4Qv1Wk5Zogx/JyZEENl/550x550.jpg",
+      "ideal": "Beginners en gevorderden die een stille roeier zonder app zoeken.",
+      "text": "De LaCardia is een magnetische roeitrainer met 16 weerstandsniveaus voor 219,95 euro. Hij klapt in en neemt opgeborgen weinig ruimte in. De magnetische weerstand is stil genoeg voor een appartement. Volgens bol draagt hij 130 kilo, iets meer dan de Flowsense magnetisch met 120 kilo.\n\nHet display houdt je tijd en slagen bij en er zit een houder op voor je telefoon. Een eigen app of Bluetooth heeft hij niet. Wil je dat wel, dan is de Thryve Roeitrainer Pro voor ongeveer hetzelfde geld een betere keuze, met ook nog eens 32 niveaus. Let op je lengte: de verkoper noemt maximaal 190 cm. Ben je langer, dan schuif je bij het strekken van je benen tegen het einde van de rail. Zestien niveaus geven genoeg ruimte om op te bouwen. Kopers geven hem bij bol een 4,7 van 5. De garantie is 1 jaar, korter dan bij VirtuFit. Zoek je een eenvoudige roeier waar je gewoon op gaat zitten en begint, dan doet deze wat hij moet doen.",
+      "ean": "8720726646567",
+      "bol_title": "LaCardia Roeitrainer met display - Magnetische roeimachine - 16 weerstandsniveaus - Inklapbaar roeiapparaat fitness",
+      "url": "https://www.bol.com/nl/nl/p/lacardia-roeitrainer-met-display-magnetische-roeimachine-16-weerstandsniveaus-roeiapparaat-inklapbaar/9300000226734231/",
+      "image": "https://media.s-bol.com/Ngq04pwGVNZ8/9rvwNPY/550x441.jpg",
       "ph": {
-        "2026-12-03": 169.95,
-        "2026-12-04": 169.95,
-        "2026-12-05": 169.95,
-        "2026-12-06": 169.95,
-        "2026-12-07": 169.95,
-        "2026-12-08": 169.95,
-        "2026-12-09": 169.95,
-        "2026-12-10": 169.95,
-        "2026-12-11": 169.95,
-        "2026-12-12": 169.95,
-        "2026-12-13": 169.95,
-        "2026-12-14": 169.95,
-        "2026-12-15": 169.95,
-        "2026-12-16": 169.95,
-        "2026-12-18": 174.95,
-        "2026-12-19": 174.95,
-        "2026-12-20": 174.95
+        "2026-12-21": 219.95
       },
-      "low_price": 169.95,
-      "ph_ean": "8721325623584",
+      "low_price": 219.95,
+      "ph_ean": "8720726646567",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2026-12-21",
       "rating": 4.7,
-      "synced": "2026-12-20",
-      "levering": "",
-      "levering_check": "2026-12-20",
-      "prev_price": 169.95,
-      "prev_date": "2026-12-16"
+      "synced": "2026-12-21"
     },
     {
       "brand": "Flowsense",
@@ -534,14 +523,15 @@
         "2026-12-16": 156.95,
         "2026-12-18": 156.95,
         "2026-12-19": 156.95,
-        "2026-12-20": 156.95
+        "2026-12-20": 156.95,
+        "2026-12-21": 156.95
       },
       "low_price": 156.95,
       "ph_ean": "8721249393471",
       "rating": 4.6,
-      "synced": "2026-12-20",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-20"
+      "synced": "2026-12-21",
+      "levering": "Op voorraad. Voor 13:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-21"
     },
     {
       "brand": "Mytrox",
@@ -568,7 +558,7 @@
         "Bol-score lager dan bij Thryve en MERACH"
       ],
       "ideal": "Wie een app wil en geen zin heeft om te zoeken tussen de vele vergelijkbare modellen.",
-      "text": "De Mytrox roeitrainer is een magnetische, inklapbare roeier met 16 weerstandsniveaus en een eigen app. Voor 164,99 euro krijg je de functies die je in deze prijsklasse kunt verwachten: stil roeien, een display met tijd en slagen plus trainingen in de app. De verkoper legt de nadruk op de stilte, wat past bij de magnetische weerstand.\n\nInhoudelijk ligt de Mytrox dicht bij de Sportfloww en de Flowsense magnetisch. De verschillen zijn klein en de prijs schommelt per week. Kijk dus naar de dagprijs bij bol voordat je kiest. De score bij bol is redelijk, maar iets lager dan bij de Thryve en de MERACH. Voor wie in januari met thuis trainen begint en een app wil om gemotiveerd te blijven, doet de Mytrox wat hij moet doen. Wil je meer niveaus voor ongeveer 65 euro extra, dan is de Thryve Roeitrainer Pro de betere koop.",
+      "text": "De Mytrox roeitrainer is een magnetische, inklapbare roeier met 16 weerstandsniveaus en een eigen app. Voor 164,99 euro krijg je de functies die je in deze prijsklasse kunt verwachten: stil roeien, een display met tijd en slagen plus trainingen in de app. De verkoper legt de nadruk op de stilte, wat past bij de magnetische weerstand.\n\nInhoudelijk ligt de Mytrox dicht bij de LaCardia en de Flowsense magnetisch. De verschillen zijn klein en de prijs schommelt per week. Kijk dus naar de dagprijs bij bol voordat je kiest. De score bij bol is redelijk, maar iets lager dan bij de Thryve en de MERACH. Voor wie in januari met thuis trainen begint en een app wil om gemotiveerd te blijven, doet de Mytrox wat hij moet doen. Wil je meer niveaus voor ongeveer 65 euro extra, dan is de Thryve Roeitrainer Pro de betere koop.",
       "ean": "8721161436119",
       "bol_title": "Mytrox Roeimachine - Inklapbare Roeitrainer met App - 16 Weerstandsniveaus - Magnetisch Roeiapparaat - Stil & Compact - Geschikt tot 120kg",
       "url": "https://www.bol.com/nl/nl/p/mytrox-roeimachine-inklapbare-roeitrainer-met-app-magnetisch-roeiapparaat-16-weerstandsniveaus-stil-compact-geschikt-tot-120kg/9300000447320205/",
@@ -582,14 +572,15 @@
         "2026-12-16": 164.99,
         "2026-12-18": 164.99,
         "2026-12-19": 164.99,
-        "2026-12-20": 164.99
+        "2026-12-20": 164.99,
+        "2026-12-21": 164.99
       },
       "low_price": 164.99,
       "ph_ean": "8721161436119",
       "rating": 4.7,
-      "synced": "2026-12-20",
+      "synced": "2026-12-21",
       "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
-      "levering_check": "2026-12-20"
+      "levering_check": "2026-12-21"
     }
   ],
   "guide": [
@@ -634,6 +625,14 @@
     {
       "q": "Hoeveel calorieën verbrand je met roeien?",
       "a": "Dat hangt af van je gewicht en tempo. Een half uur rustig roeien kost de meeste volwassenen 200 tot 300 kcal. Met intervallen op een hogere stand kom je hoger uit. Het display van de trainer geeft een schatting."
+    }
+  ],
+  "wissels": [
+    {
+      "d": "2026-12-21",
+      "uit": "Sportfloww Roeitrainer met App",
+      "in": "LaCardia Magnetische Roeitrainer met display",
+      "waarom": "niet meer leverbaar bij bol"
     }
   ]
 }

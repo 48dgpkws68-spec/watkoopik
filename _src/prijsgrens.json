@@ -9,8 +9,8 @@
    "prijs": 210.0,
    "ean": "0810123671519",
    "laagste_30d": 210.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 1,
+   "dagen_boven": 2,
+   "dagen_gemeten": 2,
    "reden": "boven grens"
   },
   {
@@ -21,8 +21,20 @@
    "prijs": 25.93,
    "ean": "0793661519881",
    "laagste_30d": 18.7,
+   "dagen_boven": 2,
+   "dagen_gemeten": 38,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-kerstcadeau-onder-25-euro",
+   "grens": 25,
+   "plek": 10,
+   "product": "Happy Socks Classic Mix Giftbox 3-pack maat 36-40",
+   "prijs": 27.95,
+   "ean": "7333102254013",
+   "laagste_30d": 22.95,
    "dagen_boven": 1,
-   "dagen_gemeten": 37,
+   "dagen_gemeten": 10,
    "reden": "boven grens"
   },
   {
@@ -33,8 +45,20 @@
    "prijs": 206.1,
    "ean": "8712799685918",
    "laagste_30d": 82.95,
-   "dagen_boven": 2,
-   "dagen_gemeten": 5,
+   "dagen_boven": 3,
+   "dagen_gemeten": 6,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-kunstkerstboom-met-verlichting-150-cm-onder-50-euro",
+   "grens": 50,
+   "plek": 1,
+   "product": "Aufun Kunstkerstboom 150 cm met 180 LED en sneeuw",
+   "prijs": 50.99,
+   "ean": "0785396531795",
+   "laagste_30d": 45.12,
+   "dagen_boven": 1,
+   "dagen_gemeten": 11,
    "reden": "boven grens"
   },
   {
@@ -45,8 +69,8 @@
    "prijs": 149.0,
    "ean": "8720892514219",
    "laagste_30d": 44.99,
-   "dagen_boven": 1,
-   "dagen_gemeten": 12,
+   "dagen_boven": 2,
+   "dagen_gemeten": 13,
    "reden": "boven grens"
   },
   {
@@ -62,6 +86,18 @@
    "reden": "boven grens"
   },
   {
+   "slug": "beste-oliegevulde-radiator-onder-100-euro",
+   "grens": 100,
+   "plek": 1,
+   "product": "Pro Breeze Olieradiator 2500 W met 24-uurs timer",
+   "prijs": 119.99,
+   "ean": "5060596026346",
+   "laagste_30d": 94.99,
+   "dagen_boven": 1,
+   "dagen_gemeten": 3,
+   "reden": "boven grens"
+  },
+  {
    "slug": "beste-smartphone-met-goede-camera-onder-300-euro",
    "grens": 300,
    "plek": 4,
@@ -69,8 +105,8 @@
    "prijs": 312.0,
    "ean": "8806099353476",
    "laagste_30d": 265.0,
-   "dagen_boven": 2,
-   "dagen_gemeten": 13,
+   "dagen_boven": 3,
+   "dagen_gemeten": 14,
    "reden": "boven grens"
   },
   {
@@ -81,8 +117,8 @@
    "prijs": 200.99,
    "ean": "0840493605302",
    "laagste_30d": 180.0,
-   "dagen_boven": 2,
-   "dagen_gemeten": 9,
+   "dagen_boven": 3,
+   "dagen_gemeten": 10,
    "reden": "boven grens"
   },
   {
@@ -93,8 +129,8 @@
    "prijs": 312.0,
    "ean": "8806099353476",
    "laagste_30d": 265.0,
-   "dagen_boven": 2,
-   "dagen_gemeten": 13,
+   "dagen_boven": 3,
+   "dagen_gemeten": 14,
    "reden": "boven grens"
   },
   {
@@ -105,8 +141,8 @@
    "prijs": 105.0,
    "ean": "4054278975733",
    "laagste_30d": 89.99,
-   "dagen_boven": 3,
-   "dagen_gemeten": 23,
+   "dagen_boven": 4,
+   "dagen_gemeten": 24,
    "reden": "boven grens"
   }
  ]

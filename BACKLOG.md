@@ -24,6 +24,12 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-elektrische-onderdeken | slapen | elektrische onderdeken | De 10 beste elektrische onderdekens van 2026 | 🛏️ (weekrapport 20 dec)
 [x] beste-dweilrobot | huishouden | dweilrobot | De 10 beste dweilrobots van 2026 | 🤖 (weekrapport 20 dec, buur van dweilfunctie-zoekopdracht)
 
+# ChatGPT-spoor nachtrun 21 dec 2026: vier verschillende productsoorten
+[x] beste-broodbakmachine | keuken | broodbakmachine | De 10 beste broodbakmachines van 2026 | 🍞 (google_wacht)
+[x] beste-bloeddrukmeter | gezondheid | bloeddrukmeter | De 10 beste bloeddrukmeters van 2026 | ❤️ (google_wacht)
+[x] beste-jumpstarter | auto | jumpstarter | De 10 beste jumpstarters van 2026 | 🔋 (google_wacht)
+[x] beste-handbagage-koffer | reizen | handbagage koffer | De 10 beste handbagagekoffers van 2026 | 🧳 (google_wacht)
+
 # ChatGPT-spoor middag 20 dec 2026 (14:13): slapen en januari
 [x] beste-matras-warme-slaper | slapen | matras warme slaper | De 10 beste matrassen voor warme slapers van 2026 | 🛏️ (google_wacht)
 [x] beste-loopband-met-helling | sport | loopband met helling | De 10 beste loopbanden met helling van 2026 | 🏃 (google_wacht)

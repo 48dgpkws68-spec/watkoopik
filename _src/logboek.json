@@ -2783,7 +2783,7 @@
  },
  "beste-tv-onder-300-euro": {
   "start": "2026-11-02",
-  "n": 9,
+  "n": 10,
   "events": [
    {
     "d": "2026-11-03",
@@ -2855,9 +2855,15 @@
     "d": "2026-12-10",
     "t": "weg",
     "uit": "Hisense 43A7Q"
+   },
+   {
+    "d": "2026-12-21",
+    "t": "bij",
+    "in": "MEDION MD 843701",
+    "plek": 4
    }
   ],
-  "_tot": "51aaca6839867dd46b9879cc1853f40f76ae3b4a",
+  "_tot": "14483c862af9cc7f93d4011fd6b33631ba0d564c",
   "_ps": [
    {
     "brand": "Hisense",
@@ -2873,6 +2879,11 @@
     "brand": "CHiQ",
     "name": "L43QM10V",
     "ean": "8592344205651"
+   },
+   {
+    "brand": "MEDION",
+    "name": "MD 843701",
+    "ean": "4061275250879"
    },
    {
     "brand": "LG",
