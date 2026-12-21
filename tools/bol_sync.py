@@ -2,7 +2,7 @@
 """Haalt via de bol Marketing Catalog API per product de EAN, productpagina, foto, dagprijs en beoordeling op
 en schrijft ze in data/*.json (velden: ean, url, image, price, rating, reviews, synced, levering, levering_check).
 Sinds 11 dec 2026: levering = offer.deliveryDescription van bol ("" = geen aanbod), levering_check = datum van die meting (chip "Morgen in huis" in build.py).
-Gebruik: python3 tools/bol_sync.py [--all]   (standaard alleen producten zonder ean of ouder dan 1 dag)
+Gebruik: python3 tools/bol_sync.py [--all] [slug ...]   (met slugs: alleen die gidsen; standaard alleen producten zonder ean of ouder dan 1 dag)
 Credentials in tools/.bol_credentials (regel 1 client id, regel 2 client secret); staat in .gitignore."""
 import os, re, sys, json, glob, time, base64, datetime, urllib.request, urllib.parse
 
@@ -11,6 +11,7 @@ CRED = os.path.join(ROOT, "tools", ".bol_credentials")
 API = "https://api.bol.com/marketing/catalog/v1"
 TODAY = datetime.date.today().isoformat()
 FORCE = "--all" in sys.argv
+ALLEEN = {a for a in sys.argv[1:] if not a.startswith("--")}  # 21 dec 2026: slugs als argument = alleen die gidsen
 
 def token():
     cid, sec = [l.strip() for l in open(CRED).read().splitlines()[:2]]
@@ -107,6 +108,7 @@ def set_rating(p, rating):
 def main():
     tok = token(); t0 = time.time(); done = skipped = miss = 0
     for f in sorted(glob.glob(os.path.join(ROOT, "data", "*.json"))):
+      if ALLEEN and os.path.basename(f)[:-5] not in ALLEEN: continue
       for _poging in range(3):  # 11 dec 2026: bestand tijdens de sync door een andere taak gewijzigd -> opnieuw inlezen, nooit overschrijven
         mt = os.path.getmtime(f)
         g = json.load(open(f, encoding="utf-8")); changed = False

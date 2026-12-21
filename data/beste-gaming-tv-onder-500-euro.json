@@ -16,7 +16,7 @@
   ],
   "ico": "🎮",
   "color": "#1b3fb3",
-  "updated": "2026-12-15",
+  "updated": "2026-12-21",
   "published": "2026-11-26",
   "google_wacht": true,
   "reviews_total": "",
@@ -28,9 +28,9 @@
     "beste-qled-tv-onder-500-euro",
     "beste-playstation-5"
   ],
-  "kort_reden": "Waarom: een paneel van 144 Hz met HDMI 2.1, VRR en volgens bol 7 milliseconden input lag, voor 479 euro op 43 inch.",
+  "kort_reden": "Waarom: een paneel van 144 Hz met HDMI 2.1, VRR en volgens bol 7 milliseconden input lag, voor 439 euro op 43 inch.",
   "intro": "Kies een gaming-tv onder 500 euro op verversing, niet op het woord gaming op de doos. Wil je op een PS5, Xbox Series X of pc 120 beelden per seconde in 4K, dan heb je een paneel van 120 of 144 Hz met HDMI 2.1 nodig. Dat is onder 500 euro schaars: bij bol vind je het nu alleen op 43 inch bij Hisense, voor 439 euro. Speel je rustiger, dan volstaat 60 Hz met VRR. Wij vergeleken de tv's die nu bij bol onder 500 euro te koop zijn op verversing, HDMI 2.1, VRR, input lag en prijs.",
-  "verdict": "De Hisense 43E7S PRO is de beste gaming-tv onder 500 euro: een paneel van 144 Hz, HDMI 2.1, VRR en volgens bol 7 milliseconden input lag voor 439 euro. De Hisense 43E7Q is de beste prijs-kwaliteit: voor 379 euro krijg je VRR, ALLM en Dolby Vision, wel op 60 Hz. Wil je een groter scherm en speel je op 60 beelden per seconde, dan is de CHiQ M55QN9G met Mini LED de beste premium keuze. De Hisense 50E7S is een goed alternatief op 50 inch.",
+  "verdict": "De Hisense 43E7S PRO is de beste gaming-tv onder 500 euro: een paneel van 144 Hz, HDMI 2.1, VRR en volgens bol 7 milliseconden input lag voor 439 euro. De Hisense 43E7S is de beste prijs-kwaliteit: voor 319 euro krijg je VRR, ALLM, Dolby Vision en 10 milliseconden input lag, wel op 60 Hz. Wil je een groter scherm en speel je op 60 beelden per seconde, dan is de CHiQ M55QN9G met Mini LED de beste premium keuze. De Hisense 50E7S is een goed alternatief op 50 inch.",
   "products": [
     {
       "brand": "Hisense",
@@ -91,22 +91,68 @@
         "2026-12-16": 439.0,
         "2026-12-18": 439.0,
         "2026-12-19": 439.0,
-        "2026-12-20": 439.0
+        "2026-12-20": 439.0,
+        "2026-12-21": 439.0
       },
       "low_price": 439.0,
       "ph_ean": "6942351432410",
-      "synced": "2026-12-20",
+      "synced": "2026-12-21",
       "prev_price": 449.0,
       "prev_date": "2026-12-11",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-20"
+      "levering_check": "2026-12-21"
+    },
+    {
+      "brand": "Hisense",
+      "name": "43E7S",
+      "price": 319.0,
+      "score": 8.6,
+      "label": "Beste prijs-kwaliteit",
+      "reviews": "bol-score 4,5 van 5",
+      "oneliner": "QLED met VRR, ALLM en 10 milliseconden input lag voor 319 euro.",
+      "specs": {
+        "Formaat": "43 inch",
+        "Paneel": "Hi-QLED",
+        "Verversing": "60 Hz",
+        "HDMI 2.1": "Ja, 3 HDMI-poorten met eARC",
+        "VRR en ALLM": "VRR en ALLM",
+        "Input lag": "10 ms (opgave bol)",
+        "Stroomverbruik (SDR)": "42 W · klasse E (EU-label)"
+      },
+      "pros": [
+        "VRR en ALLM via HDMI 2.1",
+        "Input lag van 10 milliseconden volgens bol",
+        "Dolby Vision en HDR10+",
+        "Model uit 2026 met minimaal 60 maanden updates"
+      ],
+      "cons": [
+        "Paneel van 60 Hz, dus geen 120 beelden per seconde",
+        "Geen local dimming",
+        "De KPN-app ontbreekt op VIDAA"
+      ],
+      "ideal": "Wie op 60 beelden per seconde speelt en zo veel mogelijk gamefuncties voor weinig geld wil.",
+      "text": "De Hisense 43E7S is de gewone versie van de 43E7S PRO bovenaan en kost met 319 euro 120 euro minder. Het verschil zit in het paneel: 60 Hz in plaats van 144 Hz. Een PS5 of Xbox Series X speelt dus op maximaal 60 beelden per seconde. Voor sportgames, avonturengames en de meeste Switch-games is dat genoeg. Wat je wel krijgt, zijn VRR en ALLM via HDMI 2.1. Het beeld scheurt niet als de framerate schommelt en de tv schakelt vanzelf naar de gamestand. Bol noemt een input lag van 10 milliseconden, lager dan de 16 van de oudere 43E7Q.\n\nHet Hi-QLED-paneel geeft volle kleuren en speelt Dolby Vision en HDR10+ af. Local dimming ontbreekt, dus in een donkere kamer oogt zwart wat grijs. Er zijn drie HDMI-poorten, met eARC voor een soundbar, plus een optische uitgang. VIDAA heeft de grote streamingdiensten en AirPlay, alleen KPN ontbreekt. De speakers leveren samen 20 watt. Kopers geven hem bij bol een 4,5 van 5.",
+      "ean": "6942351430973",
+      "search": "Hisense 43E7S",
+      "bol_title": "Hisense 43E7S SmartTV - 43 inch - 4K Hi-QLED - 2026 - Hi-QLED Colour - Dolby Vision Atmos - AI 4K Upscaler - AI Smooth Motion - Game Mode Plus - Filmmaker Mode",
+      "url": "https://www.bol.com/nl/nl/p/hisense-43e7s-smarttv-43-inch-4k-hi-qled-2026-hi-qled-colour-dolby-vision-atmos-ai-4k-upscaler-ai-smooth-motion-game-mode-plus-filmmaker-mode/9300000269685088/",
+      "image": "https://media.s-bol.com/D31qrV00OpMK/nRQ2J4P/550x342.jpg",
+      "ph": {
+        "2026-12-21": 319.0
+      },
+      "low_price": 319.0,
+      "ph_ean": "6942351430973",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-21",
+      "rating": 4.5,
+      "synced": "2026-12-21"
     },
     {
       "brand": "Hisense",
       "name": "43E7Q",
       "price": 379.0,
       "score": 8.5,
-      "label": "Beste prijs-kwaliteit",
+      "label": null,
       "reviews": "bol-score 4,3 van 5",
       "oneliner": "Betaalbare Hisense QLED met VRR, ALLM en Dolby Vision.",
       "specs": {
@@ -144,14 +190,15 @@
         "2026-12-16": 379.0,
         "2026-12-18": 379.0,
         "2026-12-19": 379.0,
-        "2026-12-20": 379.0
+        "2026-12-20": 379.0,
+        "2026-12-21": 379.0
       },
       "low_price": 340.0,
       "ph_ean": "6942351418407",
       "rating": 4.3,
-      "synced": "2026-12-20",
+      "synced": "2026-12-21",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-20",
+      "levering_check": "2026-12-21",
       "prev_price": 340.0,
       "prev_date": "2026-12-13"
     },
@@ -213,16 +260,17 @@
         "2026-12-16": 439.0,
         "2026-12-18": 429.0,
         "2026-12-19": 429.0,
-        "2026-12-20": 429.0
+        "2026-12-20": 429.0,
+        "2026-12-21": 429.0
       },
       "low_price": 409.0,
       "ph_ean": "8592344205507",
       "rating": 4.8,
-      "synced": "2026-12-20",
+      "synced": "2026-12-21",
       "prev_price": 439.0,
       "prev_date": "2026-12-16",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-20"
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-21"
     },
     {
       "brand": "Xiaomi",
@@ -282,13 +330,14 @@
         "2026-12-16": 437.95,
         "2026-12-18": 437.95,
         "2026-12-19": 437.95,
-        "2026-12-20": 437.95
+        "2026-12-20": 437.95,
+        "2026-12-21": 437.95
       },
       "low_price": 437.95,
       "ph_ean": "6941948705722",
-      "synced": "2026-12-20",
-      "levering": "Op voorraad. Nu besteld, dinsdag 22 december in huis",
-      "levering_check": "2026-12-20",
+      "synced": "2026-12-21",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-21",
       "prev_price": 468.18,
       "prev_date": "2026-12-14"
     },
@@ -343,16 +392,17 @@
         "2026-12-16": 400.13,
         "2026-12-18": 400.13,
         "2026-12-19": 400.13,
-        "2026-12-20": 399.91
+        "2026-12-20": 399.91,
+        "2026-12-21": 399.91
       },
       "low_price": 399.91,
       "ph_ean": "6942351431161",
       "rating": 4.5,
-      "synced": "2026-12-20",
+      "synced": "2026-12-21",
       "prev_price": 400.13,
       "prev_date": "2026-12-19",
-      "levering": "Op voorraad. Nu besteld, dinsdag 22 december in huis",
-      "levering_check": "2026-12-20"
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-21"
     },
     {
       "brand": "Xiaomi",
@@ -382,7 +432,7 @@
         "Bescheiden helderheid voor HDR"
       ],
       "ideal": "Wie aan een bureau of in de slaapkamer gamet en Google TV wil.",
-      "text": "De Xiaomi TV A Pro 2026 in 43 inch is de kleine broer van de 55 inch Xiaomi in deze lijst. Bol noemt in de titel een gamestand van 120 Hz. Net als bij de 55 inch gaat het om een stand die het paneel opvoert, niet om een paneel dat standaard op 120 Hz draait. Vaak werkt zo'n stand alleen op een lagere resolutie. Voor 4K op 120 beelden per seconde kies je daarom een Hisense PRO-model.\n\nWat je wel krijgt is een QLED-paneel met HDR10+ en Filmmaker Mode, Dolby Audio en DTS. Google TV geeft de grootste appwinkel en ingebouwde Chromecast. Of VRR en ALLM werken, staat niet in de opgave bij bol, dus reken er niet op. Op 43 inch zit je prettig op 1 tot 1,5 meter, aan een bureau of in een slaapkamer. Met rond 376 euro is hij de goedkoopste tv in deze lijst met een gamestand boven 60 Hz.",
+      "text": "De Xiaomi TV A Pro 2026 in 43 inch is de kleine broer van de 55 inch Xiaomi in deze lijst. Bol noemt in de titel een gamestand van 120 Hz. Net als bij de 55 inch gaat het om een stand die het paneel opvoert, niet om een paneel dat standaard op 120 Hz draait. Vaak werkt zo'n stand alleen op een lagere resolutie. Voor 4K op 120 beelden per seconde kies je daarom een Hisense PRO-model.\n\nWat je wel krijgt is een QLED-paneel met HDR10+ en Filmmaker Mode, Dolby Audio en DTS. Google TV geeft de grootste appwinkel en ingebouwde Chromecast. Of VRR en ALLM werken, staat niet in de opgave bij bol, dus reken er niet op. Op 43 inch zit je prettig op 1 tot 1,5 meter, aan een bureau of in een slaapkamer. Met 289 euro is hij de goedkoopste tv in deze lijst.",
       "reviews": "bol-score 4,3 van 5",
       "bol_title": "Xiaomi TV A Pro 2026 43 inch | 4K QLED Google TV | HDR10+ & Filmmaker Mode | 120Hz gaming | Dolby Audio & DTS-X | 94% DCI-P3 | AirPlay, Google Cast & Miracast | Google Assistant",
       "url": "https://www.bol.com/nl/nl/p/xiaomi-tv-a-pro-2026-43-inch-4k-qled-tv/9300000231021635/",
@@ -405,67 +455,17 @@
         "2026-12-16": 367.36,
         "2026-12-18": 289.0,
         "2026-12-19": 289.0,
-        "2026-12-20": 289.0
+        "2026-12-20": 289.0,
+        "2026-12-21": 289.0
       },
       "low_price": 289.0,
       "ph_ean": "6941948705630",
       "rating": 4.3,
-      "synced": "2026-12-20",
+      "synced": "2026-12-21",
       "prev_price": 367.36,
       "prev_date": "2026-12-16",
       "levering": "Uiterlijk 2 januari in huis",
-      "levering_check": "2026-12-20"
-    },
-    {
-      "brand": "Philips",
-      "name": "43PUS7001/12",
-      "price": 315.0,
-      "score": 8.0,
-      "label": null,
-      "reviews": "bol-score 5,0 van 5",
-      "oneliner": "Goedkoopste tv in deze lijst, met VRR en ALLM via HDMI 2.1.",
-      "specs": {
-        "Formaat": "43 inch",
-        "Paneel": "LED",
-        "Verversing": "60 Hz",
-        "HDMI 2.1": "Ja, 3 HDMI-poorten met eARC",
-        "VRR en ALLM": "VRR en ALLM",
-        "Input lag": "Niet opgegeven",
-        "Stroomverbruik (SDR)": "klasse E (opgave bol)"
-      },
-      "pros": [
-        "Laagste prijs in deze lijst",
-        "VRR en ALLM via HDMI 2.1",
-        "HDR10+ en Dolby Atmos",
-        "Model uit 2026"
-      ],
-      "cons": [
-        "Paneel van 60 Hz",
-        "Gewoon led-paneel zonder quantum dots",
-        "Titan OS mist de apps van KPN, Ziggo GO en Spotify"
-      ],
-      "ideal": "Wie voor zo min mogelijk geld een degelijke console-tv voor de slaapkamer zoekt.",
-      "text": "De Philips 43PUS7001/12 is de goedkoopste tv in deze lijst en laat met 313 euro bijna 190 euro van je budget over. Het is een 4K led-tv uit 2026 zonder quantum dots. Het paneel werkt op 60 Hz, dus 120 beelden per seconde zit er niet in. Wel noemt bol HDMI 2.1 met VRR en ALLM: de tv schakelt vanzelf naar de gamestand en het beeld blijft strak als een game onder de 60 beelden zakt. Een cijfer voor de input lag geeft bol niet op.\n\nVoor HDR ondersteunt hij HDR10+, HDR10 en HLG, Dolby Vision ontbreekt. Er zijn drie HDMI-poorten, waarvan een met eARC voor een soundbar. Die is hier welkom, want de speakers leveren 10 watt, wel met Dolby Atmos en DTS:X. Titan OS heeft de grote streamingdiensten en AirPlay, maar bol noemt het aanbod beperkt: KPN, Ziggo GO en Spotify ontbreken. Voor een PS5 of Switch in de slaapkamer is dit een nette instap.",
-      "ean": "8718863051603",
-      "bol_title": "Philips 43PUS7001/12 - 43 inch - 4K LED - 2026",
-      "url": "https://www.bol.com/nl/nl/p/philips-43pus7001-12-43-inch-4k-led-2026/9300000292271699/",
-      "image": "https://media.s-bol.com/zGJmqM8G3GkO/nrW175R/550x251.jpg",
-      "ph": {
-        "2026-12-11": 313.0,
-        "2026-12-12": 309.0,
-        "2026-12-13": 309.0,
-        "2026-12-14": 309.0,
-        "2026-12-15": 309.0,
-        "2026-12-16": 315.0
-      },
-      "low_price": 309.0,
-      "ph_ean": "8718863051603",
-      "rating": 5.0,
-      "synced": "2026-12-20",
-      "levering": "",
-      "levering_check": "2026-12-20",
-      "prev_price": 309.0,
-      "prev_date": "2026-12-15"
+      "levering_check": "2026-12-21"
     },
     {
       "brand": "Philips",
@@ -518,16 +518,17 @@
         "2026-12-16": 439.0,
         "2026-12-18": 429.0,
         "2026-12-19": 439.0,
-        "2026-12-20": 439.0
+        "2026-12-20": 439.0,
+        "2026-12-21": 439.0
       },
       "low_price": 429.0,
       "ph_ean": "8718863051665",
       "rating": 4.2,
-      "synced": "2026-12-20",
+      "synced": "2026-12-21",
       "prev_price": 429.0,
       "prev_date": "2026-12-18",
       "levering": "Uiterlijk 23 december in huis",
-      "levering_check": "2026-12-20"
+      "levering_check": "2026-12-21"
     },
     {
       "brand": "TCL",
@@ -587,15 +588,16 @@
         "2026-12-16": 349.0,
         "2026-12-18": 349.0,
         "2026-12-19": 349.0,
-        "2026-12-20": 349.0
+        "2026-12-20": 349.0,
+        "2026-12-21": 349.0
       },
       "low_price": 329.0,
       "ph_ean": "5901292531379",
-      "synced": "2026-12-20",
+      "synced": "2026-12-21",
       "prev_price": 479.0,
       "prev_date": "2026-12-13",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-20"
+      "levering_check": "2026-12-21"
     },
     {
       "brand": "Hisense",
@@ -640,14 +642,15 @@
         "2026-12-16": 355.0,
         "2026-12-18": 333.0,
         "2026-12-19": 333.0,
-        "2026-12-20": 333.0
+        "2026-12-20": 333.0,
+        "2026-12-21": 333.0
       },
       "low_price": 333.0,
       "ph_ean": "6942351430263",
       "rating": 5.0,
-      "synced": "2026-12-20",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-20",
+      "synced": "2026-12-21",
+      "levering": "Op voorraad. Voor 21:30 uur besteld, morgen in huis",
+      "levering_check": "2026-12-21",
       "prev_price": 355.0,
       "prev_date": "2026-12-16"
     }
@@ -655,7 +658,7 @@
   "guide": [
     {
       "h": "Wat krijg je als gamer voor minder dan 500 euro?",
-      "p": "Onder 500 euro bestaan twee soorten tv's voor gamers. De eerste groep heeft een paneel van 100 tot 144 Hz met HDMI 2.1 en VRR. Daarop speel je met een PS5 of Xbox Series X in 4K op 120 beelden per seconde. In deze lijst is dat de Hisense 43E7S PRO van 43 inch. De tweede groep werkt op 60 Hz en kost ongeveer 310 tot 480 euro. Mini LED is er alleen op 60 Hz, bij de CHiQ M55QN9G. OLED valt buiten dit budget."
+      "p": "Onder 500 euro bestaan twee soorten tv's voor gamers. De eerste groep heeft een paneel van 100 tot 144 Hz met HDMI 2.1 en VRR. Daarop speel je met een PS5 of Xbox Series X in 4K op 120 beelden per seconde. In deze lijst is dat de Hisense 43E7S PRO van 43 inch. De tweede groep werkt op 60 Hz en kost ongeveer 290 tot 440 euro. Mini LED is er alleen op 60 Hz, bij de CHiQ M55QN9G. OLED valt buiten dit budget."
     },
     {
       "h": "Echte 120 Hz of alleen een gamestand?",
@@ -667,7 +670,7 @@
     },
     {
       "h": "Input lag: welke cijfers zijn bekend?",
-      "p": "Input lag is de tijd tussen een druk op de knop en de reactie op het scherm. Onder 20 milliseconden merk je er als gewone speler weinig van. Bol geeft het bij een deel van de tv's op: 7 milliseconden bij de Hisense 43E7S PRO, 15 bij de Xiaomi van 55 inch en 16 bij de Hisense 43E7Q. Bij CHiQ, TCL, Philips en de andere modellen staat geen cijfer. Dat betekent niet dat ze traag zijn, alleen dat de opgave ontbreekt. Wij vullen zo'n cijfer niet zelf in."
+      "p": "Input lag is de tijd tussen een druk op de knop en de reactie op het scherm. Onder 20 milliseconden merk je er als gewone speler weinig van. Bol geeft het bij een deel van de tv's op: 7 milliseconden bij de Hisense 43E7S PRO, 10 bij de Hisense 43E7S, 15 bij de Xiaomi van 55 inch en 16 bij de Hisense 43E7Q. Bij CHiQ, TCL, Philips en de andere modellen staat geen cijfer. Dat betekent niet dat ze traag zijn, alleen dat de opgave ontbreekt. Wij vullen zo'n cijfer niet zelf in."
     },
     {
       "h": "Welk formaat kies je: 43, 50 of 55 inch?",
@@ -681,7 +684,7 @@
   "faq": [
     {
       "q": "Wat is de beste gaming-tv onder 500 euro?",
-      "a": "De Hisense 43E7S PRO is de beste gaming-tv onder 500 euro. Je krijgt een paneel van 144 Hz, HDMI 2.1 met VRR en AMD FreeSync Premium en volgens bol een input lag van 7 milliseconden. Wil je wat besparen en is 60 Hz genoeg, kies dan de Hisense 43E7Q met VRR en ALLM voor 379 euro."
+      "a": "De Hisense 43E7S PRO is de beste gaming-tv onder 500 euro. Je krijgt een paneel van 144 Hz, HDMI 2.1 met VRR en AMD FreeSync Premium en volgens bol een input lag van 7 milliseconden. Wil je wat besparen en is 60 Hz genoeg, kies dan de Hisense 43E7S met VRR en ALLM voor 319 euro."
     },
     {
       "q": "Welke tv onder 500 euro heeft echt 120 Hz in 4K om te gamen?",
@@ -705,6 +708,12 @@
     }
   ],
   "wissels": [
+    {
+      "d": "2026-12-21",
+      "uit": "Philips 43PUS7001/12",
+      "in": "Hisense 43E7S",
+      "waarom": "niet meer leverbaar bij bol"
+    },
     {
       "d": "2026-12-15",
       "uit": "Hisense 55E7S",

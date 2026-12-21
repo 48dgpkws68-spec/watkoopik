@@ -14,9 +14,9 @@
   ],
   "ico": "🔔",
   "color": "#3b4a8c",
-  "updated": "2026-12-11",
+  "updated": "2026-12-21",
   "reviews_total": "",
-  "intro": "Bij veel videodeurbellen kun je opnames pas terugkijken met een abonnement. Stiftung Warentest rekent voor cloudopslag 3 tot 10 euro per maand. De tien deurbellen in deze lijst bewaren opnames lokaal: op een microSD-kaart, in ingebouwd geheugen, op een HomeBase of op een NVR. Wij vergeleken de modellen die nu bij bol te koop zijn op resolutie, kijkhoek, voeding, opslag, gong en de score bij bol. Van een accudeurbel van minder dan 40 euro tot een set met twee camera's en een thuisbasis van rond de 260 euro.",
+  "intro": "Bij veel videodeurbellen kun je opnames pas terugkijken met een abonnement. Stiftung Warentest rekent voor cloudopslag 3 tot 10 euro per maand. De tien deurbellen in deze lijst bewaren opnames lokaal: op een microSD-kaart, in ingebouwd geheugen, op een HomeBase of op een NVR. Wij vergeleken de modellen die nu bij bol te koop zijn op resolutie, kijkhoek, voeding, opslag, gong en de score bij bol. Van een accudeurbel van rond de 45 euro tot een set met twee camera's en een thuisbasis van rond de 280 euro.",
   "verdict": "De eufy Video Doorbell 2K met HomeBase is onze eerste keuze: 2560 x 1920 pixels, 16 GB opslag op een kastje in huis en persoonsdetectie zonder abonnement. De Tapo D210 is de beste prijs-kwaliteit, met een gong in de doos en een microSD-slot tot 512 GB. De eufy E340 met HomeBase 3 is de premium keuze: twee camera's, gezichtsherkenning en opslag die je met een harde schijf uitbreidt. Heb je een netwerkkabel bij de voordeur, kijk dan naar de Reolink PoE of de Aqara G400.",
   "products": [
     {
@@ -50,9 +50,8 @@
       "bol_title": "eufy Video Deurbel S220 2K (Battery-Powered) + HomeBase 2 - Deurbelcamera",
       "url": "https://www.bol.com/nl/nl/p/eufy-by-anker-video-deurbel-draadloze-deurbelset-inclusief-homebase-2-wifi-vereist/9200000130319888/",
       "image": "https://media.s-bol.com/77lMz578nlzB/qzvYor/550x446.jpg",
-      "synced": "2026-12-20",
+      "synced": "2026-12-21",
       "ph": {
-        "2026-10-21": 129.0,
         "2026-10-23": 129.0,
         "2026-10-24": 129.0,
         "2026-10-25": 129.0,
@@ -109,7 +108,8 @@
         "2026-12-16": 119.0,
         "2026-12-18": 129.0,
         "2026-12-19": 124.0,
-        "2026-12-20": 124.0
+        "2026-12-20": 124.0,
+        "2026-12-21": 124.0
       },
       "low_price": 113.0,
       "prev_price": 129.0,
@@ -117,20 +117,20 @@
       "ph_ean": "0194644016975",
       "rating": 4.3,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-20"
+      "levering_check": "2026-12-21"
     },
     {
       "brand": "Reolink",
-      "name": "Video Doorbell WiFi D340W",
-      "price": 138.0,
+      "name": "Video Doorbell WiFi (bedraad)",
+      "price": 129.99,
       "score": 9.0,
       "label": null,
-      "reviews": "bol-score 4,3 van 5",
+      "reviews": "bol-score 4,2 van 5",
       "oneliner": "Bedrade 5MP-deurbel met microSD en dual-band wifi.",
       "specs": {
         "Resolutie": "2560 x 1920 (5 MP)",
         "Kijkhoek": "180° diagonaal",
-        "Voeding": "Bedraad 12-24 V of adapter",
+        "Voeding": "Beldraad of adapter",
         "Lokale opslag": "microSD, NVR of NAS",
         "Gong": "Reolink Chime inbegrepen"
       },
@@ -143,82 +143,24 @@
       "cons": [
         "Geen accu: er moet stroom naar de deur",
         "Werkt volgens Reolink niet met een mechanische gong",
-        "Meldingen met voorbeeldfoto vragen een abonnement"
+        "Pakketherkenning zit alleen op het witte model"
       ],
       "ideal": "Wie stroom bij de voordeur heeft en opnames op een eigen kaart of recorder wil.",
-      "text": "De Reolink D340W is een bedrade deurbel met wifi op 2,4 en 5 GHz. Hij filmt in 2560 x 1920 pixels (5 megapixel) in 4:3 met een kijkhoek van 180 graden diagonaal. In de doos zitten volgens bol een Reolink Chime voor in het stopcontact en een stroomadapter. Je kunt hem dus ook zonder beltrafo aansluiten. Gebruik je bestaande beldraden, dan heb je 12 tot 24 volt wisselstroom nodig.\n\nOpnames gaan naar een microSD-kaart, een Reolink NVR, een NAS of een FTP-server. Bol noemt kaarten tot 512 GB, Reolink noemt op de eigen productpagina 256 GB. Een kaart zit er niet bij. Detectie van personen, voertuigen en dieren werkt zonder abonnement. Voor meldingen met een voorbeeldfoto vraagt Reolink volgens bol wel een abonnement, met een gratis deel tot 25 afbeeldingen per dag. Let op: volgens Reolink werkt hij niet met een mechanische gong. Die wordt bij het aansluiten overbrugd. De behuizing is IP65. Stiftung Warentest nam de D340W in oktober 2026 mee in een test. Het oordeel staat achter een betaalmuur. De score bij bol is 4,2 van 5.",
-      "ean": "6975253983315",
-      "bol_title": "Reolink Videodeurbel D340W Bedrade Voor Buiten - 2K 5MP - 4:3 Breedbeeld - Dual-band wifi - Lokale Opslag - Tweewegaudio - Slimme Detectie-1-pack Met Chime",
-      "url": "https://www.bol.com/nl/nl/p/reolink-videodeurbel-met-bel-slimme-wifi-videodeurbel-5-mp-2-4-5ghz-dual-band-wifi-persoonsdetectie-tweewegaudio/9300000173981355/",
-      "image": "https://media.s-bol.com/RxRr3g99JNEE/N9q0zvz/550x467.jpg",
-      "synced": "2026-12-20",
+      "text": "De Reolink Video Doorbell WiFi is een bedrade deurbel met wifi op 2,4 en 5 GHz. Hij filmt in 2560 x 1920 pixels (5 megapixel) in 4:3 met een kijkhoek van 180 graden diagonaal. In de doos zitten volgens bol een Reolink-gong voor in het stopcontact, een stroomadapter en verlengkabels. Je kunt hem dus ook zonder beltrafo aansluiten. Bestaande beldraden kunnen ook.\n\nOpnames gaan naar een microSD-kaart tot 256 GB, een Reolink NVR, een Home Hub, een NAS of een FTP-server. Een kaart zit er niet bij. Doorlopend opnemen kan ook, net als opnemen bij beweging of volgens een schema. De beelden beginnen 6 seconden voor de beweging. Persoonsdetectie werkt zonder abonnement. Pakketten herkent volgens bol alleen het witte model, dit is de zwarte uitvoering. Over je oude gong spreken de bronnen elkaar tegen: bol schrijft dat hij meestal met bestaande bedrading werkt, volgens Reolink werkt hij niet met een mechanische gong. Ga daarom uit van de meegeleverde gong. Bol noemt augustus 2022 als introductie en minimaal 12 maanden updates daarna. De score bij bol is 4,2 van 5.",
+      "ean": "6976930226527",
+      "search": "Reolink Videodeurbel WiFi bedraad 6976930226527",
+      "bol_title": "Reolink Videodeurbel WiFi Bedrade Voor Buiten - 2K 5MP - 4:3 Breedbeeld - Dual-band wifi - Lokale Opslag - Tweewegaudio - Slimme Detectie-1 Stuk",
+      "url": "https://www.bol.com/nl/nl/p/reolink-2k-wifi-video-deurbel-groothoek-van-kop-tot-teen-draadloos-met-camera-zonder-abonnemen-detectie-persoon-verpakking-tweewegaudio-zwart/9300000194012498/",
+      "image": "https://media.s-bol.com/mo5zOJ1kXQYE/yrByQjw/550x645.jpg",
       "ph": {
-        "2026-10-21": 125.0,
-        "2026-10-23": 125.0,
-        "2026-10-24": 125.0,
-        "2026-10-25": 125.0,
-        "2026-10-26": 125.0,
-        "2026-10-27": 125.0,
-        "2026-10-28": 125.0,
-        "2026-10-29": 125.0,
-        "2026-10-30": 125.0,
-        "2026-10-31": 125.0,
-        "2026-11-01": 125.0,
-        "2026-11-02": 125.0,
-        "2026-11-03": 125.0,
-        "2026-11-04": 138.0,
-        "2026-11-05": 138.0,
-        "2026-11-06": 99.99,
-        "2026-11-07": 99.99,
-        "2026-11-08": 99.99,
-        "2026-11-09": 99.99,
-        "2026-11-10": 97.4,
-        "2026-11-11": 97.4,
-        "2026-11-12": 97.4,
-        "2026-11-13": 97.4,
-        "2026-11-14": 97.4,
-        "2026-11-16": 97.4,
-        "2026-11-17": 97.4,
-        "2026-11-18": 97.4,
-        "2026-11-19": 97.4,
-        "2026-11-20": 97.4,
-        "2026-11-21": 97.4,
-        "2026-11-22": 97.4,
-        "2026-11-23": 97.4,
-        "2026-11-24": 97.4,
-        "2026-11-25": 97.4,
-        "2026-11-26": 97.4,
-        "2026-11-27": 97.4,
-        "2026-11-28": 97.4,
-        "2026-11-29": 97.4,
-        "2026-11-30": 97.4,
-        "2026-12-01": 100.0,
-        "2026-12-02": 100.0,
-        "2026-12-03": 123.0,
-        "2026-12-04": 123.0,
-        "2026-12-05": 119.0,
-        "2026-12-06": 129.5,
-        "2026-12-07": 129.5,
-        "2026-12-08": 119.0,
-        "2026-12-09": 117.0,
-        "2026-12-10": 117.0,
-        "2026-12-11": 120.0,
-        "2026-12-12": 120.0,
-        "2026-12-13": 120.0,
-        "2026-12-14": 120.0,
-        "2026-12-15": 109.99,
-        "2026-12-16": 109.99,
-        "2026-12-18": 137.44,
-        "2026-12-19": 138.0,
-        "2026-12-20": 138.0
+        "2026-12-21": 129.99
       },
-      "low_price": 97.4,
-      "prev_price": 137.44,
-      "prev_date": "2026-12-18",
-      "ph_ean": "6975253983315",
-      "rating": 4.3,
-      "levering": "",
-      "levering_check": "2026-12-20"
+      "low_price": 129.99,
+      "ph_ean": "6976930226527",
+      "levering": "Uiterlijk 31 december in huis",
+      "levering_check": "2026-12-21",
+      "rating": 4.2,
+      "synced": "2026-12-21"
     },
     {
       "brand": "TP-Link",
@@ -252,9 +194,8 @@
       "bol_title": "Tapo D210 Draadloze Deurbel met Camera en Gong - 2K 3MP - Consumentenbond Beste Koop - 160° Beeld - Kleur Nachtzicht - Tot 6 Maanden Accu - Zonder Abonnement - IP65 - Tot 512GB Lokale Opslag - Alexa & Google",
       "url": "https://www.bol.com/nl/nl/p/tp-link-tapo-d210-slimme-deurbel-video-deurbel-inclusief-chime-gong-2k-3mp-batterij-ip65/9300000191578649/",
       "image": "https://media.s-bol.com/7xJxOJqJGzry/L9lQ0jg/524x840.jpg",
-      "synced": "2026-12-20",
+      "synced": "2026-12-21",
       "ph": {
-        "2026-10-21": 73.99,
         "2026-10-23": 73.99,
         "2026-10-24": 73.99,
         "2026-10-25": 73.99,
@@ -311,7 +252,8 @@
         "2026-12-16": 68.0,
         "2026-12-18": 77.9,
         "2026-12-19": 77.9,
-        "2026-12-20": 77.9
+        "2026-12-20": 77.9,
+        "2026-12-21": 77.9
       },
       "low_price": 58.4,
       "prev_price": 68.0,
@@ -319,7 +261,7 @@
       "ph_ean": "4897098688069",
       "rating": 4.2,
       "levering": "Uiterlijk 23 december in huis",
-      "levering_check": "2026-12-20"
+      "levering_check": "2026-12-21"
     },
     {
       "brand": "eufy",
@@ -352,9 +294,8 @@
       "bol_title": "eufy Security E340 Video Doorbell met chime + HomeBase 3 S380 - Bundelvoordeel",
       "url": "https://www.bol.com/nl/nl/p/eufy-video-doorbell-e340-met-chime-homebase-3-s380-bundelvoordeel/9300000177037558/",
       "image": "https://media.s-bol.com/YmXwGoGn1Q9Y/rk2WDJE/550x359.jpg",
-      "synced": "2026-12-20",
+      "synced": "2026-12-21",
       "ph": {
-        "2026-10-21": 289.0,
         "2026-10-23": 289.0,
         "2026-10-24": 279.0,
         "2026-10-25": 279.0,
@@ -411,7 +352,8 @@
         "2026-12-16": 279.0,
         "2026-12-18": 279.0,
         "2026-12-19": 279.0,
-        "2026-12-20": 279.0
+        "2026-12-20": 279.0,
+        "2026-12-21": 279.0
       },
       "low_price": 259.0,
       "prev_price": 299.0,
@@ -419,7 +361,7 @@
       "ph_ean": "8721082272483",
       "rating": 4.3,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-20"
+      "levering_check": "2026-12-21"
     },
     {
       "brand": "Reolink",
@@ -448,7 +390,7 @@
         "Bol noemt maar 12 maanden updates na de introductie in 2022"
       ],
       "ideal": "Wie een bekabeld camerasysteem met een NVR heeft of wil bouwen.",
-      "text": "De Reolink Video Doorbell PoE krijgt stroom en netwerk via één netwerkkabel (PoE, 802.3af). Wifi heeft hij niet. Je kunt hem ook voeden met een adapter of met bestaande beldraden van 12 tot 24 volt, maar het netwerk loopt altijd via de kabel. Hij filmt in 2560 x 1920 pixels (5 megapixel) in 4:3 met 180 graden diagonaal. In deze zwarte set bij bol zit één Reolink Chime voor in het stopcontact.\n\nOpnames bewaar je volgens bol op een microSD-kaart, een Reolink NVR, een NAS of een pc. Reolink noemt kaarten tot 256 GB. De deurbel neemt 6 seconden op voordat de beweging begint. Persoonsdetectie werkt zonder abonnement en bol noemt geen cloudopname. Volgens Reolink werkt hij niet met een mechanische gong. De behuizing is IP65. Bol noemt 2022 als introductiejaar en minimaal 12 maanden updates na de introductie. Het nadeel blijft de kabel: zonder netwerkkabel bij de voordeur valt hij af. De score bij bol is 4,9 van 5, de hoogste in deze lijst.",
+      "text": "De Reolink Video Doorbell PoE krijgt stroom en netwerk via één netwerkkabel (PoE, 802.3af). Wifi heeft hij niet. Je kunt hem ook voeden met een adapter of met bestaande beldraden van 12 tot 24 volt, maar het netwerk loopt altijd via de kabel. Hij filmt in 2560 x 1920 pixels (5 megapixel) in 4:3 met 180 graden diagonaal. In deze zwarte set bij bol zit één Reolink Chime voor in het stopcontact.\n\nOpnames bewaar je volgens bol op een microSD-kaart, een Reolink NVR, een NAS of een pc. Reolink noemt kaarten tot 256 GB. De deurbel neemt 6 seconden op voordat de beweging begint. Persoonsdetectie werkt zonder abonnement en bol noemt geen cloudopname. Volgens Reolink werkt hij niet met een mechanische gong. De behuizing is IP65. Bol noemt 2022 als introductiejaar en minimaal 12 maanden updates na de introductie. Het nadeel blijft de kabel: zonder netwerkkabel bij de voordeur valt hij af. De score bij bol is 4,6 van 5, de hoogste in deze lijst.",
       "ean": "6976930226534",
       "bol_title": "Reolink PoE Deurbel - Alleen PoE Geen WiFi - 2K+ 5MP - 180° Breedbeeld - Slimme Detectie - Tweewegs Audio - 1-pack met Chime",
       "url": "https://www.bol.com/nl/nl/p/reolink-2k-5mp-video-deurbel-groothoek-van-kop-tot-teen-poe-met-camera-detectie-persoon-verpakking-tweewegaudio-werkt-met-nvr-s-met-bel-zwart/9300000194026790/",
@@ -462,14 +404,15 @@
         "2026-12-16": 101.42,
         "2026-12-18": 101.42,
         "2026-12-19": 101.42,
-        "2026-12-20": 101.42
+        "2026-12-20": 101.42,
+        "2026-12-21": 101.42
       },
       "low_price": 101.42,
       "ph_ean": "6976930226534",
       "rating": 4.6,
-      "synced": "2026-12-20",
-      "levering": "1 - 2 weken",
-      "levering_check": "2026-12-20"
+      "synced": "2026-12-21",
+      "levering": "Uiterlijk 31 december in huis",
+      "levering_check": "2026-12-21"
     },
     {
       "brand": "EZVIZ",
@@ -503,9 +446,8 @@
       "bol_title": "EZVIZ EP3X Pro + 32GB Opslag – Draadloze Video Deurbel – Dual-Lens 2K HD – Geen Abonnement – AI Detectie - Incl. Zonnepaneel - Zilver - 1 Stuk",
       "url": "https://www.bol.com/nl/nl/p/ezviz-ep3x-pro-slimme-deurbellen-2k-lens-1080p-dual-lens-nachtzicht-1080p-32-gb-emmc-opslag-bewegingsmelder-zonnepaneel-grijs/9300000171687550/",
       "image": "https://media.s-bol.com/vVVv7O6qjymM/0Y69vQL/550x642.jpg",
-      "synced": "2026-12-20",
+      "synced": "2026-12-21",
       "ph": {
-        "2026-10-21": 92.0,
         "2026-10-23": 92.0,
         "2026-10-24": 92.0,
         "2026-10-25": 92.0,
@@ -562,7 +504,8 @@
         "2026-12-16": 87.4,
         "2026-12-18": 87.4,
         "2026-12-19": 87.4,
-        "2026-12-20": 87.4
+        "2026-12-20": 87.4,
+        "2026-12-21": 87.4
       },
       "low_price": 87.4,
       "prev_price": 99.99,
@@ -570,7 +513,7 @@
       "ph_ean": "6941545631455",
       "rating": 3.8,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-20"
+      "levering_check": "2026-12-21"
     },
     {
       "brand": "Aqara",
@@ -603,9 +546,8 @@
       "bol_title": "Aqara Doorbell Camera G400 Select wired - 2K deurbelcamera met PoE",
       "url": "https://www.bol.com/nl/nl/p/aqara-doorbell-camera-g400-select-wired-2k-deurbelcamera-met-poe/9300000260317123/",
       "image": "https://media.s-bol.com/65VNR9gWD4on/rRX954p/550x639.jpg",
-      "synced": "2026-12-20",
+      "synced": "2026-12-21",
       "ph": {
-        "2026-10-21": 86.99,
         "2026-10-23": 84.99,
         "2026-10-24": 84.99,
         "2026-10-25": 84.99,
@@ -662,7 +604,8 @@
         "2026-12-16": 89.99,
         "2026-12-18": 89.99,
         "2026-12-19": 89.99,
-        "2026-12-20": 89.99
+        "2026-12-20": 89.99,
+        "2026-12-21": 89.99
       },
       "low_price": 79.99,
       "prev_price": 87.99,
@@ -670,7 +613,7 @@
       "ph_ean": "6978350350639",
       "rating": 4.3,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-20"
+      "levering_check": "2026-12-21"
     },
     {
       "brand": "TP-Link",
@@ -704,9 +647,8 @@
       "bol_title": "Tapo D205 Videodeurbel - Zonder abonnement - Draadloos op batterij - 2K - AI Detectie - IP54",
       "url": "https://www.bol.com/nl/nl/p/tapo-d205-draadloze-video-deurbel-op-batterij-2k-video-zonder-abonnement-ai-detectie-ip54-slimme-deurbel/9300000237818582/",
       "image": "https://media.s-bol.com/mxq6M48DZVNA/g566Qqr/301x840.jpg",
-      "synced": "2026-12-20",
+      "synced": "2026-12-21",
       "ph": {
-        "2026-10-21": 43.89,
         "2026-10-23": 48.99,
         "2026-10-24": 48.99,
         "2026-10-25": 48.99,
@@ -763,7 +705,8 @@
         "2026-12-16": 49.99,
         "2026-12-18": 43.89,
         "2026-12-19": 43.89,
-        "2026-12-20": 43.99
+        "2026-12-20": 43.99,
+        "2026-12-21": 43.99
       },
       "low_price": 38.9,
       "prev_price": 43.89,
@@ -771,7 +714,7 @@
       "ph_ean": "1210002607810",
       "rating": 4.2,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-20"
+      "levering_check": "2026-12-21"
     },
     {
       "brand": "EZVIZ",
@@ -805,9 +748,8 @@
       "bol_title": "EZVIZ DB2 Pro 5MP - Slimme Draadloze Video Deurbel met Chime - 3K Resolutie - AI Persoonsdetectie - 176° Groothoek - Tweeweg Audio - 5200 mAh Batterij - Wit",
       "url": "https://www.bol.com/nl/nl/p/ezviz-battery-powered-2k-video-doorbell-kit-db2-pro/9300000070828214/",
       "image": "https://media.s-bol.com/gmpgDR2OmzxG/r2kxnoL/550x434.jpg",
-      "synced": "2026-12-20",
+      "synced": "2026-12-21",
       "ph": {
-        "2026-10-21": 56.99,
         "2026-10-23": 56.99,
         "2026-10-24": 56.99,
         "2026-10-25": 56.99,
@@ -864,7 +806,8 @@
         "2026-12-16": 49.99,
         "2026-12-18": 49.99,
         "2026-12-19": 49.99,
-        "2026-12-20": 49.99
+        "2026-12-20": 49.99,
+        "2026-12-21": 49.99
       },
       "low_price": 49.99,
       "prev_price": 119.0,
@@ -872,7 +815,7 @@
       "ph_ean": "6941545607450",
       "rating": 4.1,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-20"
+      "levering_check": "2026-12-21"
     },
     {
       "brand": "Aqara",
@@ -896,18 +839,17 @@
         "Wifi op 2,4 en 5 GHz"
       ],
       "cons": [
-        "Laagste bol-score in deze lijst: 3,5 van 5",
+        "Laagste bol-score in deze lijst: 3,7 van 5",
         "Werkt op AA-batterijen, niet op een oplaadbare accu"
       ],
       "ideal": "Wie een slim huis bouwt en deurbel en hub wil combineren.",
-      "text": "De Aqara G410 Select is deurbel en smarthome-hub in één. In de binnenbel zit een hub voor Zigbee, een Matter-controller en een Thread border router. Daarmee stuur je ook sensoren, lampen en sloten aan. De camera filmt in 2K in 4:3 met een kijkhoek van 175 graden. Bol noemt 2048 x 1536 pixels. Een mmWave-radar merkt bezoekers op. Gezichtsherkenning werkt volgens bol lokaal, zonder abonnement.\n\nDe deurbel werkt op zes AA-batterijen, die in de doos zitten, of bedraad op 12 tot 24 volt. Aqara noemt een batterijduur tot 5 maanden. Opnames gaan naar een microSD-kaart tot 512 GB of naar een NAS. Bij de Select-versie zit 3 maanden cloudopslag. De bel klinkt volgens bol op 95 dB. Hij werkt met Apple Home, Google Home, Alexa en SmartThings. Stiftung Warentest nam de G410 Select in oktober 2026 mee in een test. Het oordeel staat achter een betaalmuur. De score bij bol is 3,5 van 5, de laagste in deze lijst. Daarom staat hij op 10.",
+      "text": "De Aqara G410 Select is deurbel en smarthome-hub in één. In de binnenbel zit een hub voor Zigbee, een Matter-controller en een Thread border router. Daarmee stuur je ook sensoren, lampen en sloten aan. De camera filmt in 2K in 4:3 met een kijkhoek van 175 graden. Bol noemt 2048 x 1536 pixels. Een mmWave-radar merkt bezoekers op. Gezichtsherkenning werkt volgens bol lokaal, zonder abonnement.\n\nDe deurbel werkt op zes AA-batterijen, die in de doos zitten, of bedraad op 12 tot 24 volt. Aqara noemt een batterijduur tot 5 maanden. Opnames gaan naar een microSD-kaart tot 512 GB of naar een NAS. Bij de Select-versie zit 3 maanden cloudopslag. De bel klinkt volgens bol op 95 dB. Hij werkt met Apple Home, Google Home, Alexa en SmartThings. Stiftung Warentest nam de G410 Select in oktober 2026 mee in een test. Het oordeel staat achter een betaalmuur. De score bij bol is 3,7 van 5, de laagste in deze lijst. Daarom staat hij op 10.",
       "ean": "6975833358380",
       "bol_title": "Aqara Doorbell Camera Hub G410 Select - Zwart - 2K Slimme Deurbel - Dual-Band Wi-Fi - Matter & Zigbee Hub - Gezichtsherkenning",
       "url": "https://www.bol.com/nl/nl/p/aqara-doorbell-camera-hub-g410-select/9300000234146403/",
       "image": "https://media.s-bol.com/zkjjGwQ0zAOq/76RRQvO/550x616.jpg",
-      "synced": "2026-12-20",
+      "synced": "2026-12-21",
       "ph": {
-        "2026-10-21": 135.0,
         "2026-10-23": 139.0,
         "2026-10-24": 139.0,
         "2026-10-25": 139.0,
@@ -964,7 +906,8 @@
         "2026-12-16": 139.0,
         "2026-12-18": 139.0,
         "2026-12-19": 125.0,
-        "2026-12-20": 139.0
+        "2026-12-20": 139.0,
+        "2026-12-21": 139.0
       },
       "low_price": 105.0,
       "prev_price": 115.0,
@@ -972,7 +915,7 @@
       "ph_ean": "6975833358380",
       "rating": 3.7,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-20"
+      "levering_check": "2026-12-21"
     }
   ],
   "guide": [
@@ -990,7 +933,7 @@
     },
     {
       "h": "Welke functies werken echt zonder abonnement?",
-      "p": "Let op wat de fabrikant achter een betaalmuur zet. Live beeld, meldingen, opnames terugkijken en persoonsdetectie werken bij de deurbellen in deze lijst volgens de verkopers zonder abonnement. Extra's kunnen wel geld kosten. Bij de Reolink D340W vragen meldingen met een voorbeeldfoto volgens bol een abonnement, met een gratis deel tot 25 afbeeldingen per dag. Bij Tapo en EZVIZ is cloudopslag betaald. Bij de Select-modellen van Aqara zit 3 maanden cloudopslag in de prijs. Zoek op de productpagina naar termen als lokale AI of on-device detectie."
+      "p": "Let op wat de fabrikant achter een betaalmuur zet. Live beeld, meldingen, opnames terugkijken en persoonsdetectie werken bij de deurbellen in deze lijst volgens de verkopers zonder abonnement. Extra's kunnen wel geld kosten. Bij Tapo en EZVIZ is cloudopslag betaald. Bij de Select-modellen van Aqara zit 3 maanden cloudopslag in de prijs. Zoek op de productpagina naar termen als lokale AI of on-device detectie."
     },
     {
       "h": "Beeldkwaliteit en kijkhoek",
@@ -1037,11 +980,11 @@
       },
       {
         "b": "Je wilt je bestaande mechanische gong houden en kiest een Reolink, Aqara of Tapo.",
-        "p": "Volgens Reolink werken de D340W en de PoE-deurbel niet met een mechanische gong: die wordt bij het aansluiten overbrugd. Aqara zegt hetzelfde over de G400. De Tapo D210 en D205 werken volgens de Consumentenbond niet met een bestaande bel. Volgens de fabrikant werken de eufy 2K (8 tot 24 volt), de eufy E340 (16 tot 24 volt) en de EZVIZ EP3x Pro (8 tot 24 volt) bedraad wel met een bestaande gong."
+        "p": "Volgens Reolink werken de wifi-deurbel en de PoE-deurbel niet met een mechanische gong: die wordt bij het aansluiten overbrugd. Aqara zegt hetzelfde over de G400. De Tapo D210 en D205 werken volgens de Consumentenbond niet met een bestaande bel. Volgens de fabrikant werken de eufy 2K (8 tot 24 volt), de eufy E340 (16 tot 24 volt) en de EZVIZ EP3x Pro (8 tot 24 volt) bedraad wel met een bestaande gong."
       },
       {
         "b": "Je voordeur ligt aan een drukke stoep en je kiest een accudeurbel.",
-        "p": "De accuduur die fabrikanten noemen, gaat uit van weinig gebruik: tot 180 dagen bij 300 seconden per dag bij de Tapo's en tot 115 dagen bij 5 minuten per dag bij de EZVIZ DB2 Pro. De Consumentenbond meet de accuduur niet. Stiftung Warentest schrijft dat accumodellen regelmatig geladen moeten worden. Loopt er de hele dag iemand langs, kies dan een bedrade deurbel: de Reolink D340W, de Reolink PoE of de Aqara G400."
+        "p": "De accuduur die fabrikanten noemen, gaat uit van weinig gebruik: tot 180 dagen bij 300 seconden per dag bij de Tapo's en tot 115 dagen bij 5 minuten per dag bij de EZVIZ DB2 Pro. De Consumentenbond meet de accuduur niet. Stiftung Warentest schrijft dat accumodellen regelmatig geladen moeten worden. Loopt er de hele dag iemand langs, kies dan een bedrade deurbel: de Reolink Video Doorbell WiFi, de Reolink PoE of de Aqara G400."
       },
       {
         "b": "Je wilt opnames die een dief niet kan meenemen en kiest een deurbel met de kaart erin.",
@@ -1061,7 +1004,7 @@
       {
         "bron": "Stiftung Warentest: Smarte Türklingeln im Test (22 oktober 2026)",
         "url": "https://www.test.de/Smarte-Tuerklingeln-im-Test-Guck-mal-wer-da-klingelt-6334627-0/",
-        "p": "De Duitse consumentenorganisatie onderzocht twaalf slimme deurbellen. Vier daarvan staan in onze lijst: de Reolink D340W (bij ons op 2), de eufy E340 (4), de EZVIZ EP3x Pro (6) en de Aqara G410 Select (10). De weging is 25 procent video, 25 procent geluid, 25 procent bediening, 20 procent detectie en 5 procent gegevensbescherming. Vrij te lezen is dat acht modellen het oordeel 'gut' krijgen, dat zeven modellen alleen in de cloud opslaan en vijf lokaal, dat cloudopslag 3 tot 10 euro per maand kost en dat vijf modellen voor gegevensbescherming niet verder komen dan 'ausreichend'. Accumodellen moeten volgens de test regelmatig geladen worden. De oordelen per model staan achter een betaalmuur van 4,90 euro. Die hebben wij niet gelezen."
+        "p": "De Duitse consumentenorganisatie onderzocht twaalf slimme deurbellen. Drie daarvan staan in onze lijst: de eufy E340 (4), de EZVIZ EP3x Pro (6) en de Aqara G410 Select (10). De weging is 25 procent video, 25 procent geluid, 25 procent bediening, 20 procent detectie en 5 procent gegevensbescherming. Vrij te lezen is dat acht modellen het oordeel 'gut' krijgen, dat zeven modellen alleen in de cloud opslaan en vijf lokaal, dat cloudopslag 3 tot 10 euro per maand kost en dat vijf modellen voor gegevensbescherming niet verder komen dan 'ausreichend'. Accumodellen moeten volgens de test regelmatig geladen worden. De oordelen per model staan achter een betaalmuur van 4,90 euro. Die hebben wij niet gelezen."
       },
       {
         "bron": "Test-Aankoop: Wat is de beste deurbel met camera? (18 november 2026)",
@@ -1089,6 +1032,14 @@
     {
       "d": "2026-11-28",
       "t": "Alle tien deurbellen nagelopen bij bol: allemaal leverbaar, prijzen kloppen. Per deurbel staan nu resolutie in pixels, kijkhoek, voeding, opslag en gong in de tabel en de tekst, volgens bol en de fabrikant. Toegevoegd: wanneer je beter geen videodeurbel zonder abonnement koopt en wat de Consumentenbond, Stiftung Warentest, Test-Aankoop, Which? en de Autoriteit Persoonsgegevens schrijven. Rechtgezet: de twee Reolinks werken volgens Reolink niet met een mechanische gong (er stond van wel). Bij de Reolink D340W zitten een Chime en een stroomadapter in de doos, bij de PoE-versie twee Chimes. De Tapo D210 kost 59 euro, niet rond de 74. De aansluiting op een beltrafo is geschrapt. De onderste lens van de EZVIZ EP3x Pro filmt in 1920 x 1080 pixels, niet in 2K. Er zit een zonnepaneel in de doos. De EZVIZ DB2 Pro heeft volgens EZVIZ 2544 x 1888 pixels, niet 3K. De geheugenkaart zit in de gong. Bij de Aqara G400 zit wel een binnenbel in de doos. De Tapo D205 heeft een accu van 5.200 mAh met volgens TP-Link dezelfde 180 dagen als de D210. Geschrapt omdat een bron ontbrak: zinnen over wat kopers zeggen en het verzonnen totaal aan reviews. De volgorde is niet veranderd."
+    }
+  ],
+  "wissels": [
+    {
+      "d": "2026-12-21",
+      "uit": "Reolink D340W",
+      "in": "Reolink Video Doorbell WiFi (zwart, met gong)",
+      "waarom": "niet meer leverbaar bij bol"
     }
   ]
 }

@@ -16,7 +16,7 @@
   ],
   "ico": "📺",
   "color": "#1b3fb3",
-  "updated": "2026-12-16",
+  "updated": "2026-12-21",
   "published": "2026-11-21",
   "google_wacht": true,
   "reviews_total": "",
@@ -93,14 +93,15 @@
         "2026-12-16": 297.0,
         "2026-12-18": 297.0,
         "2026-12-19": 297.0,
-        "2026-12-20": 297.0
+        "2026-12-20": 297.0,
+        "2026-12-21": 297.0
       },
       "low_price": 297.0,
       "ph_ean": "6942351430102",
-      "synced": "2026-12-20",
+      "synced": "2026-12-21",
       "rating": 5.0,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-20"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2026-12-21"
     },
     {
       "brand": "CHiQ",
@@ -160,14 +161,15 @@
         "2026-12-16": 249.0,
         "2026-12-18": 249.0,
         "2026-12-19": 249.0,
-        "2026-12-20": 249.0
+        "2026-12-20": 249.0,
+        "2026-12-21": 249.0
       },
       "low_price": 249.0,
       "ph_ean": "8592344205651",
       "rating": 4.6,
-      "synced": "2026-12-20",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-20",
+      "synced": "2026-12-21",
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-21",
       "label": "Beste prijs-kwaliteit"
     },
     {
@@ -197,7 +199,7 @@
         "Nog geen beoordeling bij bol"
       ],
       "ideal": "Wie QLED en Dolby Vision wil op 43 inch en genoeg heeft aan de grote streamingapps.",
-      "text": "MEDION is vooral bekend van laptops, maar de MD 843602 is een nette 43 inch voor 279,95 euro. Je krijgt een 4K QLED-paneel met quantum dots en Dolby Vision. Die combinatie is onder 300 euro niet vanzelfsprekend: de Koorui en de TuTu hebben geen Dolby Vision en de CHiQ-modellen blijven op Full HD. MEMC maakt snelle beelden bij sport vloeiender, al kan dat bij films een soap-effect geven. Zet het dan uit.\n\nHet systeem is VIDAA, hetzelfde platform als op de Hisense-tv's. Netflix, Prime Video en Disney+ staan erop, maar bol vermeldt dat de apps van KPN en Ziggo GO ontbreken. Met de VIDAA-app op je telefoon bedien je de tv met je stem. De drie HDMI-poorten zijn HDMI 2.0 met ARC, geen eARC. Voor een gewone soundbar is dat genoeg. Het paneel ververst op 60 Hz zonder VRR, dus voor fanatiek gamen is dit niet de tv. Het model is uit 2026 en heeft bij bol nog geen beoordeling. MEDION is als tv-merk minder bekend dan Philips of Hisense. Kijk daarom even naar de garantievoorwaarden bij het bestellen.",
+      "text": "MEDION is vooral bekend van laptops, maar de MD 843602 is een nette 43 inch voor 279,95 euro. Je krijgt een 4K QLED-paneel met quantum dots en Dolby Vision. Die combinatie is onder 300 euro niet vanzelfsprekend: de Koorui en de TuTu hebben geen Dolby Vision en de CHiQ U43QST ook niet. MEMC maakt snelle beelden bij sport vloeiender, al kan dat bij films een soap-effect geven. Zet het dan uit.\n\nHet systeem is VIDAA, hetzelfde platform als op de Hisense-tv's. Netflix, Prime Video en Disney+ staan erop, maar bol vermeldt dat de apps van KPN en Ziggo GO ontbreken. Met de VIDAA-app op je telefoon bedien je de tv met je stem. De drie HDMI-poorten zijn HDMI 2.0 met ARC, geen eARC. Voor een gewone soundbar is dat genoeg. Het paneel ververst op 60 Hz zonder VRR, dus voor fanatiek gamen is dit niet de tv. Het model is uit 2026 en heeft bij bol nog geen beoordeling. MEDION is als tv-merk minder bekend dan Philips of Hisense. Kijk daarom even naar de garantievoorwaarden bij het bestellen.",
       "ean": "4061275250664",
       "label": "Beste premium",
       "bol_title": "MEDION 108 cm (43 inch) QLED-tv (Smart-TV, Dolby Vision HDR, HBO Max, MagentaTV, Prime Video, Disney+, DAZN, Paramount+, Dolby Atmos, VIDAA Store, PVR, Bluetooth, MD 843602) | Dolby Vision HDR, HBO Ma",
@@ -221,57 +223,58 @@
         "2026-12-16": 279.95,
         "2026-12-18": 279.95,
         "2026-12-19": 279.95,
-        "2026-12-20": 279.95
+        "2026-12-20": 279.95,
+        "2026-12-21": 279.95
       },
       "low_price": 279.95,
       "ph_ean": "4061275250664",
-      "synced": "2026-12-20",
+      "synced": "2026-12-21",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-20"
+      "levering_check": "2026-12-21"
     },
     {
-      "brand": "MEDION",
-      "name": "MD 843601",
-      "price": 239.95,
+      "brand": "CHiQ",
+      "name": "U43QST",
+      "price": 279.0,
       "score": 8.0,
       "label": null,
-      "reviews": "bol-score 4,0 van 5",
-      "oneliner": "4K QLED met Dolby Vision en VIDAA voor 239,95 euro.",
+      "reviews": "bol-score 4,3 van 5",
+      "oneliner": "4K QLED met Google TV en vier HDMI-poorten voor 279 euro.",
       "specs": {
         "Resolutie": "4K",
         "Paneel": "QLED",
-        "HDR": "Dolby Vision, HDR10",
-        "HDMI": "3x HDMI 2.0, ARC",
-        "Smart-tv": "VIDAA",
-        "Stroomverbruik (SDR)": "klasse F (opgave bol)"
+        "HDR": "HDR10",
+        "HDMI": "4x HDMI, ARC",
+        "Smart-tv": "Google TV",
+        "Stroomverbruik (SDR)": "42 W · klasse E (opgave bol)"
       },
       "pros": [
-        "4K QLED met Dolby Vision onder 240 euro",
+        "4K en QLED samen met Google TV",
+        "Vier HDMI-poorten",
         "MEMC voor vloeiender sportbeeld",
-        "Drie HDMI-poorten",
-        "DTS:X en Dolby Atmos"
+        "Energieklasse E"
       ],
       "cons": [
-        "Levertijd van ongeveer een week",
-        "Minimaal 24 maanden updates vanaf 2025",
-        "HDMI 2.0 met ARC, geen eARC"
+        "Alleen HDR10, geen Dolby Vision",
+        "Gewone ARC, geen eARC",
+        "Volgens bol ontbreekt Spotify"
       ],
-      "ideal": "Wie 4K, QLED en Dolby Vision wil voor zo weinig mogelijk geld en een week kan wachten.",
-      "text": "De MEDION MD 843601 is de voorganger van de MD 843602 in deze lijst en kost 239,95 euro, 40 euro minder. Op papier lever je daar weinig voor in. Je krijgt ook hier een 4K-scherm met QLED, Dolby Vision en HDR10. MEMC berekent tussenbeelden, zodat sport vloeiender oogt. Bij films kun je die functie beter uitzetten, want dan krijg je snel een soap-effect. De verlichting is direct-led en het paneel ververst volgens bol op 50 Hz.\n\nHet systeem is VIDAA, met onder meer Netflix, Disney+ en Prime Video. Met de VIDAA-app op je telefoon bedien je de tv met je stem. Er zijn drie HDMI 2.0-poorten met gewone ARC, dus een soundbar sluit je aan zonder optische kabel. Die optische uitgang en een koptelefoonaansluiting ontbreken volgens bol. Het model is uit 2025 en bol noemt minimaal 24 maanden updates vanaf de introductie. Kies je liever een nieuwer model, neem dan de MD 843602. Bol levert deze versie niet de volgende dag: reken op ongeveer een week. De bol-score is 4,0 van 5.",
-      "ean": "4061275246360",
-      "bol_title": "MEDION 108 cm (43″) QLED Ultra HD TV (Smart-TV, 4K, Dolby Vision HDR, VIDAA Store, Prime Video, Disney+, DAZN, Paramount+, Dolby Atmos, HbbTV, PVR, Bluetooth, MD 843601)",
-      "url": "https://www.bol.com/nl/nl/p/medion-108-cm-qled-ultra-hd-tv/9300000251394192/",
-      "image": "https://media.s-bol.com/RNy78zWwWDRw/Z4MABmR/550x365.jpg",
+      "ideal": "Wie 4K en QLED wil met de appwinkel van Google TV en veel apparaten aansluit.",
+      "text": "De CHiQ U43QST is de 4K-versie van de L43QST in deze lijst en kost 279 euro, 39 euro meer. Daarvoor krijg je vier keer zoveel beeldpunten. Dat merk je vooral bij Netflix en YouTube in 4K en als je dichter dan twee meter bij het scherm zit. Het QLED-paneel geeft vollere kleuren dan een gewone led-tv. MEMC berekent tussenbeelden, zodat sport vloeiender oogt. Bij films zet je dat beter uit, want dan krijg je snel een soap-effect.\n\nHet systeem is Google TV met spraakbediening, waarmee je bij duizenden apps kunt. Alleen Spotify ontbreekt volgens bol. Handig zijn de vier HDMI-poorten: een decoder, console en soundbar passen er tegelijk op. De soundbar gaat via gewone ARC, eARC en een optische uitgang ontbreken. HDR blijft beperkt tot HDR10. Wil je Dolby Vision, kies dan de Hisense 43A6S of de MEDION MD 843602. Bol noemt 16 watt aan geluid, 42 watt verbruik en energieklasse E. De tuner ontvangt kabel, antenne en satelliet. De bol-score is 4,3 van 5.",
+      "ean": "8592344206092",
+      "search": "CHiQ U43QST",
+      "bol_title": "CHiQ U43QST - Smart TV 43 Inch - UHD 4K - QLED Pro - Google TV - Randloos Metal Design - Dolby Audio - Nieuw",
+      "url": "https://www.bol.com/nl/nl/p/chiq-u43qst-smart-tv-43-inch-qled-pro-google-tv-uhd-4k-randloos-metal-design-dolby-audio-2025-nieuw/9300000238936359/",
+      "image": "https://media.s-bol.com/B5E6KJPLrV4n/BLQBRXn/550x363.jpg",
       "ph": {
-        "2026-12-16": 239.95,
-        "2026-12-18": 239.95
+        "2026-12-21": 279.0
       },
-      "low_price": 239.95,
-      "ph_ean": "4061275246360",
-      "levering": "",
-      "levering_check": "2026-12-20",
-      "rating": 4.0,
-      "synced": "2026-12-20"
+      "low_price": 279.0,
+      "ph_ean": "8592344206092",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-21",
+      "rating": 4.3,
+      "synced": "2026-12-21"
     },
     {
       "brand": "CHiQ",
@@ -301,7 +304,7 @@
         "Minder bekend merk"
       ],
       "ideal": "Wie zo weinig mogelijk wil uitgeven en op meer dan twee meter van het scherm zit.",
-      "text": "De CHiQ L43QST kost 239,99 euro en is daarmee een van de goedkoopste tv's met Google TV in deze lijst. CHiQ is het tv-merk van het Chinese Changhong en in Nederland minder bekend. Het is een Full HD-tv, geen 4K. Op 43 inch zie je dat verschil vooral als je dichter dan twee meter bij het scherm zit. Vanaf de bank in een slaapkamer of kleine woonkamer oogt Full HD nog scherp. Wel krijg je een QLED-paneel: een laag quantum dots geeft vollere kleuren dan een gewone led-tv.\n\nHet systeem is Google TV, met de grootste appwinkel en bluetooth. Bol noemt drie HDMI-poorten met ARC, speakers van 16 watt met Dolby Audio en een randloze metalen behuizing. Voor HDR ondersteunt hij HDR10. Dolby Vision ontbreekt en het paneel werkt op 60 Hz zonder VRR. Bol noemt energielabel E en 42 watt. De bol-score is 4,3 van 5. De CHiQ L43QM10V in deze lijst lijkt er sterk op en kost 9 euro meer. Wil je 4K van hetzelfde merk, dan betaal je 60 euro extra voor de U43QST, die precies op de grens van 300 euro zit.",
+      "text": "De CHiQ L43QST kost 239,99 euro en is daarmee een van de goedkoopste tv's met Google TV in deze lijst. CHiQ is het tv-merk van het Chinese Changhong en in Nederland minder bekend. Het is een Full HD-tv, geen 4K. Op 43 inch zie je dat verschil vooral als je dichter dan twee meter bij het scherm zit. Vanaf de bank in een slaapkamer of kleine woonkamer oogt Full HD nog scherp. Wel krijg je een QLED-paneel: een laag quantum dots geeft vollere kleuren dan een gewone led-tv.\n\nHet systeem is Google TV, met de grootste appwinkel en bluetooth. Bol noemt drie HDMI-poorten met ARC, speakers van 16 watt met Dolby Audio en een randloze metalen behuizing. Voor HDR ondersteunt hij HDR10. Dolby Vision ontbreekt en het paneel werkt op 60 Hz zonder VRR. Bol noemt energielabel E en 42 watt. De bol-score is 4,3 van 5. De CHiQ L43QM10V in deze lijst lijkt er sterk op en kost 9 euro meer. Wil je 4K van hetzelfde merk, dan betaal je 39 euro extra voor de U43QST, die ook in deze lijst staat.",
       "rating": 4.3,
       "ean": "8592344206047",
       "bol_title": "CHiQ L43QST - Smart TV 43 Inch - Full HD - QLED Pro - Google TV - Randloos Metal Design - Dolby Audio - Nieuw",
@@ -330,15 +333,16 @@
         "2026-12-16": 239.99,
         "2026-12-18": 239.99,
         "2026-12-19": 239.99,
-        "2026-12-20": 239.99
+        "2026-12-20": 239.99,
+        "2026-12-21": 239.99
       },
       "low_price": 229.99,
       "ph_ean": "8592344206047",
-      "synced": "2026-12-20",
+      "synced": "2026-12-21",
       "prev_price": 249.99,
       "prev_date": "2026-12-06",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-20"
+      "levering_check": "2026-12-21"
     },
     {
       "brand": "Horizon",
@@ -377,14 +381,15 @@
         "2026-12-16": 289.0,
         "2026-12-18": 289.0,
         "2026-12-19": 289.0,
-        "2026-12-20": 289.0
+        "2026-12-20": 289.0,
+        "2026-12-21": 289.0
       },
       "low_price": 289.0,
       "ph_ean": "5949494026293",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-20",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2026-12-21",
       "rating": 5.0,
-      "synced": "2026-12-20"
+      "synced": "2026-12-21"
     },
     {
       "brand": "Koorui",
@@ -421,7 +426,7 @@
       "low_price": 229.0,
       "ph_ean": "6940017328787",
       "rating": 3.7,
-      "synced": "2026-12-20",
+      "synced": "2026-12-21",
       "ph": {
         "2026-12-03": 229.0,
         "2026-12-04": 229.0,
@@ -439,10 +444,11 @@
         "2026-12-16": 229.0,
         "2026-12-18": 229.0,
         "2026-12-19": 229.0,
-        "2026-12-20": 229.0
+        "2026-12-20": 229.0,
+        "2026-12-21": 229.0
       },
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-20"
+      "levering_check": "2026-12-21"
     },
     {
       "brand": "Horizon",
@@ -505,13 +511,14 @@
         "2026-12-16": 279.0,
         "2026-12-18": 279.0,
         "2026-12-19": 279.0,
-        "2026-12-20": 279.0
+        "2026-12-20": 279.0,
+        "2026-12-21": 279.0
       },
       "low_price": 279.0,
       "ph_ean": "5949494018205",
-      "synced": "2026-12-20",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-20"
+      "synced": "2026-12-21",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2026-12-21"
     },
     {
       "brand": "TuTu",
@@ -550,14 +557,15 @@
         "2026-12-16": 235.99,
         "2026-12-18": 235.99,
         "2026-12-19": 235.99,
-        "2026-12-20": 235.99
+        "2026-12-20": 235.99,
+        "2026-12-21": 235.99
       },
       "low_price": 235.99,
       "ph_ean": "6940017325472",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-20",
+      "levering_check": "2026-12-21",
       "rating": 4.0,
-      "synced": "2026-12-20"
+      "synced": "2026-12-21"
     },
     {
       "brand": "Salora",
@@ -594,7 +602,7 @@
       "image": "https://media.s-bol.com/8REZvMP4qO5l/ywNJDrV/550x354.jpg",
       "low_price": 279.0,
       "ph_ean": "8720085004732",
-      "synced": "2026-12-20",
+      "synced": "2026-12-21",
       "ph": {
         "2026-12-03": 279.0,
         "2026-12-04": 279.0,
@@ -612,10 +620,11 @@
         "2026-12-16": 279.0,
         "2026-12-18": 279.0,
         "2026-12-19": 279.0,
-        "2026-12-20": 279.0
+        "2026-12-20": 279.0,
+        "2026-12-21": 279.0
       },
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-20"
+      "levering_check": "2026-12-21"
     }
   ],
   "guide": [
@@ -625,7 +634,7 @@
     },
     {
       "h": "4K of Full HD op 43 inch?",
-      "p": "Op 43 inch en een kijkafstand van ruim twee meter is het verschil tussen Full HD en 4K klein, zeker bij tv-zenders die in HD uitzenden. Bij Netflix en YouTube in 4K zie je dichterbij wel meer detail. De CHiQ-modellen en de Salora 43QGTV650 zijn de Full HD-tv's in deze lijst. Kijk je vooral streamingdiensten, dan is 4K het extra geld waard."
+      "p": "Op 43 inch en een kijkafstand van ruim twee meter is het verschil tussen Full HD en 4K klein, zeker bij tv-zenders die in HD uitzenden. Bij Netflix en YouTube in 4K zie je dichterbij wel meer detail. De CHiQ L43QM10V en L43QST en de Salora 43QGTV650 zijn de Full HD-tv's in deze lijst. Kijk je vooral streamingdiensten, dan is 4K het extra geld waard."
     },
     {
       "h": "Google TV, VIDAA of Titan OS?",
@@ -633,7 +642,7 @@
     },
     {
       "h": "Dolby Vision of HDR10+?",
-      "p": "Netflix en Disney+ gebruiken vooral Dolby Vision, Prime Video HDR10+. De Hisense 43A6S en de twee MEDION-modellen hebben Dolby Vision. Verwacht op 43 inch onder 300 euro geen spectaculair HDR-effect: de helderheid is beperkt. Een dynamisch formaat zorgt wel voor rustiger contrast in donkere scènes."
+      "p": "Netflix en Disney+ gebruiken vooral Dolby Vision, Prime Video HDR10+. De Hisense 43A6S en de MEDION MD 843602 hebben Dolby Vision. Verwacht op 43 inch onder 300 euro geen spectaculair HDR-effect: de helderheid is beperkt. Een dynamisch formaat zorgt wel voor rustiger contrast in donkere scènes."
     },
     {
       "h": "Aansluitingen en gamen",
@@ -647,19 +656,19 @@
   "faq": [
     {
       "q": "Wat is de beste 43 inch tv onder 300 euro?",
-      "a": "De Hisense 43A6S is de beste 43 inch tv onder 300 euro. Je krijgt 4K, Dolby Vision, VRR, ALLM en HDMI 2.1 voor 297 euro. Wil je Google TV, kies dan de CHiQ L43QM10V in Full HD of de Horizon 43HL7590U/D in 4K."
+      "a": "De Hisense 43A6S is de beste 43 inch tv onder 300 euro. Je krijgt 4K, Dolby Vision, VRR, ALLM en HDMI 2.1 voor 297 euro. Wil je Google TV, kies dan de CHiQ L43QM10V in Full HD of de CHiQ U43QST in 4K."
     },
     {
       "q": "Welke 43 inch tv onder 300 euro heeft Dolby Vision?",
-      "a": "De Hisense 43A6S, de MEDION MD 843602 en de MEDION MD 843601 ondersteunen Dolby Vision. De MD 843601 is met 239,95 euro de goedkoopste van de drie."
+      "a": "De Hisense 43A6S en de MEDION MD 843602 ondersteunen Dolby Vision. De MEDION is met 279,95 euro de goedkoopste van de twee en heeft ook QLED. De Hisense van 297 euro heeft VRR en HDMI 2.1."
     },
     {
       "q": "Is een 43 inch tv van een A-merk onder 300 euro te koop?",
-      "a": "Ja. De Hisense 43A6S kost bij bol 297 euro en blijft dus net onder de grens. De Philips 43PUS7001 kost bij bol nu 315 euro en de TCL 43P79L 349 euro. Die staan daarom niet in deze lijst."
+      "a": "Ja. De Hisense 43A6S kost bij bol 297 euro en blijft dus net onder de grens. De Hisense 43E7S kost bij bol nu 319 euro, de TCL 43P79L 349 euro en de Philips 43PQS7801 359 euro. Die staan daarom niet in deze lijst."
     },
     {
       "q": "Wat is de goedkoopste goede 43 inch tv?",
-      "a": "De Koorui 43 inch kost 229 euro en is 4K met QLED en Tizen, maar heeft een lagere score bij bol. De MEDION MD 843601 voegt voor 239,95 euro Dolby Vision toe. De CHiQ L43QM10V en L43QST kosten rond de 240 tot 250 euro en hebben een QLED-paneel en Google TV in Full HD."
+      "a": "De Koorui 43 inch kost 229 euro en is 4K met QLED en Tizen, maar heeft een lagere score bij bol. Voor 279 euro krijg je met de CHiQ U43QST ook 4K en QLED, maar dan met Google TV en een hogere bol-score. De CHiQ L43QM10V en L43QST kosten rond de 240 tot 250 euro en hebben een QLED-paneel en Google TV in Full HD."
     },
     {
       "q": "Is een 43 inch tv onder 300 euro geschikt om te gamen?",
@@ -671,6 +680,12 @@
     }
   ],
   "wissels": [
+    {
+      "d": "2026-12-21",
+      "uit": "MEDION MD 843601",
+      "in": "CHiQ U43QST",
+      "waarom": "niet meer leverbaar bij bol"
+    },
     {
       "d": "2026-12-16",
       "uit": "TCL 43S51K",
