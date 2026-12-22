@@ -14,7 +14,7 @@
   ],
   "ico": "🚗",
   "color": "#b91c1c",
-  "updated": "2026-12-16",
+  "updated": "2026-12-22",
   "reviews_total": "3.000",
   "intro": "Een dashcam voor en achter legt niet alleen vast wat er voor je gebeurt, maar ook wie er achterop je bumper knalt. Bij kop-staartbotsingen is dat vaak het beeld dat telt. Wij vergeleken dual-channel dashcams op de resolutie van beide camera's, nachtzicht, GPS, parkeerstand en de ervaringen van kopers op bol. In deze lijst staan alleen modellen met een achtercamera in de doos, van een voordelige 70mai-set tot een BlackVue met cloudmeldingen.",
   "verdict": "De VIOFO A229 Pro 2CH is de beste dashcam voor en achter: 4K voor, 2K achter en uitstekend nachtbeeld voor een redelijke prijs. De 70mai A800SE Set is de beste prijs-kwaliteit omdat je voor rond de 130 euro een complete 4K-set met GPS krijgt. De BlackVue ELITE 9 2CH is de beste premium keuze dankzij cloudmeldingen, een 2K-achtercamera en een onopvallende montage. Wil je ook het interieur filmen, kies dan de Vantrue N4 Pro S.",
@@ -22,7 +22,7 @@
     {
       "brand": "VIOFO",
       "name": "A229 Pro 2CH",
-      "price": 269.95,
+      "price": 279.0,
       "score": 9.3,
       "label": "Beste keuze",
       "reviews": "bol-score 4,7 van 5",
@@ -50,7 +50,7 @@
       "bol_title": "VIOFO A229 Pro 2CH - Dashcam - 4K UHD Voorcamera + 2K Achtercamera - Sony STARVIS 2 Nachtzicht - GPS - WiFi - HDR - Parkeermodus - Dual Camera Auto Recorder",
       "url": "https://www.bol.com/nl/nl/p/viofo-a229-pro-2ch-4k-dual-dashcam-inclusief-gratis-cpl-filter-2023-model/9300000167259539/",
       "image": "https://media.s-bol.com/7k71krZK33Ej/jxLOmW/550x520.jpg",
-      "synced": "2026-12-21",
+      "synced": "2026-12-22",
       "ph": {
         "2026-10-23": 271.0,
         "2026-10-24": 271.0,
@@ -109,15 +109,16 @@
         "2026-12-18": 267.25,
         "2026-12-19": 267.25,
         "2026-12-20": 269.95,
-        "2026-12-21": 269.95
+        "2026-12-21": 269.95,
+        "2026-12-22": 279.0
       },
       "low_price": 253.31,
-      "prev_price": 267.25,
-      "prev_date": "2026-12-19",
+      "prev_price": 269.95,
+      "prev_date": "2026-12-21",
       "ph_ean": "6972147073299",
       "rating": 4.7,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-21"
+      "levering_check": "2026-12-22"
     },
     {
       "brand": "70mai",
@@ -160,13 +161,14 @@
         "2026-12-18": 129.0,
         "2026-12-19": 129.0,
         "2026-12-20": 129.0,
-        "2026-12-21": 129.0
+        "2026-12-21": 129.0,
+        "2026-12-22": 129.0
       },
       "low_price": 129.0,
       "ph_ean": "6971669786380",
-      "synced": "2026-12-21",
+      "synced": "2026-12-22",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-21"
+      "levering_check": "2026-12-22"
     },
     {
       "brand": "BlackVue",
@@ -204,113 +206,56 @@
         "2026-12-18": 689.0,
         "2026-12-19": 689.0,
         "2026-12-20": 689.0,
-        "2026-12-21": 689.0
+        "2026-12-21": 689.0,
+        "2026-12-22": 689.0
       },
       "low_price": 689.0,
       "ph_ean": "8800275802482",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-21",
+      "levering_check": "2026-12-22",
       "rating": 5.0,
-      "synced": "2026-12-21"
+      "synced": "2026-12-22"
     },
     {
       "brand": "VIOFO",
-      "name": "A229 Plus 2CH",
-      "price": 199.95,
-      "score": 9.1,
+      "name": "A129 Plus Duo met hardwire-kit",
+      "price": 160.35,
+      "score": 8.9,
       "label": null,
-      "reviews": "bol-score 5,0 van 5",
-      "oneliner": "Twee keer 2K met STARVIS 2, sterk in het donker.",
+      "reviews": "bol-score 4,8 van 5",
+      "oneliner": "2K voor en Full HD achter, met hardwire-kit en twee CPL-filters in de doos.",
       "specs": {
-        "Resolutie": "2K voor, 2K achter",
+        "Resolutie": "2K voor, 1080p achter",
         "Camera's": "Voor en achter",
-        "Nachtzicht": "Sony STARVIS 2 IMX675, HDR",
-        "GPS": "Ja, in houder",
-        "Parkeerstand": "Ja, met hardwire-kit"
+        "Nachtzicht": "Sony-sensor, 2x CPL-filter mee",
+        "GPS": "Ja",
+        "Parkeerstand": "Ja, hardwire-kit meegeleverd"
       },
       "pros": [
-        "Beide camera's met STARVIS 2-sensor",
-        "Zeer goed nachtbeeld voor en achter",
-        "5 GHz wifi",
-        "Supercondensator"
+        "Hardwire-kit voor de parkeerstand zit er al bij",
+        "Twee CPL-filters tegen reflectie in de voorruit",
+        "Bewezen VIOFO-set met goede app",
+        "Op bol gemiddeld 4,8 van 5"
       ],
       "cons": [
-        "Geen 4K voor",
-        "Geen scherm met aanraakbediening"
+        "Achtercamera is Full HD, geen 2K",
+        "Inbouw met hardwire-kit vraagt wat klussen"
       ],
-      "ideal": "Wie vooral 's avonds rijdt en voor en achter even scherp wil filmen.",
-      "text": "De VIOFO A229 Plus 2CH kiest voor balans: geen 4K voor, maar twee keer 2K met dezelfde Sony STARVIS 2 IMX675-sensor. Dat levert een opvallend gelijkmatig beeld op, waarbij de achtercamera niet onderdoet voor de voorcamera. In het donker is dat juist het moment waarop je het verschil merkt, want de kleinere 2K-pixels vangen meer licht dan een 4K-sensor van dezelfde grootte.\n\nDe GPS zit in de houder en de beelden haal je via 5 GHz wifi op met de VIOFO-app. Net als bij de A229 Pro gebruikt hij een supercondensator die beter tegen hitte en vorst kan dan een accu. Voor de parkeerstand heb je een hardwire-kit nodig. Op bol staat hij gemiddeld op een 5,0, met veel lof voor nachtbeeld en stabiliteit. Hoef je geen 4K en wil je 60 euro besparen ten opzichte van de A229 Pro, dan is dit een heel verstandige keuze.",
-      "ean": "6972147073268",
-      "bol_title": "VIOFO A229 Plus 2CH - Dashcam - 2K Quad HD Voor- & Achtercamera - Sony STARVIS 2 IMX675 Sensoren - HDR Nachtzicht - GPS - 5GHz WiFi - Parkeerstand - Spraakbediening - Dual Dashcam Auto - Loop Recording - G-Sensor",
-      "url": "https://www.bol.com/nl/nl/p/viofo-a229-plus-2ch-dual-dashcam-sony-starvis-2-imx675-sensor-2023/9300000167260009/",
-      "image": "https://media.s-bol.com/xmNnRJQWENJ3/wOZZ91/550x458.jpg",
-      "synced": "2026-12-21",
+      "ideal": "Wie een complete VIOFO-set wil met parkeerbewaking, zonder de hardwire-kit los te kopen.",
+      "text": "De VIOFO A129 Plus Duo is een dashcam voor en achter met een 2K-voorcamera en een Full HD-achtercamera. Deze set komt met de HK3 hardwire-kit en twee CPL-filters. Met de hardwire-kit sluit je de dashcam aan op de zekeringkast, zodat de parkeerstand werkt als de auto stilstaat. De CPL-filters halen reflecties van het dashboard uit het beeld, wat vooral bij zon het verschil maakt.\n\nVoor kentekens voor de auto is 2K ruim genoeg. De achtercamera is Full HD, iets minder scherp dan de 2K-achtercamera van de A229 Pro 2CH. Je bedient de camera via de VIOFO-app. Op bol heeft deze set gemiddeld 4,8 van 5. Voor rond de 160 euro krijg je een complete set waarbij je niets meer los hoeft te kopen.",
+      "ean": "6972147070892",
+      "bol_title": "VIOFO A129 Plus Duo - Inclusief HK3 Hardwire Kit + 2x CPL-100 Filter - Dual Dashcam - 2K QHD Voor- en Achtercamera - Sony STARVIS Nachtzicht - GPS & WiFi - Parkeermodus",
+      "url": "https://www.bol.com/nl/nl/p/viofo-a129-plus-duo-dual-dashcam-hardwire-kit-hk3-constante-voeding-2x-cpl-filter/9300000029601321/",
+      "image": "https://media.s-bol.com/7Yp9O9lY8YmO/gZqxGZY/550x390.jpg",
       "ph": {
-        "2026-10-20": 199.95,
-        "2026-10-21": 199.95,
-        "2026-10-23": 199.95,
-        "2026-10-24": 199.95,
-        "2026-10-25": 199.95,
-        "2026-10-26": 199.95,
-        "2026-10-27": 199.95,
-        "2026-10-28": 199.95,
-        "2026-10-29": 199.95,
-        "2026-10-30": 199.95,
-        "2026-10-31": 199.95,
-        "2026-11-01": 199.95,
-        "2026-11-02": 199.95,
-        "2026-11-03": 199.95,
-        "2026-11-04": 199.95,
-        "2026-11-05": 199.95,
-        "2026-11-06": 199.95,
-        "2026-11-07": 199.95,
-        "2026-11-08": 199.95,
-        "2026-11-09": 199.95,
-        "2026-11-10": 199.95,
-        "2026-11-11": 199.95,
-        "2026-11-12": 199.95,
-        "2026-11-13": 199.95,
-        "2026-11-14": 199.95,
-        "2026-11-16": 199.95,
-        "2026-11-17": 199.95,
-        "2026-11-18": 199.95,
-        "2026-11-19": 199.95,
-        "2026-11-20": 199.95,
-        "2026-11-21": 199.95,
-        "2026-11-22": 199.95,
-        "2026-11-23": 199.95,
-        "2026-11-24": 183.95,
-        "2026-11-25": 183.95,
-        "2026-11-26": 183.95,
-        "2026-11-27": 183.95,
-        "2026-11-28": 183.95,
-        "2026-11-29": 183.95,
-        "2026-12-01": 183.95,
-        "2026-12-02": 199.95,
-        "2026-12-03": 199.95,
-        "2026-12-04": 199.95,
-        "2026-12-05": 199.95,
-        "2026-12-06": 199.95,
-        "2026-12-07": 199.95,
-        "2026-12-08": 199.95,
-        "2026-12-09": 199.95,
-        "2026-12-10": 199.95,
-        "2026-12-11": 199.95,
-        "2026-12-12": 199.95,
-        "2026-12-13": 199.95,
-        "2026-12-14": 199.95,
-        "2026-12-15": 199.95,
-        "2026-12-16": 199.95,
-        "2026-12-18": 199.95,
-        "2026-12-19": 199.95
+        "2026-12-22": 160.35
       },
-      "low_price": 183.95,
-      "ph_ean": "6972147073268",
-      "rating": 5.0,
-      "prev_price": 183.95,
-      "prev_date": "2026-12-01",
-      "levering": "",
-      "levering_check": "2026-12-21"
+      "low_price": 160.35,
+      "ph_ean": "6972147070892",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-22",
+      "rating": 4.8,
+      "synced": "2026-12-22"
     },
     {
       "brand": "Vantrue",
@@ -343,7 +288,7 @@
       "bol_title": "VANTRUE E2 Pro 4K + 2.5K Dual Dashcam Voor & Achter, Dual HDR, Nachtzicht, 5GHz WiFi GPS Autocamera, Spraakbesturing, 24H Parkeermodus, 2.45'' Display",
       "url": "https://www.bol.com/nl/nl/p/vantrue-e2-pro-4k-2-5k-dual-dashcam-voor-achter-dual-hdr-nachtzicht-5ghz-wifi-gps-autocamera-spraakbesturing-24h-parkeermodus-2-45-display/9300000281109899/",
       "image": "https://media.s-bol.com/mvyVDgyqlOzE/Vvmqp9z/550x555.jpg",
-      "synced": "2026-12-21",
+      "synced": "2026-12-22",
       "ph": {
         "2026-10-23": 229.0,
         "2026-10-24": 229.0,
@@ -402,7 +347,8 @@
         "2026-12-18": 229.0,
         "2026-12-19": 189.0,
         "2026-12-20": 189.0,
-        "2026-12-21": 229.0
+        "2026-12-21": 229.0,
+        "2026-12-22": 229.0
       },
       "low_price": 189.0,
       "prev_price": 189.0,
@@ -410,7 +356,7 @@
       "ph_ean": "0193368011525",
       "rating": 4.8,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-21"
+      "levering_check": "2026-12-22"
     },
     {
       "brand": "Vantrue",
@@ -443,7 +389,7 @@
       "bol_title": "VANTRUE N4 Pro S 4K dashcam voor de auto, 3-kanaals 4K + 1080P + 1440P met GPS, parkeerbewaking 24 uur, spraakbediening, IR-nachtzicht, LTE",
       "url": "https://www.bol.com/nl/nl/p/vantrue-n4-pro-s-4k-dashcam-voor-de-auto-3-kanaals-4k-1080p-1440p-met-gps-parkeerbewaking-24-uur-spraakbediening-ir-nachtzicht-lte/9300000257689819/",
       "image": "https://media.s-bol.com/m5L1D2lxJDmG/585G0XX/550x528.jpg",
-      "synced": "2026-12-21",
+      "synced": "2026-12-22",
       "ph": {
         "2026-10-23": 299.0,
         "2026-10-24": 299.0,
@@ -502,7 +448,8 @@
         "2026-12-18": 250.0,
         "2026-12-19": 215.99,
         "2026-12-20": 215.99,
-        "2026-12-21": 250.0
+        "2026-12-21": 250.0,
+        "2026-12-22": 250.0
       },
       "low_price": 215.99,
       "prev_price": 215.99,
@@ -510,7 +457,7 @@
       "ph_ean": "8712111304909",
       "rating": 4.8,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-21"
+      "levering_check": "2026-12-22"
     },
     {
       "brand": "70mai",
@@ -543,7 +490,7 @@
       "bol_title": "70mai Dash Cam A510 Set - Dashcam voor en achter - 3K HDR opname met Sony STARVIS 2 sensor - GPS en ADAS rijassistentie - Parkeerstand beveiliging - WiFi app bediening - G-sensor en nachtzicht voor maximale veiligheid",
       "url": "https://www.bol.com/nl/nl/p/xiaomi-70mai-a510-rear-cam-set-dashcam-voor-auto-parkeerbewaking-voor-en-achtercamera/9300000181499791/",
       "image": "https://media.s-bol.com/BGRzVxxJ388k/o2865KA/550x397.jpg",
-      "synced": "2026-12-21",
+      "synced": "2026-12-22",
       "ph": {
         "2026-10-23": 124.99,
         "2026-10-24": 124.99,
@@ -602,7 +549,8 @@
         "2026-12-18": 124.99,
         "2026-12-19": 124.99,
         "2026-12-20": 124.99,
-        "2026-12-21": 124.99
+        "2026-12-21": 124.99,
+        "2026-12-22": 124.99
       },
       "low_price": 124.99,
       "prev_price": 157.13,
@@ -610,112 +558,53 @@
       "ph_ean": "6971669782740",
       "rating": 4.3,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-21"
+      "levering_check": "2026-12-22"
     },
     {
-      "brand": "70mai",
-      "name": "Dash Cam 4K A810S HDR Set",
-      "price": 169.94,
-      "score": 8.4,
+      "brand": "RedTiger",
+      "name": "F7NTouch dual dashcam",
+      "price": 139.95,
+      "score": 8.3,
       "label": null,
-      "reviews": "bol-score 3,7 van 5",
-      "oneliner": "4K STARVIS 2 met 60 fps en een Full HD achtercamera.",
+      "reviews": "bol-score 4,5 van 5",
+      "oneliner": "4K voor en 1080p achter, te bedienen via een groot touchscreen.",
       "specs": {
         "Resolutie": "4K voor, 1080p achter",
-        "Camera's": "Voor en achter",
-        "Nachtzicht": "Sony STARVIS 2, HDR",
-        "GPS": "Ja, ingebouwd",
+        "Camera's": "Voor en achter, met touchscreen",
+        "Nachtzicht": "Ja",
+        "GPS": "Ja",
         "Parkeerstand": "Ja, met hardwire-kit"
       },
       "pros": [
-        "4K met STARVIS 2-sensor voor",
-        "Vloeiend beeld dankzij 60 fps",
-        "Ingebouwde GPS en wifi",
-        "Groot scherm"
+        "Groot touchscreen, makkelijk instellen zonder app",
+        "4K-voorcamera",
+        "Wifi en GPS",
+        "Op bol gemiddeld 4,5 van 5"
       ],
       "cons": [
-        "Wisselende reviews over de software",
-        "Achtercamera blijft Full HD"
+        "Groter dan een dashcam zonder scherm",
+        "Achtercamera is Full HD"
       ],
-      "ideal": "Wie 4K met het nieuwste nachtbeeld van 70mai wil voor minder dan 200 euro.",
-      "text": "De 70mai A810S HDR Set is de opvolger van de populaire A810 en combineert 4K met een Sony STARVIS 2-sensor. Daarmee krijg je de scherpte van de A800SE met het betere nachtbeeld van de A510. Het beeld loopt vloeiend dankzij 60 frames per seconde, wat helpt om bij hogere snelheid een kenteken uit een stilstaand frame te halen. Achter zit een Full HD-camera.\n\nGPS en wifi zijn ingebouwd en je bedient hem via het scherm of de app. De reviews op bol zijn wisselender dan bij de andere 70mai-modellen, met een gemiddelde van 3,7. Kopers prijzen het beeld, maar een deel meldt dat de app na een update eerst opnieuw gekoppeld moest worden. Voor de parkeerstand heb je een hardwire-kit nodig. Wil je het beste van 70mai en vind je een paar updates niet erg, dan is dit een sterke set voor deze prijs.",
-      "ean": "6971669785024",
-      "bol_title": "70mai Dash Cam 4K A810S HDR Set - Dashcam voor en achter - 4K Ultra HD met Sony STARVIS 2 sensor - HDR nachtzicht - GPS en ADAS rijassistentie - Parkeerstand beveiliging - WiFi app en G-sensor voor maximale veiligheid",
-      "url": "https://www.bol.com/nl/nl/p/70mai-a810s-dashcam-4k-hdr-nachtzicht-gps-wi-fi-6-sony-starvis-2-parkeermodus-512gb-ondersteuning-g-sensor-bewegingsdetectie-30fps-opname-eenvoudige-smartphone-verbinding/9300000247836630/",
-      "image": "https://media.s-bol.com/q3O5ZG3WrNGR/2vxJMgW/550x367.jpg",
-      "synced": "2026-12-21",
+      "ideal": "Wie liever op de camera zelf instelt en terugkijkt dan via een app.",
+      "text": "De RedTiger F7NTouch is een dashcam voor en achter met een 4K-voorcamera, een Full HD-achtercamera en een groot touchscreen. Op dat scherm stel je alles in en kijk je opnames direct terug, zonder je telefoon te pakken. Wil je toch de app gebruiken, dan kan dat via wifi. Met GPS leg je ook snelheid en locatie vast bij de beelden.\n\nDoor het scherm is hij groter dan compacte camera's als de VIOFO-modellen, dus hij valt meer op achter de voorruit. Voor parkeerbewaking heb je een losse hardwire-kit nodig. Op bol heeft hij gemiddeld 4,5 van 5. Voor rond de 140 euro is het een complete set voor wie een scherm op de camera wil.",
+      "ean": "8720892194886",
+      "bol_title": "RedTiger F7NTouch - Dual Dashcam voor auto - Ultra 4K & 1080P - Voor en Achter Camera - 2025 model - Met Touchscreen - WiFi en GPS - 3.20 Inch met App - Sony Sensor Nachtzicht - Dashcams - Parkeerbewaking - G Sensor - Loop opname - 128GB SD Kaart",
+      "url": "https://www.bol.com/nl/nl/p/redtiger-f7nt-dual-dashcam-voor-auto-ultra-4k-1080p-voor-en-achter-camera-met-touchscreen-wifi-en-gps-3-20-inch-met-app-sony-sensor-nachtzicht-parkeerbewaking-g-sensor-loop-opname-full-hd-achter-camera-met-64gb-sd-kaart/9300000171179976/",
+      "image": "https://media.s-bol.com/g0k5JA57rVJl/wjNDLJX/550x557.jpg",
       "ph": {
-        "2026-10-21": 169.94,
-        "2026-10-23": 169.94,
-        "2026-10-24": 169.94,
-        "2026-10-25": 169.94,
-        "2026-10-26": 169.94,
-        "2026-10-27": 169.94,
-        "2026-10-28": 261.25,
-        "2026-10-29": 261.05,
-        "2026-10-30": 261.87,
-        "2026-10-31": 169.95,
-        "2026-11-01": 261.85,
-        "2026-11-02": 261.85,
-        "2026-11-03": 247.31,
-        "2026-11-04": 247.04,
-        "2026-11-05": 239.19,
-        "2026-11-06": 239.72,
-        "2026-11-07": 239.67,
-        "2026-11-08": 239.67,
-        "2026-11-09": 239.67,
-        "2026-11-10": 239.96,
-        "2026-11-11": 239.84,
-        "2026-11-12": 239.84,
-        "2026-11-13": 239.17,
-        "2026-11-14": 247.95,
-        "2026-11-16": 169.95,
-        "2026-11-17": 169.95,
-        "2026-11-18": 169.95,
-        "2026-11-19": 169.95,
-        "2026-11-20": 169.95,
-        "2026-11-21": 169.94,
-        "2026-11-22": 169.94,
-        "2026-11-23": 169.94,
-        "2026-11-24": 169.94,
-        "2026-11-25": 169.94,
-        "2026-11-26": 169.94,
-        "2026-11-27": 169.94,
-        "2026-11-28": 169.94,
-        "2026-11-29": 169.94,
-        "2026-11-30": 169.94,
-        "2026-12-01": 169.94,
-        "2026-12-02": 169.94,
-        "2026-12-03": 169.94,
-        "2026-12-04": 169.94,
-        "2026-12-05": 169.94,
-        "2026-12-06": 169.94,
-        "2026-12-07": 169.94,
-        "2026-12-08": 169.94,
-        "2026-12-09": 169.94,
-        "2026-12-10": 169.94,
-        "2026-12-11": 169.94,
-        "2026-12-12": 169.94,
-        "2026-12-13": 169.94,
-        "2026-12-14": 169.94,
-        "2026-12-15": 169.94,
-        "2026-12-16": 169.94,
-        "2026-12-18": 169.94,
-        "2026-12-19": 169.94,
-        "2026-12-20": 169.94
+        "2026-12-22": 139.95
       },
-      "low_price": 169.94,
-      "prev_price": 247.95,
-      "prev_date": "2026-11-14",
-      "ph_ean": "6971669785024",
-      "rating": 3.7,
-      "levering": "",
-      "levering_check": "2026-12-21"
+      "low_price": 139.95,
+      "ph_ean": "8720892194886",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-22",
+      "rating": 4.5,
+      "synced": "2026-12-22"
     },
     {
       "brand": "70mai",
       "name": "Dash Cam A500S met Rear Cam",
-      "price": 112.51,
+      "price": 112.89,
       "score": 8.1,
       "label": null,
       "reviews": "bol-score 4,0 van 5",
@@ -743,7 +632,7 @@
       "bol_title": "70Mai Dash Cam A500S + Rear Cam Set - dashcam voor auto (voor en achter) - Zwart",
       "url": "https://www.bol.com/nl/nl/p/70mai-midrive-a500s-1-rc06/9300000029428182/",
       "image": "https://media.s-bol.com/33yvvvB7gjz4/nVkyYl/550x444.jpg",
-      "synced": "2026-12-21",
+      "synced": "2026-12-22",
       "ph": {
         "2026-10-23": 113.56,
         "2026-10-24": 113.56,
@@ -801,15 +690,16 @@
         "2026-12-18": 112.28,
         "2026-12-19": 112.28,
         "2026-12-20": 112.51,
-        "2026-12-21": 112.51
+        "2026-12-21": 112.51,
+        "2026-12-22": 112.89
       },
       "low_price": 104.95,
-      "prev_price": 112.28,
-      "prev_date": "2026-12-19",
+      "prev_price": 112.51,
+      "prev_date": "2026-12-21",
       "ph_ean": "6971669780913",
       "rating": 4.0,
-      "levering": "Uiterlijk 28 december in huis",
-      "levering_check": "2026-12-21"
+      "levering": "Uiterlijk 29 december in huis",
+      "levering_check": "2026-12-22"
     },
     {
       "brand": "VIOFO",
@@ -867,15 +757,16 @@
         "2026-12-18": 379.95,
         "2026-12-19": 379.95,
         "2026-12-20": 379.95,
-        "2026-12-21": 379.95
+        "2026-12-21": 379.95,
+        "2026-12-22": 379.95
       },
       "low_price": 369.95,
       "ph_ean": "6972147074647",
-      "synced": "2026-12-21",
+      "synced": "2026-12-22",
       "prev_price": 369.95,
       "prev_date": "2026-11-30",
-      "levering": "Uiterlijk 24 december in huis",
-      "levering_check": "2026-12-21"
+      "levering": "Uiterlijk 28 december in huis",
+      "levering_check": "2026-12-22"
     }
   ],
   "guide": [
@@ -915,7 +806,7 @@
     },
     {
       "q": "Welke resolutie moet de achtercamera hebben?",
-      "a": "Full HD is genoeg om te zien wat er gebeurt. Wil je ook 's nachts kentekens van achterliggers lezen, kies dan een achtercamera van 2K of 2.5K, zoals bij de VIOFO A229 Pro 2CH, de A229 Plus 2CH of de Vantrue E2 Pro."
+      "a": "Full HD is genoeg om te zien wat er gebeurt. Wil je ook 's nachts kentekens van achterliggers lezen, kies dan een achtercamera van 2K of 2.5K, zoals bij de VIOFO A229 Pro 2CH of de Vantrue E2 Pro."
     },
     {
       "q": "Hoe sluit je de achtercamera van een dashcam aan?",
@@ -946,6 +837,18 @@
       "uit": "VIOFO A329S 2CH",
       "in": "VIOFO A329 2CH",
       "waarom": "niet meer leverbaar bij bol, vervangen door het vorige model uit dezelfde serie"
+    },
+    {
+      "d": "2026-12-22",
+      "uit": "VIOFO A229 Plus 2CH",
+      "in": "VIOFO A129 Plus Duo met hardwire-kit",
+      "waarom": "niet meer leverbaar bij bol"
+    },
+    {
+      "d": "2026-12-22",
+      "uit": "70mai Dash Cam 4K A810S HDR Set",
+      "in": "RedTiger F7NTouch dual dashcam",
+      "waarom": "niet meer leverbaar bij bol"
     }
   ]
 }
