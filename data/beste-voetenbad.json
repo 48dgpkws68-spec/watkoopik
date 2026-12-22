@@ -56,13 +56,14 @@
       "ph_ean": "8721302360549",
       "ph": {
         "2026-12-20": 74.99,
-        "2026-12-21": 74.99
+        "2026-12-21": 74.99,
+        "2026-12-22": 74.99
       },
       "low_price": 74.99,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-21",
+      "levering_check": "2026-12-22",
       "rating": 4.5,
-      "synced": "2026-12-21"
+      "synced": "2026-12-22"
     },
     {
       "brand": "Sanbo",
@@ -97,13 +98,14 @@
       "ph_ean": "8720828027523",
       "ph": {
         "2026-12-20": 58.49,
-        "2026-12-21": 58.49
+        "2026-12-21": 58.49,
+        "2026-12-22": 58.49
       },
       "low_price": 58.49,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-21",
+      "levering_check": "2026-12-22",
       "rating": 4.4,
-      "synced": "2026-12-21"
+      "synced": "2026-12-22"
     },
     {
       "brand": "Beurer",
@@ -138,18 +140,19 @@
       "ph_ean": "4211125632618",
       "ph": {
         "2026-12-20": 97.99,
-        "2026-12-21": 97.99
+        "2026-12-21": 97.99,
+        "2026-12-22": 97.99
       },
       "low_price": 97.99,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-21",
+      "levering_check": "2026-12-22",
       "rating": 3.9,
-      "synced": "2026-12-21"
+      "synced": "2026-12-22"
     },
     {
       "brand": "medisana",
       "name": "FS 886 Opvouwbaar voetbubbelbad",
-      "price": 54.95,
+      "price": 52.95,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -179,18 +182,21 @@
       "ph_ean": "4015588883811",
       "ph": {
         "2026-12-20": 54.95,
-        "2026-12-21": 54.95
+        "2026-12-21": 54.95,
+        "2026-12-22": 52.95
       },
-      "low_price": 54.95,
+      "low_price": 52.95,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-21",
+      "levering_check": "2026-12-22",
       "rating": 4.3,
-      "synced": "2026-12-21"
+      "synced": "2026-12-22",
+      "prev_price": 54.95,
+      "prev_date": "2026-12-21"
     },
     {
       "brand": "Brixy",
       "name": "Voetenbad met handmatige massagerollers",
-      "price": 46.95,
+      "price": 48.95,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -220,13 +226,16 @@
       "ph_ean": "8721022431932",
       "ph": {
         "2026-12-20": 46.95,
-        "2026-12-21": 46.95
+        "2026-12-21": 46.95,
+        "2026-12-22": 48.95
       },
       "low_price": 46.95,
-      "levering": "Op voorraad. Voor 21:30 uur besteld, morgen in huis",
-      "levering_check": "2026-12-21",
+      "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-22",
       "rating": 4.6,
-      "synced": "2026-12-21"
+      "synced": "2026-12-22",
+      "prev_price": 46.95,
+      "prev_date": "2026-12-21"
     },
     {
       "brand": "Tristar",
@@ -261,13 +270,14 @@
       "ph_ean": "8711658526553",
       "ph": {
         "2026-12-20": 42.99,
-        "2026-12-21": 42.99
+        "2026-12-21": 42.99,
+        "2026-12-22": 42.99
       },
       "low_price": 42.99,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
-      "levering_check": "2026-12-21",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-22",
       "rating": 4.0,
-      "synced": "2026-12-21"
+      "synced": "2026-12-22"
     },
     {
       "brand": "Health Bay",
@@ -302,13 +312,14 @@
       "ph_ean": "8720387424566",
       "ph": {
         "2026-12-20": 169.75,
-        "2026-12-21": 169.75
+        "2026-12-21": 169.75,
+        "2026-12-22": 169.75
       },
       "low_price": 169.75,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
-      "levering_check": "2026-12-21",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-22",
       "rating": 4.6,
-      "synced": "2026-12-21"
+      "synced": "2026-12-22"
     },
     {
       "brand": "Sanitas",
@@ -343,13 +354,14 @@
       "ph_ean": "4211125632335",
       "ph": {
         "2026-12-20": 29.99,
-        "2026-12-21": 29.99
+        "2026-12-21": 29.99,
+        "2026-12-22": 29.99
       },
       "low_price": 29.99,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-21",
+      "levering_check": "2026-12-22",
       "rating": 4.1,
-      "synced": "2026-12-21"
+      "synced": "2026-12-22"
     },
     {
       "brand": "Beurer",
@@ -384,13 +396,14 @@
       "ph_ean": "4211125636067",
       "ph": {
         "2026-12-20": 41.99,
-        "2026-12-21": 41.99
+        "2026-12-21": 41.99,
+        "2026-12-22": 41.99
       },
       "low_price": 41.99,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-21",
+      "levering_check": "2026-12-22",
       "rating": 3.9,
-      "synced": "2026-12-21",
+      "synced": "2026-12-22",
       "prev_price": 47.99,
       "prev_date": "2026-12-20"
     },
@@ -426,13 +439,14 @@
       "ph_ean": "4015588883637",
       "ph": {
         "2026-12-20": 41.99,
-        "2026-12-21": 41.99
+        "2026-12-21": 41.99,
+        "2026-12-22": 41.99
       },
       "low_price": 41.99,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-21",
+      "levering_check": "2026-12-22",
       "rating": 4.7,
-      "synced": "2026-12-21",
+      "synced": "2026-12-22",
       "prev_price": 42.95,
       "prev_date": "2026-12-20"
     }

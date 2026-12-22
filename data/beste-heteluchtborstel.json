@@ -31,7 +31,7 @@
     {
       "brand": "BaByliss",
       "name": "Big Hair 1000 AS962E",
-      "price": 50.0,
+      "price": 51.0,
       "score": 9.3,
       "label": "Beste keuze",
       "reviews": "bol-score 4,5 van 5",
@@ -62,14 +62,17 @@
       "ph": {
         "2026-12-19": 50.0,
         "2026-12-20": 50.0,
-        "2026-12-21": 50.0
+        "2026-12-21": 50.0,
+        "2026-12-22": 51.0
       },
       "low_price": 50.0,
       "ph_ean": "3030050182637",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-21",
+      "levering_check": "2026-12-22",
       "rating": 4.5,
-      "synced": "2026-12-21"
+      "synced": "2026-12-22",
+      "prev_price": 50.0,
+      "prev_date": "2026-12-21"
     },
     {
       "brand": "Dyson",
@@ -106,19 +109,20 @@
       "ph": {
         "2026-12-19": 369.0,
         "2026-12-20": 369.0,
-        "2026-12-21": 369.0
+        "2026-12-21": 369.0,
+        "2026-12-22": 369.0
       },
       "low_price": 369.0,
       "ph_ean": "5025155117187",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-21",
+      "levering_check": "2026-12-22",
       "rating": 4.8,
-      "synced": "2026-12-21"
+      "synced": "2026-12-22"
     },
     {
       "brand": "Shark",
       "name": "FlexStyle 3-in-1 met ovale borstel",
-      "price": 149.0,
+      "price": 145.0,
       "score": 9.0,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -149,21 +153,22 @@
       "ph": {
         "2026-12-19": 145.0,
         "2026-12-20": 145.0,
-        "2026-12-21": 149.0
+        "2026-12-21": 149.0,
+        "2026-12-22": 145.0
       },
       "low_price": 145.0,
       "ph_ean": "0622356306638",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-21",
+      "levering_check": "2026-12-22",
       "rating": 4.7,
-      "synced": "2026-12-21",
-      "prev_price": 145.0,
-      "prev_date": "2026-12-20"
+      "synced": "2026-12-22",
+      "prev_price": 149.0,
+      "prev_date": "2026-12-21"
     },
     {
       "brand": "Philips",
       "name": "7000 Series BHA710/00",
-      "price": 63.99,
+      "price": 54.45,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,2 van 5",
@@ -194,16 +199,17 @@
       "ph": {
         "2026-12-19": 67.3,
         "2026-12-20": 63.99,
-        "2026-12-21": 63.99
+        "2026-12-21": 63.99,
+        "2026-12-22": 54.45
       },
-      "low_price": 63.99,
+      "low_price": 54.45,
       "ph_ean": "8720689003872",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-21",
+      "levering_check": "2026-12-22",
       "rating": 4.2,
-      "synced": "2026-12-21",
-      "prev_price": 67.3,
-      "prev_date": "2026-12-19"
+      "synced": "2026-12-22",
+      "prev_price": 63.99,
+      "prev_date": "2026-12-21"
     },
     {
       "brand": "BaByliss",
@@ -239,14 +245,15 @@
       "ph": {
         "2026-12-19": 49.99,
         "2026-12-20": 49.99,
-        "2026-12-21": 49.99
+        "2026-12-21": 49.99,
+        "2026-12-22": 49.99
       },
       "low_price": 49.99,
       "ph_ean": "3030050190915",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-21",
+      "levering_check": "2026-12-22",
       "rating": 4.4,
-      "synced": "2026-12-21"
+      "synced": "2026-12-22"
     },
     {
       "brand": "BaByliss",
@@ -278,18 +285,19 @@
       "ean": "3030050185812",
       "bol_title": "BaByliss Style Pro 1000 Föhnborstel - Multistyler met 4 opzetstukken - Roterende 50mm opzetborstel - Coolshot - 1000W [Airstyler] - Krulborstel - AS965E",
       "url": "https://www.bol.com/nl/nl/p/babyliss-style-pro-1000-as965e-fohnborstel-4-multistyler-opzetstukken-roterende-50mm-opzetborstel-coolshot-1000watt/9300000151966600/",
-      "image": "https://media.s-bol.com/VzyD61rvDv5X/lYXnMDr/550x540.jpg",
+      "image": "https://media.s-bol.com/OA2OYpmBO2rR/w0WpVPX/550x550.jpg",
       "ph": {
         "2026-12-19": 52.99,
         "2026-12-20": 52.99,
-        "2026-12-21": 52.99
+        "2026-12-21": 52.99,
+        "2026-12-22": 52.99
       },
       "low_price": 52.99,
       "ph_ean": "3030050185812",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-21",
+      "levering_check": "2026-12-22",
       "rating": 4.4,
-      "synced": "2026-12-21"
+      "synced": "2026-12-22"
     },
     {
       "brand": "Remington",
@@ -325,14 +333,15 @@
       "ph": {
         "2026-12-19": 52.64,
         "2026-12-20": 52.64,
-        "2026-12-21": 52.64
+        "2026-12-21": 52.64,
+        "2026-12-22": 52.64
       },
       "low_price": 52.64,
       "ph_ean": "5038061142266",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-21",
+      "levering_check": "2026-12-22",
       "rating": 4.4,
-      "synced": "2026-12-21"
+      "synced": "2026-12-22"
     },
     {
       "brand": "Remington",
@@ -368,14 +377,15 @@
       "ph": {
         "2026-12-19": 39.8,
         "2026-12-20": 39.8,
-        "2026-12-21": 39.8
+        "2026-12-21": 39.8,
+        "2026-12-22": 39.8
       },
       "low_price": 32.14,
       "ph_ean": "5038061154696",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-21",
+      "levering_check": "2026-12-22",
       "rating": 4.5,
-      "synced": "2026-12-21",
+      "synced": "2026-12-22",
       "prev_price": 32.14,
       "prev_date": "2026-12-20"
     },
@@ -413,19 +423,20 @@
       "ph": {
         "2026-12-19": 21.99,
         "2026-12-20": 21.99,
-        "2026-12-21": 21.99
+        "2026-12-21": 21.99,
+        "2026-12-22": 21.99
       },
       "low_price": 21.99,
       "ph_ean": "5038061142358",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-21",
+      "levering_check": "2026-12-22",
       "rating": 4.4,
-      "synced": "2026-12-21"
+      "synced": "2026-12-22"
     },
     {
       "brand": "BaByliss",
       "name": "Shape & Smooth",
-      "price": 30.99,
+      "price": 29.9,
       "score": 8.0,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -456,16 +467,17 @@
       "ph": {
         "2026-12-19": 29.9,
         "2026-12-20": 30.99,
-        "2026-12-21": 30.99
+        "2026-12-21": 30.99,
+        "2026-12-22": 29.9
       },
       "low_price": 29.9,
       "ph_ean": "3030050153347",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-21",
+      "levering_check": "2026-12-22",
       "rating": 4.3,
-      "synced": "2026-12-21",
-      "prev_price": 29.9,
-      "prev_date": "2026-12-20"
+      "synced": "2026-12-22",
+      "prev_price": 30.99,
+      "prev_date": "2026-12-21"
     }
   ],
   "guide": [

@@ -21,7 +21,7 @@
     {
       "brand": "Philips",
       "name": "Series 9000 HC9450",
-      "price": 98.99,
+      "price": 99.0,
       "score": 9.3,
       "label": "Beste keuze",
       "reviews": "bol-score 4,2 van 5",
@@ -52,20 +52,23 @@
       "url": "https://www.bol.com/nl/nl/p/philips-hc9450-20-9000-serie-tondeuse/9200000038535568/",
       "image": "https://media.s-bol.com/YyNDW34RQ0MK/550x595.jpg",
       "ph": {
-        "2026-12-21": 98.99
+        "2026-12-21": 98.99,
+        "2026-12-22": 99.0
       },
       "low_price": 98.99,
       "ph_ean": "8710103724759",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-21",
+      "levering_check": "2026-12-22",
       "rating": 4.2,
-      "synced": "2026-12-21"
+      "synced": "2026-12-22",
+      "prev_price": 98.99,
+      "prev_date": "2026-12-21"
     },
     {
       "label": "Beste prijs-kwaliteit",
       "brand": "Philips",
       "name": "Series 7000 HC7650",
-      "price": 79.45,
+      "price": 81.99,
       "score": 8.8,
       "reviews": "bol-score 4,6 van 5",
       "oneliner": "Zelfslijpende stalen messen en 28 lengtestanden voor ongeveer 79 euro.",
@@ -141,16 +144,17 @@
         "2026-12-18": 69.99,
         "2026-12-19": 69.99,
         "2026-12-20": 79.45,
-        "2026-12-21": 79.45
+        "2026-12-21": 79.45,
+        "2026-12-22": 81.99
       },
       "low_price": 49.99,
-      "synced": "2026-12-21",
+      "synced": "2026-12-22",
       "ph_ean": "8710103897903",
       "rating": 4.6,
-      "prev_price": 69.99,
-      "prev_date": "2026-12-19",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-21"
+      "prev_price": 79.45,
+      "prev_date": "2026-12-21",
+      "levering": "Op voorraad. Voor 16:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-22"
     },
     {
       "brand": "Wahl",
@@ -186,14 +190,15 @@
       "url": "https://www.bol.com/nl/nl/p/wahl-cordless-magic-clip-5-star-zwart/9300000183489395/",
       "image": "https://media.s-bol.com/DgX05oZ3EPxA/APOqKgp/270x840.jpg",
       "ph": {
-        "2026-12-21": 134.95
+        "2026-12-21": 134.95,
+        "2026-12-22": 134.95
       },
       "low_price": 134.95,
       "ph_ean": "0043917020877",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-21",
+      "levering_check": "2026-12-22",
       "rating": 4.0,
-      "synced": "2026-12-21"
+      "synced": "2026-12-22"
     },
     {
       "brand": "Philips",
@@ -227,7 +232,7 @@
       "bol_title": "Philips HAIRCLIPPER Series 3000 Tondeuse met roestvrijstalen mesjes",
       "url": "https://www.bol.com/nl/nl/p/philips-hairclipper-series-3000-tondeuse-met-roestvrijstalen-mesjes/9300000020995301/",
       "image": "https://media.s-bol.com/L8JOzwnEk3lD/470x840.jpg",
-      "synced": "2026-12-21",
+      "synced": "2026-12-22",
       "ph": {
         "2026-10-23": 22.99,
         "2026-10-24": 22.99,
@@ -286,7 +291,8 @@
         "2026-12-18": 24.95,
         "2026-12-19": 24.95,
         "2026-12-20": 24.95,
-        "2026-12-21": 24.95
+        "2026-12-21": 24.95,
+        "2026-12-22": 24.95
       },
       "low_price": 21.75,
       "prev_price": 22.95,
@@ -294,7 +300,7 @@
       "ph_ean": "8710103859673",
       "rating": 4.2,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-21"
+      "levering_check": "2026-12-22"
     },
     {
       "brand": "Braun",
@@ -368,16 +374,17 @@
         "2026-12-18": 58.3,
         "2026-12-19": 48.99,
         "2026-12-20": 48.99,
-        "2026-12-21": 48.99
+        "2026-12-21": 48.99,
+        "2026-12-22": 48.99
       },
       "low_price": 39.99,
-      "synced": "2026-12-21",
+      "synced": "2026-12-22",
       "ph_ean": "4987176251046",
       "rating": 4.7,
       "prev_price": 58.3,
       "prev_date": "2026-12-18",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-21"
+      "levering_check": "2026-12-22"
     },
     {
       "brand": "BaByliss",
@@ -411,7 +418,7 @@
       "bol_title": "BaByliss Super-X Metal Tondeuse - 180 min draadloos gebruik - Incl. USB oplaadstandaard - Tondeuse mannen hoofdhaar - Trimmer - 10 opzetstukken - E996E",
       "url": "https://www.bol.com/nl/nl/p/babyliss-super-x-metal-tondeuse-e996e-180-min-draadloos-gebruik-incl-usb-oplaadstandaard/9300000042104106/",
       "image": "https://media.s-bol.com/JozMow6MQmvD/zmLKk18/550x482.jpg",
-      "synced": "2026-12-21",
+      "synced": "2026-12-22",
       "ph": {
         "2026-10-23": 72.99,
         "2026-10-24": 72.99,
@@ -470,7 +477,8 @@
         "2026-12-18": 64.99,
         "2026-12-19": 64.99,
         "2026-12-20": 64.99,
-        "2026-12-21": 64.99
+        "2026-12-21": 64.99,
+        "2026-12-22": 64.99
       },
       "low_price": 59.99,
       "prev_price": 76.2,
@@ -478,12 +486,12 @@
       "ph_ean": "3030050165371",
       "rating": 4.7,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-21"
+      "levering_check": "2026-12-22"
     },
     {
       "brand": "Philips",
       "name": "OneBlade Pro 360 QP6652",
-      "price": 95.0,
+      "price": 93.89,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,4 van 5",
@@ -512,7 +520,7 @@
       "bol_title": "Philips OneBlade Pro 360 QP6652/61 Gezicht en lichaam",
       "url": "https://www.bol.com/nl/nl/p/philips-oneblade-pro-360-qp6652-61-gezicht-en-lichaam/9300000177026091/",
       "image": "https://media.s-bol.com/k1m05Mqj4KDK/Q1yR9LG/550x549.jpg",
-      "synced": "2026-12-21",
+      "synced": "2026-12-22",
       "ph": {
         "2026-10-23": 88.5,
         "2026-10-24": 88.5,
@@ -571,15 +579,16 @@
         "2026-12-18": 88.79,
         "2026-12-19": 90.89,
         "2026-12-20": 95.0,
-        "2026-12-21": 95.0
+        "2026-12-21": 95.0,
+        "2026-12-22": 93.89
       },
       "low_price": 79.99,
-      "prev_price": 90.89,
-      "prev_date": "2026-12-20",
+      "prev_price": 95.0,
+      "prev_date": "2026-12-21",
       "ph_ean": "8720689027298",
       "rating": 4.4,
       "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-21"
+      "levering_check": "2026-12-22"
     },
     {
       "brand": "Remington",
@@ -648,16 +657,17 @@
         "2026-12-18": 70.8,
         "2026-12-19": 75.0,
         "2026-12-20": 75.0,
-        "2026-12-21": 75.0
+        "2026-12-21": 75.0,
+        "2026-12-22": 75.0
       },
       "low_price": 62.22,
       "ph_ean": "5038061133998",
-      "synced": "2026-12-21",
+      "synced": "2026-12-22",
       "rating": 3.5,
       "prev_price": 70.8,
       "prev_date": "2026-12-18",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-21"
+      "levering_check": "2026-12-22"
     },
     {
       "brand": "Panasonic",
@@ -691,7 +701,7 @@
       "bol_title": "Panasonic ER-DGP86 Tondeuse",
       "url": "https://www.bol.com/nl/nl/p/panasonic-er-dgp86-tondeuse-fading/9300000127446891/",
       "image": "https://media.s-bol.com/vkYQZqx0EwPr/5mr428/250x200.jpg",
-      "synced": "2026-12-21",
+      "synced": "2026-12-22",
       "ph": {
         "2026-10-24": 176.0,
         "2026-10-25": 176.0,
@@ -749,7 +759,8 @@
         "2026-12-18": 181.0,
         "2026-12-19": 181.0,
         "2026-12-20": 181.0,
-        "2026-12-21": 181.0
+        "2026-12-21": 181.0,
+        "2026-12-22": 181.0
       },
       "low_price": 172.15,
       "prev_price": 184.0,
@@ -757,7 +768,7 @@
       "ph_ean": "5025232922352",
       "rating": 4.8,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-21"
+      "levering_check": "2026-12-22"
     },
     {
       "brand": "Philips",
@@ -791,7 +802,7 @@
       "bol_title": "Philips All-in-One Trimmer MG7940/75 Series 7000",
       "url": "https://www.bol.com/nl/nl/p/philips-all-in-one-trimmer-mg7940-75-series-7000/9300000190093259/",
       "image": "https://media.s-bol.com/4OVRloE4yGyx/pgpxjo6/550x552.jpg",
-      "synced": "2026-12-21",
+      "synced": "2026-12-22",
       "ph": {
         "2026-10-23": 71.75,
         "2026-10-24": 71.75,
@@ -850,7 +861,8 @@
         "2026-12-18": 80.9,
         "2026-12-19": 77.99,
         "2026-12-20": 86.99,
-        "2026-12-21": 86.99
+        "2026-12-21": 86.99,
+        "2026-12-22": 86.99
       },
       "low_price": 62.89,
       "prev_price": 77.99,
@@ -858,7 +870,7 @@
       "ph_ean": "8720689021333",
       "rating": 5.0,
       "levering": "Op voorraad. Voor 16:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-21"
+      "levering_check": "2026-12-22"
     }
   ],
   "guide": [

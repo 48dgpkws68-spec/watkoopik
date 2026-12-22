@@ -29,7 +29,7 @@
       "price": 73.98,
       "score": 9.3,
       "label": "Beste keuze",
-      "reviews": "bol-score 4,7 van 5",
+      "reviews": "bol-score 4,6 van 5",
       "ean": "8721161762386",
       "oneliner": "Lang formaat met een voetenzone die je los regelt.",
       "specs": {
@@ -56,14 +56,15 @@
       "image": "https://media.s-bol.com/NJkRLWM7jZND/k5WKAnN/550x334.jpg",
       "ph": {
         "2026-12-20": 73.98,
-        "2026-12-21": 73.98
+        "2026-12-21": 73.98,
+        "2026-12-22": 73.98
       },
       "low_price": 73.98,
       "ph_ean": "8721161762386",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
-      "levering_check": "2026-12-21",
-      "rating": 4.7,
-      "synced": "2026-12-21"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-22",
+      "rating": 4.6,
+      "synced": "2026-12-22"
     },
     {
       "brand": "CoolHome",
@@ -98,19 +99,20 @@
       "image": "https://media.s-bol.com/qBp9mGpWP14r/j26jjLy/550x462.jpg",
       "ph": {
         "2026-12-20": 57.0,
-        "2026-12-21": 57.0
+        "2026-12-21": 57.0,
+        "2026-12-22": 57.0
       },
       "low_price": 57.0,
       "ph_ean": "8720828479353",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-21",
+      "levering_check": "2026-12-22",
       "rating": 4.6,
-      "synced": "2026-12-21"
+      "synced": "2026-12-22"
     },
     {
       "brand": "Comfeur",
       "name": "Elektrische onderdeken XL 2-persoons 190 x 160 cm",
-      "price": 109.98,
+      "price": 101.73,
       "score": 9.0,
       "label": "Beste premium",
       "reviews": "bol-score 4,5 van 5",
@@ -140,14 +142,17 @@
       "image": "https://media.s-bol.com/vGN57GN396nX/r2r0W5L/550x550.jpg",
       "ph": {
         "2026-12-20": 109.98,
-        "2026-12-21": 109.98
+        "2026-12-21": 109.98,
+        "2026-12-22": 101.73
       },
-      "low_price": 109.98,
+      "low_price": 101.73,
       "ph_ean": "8721161762737",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
-      "levering_check": "2026-12-21",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-22",
       "rating": 4.5,
-      "synced": "2026-12-21"
+      "synced": "2026-12-22",
+      "prev_price": 109.98,
+      "prev_date": "2026-12-21"
     },
     {
       "brand": "STAUS&BACH",
@@ -182,21 +187,22 @@
       "image": "https://media.s-bol.com/3MRyzK4Ey7lx/XQzY8EV/550x555.jpg",
       "ph": {
         "2026-12-20": 54.95,
-        "2026-12-21": 59.95
+        "2026-12-21": 59.95,
+        "2026-12-22": 59.95
       },
       "low_price": 54.95,
       "ph_ean": "8720929479429",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
-      "levering_check": "2026-12-21",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-22",
       "rating": 4.2,
-      "synced": "2026-12-21",
+      "synced": "2026-12-22",
       "prev_price": 54.95,
       "prev_date": "2026-12-20"
     },
     {
       "brand": "Inventum",
       "name": "HN1312V elektrische onderdeken 150 x 80 cm met voetzone",
-      "price": 60.0,
+      "price": 63.95,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -226,14 +232,17 @@
       "image": "https://media.s-bol.com/7Zg6oAmK0YNO/k5LDMKr/550x544.jpg",
       "ph": {
         "2026-12-20": 60.0,
-        "2026-12-21": 60.0
+        "2026-12-21": 60.0,
+        "2026-12-22": 63.95
       },
       "low_price": 60.0,
       "ph_ean": "8712876020885",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-21",
+      "levering_check": "2026-12-22",
       "rating": 4.3,
-      "synced": "2026-12-21"
+      "synced": "2026-12-22",
+      "prev_price": 60.0,
+      "prev_date": "2026-12-21"
     },
     {
       "brand": "Comfeur",
@@ -268,14 +277,15 @@
       "image": "https://media.s-bol.com/WJR8nYmLELpW/ElQ2w9l/550x343.jpg",
       "ph": {
         "2026-12-20": 55.48,
-        "2026-12-21": 55.48
+        "2026-12-21": 55.48,
+        "2026-12-22": 55.48
       },
       "low_price": 55.48,
       "ph_ean": "8721161762379",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-21",
+      "levering_check": "2026-12-22",
       "rating": 4.5,
-      "synced": "2026-12-21"
+      "synced": "2026-12-22"
     },
     {
       "brand": "CoolHome",
@@ -310,19 +320,20 @@
       "image": "https://media.s-bol.com/RAK7Jg2wA4DV/oYXoo7L/550x501.jpg",
       "ph": {
         "2026-12-20": 77.0,
-        "2026-12-21": 77.0
+        "2026-12-21": 77.0,
+        "2026-12-22": 77.0
       },
       "low_price": 77.0,
       "ph_ean": "8720828479360",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-21",
+      "levering_check": "2026-12-22",
       "rating": 4.6,
-      "synced": "2026-12-21"
+      "synced": "2026-12-22"
     },
     {
       "brand": "medisana",
       "name": "HU 676 kingsize warmteonderdeken 2-persoons",
-      "price": 63.95,
+      "price": 60.95,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -352,14 +363,17 @@
       "image": "https://media.s-bol.com/7Q81L5g2vxDj/lRo8Vg5/550x427.jpg",
       "ph": {
         "2026-12-20": 63.95,
-        "2026-12-21": 63.95
+        "2026-12-21": 63.95,
+        "2026-12-22": 60.95
       },
-      "low_price": 63.95,
+      "low_price": 60.95,
       "ph_ean": "4015588612305",
-      "levering": "Uiterlijk 28 december in huis",
-      "levering_check": "2026-12-21",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-22",
       "rating": 4.5,
-      "synced": "2026-12-21"
+      "synced": "2026-12-22",
+      "prev_price": 63.95,
+      "prev_date": "2026-12-21"
     },
     {
       "brand": "Inventum",
@@ -394,14 +408,15 @@
       "image": "https://media.s-bol.com/mxDwVEnQEp6A/66N2YnL/550x540.jpg",
       "ph": {
         "2026-12-20": 42.35,
-        "2026-12-21": 42.35
+        "2026-12-21": 42.35,
+        "2026-12-22": 42.35
       },
       "low_price": 42.35,
       "ph_ean": "8712876020762",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-21",
+      "levering_check": "2026-12-22",
       "rating": 4.5,
-      "synced": "2026-12-21"
+      "synced": "2026-12-22"
     },
     {
       "brand": "Tristar",
@@ -440,10 +455,10 @@
       },
       "low_price": 23.99,
       "ph_ean": "5411519016515",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
-      "levering_check": "2026-12-21",
+      "levering": "",
+      "levering_check": "2026-12-22",
       "rating": 4.2,
-      "synced": "2026-12-21"
+      "synced": "2026-12-22"
     }
   ],
   "guide": [
