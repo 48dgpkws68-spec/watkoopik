@@ -681,3 +681,9 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-draagzak | kind | draagzak baby | De 10 beste draagzakken van 2026 | 👶 (google_wacht)
 [x] beste-hondenmand | wonen | hondenmand | De 10 beste hondenmanden van 2026 | 🐕 (google_wacht)
 [x] beste-trilplaat | sport | trilplaat | De 10 beste trilplaten van 2026 | 📳 (google_wacht)
+
+# ChatGPT-spoor middag 22 dec 2026 (14:13): slapen en januari, laptopladder af
+[x] beste-matras-latex | slapen | latex matras | De 10 beste latex matrassen van 2026 | 🛏️ (google_wacht)
+[x] beste-hoofdkussen-latex | slapen | latex hoofdkussen | De 10 beste latex hoofdkussens van 2026 | 🛏️ (google_wacht)
+[x] beste-sporthorloge-hardlopen | sport | hardloophorloge | De 10 beste hardloophorloges van 2026 | ⌚ (google_wacht)
+[x] beste-loopband-stil | sport | stille loopband | De 10 beste stille loopbanden voor een appartement van 2026 | 🏃 (google_wacht)
