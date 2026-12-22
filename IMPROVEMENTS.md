@@ -827,3 +827,13 @@ Elke avond kiest de verbeterronde 1 tot 3 verbeteringen op basis van Umami, Sear
 - Social: check gaf 8 van 8 top 5, maar 6 keer WORDT VERNIEUWD. Niet herplan gedraaid en geen bladen bekeken: er is sinds 1 dec niets meer geplaatst en de rij staat vol kerstbomen. Eerst herplannen zodra de social weer aan gaat.
 - Idee voor later: volgende C1-ronde elektrische-deken, daglichtlamp, dekbed, donzen-dekbed. Prijsgrens nu 6, belangrijkste is nr. 1 Pro Breeze in oliegevulde-radiator-onder-100 (119,99, sinds vandaag). Nog zonder aanbod op plek 1: LEGO Technic G 500 (42177) in beste-lego-technic en Royal Christmas Bergen 210 in kunstkerstboom; ook dekbed-koude-slaper 7 en 8, monitor 3, smartphone 8.
 - Voor Nick: niets.
+
+## 2026-12-22 (avond)
+- Signalen: Umami en Search Console niet opgehaald (lokaal gewerkt, geen browser); bol-cijfers: niet automatisch beschikbaar.
+- Signalen: voorraad --nu 4195 EAN's, 192 niet leverbaar bij bol; in de januari- en slaapgidsen alleen hometrainer 1, sporthorloge 1, smartwatch 7 en matras 7 zonder aanbod. Build OK (550 gidsen, 5479 producten), linkcontrole OK.
+- Gedaan: beste-hometrainer: Flow Fitness DHT2500i (geen aanbod) naar 2, VirtuFit HTR300i (499, bol-score 4,4) op 1, verdict en FAQ mee. Verwacht: werkende koopknop op nr. 1 in de goede-voornemenspiek.
+- Gedaan: Garmin Forerunner 265 in beste-sporthorloge (nr. 1) en beste-smartwatch (nr. 7) naar de leverbare EAN 0753759313715 (310 in plaats van 329), bol-score 5,0 in de teksten.
+- Gedaan: C1 januari-gidsen (winstplan) ronde 3: elektrische-deken, daglichtlamp, dekbed, donzen-dekbed: alle 40 leverbaar, bol_sync en kies_prijs --fix gedraaid.
+- Social: niet gecontroleerd deze ronde.
+- Idee voor later: matras nr. 7 Lexzurn vervangen; volgende C1-ronde winterdekbed, topper, topper-zijslaper, matras-180x200; nieuwe "onder X euro"-gidsen voor hometrainer en sporthorloge.
+- Voor Nick: niets.
