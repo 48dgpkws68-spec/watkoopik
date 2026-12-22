@@ -133,7 +133,7 @@
     "cat": "slapen",
     "main": "beste-dekbed",
     "welk": true,
-    "match": "^(dekbed(-260x220|-1-persoons|-2-persoons|-140x200|-200x200|-240x220|-200x220|-allergie|-warme-slaper|-koude-slaper|-onder-100-euro|-onder-50-euro)?|4-seizoenen-dekbed(-2-persoons|-onder-100-euro)?|donzen-dekbed(-onder-200-euro)?|wollen-dekbed|zomerdekbed(-onder-100-euro)?|winterdekbed(-.+)?|(flanellen-)?dekbedovertrek|hoeslaken|elektrische-deken|verzwaringsdeken(-onder-100-euro)?)$",
+    "match": "^(dekbed(-260x220|-1-persoons|-2-persoons|-140x200|-200x200|-240x220|-200x220|-allergie|-warme-slaper|-koude-slaper|-onder-100-euro|-onder-50-euro|-kinderen)?|4-seizoenen-dekbed(-2-persoons|-onder-100-euro)?|donzen-dekbed(-onder-200-euro)?|wollen-dekbed|zomerdekbed(-onder-100-euro)?|winterdekbed(-.+)?|(flanellen-)?dekbedovertrek|hoeslaken|elektrische-deken|verzwaringsdeken(-onder-100-euro)?)$",
     "intro": "Welk dekbed je nodig hebt, hangt af van het seizoen en hoe warm je slaapt. Een 4-seizoenendekbed bestaat uit twee delen die je los of samen gebruikt. Een winterdekbed is extra warm voor koude nachten. Slaap je onrustig, dan kan een verzwaringsdeken helpen. Hieronder staan al onze gidsen voor dekbedden, overtrekken en dekens naast elkaar."
   },
   {
@@ -455,7 +455,7 @@
     "meervoud": "elektrische dekens",
     "cat": "slapen",
     "main": "beste-elektrische-deken",
-    "match": "^elektrische-deken.*$"
+    "match": "^elektrische-(deken|onderdeken).*$"
   },
   {
     "key": "weegschaal",
@@ -483,5 +483,14 @@
     "match": "^((verstelbare-)?halterset.*|fitnessbank|krachtstation|pull-up-station)$",
     "welk": false,
     "intro": "Thuis krachttraining doen begint met gewichten die bij je passen. Een vaste set is goedkoop en meteen klaar voor gebruik. Met verstelbare halters wissel je van gewicht zonder een heel rek vol schijven. Een fitnessbank geeft steun bij drukken en roeien, zodat je meer oefeningen veilig kunt doen. Kijk vooraf hoeveel vloerruimte je hebt en hoeveel kilo je over een jaar wilt tillen. Hieronder staan al onze gidsen naast elkaar."
+  },
+  {
+    "key": "topper",
+    "enkel": "topper",
+    "meervoud": "toppers",
+    "cat": "slapen",
+    "main": "beste-topper",
+    "match": "^topper(-.+)?$",
+    "intro": "Welke topper je kiest, hangt af van je matras, je slaaphouding en hoe warm je slaapt. Traagschuim vormt zich naar je lichaam en voelt warm aan. Koudschuim ventileert beter en latex veert snel terug, wat fijn is als je vaak draait. Kies een dikte van 5 tot 8 cm en dezelfde maat als je matras. Hieronder staan al onze toppergidsen naast elkaar."
   }
 ]

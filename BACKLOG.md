@@ -687,3 +687,9 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-hoofdkussen-latex | slapen | latex hoofdkussen | De 10 beste latex hoofdkussens van 2026 | 🛏️ (google_wacht)
 [x] beste-sporthorloge-hardlopen | sport | hardloophorloge | De 10 beste hardloophorloges van 2026 | ⌚ (google_wacht)
 [x] beste-loopband-stil | sport | stille loopband | De 10 beste stille loopbanden voor een appartement van 2026 | 🏃 (google_wacht)
+
+# ChatGPT-spoor middag 22 dec 2026 (14:13): slapen en januari (ladder af)
+[x] beste-topper-latex | slapen | latex topper | De 10 beste latex toppers van 2026 | 🛏️ (google_wacht)
+[x] beste-dekbed-kinderen | slapen | kinderdekbed | De 10 beste kinderdekbedden van 2026 | 🛏️ (google_wacht)
+[x] beste-elektrische-onderdeken-2-persoons | slapen | elektrische onderdeken 2 persoons | De 10 beste elektrische onderdekens voor 2 personen van 2026 | 🔥 (google_wacht)
+[x] beste-roeitrainer-water | sport | water roeitrainer | De 10 beste waterroeitrainers van 2026 | 🚣 (google_wacht)
