@@ -14,10 +14,10 @@
   ],
   "ico": "💻",
   "color": "#1b3fb3",
-  "updated": "2026-10-18",
+  "updated": "2026-12-22",
   "reviews_total": "3.450",
   "intro": "Een laptop om thuis te werken moet andere dingen goed doen dan een gaming- of studentenlaptop. Je zit elke dag in calls, dus een scherpe webcam en goede microfoons tellen. Je typt urenlang, dus het toetsenbord moet prettig zijn. Daarnaast wil je een stille laptop met poorten voor een monitor en een accu die een werkdag meegaat. Wij vergeleken laptops om thuis te werken op webcam, toetsenbord, poorten, accuduur en geluid, aangevuld met de ervaringen van kopers op bol. Dit zijn de tien beste voor thuiswerken.",
-  "verdict": "De beste laptop om thuis te werken is de Apple MacBook Air 13 inch met M5: volledig stil, een uitstekende 12 MP-camera en standaard 512 GB opslag. Werk je liever met Windows en wil je de slimste koop, kies dan de Lenovo ThinkBook 14 G8 met alle poorten voor ruim 800 euro. Werk je vijf dagen per week thuis en wil je het beste toetsenbord, dan is de Lenovo ThinkPad T14 Gen 6 de premium keuze.",
+  "verdict": "De beste laptop om thuis te werken is de Apple MacBook Air 13 inch met M5: volledig stil, een uitstekende 12 MP-camera en standaard 512 GB opslag. Werk je liever met Windows en wil je de slimste koop, kies dan de Lenovo ThinkBook 14 G8 met alle poorten voor ruim 800 euro. Werk je vijf dagen per week thuis en wil je een degelijke zakelijke laptop met netwerkpoort, dan is de Lenovo ThinkPad L14 Gen 7 de premium keuze.",
   "products": [
     {
       "brand": "Apple",
@@ -359,102 +359,43 @@
     },
     {
       "brand": "Lenovo",
-      "name": "ThinkPad T14 Gen 6 (Intel) Core Ultra 5 226V 16 GB",
-      "price": 1899.0,
-      "score": 9.0,
+      "name": "ThinkPad L14 Gen 7 Core Ultra 7 355 16 GB 512 GB",
+      "price": 1846.0,
+      "score": 8.9,
       "label": "Beste premium",
       "reviews": "",
-      "oneliner": "Topklasse zakelijke laptop voor wie elke dag thuiswerkt.",
+      "oneliner": "Zakelijke ThinkPad met Core Ultra 7, Wi-Fi 7 en een netwerkpoort voor een vaste thuiswerkplek.",
       "specs": {
-        "Processor": "Intel Core Ultra 5 226V",
-        "Scherm": "14 inch, 1920 x 1200",
-        "Webcam": "Full HD met IR en privacyschuif",
-        "Accuduur": "ca. 13 uur",
-        "Gewicht": "ca. 1,3 kg"
+        "Processor": "Intel Core Ultra 7 355",
+        "Scherm": "14 inch IPS, 1920 x 1200, 16:10",
+        "Webcam": "5 MP met IR en privacyschuif",
+        "Accu": "57 Wh",
+        "Gewicht": "ca. 1,4 kg"
       },
       "pros": [
-        "Beste toetsenbord in deze lijst",
-        "Zeer complete poorten, inclusief HDMI en Thunderbolt",
-        "Lange accuduur dankzij de zuinige Lunar Lake-chip",
-        "Inloggen met gezichtsherkenning"
+        "Core Ultra 7 met 8 kernen en 16 GB DDR5 voor soepel multitasken",
+        "Ingebouwde Gigabit-netwerkpoort, dus stabiel bellen via de kabel",
+        "5 MP-camera met infrarood en privacyschuif",
+        "Werkgeheugen uit te breiden tot 64 GB"
       ],
       "cons": [
-        "Fors geprijsd voor een Core Ultra 5",
-        "Ontwerp is zakelijk sober"
+        "Nog geen bol-reviews van kopers",
+        "Duurder dan de meeste laptops in deze lijst"
       ],
-      "ideal": "Professionals die vijf dagen per week thuiswerken en het beste toetsenbord en de meeste aansluitingen willen.",
-      "text": "De ThinkPad T14 Gen 6 is de laptop die veel bedrijven aan hun medewerkers geven en dat heeft een reden. Het toetsenbord is het beste in deze lijst, met diepe toetsen en een TrackPoint voor wie dat gewend is. De behuizing voldoet volgens Lenovo aan militaire MIL-STD-normen, wat hem bestand maakt tegen jarenlang dagelijks gebruik. Met ongeveer 1,3 kilo neem je hem ook makkelijk mee naar kantoor.\n\nDe Core Ultra 5 226V is een zuinige Lunar Lake-chip met 16 GB werkgeheugen op de processor. Daardoor haal je ruim een werkdag zonder lader en blijft de ventilator meestal stil. De poorten zijn compleet: twee keer Thunderbolt, USB-A en HDMI, zodat je zonder dongles een monitor en dock koppelt. De Full HD-camera met infrarood laat je inloggen met je gezicht. Je betaalt wel een stevige prijs voor wat er op papier in zit.",
-      "ean": "0199273947980",
-      "bol_title": "Lenovo ThinkPad T14 Gen 6 (Intel) Copilot+ PC Intel Core Ultra 5 226V Laptop 35,6 cm (14\") WUXGA 16 GB LPDDR5x-SDRAM 512 GB SSD Wi-Fi 7 (802.11be) Windows 11 Pro Zwart Engels",
-      "url": "https://www.bol.com/nl/nl/p/lenovo-thinkpad-t14-gen-6-copilot-pc-intel-core-ultra-5-226v-laptop-35-6-cm-wuxga-16-gb-lpddr5x-sdram-512-gb-ssd-wi-fi-7-windows-11-pro-engels-zwart/9300000251805813/",
-      "image": "https://media.s-bol.com/Mr3r2rPkX9wA/oQ2pjM3/550x451.jpg",
-      "synced": "2026-12-21",
+      "ideal": "Wie elke dag thuis werkt en een degelijke zakelijke laptop wil die jaren meegaat.",
+      "text": "De ThinkPad L14 Gen 7 is de zakelijke ThinkPad voor wie een vaste werkplek thuis heeft. Hij draait op een Intel Core Ultra 7 355 met acht kernen en 16 GB DDR5-werkgeheugen. Dat is genoeg voor Teams, een volle browser en Excel tegelijk. Het werkgeheugen is later uit te breiden tot 64 GB, iets wat bij veel dunne laptops niet meer kan. Windows 11 Pro staat er standaard op.\n\nVoor thuiswerken zitten er handige details in. Er is een gewone Gigabit-netwerkpoort, zodat je in een videogesprek niet afhankelijk bent van wifi, al ondersteunt hij ook Wi-Fi 7. De 5 MP-camera met infrarood laat je inloggen met je gezicht en heeft een schuifje voor je privacy. Het 14 inch IPS-scherm van 1920 x 1200 is mat, dus je hebt weinig last van een raam achter je. Met ongeveer 1,4 kilo neem je hem ook mee naar kantoor. Er staan nog geen bol-reviews bij, het oordeel rust dus op de specificaties en de ThinkPad-reeks.",
+      "search": "Lenovo ThinkPad L14 Gen 7 Core Ultra 7 355 16 GB 512 GB",
+      "ean": "0199276185969",
+      "bol_title": "Lenovo ThinkPad L14 Gen 7 21X2002AMH - Zakelijke Laptop - 14 inch - Core Ultra 7 355 - 16GB/512GB - Windows 11 Pro",
+      "url": "https://www.bol.com/nl/nl/p/lenovo-thinkpad-l14-gen-7-copilot-pc-intel-core-ultra-7-355-laptop-35-6-cm-wuxga-16-gb-ddr5-sdram-512-gb-ssd-wi-fi-7-windows-11-pro-engels-zwart/9300000338211126/",
+      "image": "https://media.s-bol.com/vV63nOvPNrJL/lxLnE46/550x463.jpg",
+      "synced": "2026-12-22",
       "ph": {
-        "2026-10-19": 1749.95,
-        "2026-10-20": 1749.95,
-        "2026-10-21": 1749.95,
-        "2026-10-23": 1749.95,
-        "2026-10-24": 1749.95,
-        "2026-10-25": 1749.95,
-        "2026-10-26": 1749.95,
-        "2026-10-27": 1739.99,
-        "2026-10-28": 1739.99,
-        "2026-10-29": 1739.99,
-        "2026-10-30": 1739.99,
-        "2026-10-31": 1739.99,
-        "2026-11-01": 1739.99,
-        "2026-11-02": 1739.99,
-        "2026-11-03": 1739.99,
-        "2026-11-04": 1739.99,
-        "2026-11-05": 1739.99,
-        "2026-11-06": 1739.99,
-        "2026-11-07": 1739.99,
-        "2026-11-08": 1739.99,
-        "2026-11-09": 1739.99,
-        "2026-11-10": 1739.99,
-        "2026-11-11": 1739.99,
-        "2026-11-12": 1739.99,
-        "2026-11-13": 1724.99,
-        "2026-11-14": 1724.99,
-        "2026-11-16": 1724.99,
-        "2026-11-17": 1724.99,
-        "2026-11-18": 1724.99,
-        "2026-11-19": 1724.99,
-        "2026-11-20": 1724.99,
-        "2026-11-21": 1724.99,
-        "2026-11-22": 1724.99,
-        "2026-11-23": 1724.99,
-        "2026-11-24": 1724.99,
-        "2026-11-25": 1724.99,
-        "2026-11-26": 1724.99,
-        "2026-11-27": 1724.99,
-        "2026-11-28": 1724.99,
-        "2026-11-29": 1724.99,
-        "2026-11-30": 1724.99,
-        "2026-12-01": 1724.99,
-        "2026-12-02": 1724.99,
-        "2026-12-03": 1724.99,
-        "2026-12-04": 1724.99,
-        "2026-12-05": 1724.99,
-        "2026-12-06": 1724.99,
-        "2026-12-07": 1724.99,
-        "2026-12-08": 1724.99,
-        "2026-12-09": 1899.0,
-        "2026-12-10": 1899.0,
-        "2026-12-11": 1899.0,
-        "2026-12-12": 1899.0,
-        "2026-12-13": 1899.0,
-        "2026-12-14": 1899.0,
-        "2026-12-15": 1899.0,
-        "2026-12-16": 1899.0,
-        "2026-12-18": 1899.0
+        "2026-12-22": 1846.0
       },
-      "low_price": 1724.99,
-      "prev_price": 1724.99,
-      "prev_date": "2026-12-08",
-      "ph_ean": "0199273947980",
-      "levering": "",
-      "levering_check": "2026-12-21"
+      "ph_ean": "0199276185969",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-22"
     },
     {
       "brand": "HP",
@@ -964,7 +905,7 @@
   "faq": [
     {
       "q": "Wat is de beste laptop om thuis te werken?",
-      "a": "De Apple MacBook Air 13 inch met M5 is de beste laptop om thuis te werken. Hij is volledig stil, heeft een 12 MP-camera met Center Stage, Touch ID en standaard 512 GB opslag. Wil je Windows, kijk dan naar de Lenovo ThinkPad T14 Gen 6 of de goedkopere ThinkBook 14 G8."
+      "a": "De Apple MacBook Air 13 inch met M5 is de beste laptop om thuis te werken. Hij is volledig stil, heeft een 12 MP-camera met Center Stage, Touch ID en standaard 512 GB opslag. Wil je Windows, kijk dan naar de Lenovo ThinkPad L14 Gen 7 of de goedkopere ThinkBook 14 G8."
     },
     {
       "q": "Welke laptop voor thuiswerken heeft de beste webcam?",
@@ -1000,6 +941,12 @@
       "uit": "Apple MacBook Air 13 inch M4 (2025) 16 GB 256 GB",
       "in": "Apple MacBook Air 13 inch M5 (2026) 16 GB 512 GB",
       "waarom": "niet meer leverbaar bij bol"
+    },
+    {
+      "d": "2026-12-22",
+      "uit": "Lenovo ThinkPad T14 Gen 6 (Intel) Core Ultra 5 226V 16 GB",
+      "in": "Lenovo ThinkPad L14 Gen 7 Core Ultra 7 355 16 GB 512 GB",
+      "waarom": "T14 Gen 6 niet meer leverbaar bij bol, L14 Gen 7 wel en in hetzelfde budget"
     }
   ]
 }

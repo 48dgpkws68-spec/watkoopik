@@ -15,7 +15,7 @@
   ],
   "ico": "💻",
   "color": "#0f4c81",
-  "updated": "2026-12-16",
+  "updated": "2026-12-22",
   "published": "2026-11-17",
   "google_wacht": true,
   "reviews_total": "",
@@ -309,60 +309,43 @@
     },
     {
       "brand": "MSI",
-      "name": "Modern 15 F13MG Core i5 16 GB 512 GB",
-      "price": 619.0,
+      "name": "Modern 15 F13MG-469NL Core i5 16 GB 1 TB",
+      "price": 649.0,
       "score": 8.5,
       "label": null,
-      "ean": "4711377306584",
       "reviews": "bol-score 4,3 van 5",
-      "oneliner": "Sobere 15,6 inch met Core i5, 16 GB en verlicht toetsenbord.",
+      "oneliner": "Sobere 15,6 inch met Core i5, 16 GB, 1 TB opslag en verlicht toetsenbord.",
       "specs": {
-        "Processor": "Intel Core i5-1334U",
+        "Processor": "Intel Core i5",
         "Werkgeheugen": "16 GB",
-        "Opslag": "512 GB SSD",
+        "Opslag": "1 TB SSD",
         "Scherm": "15,6 inch Full HD",
         "Systeem": "Windows 11 Home"
       },
       "pros": [
-        "Core i5 met 10 kernen",
-        "16 GB werkgeheugen, uit te breiden volgens bol",
-        "Mat IPS-scherm in Full HD",
-        "Verlicht toetsenbord"
+        "Core i5 met 16 GB werkgeheugen",
+        "1 TB SSD, dubbel zoveel opslag als de 512 GB-versie",
+        "Verlicht toetsenbord",
+        "Veel aansluitingen"
       ],
       "cons": [
-        "Processor uit 2023",
-        "Accu van 45,6 Wh is klein",
-        "1,7 kg"
+        "Geen aparte videokaart, dus niet voor videobewerking of games",
+        "Geen lichtgewicht om mee te sjouwen"
       ],
-      "ideal": "Wie een degelijke werklaptop met 16 GB zoekt voor thuis en kantoor.",
-      "text": "De MSI Modern 15 F13MG is een eenvoudige werklaptop zonder poespas. Hij heeft een Intel Core i5-1334U met 10 kernen, 16 GB werkgeheugen en een SSD van 512 GB. Volgens bol is het geheugen uit te breiden. Het scherm van 15,6 inch is een mat IPS-paneel in Full HD en het toetsenbord is verlicht.\n\nDe processor komt uit 2023. Voor Office, Teams en een browser met veel tabbladen is dat ruim genoeg, maar een nieuwere chip is zuiniger. De accu is met 45,6 Wh aan de kleine kant, dus neem de lader mee als je een dag weg bent. Met 1,7 kg is hij geen lichtgewicht. Kopers op bol geven hem een 4,3 van 5.",
-      "bol_title": "MSI Modern 15 F13MG-471NL - Laptop - Core i5 - 16GB/512GB - 15.6 inch",
-      "url": "https://www.bol.com/nl/nl/p/msi-modern-15-f13mg-471nl-laptop-15-6-inch/9300000224390007/",
-      "image": "https://media.s-bol.com/gOG6xQENYRR9/2kw7pEz/550x310.jpg",
+      "ideal": "Wie een degelijke werklaptop met 16 GB en veel opslag zoekt voor thuis en kantoor.",
+      "text": "De MSI Modern 15 F13MG-469NL is een eenvoudige werklaptop zonder poespas. Hij heeft een Intel Core i5-processor, 16 GB werkgeheugen en een SSD van 1 TB. Dat is twee keer zoveel opslag als de meeste laptops in deze prijsklasse, zodat je foto's en bestanden gewoon lokaal bewaart. Het scherm is 15,6 inch in Full HD en het toetsenbord is verlicht, prettig als je 's avonds nog even werkt.\n\nVoor Word, Excel, PowerPoint, Teams en een browser met veel tabbladen is dit ruim genoeg. Een aparte videokaart heeft hij niet, dus voor videobewerking of nieuwe games kies je beter een ander model. De bol-specialist noemt hem geschikt voor studie en thuiswerken en dat klopt met wat erin zit. Er zitten veel aansluitingen op, zodat je zonder dongles een monitor en muis koppelt. Kopers op bol geven hem een 4,3 van 5.",
+      "search": "MSI Modern 15 F13MG-469NL Core i5 16 GB 1 TB",
+      "ean": "4711377306546",
+      "bol_title": "MSI Modern 15 F13MG-469NL - Laptop - Core i5 - 16GB/1000GB - 15.6 inch",
+      "url": "https://www.bol.com/nl/nl/p/msi-modern-15-f13mg-469nl-laptop-15-6-inch/9300000224390004/",
+      "image": "https://media.s-bol.com/gOyMApwQAG5r/mZjr7GO/550x309.jpg",
+      "synced": "2026-12-22",
       "ph": {
-        "2026-12-03": 699.0,
-        "2026-12-04": 699.0,
-        "2026-12-05": 699.0,
-        "2026-12-06": 699.0,
-        "2026-12-07": 699.0,
-        "2026-12-08": 619.0,
-        "2026-12-09": 619.0,
-        "2026-12-10": 619.0,
-        "2026-12-11": 619.0,
-        "2026-12-12": 619.0,
-        "2026-12-13": 619.0,
-        "2026-12-14": 619.0,
-        "2026-12-15": 619.0,
-        "2026-12-16": 619.0
+        "2026-12-22": 649.0
       },
-      "low_price": 619.0,
-      "ph_ean": "4711377306584",
-      "rating": 4.3,
-      "synced": "2026-12-21",
-      "prev_price": 699.0,
-      "prev_date": "2026-12-07",
-      "levering": "",
-      "levering_check": "2026-12-21"
+      "ph_ean": "4711377306546",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-22"
     },
     {
       "brand": "HP",
@@ -679,7 +662,7 @@
     },
     {
       "q": "Wat is de beste goedkope laptop met 16 GB?",
-      "a": "De MSI Modern 15 met Intel Core i5, 16 GB en 512 GB kost 619 euro en is de goedkoopste met 16 GB in deze lijst. De Lenovo IdeaPad Slim 3 15AMN8 met Ryzen 5 kost 649 euro en is de beste prijs-kwaliteit. Wil je een nieuwere Intel-chip en een 16 inch scherm, kies dan de Acer Aspire AL16-53P van 659 euro."
+      "a": "De MSI Modern 15 met Intel Core i5, 16 GB en 1 TB kost 649 euro en is de goedkoopste met 16 GB in deze lijst. De Lenovo IdeaPad Slim 3 15AMN8 met Ryzen 5 kost 649 euro en is de beste prijs-kwaliteit. Wil je een nieuwere Intel-chip en een 16 inch scherm, kies dan de Acer Aspire AL16-53P van 659 euro."
     },
     {
       "q": "Kun je gamen op een laptop onder 750 euro?",
@@ -750,6 +733,12 @@
       "uit": "Lenovo IdeaPad Slim 3 15Q8X10 Snapdragon X 16 GB 512 GB",
       "in": "Acer Aspire Go 16 AG16-71P Core 5 120U 16 GB 512 GB",
       "waarom": "kwam boven de prijsgrens van deze gids"
+    },
+    {
+      "d": "2026-12-22",
+      "uit": "MSI Modern 15 F13MG Core i5 16 GB 512 GB",
+      "in": "MSI Modern 15 F13MG-469NL Core i5 16 GB 1 TB",
+      "waarom": "512 GB-versie F13MG-471NL niet meer leverbaar bij bol, de 1 TB-versie F13MG-469NL wel"
     }
   ]
 }

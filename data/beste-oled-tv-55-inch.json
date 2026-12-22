@@ -16,7 +16,7 @@
   ],
   "ico": "📺",
   "color": "#3b4a8c",
-  "updated": "2026-12-16",
+  "updated": "2026-12-22",
   "published": "2026-11-26",
   "google_wacht": true,
   "reviews_total": "",
@@ -31,7 +31,7 @@
   ],
   "kort_reden": "Waarom: OLED evo, 144 Hz en vier HDMI 2.1-poorten voor 999 euro. Meer uitgeven loont alleen voor een feller paneel in een lichte kamer, QD-OLED of Ambilight.",
   "intro": "Kies een OLED-tv van 55 inch als je op 1,7 tot 3 meter van het scherm zit. Rond 900 euro krijg je een gewoon OLED-paneel van 120 Hz, ruim genoeg voor films en een console. Rond 1000 euro koop je OLED evo: feller, met 144 Hz voor een gaming-pc. Rond 1700 euro begint QD-OLED met vollere kleuren en een antireflectiescherm, of een extra fel tandempaneel. Wij vergeleken de OLED-tv's van 55 inch die nu bij bol te koop zijn op paneel, HDR, aansluitingen, smart-tv-systeem en dagprijs.",
-  "verdict": "De LG C5 is de beste OLED-tv van 55 inch: OLED evo, 144 Hz en vier HDMI 2.1-poorten voor 999 euro. Kijk je vooral 's avonds, dan bespaar je 100 euro met de Philips 55OLED808 met Ambilight en Google TV. Staat de tv in een lichte kamer, dan loont de Samsung QE55S95H met QD-OLED en een Glare Free-scherm. Wil je Ambilight, kies dan de Philips 55OLED811 met 70 watt geluid of het topmodel 55OLED911. De Sony Bravia 6 is er voor wie Google TV wil.",
+  "verdict": "De LG C5 is de beste OLED-tv van 55 inch: OLED evo, 144 Hz en vier HDMI 2.1-poorten voor 999 euro. Kijk je vooral 's avonds, dan bespaar je 150 euro met de LG B6 uit 2026. Staat de tv in een lichte kamer, dan loont de Samsung QE55S95H met QD-OLED en een Glare Free-scherm. Wil je Ambilight, kies dan de Philips 55OLED811 met 70 watt geluid of het topmodel 55OLED911. De Sony Bravia 6 is er voor wie Google TV wil.",
   "products": [
     {
       "brand": "LG",
@@ -60,7 +60,7 @@
         "Energieklasse G"
       ],
       "ideal": "Wie één 55 inch OLED zoekt voor films, sport en gamen zonder de hoofdprijs te betalen.",
-      "text": "De LG C5 is het middenmodel uit de OLED-lijn van LG uit 2025 en kost bij bol nu 999 euro. Dat is het punt waar een OLED-tv van 55 inch het meeste biedt per euro. Je krijgt het OLED evo-paneel, dat feller is dan gewoon OLED. Dat zie je bij HDR-films en bij sport overdag. De α9 AI Processor Gen8 verzorgt het opschalen van gewone zenders naar 4K. HDR speelt hij af in Dolby Vision, HDR10 en HLG. HDR10+ ontbreekt, zoals bij elke LG.\n\nVoor gamers is dit de volledigste keuze onder 1000 euro. Bol noemt vier HDMI 2.1-poorten, een maximum van 144 Hz en VRR met NVIDIA G-Sync en AMD FreeSync Premium. Een PlayStation 5, een Xbox en een pc blijven dus tegelijk aangesloten. De speakers leveren 40 watt en webOS 25 heeft de grote Nederlandse apps. De bol-score is 4,7 van 5. Het energielabel is G met 84 watt. Kijk je vooral 's avonds, dan bespaar je 100 euro met de Philips 55OLED808.",
+      "text": "De LG C5 is het middenmodel uit de OLED-lijn van LG uit 2025 en kost bij bol nu 999 euro. Dat is het punt waar een OLED-tv van 55 inch het meeste biedt per euro. Je krijgt het OLED evo-paneel, dat feller is dan gewoon OLED. Dat zie je bij HDR-films en bij sport overdag. De α9 AI Processor Gen8 verzorgt het opschalen van gewone zenders naar 4K. HDR speelt hij af in Dolby Vision, HDR10 en HLG. HDR10+ ontbreekt, zoals bij elke LG.\n\nVoor gamers is dit de volledigste keuze onder 1000 euro. Bol noemt vier HDMI 2.1-poorten, een maximum van 144 Hz en VRR met NVIDIA G-Sync en AMD FreeSync Premium. Een PlayStation 5, een Xbox en een pc blijven dus tegelijk aangesloten. De speakers leveren 40 watt en webOS 25 heeft de grote Nederlandse apps. De bol-score is 4,7 van 5. Het energielabel is G met 84 watt. Kijk je vooral 's avonds, dan bespaar je 150 euro met de LG B6.",
       "ean": "8806096361924",
       "bol_title": "LG C5 OLED55C56LB - 55 inch - 4K OLED Evo - 2025 - Smart TV",
       "url": "https://www.bol.com/nl/nl/p/lg-c5-oled55c56lb-55-inch-4k-oled-evo-2025/9300000229413535/",
@@ -100,55 +100,45 @@
       "levering_check": "2026-12-21"
     },
     {
-      "brand": "Philips",
-      "name": "55OLED808",
-      "price": 899.0,
-      "score": 9.0,
+      "brand": "LG",
+      "name": "B6 OLED55B68LA",
+      "price": 849.0,
+      "score": 8.8,
       "label": "Beste prijs-kwaliteit",
-      "reviews": "bol-score 4,8 van 5",
-      "oneliner": "Goedkoopste OLED van 55 inch, met Ambilight en Google TV.",
+      "reviews": "",
+      "oneliner": "Instap-OLED van LG uit 2026 met Dolby Vision, 120 Hz en webOS.",
       "specs": {
-        "Paneel": "OLED, Ambilight",
-        "Verversing": "100 Hz, games tot 120 Hz",
-        "HDR": "Dolby Vision, HDR10, HLG",
-        "HDMI en VRR": "4x HDMI, HDMI 2.1 met VRR, G-Sync en FreeSync",
-        "Smart-tv": "Google TV"
+        "Paneel": "OLED",
+        "Verversing": "100/120 Hz, VRR",
+        "HDR": "Dolby Vision, Filmmaker Mode",
+        "HDMI en VRR": "G-Sync en FreeSync Premium",
+        "Smart-tv": "webOS 2026"
       },
       "pros": [
-        "Echt zwart en Ambilight voor 899 euro",
-        "Google TV met alle grote Nederlandse apps",
-        "Dolby Vision, Dolby Atmos en IMAX Enhanced",
-        "Bol-score van 4,8 van 5"
+        "Echt zwart voor 849 euro, de goedkoopste OLED in deze lijst",
+        "Model uit 2026 met webOS 2026",
+        "Dolby Vision en Dolby Atmos",
+        "G-Sync en FreeSync Premium voor PS5 en Xbox"
       ],
       "cons": [
-        "Model uit 2023 met een oudere processor",
-        "Minder fel dan de C5 bij HDR overdag",
-        "Energieklasse G"
+        "Minder fel dan de C5 en C6 bij HDR overdag",
+        "Maximaal 120 Hz, minder geschikt voor een gaming-pc",
+        "Nog geen bol-reviews van kopers"
       ],
-      "ideal": "Wie vooral 's avonds films en series kijkt en voor zo weinig mogelijk geld OLED met Ambilight wil.",
-      "text": "De Philips 55OLED808 is met 899 euro de goedkoopste OLED-tv van 55 inch in deze lijst. Het is een model uit 2023, maar het belangrijkste van OLED krijg je gewoon mee: elke pixel geeft zelf licht en gaat bij zwart helemaal uit. Een donkere filmscène is daardoor echt zwart, zonder grijze waas rond ondertitels. Ook de kijkhoek is breed. Daarbovenop heeft hij Ambilight: leds achter het scherm laten de muur meekleuren met het beeld, wat in een donkere kamer rustig kijkt. Het verschil met de C5 zit in de helderheid bij HDR overdag.\n\nDe P5-processor met AI schaalt gewone zenders op naar 4K. HDR speelt hij af in Dolby Vision en het geluid komt in Dolby Atmos uit vier speakers van samen 40 watt. Hij is ook IMAX Enhanced-gecertificeerd. Bol noemt HDMI 2.1, 120 Hz en VRR met G-Sync en FreeSync, genoeg voor een PlayStation 5 of Xbox. Google TV heeft alle grote Nederlandse apps en Chromecast. De bol-score is 4,8 van 5. Het energielabel is G met 83 watt.",
-      "ean": "8718863037133",
-      "bol_title": "Philips 55OLED808 - 55 inch - 4K OLED - 2023",
-      "url": "https://www.bol.com/nl/nl/p/philips-55oled808-55-inch-4k-oled-2023/9300000151396963/",
-      "image": "https://media.s-bol.com/mVr827JWkXpR/rA5mKp/550x347.jpg",
+      "ideal": "Wie vooral 's avonds films en series kijkt en voor zo weinig mogelijk geld een nieuwe OLED wil.",
+      "text": "De LG B6 is de goedkoopste OLED-tv van LG voor 2026 en kost in 55 inch 849 euro. Daarmee is hij de voordeligste OLED in deze lijst. Het belangrijkste van OLED krijg je gewoon mee: elke pixel geeft zelf licht en gaat bij zwart helemaal uit. Een donkere filmscène is daardoor echt zwart, zonder grijze waas rond ondertitels. Ook de kijkhoek is breed. Het verschil met de C5 en C6 zit in de helderheid bij HDR overdag en in de lichtere Alpha 8 AI Processor Gen3.\n\nHDR speelt hij af in Dolby Vision en het geluid ondersteunt Dolby Atmos. Filmmaker Mode toont films zoals de regisseur ze bedoeld heeft. Voor gamers is er 100/120 Hz met VRR, NVIDIA G-Sync en AMD FreeSync Premium, genoeg voor een PlayStation 5 of Xbox Series X. Voor pc-gaming boven 120 Hz kies je beter de C6. De software is webOS 2026 met Google Gemini en Microsoft Copilot, met alle grote streamingapps. Op bol staan nog geen reviews van kopers.",
+      "search": "LG B6 OLED55B68LA",
+      "ean": "8806096767887",
+      "bol_title": "LG B6 OLED55B68LA - 55 inch - 4K OLED - 2026 - Smart TV",
+      "url": "https://www.bol.com/nl/nl/p/lg-b6-oled55b68la-55-inch-4k-oled-2026/9300000278259551/",
+      "image": "https://media.s-bol.com/D4gWKZ1B5D36/q7qELXG/550x347.jpg",
+      "synced": "2026-12-22",
       "ph": {
-        "2026-12-11": 899.0,
-        "2026-12-12": 899.0,
-        "2026-12-13": 899.0,
-        "2026-12-14": 899.0,
-        "2026-12-15": 899.0,
-        "2026-12-16": 899.0,
-        "2026-12-18": 899.0,
-        "2026-12-19": 899.0,
-        "2026-12-20": 899.0,
-        "2026-12-21": 899.0
+        "2026-12-22": 849.0
       },
-      "low_price": 899.0,
-      "ph_ean": "8718863037133",
-      "rating": 4.8,
-      "synced": "2026-12-21",
-      "levering": "Uiterlijk 29 december in huis",
-      "levering_check": "2026-12-21"
+      "ph_ean": "8806096767887",
+      "levering": "Op voorraad. Voor 13:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-22"
     },
     {
       "brand": "Samsung",
@@ -245,7 +235,7 @@
         "Even duur als de LG C5 met feller evo-paneel"
       ],
       "ideal": "Wie OLED en Ambilight wil op een nieuw model zonder de prijs van een topmodel.",
-      "text": "De Philips 55OLED761 is het instapmodel uit de OLED-lijn van Philips voor 2026 en kost bij bol 999 euro. Elke pixel geeft zelf licht, dus zwart is echt zwart en de kijkhoek is breed. De Ambilight-leds aan de achterkant kleuren de muur mee met het beeld. Daardoor oogt het scherm groter en is kijken in een donkere kamer rustiger voor je ogen. Tegenover de 55OLED808 op nr. 2 krijg je een nieuwer model met Titan OS in plaats van Google TV.\n\nDolby Vision en HDR10+ worden allebei ondersteund, wat bij LG, Sony en Samsung niet het geval is. Het paneel draait op 120 Hz en haalt met VRR tot 144 Hz, prima voor een PS5, Xbox of pc. Er zijn vier HDMI-aansluitingen, waarvan één met eARC voor een soundbar. Titan OS is snel en heeft de grote streamingdiensten, maar minder apps dan webOS of Google TV. Bij bol staat nog geen score. Het energielabel is G met 84 watt. Voor hetzelfde geld koop je de LG C5 met een feller evo-paneel.",
+      "text": "De Philips 55OLED761 is het instapmodel uit de OLED-lijn van Philips voor 2026 en kost bij bol 999 euro. Elke pixel geeft zelf licht, dus zwart is echt zwart en de kijkhoek is breed. De Ambilight-leds aan de achterkant kleuren de muur mee met het beeld. Daardoor oogt het scherm groter en is kijken in een donkere kamer rustiger voor je ogen. Tegenover de LG B6 op nr. 2 krijg je Ambilight en Titan OS in plaats van webOS.\n\nDolby Vision en HDR10+ worden allebei ondersteund, wat bij LG, Sony en Samsung niet het geval is. Het paneel draait op 120 Hz en haalt met VRR tot 144 Hz, prima voor een PS5, Xbox of pc. Er zijn vier HDMI-aansluitingen, waarvan één met eARC voor een soundbar. Titan OS is snel en heeft de grote streamingdiensten, maar minder apps dan webOS of Google TV. Bij bol staat nog geen score. Het energielabel is G met 84 watt. Voor hetzelfde geld koop je de LG C5 met een feller evo-paneel.",
       "ean": "8718863052037",
       "bol_title": "Philips 55OLED761/12 - 55 inch - 4K OLED - 2026 - Smart TV",
       "url": "https://www.bol.com/nl/nl/p/philips-55oled761-12-55-inch-4k-oled-2026-smart-tv/9300000347506271/",
@@ -342,7 +332,7 @@
         "Geen antireflectiescherm volgens bol"
       ],
       "ideal": "Wie Google TV wil en vooral films, series en gewone tv kijkt.",
-      "text": "De Sony Bravia 6 is de OLED van Sony uit 2026 en kost in 55 inch 1199 euro. Net als de Philips 55OLED808 draait hij op Google TV. Je vindt er vrijwel elke streamingapp, zoekt met je stem en stuurt video vanaf je telefoon naar het scherm. Het OLED-paneel met Triluminos Pro geeft diep zwart en een brede kijkhoek. Ambient Optimisation meet het licht in de kamer en past het beeld daarop aan. HDR speelt hij af in Dolby Vision, HDR10 en HLG.\n\nOp geluid is hij veelzijdig: naast Dolby Atmos verwerkt hij DTS:X, wat LG en Samsung niet doen. Handig als je blu-rays afspeelt. De speakers zelf leveren 20 watt. Bol noemt vier HDMI-aansluitingen met HDMI 2.1, eARC en VRR en een maximum van 120 Hz. Hoeveel van de vier poorten 4K op 120 Hz aankunnen, vermeldt bol niet. Het energielabel is F met 77 watt. De bol-score is 5,0 van 5. Voor 200 euro minder heeft de LG C5 144 Hz, dus kies de Sony om de software en de beeldstijl.",
+      "text": "De Sony Bravia 6 is de OLED van Sony uit 2026 en kost in 55 inch 1199 euro. Hij draait op Google TV. Je vindt er vrijwel elke streamingapp, zoekt met je stem en stuurt video vanaf je telefoon naar het scherm. Het OLED-paneel met Triluminos Pro geeft diep zwart en een brede kijkhoek. Ambient Optimisation meet het licht in de kamer en past het beeld daarop aan. HDR speelt hij af in Dolby Vision, HDR10 en HLG.\n\nOp geluid is hij veelzijdig: naast Dolby Atmos verwerkt hij DTS:X, wat LG en Samsung niet doen. Handig als je blu-rays afspeelt. De speakers zelf leveren 20 watt. Bol noemt vier HDMI-aansluitingen met HDMI 2.1, eARC en VRR en een maximum van 120 Hz. Hoeveel van de vier poorten 4K op 120 Hz aankunnen, vermeldt bol niet. Het energielabel is F met 77 watt. De bol-score is 5,0 van 5. Voor 200 euro minder heeft de LG C5 144 Hz, dus kies de Sony om de software en de beeldstijl.",
       "ean": "4548736182851",
       "bol_title": "Sony Bravia 6 - 55 inch - 4K OLED - 2026 - Smart TV",
       "url": "https://www.bol.com/nl/nl/p/sony-bravia-6-55-inch-4k-oled-2026-smart-tv/9300000360795475/",
@@ -453,52 +443,43 @@
     },
     {
       "brand": "LG",
-      "name": "G6 OLED55G64LW",
-      "price": 1699.0,
-      "score": 8.5,
+      "name": "C6 OLED55C64LA",
+      "price": 1149.0,
+      "score": 9.0,
       "label": null,
-      "reviews": "bol-score 4,5 van 5",
-      "oneliner": "Tandempaneel van 2026 met een verbeterde antireflectielaag.",
+      "reviews": "bol-score 4,8 van 5",
+      "oneliner": "Opvolger van de C5 met Alpha 11-processor, 165 Hz en vier HDMI 2.1-poorten.",
       "specs": {
-        "Paneel": "Tandem OLED, Brightness Booster Ultra",
-        "Verversing": "100 Hz, games tot 165 Hz",
-        "HDR": "Dolby Vision, HDR10, HLG",
-        "HDMI en VRR": "4x HDMI 2.1, G-Sync en FreeSync",
+        "Paneel": "OLED, Brightness Booster",
+        "Verversing": "tot 165 Hz",
+        "HDR": "Dolby Vision, Filmmaker Mode",
+        "HDMI en VRR": "4x HDMI 2.1, G-Sync en FreeSync Premium",
         "Smart-tv": "webOS 2026"
       },
       "pros": [
-        "Volgens LG tot 20 procent helderder dan de G5 uit 2025",
-        "Antireflectielaag halveert reflecties ten opzichte van de G5 uit 2025",
-        "α11 AI Processor Gen3",
-        "165 Hz en vier HDMI 2.1-poorten"
+        "Alpha 11 AI Processor Gen3, dezelfde chip als de duurdere LG-modellen",
+        "165 Hz met 0,1 ms responstijd",
+        "Vier HDMI 2.1-poorten",
+        "Op bol gemiddeld 4,8 van 5"
       ],
       "cons": [
-        "700 euro duurder dan de LG C5",
-        "Bol-score van 4,5 van 5, de laagste van deze lijst",
-        "Geen HDR10+"
+        "Het felle tandempaneel zit alleen in 77 en 83 inch, niet in 55 inch",
+        "Duurder dan de C5 voor een klein verschil in beeld"
       ],
-      "ideal": "Wie het felste LG-paneel wil voor een kamer met veel ramen.",
-      "text": "De LG G6 is het topmodel van LG voor 2026 en kost in 55 inch 1699 euro. Het paneel is een tandem-OLED van de tweede generatie met vier lagen. LG noemt de techniek Brightness Booster Ultra en claimt tot 20 procent meer helderheid dan de G5 uit 2025. Daarnaast is er een nieuwe antireflectielaag die volgens LG de reflecties halveert ten opzichte van de G5 uit 2025, terwijl het scherm glanzend blijft. Dat zijn opgaven van de fabrikant. Ze wijzen wel allemaal dezelfde kant op: dit is een tv voor een lichte kamer.\n\nDe α11 AI Processor Gen3 is de nieuwste chip van LG. Bol noemt vier HDMI 2.1-poorten, een maximum van 165 Hz en VRR met G-Sync en FreeSync. Deze uitvoering, de OLED55G64LW, wordt met een muurbeugel geleverd om vlak tegen de muur te hangen. Het energielabel is F. De bol-score is 4,5 van 5, lager dan de 4,8 van de C5. Omdat de C5 700 euro minder kost en de Samsung QE55S95H voor hetzelfde geld een hogere score bij bol heeft, staat de G6 lager in deze lijst.",
-      "ean": "8806096685914",
-      "bol_title": "LG G6 OLED55G64LW - 55 inch - 4K OLED - 2026 - Met muurbeugel - Smart TV",
-      "url": "https://www.bol.com/nl/nl/p/lg-g6-oled55g64lw-55-inch-4k-oled-2026-smart-tv/9300000290120827/",
-      "image": "https://media.s-bol.com/75q97YBWBQy1/G5r0yN0/550x316.jpg",
+      "ideal": "Wie het nieuwste middenmodel van LG wil en ook op een gaming-pc speelt.",
+      "text": "De LG C6 is de opvolger van de C5 en kost in 55 inch 1149 euro. Het grootste verschil zit in de processor: de nieuwe Alpha 11 AI Processor Gen3 verwerkt beeld flink sneller en is dezelfde chip als in de duurdere modellen van LG. Let op: het nieuwe tandempaneel van de C6 zit alleen in de 77 en 83 inch. De 55 inch gebruikt een gewoon WOLED-paneel met Brightness Booster, vergelijkbaar met het evo-paneel van de C5.\n\nVoor gamers is dit een van de sterkste keuzes in deze lijst. Bol noemt vier HDMI 2.1-poorten, 165 Hz met een responstijd van 0,1 milliseconde en VRR met NVIDIA G-Sync en AMD FreeSync Premium. Een PlayStation 5, een Xbox en een gaming-pc blijven dus tegelijk aangesloten. HDR speelt hij af in Dolby Vision en het geluid ondersteunt Dolby Atmos. De software is webOS 2026 met Google Gemini en Microsoft Copilot. Kopers op bol geven hem gemiddeld 4,8 van 5. Wil je 150 euro besparen, dan biedt de C5 bijna hetzelfde beeld.",
+      "search": "LG C6 OLED55C64LA",
+      "ean": "8806096685815",
+      "bol_title": "LG C6 OLED55C64LA - 55 inch - 4K OLED - 2026 - Smart TV",
+      "url": "https://www.bol.com/nl/nl/p/lg-c6-oled55c64la-55-inch-4k-oled-2026-smart-tv/9300000290120821/",
+      "image": "https://media.s-bol.com/ggWpV63yoBD3/XolWmBm/550x316.jpg",
+      "synced": "2026-12-22",
       "ph": {
-        "2026-12-11": 1699.0,
-        "2026-12-12": 1699.0,
-        "2026-12-13": 1699.0,
-        "2026-12-14": 1699.0,
-        "2026-12-15": 1699.0,
-        "2026-12-16": 1699.0,
-        "2026-12-18": 1699.0,
-        "2026-12-19": 1699.0
+        "2026-12-22": 1149.0
       },
-      "low_price": 1699.0,
-      "ph_ean": "8806096685914",
-      "rating": 4.5,
-      "synced": "2026-12-21",
-      "levering": "",
-      "levering_check": "2026-12-21"
+      "ph_ean": "8806096685815",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-22"
     },
     {
       "brand": "Philips",
@@ -590,11 +571,11 @@
       ],
       "cons": [
         "Geen Dolby Vision",
-        "Duurder dan de Philips 55OLED808, die wel Dolby Vision heeft",
+        "Duurder dan de LG B6, die wel Dolby Vision heeft",
         "Energieklasse F en speakers van 20 watt"
       ],
       "ideal": "Wie een Samsung-soundbar of Galaxy-telefoon heeft en binnen dat merk wil blijven.",
-      "text": "De Samsung QE55S83H is de voordeligste OLED-tv van Samsung die bol in 55 inch verkoopt: 999 euro voor een model uit 2026. De bol-titel noemt hem een OLED en geen QD-OLED, het paneeltype van de duurdere S95H. Wat je wel krijgt, zijn de vaste voordelen van OLED: pixels die zelf licht geven, echt zwart en een brede kijkhoek. HDR speelt hij af in HDR10+, HDR10 en HLG. Dolby Vision ontbreekt, zoals bij elke Samsung.\n\nBol noemt vier HDMI-aansluitingen met HDMI 2.1 en eARC, VRR met AMD FreeSync en een maximum van 120 Hz. Dat is genoeg voor een PlayStation 5 of Xbox. De speakers leveren 20 watt met Dolby Atmos. Tizen is overzichtelijk en heeft Samsung TV Plus met gratis zenders. Het energielabel is F met 75 watt. De bol-score is 5,0 van 5. Eerlijk is eerlijk: de Philips 55OLED808 kost minder en heeft Dolby Vision en Ambilight. Kies de S83H als je Tizen prettiger vindt of al Samsung-apparaten hebt.",
+      "text": "De Samsung QE55S83H is de voordeligste OLED-tv van Samsung die bol in 55 inch verkoopt: 999 euro voor een model uit 2026. De bol-titel noemt hem een OLED en geen QD-OLED, het paneeltype van de duurdere S95H. Wat je wel krijgt, zijn de vaste voordelen van OLED: pixels die zelf licht geven, echt zwart en een brede kijkhoek. HDR speelt hij af in HDR10+, HDR10 en HLG. Dolby Vision ontbreekt, zoals bij elke Samsung.\n\nBol noemt vier HDMI-aansluitingen met HDMI 2.1 en eARC, VRR met AMD FreeSync en een maximum van 120 Hz. Dat is genoeg voor een PlayStation 5 of Xbox. De speakers leveren 20 watt met Dolby Atmos. Tizen is overzichtelijk en heeft Samsung TV Plus met gratis zenders. Het energielabel is F met 75 watt. De bol-score is 5,0 van 5. Eerlijk is eerlijk: de LG B6 kost minder en heeft wel Dolby Vision. Kies de S83H als je Tizen prettiger vindt of al Samsung-apparaten hebt.",
       "ean": "8806097979609",
       "bol_title": "Samsung QE55S83H - 55 inch - 4K OLED - 2026 - Smart TV",
       "url": "https://www.bol.com/nl/nl/p/samsung-qe55s83h-55-inch-4k-oled-2026-smart-tv/9300000284305523/",
@@ -638,11 +619,11 @@
     },
     {
       "h": "Wat kost een OLED-tv van 55 inch?",
-      "p": "Bij bol begint het nu op 899 euro met de Philips 55OLED808 uit 2023. Voor 999 euro koop je de Philips 55OLED761 uit 2026 of de LG C5 met OLED evo en 144 Hz. De Samsung QE55S83H kost ook 999 euro. Rond 1100 tot 1200 euro kies je uit Ambilight met Dolby Vision (Philips 55OLED801) of Google TV (Sony Bravia 6). Voor 1299 euro krijg je de Philips 55OLED811 met 165 Hz en 70 watt geluid. Voor 1699 euro kies je tussen het extra felle tandempaneel van de LG G6 en QD-OLED van Samsung. Modellen van vorig jaar zijn vaak honderden euro's goedkoper dan hun opvolger."
+      "p": "Bij bol begint het nu op 849 euro met de LG B6 uit 2026. Voor 999 euro koop je de Philips 55OLED761 uit 2026 of de LG C5 met OLED evo en 144 Hz. De Samsung QE55S83H kost ook 999 euro. Rond 1100 tot 1200 euro kies je uit Ambilight met Dolby Vision (Philips 55OLED801) of Google TV (Sony Bravia 6). Voor 1299 euro krijg je de Philips 55OLED811 met 165 Hz en 70 watt geluid. Voor 1149 euro koop je de LG C6 met de nieuwste LG-processor en 165 Hz. Rond 1600 euro krijg je QD-OLED van Samsung. Modellen van vorig jaar zijn vaak honderden euro's goedkoper dan hun opvolger."
     },
     {
       "h": "OLED, OLED evo, QD-OLED of tandem?",
-      "p": "Alle vier hebben pixels die zelf licht geven, dus het zwart is overal gelijk. Het verschil zit in helderheid en kleur. Gewoon OLED (Philips 55OLED808 en 55OLED761, Samsung S83H) is het minst fel. OLED evo is de naam van LG voor zijn fellere panelen (C5). Tandem-OLED stapelt meerdere lagen voor nog meer licht (LG G6). QD-OLED van Samsung voegt quantum dots toe, waardoor felle kleuren voller blijven (QE55S95H)."
+      "p": "Alle vier hebben pixels die zelf licht geven, dus het zwart is overal gelijk. Het verschil zit in helderheid en kleur. Gewoon OLED (LG B6, Philips 55OLED761, Samsung S83H) is het minst fel. OLED evo is de naam van LG voor zijn fellere panelen (C5), de C6 heeft in 55 inch een vergelijkbaar paneel met Brightness Booster. Tandem-OLED stapelt meerdere lagen voor nog meer licht, bij LG alleen in de grotere maten. QD-OLED van Samsung voegt quantum dots toe, waardoor felle kleuren voller blijven (QE55S95H)."
     },
     {
       "h": "55 of 65 inch: wat scheelt het in prijs?",
@@ -650,7 +631,7 @@
     },
     {
       "h": "Gamen op een OLED-tv van 55 inch",
-      "p": "Een PlayStation 5 en Xbox Series X gaan tot 120 Hz, wat elke tv in deze lijst haalt. Meer dan 120 Hz heeft alleen zin met een gaming-pc: de LG C5 en de Philips 55OLED761 gaan tot 144 Hz, de LG G6, de Samsung S95H en de Philips 55OLED811 en 55OLED911 tot 165 Hz. Let ook op het aantal HDMI 2.1-poorten als je een console, pc en soundbar tegelijk aansluit. VRR is op alle tien aanwezig."
+      "p": "Een PlayStation 5 en Xbox Series X gaan tot 120 Hz, wat elke tv in deze lijst haalt. Meer dan 120 Hz heeft alleen zin met een gaming-pc: de LG C5 en de Philips 55OLED761 gaan tot 144 Hz, de LG C6, de Samsung S95H en de Philips 55OLED811 en 55OLED911 tot 165 Hz. Let ook op het aantal HDMI 2.1-poorten als je een console, pc en soundbar tegelijk aansluit. VRR is op alle tien aanwezig."
     },
     {
       "h": "Dolby Vision, HDR10+ en het smart-tv-systeem",
@@ -660,11 +641,11 @@
   "faq": [
     {
       "q": "Wat is de beste OLED-tv van 55 inch?",
-      "a": "De LG C5 OLED55C56LB is de beste OLED-tv van 55 inch. Hij kost 999 euro en heeft een OLED evo-paneel, 144 Hz, vier HDMI 2.1-poorten en Dolby Vision. Wil je minder uitgeven, dan is de Philips 55OLED808 voor 899 euro de beste keuze."
+      "a": "De LG C5 OLED55C56LB is de beste OLED-tv van 55 inch. Hij kost 999 euro en heeft een OLED evo-paneel, 144 Hz, vier HDMI 2.1-poorten en Dolby Vision. Wil je minder uitgeven, dan is de LG B6 voor 849 euro de beste keuze."
     },
     {
       "q": "Wat is de goedkoopste OLED-tv van 55 inch?",
-      "a": "Bij bol is dat nu de Philips 55OLED808 voor 899 euro. Het is een OLED-tv uit 2023 van 120 Hz met Ambilight, Dolby Vision en Google TV. Voor 999 euro koop je de Philips 55OLED761 uit 2026 of de LG C5 met een feller evo-paneel."
+      "a": "Bij bol is dat nu de LG B6 voor 849 euro. Het is een OLED-tv uit 2026 van 120 Hz met Dolby Vision en webOS 2026. Voor 999 euro koop je de Philips 55OLED761 uit 2026 of de LG C5 met een feller evo-paneel."
     },
     {
       "q": "Op welke afstand kijk je naar een OLED-tv van 55 inch?",
@@ -672,7 +653,7 @@
     },
     {
       "q": "Is OLED evo de meerprijs waard boven gewoon OLED?",
-      "a": "Als je overdag veel kijkt of van HDR-films houdt wel. Het evo-paneel van de LG C5 is feller dan het gewone OLED-paneel van de Philips 55OLED808. Je krijgt er ook 144 Hz bij. Kijk je vooral 's avonds, dan is het verschil van 100 euro lastiger te zien."
+      "a": "Als je overdag veel kijkt of van HDR-films houdt wel. Het evo-paneel van de LG C5 is feller dan het gewone OLED-paneel van de LG B6. Je krijgt er ook 144 Hz bij. Kijk je vooral 's avonds, dan is het verschil van 150 euro lastiger te zien."
     },
     {
       "q": "Is QD-OLED beter dan OLED?",
@@ -701,6 +682,18 @@
       "uit": "LG C6 OLED55C64LA",
       "in": "Philips Ambilight 55OLED761/12",
       "waarom": "niet meer leverbaar bij bol"
+    },
+    {
+      "d": "2026-12-22",
+      "uit": "Philips 55OLED808",
+      "in": "LG B6 OLED55B68LA",
+      "waarom": "Philips 55OLED808 niet meer leverbaar bij bol, LG B6 uit 2026 wel en goedkoper"
+    },
+    {
+      "d": "2026-12-22",
+      "uit": "LG G6 OLED55G64LW",
+      "in": "LG C6 OLED55C64LA",
+      "waarom": "LG G6 OLED55G64LW niet meer leverbaar bij bol, LG C6 wel"
     }
   ]
 }
