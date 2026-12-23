@@ -100,16 +100,17 @@
         "2026-12-19": 68.99,
         "2026-12-20": 68.99,
         "2026-12-21": 59.99,
-        "2026-12-22": 66.32
+        "2026-12-22": 66.32,
+        "2026-12-23": 66.32
       },
       "low_price": 55.09,
-      "synced": "2026-12-22",
+      "synced": "2026-12-23",
       "prev_price": 59.99,
       "prev_date": "2026-12-21",
       "ph_ean": "5702018054826",
       "rating": 4.9,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22"
+      "levering_check": "2026-12-23"
     },
     {
       "brand": "Ravensburger",
@@ -190,21 +191,22 @@
         "2026-12-19": 36.59,
         "2026-12-20": 36.59,
         "2026-12-21": 36.59,
-        "2026-12-22": 36.59
+        "2026-12-22": 36.59,
+        "2026-12-23": 36.59
       },
       "low_price": 36.59,
-      "synced": "2026-12-22",
+      "synced": "2026-12-23",
       "ph_ean": "4005556275977",
       "prev_price": 42.05,
       "prev_date": "2026-12-06",
       "rating": 4.6,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22"
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-23"
     },
     {
       "brand": "Nintendo",
       "name": "Switch 2 spelcomputer zwart",
-      "price": 497.0,
+      "price": 489.0,
       "score": 9.0,
       "label": "Beste premium",
       "reviews": "bol-score 4,9 van 5",
@@ -263,15 +265,16 @@
         "2026-12-19": 479.0,
         "2026-12-20": 479.0,
         "2026-12-21": 479.0,
-        "2026-12-22": 497.0
+        "2026-12-22": 497.0,
+        "2026-12-23": 489.0
       },
       "low_price": 469.0,
       "ph_ean": "0045496337414",
-      "synced": "2026-12-22",
-      "prev_price": 479.0,
-      "prev_date": "2026-12-21",
+      "synced": "2026-12-23",
+      "prev_price": 497.0,
+      "prev_date": "2026-12-22",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22"
+      "levering_check": "2026-12-23"
     },
     {
       "brand": "Fujifilm",
@@ -337,15 +340,16 @@
         "2026-12-19": 83.0,
         "2026-12-20": 83.0,
         "2026-12-21": 83.0,
-        "2026-12-22": 83.0
+        "2026-12-22": 83.0,
+        "2026-12-23": 83.0
       },
       "low_price": 83.0,
       "ph_ean": "4547410564884",
-      "synced": "2026-12-22",
+      "synced": "2026-12-23",
       "prev_price": 86.0,
       "prev_date": "2026-12-06",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22"
+      "levering_check": "2026-12-23"
     },
     {
       "brand": "LEGO",
@@ -426,16 +430,17 @@
         "2026-12-19": 56.1,
         "2026-12-20": 53.89,
         "2026-12-21": 53.89,
-        "2026-12-22": 53.89
+        "2026-12-22": 53.89,
+        "2026-12-23": 53.89
       },
       "low_price": 46.99,
-      "synced": "2026-12-22",
+      "synced": "2026-12-23",
       "prev_price": 56.1,
       "prev_date": "2026-12-19",
       "ph_ean": "5702017583822",
       "rating": 4.9,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22"
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-23"
     },
     {
       "brand": "LEGO",
@@ -516,16 +521,17 @@
         "2026-12-19": 47.14,
         "2026-12-20": 47.14,
         "2026-12-21": 47.14,
-        "2026-12-22": 47.14
+        "2026-12-22": 47.14,
+        "2026-12-23": 47.14
       },
       "low_price": 43.99,
-      "synced": "2026-12-22",
+      "synced": "2026-12-23",
       "prev_price": 53.99,
       "prev_date": "2026-12-18",
       "ph_ean": "5702017815206",
       "rating": 4.8,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22"
+      "levering_check": "2026-12-23"
     },
     {
       "brand": "LEGO",
@@ -607,13 +613,13 @@
         "2026-12-22": 65.0
       },
       "low_price": 38.99,
-      "synced": "2026-12-22",
+      "synced": "2026-12-23",
       "prev_price": 59.99,
       "prev_date": "2026-12-21",
       "ph_ean": "5702017812878",
       "rating": 4.9,
-      "levering": "Uiterlijk 24 december in huis",
-      "levering_check": "2026-12-22"
+      "levering": "",
+      "levering_check": "2026-12-23"
     },
     {
       "brand": "VTech",
@@ -694,16 +700,17 @@
         "2026-12-19": 33.99,
         "2026-12-20": 33.99,
         "2026-12-21": 42.99,
-        "2026-12-22": 42.99
+        "2026-12-22": 42.99,
+        "2026-12-23": 42.99
       },
       "low_price": 33.99,
-      "synced": "2026-12-22",
+      "synced": "2026-12-23",
       "ph_ean": "3417761938232",
       "rating": 4.4,
       "prev_price": 33.99,
       "prev_date": "2026-12-20",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22"
+      "levering_check": "2026-12-23"
     },
     {
       "brand": "Hot Wheels",
@@ -762,16 +769,17 @@
         "2026-12-19": 97.99,
         "2026-12-20": 95.99,
         "2026-12-21": 95.99,
-        "2026-12-22": 95.99
+        "2026-12-22": 95.99,
+        "2026-12-23": 95.99
       },
       "low_price": 91.99,
       "ph_ean": "0194735002474",
-      "synced": "2026-12-22",
+      "synced": "2026-12-23",
       "rating": 4.5,
       "prev_price": 97.99,
       "prev_date": "2026-12-19",
-      "levering": "Uiterlijk 28 december in huis",
-      "levering_check": "2026-12-22"
+      "levering": "Uiterlijk 29 december in huis",
+      "levering_check": "2026-12-23"
     },
     {
       "brand": "PLAYMOBIL",
@@ -814,14 +822,15 @@
         "2026-12-19": 79.99,
         "2026-12-20": 79.99,
         "2026-12-21": 79.99,
-        "2026-12-22": 79.99
+        "2026-12-22": 79.99,
+        "2026-12-23": 79.99
       },
       "low_price": 79.99,
       "ph_ean": "4008789709004",
       "rating": 4.8,
-      "synced": "2026-12-22",
+      "synced": "2026-12-23",
       "levering": "7 dagen",
-      "levering_check": "2026-12-22"
+      "levering_check": "2026-12-23"
     }
   ],
   "guide": [

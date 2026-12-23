@@ -76,9 +76,9 @@
       "low_price": 68.95,
       "ph_ean": "8718861334708",
       "rating": 4.8,
-      "synced": "2026-12-22",
+      "synced": "2026-12-23",
       "levering": "",
-      "levering_check": "2026-12-22",
+      "levering_check": "2026-12-23",
       "prev_price": 72.95,
       "prev_date": "2026-12-16"
     },
@@ -123,14 +123,15 @@
         "2026-12-19": 76.05,
         "2026-12-20": 76.05,
         "2026-12-21": 76.05,
-        "2026-12-22": 76.05
+        "2026-12-22": 76.05,
+        "2026-12-23": 76.05
       },
       "low_price": 76.05,
       "ph_ean": "8717427575197",
       "rating": 5.0,
-      "synced": "2026-12-22",
+      "synced": "2026-12-23",
       "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22",
+      "levering_check": "2026-12-23",
       "prev_price": 78.75,
       "prev_date": "2026-12-16"
     },
@@ -175,14 +176,15 @@
         "2026-12-19": 79.0,
         "2026-12-20": 79.0,
         "2026-12-21": 79.0,
-        "2026-12-22": 79.0
+        "2026-12-22": 79.0,
+        "2026-12-23": 79.0
       },
       "low_price": 79.0,
       "ph_ean": "8718532571241",
       "rating": 4.7,
-      "synced": "2026-12-22",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22",
+      "synced": "2026-12-23",
+      "levering": "6 dagen",
+      "levering_check": "2026-12-23",
       "prev_price": 88.0,
       "prev_date": "2026-12-16"
     },
@@ -223,19 +225,20 @@
         "2026-12-19": 79.0,
         "2026-12-20": 79.0,
         "2026-12-21": 79.0,
-        "2026-12-22": 79.0
+        "2026-12-22": 79.0,
+        "2026-12-23": 79.0
       },
       "low_price": 79.0,
       "ph_ean": "8718861279764",
       "levering": "7 dagen",
-      "levering_check": "2026-12-22",
+      "levering_check": "2026-12-23",
       "rating": 4.0,
-      "synced": "2026-12-22"
+      "synced": "2026-12-23"
     },
     {
       "brand": "Everlands",
       "name": "Allison Pine 150 cm",
-      "price": 49.99,
+      "price": 53.14,
       "score": 8.6,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,3 van 5",
@@ -273,16 +276,17 @@
         "2026-12-19": 62.21,
         "2026-12-20": 58.97,
         "2026-12-21": 49.99,
-        "2026-12-22": 49.99
+        "2026-12-22": 49.99,
+        "2026-12-23": 53.14
       },
       "low_price": 49.99,
       "ph_ean": "8718532572057",
       "rating": 4.3,
-      "synced": "2026-12-22",
-      "prev_price": 58.97,
-      "prev_date": "2026-12-20",
-      "levering": "Uiterlijk 28 december in huis",
-      "levering_check": "2026-12-22"
+      "synced": "2026-12-23",
+      "prev_price": 49.99,
+      "prev_date": "2026-12-22",
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-23"
     },
     {
       "brand": "COSTWAY",
@@ -325,19 +329,20 @@
         "2026-12-19": 70.87,
         "2026-12-20": 70.87,
         "2026-12-21": 70.87,
-        "2026-12-22": 70.87
+        "2026-12-22": 70.87,
+        "2026-12-23": 70.87
       },
       "low_price": 70.87,
       "ph_ean": "0602226109422",
       "rating": 5.0,
-      "synced": "2026-12-22",
-      "levering": "Uiterlijk 24 december in huis",
-      "levering_check": "2026-12-22"
+      "synced": "2026-12-23",
+      "levering": "Uiterlijk 4 januari in huis",
+      "levering_check": "2026-12-23"
     },
     {
       "brand": "Aufun",
       "name": "Kunstkerstboom 150 cm met 180 LED en sneeuw",
-      "price": 50.99,
+      "price": 49.99,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,8 van 5",
@@ -372,16 +377,17 @@
         "2026-12-19": 49.99,
         "2026-12-20": 49.99,
         "2026-12-21": 50.99,
-        "2026-12-22": 50.99
+        "2026-12-22": 50.99,
+        "2026-12-23": 49.99
       },
       "low_price": 49.99,
       "ph_ean": "0785396531795",
-      "levering": "Uiterlijk 29 december in huis",
-      "levering_check": "2026-12-22",
+      "levering": "Uiterlijk 30 december in huis",
+      "levering_check": "2026-12-23",
       "rating": 4.8,
-      "synced": "2026-12-22",
-      "prev_price": 49.99,
-      "prev_date": "2026-12-20"
+      "synced": "2026-12-23",
+      "prev_price": 50.99,
+      "prev_date": "2026-12-22"
     },
     {
       "brand": "Premfy",
@@ -424,21 +430,22 @@
         "2026-12-19": 44.99,
         "2026-12-20": 44.99,
         "2026-12-21": 44.99,
-        "2026-12-22": 44.99
+        "2026-12-22": 44.99,
+        "2026-12-23": 44.99
       },
       "low_price": 44.99,
       "ph_ean": "8720387377046",
       "rating": 4.0,
-      "synced": "2026-12-22",
-      "levering": "6 dagen",
-      "levering_check": "2026-12-22",
+      "synced": "2026-12-23",
+      "levering": "7 dagen",
+      "levering_check": "2026-12-23",
       "prev_price": 46.99,
       "prev_date": "2026-12-13"
     },
     {
       "brand": "Blooming",
       "name": "Kunstkerstboom 150 cm",
-      "price": 32.49,
+      "price": 34.29,
       "score": 8.1,
       "label": null,
       "reviews": "bol-score 4,0 van 5",
@@ -476,16 +483,17 @@
         "2026-12-19": 30.49,
         "2026-12-20": 31.39,
         "2026-12-21": 31.39,
-        "2026-12-22": 32.49
+        "2026-12-22": 32.49,
+        "2026-12-23": 34.29
       },
       "low_price": 30.49,
       "ph_ean": "3560237287102",
       "rating": 4.0,
-      "synced": "2026-12-22",
+      "synced": "2026-12-23",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22",
-      "prev_price": 31.39,
-      "prev_date": "2026-12-21"
+      "levering_check": "2026-12-23",
+      "prev_price": 32.49,
+      "prev_date": "2026-12-22"
     },
     {
       "brand": "Black Box Trees",
@@ -528,14 +536,15 @@
         "2026-12-19": 28.99,
         "2026-12-20": 28.99,
         "2026-12-21": 28.99,
-        "2026-12-22": 27.99
+        "2026-12-22": 27.99,
+        "2026-12-23": 27.99
       },
       "low_price": 27.99,
       "ph_ean": "8718861279344",
       "rating": 4.1,
-      "synced": "2026-12-22",
+      "synced": "2026-12-23",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22",
+      "levering_check": "2026-12-23",
       "prev_price": 28.99,
       "prev_date": "2026-12-21"
     }

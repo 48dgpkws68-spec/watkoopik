@@ -88,16 +88,17 @@
         "2026-12-19": 255.95,
         "2026-12-20": 255.95,
         "2026-12-21": 255.95,
-        "2026-12-22": 255.95
+        "2026-12-22": 255.95,
+        "2026-12-23": 255.95
       },
       "low_price": 255.95,
       "ph_ean": "8718719723142",
       "rating": 4.8,
-      "synced": "2026-12-22",
+      "synced": "2026-12-23",
       "prev_price": 279.0,
       "prev_date": "2026-12-08",
       "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22"
+      "levering_check": "2026-12-23"
     },
     {
       "brand": "Ten Cate",
@@ -133,14 +134,15 @@
       "image": "https://media.s-bol.com/qzmy2zJzNgR3/r2B2Wrw/550x457.jpg",
       "ph": {
         "2026-12-21": 469.95,
-        "2026-12-22": 469.95
+        "2026-12-22": 469.95,
+        "2026-12-23": 469.95
       },
       "low_price": 469.95,
       "ph_ean": "8720289818463",
-      "levering": "Uiterlijk 30 december in huis",
-      "levering_check": "2026-12-22",
+      "levering": "Uiterlijk 31 december in huis",
+      "levering_check": "2026-12-23",
       "rating": 4.9,
-      "synced": "2026-12-22"
+      "synced": "2026-12-23"
     },
     {
       "brand": "Silently",
@@ -199,14 +201,15 @@
         "2026-12-19": 289.95,
         "2026-12-20": 289.95,
         "2026-12-21": 289.95,
-        "2026-12-22": 289.95
+        "2026-12-22": 289.95,
+        "2026-12-23": 289.95
       },
       "low_price": 289.95,
       "ph_ean": "8438476408211",
       "rating": 4.7,
-      "synced": "2026-12-22",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22"
+      "synced": "2026-12-23",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-23"
     },
     {
       "brand": "Ten Cate",
@@ -265,16 +268,17 @@
         "2026-12-19": 299.99,
         "2026-12-20": 299.99,
         "2026-12-21": 299.99,
-        "2026-12-22": 299.99
+        "2026-12-22": 299.99,
+        "2026-12-23": 299.99
       },
       "low_price": 249.99,
       "ph_ean": "8718719726396",
       "rating": 4.7,
-      "synced": "2026-12-22",
+      "synced": "2026-12-23",
       "prev_price": 249.99,
       "prev_date": "2026-12-14",
-      "levering": "Uiterlijk 30 december in huis",
-      "levering_check": "2026-12-22"
+      "levering": "Uiterlijk 31 december in huis",
+      "levering_check": "2026-12-23"
     },
     {
       "brand": "Terschellinger",
@@ -336,21 +340,22 @@
         "2026-12-19": 209.0,
         "2026-12-20": 209.0,
         "2026-12-21": 209.0,
-        "2026-12-22": 209.0
+        "2026-12-22": 209.0,
+        "2026-12-23": 209.0
       },
       "low_price": 169.0,
       "ph_ean": "8720256479413",
       "rating": 4.7,
-      "synced": "2026-12-22",
+      "synced": "2026-12-23",
       "prev_price": 169.0,
       "prev_date": "2026-12-13",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22"
+      "levering_check": "2026-12-23"
     },
     {
       "brand": "Texels Comfort",
       "name": "Luxe 4-Seizoenen Wollen Dekbed 200x220",
-      "price": 125.0,
+      "price": 130.29,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -407,21 +412,22 @@
         "2026-12-19": 134.0,
         "2026-12-20": 125.46,
         "2026-12-21": 125.0,
-        "2026-12-22": 125.0
+        "2026-12-22": 125.0,
+        "2026-12-23": 130.29
       },
       "low_price": 125.0,
       "ph_ean": "8721067012035",
       "rating": 5.0,
-      "synced": "2026-12-22",
-      "levering": "Uiterlijk 24 december in huis",
-      "levering_check": "2026-12-22",
-      "prev_price": 125.46,
-      "prev_date": "2026-12-20"
+      "synced": "2026-12-23",
+      "levering": "6 dagen",
+      "levering_check": "2026-12-23",
+      "prev_price": 125.0,
+      "prev_date": "2026-12-22"
     },
     {
       "brand": "Polydaun",
       "name": "Liv 4-Seizoenen Dekbed 200x220",
-      "price": 199.95,
+      "price": 198.25,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -478,16 +484,17 @@
         "2026-12-19": 199.37,
         "2026-12-20": 199.95,
         "2026-12-21": 199.95,
-        "2026-12-22": 199.95
+        "2026-12-22": 199.95,
+        "2026-12-23": 198.25
       },
-      "low_price": 199.05,
+      "low_price": 198.25,
       "ph_ean": "8717874010555",
       "rating": 4.7,
-      "synced": "2026-12-22",
-      "prev_price": 199.37,
-      "prev_date": "2026-12-19",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22"
+      "synced": "2026-12-23",
+      "prev_price": 199.95,
+      "prev_date": "2026-12-22",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-23"
     },
     {
       "brand": "Snoozing",
@@ -549,16 +556,17 @@
         "2026-12-19": 139.95,
         "2026-12-20": 139.95,
         "2026-12-21": 139.95,
-        "2026-12-22": 139.95
+        "2026-12-22": 139.95,
+        "2026-12-23": 139.95
       },
       "low_price": 119.0,
       "ph_ean": "8718801100219",
       "rating": 4.7,
-      "synced": "2026-12-22",
+      "synced": "2026-12-23",
       "prev_price": 119.0,
       "prev_date": "2026-12-01",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22"
+      "levering_check": "2026-12-23"
     },
     {
       "brand": "Fabiola",
@@ -620,16 +628,17 @@
         "2026-12-19": 149.0,
         "2026-12-20": 149.0,
         "2026-12-21": 149.0,
-        "2026-12-22": 149.0
+        "2026-12-22": 149.0,
+        "2026-12-23": 149.0
       },
       "low_price": 125.0,
       "ph_ean": "8720618169723",
       "rating": 4.7,
-      "synced": "2026-12-22",
+      "synced": "2026-12-23",
       "prev_price": 125.0,
       "prev_date": "2026-12-13",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22"
+      "levering_check": "2026-12-23"
     },
     {
       "brand": "Homescapes",
@@ -691,14 +700,15 @@
         "2026-12-19": 96.99,
         "2026-12-20": 96.99,
         "2026-12-21": 96.99,
-        "2026-12-22": 96.99
+        "2026-12-22": 96.99,
+        "2026-12-23": 96.99
       },
       "low_price": 96.99,
       "ph_ean": "5055967420939",
       "rating": 5.0,
-      "synced": "2026-12-22",
-      "levering": "Uiterlijk 28 december in huis",
-      "levering_check": "2026-12-22"
+      "synced": "2026-12-23",
+      "levering": "Uiterlijk 30 december in huis",
+      "levering_check": "2026-12-23"
     }
   ],
   "guide": [

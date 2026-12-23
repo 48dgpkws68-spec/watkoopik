@@ -58,14 +58,15 @@
         "2026-12-19": 169.0,
         "2026-12-20": 169.0,
         "2026-12-21": 169.0,
-        "2026-12-22": 169.0
+        "2026-12-22": 169.0,
+        "2026-12-23": 169.0
       },
       "low_price": 169.0,
       "ph_ean": "8720389001208",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22",
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-23",
       "rating": 4.2,
-      "synced": "2026-12-22"
+      "synced": "2026-12-23"
     },
     {
       "brand": "Braun",
@@ -102,21 +103,22 @@
         "2026-12-19": 265.0,
         "2026-12-20": 279.99,
         "2026-12-21": 265.0,
-        "2026-12-22": 265.0
+        "2026-12-22": 265.0,
+        "2026-12-23": 265.0
       },
       "low_price": 265.0,
       "ph_ean": "8021098001023",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22",
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-23",
       "rating": 4.5,
-      "synced": "2026-12-22",
+      "synced": "2026-12-23",
       "prev_price": 279.99,
       "prev_date": "2026-12-20"
     },
     {
       "brand": "Philips",
       "name": "PerfectCare 8000 PSG8300/30",
-      "price": 487.52,
+      "price": 497.27,
       "score": 8.9,
       "label": "Beste premium",
       "reviews": "bol-score 4,5 van 5",
@@ -149,21 +151,22 @@
         "2026-12-19": 408.0,
         "2026-12-20": 408.0,
         "2026-12-21": 408.0,
-        "2026-12-22": 487.52
+        "2026-12-22": 487.52,
+        "2026-12-23": 497.27
       },
       "low_price": 408.0,
       "ph_ean": "8720389066481",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22",
+      "levering_check": "2026-12-23",
       "rating": 4.5,
-      "synced": "2026-12-22",
-      "prev_price": 408.0,
-      "prev_date": "2026-12-21"
+      "synced": "2026-12-23",
+      "prev_price": 487.52,
+      "prev_date": "2026-12-22"
     },
     {
       "brand": "Braun",
       "name": "CareStyle 3 IS3257BK",
-      "price": 175.95,
+      "price": 178.95,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -195,16 +198,17 @@
         "2026-12-19": 174.95,
         "2026-12-20": 174.95,
         "2026-12-21": 174.95,
-        "2026-12-22": 175.95
+        "2026-12-22": 175.95,
+        "2026-12-23": 178.95
       },
       "low_price": 174.95,
       "ph_ean": "8021098005502",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22",
+      "levering_check": "2026-12-23",
       "rating": 4.6,
-      "synced": "2026-12-22",
-      "prev_price": 174.95,
-      "prev_date": "2026-12-21"
+      "synced": "2026-12-23",
+      "prev_price": 175.95,
+      "prev_date": "2026-12-22"
     },
     {
       "brand": "Tefal",
@@ -241,22 +245,23 @@
         "2026-12-19": 283.99,
         "2026-12-20": 283.99,
         "2026-12-21": 283.99,
-        "2026-12-22": 283.99
+        "2026-12-22": 283.99,
+        "2026-12-23": 283.99
       },
       "low_price": 283.99,
       "ph_ean": "3121040085134",
-      "levering": "Op voorraad. Voor 17:00 uur besteld, donderdag in huis",
-      "levering_check": "2026-12-22",
+      "levering": "6 dagen",
+      "levering_check": "2026-12-23",
       "rating": 4.4,
-      "synced": "2026-12-22"
+      "synced": "2026-12-23"
     },
     {
       "brand": "Tefal",
       "name": "Express Power SV8111",
-      "price": 146.03,
+      "price": 139.99,
       "score": 8.6,
       "label": null,
-      "reviews": "bol-score 4,6 van 5",
+      "reviews": "bol-score 4,7 van 5",
       "ean": "3121040086216",
       "oneliner": "Veel vermogen en een grote tank voor een middenklasseprijs.",
       "specs": {
@@ -285,21 +290,22 @@
         "2026-12-19": 144.36,
         "2026-12-20": 149.0,
         "2026-12-21": 149.0,
-        "2026-12-22": 146.03
+        "2026-12-22": 146.03,
+        "2026-12-23": 139.99
       },
-      "low_price": 143.31,
+      "low_price": 139.99,
       "ph_ean": "3121040086216",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22",
-      "rating": 4.6,
-      "synced": "2026-12-22",
-      "prev_price": 149.0,
-      "prev_date": "2026-12-21"
+      "levering_check": "2026-12-23",
+      "rating": 4.7,
+      "synced": "2026-12-23",
+      "prev_price": 146.03,
+      "prev_date": "2026-12-22"
     },
     {
       "brand": "Philips",
       "name": "PerfectCare Compact Essential GC6842/30",
-      "price": 147.16,
+      "price": 157.91,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -331,16 +337,17 @@
         "2026-12-19": 139.99,
         "2026-12-20": 139.99,
         "2026-12-21": 139.99,
-        "2026-12-22": 147.16
+        "2026-12-22": 147.16,
+        "2026-12-23": 157.91
       },
       "low_price": 139.99,
       "ph_ean": "8710103963226",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22",
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-23",
       "rating": 4.6,
-      "synced": "2026-12-22",
-      "prev_price": 139.99,
-      "prev_date": "2026-12-21"
+      "synced": "2026-12-23",
+      "prev_price": 147.16,
+      "prev_date": "2026-12-22"
     },
     {
       "brand": "Braun",
@@ -377,14 +384,15 @@
         "2026-12-19": 99.98,
         "2026-12-20": 99.98,
         "2026-12-21": 99.98,
-        "2026-12-22": 99.98
+        "2026-12-22": 99.98,
+        "2026-12-23": 99.98
       },
       "low_price": 99.98,
       "ph_ean": "8021098002792",
       "levering": "Op voorraad. Voor 14:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22",
+      "levering_check": "2026-12-23",
       "rating": 5.0,
-      "synced": "2026-12-22"
+      "synced": "2026-12-23"
     },
     {
       "brand": "Rowenta",
@@ -421,14 +429,15 @@
         "2026-12-19": 179.99,
         "2026-12-20": 179.0,
         "2026-12-21": 179.0,
-        "2026-12-22": 179.0
+        "2026-12-22": 179.0,
+        "2026-12-23": 179.0
       },
       "low_price": 179.0,
       "ph_ean": "3121040071342",
       "levering": "Op voorraad. Voor 14:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22",
+      "levering_check": "2026-12-23",
       "rating": 4.2,
-      "synced": "2026-12-22",
+      "synced": "2026-12-23",
       "prev_price": 179.99,
       "prev_date": "2026-12-19"
     },
@@ -468,14 +477,15 @@
         "2026-12-19": 88.9,
         "2026-12-20": 88.9,
         "2026-12-21": 88.9,
-        "2026-12-22": 77.0
+        "2026-12-22": 77.0,
+        "2026-12-23": 77.0
       },
       "low_price": 77.0,
       "ph_ean": "3121040079034",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22",
+      "levering_check": "2026-12-23",
       "rating": 3.8,
-      "synced": "2026-12-22",
+      "synced": "2026-12-23",
       "prev_price": 88.9,
       "prev_date": "2026-12-21"
     }

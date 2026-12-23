@@ -2,6 +2,30 @@
  "datum": "2026-12-23",
  "overtreders": [
   {
+   "slug": "beste-airfryer-onder-150-euro",
+   "grens": 150,
+   "plek": 4,
+   "product": "Cosori TurboBlaze Airfryer XXL 6 liter",
+   "prijs": 210.0,
+   "ean": "0810123671519",
+   "laagste_30d": 147.97,
+   "dagen_boven": 2,
+   "dagen_gemeten": 4,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-cadeau-voor-haar-onder-50-euro",
+   "grens": 50,
+   "plek": 2,
+   "product": "LEGO Botanicals Roze boeket 10342",
+   "prijs": 53.95,
+   "ean": "5702017812540",
+   "laagste_30d": 35.99,
+   "dagen_boven": 3,
+   "dagen_gemeten": 59,
+   "reden": "boven grens"
+  },
+  {
    "slug": "beste-cadeau-voor-hem-onder-25-euro",
    "grens": 25,
    "plek": 3,
@@ -9,8 +33,8 @@
    "prijs": 25.93,
    "ean": "0793661519881",
    "laagste_30d": 18.7,
-   "dagen_boven": 3,
-   "dagen_gemeten": 39,
+   "dagen_boven": 4,
+   "dagen_gemeten": 40,
    "reden": "boven grens"
   },
   {
@@ -21,8 +45,8 @@
    "prijs": 399.0,
    "ean": "8720726388405",
    "laagste_30d": 289.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 11,
+   "dagen_boven": 2,
+   "dagen_gemeten": 12,
    "reden": "boven grens"
   },
   {
@@ -33,32 +57,20 @@
    "prijs": 79.95,
    "ean": "8719326949451",
    "laagste_30d": 47.95,
-   "dagen_boven": 1,
-   "dagen_gemeten": 12,
-   "reden": "boven grens"
-  },
-  {
-   "slug": "beste-kunstkerstboom-180-cm-onder-200-euro",
-   "grens": 200,
-   "plek": 7,
-   "product": "Triumph Tree Sherwood Slim 185 cm",
-   "prijs": 206.1,
-   "ean": "8712799685918",
-   "laagste_30d": 82.95,
-   "dagen_boven": 4,
-   "dagen_gemeten": 7,
-   "reden": "boven grens"
-  },
-  {
-   "slug": "beste-kunstkerstboom-met-verlichting-150-cm-onder-50-euro",
-   "grens": 50,
-   "plek": 1,
-   "product": "Aufun Kunstkerstboom 150 cm met 180 LED en sneeuw",
-   "prijs": 50.99,
-   "ean": "0785396531795",
-   "laagste_30d": 45.12,
    "dagen_boven": 2,
-   "dagen_gemeten": 12,
+   "dagen_gemeten": 13,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-kunstkerstboom-met-verlichting-120-cm-onder-50-euro",
+   "grens": 50,
+   "plek": 3,
+   "product": "Black Box Trees Gerlos met verlichting 120 cm besneeuwd",
+   "prijs": 64.0,
+   "ean": "8720967812387",
+   "laagste_30d": 44.99,
+   "dagen_boven": 1,
+   "dagen_gemeten": 14,
    "reden": "boven grens"
   },
   {
@@ -69,8 +81,8 @@
    "prijs": 119.99,
    "ean": "5060596026346",
    "laagste_30d": 94.99,
-   "dagen_boven": 2,
-   "dagen_gemeten": 4,
+   "dagen_boven": 3,
+   "dagen_gemeten": 5,
    "reden": "boven grens"
   },
   {
@@ -81,8 +93,8 @@
    "prijs": 599.0,
    "ean": "8720726388382",
    "laagste_30d": 289.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 14,
+   "dagen_boven": 2,
+   "dagen_gemeten": 15,
    "reden": "boven grens"
   },
   {
@@ -90,23 +102,47 @@
    "grens": 200,
    "plek": 9,
    "product": "Motorola moto g06 power 4/256GB Tapestry",
-   "prijs": 200.99,
+   "prijs": 220.0,
    "ean": "0840493605302",
    "laagste_30d": 180.0,
-   "dagen_boven": 4,
-   "dagen_gemeten": 11,
+   "dagen_boven": 5,
+   "dagen_gemeten": 12,
    "reden": "boven grens"
   },
   {
-   "slug": "beste-tv-onder-1500-euro",
-   "grens": 1500,
-   "plek": 4,
-   "product": "LG C5 OLED65C54LA",
-   "prijs": 1549.0,
-   "ean": "8806096362426",
-   "laagste_30d": 1342.0,
+   "slug": "beste-videodeurbel-onder-50-euro",
+   "grens": 50,
+   "plek": 5,
+   "product": "Calex Video Deurbel 2K bedraad met gong",
+   "prijs": 51.0,
+   "ean": "8712879164890",
+   "laagste_30d": 45.8,
+   "dagen_boven": 2,
+   "dagen_gemeten": 31,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-videodeurbel-onder-50-euro",
+   "grens": 50,
+   "plek": 10,
+   "product": "Nedis SmartLife Video Deurbel Full HD 1080p",
+   "prijs": 50.89,
+   "ean": "5412810470006",
+   "laagste_30d": 44.99,
    "dagen_boven": 1,
-   "dagen_gemeten": 6,
+   "dagen_gemeten": 9,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-warmtepompdroger-onder-600-euro",
+   "grens": 600,
+   "plek": 4,
+   "product": "Samsung DV9UDG52A0AHEN",
+   "prijs": 638.0,
+   "ean": "8806097064763",
+   "laagste_30d": 577.99,
+   "dagen_boven": 2,
+   "dagen_gemeten": 21,
    "reden": "boven grens"
   }
  ]

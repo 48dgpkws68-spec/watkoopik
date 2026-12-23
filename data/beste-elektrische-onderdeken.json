@@ -57,14 +57,15 @@
       "ph": {
         "2026-12-20": 73.98,
         "2026-12-21": 73.98,
-        "2026-12-22": 73.98
+        "2026-12-22": 73.98,
+        "2026-12-23": 73.98
       },
       "low_price": 73.98,
       "ph_ean": "8721161762386",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22",
+      "levering": "Op voorraad. Voor 16:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-23",
       "rating": 4.6,
-      "synced": "2026-12-22"
+      "synced": "2026-12-23"
     },
     {
       "brand": "CoolHome",
@@ -100,14 +101,15 @@
       "ph": {
         "2026-12-20": 57.0,
         "2026-12-21": 57.0,
-        "2026-12-22": 57.0
+        "2026-12-22": 57.0,
+        "2026-12-23": 57.0
       },
       "low_price": 57.0,
       "ph_ean": "8720828479353",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22",
+      "levering_check": "2026-12-23",
       "rating": 4.6,
-      "synced": "2026-12-22"
+      "synced": "2026-12-23"
     },
     {
       "brand": "Comfeur",
@@ -143,14 +145,15 @@
       "ph": {
         "2026-12-20": 109.98,
         "2026-12-21": 109.98,
-        "2026-12-22": 101.73
+        "2026-12-22": 101.73,
+        "2026-12-23": 101.73
       },
       "low_price": 101.73,
       "ph_ean": "8721161762737",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22",
+      "levering": "Op voorraad. Voor 16:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-23",
       "rating": 4.5,
-      "synced": "2026-12-22",
+      "synced": "2026-12-23",
       "prev_price": 109.98,
       "prev_date": "2026-12-21"
     },
@@ -188,21 +191,22 @@
       "ph": {
         "2026-12-20": 54.95,
         "2026-12-21": 59.95,
-        "2026-12-22": 59.95
+        "2026-12-22": 59.95,
+        "2026-12-23": 59.95
       },
       "low_price": 54.95,
       "ph_ean": "8720929479429",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-23",
       "rating": 4.2,
-      "synced": "2026-12-22",
+      "synced": "2026-12-23",
       "prev_price": 54.95,
       "prev_date": "2026-12-20"
     },
     {
       "brand": "Inventum",
       "name": "HN1312V elektrische onderdeken 150 x 80 cm met voetzone",
-      "price": 63.95,
+      "price": 65.08,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -233,16 +237,17 @@
       "ph": {
         "2026-12-20": 60.0,
         "2026-12-21": 60.0,
-        "2026-12-22": 63.95
+        "2026-12-22": 63.95,
+        "2026-12-23": 65.08
       },
       "low_price": 60.0,
       "ph_ean": "8712876020885",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22",
+      "levering_check": "2026-12-23",
       "rating": 4.3,
-      "synced": "2026-12-22",
-      "prev_price": 60.0,
-      "prev_date": "2026-12-21"
+      "synced": "2026-12-23",
+      "prev_price": 63.95,
+      "prev_date": "2026-12-22"
     },
     {
       "brand": "Comfeur",
@@ -278,14 +283,15 @@
       "ph": {
         "2026-12-20": 55.48,
         "2026-12-21": 55.48,
-        "2026-12-22": 55.48
+        "2026-12-22": 55.48,
+        "2026-12-23": 55.48
       },
       "low_price": 55.48,
       "ph_ean": "8721161762379",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22",
+      "levering_check": "2026-12-23",
       "rating": 4.5,
-      "synced": "2026-12-22"
+      "synced": "2026-12-23"
     },
     {
       "brand": "CoolHome",
@@ -321,19 +327,20 @@
       "ph": {
         "2026-12-20": 77.0,
         "2026-12-21": 77.0,
-        "2026-12-22": 77.0
+        "2026-12-22": 77.0,
+        "2026-12-23": 77.0
       },
       "low_price": 77.0,
       "ph_ean": "8720828479360",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22",
+      "levering_check": "2026-12-23",
       "rating": 4.6,
-      "synced": "2026-12-22"
+      "synced": "2026-12-23"
     },
     {
       "brand": "medisana",
       "name": "HU 676 kingsize warmteonderdeken 2-persoons",
-      "price": 60.95,
+      "price": 63.95,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -364,16 +371,17 @@
       "ph": {
         "2026-12-20": 63.95,
         "2026-12-21": 63.95,
-        "2026-12-22": 60.95
+        "2026-12-22": 60.95,
+        "2026-12-23": 63.95
       },
       "low_price": 60.95,
       "ph_ean": "4015588612305",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22",
+      "levering": "Uiterlijk 30 december in huis",
+      "levering_check": "2026-12-23",
       "rating": 4.5,
-      "synced": "2026-12-22",
-      "prev_price": 63.95,
-      "prev_date": "2026-12-21"
+      "synced": "2026-12-23",
+      "prev_price": 60.95,
+      "prev_date": "2026-12-22"
     },
     {
       "brand": "Inventum",
@@ -409,14 +417,15 @@
       "ph": {
         "2026-12-20": 42.35,
         "2026-12-21": 42.35,
-        "2026-12-22": 42.35
+        "2026-12-22": 42.35,
+        "2026-12-23": 42.35
       },
       "low_price": 42.35,
       "ph_ean": "8712876020762",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22",
+      "levering_check": "2026-12-23",
       "rating": 4.5,
-      "synced": "2026-12-22"
+      "synced": "2026-12-23"
     },
     {
       "brand": "Tristar",
@@ -451,14 +460,16 @@
       "image": "https://media.s-bol.com/n8YVpGGJnPKW/1rg9p0m/550x329.jpg",
       "ph": {
         "2026-12-20": 23.99,
-        "2026-12-21": 23.99
+        "2026-12-21": 23.99,
+        "2026-12-22": 23.99,
+        "2026-12-23": 23.99
       },
       "low_price": 23.99,
       "ph_ean": "5411519016515",
-      "levering": "",
-      "levering_check": "2026-12-22",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-23",
       "rating": 4.2,
-      "synced": "2026-12-22"
+      "synced": "2026-12-23"
     }
   ],
   "guide": [

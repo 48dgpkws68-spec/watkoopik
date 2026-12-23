@@ -93,14 +93,15 @@
         "2026-12-19": 275.0,
         "2026-12-20": 275.0,
         "2026-12-21": 275.0,
-        "2026-12-22": 319.0
+        "2026-12-22": 319.0,
+        "2026-12-23": 319.0
       },
       "low_price": 239.0,
-      "synced": "2026-12-22",
+      "synced": "2026-12-23",
       "prev_price": 275.0,
       "prev_date": "2026-12-21",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22"
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-23"
     },
     {
       "brand": "Coway",
@@ -133,9 +134,8 @@
       "bol_title": "Coway Mighty Luchtreiniger – Voor ruimtes tot 109 m² – HEPA + Koolstoffilter – CADR 421 m³/u – Luchtkwaliteit Indicator – Tegen Hooikoorts, Allergie, Huisstofmijt, Stof & Pollen – Air Purifier - Wit",
       "url": "https://www.bol.com/nl/nl/p/coway-ap-1512hh-mighty-luchtreiniger-met-greenhepa-technologie-wit/9300000076392613/",
       "image": "https://media.s-bol.com/JjO31qnrA6go/rAGv8B/550x701.jpg",
-      "synced": "2026-12-22",
+      "synced": "2026-12-23",
       "ph": {
-        "2026-10-23": 199.99,
         "2026-10-24": 199.99,
         "2026-10-25": 199.99,
         "2026-10-26": 239.99,
@@ -193,7 +193,8 @@
         "2026-12-19": 169.99,
         "2026-12-20": 169.99,
         "2026-12-21": 239.99,
-        "2026-12-22": 239.99
+        "2026-12-22": 239.99,
+        "2026-12-23": 239.99
       },
       "low_price": 159.99,
       "prev_price": 169.99,
@@ -201,12 +202,12 @@
       "ph_ean": "8809239758742",
       "rating": 4.7,
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22"
+      "levering_check": "2026-12-23"
     },
     {
       "brand": "Duux",
       "name": "Bright 2",
-      "price": 149.0,
+      "price": 154.0,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -266,15 +267,16 @@
         "2026-12-19": 154.0,
         "2026-12-20": 154.0,
         "2026-12-21": 154.0,
-        "2026-12-22": 149.0
+        "2026-12-22": 149.0,
+        "2026-12-23": 154.0
       },
       "low_price": 132.99,
       "ph_ean": "8716164992243",
-      "synced": "2026-12-22",
-      "prev_price": 154.0,
-      "prev_date": "2026-12-21",
+      "synced": "2026-12-23",
+      "prev_price": 149.0,
+      "prev_date": "2026-12-22",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22"
+      "levering_check": "2026-12-23"
     },
     {
       "brand": "Philips",
@@ -319,14 +321,15 @@
         "2026-12-19": 293.0,
         "2026-12-20": 293.0,
         "2026-12-21": 293.0,
-        "2026-12-22": 293.0
+        "2026-12-22": 293.0,
+        "2026-12-23": 293.0
       },
       "low_price": 293.0,
       "ph_ean": "8720389039270",
       "rating": 4.4,
-      "synced": "2026-12-22",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22",
+      "synced": "2026-12-23",
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-23",
       "prev_price": 303.0,
       "prev_date": "2026-12-16"
     },
@@ -394,20 +397,21 @@
         "2026-12-19": 359.99,
         "2026-12-20": 359.99,
         "2026-12-21": 499.99,
-        "2026-12-22": 499.99
+        "2026-12-22": 499.99,
+        "2026-12-23": 499.99
       },
       "low_price": 349.99,
       "ph_ean": "8809825509604",
-      "synced": "2026-12-22",
+      "synced": "2026-12-23",
       "prev_price": 359.99,
       "prev_date": "2026-12-20",
-      "levering": "Uiterlijk 24 december in huis",
-      "levering_check": "2026-12-22"
+      "levering": "Uiterlijk 28 december in huis",
+      "levering_check": "2026-12-23"
     },
     {
       "brand": "Philips",
       "name": "PureProtect 700 Series AC0721/13",
-      "price": 90.9,
+      "price": 90.2,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,4 van 5",
@@ -467,21 +471,22 @@
         "2026-12-19": 90.9,
         "2026-12-20": 90.9,
         "2026-12-21": 90.9,
-        "2026-12-22": 90.9
+        "2026-12-22": 90.9,
+        "2026-12-23": 90.2
       },
-      "low_price": 90.4,
+      "low_price": 90.2,
       "ph_ean": "8720389081132",
       "rating": 4.4,
-      "synced": "2026-12-22",
-      "prev_price": 90.99,
-      "prev_date": "2026-12-16",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22"
+      "synced": "2026-12-23",
+      "prev_price": 90.9,
+      "prev_date": "2026-12-22",
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-23"
     },
     {
       "brand": "Xiaomi",
       "name": "Smart Air Purifier 4 Lite",
-      "price": 137.21,
+      "price": 138.47,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -509,9 +514,8 @@
       "bol_title": "Xiaomi Smart Air Purifier 4 Lite | Slimme luchtreiniger | 360 m³/u CADR | 25–43 m² | 3-in-1 filter | App-bediening",
       "url": "https://www.bol.com/nl/nl/p/xiaomi-smart-air-purifier-4-lite-2-m-61-db-33-w-wit/9300000079280420/",
       "image": "https://media.s-bol.com/0Q9QVz3qXzj5/r8Zo2lw/381x840.jpg",
-      "synced": "2026-12-22",
+      "synced": "2026-12-23",
       "ph": {
-        "2026-10-23": 137.69,
         "2026-10-24": 137.69,
         "2026-10-25": 137.69,
         "2026-10-26": 137.69,
@@ -569,15 +573,16 @@
         "2026-12-19": 129.0,
         "2026-12-20": 137.21,
         "2026-12-21": 137.21,
-        "2026-12-22": 137.21
+        "2026-12-22": 137.21,
+        "2026-12-23": 138.47
       },
       "low_price": 129.0,
-      "prev_price": 129.0,
-      "prev_date": "2026-12-19",
+      "prev_price": 137.21,
+      "prev_date": "2026-12-22",
       "ph_ean": "6934177751158",
       "rating": 4.3,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22"
+      "levering_check": "2026-12-23"
     },
     {
       "brand": "Levoit",
@@ -610,9 +615,8 @@
       "bol_title": "Levoit Core 200s Smart True HEPA Air Purifier - Luchtreiniger",
       "url": "https://www.bol.com/nl/nl/p/levoit-core-200s-smart-true-hepa-air-purifier-luchtreiniger/9300000052333150/",
       "image": "https://media.s-bol.com/N4J9DWr4nv78/79AypQA/523x840.jpg",
-      "synced": "2026-12-22",
+      "synced": "2026-12-23",
       "ph": {
-        "2026-10-23": 109.99,
         "2026-10-24": 109.99,
         "2026-10-25": 109.99,
         "2026-10-26": 109.99,
@@ -670,20 +674,21 @@
         "2026-12-19": 107.49,
         "2026-12-20": 107.49,
         "2026-12-21": 107.49,
-        "2026-12-22": 107.49
+        "2026-12-22": 107.49,
+        "2026-12-23": 107.49
       },
       "low_price": 107.0,
       "prev_price": 107.0,
       "prev_date": "2026-12-13",
       "ph_ean": "0810043372190",
       "rating": 5.0,
-      "levering": "Op voorraad. Voor 15:00 uur besteld, donderdag in huis",
-      "levering_check": "2026-12-22"
+      "levering": "6 dagen",
+      "levering_check": "2026-12-23"
     },
     {
       "brand": "Xiaomi",
       "name": "Smart Air Purifier 4 Compact",
-      "price": 96.12,
+      "price": 96.06,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -711,9 +716,8 @@
       "bol_title": "Xiaomi Smart Air Purifier 4 Compact | Luchtreiniger | 230 m³/u CADR | 16 tot 27 m² | App bediening | Automatische modus | Stil en compact",
       "url": "https://www.bol.com/nl/nl/p/xiaomi-mi-luchtreiniger-4-compact-wit/9300000126727304/",
       "image": "https://media.s-bol.com/JmMDQrOY9ZEJ/kZ0l9QJ/550x550.jpg",
-      "synced": "2026-12-22",
+      "synced": "2026-12-23",
       "ph": {
-        "2026-10-23": 89.99,
         "2026-10-24": 99.95,
         "2026-10-25": 99.95,
         "2026-10-26": 99.95,
@@ -771,15 +775,16 @@
         "2026-12-19": 95.73,
         "2026-12-20": 95.73,
         "2026-12-21": 95.73,
-        "2026-12-22": 96.12
+        "2026-12-22": 96.12,
+        "2026-12-23": 96.06
       },
       "low_price": 74.99,
-      "prev_price": 95.73,
-      "prev_date": "2026-12-21",
+      "prev_price": 96.12,
+      "prev_date": "2026-12-22",
       "ph_ean": "6934177775345",
       "rating": 5.0,
-      "levering": "Uiterlijk 30 december in huis",
-      "levering_check": "2026-12-22"
+      "levering": "Uiterlijk 31 december in huis",
+      "levering_check": "2026-12-23"
     },
     {
       "brand": "Rolfstone",
@@ -812,9 +817,8 @@
       "bol_title": "Rolfstone Air Balance Luchtreiniger – HEPA 13 + koolstoffilter – CADR 160 m³/u – Voor ruimtes tot 34 m² – Vermindert stof en pollen – 3 standen + slaapstand + automatische stand – Luchtkwaliteitsindicator",
       "url": "https://www.bol.com/nl/nl/p/rolfstone-air-balance-luchtreiniger-air-purifier-met-vervangbaar-hepa-13-filter-koolstoffilter-werkt-tegen-huisstofmijt-hooikoorts-allergie-stof-cadr-160m3-h-3-standen-slaapstand-en-automatische-stand-luchtkwaliteit-indicator/9300000036181413/",
       "image": "https://media.s-bol.com/R0PXyyNwN4W0/owK1qX/550x675.jpg",
-      "synced": "2026-12-22",
+      "synced": "2026-12-23",
       "ph": {
-        "2026-10-23": 119.0,
         "2026-10-24": 119.0,
         "2026-10-25": 119.0,
         "2026-10-26": 119.0,
@@ -872,15 +876,16 @@
         "2026-12-19": 119.0,
         "2026-12-20": 119.0,
         "2026-12-21": 119.0,
-        "2026-12-22": 119.0
+        "2026-12-22": 119.0,
+        "2026-12-23": 119.0
       },
       "low_price": 104.0,
       "ph_ean": "8719326139074",
       "prev_price": 104.0,
       "prev_date": "2026-11-30",
       "rating": 4.5,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22"
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-23"
     }
   ],
   "guide": [

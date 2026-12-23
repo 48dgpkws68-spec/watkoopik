@@ -56,14 +56,15 @@
       "ph": {
         "2026-12-20": 115.0,
         "2026-12-21": 115.0,
-        "2026-12-22": 115.0
+        "2026-12-22": 115.0,
+        "2026-12-23": 115.0
       },
       "low_price": 115.0,
       "ph_ean": "0622356322690",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22",
+      "levering_check": "2026-12-23",
       "rating": 4.7,
-      "synced": "2026-12-22"
+      "synced": "2026-12-23"
     },
     {
       "brand": "Philips",
@@ -99,20 +100,21 @@
       "image": "https://media.s-bol.com/75Kgoxo2N7O8/voM4pOM/550x320.jpg",
       "ph": {
         "2026-12-21": 129.0,
-        "2026-12-22": 129.0
+        "2026-12-22": 129.0,
+        "2026-12-23": 129.0
       },
       "low_price": 119.0,
       "ph_ean": "8720389033018",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22",
-      "synced": "2026-12-22",
+      "levering_check": "2026-12-23",
+      "synced": "2026-12-23",
       "prev_price": 119.0,
       "prev_date": "2026-12-21"
     },
     {
       "brand": "Tefal",
       "name": "Easy Fry Infrared EY832H 7 liter",
-      "price": 119.49,
+      "price": 136.0,
       "score": 9.0,
       "label": null,
       "reviews": "bol-score 4,8 van 5",
@@ -143,21 +145,22 @@
       "ph": {
         "2026-12-20": 120.52,
         "2026-12-21": 119.49,
-        "2026-12-22": 119.49
+        "2026-12-22": 119.49,
+        "2026-12-23": 136.0
       },
       "low_price": 119.49,
       "ph_ean": "3045387299248",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22",
+      "levering_check": "2026-12-23",
       "rating": 4.8,
-      "synced": "2026-12-22",
-      "prev_price": 120.52,
-      "prev_date": "2026-12-21"
+      "synced": "2026-12-23",
+      "prev_price": 119.49,
+      "prev_date": "2026-12-22"
     },
     {
       "brand": "Cosori",
       "name": "TurboBlaze Airfryer XXL 6 liter",
-      "price": 147.97,
+      "price": 210.0,
       "score": 9.1,
       "label": "Beste premium",
       "reviews": "bol-score 4,5 van 5",
@@ -188,21 +191,22 @@
       "ph": {
         "2026-12-20": 210.0,
         "2026-12-21": 147.97,
-        "2026-12-22": 147.97
+        "2026-12-22": 147.97,
+        "2026-12-23": 210.0
       },
       "low_price": 145.77,
       "ph_ean": "0810123671519",
       "levering": "1 - 2 weken",
-      "levering_check": "2026-12-22",
+      "levering_check": "2026-12-23",
       "rating": 4.5,
-      "synced": "2026-12-22",
-      "prev_price": 210.0,
-      "prev_date": "2026-12-21"
+      "synced": "2026-12-23",
+      "prev_price": 147.97,
+      "prev_date": "2026-12-22"
     },
     {
       "brand": "Tefal",
       "name": "Easy Fry Mega Compact EY8618 7,5 liter",
-      "price": 110.0,
+      "price": 129.99,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 4,8 van 5",
@@ -233,14 +237,17 @@
       "ph": {
         "2026-12-20": 110.0,
         "2026-12-21": 110.0,
-        "2026-12-22": 110.0
+        "2026-12-22": 110.0,
+        "2026-12-23": 129.99
       },
       "low_price": 110.0,
       "ph_ean": "3045380406018",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22",
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-23",
       "rating": 4.8,
-      "synced": "2026-12-22"
+      "synced": "2026-12-23",
+      "prev_price": 110.0,
+      "prev_date": "2026-12-22"
     },
     {
       "brand": "Ninja",
@@ -276,21 +283,22 @@
       "ph": {
         "2026-12-20": 119.0,
         "2026-12-21": 118.0,
-        "2026-12-22": 118.0
+        "2026-12-22": 118.0,
+        "2026-12-23": 118.0
       },
       "low_price": 118.0,
       "ph_ean": "0622356424059",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22",
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-23",
       "rating": 4.6,
-      "synced": "2026-12-22",
+      "synced": "2026-12-23",
       "prev_price": 119.0,
       "prev_date": "2026-12-20"
     },
     {
       "brand": "Cosori",
       "name": "Dual Basket Airfryer XXL 8,5 liter",
-      "price": 132.99,
+      "price": 121.99,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -321,21 +329,22 @@
       "ph": {
         "2026-12-20": 137.99,
         "2026-12-21": 132.99,
-        "2026-12-22": 132.99
+        "2026-12-22": 132.99,
+        "2026-12-23": 121.99
       },
-      "low_price": 132.99,
+      "low_price": 121.99,
       "ph_ean": "0810123671731",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-23",
       "rating": 4.5,
-      "synced": "2026-12-22",
-      "prev_price": 139.99,
-      "prev_date": "2026-12-21"
+      "synced": "2026-12-23",
+      "prev_price": 132.99,
+      "prev_date": "2026-12-22"
     },
     {
       "brand": "Philips",
       "name": "1000 Series Dual Basket Airfryer NA150/00 7,1 liter",
-      "price": 129.0,
+      "price": 109.0,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -366,16 +375,17 @@
       "ph": {
         "2026-12-20": 129.0,
         "2026-12-21": 117.49,
-        "2026-12-22": 129.0
+        "2026-12-22": 129.0,
+        "2026-12-23": 109.0
       },
       "low_price": 109.0,
       "ph_ean": "8720389052989",
-      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-23",
       "rating": 4.6,
-      "synced": "2026-12-22",
-      "prev_price": 117.49,
-      "prev_date": "2026-12-21"
+      "synced": "2026-12-23",
+      "prev_price": 129.0,
+      "prev_date": "2026-12-22"
     },
     {
       "brand": "Tefal",
@@ -411,14 +421,15 @@
       "ph": {
         "2026-12-20": 106.0,
         "2026-12-21": 106.0,
-        "2026-12-22": 106.0
+        "2026-12-22": 106.0,
+        "2026-12-23": 106.0
       },
       "low_price": 106.0,
       "ph_ean": "3045380026797",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22",
+      "levering_check": "2026-12-23",
       "rating": 4.7,
-      "synced": "2026-12-22",
+      "synced": "2026-12-23",
       "prev_price": 110.0,
       "prev_date": "2026-12-20"
     },
@@ -456,14 +467,15 @@
       "ph": {
         "2026-12-20": 99.99,
         "2026-12-21": 99.99,
-        "2026-12-22": 99.99
+        "2026-12-22": 99.99,
+        "2026-12-23": 99.99
       },
       "low_price": 99.99,
       "ph_ean": "0810043370073",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22",
+      "levering_check": "2026-12-23",
       "rating": 5.0,
-      "synced": "2026-12-22"
+      "synced": "2026-12-23"
     }
   ],
   "guide": [

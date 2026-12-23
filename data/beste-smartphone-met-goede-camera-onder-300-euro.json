@@ -85,7 +85,7 @@
     {
       "brand": "Xiaomi",
       "name": "Redmi Note 17 Pro 5G 6/256GB",
-      "price": 275.93,
+      "price": 272.0,
       "score": 8.9,
       "label": "Beste keuze",
       "reviews": "bol-score 5,0 van 5",
@@ -137,16 +137,17 @@
         "2026-12-19": 271.99,
         "2026-12-20": 274.79,
         "2026-12-21": 273.99,
-        "2026-12-22": 275.93
+        "2026-12-22": 275.93,
+        "2026-12-23": 272.0
       },
       "low_price": 259.0,
       "ph_ean": "6939093009383",
       "rating": 5.0,
-      "synced": "2026-12-22",
-      "prev_price": 273.99,
-      "prev_date": "2026-12-21",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22"
+      "synced": "2026-12-23",
+      "prev_price": 275.93,
+      "prev_date": "2026-12-22",
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-23"
     },
     {
       "brand": "Motorola",
@@ -196,21 +197,22 @@
         "2026-12-19": 259.95,
         "2026-12-20": 259.95,
         "2026-12-21": 259.95,
-        "2026-12-22": 259.95
+        "2026-12-22": 259.95,
+        "2026-12-23": 259.95
       },
       "low_price": 259.95,
-      "synced": "2026-12-22",
+      "synced": "2026-12-23",
       "rating": 4.7,
       "reviews": "bol-score 4,7 van 5",
       "search": "Motorola moto g84 5G 256GB",
       "score": 8.6,
       "levering": "1 - 2 weken",
-      "levering_check": "2026-12-22"
+      "levering_check": "2026-12-23"
     },
     {
       "brand": "Motorola",
       "name": "moto g86 5G 8/256GB",
-      "price": 299.0,
+      "price": 289.9,
       "score": 8.5,
       "label": "Beste premium",
       "ean": "0840023294891",
@@ -265,16 +267,17 @@
         "2026-12-19": 291.53,
         "2026-12-20": 291.53,
         "2026-12-21": 299.0,
-        "2026-12-22": 299.0
+        "2026-12-22": 299.0,
+        "2026-12-23": 289.9
       },
-      "low_price": 291.53,
+      "low_price": 289.9,
       "ph_ean": "0840023294891",
       "rating": 4.5,
-      "synced": "2026-12-22",
-      "prev_price": 291.53,
-      "prev_date": "2026-12-21",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22"
+      "synced": "2026-12-23",
+      "prev_price": 299.0,
+      "prev_date": "2026-12-22",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-23"
     },
     {
       "brand": "Samsung",
@@ -322,16 +325,17 @@
         "2026-12-19": 265.0,
         "2026-12-20": 312.0,
         "2026-12-21": 295.19,
-        "2026-12-22": 295.19
+        "2026-12-22": 295.19,
+        "2026-12-23": 295.19
       },
       "low_price": 265.0,
       "ph_ean": "8806099353476",
       "rating": 4.7,
-      "synced": "2026-12-22",
+      "synced": "2026-12-23",
       "prev_price": 312.0,
       "prev_date": "2026-12-21",
       "levering": "Op voorraad. Voor 14:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22"
+      "levering_check": "2026-12-23"
     },
     {
       "brand": "Nothing",
@@ -371,9 +375,9 @@
       },
       "low_price": 279.0,
       "ph_ean": "6974434227538",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22",
-      "synced": "2026-12-22"
+      "levering": "",
+      "levering_check": "2026-12-23",
+      "synced": "2026-12-23"
     },
     {
       "brand": "Motorola",
@@ -418,14 +422,15 @@
         "2026-12-19": 289.0,
         "2026-12-20": 289.0,
         "2026-12-21": 289.0,
-        "2026-12-22": 289.0
+        "2026-12-22": 289.0,
+        "2026-12-23": 289.0
       },
       "low_price": 274.0,
       "ph_ean": "0840493617206",
       "rating": 4.6,
-      "synced": "2026-12-22",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22",
+      "synced": "2026-12-23",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-23",
       "prev_price": 299.0,
       "prev_date": "2026-12-18"
     },
@@ -471,19 +476,20 @@
         "2026-12-19": 259.0,
         "2026-12-20": 259.0,
         "2026-12-21": 259.0,
-        "2026-12-22": 259.0
+        "2026-12-22": 259.0,
+        "2026-12-23": 259.0
       },
       "low_price": 259.0,
       "ph_ean": "0840023292156",
       "rating": 4.5,
-      "synced": "2026-12-22",
+      "synced": "2026-12-23",
       "levering": "Op voorraad. Voor 21:30 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22"
+      "levering_check": "2026-12-23"
     },
     {
       "brand": "Samsung",
       "name": "Galaxy A17 5G 128GB",
-      "price": 219.0,
+      "price": 236.99,
       "score": 8.0,
       "label": "Beste prijs-kwaliteit",
       "oneliner": "Goedkoopste optie met OIS: 50 MP voor 199 euro.",
@@ -509,7 +515,7 @@
       "text": "De Samsung Galaxy A17 5G kost vandaag 199 euro bij bol en is de goedkoopste telefoon in deze lijst. De hoofdcamera heeft 50 megapixel met optische beeldstabilisatie. Daarmee is hij het goedkoopste toestel hier dat in de avond en bij video uit de hand stil blijft. Verder zitten er een groothoek van 5 megapixel en een macrocamera van 2 megapixel op. De selfiecamera heeft 13 megapixel. Bij de sensor noemt bol 1 inch, dat klopt niet voor een telefoon van deze prijs. Wij noemen daarom geen formaat.\n\nHet Super AMOLED-scherm van 6,7 inch ververst op 90 Hz. Er zit 4 GB werkgeheugen in met 128 GB opslag, uit te breiden met een microSD-kaart. Notebookcheck noemt het werkgeheugen en de snelheid als minpunten. Samsung noemt bij bol 6 jaar beveiligingsupdates. Hij staat hier in plaats van de Honor 200 Lite, die bol op 30 november alleen nog voor 399,95 euro verkocht. De bol-score is 4,0 van 5.",
       "search": "Samsung Galaxy A17 5G 128GB",
       "ean": "8806097640240",
-      "reviews": "bol-score 4,0 van 5",
+      "reviews": "bol-score 4,3 van 5",
       "bol_title": "Samsung Galaxy A17 5G - 128GB - Blauw",
       "url": "https://www.bol.com/nl/nl/p/smartphone-samsung-galaxy-a17-5g-6-7-octa-core-4-gb-ram-128-gb-blauw/9300000330770283/",
       "image": "https://media.s-bol.com/ZJLJqAzj05k6/KZjkV48/550x664.jpg",
@@ -520,16 +526,17 @@
         "2026-12-19": 204.99,
         "2026-12-20": 218.0,
         "2026-12-21": 218.0,
-        "2026-12-22": 219.0
+        "2026-12-22": 219.0,
+        "2026-12-23": 236.99
       },
       "low_price": 204.99,
       "ph_ean": "8806097640240",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22",
-      "rating": 4.0,
-      "synced": "2026-12-22",
-      "prev_price": 218.0,
-      "prev_date": "2026-12-21"
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-23",
+      "rating": 4.3,
+      "synced": "2026-12-23",
+      "prev_price": 219.0,
+      "prev_date": "2026-12-22"
     },
     {
       "brand": "Honor",
@@ -596,15 +603,16 @@
         "2026-12-19": 299.0,
         "2026-12-20": 299.0,
         "2026-12-21": 299.0,
-        "2026-12-22": 299.0
+        "2026-12-22": 299.0,
+        "2026-12-23": 299.0
       },
       "low_price": 262.28,
       "ph_ean": "6936520891986",
-      "synced": "2026-12-22",
+      "synced": "2026-12-23",
       "prev_price": 289.0,
       "prev_date": "2026-12-03",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22"
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-23"
     },
     {
       "brand": "Xiaomi",
@@ -653,14 +661,15 @@
         "2026-12-19": 183.3,
         "2026-12-20": 182.99,
         "2026-12-21": 196.89,
-        "2026-12-22": 196.89
+        "2026-12-22": 196.89,
+        "2026-12-23": 196.89
       },
       "low_price": 182.99,
       "ph_ean": "6939093006696",
       "rating": 5.0,
-      "synced": "2026-12-22",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22",
+      "synced": "2026-12-23",
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-23",
       "prev_price": 197.89,
       "prev_date": "2026-12-21"
     }

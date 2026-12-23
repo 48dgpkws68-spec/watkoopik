@@ -138,15 +138,16 @@
         "2026-12-19": 84.99,
         "2026-12-20": 84.99,
         "2026-12-21": 84.99,
-        "2026-12-22": 88.0
+        "2026-12-22": 88.0,
+        "2026-12-23": 88.0
       },
       "low_price": 84.99,
       "ph_ean": "8718532572071",
-      "synced": "2026-12-22",
+      "synced": "2026-12-23",
       "prev_price": 84.99,
       "prev_date": "2026-12-21",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22",
+      "levering_check": "2026-12-23",
       "rating": 5.0
     },
     {
@@ -208,9 +209,9 @@
       "low_price": 99.0,
       "ph_ean": "8718861355482",
       "rating": 5.0,
-      "synced": "2026-12-22",
-      "levering": "Uiterlijk 24 december in huis",
-      "levering_check": "2026-12-22"
+      "synced": "2026-12-23",
+      "levering": "",
+      "levering_check": "2026-12-23"
     },
     {
       "brand": "Black Box Trees",
@@ -272,11 +273,11 @@
       "low_price": 45.99,
       "ph_ean": "8718861279368",
       "rating": 4.1,
-      "synced": "2026-12-22",
+      "synced": "2026-12-23",
       "prev_price": 72.9,
       "prev_date": "2026-12-16",
-      "levering": "Uiterlijk 24 december in huis",
-      "levering_check": "2026-12-22"
+      "levering": "",
+      "levering_check": "2026-12-23"
     },
     {
       "brand": "COSTWAY",
@@ -284,7 +285,7 @@
       "price": 70.46,
       "score": 8.8,
       "label": null,
-      "reviews": "bol-score 3,4 van 5",
+      "reviews": "bol-score 3,5 van 5",
       "oneliner": "Witte potloodboom van 58 cm breed met 250 warmwitte leds.",
       "specs": {
         "Hoogte": "210 cm",
@@ -323,13 +324,14 @@
         "2026-12-19": 70.46,
         "2026-12-20": 70.46,
         "2026-12-21": 70.46,
-        "2026-12-22": 70.46
+        "2026-12-22": 70.46,
+        "2026-12-23": 70.46
       },
       "low_price": 70.46,
-      "rating": 3.4,
-      "synced": "2026-12-22",
-      "levering": "Uiterlijk 29 december in huis",
-      "levering_check": "2026-12-22"
+      "rating": 3.5,
+      "synced": "2026-12-23",
+      "levering": "Uiterlijk 4 januari in huis",
+      "levering_check": "2026-12-23"
     },
     {
       "brand": "Triumph Tree",
@@ -386,16 +388,17 @@
         "2026-12-19": 71.95,
         "2026-12-20": 71.95,
         "2026-12-21": 71.95,
-        "2026-12-22": 70.95
+        "2026-12-22": 70.95,
+        "2026-12-23": 70.95
       },
       "low_price": 69.99,
       "ph_ean": "8718861510645",
       "rating": 3.7,
-      "synced": "2026-12-22",
+      "synced": "2026-12-23",
       "prev_price": 71.95,
       "prev_date": "2026-12-21",
       "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22"
+      "levering_check": "2026-12-23"
     },
     {
       "brand": "Black Box Trees",
@@ -451,16 +454,17 @@
         "2026-12-19": 67.99,
         "2026-12-20": 67.99,
         "2026-12-21": 67.99,
-        "2026-12-22": 66.99
+        "2026-12-22": 66.99,
+        "2026-12-23": 66.99
       },
       "low_price": 66.99,
       "ph_ean": "8718861279405",
       "rating": 4.0,
-      "synced": "2026-12-22",
+      "synced": "2026-12-23",
       "prev_price": 67.99,
       "prev_date": "2026-12-21",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22"
+      "levering_check": "2026-12-23"
     },
     {
       "brand": "Nordlandia",
@@ -513,21 +517,22 @@
         "2026-12-19": 39.95,
         "2026-12-20": 39.95,
         "2026-12-21": 39.95,
-        "2026-12-22": 39.95
+        "2026-12-22": 39.95,
+        "2026-12-23": 39.95
       },
       "low_price": 39.95,
       "ph_ean": "8720726337960",
       "rating": 4.2,
-      "synced": "2026-12-22",
+      "synced": "2026-12-23",
       "prev_price": 44.95,
       "prev_date": "2026-12-13",
       "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22"
+      "levering_check": "2026-12-23"
     },
     {
       "brand": "Everlands",
       "name": "Pencil Pine 210 cm met 280 lampjes",
-      "price": 88.96,
+      "price": 95.84,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -559,16 +564,17 @@
       "ph": {
         "2026-12-16": 69.99,
         "2026-12-21": 69.99,
-        "2026-12-22": 88.96
+        "2026-12-22": 88.96,
+        "2026-12-23": 95.84
       },
       "low_price": 69.99,
       "ph_ean": "8720194550793",
       "levering": "1 - 2 weken",
-      "levering_check": "2026-12-22",
+      "levering_check": "2026-12-23",
       "rating": 5.0,
-      "synced": "2026-12-22",
-      "prev_price": 69.99,
-      "prev_date": "2026-12-21"
+      "synced": "2026-12-23",
+      "prev_price": 88.96,
+      "prev_date": "2026-12-22"
     },
     {
       "brand": "Black Box Trees",
@@ -608,19 +614,20 @@
         "2026-12-19": 46.98,
         "2026-12-20": 46.98,
         "2026-12-21": 46.98,
-        "2026-12-22": 46.98
+        "2026-12-22": 46.98,
+        "2026-12-23": 46.98
       },
       "low_price": 46.98,
       "ph_ean": "8720967840328",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-22",
+      "levering_check": "2026-12-23",
       "rating": 4.5,
-      "synced": "2026-12-22"
+      "synced": "2026-12-23"
     },
     {
       "brand": "Everlands",
       "name": "Pencil Pine Snowy 210 cm",
-      "price": 56.73,
+      "price": 58.93,
       "score": 7.9,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -671,16 +678,17 @@
         "2026-12-19": 58.38,
         "2026-12-20": 55.08,
         "2026-12-21": 57.99,
-        "2026-12-22": 56.73
+        "2026-12-22": 56.73,
+        "2026-12-23": 58.93
       },
       "low_price": 49.99,
       "ph_ean": "8718533661392",
       "rating": 4.6,
-      "synced": "2026-12-22",
-      "prev_price": 57.99,
-      "prev_date": "2026-12-21",
+      "synced": "2026-12-23",
+      "prev_price": 56.73,
+      "prev_date": "2026-12-22",
       "levering": "1 - 2 weken",
-      "levering_check": "2026-12-22"
+      "levering_check": "2026-12-23"
     }
   ],
   "wissels": [
