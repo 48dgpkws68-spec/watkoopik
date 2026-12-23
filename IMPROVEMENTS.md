@@ -837,3 +837,13 @@ Elke avond kiest de verbeterronde 1 tot 3 verbeteringen op basis van Umami, Sear
 - Social: niet gecontroleerd deze ronde.
 - Idee voor later: matras nr. 7 Lexzurn vervangen; volgende C1-ronde winterdekbed, topper, topper-zijslaper, matras-180x200; nieuwe "onder X euro"-gidsen voor hometrainer en sporthorloge.
 - Voor Nick: niets.
+
+## 2026-12-23 (avond)
+- Signalen: Umami en Search Console niet opgehaald (lokaal gewerkt, geen browser); bol-cijfers: niet automatisch beschikbaar.
+- Signalen: voorraad --nu 4277 EAN's, 220 niet leverbaar; in de goede-voornemens-, januari- en slaapgidsen alleen matras 7 en matras-180x200 8 zonder aanbod. Build OK (562 gidsen, 5599 producten), linkcontrole OK, Prijsgrens 12, Reviewclaims 77.
+- Gedaan: beste-matras nr. 7 Lexzurn naar de leverbare 25 cm-uitvoering van hetzelfde model (179,99, bol-score 4,7), tekst mee. Verwacht: werkende koopknop in de winter/slaappiek.
+- Gedaan: beste-matras-180x200 nr. 8 The White Stone (niet meer leverbaar) vervangen door Moonia Premium Kasjmier 27 cm (359,99, bol-score 5,0), gidstekst over gewicht en verpakking mee, regel in wissels.
+- Gedaan: C1 januari-gidsen (winstplan) ronde 4: winterdekbed, topper, topper-zijslaper, matras-180x200 alle leverbaar na de wissel; kies_prijs --fix gedraaid.
+- Social: niet gecontroleerd deze ronde.
+- Idee voor later: Prijsgrens 12 nalopen; Reviewclaims 77 (claim_check --fix); nieuwe "onder X euro"-gidsen hometrainer en sporthorloge.
+- Voor Nick: niets.
