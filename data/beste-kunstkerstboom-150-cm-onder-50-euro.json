@@ -77,16 +77,17 @@
         "2026-12-20": 28.99,
         "2026-12-21": 28.99,
         "2026-12-22": 27.99,
-        "2026-12-23": 27.99
+        "2026-12-23": 27.99,
+        "2026-12-24": 27.99
       },
       "low_price": 27.99,
       "ph_ean": "8718861279344",
       "rating": 4.1,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "prev_price": 28.99,
       "prev_date": "2026-12-21",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Blooming",
@@ -121,14 +122,15 @@
       "ph": {
         "2026-12-21": 31.39,
         "2026-12-22": 32.49,
-        "2026-12-23": 34.29
+        "2026-12-23": 34.29,
+        "2026-12-24": 34.29
       },
       "low_price": 31.39,
       "ph_ean": "3560237287102",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
       "rating": 4.0,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "prev_price": 32.49,
       "prev_date": "2026-12-22"
     },
@@ -179,13 +181,14 @@
         "2026-12-20": 49.0,
         "2026-12-21": 49.0,
         "2026-12-22": 49.0,
-        "2026-12-23": 49.0
+        "2026-12-23": 49.0,
+        "2026-12-24": 49.0
       },
       "low_price": 49.0,
       "ph_ean": "8721269068304",
-      "synced": "2026-12-23",
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "synced": "2026-12-24",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Black Box Trees",
@@ -234,13 +237,14 @@
         "2026-12-20": 49.95,
         "2026-12-21": 49.95,
         "2026-12-22": 49.95,
-        "2026-12-23": 49.95
+        "2026-12-23": 49.95,
+        "2026-12-24": 49.95
       },
       "low_price": 49.95,
       "ph_ean": "8720983811906",
-      "synced": "2026-12-23",
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
+      "synced": "2026-12-24",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-24",
       "rating": 4.4
     },
     {
@@ -290,14 +294,15 @@
         "2026-12-20": 35.0,
         "2026-12-21": 35.0,
         "2026-12-22": 35.0,
-        "2026-12-23": 35.0
+        "2026-12-23": 35.0,
+        "2026-12-24": 35.0
       },
       "low_price": 35.0,
       "ph_ean": "8718533661361",
       "rating": 4.6,
-      "synced": "2026-12-23",
-      "levering": "Uiterlijk 28 december in huis",
-      "levering_check": "2026-12-23",
+      "synced": "2026-12-24",
+      "levering": "Uiterlijk 29 december in huis",
+      "levering_check": "2026-12-24",
       "prev_price": 35.99,
       "prev_date": "2026-12-14"
     },
@@ -348,16 +353,17 @@
         "2026-12-20": 33.99,
         "2026-12-21": 33.99,
         "2026-12-22": 33.99,
-        "2026-12-23": 33.99
+        "2026-12-23": 33.99,
+        "2026-12-24": 33.99
       },
       "low_price": 33.99,
       "ph_ean": "8719538118447",
       "rating": 3.9,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "prev_price": 37.88,
       "prev_date": "2026-12-06",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Op voorraad. Voor 15:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Premfy",
@@ -398,13 +404,14 @@
         "2026-12-20": 44.99,
         "2026-12-21": 44.99,
         "2026-12-22": 44.99,
-        "2026-12-23": 44.99
+        "2026-12-23": 44.99,
+        "2026-12-24": 44.99
       },
       "low_price": 44.99,
       "ph_ean": "8720387377046",
-      "levering": "7 dagen",
-      "levering_check": "2026-12-23",
-      "synced": "2026-12-23",
+      "levering": "6 dagen",
+      "levering_check": "2026-12-24",
+      "synced": "2026-12-24",
       "rating": 4.0
     },
     {
@@ -454,16 +461,17 @@
         "2026-12-20": 34.27,
         "2026-12-21": 34.27,
         "2026-12-22": 34.27,
-        "2026-12-23": 34.27
+        "2026-12-23": 34.27,
+        "2026-12-24": 34.27
       },
       "low_price": 34.27,
       "ph_ean": "4250525371673",
       "rating": 3.1,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "prev_price": 37.99,
       "prev_date": "2026-12-06",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Uiterlijk 29 december in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Casaria",
@@ -512,14 +520,15 @@
         "2026-12-20": 31.99,
         "2026-12-21": 31.99,
         "2026-12-22": 31.99,
-        "2026-12-23": 31.99
+        "2026-12-23": 31.99,
+        "2026-12-24": 31.99
       },
       "low_price": 31.99,
       "ph_ean": "4250525371215",
       "rating": 3.1,
-      "synced": "2026-12-23",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-23"
+      "synced": "2026-12-24",
+      "levering": "Uiterlijk 29 december in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "vidaXL",
@@ -568,12 +577,12 @@
       },
       "low_price": 34.99,
       "ph_ean": "8721567851028",
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "prev_price": 35.68,
       "prev_date": "2026-12-14",
       "rating": 4.0,
       "levering": "",
-      "levering_check": "2026-12-23"
+      "levering_check": "2026-12-24"
     }
   ],
   "guide": [

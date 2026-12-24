@@ -104,16 +104,17 @@
         "2026-12-20": 19.0,
         "2026-12-21": 19.0,
         "2026-12-22": 19.0,
-        "2026-12-23": 19.0
+        "2026-12-23": 19.0,
+        "2026-12-24": 19.0
       },
       "low_price": 18.04,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "ph_ean": "4060539123942",
       "prev_price": 18.19,
       "prev_date": "2026-12-03",
       "rating": 4.7,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Asmodee",
@@ -191,21 +192,22 @@
         "2026-12-20": 13.44,
         "2026-12-21": 13.44,
         "2026-12-22": 13.44,
-        "2026-12-23": 13.44
+        "2026-12-23": 13.44,
+        "2026-12-24": 13.44
       },
       "low_price": 12.69,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "prev_price": 13.42,
       "prev_date": "2026-12-20",
       "ph_ean": "3558380043874",
       "rating": 4.8,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Jumbo",
       "name": "Jan van Haasteren Kerstmis puzzel 1000 stukjes",
-      "price": 16.09,
+      "price": 18.99,
       "score": 8.9,
       "label": null,
       "ean": "8710126130070",
@@ -278,16 +280,17 @@
         "2026-12-20": 16.09,
         "2026-12-21": 16.09,
         "2026-12-22": 16.09,
-        "2026-12-23": 16.09
+        "2026-12-23": 16.09,
+        "2026-12-24": 18.99
       },
       "low_price": 16.09,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "ph_ean": "8710126130070",
       "rating": 4.8,
-      "prev_price": 18.99,
-      "prev_date": "2026-12-06",
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "prev_price": 16.09,
+      "prev_date": "2026-12-23",
+      "levering": "Uiterlijk 30 december in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Emsa",
@@ -332,19 +335,20 @@
         "2026-12-20": 21.37,
         "2026-12-21": 21.37,
         "2026-12-22": 21.37,
-        "2026-12-23": 21.37
+        "2026-12-23": 21.37,
+        "2026-12-24": 21.37
       },
       "low_price": 21.37,
       "ph_ean": "4009049351674",
       "rating": 4.5,
-      "synced": "2026-12-23",
-      "levering": "Uiterlijk 28 december in huis",
-      "levering_check": "2026-12-23"
+      "synced": "2026-12-24",
+      "levering": "Op voorraad. Voor 16:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "LEGO",
       "name": "Creator 3in1 Retro Spelcomputer 31380",
-      "price": 17.0,
+      "price": 16.2,
       "score": 8.7,
       "label": null,
       "ean": "5702018054734",
@@ -417,16 +421,17 @@
         "2026-12-20": 15.99,
         "2026-12-21": 15.99,
         "2026-12-22": 15.99,
-        "2026-12-23": 17.0
+        "2026-12-23": 17.0,
+        "2026-12-24": 16.2
       },
       "low_price": 13.99,
-      "synced": "2026-12-23",
-      "prev_price": 15.99,
-      "prev_date": "2026-12-22",
+      "synced": "2026-12-24",
+      "prev_price": 17.0,
+      "prev_date": "2026-12-23",
       "ph_ean": "5702018054734",
       "rating": 4.9,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Komfortec",
@@ -501,13 +506,13 @@
         "2026-12-16": 21.99
       },
       "low_price": 19.83,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "ph_ean": "4255684900252",
       "rating": 4.6,
       "prev_price": 19.83,
       "prev_date": "2026-12-06",
       "levering": "",
-      "levering_check": "2026-12-23"
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Yankee Candle",
@@ -587,13 +592,13 @@
         "2026-12-22": 16.0
       },
       "low_price": 14.9,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "ph_ean": "5038581167510",
       "rating": 4.4,
       "prev_price": 14.9,
       "prev_date": "2026-11-22",
       "levering": "",
-      "levering_check": "2026-12-23"
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Qomfor",
@@ -660,14 +665,15 @@
         "2026-12-20": 18.0,
         "2026-12-21": 18.0,
         "2026-12-22": 18.0,
-        "2026-12-23": 18.0
+        "2026-12-23": 18.0,
+        "2026-12-24": 18.0
       },
       "low_price": 16.5,
       "ph_ean": "8720165757718",
       "rating": 4.6,
-      "synced": "2026-12-23",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
+      "synced": "2026-12-24",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
       "prev_price": 16.5,
       "prev_date": "2026-12-19"
     },
@@ -678,7 +684,7 @@
       "score": 8.5,
       "label": null,
       "ean": "8719134189643",
-      "reviews": "bol-score 4,0 van 5",
+      "reviews": "bol-score 3,8 van 5",
       "oneliner": "Douchegel en bodycrème van Rituals in reisformaat.",
       "specs": {
         "Voor wie": "Volwassenen en tieners",
@@ -739,16 +745,17 @@
         "2026-12-20": 15.0,
         "2026-12-21": 15.0,
         "2026-12-22": 15.0,
-        "2026-12-23": 15.0
+        "2026-12-23": 15.0,
+        "2026-12-24": 15.0
       },
       "low_price": 15.0,
       "ph_ean": "8719134189643",
-      "synced": "2026-12-23",
-      "rating": 4.0,
+      "synced": "2026-12-24",
+      "rating": 3.8,
       "prev_price": 17.95,
       "prev_date": "2026-12-08",
-      "levering": "Op voorraad. Voor 20:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Op voorraad. Voor 20:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Happy Socks",
@@ -757,7 +764,7 @@
       "score": 8.3,
       "label": null,
       "ean": "7333102254013",
-      "reviews": "bol-score 4,3 van 5",
+      "reviews": "bol-score 4,4 van 5",
       "oneliner": "Drie paar kleurrijke sokken in een cadeaudoos.",
       "specs": {
         "Voor wie": "Vrouwen en sokkenliefhebbers",
@@ -793,14 +800,15 @@
         "2026-12-20": 24.5,
         "2026-12-21": 24.5,
         "2026-12-22": 24.5,
-        "2026-12-23": 24.5
+        "2026-12-23": 24.5,
+        "2026-12-24": 24.5
       },
       "low_price": 22.95,
       "ph_ean": "7333102254013",
-      "rating": 4.3,
-      "synced": "2026-12-23",
+      "rating": 4.4,
+      "synced": "2026-12-24",
       "levering": "7 dagen",
-      "levering_check": "2026-12-23",
+      "levering_check": "2026-12-24",
       "prev_price": 27.95,
       "prev_date": "2026-12-21"
     }

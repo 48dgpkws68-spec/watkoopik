@@ -58,14 +58,15 @@
       "ph": {
         "2026-12-21": 429.95,
         "2026-12-22": 429.95,
-        "2026-12-23": 518.49
+        "2026-12-23": 518.49,
+        "2026-12-24": 518.49
       },
       "low_price": 429.95,
       "ph_ean": "0850048106611",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
       "rating": 4.5,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "prev_price": 429.95,
       "prev_date": "2026-12-22"
     },
@@ -104,18 +105,19 @@
       "ph": {
         "2026-12-21": 299.0,
         "2026-12-22": 299.0,
-        "2026-12-23": 299.0
+        "2026-12-23": 299.0,
+        "2026-12-24": 299.0
       },
       "low_price": 299.0,
       "ph_ean": "8718627098387",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
-      "synced": "2026-12-23"
+      "levering": "Uiterlijk 29 december in huis",
+      "levering_check": "2026-12-24",
+      "synced": "2026-12-24"
     },
     {
       "brand": "Wahoo",
       "name": "KICKR V6",
-      "price": 875.0,
+      "price": 872.0,
       "score": 9.0,
       "label": "Beste premium",
       "reviews": "",
@@ -147,13 +149,16 @@
       "ph": {
         "2026-12-21": 875.0,
         "2026-12-22": 875.0,
-        "2026-12-23": 875.0
+        "2026-12-23": 875.0,
+        "2026-12-24": 872.0
       },
-      "low_price": 875.0,
+      "low_price": 872.0,
       "ph_ean": "0850010131894",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
-      "synced": "2026-12-23"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
+      "synced": "2026-12-24",
+      "prev_price": 875.0,
+      "prev_date": "2026-12-23"
     },
     {
       "brand": "Elite",
@@ -194,9 +199,9 @@
       },
       "low_price": 543.01,
       "ph_ean": "8020775047040",
-      "levering": "Uiterlijk 4 januari in huis",
-      "levering_check": "2026-12-23",
-      "synced": "2026-12-23"
+      "levering": "",
+      "levering_check": "2026-12-24",
+      "synced": "2026-12-24"
     },
     {
       "brand": "Tacx",
@@ -233,14 +238,15 @@
       "ph": {
         "2026-12-21": 575.0,
         "2026-12-22": 575.0,
-        "2026-12-23": 575.0
+        "2026-12-23": 575.0,
+        "2026-12-24": 575.0
       },
       "low_price": 575.0,
       "ph_ean": "8714895055152",
-      "levering": "Uiterlijk 28 december in huis",
-      "levering_check": "2026-12-23",
+      "levering": "Uiterlijk 29 december in huis",
+      "levering_check": "2026-12-24",
       "rating": 3.8,
-      "synced": "2026-12-23"
+      "synced": "2026-12-24"
     },
     {
       "brand": "Rolu",
@@ -277,13 +283,14 @@
       "ph": {
         "2026-12-21": 359.0,
         "2026-12-22": 359.0,
-        "2026-12-23": 359.0
+        "2026-12-23": 359.0,
+        "2026-12-24": 359.0
       },
       "low_price": 359.0,
       "ph_ean": "8721527010885",
       "levering": "1 - 2 weken",
-      "levering_check": "2026-12-23",
-      "synced": "2026-12-23"
+      "levering_check": "2026-12-24",
+      "synced": "2026-12-24"
     },
     {
       "brand": "Velo pro",
@@ -320,13 +327,14 @@
       "ph": {
         "2026-12-21": 135.99,
         "2026-12-22": 135.99,
-        "2026-12-23": 135.99
+        "2026-12-23": 135.99,
+        "2026-12-24": 135.99
       },
       "low_price": 135.99,
       "ph_ean": "5060682770795",
-      "levering": "Op voorraad. Voor 13:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
-      "synced": "2026-12-23"
+      "levering": "Op voorraad. Voor 13:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
+      "synced": "2026-12-24"
     },
     {
       "brand": "Tacx",
@@ -367,10 +375,10 @@
       },
       "low_price": 192.52,
       "ph_ean": "8714895032047",
-      "levering": "Uiterlijk 4 januari in huis",
-      "levering_check": "2026-12-23",
+      "levering": "",
+      "levering_check": "2026-12-24",
       "rating": 4.5,
-      "synced": "2026-12-23"
+      "synced": "2026-12-24"
     },
     {
       "brand": "Velo pro",
@@ -410,8 +418,8 @@
       "low_price": 79.99,
       "ph_ean": "0799872166197",
       "levering": "",
-      "levering_check": "2026-12-23",
-      "synced": "2026-12-23"
+      "levering_check": "2026-12-24",
+      "synced": "2026-12-24"
     },
     {
       "brand": "Minoura",
@@ -448,13 +456,14 @@
       "ph": {
         "2026-12-21": 199.0,
         "2026-12-22": 199.0,
-        "2026-12-23": 199.0
+        "2026-12-23": 199.0,
+        "2026-12-24": 199.0
       },
       "low_price": 199.0,
       "ph_ean": "4944924407032",
-      "levering": "Uiterlijk 28 december in huis",
-      "levering_check": "2026-12-23",
-      "synced": "2026-12-23"
+      "levering": "Uiterlijk 29 december in huis",
+      "levering_check": "2026-12-24",
+      "synced": "2026-12-24"
     }
   ],
   "guide": [

@@ -129,14 +129,15 @@
         "2026-12-20": 85.19,
         "2026-12-21": 85.19,
         "2026-12-22": 86.39,
-        "2026-12-23": 90.7
+        "2026-12-23": 90.7,
+        "2026-12-24": 90.7
       },
       "low_price": 85.19,
       "ph_ean": "8720389022166",
       "rating": 4.5,
-      "synced": "2026-12-23",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
+      "synced": "2026-12-24",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
       "prev_price": 86.39,
       "prev_date": "2026-12-22"
     },
@@ -188,16 +189,17 @@
         "2026-12-20": 72.19,
         "2026-12-21": 72.19,
         "2026-12-22": 72.19,
-        "2026-12-23": 69.38
+        "2026-12-23": 69.38,
+        "2026-12-24": 69.38
       },
       "low_price": 69.38,
       "ph_ean": "3045387293741",
       "rating": 4.7,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "prev_price": 72.19,
       "prev_date": "2026-12-22",
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Tefal",
@@ -247,16 +249,17 @@
         "2026-12-20": 106.0,
         "2026-12-21": 106.0,
         "2026-12-22": 106.0,
-        "2026-12-23": 106.0
+        "2026-12-23": 106.0,
+        "2026-12-24": 106.0
       },
       "low_price": 99.99,
       "ph_ean": "3045380026797",
       "rating": 4.7,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "prev_price": 110.0,
       "prev_date": "2026-12-20",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Ninja",
@@ -291,14 +294,15 @@
       "ph": {
         "2026-12-21": 74.99,
         "2026-12-22": 74.99,
-        "2026-12-23": 74.99
+        "2026-12-23": 74.99,
+        "2026-12-24": 74.99
       },
       "low_price": 74.99,
       "ph_ean": "0622356355049",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
       "rating": 4.7,
-      "synced": "2026-12-23"
+      "synced": "2026-12-24"
     },
     {
       "brand": "Philips",
@@ -347,14 +351,15 @@
         "2026-12-20": 86.99,
         "2026-12-21": 86.99,
         "2026-12-22": 86.99,
-        "2026-12-23": 86.99
+        "2026-12-23": 86.99,
+        "2026-12-24": 86.99
       },
       "low_price": 86.99,
       "ph_ean": "8710103975465",
       "rating": 4.5,
-      "synced": "2026-12-23",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "synced": "2026-12-24",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Instant",
@@ -403,19 +408,20 @@
         "2026-12-20": 69.99,
         "2026-12-21": 69.99,
         "2026-12-22": 69.99,
-        "2026-12-23": 69.99
+        "2026-12-23": 69.99,
+        "2026-12-24": 69.99
       },
       "low_price": 69.99,
       "ph_ean": "0810028585751",
       "rating": 4.5,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-23"
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Tefal",
       "name": "Easy Fry Essential EY1308",
-      "price": 70.18,
+      "price": 69.6,
       "score": 8.4,
       "reviews": "bol-score 4,4 van 5",
       "oneliner": "Compacte Tefal van 3,5 liter, zuinig en makkelijk schoon te maken.",
@@ -459,16 +465,17 @@
         "2026-12-20": 69.44,
         "2026-12-21": 69.6,
         "2026-12-22": 70.0,
-        "2026-12-23": 70.18
+        "2026-12-23": 70.18,
+        "2026-12-24": 69.6
       },
       "low_price": 64.99,
       "ph_ean": "3045387248307",
       "rating": 4.4,
-      "synced": "2026-12-23",
-      "prev_price": 70.0,
-      "prev_date": "2026-12-22",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "synced": "2026-12-24",
+      "prev_price": 70.18,
+      "prev_date": "2026-12-23",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Severin",
@@ -502,14 +509,15 @@
       "url": "https://www.bol.com/nl/nl/p/severin-fr-2461-heteluchtfriteuse-ca-1300-w-ca-4-liter-hot-light-technologie-voor-gezondheidsbewust-koken-frituren-en-bakken-met-olie-vet-lcd-touchdisplay-8-automatische-programma-s/9300000226446994/",
       "image": "https://media.s-bol.com/WVxBp3Rjr16Q/qjvxz0p/550x694.jpg",
       "ph": {
-        "2026-12-23": 50.0
+        "2026-12-23": 50.0,
+        "2026-12-24": 50.0
       },
       "low_price": 50.0,
       "ph_ean": "4008146046551",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
       "rating": 5.0,
-      "synced": "2026-12-23"
+      "synced": "2026-12-24"
     },
     {
       "brand": "Tomado",
@@ -544,14 +552,15 @@
       "ph": {
         "2026-12-21": 33.99,
         "2026-12-22": 33.99,
-        "2026-12-23": 33.99
+        "2026-12-23": 33.99,
+        "2026-12-24": 33.99
       },
       "low_price": 33.99,
       "ph_ean": "8712876502428",
-      "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
+      "levering": "Op voorraad. Voor 12:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
       "rating": 4.5,
-      "synced": "2026-12-23"
+      "synced": "2026-12-24"
     },
     {
       "brand": "alpina",
@@ -586,14 +595,15 @@
       "ph": {
         "2026-12-21": 37.99,
         "2026-12-22": 37.99,
-        "2026-12-23": 37.99
+        "2026-12-23": 37.99,
+        "2026-12-24": 37.99
       },
       "low_price": 37.99,
       "ph_ean": "8711252246406",
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-24",
       "rating": 4.3,
-      "synced": "2026-12-23"
+      "synced": "2026-12-24"
     }
   ],
   "wissels": [

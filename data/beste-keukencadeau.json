@@ -24,7 +24,7 @@
     {
       "brand": "Ninja",
       "name": "Foodi 4-in-1 DualZone Airfryer AF200EU 7,6 l",
-      "price": 137.0,
+      "price": 128.99,
       "score": 9.3,
       "label": "Beste keuze",
       "oneliner": "Twee lades, twee gerechten tegelijk klaar.",
@@ -95,21 +95,22 @@
         "2026-12-20": 137.0,
         "2026-12-21": 128.99,
         "2026-12-22": 120.87,
-        "2026-12-23": 137.0
+        "2026-12-23": 137.0,
+        "2026-12-24": 128.99
       },
       "low_price": 120.87,
-      "synced": "2026-12-23",
-      "prev_price": 120.87,
-      "prev_date": "2026-12-22",
+      "synced": "2026-12-24",
+      "prev_price": 137.0,
+      "prev_date": "2026-12-23",
       "ph_ean": "0622356320450",
       "rating": 4.7,
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "levering": "6 dagen",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Philips",
       "name": "1000 Series Airfryer NA120/00 4,2 l",
-      "price": 91.0,
+      "price": 84.99,
       "score": 8.9,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,6 van 5",
@@ -164,15 +165,16 @@
         "2026-12-20": 74.8,
         "2026-12-21": 74.8,
         "2026-12-22": 91.0,
-        "2026-12-23": 91.0
+        "2026-12-23": 91.0,
+        "2026-12-24": 84.99
       },
       "low_price": 65.95,
       "ph_ean": "8720389033827",
-      "synced": "2026-12-23",
-      "prev_price": 74.8,
-      "prev_date": "2026-12-21",
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "synced": "2026-12-24",
+      "prev_price": 91.0,
+      "prev_date": "2026-12-23",
+      "levering": "Uiterlijk 31 december in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "SMEG",
@@ -204,7 +206,6 @@
       "url": "https://www.bol.com/nl/nl/p/smeg-klf03creu-waterkoker-creme-1-7l/9200000080511882/",
       "image": "https://media.s-bol.com/OjvZzPXLvyMQ/68A1ZDn/550x684.jpg",
       "ph": {
-        "2026-10-24": 129.55,
         "2026-10-25": 128.25,
         "2026-10-26": 128.81,
         "2026-10-27": 128.81,
@@ -262,17 +263,18 @@
         "2026-12-20": 115.34,
         "2026-12-21": 115.34,
         "2026-12-22": 139.0,
-        "2026-12-23": 139.0
+        "2026-12-23": 139.0,
+        "2026-12-24": 139.0
       },
       "low_price": 114.83,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "reviews": "bol-score 4,4 van 5",
       "prev_price": 115.34,
       "prev_date": "2026-12-21",
       "ph_ean": "8017709227852",
       "rating": 4.4,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Krups",
@@ -344,15 +346,16 @@
         "2026-12-20": 74.99,
         "2026-12-21": 74.99,
         "2026-12-22": 74.99,
-        "2026-12-23": 74.99
+        "2026-12-23": 74.99,
+        "2026-12-24": 74.99
       },
       "low_price": 74.99,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "prev_price": 85.99,
       "prev_date": "2026-12-19",
       "rating": 4.6,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "MEATER",
@@ -414,12 +417,13 @@
         "2026-12-20": 99.0,
         "2026-12-21": 99.0,
         "2026-12-22": 99.0,
-        "2026-12-23": 99.0
+        "2026-12-23": 99.0,
+        "2026-12-24": 99.0
       },
       "low_price": 99.0,
-      "synced": "2026-12-23",
-      "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "synced": "2026-12-24",
+      "levering": "Op voorraad. Voor 12:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Braun",
@@ -451,7 +455,6 @@
       "url": "https://www.bol.com/nl/nl/p/braun-multiquick-5-pro-mq55-254m-staafmixer/9300000178745266/",
       "image": "https://media.s-bol.com/q012lm8jErP2/M8OmBq3/550x455.jpg",
       "ph": {
-        "2026-10-24": 63.99,
         "2026-10-25": 63.99,
         "2026-10-26": 63.99,
         "2026-10-27": 63.99,
@@ -509,17 +512,18 @@
         "2026-12-20": 54.99,
         "2026-12-21": 54.99,
         "2026-12-22": 54.99,
-        "2026-12-23": 54.99
+        "2026-12-23": 54.99,
+        "2026-12-24": 54.99
       },
       "low_price": 54.99,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "reviews": "bol-score 4,7 van 5",
       "ph_ean": "8021098003980",
       "rating": 4.7,
       "prev_price": 67.99,
       "prev_date": "2026-12-06",
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Ninja",
@@ -606,14 +610,14 @@
         "2026-12-16": 83.99
       },
       "low_price": 64.99,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "reviews": "bol-score 4,6 van 5",
       "prev_price": 74.99,
       "prev_date": "2026-12-13",
       "ph_ean": "0622356239769",
       "rating": 4.6,
       "levering": "",
-      "levering_check": "2026-12-23"
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "ProfiCook",
@@ -645,7 +649,6 @@
       "url": "https://www.bol.com/nl/nl/p/proficook-sv-1112-sous-vide-koker/9200000065244157/",
       "image": "https://media.s-bol.com/8ZgjgqEol39g/Wno5wGJ/550x391.jpg",
       "ph": {
-        "2026-10-24": 79.95,
         "2026-10-25": 79.95,
         "2026-10-26": 79.95,
         "2026-10-27": 79.95,
@@ -703,17 +706,18 @@
         "2026-12-20": 82.95,
         "2026-12-21": 82.95,
         "2026-12-22": 79.95,
-        "2026-12-23": 79.95
+        "2026-12-23": 79.95,
+        "2026-12-24": 79.95
       },
       "low_price": 72.0,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "reviews": "bol-score 4,8 van 5",
       "ph_ean": "4006160111224",
       "prev_price": 82.95,
       "prev_date": "2026-12-21",
       "rating": 4.8,
-      "levering": "7 dagen",
-      "levering_check": "2026-12-23"
+      "levering": "6 dagen",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "KitchenAid",
@@ -804,19 +808,19 @@
         "2026-12-21": 139.0
       },
       "low_price": 131.0,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "reviews": "bol-score 4,6 van 5",
       "ph_ean": "5413184160326",
       "rating": 4.6,
       "prev_price": 131.0,
       "prev_date": "2026-12-20",
       "levering": "",
-      "levering_check": "2026-12-23"
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Philips",
       "name": "Baristina melkopschuimer BAR311/60 zwart",
-      "price": 80.71,
+      "price": 83.99,
       "score": 8.2,
       "label": null,
       "oneliner": "Compacte melkopschuimer voor warm en koud schuim.",
@@ -855,16 +859,17 @@
         "2026-12-20": 81.99,
         "2026-12-21": 81.99,
         "2026-12-22": 81.99,
-        "2026-12-23": 80.71
+        "2026-12-23": 80.71,
+        "2026-12-24": 83.99
       },
       "low_price": 79.0,
       "ph_ean": "8720389035647",
       "rating": 4.3,
-      "synced": "2026-12-23",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
-      "prev_price": 81.99,
-      "prev_date": "2026-12-22"
+      "synced": "2026-12-24",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
+      "prev_price": 80.71,
+      "prev_date": "2026-12-23"
     }
   ],
   "guide": [

@@ -24,7 +24,7 @@
     {
       "brand": "Polydaun",
       "name": "Charly Kinderstarterset 4-Seizoenen 140x200",
-      "price": 79.85,
+      "price": 79.9,
       "score": 9.3,
       "label": "Beste keuze",
       "reviews": "bol-score 5,0 van 5",
@@ -55,14 +55,17 @@
       "image": "https://media.s-bol.com/RAJm2QgglMwz/O79WEqE/550x541.jpg",
       "ph": {
         "2026-12-22": 79.85,
-        "2026-12-23": 79.85
+        "2026-12-23": 79.85,
+        "2026-12-24": 79.9
       },
       "low_price": 79.85,
       "ph_ean": "8717874010579",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
       "rating": 5.0,
-      "synced": "2026-12-23"
+      "synced": "2026-12-24",
+      "prev_price": 79.85,
+      "prev_date": "2026-12-23"
     },
     {
       "brand": "Zavelo",
@@ -98,14 +101,15 @@
       "image": "https://media.s-bol.com/JBk3XyM0vL59/Q1zzOZZ/550x550.jpg",
       "ph": {
         "2026-12-22": 29.95,
-        "2026-12-23": 29.95
+        "2026-12-23": 29.95,
+        "2026-12-24": 29.95
       },
       "low_price": 29.95,
       "ph_ean": "8718889138173",
       "levering": "6 dagen",
-      "levering_check": "2026-12-23",
+      "levering_check": "2026-12-24",
       "rating": 5.0,
-      "synced": "2026-12-23"
+      "synced": "2026-12-24"
     },
     {
       "brand": "Koala Hug",
@@ -141,13 +145,14 @@
       "image": "https://media.s-bol.com/NwG56WpjjQnp/mwNo39n/550x550.jpg",
       "ph": {
         "2026-12-22": 164.95,
-        "2026-12-23": 164.95
+        "2026-12-23": 164.95,
+        "2026-12-24": 164.95
       },
       "low_price": 164.95,
       "ph_ean": "8721154941262",
       "levering": "7 dagen",
-      "levering_check": "2026-12-23",
-      "synced": "2026-12-23"
+      "levering_check": "2026-12-24",
+      "synced": "2026-12-24"
     },
     {
       "brand": "Terschellinger",
@@ -183,14 +188,15 @@
       "image": "https://media.s-bol.com/gE340NlKQynr/o2jzqZk/550x372.jpg",
       "ph": {
         "2026-12-22": 119.0,
-        "2026-12-23": 119.0
+        "2026-12-23": 119.0,
+        "2026-12-24": 119.0
       },
       "low_price": 119.0,
       "ph_ean": "8720618169457",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
       "rating": 4.7,
-      "synced": "2026-12-23"
+      "synced": "2026-12-24"
     },
     {
       "brand": "Decoware",
@@ -226,14 +232,15 @@
       "image": "https://media.s-bol.com/3EvjN10XP7Zp/r8LmKO4/550x469.jpg",
       "ph": {
         "2026-12-22": 39.95,
-        "2026-12-23": 39.95
+        "2026-12-23": 39.95,
+        "2026-12-24": 39.95
       },
       "low_price": 39.95,
       "ph_ean": "8720589922792",
-      "levering": "Op voorraad. Voor 16:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
       "rating": 4.7,
-      "synced": "2026-12-23"
+      "synced": "2026-12-24"
     },
     {
       "brand": "Texel",
@@ -269,14 +276,15 @@
       "image": "https://media.s-bol.com/NZvVD29Z09p/550x368.jpg",
       "ph": {
         "2026-12-22": 59.95,
-        "2026-12-23": 59.95
+        "2026-12-23": 59.95,
+        "2026-12-24": 59.95
       },
       "low_price": 59.95,
       "ph_ean": "8438476402011",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-23",
+      "levering_check": "2026-12-24",
       "rating": 4.6,
-      "synced": "2026-12-23"
+      "synced": "2026-12-24"
     },
     {
       "brand": "HappyBed",
@@ -312,14 +320,15 @@
       "image": "https://media.s-bol.com/zMg73QBkwD1O/83KyzvL/550x550.jpg",
       "ph": {
         "2026-12-22": 99.95,
-        "2026-12-23": 99.95
+        "2026-12-23": 99.95,
+        "2026-12-24": 99.95
       },
       "low_price": 99.95,
       "ph_ean": "8717752134397",
-      "levering": "Uiterlijk 28 december in huis",
-      "levering_check": "2026-12-23",
+      "levering": "Uiterlijk 30 december in huis",
+      "levering_check": "2026-12-24",
       "rating": 4.3,
-      "synced": "2026-12-23"
+      "synced": "2026-12-24"
     },
     {
       "brand": "Briljant Baby",
@@ -355,14 +364,15 @@
       "image": "https://media.s-bol.com/x7NNrO0jDpEz/ZVggrZ6/550x311.jpg",
       "ph": {
         "2026-12-22": 32.95,
-        "2026-12-23": 32.95
+        "2026-12-23": 32.95,
+        "2026-12-24": 32.95
       },
       "low_price": 32.95,
       "ph_ean": "8715874039354",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-23",
+      "levering_check": "2026-12-24",
       "rating": 4.7,
-      "synced": "2026-12-23"
+      "synced": "2026-12-24"
     },
     {
       "brand": "Homescapes",
@@ -398,14 +408,15 @@
       "image": "https://media.s-bol.com/BMJXBJZoM3jn/0Rm5Z9G/550x608.jpg",
       "ph": {
         "2026-12-22": 41.99,
-        "2026-12-23": 41.99
+        "2026-12-23": 41.99,
+        "2026-12-24": 41.99
       },
       "low_price": 41.99,
       "ph_ean": "5055967419780",
-      "levering": "Uiterlijk 30 december in huis",
-      "levering_check": "2026-12-23",
+      "levering": "Uiterlijk 31 december in huis",
+      "levering_check": "2026-12-24",
       "rating": 5.0,
-      "synced": "2026-12-23"
+      "synced": "2026-12-24"
     },
     {
       "brand": "Klaas Vaak",
@@ -441,14 +452,15 @@
       "image": "https://media.s-bol.com/YEEwjooG9K2K/550x521.jpg",
       "ph": {
         "2026-12-22": 42.0,
-        "2026-12-23": 42.0
+        "2026-12-23": 42.0,
+        "2026-12-24": 42.0
       },
       "low_price": 42.0,
       "ph_ean": "8712366021712",
-      "levering": "Uiterlijk 28 december in huis",
-      "levering_check": "2026-12-23",
+      "levering": "Uiterlijk 29 december in huis",
+      "levering_check": "2026-12-24",
       "rating": 4.7,
-      "synced": "2026-12-23"
+      "synced": "2026-12-24"
     }
   ],
   "guide": [

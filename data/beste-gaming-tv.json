@@ -82,18 +82,19 @@
         "2026-12-20": 999.0,
         "2026-12-21": 999.0,
         "2026-12-22": 999.0,
-        "2026-12-23": 999.0
+        "2026-12-23": 999.0,
+        "2026-12-24": 999.0
       },
       "low_price": 999.0,
       "ph_ean": "8806096361924",
-      "synced": "2026-12-23",
-      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-23"
+      "synced": "2026-12-24",
+      "levering": "Op voorraad. Nu besteld, maandag 28 december in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Samsung",
       "name": "QE65S95H",
-      "price": 2049.0,
+      "price": 1999.0,
       "score": 9.3,
       "label": "Beste premium",
       "reviews": "bol-score 4,8 van 5",
@@ -165,16 +166,17 @@
         "2026-12-20": 2049.0,
         "2026-12-21": 2049.0,
         "2026-12-22": 2029.0,
-        "2026-12-23": 2049.0
+        "2026-12-23": 2049.0,
+        "2026-12-24": 1999.0
       },
       "low_price": 1879.0,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "ph_ean": "8806099136116",
-      "prev_price": 2029.0,
-      "prev_date": "2026-12-22",
+      "prev_price": 2049.0,
+      "prev_date": "2026-12-23",
       "rating": 4.8,
-      "levering": "Uiterlijk 29 december in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Op voorraad. Voor 12:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Samsung",
@@ -250,15 +252,16 @@
         "2026-12-20": 1499.0,
         "2026-12-21": 1499.0,
         "2026-12-22": 1499.0,
-        "2026-12-23": 1499.0
+        "2026-12-23": 1499.0,
+        "2026-12-24": 1499.0
       },
       "low_price": 1199.0,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "ph_ean": "8806099124212",
       "prev_price": 1599.0,
       "prev_date": "2026-12-20",
-      "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Op voorraad. Voor 12:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "score": 9.0,
@@ -287,9 +290,9 @@
       "image": "https://media.s-bol.com/3x8627kryOgn/wpR2RxX/550x353.jpg",
       "rating": 4.4,
       "ph_ean": "8806096042540",
-      "synced": "2026-12-23",
-      "levering": "Uiterlijk 29 december in huis",
-      "levering_check": "2026-12-23",
+      "synced": "2026-12-24",
+      "levering": "Uiterlijk 30 december in huis",
+      "levering_check": "2026-12-24",
       "specs": {
         "Formaat": "55 inch",
         "Paneel": "OLED",
@@ -297,7 +300,12 @@
         "HDMI 2.1": "ja, 4x met VRR",
         "HDR": "Dolby Vision IQ, HDR10 Pro",
         "Stroomverbruik (SDR)": "83 W · klasse G (EU-label)"
-      }
+      },
+      "ph": {
+        "2026-12-23": 899.0,
+        "2026-12-24": 899.0
+      },
+      "low_price": 899.0
     },
     {
       "brand": "TCL",
@@ -339,19 +347,20 @@
         "2026-12-20": 799.0,
         "2026-12-21": 799.0,
         "2026-12-22": 799.0,
-        "2026-12-23": 799.0
+        "2026-12-23": 799.0,
+        "2026-12-24": 799.0
       },
       "low_price": 799.0,
       "ph_ean": "5901292531782",
-      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-23",
+      "levering": "Op voorraad. Nu besteld, maandag 28 december in huis",
+      "levering_check": "2026-12-24",
       "rating": 5.0,
-      "synced": "2026-12-23"
+      "synced": "2026-12-24"
     },
     {
       "brand": "Philips",
       "name": "42OLED811",
-      "price": 1069.0,
+      "price": 999.0,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -393,16 +402,17 @@
         "2026-12-20": 1069.0,
         "2026-12-21": 1069.0,
         "2026-12-22": 1069.0,
-        "2026-12-23": 1069.0
+        "2026-12-23": 1069.0,
+        "2026-12-24": 999.0
       },
-      "low_price": 1049.0,
+      "low_price": 999.0,
       "ph_ean": "8718863051948",
       "rating": 5.0,
-      "synced": "2026-12-23",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
-      "prev_price": 1099.0,
-      "prev_date": "2026-12-15"
+      "synced": "2026-12-24",
+      "levering": "Op voorraad. Voor 12:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
+      "prev_price": 1069.0,
+      "prev_date": "2026-12-23"
     },
     {
       "brand": "Hisense",
@@ -479,16 +489,17 @@
         "2026-12-20": 569.0,
         "2026-12-21": 569.0,
         "2026-12-22": 569.0,
-        "2026-12-23": 569.0
+        "2026-12-23": 569.0,
+        "2026-12-24": 569.0
       },
       "low_price": 499.0,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "ph_ean": "6942351432779",
       "rating": 4.8,
       "prev_price": 599.0,
       "prev_date": "2026-12-06",
-      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-23"
+      "levering": "Op voorraad. Nu besteld, maandag 28 december in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Hisense",
@@ -565,16 +576,17 @@
         "2026-12-20": 731.0,
         "2026-12-21": 731.0,
         "2026-12-22": 730.0,
-        "2026-12-23": 730.0
+        "2026-12-23": 730.0,
+        "2026-12-24": 730.0
       },
       "low_price": 699.0,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "ph_ean": "6942351437149",
       "prev_price": 731.0,
       "prev_date": "2026-12-21",
       "rating": 5.0,
-      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-23"
+      "levering": "Op voorraad. Nu besteld, maandag 28 december in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Hisense",
@@ -636,16 +648,17 @@
         "2026-12-20": 579.0,
         "2026-12-21": 579.0,
         "2026-12-22": 579.0,
-        "2026-12-23": 579.0
+        "2026-12-23": 579.0,
+        "2026-12-24": 579.0
       },
       "low_price": 549.0,
       "ph_ean": "6942351434582",
       "rating": 4.5,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "prev_price": 573.5,
       "prev_date": "2026-12-14",
-      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-23"
+      "levering": "Op voorraad. Nu besteld, maandag 28 december in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Philips",
@@ -722,16 +735,17 @@
         "2026-12-20": 689.0,
         "2026-12-21": 689.0,
         "2026-12-22": 689.0,
-        "2026-12-23": 689.0
+        "2026-12-23": 689.0,
+        "2026-12-24": 689.0
       },
       "low_price": 689.0,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "ph_ean": "8718863048658",
       "rating": 4.1,
       "prev_price": 749.0,
       "prev_date": "2026-12-15",
-      "levering": "Op voorraad. Voor 14:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Uiterlijk 29 december in huis",
+      "levering_check": "2026-12-24"
     }
   ],
   "guide": [

@@ -75,20 +75,21 @@
         "2026-12-20": 159.0,
         "2026-12-21": 159.0,
         "2026-12-22": 159.0,
-        "2026-12-23": 159.0
+        "2026-12-23": 159.0,
+        "2026-12-24": 159.0
       },
       "low_price": 159.0,
       "ph_ean": "8713439250657",
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "prev_price": 199.0,
       "prev_date": "2026-12-06",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Diablo Chairs",
       "name": "X-Ray 2.0 Normale maat zwart/wit",
-      "price": 195.0,
+      "price": 185.25,
       "score": 8.8,
       "label": null,
       "oneliner": "Kunstleren stoel met draaiknop voor de onderrugsteun en magnetisch hoofdkussen.",
@@ -118,14 +119,17 @@
       "url": "https://www.bol.com/nl/nl/p/diablo-x-ray-normal-size-bia-y/9300000029919509/",
       "image": "https://media.s-bol.com/4O6qwQrmvwPn/X6GYVWm/550x826.jpg",
       "ph": {
-        "2026-12-23": 195.0
+        "2026-12-23": 195.0,
+        "2026-12-24": 185.25
       },
-      "low_price": 195.0,
+      "low_price": 185.25,
       "ph_ean": "5902560336061",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
       "rating": 5.0,
-      "synced": "2026-12-23"
+      "synced": "2026-12-24",
+      "prev_price": 195.0,
+      "prev_date": "2026-12-23"
     },
     {
       "brand": "SENSE7",
@@ -181,20 +185,21 @@
         "2026-12-20": 142.99,
         "2026-12-21": 142.99,
         "2026-12-22": 142.99,
-        "2026-12-23": 142.99
+        "2026-12-23": 142.99,
+        "2026-12-24": 142.99
       },
       "low_price": 142.99,
       "ph_ean": "5902659841537",
       "rating": 5.0,
-      "synced": "2026-12-23",
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-23"
+      "synced": "2026-12-24",
+      "levering": "Uiterlijk 4 januari in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Huzaro",
       "name": "Combat 7.0",
       "ean": "5903796011524",
-      "price": 143.49,
+      "price": 144.49,
       "score": 8.7,
       "label": "Beste premium",
       "reviews": "",
@@ -244,20 +249,21 @@
         "2026-12-20": 143.49,
         "2026-12-21": 143.49,
         "2026-12-22": 143.49,
-        "2026-12-23": 143.49
+        "2026-12-23": 143.49,
+        "2026-12-24": 144.49
       },
       "low_price": 143.49,
       "ph_ean": "5903796011524",
-      "synced": "2026-12-23",
-      "levering": "Uiterlijk 30 december in huis",
-      "levering_check": "2026-12-23",
-      "prev_price": 160.99,
-      "prev_date": "2026-12-14"
+      "synced": "2026-12-24",
+      "levering": "Uiterlijk 31 december in huis",
+      "levering_check": "2026-12-24",
+      "prev_price": 143.49,
+      "prev_date": "2026-12-23"
     },
     {
       "brand": "Huzaro",
       "name": "Force 5.7",
-      "price": 157.99,
+      "price": 144.99,
       "score": 8.6,
       "label": null,
       "reviews": "",
@@ -314,15 +320,16 @@
         "2026-12-20": 157.99,
         "2026-12-21": 157.99,
         "2026-12-22": 157.99,
-        "2026-12-23": 157.99
+        "2026-12-23": 157.99,
+        "2026-12-24": 144.99
       },
       "low_price": 121.45,
       "ph_ean": "5900415031314",
-      "synced": "2026-12-23",
-      "prev_price": 143.99,
-      "prev_date": "2026-12-14",
-      "levering": "Uiterlijk 30 december in huis",
-      "levering_check": "2026-12-23"
+      "synced": "2026-12-24",
+      "prev_price": 157.99,
+      "prev_date": "2026-12-23",
+      "levering": "Uiterlijk 5 januari in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "SENSE7",
@@ -359,19 +366,20 @@
         "2026-12-20": 99.95,
         "2026-12-21": 99.95,
         "2026-12-22": 99.95,
-        "2026-12-23": 99.95
+        "2026-12-23": 99.95,
+        "2026-12-24": 99.95
       },
       "low_price": 99.95,
       "ph_ean": "5902659848024",
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-23",
+      "levering": "Uiterlijk 4 januari in huis",
+      "levering_check": "2026-12-24",
       "rating": 3.0,
-      "synced": "2026-12-23"
+      "synced": "2026-12-24"
     },
     {
       "brand": "Trust",
       "name": "GXT 708 Resto",
-      "price": 196.23,
+      "price": 190.76,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 4,2 van 5",
@@ -429,15 +437,16 @@
         "2026-12-20": 190.77,
         "2026-12-21": 190.77,
         "2026-12-22": 190.77,
-        "2026-12-23": 196.23
+        "2026-12-23": 196.23,
+        "2026-12-24": 190.76
       },
       "low_price": 144.95,
       "ph_ean": "8713439244366",
-      "synced": "2026-12-23",
-      "prev_price": 190.77,
-      "prev_date": "2026-12-22",
-      "levering": "Op voorraad. Voor 14:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "synced": "2026-12-24",
+      "prev_price": 196.23,
+      "prev_date": "2026-12-23",
+      "levering": "Uiterlijk 30 december in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "GTPLAYER",
@@ -500,15 +509,16 @@
         "2026-12-20": 104.0,
         "2026-12-21": 104.0,
         "2026-12-22": 104.0,
-        "2026-12-23": 104.0
+        "2026-12-23": 104.0,
+        "2026-12-24": 104.0
       },
       "low_price": 104.0,
       "ph_ean": "4255764504011",
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "prev_price": 106.99,
       "prev_date": "2026-12-05",
-      "levering": "Uiterlijk 30 december in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Uiterlijk 31 december in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "COMHOMA",
@@ -571,15 +581,16 @@
         "2026-12-20": 113.99,
         "2026-12-21": 113.99,
         "2026-12-22": 113.99,
-        "2026-12-23": 113.99
+        "2026-12-23": 113.99,
+        "2026-12-24": 113.99
       },
       "low_price": 113.99,
       "ph_ean": "4255764513754",
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "prev_price": 116.99,
       "prev_date": "2026-12-05",
-      "levering": "Uiterlijk 30 december in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Uiterlijk 31 december in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Huzaro",
@@ -617,13 +628,14 @@
       "ph": {
         "2026-12-21": 100.99,
         "2026-12-22": 100.99,
-        "2026-12-23": 100.99
+        "2026-12-23": 100.99,
+        "2026-12-24": 100.99
       },
       "low_price": 100.99,
       "ph_ean": "5903796019001",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
-      "synced": "2026-12-23"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
+      "synced": "2026-12-24"
     }
   ],
   "guide": [

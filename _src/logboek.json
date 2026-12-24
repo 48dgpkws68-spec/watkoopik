@@ -369,14 +369,24 @@
     "paar": true,
     "waarom": "niet meer leverbaar bij bol",
     "bron": "data"
+   },
+   {
+    "d": "2026-12-24",
+    "t": "vervangen",
+    "uit": "LG G5 OLED65G55LW",
+    "in": "LG G6 OLED65G64LW",
+    "plek": 1,
+    "paar": true,
+    "waarom": "niet meer leverbaar bij bol",
+    "bron": "data"
    }
   ],
-  "_tot": "ad2d4d1367cbfda502d862f5ba54b8eb771c6276",
+  "_tot": "bfcf19ccefd195900e403498a98be0274b27813f",
   "_ps": [
    {
     "brand": "LG",
-    "name": "G5 OLED65G55LW",
-    "ean": "8806096363706"
+    "name": "G6 OLED65G64LW",
+    "ean": "8806096686072"
    },
    {
     "brand": "Samsung",
@@ -872,8 +882,19 @@
  "beste-robotstofzuiger-met-dweilfunctie": {
   "start": "2026-10-17",
   "n": 10,
-  "events": [],
-  "_tot": "45a2d90dab693eb2e4e5e5a187715db138ae0f00",
+  "events": [
+   {
+    "d": "2026-12-24",
+    "t": "vervangen",
+    "uit": "Dreame Matrix10 Ultra White",
+    "in": "Dreame X50 Ultra Complete",
+    "plek": 3,
+    "paar": true,
+    "waarom": "niet meer leverbaar bij bol",
+    "bron": "data"
+   }
+  ],
+  "_tot": "bfcf19ccefd195900e403498a98be0274b27813f",
   "_ps": [
    {
     "brand": "Roborock",
@@ -887,8 +908,8 @@
    },
    {
     "brand": "Dreame",
-    "name": "Matrix10 Ultra White",
-    "ean": "6978515252549"
+    "name": "X50 Ultra Complete",
+    "ean": "6977328065452"
    },
    {
     "brand": "Roborock",
@@ -3491,9 +3512,19 @@
     "paar": true,
     "waarom": "maat 240x200 niet meer leverbaar bij bol, hetzelfde dekbed in 240x220 wel",
     "bron": "data"
+   },
+   {
+    "d": "2026-12-24",
+    "t": "vervangen",
+    "uit": "Castella Sirius 4 Seizoenen Dekbed 90% Eendendons 240x220",
+    "in": "Castella Sirius 4 Seizoenen Dekbed 90% Eendendons 240x200",
+    "plek": 2,
+    "paar": true,
+    "waarom": "andere maat, 240x220 niet meer leverbaar bij bol",
+    "bron": "data"
    }
   ],
-  "_tot": "45a2d90dab693eb2e4e5e5a187715db138ae0f00",
+  "_tot": "bfcf19ccefd195900e403498a98be0274b27813f",
   "_ps": [
    {
     "brand": "Ducky Dons",
@@ -3502,8 +3533,8 @@
    },
    {
     "brand": "Castella",
-    "name": "Sirius 4 Seizoenen Dekbed 90% Eendendons 240x220",
-    "ean": "8720701885356"
+    "name": "Sirius 4 Seizoenen Dekbed 90% Eendendons 240x200",
+    "ean": "8720701885349"
    },
    {
     "brand": "Slaapspeciaal",

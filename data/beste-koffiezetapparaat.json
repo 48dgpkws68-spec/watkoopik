@@ -58,19 +58,20 @@
       "ph": {
         "2026-12-21": 99.99,
         "2026-12-22": 99.99,
-        "2026-12-23": 99.99
+        "2026-12-23": 99.99,
+        "2026-12-24": 99.99
       },
       "low_price": 99.99,
       "ph_ean": "4006508222575",
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
       "rating": 4.2,
-      "synced": "2026-12-23"
+      "synced": "2026-12-24"
     },
     {
       "brand": "Moccamaster",
       "name": "KBG Select filterkoffiezetapparaat zwart",
-      "price": 256.41,
+      "price": 247.25,
       "score": 9.1,
       "label": "Beste premium",
       "reviews": "bol-score 4,6 van 5",
@@ -102,14 +103,17 @@
       "ph": {
         "2026-12-21": 256.41,
         "2026-12-22": 256.41,
-        "2026-12-23": 256.41
+        "2026-12-23": 256.41,
+        "2026-12-24": 247.25
       },
-      "low_price": 256.41,
+      "low_price": 247.25,
       "ph_ean": "8712072539877",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
       "rating": 4.6,
-      "synced": "2026-12-23"
+      "synced": "2026-12-24",
+      "prev_price": 256.41,
+      "prev_date": "2026-12-23"
     },
     {
       "brand": "Bosch",
@@ -146,14 +150,15 @@
       "ph": {
         "2026-12-21": 46.29,
         "2026-12-22": 46.29,
-        "2026-12-23": 46.29
+        "2026-12-23": 46.29,
+        "2026-12-24": 46.29
       },
       "low_price": 46.29,
       "ph_ean": "4242005396900",
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
       "rating": 4.7,
-      "synced": "2026-12-23"
+      "synced": "2026-12-24"
     },
     {
       "brand": "Severin",
@@ -190,19 +195,20 @@
       "ph": {
         "2026-12-21": 139.0,
         "2026-12-22": 139.0,
-        "2026-12-23": 139.0
+        "2026-12-23": 139.0,
+        "2026-12-24": 139.0
       },
       "low_price": 139.0,
       "ph_ean": "4008146042256",
-      "levering": "Uiterlijk 29 december in huis",
-      "levering_check": "2026-12-23",
+      "levering": "Uiterlijk 30 december in huis",
+      "levering_check": "2026-12-24",
       "rating": 4.5,
-      "synced": "2026-12-23"
+      "synced": "2026-12-24"
     },
     {
       "brand": "WMF",
       "name": "KITCHENminis Aroma Thermo to go 0412260011",
-      "price": 75.22,
+      "price": 78.0,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -234,16 +240,17 @@
       "ph": {
         "2026-12-21": 78.0,
         "2026-12-22": 78.0,
-        "2026-12-23": 75.22
+        "2026-12-23": 75.22,
+        "2026-12-24": 78.0
       },
       "low_price": 75.22,
       "ph_ean": "4211129130462",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
       "rating": 4.5,
-      "synced": "2026-12-23",
-      "prev_price": 78.0,
-      "prev_date": "2026-12-22"
+      "synced": "2026-12-24",
+      "prev_price": 75.22,
+      "prev_date": "2026-12-23"
     },
     {
       "brand": "Melitta",
@@ -280,14 +287,15 @@
       "ph": {
         "2026-12-21": 48.99,
         "2026-12-22": 48.99,
-        "2026-12-23": 48.99
+        "2026-12-23": 48.99,
+        "2026-12-24": 48.99
       },
       "low_price": 48.99,
       "ph_ean": "4006508209521",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
       "rating": 4.7,
-      "synced": "2026-12-23"
+      "synced": "2026-12-24"
     },
     {
       "brand": "Braun",
@@ -324,21 +332,22 @@
       "ph": {
         "2026-12-21": 75.95,
         "2026-12-22": 75.95,
-        "2026-12-23": 76.0
+        "2026-12-23": 76.0,
+        "2026-12-24": 76.0
       },
       "low_price": 75.95,
       "ph_ean": "8021098320247",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
       "rating": 4.1,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "prev_price": 75.95,
       "prev_date": "2026-12-22"
     },
     {
       "brand": "Severin",
       "name": "KA 4810 koffiezetapparaat met bonenmaler",
-      "price": 143.39,
+      "price": 128.57,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -369,21 +378,23 @@
       "image": "https://media.s-bol.com/367Jgp7qwy0n/442x840.jpg",
       "ph": {
         "2026-12-21": 151.7,
-        "2026-12-22": 143.39
+        "2026-12-22": 143.39,
+        "2026-12-23": 143.39,
+        "2026-12-24": 128.57
       },
-      "low_price": 143.39,
+      "low_price": 128.57,
       "ph_ean": "4008146022098",
-      "levering": "",
-      "levering_check": "2026-12-23",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
       "rating": 4.5,
-      "synced": "2026-12-23",
-      "prev_price": 151.7,
-      "prev_date": "2026-12-21"
+      "synced": "2026-12-24",
+      "prev_price": 143.39,
+      "prev_date": "2026-12-23"
     },
     {
       "brand": "Philips",
       "name": "Café Gaia HD7547/80 koffiezetapparaat met thermoskan",
-      "price": 88.99,
+      "price": 79.0,
       "score": 8.1,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -415,16 +426,17 @@
       "ph": {
         "2026-12-21": 79.0,
         "2026-12-22": 79.0,
-        "2026-12-23": 88.99
+        "2026-12-23": 88.99,
+        "2026-12-24": 79.0
       },
       "low_price": 79.0,
       "ph_ean": "8710103769200",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
       "rating": 4.3,
-      "synced": "2026-12-23",
-      "prev_price": 79.0,
-      "prev_date": "2026-12-22"
+      "synced": "2026-12-24",
+      "prev_price": 88.99,
+      "prev_date": "2026-12-23"
     },
     {
       "brand": "Tristar",
@@ -461,14 +473,15 @@
       "ph": {
         "2026-12-21": 18.99,
         "2026-12-22": 18.99,
-        "2026-12-23": 18.99
+        "2026-12-23": 18.99,
+        "2026-12-24": 18.99
       },
       "low_price": 18.99,
       "ph_ean": "8712836995376",
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
       "rating": 4.4,
-      "synced": "2026-12-23"
+      "synced": "2026-12-24"
     }
   ],
   "guide": [

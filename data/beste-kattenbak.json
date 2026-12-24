@@ -26,7 +26,7 @@
     {
       "brand": "Flamingo",
       "name": "Trini kattentoilet met kap maat L taupe",
-      "price": 29.8,
+      "price": 19.99,
       "score": 9.3,
       "label": "Beste keuze",
       "reviews": "bol-score 4,5 van 5",
@@ -58,19 +58,22 @@
         "2026-12-20": 29.8,
         "2026-12-21": 29.8,
         "2026-12-22": 29.8,
-        "2026-12-23": 29.8
+        "2026-12-23": 29.8,
+        "2026-12-24": 19.99
       },
-      "low_price": 29.8,
+      "low_price": 19.99,
       "ph_ean": "5400585288469",
-      "levering": "Uiterlijk 28 december in huis",
-      "levering_check": "2026-12-23",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
       "rating": 4.5,
-      "synced": "2026-12-23"
+      "synced": "2026-12-24",
+      "prev_price": 29.8,
+      "prev_date": "2026-12-23"
     },
     {
       "brand": "Savic",
       "name": "Nestor kattenbak met inklapbare voorkant grijs/wit",
-      "price": 26.69,
+      "price": 25.2,
       "score": 9.0,
       "label": null,
       "reviews": "bol-score 4,1 van 5",
@@ -102,16 +105,17 @@
         "2026-12-20": 23.99,
         "2026-12-21": 23.99,
         "2026-12-22": 24.79,
-        "2026-12-23": 26.69
+        "2026-12-23": 26.69,
+        "2026-12-24": 25.2
       },
       "low_price": 23.99,
       "ph_ean": "5411388022716",
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
+      "levering": "Op voorraad. Voor 20:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
       "rating": 4.1,
-      "synced": "2026-12-23",
-      "prev_price": 24.79,
-      "prev_date": "2026-12-22"
+      "synced": "2026-12-24",
+      "prev_price": 26.69,
+      "prev_date": "2026-12-23"
     },
     {
       "brand": "Moderna",
@@ -148,14 +152,15 @@
         "2026-12-20": 18.0,
         "2026-12-21": 18.0,
         "2026-12-22": 18.0,
-        "2026-12-23": 18.58
+        "2026-12-23": 18.58,
+        "2026-12-24": 18.58
       },
       "low_price": 18.0,
       "ph_ean": "5412087019472",
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
+      "levering": "Op voorraad. Voor 20:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
       "rating": 4.5,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "prev_price": 18.0,
       "prev_date": "2026-12-22"
     },
@@ -194,19 +199,20 @@
         "2026-12-20": 38.99,
         "2026-12-21": 38.99,
         "2026-12-22": 38.99,
-        "2026-12-23": 38.99
+        "2026-12-23": 38.99,
+        "2026-12-24": 38.99
       },
       "low_price": 38.99,
       "ph_ean": "0022517440810",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
       "rating": 4.5,
-      "synced": "2026-12-23"
+      "synced": "2026-12-24"
     },
     {
       "brand": "Savic",
       "name": "Nestor Jumbo kattenbak XL grijs/wit",
-      "price": 40.8,
+      "price": 44.78,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,1 van 5",
@@ -238,16 +244,17 @@
         "2026-12-20": 39.4,
         "2026-12-21": 39.4,
         "2026-12-22": 38.6,
-        "2026-12-23": 40.8
+        "2026-12-23": 40.8,
+        "2026-12-24": 44.78
       },
       "low_price": 38.6,
       "ph_ean": "5411388020019",
-      "levering": "Op voorraad. Voor 20:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
+      "levering": "Op voorraad. Voor 20:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
       "rating": 4.1,
-      "synced": "2026-12-23",
-      "prev_price": 38.6,
-      "prev_date": "2026-12-22"
+      "synced": "2026-12-24",
+      "prev_price": 40.8,
+      "prev_date": "2026-12-23"
     },
     {
       "brand": "Flamingo",
@@ -284,14 +291,15 @@
         "2026-12-20": 48.5,
         "2026-12-21": 48.5,
         "2026-12-22": 48.5,
-        "2026-12-23": 48.5
+        "2026-12-23": 48.5,
+        "2026-12-24": 48.5
       },
       "low_price": 48.5,
       "ph_ean": "5400585200737",
-      "levering": "Uiterlijk 28 december in huis",
-      "levering_check": "2026-12-23",
+      "levering": "Uiterlijk 29 december in huis",
+      "levering_check": "2026-12-24",
       "rating": 4.5,
-      "synced": "2026-12-23"
+      "synced": "2026-12-24"
     },
     {
       "brand": "Devoko",
@@ -328,19 +336,20 @@
         "2026-12-20": 169.99,
         "2026-12-21": 169.99,
         "2026-12-22": 169.99,
-        "2026-12-23": 169.99
+        "2026-12-23": 169.99,
+        "2026-12-24": 169.99
       },
       "low_price": 169.99,
       "ph_ean": "6980561907137",
-      "levering": "Uiterlijk 4 januari in huis",
-      "levering_check": "2026-12-23",
+      "levering": "Uiterlijk 5 januari in huis",
+      "levering_check": "2026-12-24",
       "rating": 4.6,
-      "synced": "2026-12-23"
+      "synced": "2026-12-24"
     },
     {
       "brand": "Curver",
       "name": "Kattenbak met lade antraciet",
-      "price": 42.85,
+      "price": 51.99,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -372,14 +381,17 @@
         "2026-12-20": 42.85,
         "2026-12-21": 42.85,
         "2026-12-22": 42.85,
-        "2026-12-23": 42.85
+        "2026-12-23": 42.85,
+        "2026-12-24": 51.99
       },
       "low_price": 42.85,
       "ph_ean": "3253920615008",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
       "rating": 4.3,
-      "synced": "2026-12-23"
+      "synced": "2026-12-24",
+      "prev_price": 42.85,
+      "prev_date": "2026-12-23"
     },
     {
       "brand": "IRIS",
@@ -416,14 +428,15 @@
         "2026-12-20": 24.99,
         "2026-12-21": 24.99,
         "2026-12-22": 24.99,
-        "2026-12-23": 24.99
+        "2026-12-23": 24.99,
+        "2026-12-24": 24.99
       },
       "low_price": 24.99,
       "ph_ean": "8716382197703",
-      "levering": "Uiterlijk 29 december in huis",
-      "levering_check": "2026-12-23",
+      "levering": "Uiterlijk 30 december in huis",
+      "levering_check": "2026-12-24",
       "rating": 4.0,
-      "synced": "2026-12-23"
+      "synced": "2026-12-24"
     },
     {
       "brand": "Savic",
@@ -460,14 +473,15 @@
         "2026-12-20": 14.5,
         "2026-12-21": 14.5,
         "2026-12-22": 14.5,
-        "2026-12-23": 15.49
+        "2026-12-23": 15.49,
+        "2026-12-24": 15.49
       },
       "low_price": 14.5,
       "ph_ean": "5411388026417",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
       "rating": 4.5,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "prev_price": 14.5,
       "prev_date": "2026-12-22"
     }

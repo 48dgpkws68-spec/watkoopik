@@ -62,14 +62,15 @@
         "2026-12-20": 2339.0,
         "2026-12-21": 2339.0,
         "2026-12-22": 2339.0,
-        "2026-12-23": 2339.0
+        "2026-12-23": 2339.0,
+        "2026-12-24": 2339.0
       },
       "low_price": 2299.0,
       "ph_ean": "5055948963264",
       "rating": 4.9,
-      "synced": "2026-12-23",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
+      "synced": "2026-12-24",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
       "prev_price": 2299.0,
       "prev_date": "2026-12-16"
     },
@@ -107,14 +108,15 @@
       "ph": {
         "2026-12-21": 3399.0,
         "2026-12-22": 3399.0,
-        "2026-12-23": 3399.0
+        "2026-12-23": 3399.0,
+        "2026-12-24": 3399.0
       },
       "low_price": 3399.0,
       "ph_ean": "5055948963295",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
       "rating": 4.9,
-      "synced": "2026-12-23"
+      "synced": "2026-12-24"
     },
     {
       "brand": "AZZA",
@@ -150,13 +152,14 @@
       "ph": {
         "2026-12-21": 2315.0,
         "2026-12-22": 2315.0,
-        "2026-12-23": 2315.0
+        "2026-12-23": 2315.0,
+        "2026-12-24": 2315.0
       },
       "low_price": 2315.0,
       "ph_ean": "8721447842030",
-      "levering": "Uiterlijk 29 december in huis",
-      "levering_check": "2026-12-23",
-      "synced": "2026-12-23"
+      "levering": "Uiterlijk 30 december in huis",
+      "levering_check": "2026-12-24",
+      "synced": "2026-12-24"
     },
     {
       "brand": "Scan",
@@ -221,15 +224,16 @@
         "2026-12-20": 2639.0,
         "2026-12-21": 2639.0,
         "2026-12-22": 2639.0,
-        "2026-12-23": 2639.0
+        "2026-12-23": 2639.0,
+        "2026-12-24": 2639.0
       },
       "low_price": 2499.0,
       "ph_ean": "5055948963271",
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "prev_price": 2599.99,
       "prev_date": "2026-12-15",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "AZZA",
@@ -262,9 +266,8 @@
       "bol_title": "AZZA Prime Gaming PC - AMD Ryzen 7 5700X - NVIDIA RTX 5070 - 32 GB RAM - 1 TB SSD - WiFi",
       "url": "https://www.bol.com/nl/nl/p/azza-prime-argb-gaming-pc-amd-ryzen-7-5700x-geforce-rtx-5070-12-gddr7-32-gb-ddr4-1-tb-ssd-nvme-windows-11-pro/9300000228944025/",
       "image": "https://media.s-bol.com/JBGDmWvMAxYy/8q5V6Lj/550x681.jpg",
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "ph": {
-        "2026-10-24": 1699.0,
         "2026-10-25": 1699.0,
         "2026-10-26": 1699.0,
         "2026-10-27": 1699.0,
@@ -322,15 +325,16 @@
         "2026-12-20": 1809.0,
         "2026-12-21": 1809.0,
         "2026-12-22": 1809.0,
-        "2026-12-23": 1809.0
+        "2026-12-23": 1809.0,
+        "2026-12-24": 1809.0
       },
       "low_price": 1699.0,
       "prev_price": 1825.0,
       "prev_date": "2026-12-16",
       "ph_ean": "8721161189695",
       "rating": 5.0,
-      "levering": "Uiterlijk 29 december in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Uiterlijk 30 december in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Fractal Design",
@@ -412,21 +416,22 @@
         "2026-12-20": 3055.0,
         "2026-12-21": 3055.0,
         "2026-12-22": 3165.0,
-        "2026-12-23": 3165.0
+        "2026-12-23": 3165.0,
+        "2026-12-24": 3165.0
       },
       "low_price": 2789.0,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "prev_price": 3055.0,
       "prev_date": "2026-12-21",
       "ph_ean": "8721447841620",
       "rating": 5.0,
-      "levering": "Uiterlijk 29 december in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Uiterlijk 30 december in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "MSI",
       "name": "Pano Gaming PC (Ryzen 7 9800X3D, Radeon RX 9070 XT)",
-      "price": 2615.0,
+      "price": 2649.0,
       "score": 8.7,
       "label": null,
       "reviews": "",
@@ -454,9 +459,8 @@
       "bol_title": "MSI Pano Gaming PC - AMD Ryzen 7 9800X3D - Radeon RX 9070 XT - 32 GB RAM - 1 TB SSD - WiFi - BT",
       "url": "https://www.bol.com/nl/nl/p/msi-pano-gaming-pc-amd-ryzen-7-9800x3d-radeon-rx-9070-xt-32-gb-ram-1-tb-ssd-wifi-bt/9300000266928300/",
       "image": "https://media.s-bol.com/m3mp8Wn71kqn/4RmYDxV/550x590.jpg",
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "ph": {
-        "2026-10-24": 2375.0,
         "2026-10-25": 2375.0,
         "2026-10-26": 2375.0,
         "2026-10-27": 2375.0,
@@ -514,14 +518,15 @@
         "2026-12-20": 2615.0,
         "2026-12-21": 2615.0,
         "2026-12-22": 2615.0,
-        "2026-12-23": 2615.0
+        "2026-12-23": 2615.0,
+        "2026-12-24": 2649.0
       },
       "low_price": 2325.0,
-      "prev_price": 2535.0,
-      "prev_date": "2026-12-07",
+      "prev_price": 2615.0,
+      "prev_date": "2026-12-23",
       "ph_ean": "8721447841965",
-      "levering": "Uiterlijk 29 december in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Uiterlijk 30 december in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Lenovo",
@@ -557,14 +562,15 @@
       "ph": {
         "2026-12-21": 1699.0,
         "2026-12-22": 1699.0,
-        "2026-12-23": 1699.0
+        "2026-12-23": 1699.0,
+        "2026-12-24": 1699.0
       },
       "low_price": 1699.0,
       "ph_ean": "0199274389871",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
       "rating": 5.0,
-      "synced": "2026-12-23"
+      "synced": "2026-12-24"
     },
     {
       "brand": "Lenovo",
@@ -612,9 +618,9 @@
       },
       "low_price": 1375.95,
       "ph_ean": "0199275159718",
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "levering": "",
-      "levering_check": "2026-12-23"
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Scan",
@@ -688,16 +694,17 @@
         "2026-12-20": 1049.0,
         "2026-12-21": 1049.0,
         "2026-12-22": 1049.0,
-        "2026-12-23": 1049.0
+        "2026-12-23": 1049.0,
+        "2026-12-24": 1049.0
       },
       "low_price": 999.0,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "ph_ean": "5055948968580",
       "prev_price": 1099.99,
       "prev_date": "2026-12-08",
       "rating": 5.0,
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     }
   ],
   "guide": [

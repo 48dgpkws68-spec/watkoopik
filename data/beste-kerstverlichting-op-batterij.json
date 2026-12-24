@@ -25,7 +25,7 @@
     {
       "brand": "Cheqo",
       "name": "Clusterverlichting 200 LED extra warm wit op batterij",
-      "price": 16.99,
+      "price": 17.99,
       "ean": "8721458039146",
       "score": 9.2,
       "label": "Beste keuze",
@@ -69,16 +69,18 @@
         "2026-12-18": 16.99,
         "2026-12-19": 16.99,
         "2026-12-20": 16.99,
-        "2026-12-21": 16.99
+        "2026-12-21": 16.99,
+        "2026-12-23": 16.99,
+        "2026-12-24": 17.99
       },
       "low_price": 16.99,
       "ph_ean": "8721458039146",
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "rating": 3.3,
-      "prev_price": 22.99,
-      "prev_date": "2026-12-11",
-      "levering": "",
-      "levering_check": "2026-12-23"
+      "prev_price": 16.99,
+      "prev_date": "2026-12-23",
+      "levering": "Uiterlijk 30 december in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Merkloos",
@@ -131,16 +133,17 @@
         "2026-12-20": 8.7,
         "2026-12-21": 8.7,
         "2026-12-22": 8.7,
-        "2026-12-23": 8.7
+        "2026-12-23": 8.7,
+        "2026-12-24": 8.7
       },
       "low_price": 8.7,
       "ph_ean": "8719202261851",
       "rating": 4.2,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "prev_price": 11.95,
       "prev_date": "2026-12-08",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Op voorraad. Voor 12:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Konstsmide",
@@ -194,13 +197,14 @@
         "2026-12-20": 32.95,
         "2026-12-21": 32.95,
         "2026-12-22": 32.95,
-        "2026-12-23": 32.95
+        "2026-12-23": 32.95,
+        "2026-12-24": 32.95
       },
       "low_price": 32.95,
       "ph_ean": "7318302372804",
-      "synced": "2026-12-23",
-      "levering": "Uiterlijk 28 december in huis",
-      "levering_check": "2026-12-23"
+      "synced": "2026-12-24",
+      "levering": "Uiterlijk 29 december in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Levano",
@@ -244,9 +248,9 @@
       },
       "low_price": 19.99,
       "ph_ean": "4745092970706",
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "levering": "",
-      "levering_check": "2026-12-23",
+      "levering_check": "2026-12-24",
       "prev_price": 19.99,
       "prev_date": "2026-12-16"
     },
@@ -301,16 +305,17 @@
         "2026-12-20": 11.99,
         "2026-12-21": 11.99,
         "2026-12-22": 11.99,
-        "2026-12-23": 11.99
+        "2026-12-23": 11.99,
+        "2026-12-24": 11.99
       },
       "low_price": 11.99,
       "ph_ean": "8713619370847",
       "rating": 4.1,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "prev_price": 12.02,
       "prev_date": "2026-12-06",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Op voorraad. Voor 12:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "BOTC",
@@ -319,7 +324,7 @@
       "ean": "8720847280008",
       "score": 8.4,
       "label": null,
-      "reviews": "bol-score 4,2 van 5",
+      "reviews": "bol-score 4,1 van 5",
       "oneliner": "Snoer van 10 meter op batterij met afstandsbediening.",
       "specs": {
         "Type": "Lichtsnoer",
@@ -363,16 +368,17 @@
         "2026-12-20": 11.03,
         "2026-12-21": 11.03,
         "2026-12-22": 11.03,
-        "2026-12-23": 12.98
+        "2026-12-23": 12.98,
+        "2026-12-24": 12.98
       },
       "low_price": 11.03,
       "ph_ean": "8720847280008",
-      "rating": 4.2,
-      "synced": "2026-12-23",
+      "rating": 4.1,
+      "synced": "2026-12-24",
       "prev_price": 11.03,
       "prev_date": "2026-12-22",
       "levering": "6 dagen",
-      "levering_check": "2026-12-23"
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Kerstkroon",
@@ -425,11 +431,11 @@
       },
       "low_price": 22.95,
       "ph_ean": "8721516338792",
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "prev_price": 23.95,
       "prev_date": "2026-12-08",
       "levering": "",
-      "levering_check": "2026-12-23",
+      "levering_check": "2026-12-24",
       "rating": 5.0
     },
     {
@@ -482,13 +488,14 @@
         "2026-12-20": 16.99,
         "2026-12-21": 16.99,
         "2026-12-22": 16.99,
-        "2026-12-23": 16.99
+        "2026-12-23": 16.99,
+        "2026-12-24": 16.99
       },
       "low_price": 16.99,
       "ph_ean": "8721458042597",
-      "synced": "2026-12-23",
-      "levering": "Uiterlijk 28 december in huis",
-      "levering_check": "2026-12-23",
+      "synced": "2026-12-24",
+      "levering": "Uiterlijk 30 december in huis",
+      "levering_check": "2026-12-24",
       "prev_price": 17.99,
       "prev_date": "2026-12-19"
     },
@@ -543,16 +550,17 @@
         "2026-12-20": 17.95,
         "2026-12-21": 17.95,
         "2026-12-22": 17.95,
-        "2026-12-23": 17.95
+        "2026-12-23": 17.95,
+        "2026-12-24": 17.95
       },
       "low_price": 7.95,
       "ph_ean": "8720986036900",
       "rating": 3.9,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "prev_price": 7.95,
       "prev_date": "2026-12-19",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Merkloos",
@@ -605,14 +613,15 @@
         "2026-12-20": 14.99,
         "2026-12-21": 14.99,
         "2026-12-22": 14.99,
-        "2026-12-23": 14.99
+        "2026-12-23": 14.99,
+        "2026-12-24": 14.99
       },
       "low_price": 14.99,
       "ph_ean": "8592920113721",
       "rating": 4.0,
-      "synced": "2026-12-23",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "synced": "2026-12-24",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     }
   ],
   "guide": [
