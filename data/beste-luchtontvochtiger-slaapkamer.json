@@ -22,7 +22,7 @@
     {
       "brand": "Qlima",
       "name": "DD 808",
-      "price": 260.54,
+      "price": 255.64,
       "score": 9.2,
       "label": "Beste keuze",
       "reviews": "bol-score 4,6 van 5",
@@ -102,16 +102,17 @@
         "2026-12-20": 260.54,
         "2026-12-21": 261.34,
         "2026-12-22": 261.14,
-        "2026-12-23": 260.54
+        "2026-12-23": 260.54,
+        "2026-12-24": 255.64
       },
       "low_price": 241.27,
-      "synced": "2026-12-23",
-      "prev_price": 261.14,
-      "prev_date": "2026-12-22",
+      "synced": "2026-12-24",
+      "prev_price": 260.54,
+      "prev_date": "2026-12-23",
       "ph_ean": "8713508793054",
       "rating": 4.6,
-      "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Op voorraad. Voor 12:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Pro Breeze",
@@ -149,18 +150,19 @@
       "ph": {
         "2026-12-21": 109.99,
         "2026-12-22": 109.99,
-        "2026-12-23": 109.99
+        "2026-12-23": 109.99,
+        "2026-12-24": 109.99
       },
       "low_price": 109.99,
       "ph_ean": "5060596028197",
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
-      "synced": "2026-12-23"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
+      "synced": "2026-12-24"
     },
     {
       "brand": "Meaco",
       "name": "Arete One 25L",
-      "price": 460.16,
+      "price": 299.0,
       "score": 9.0,
       "label": "Beste premium",
       "reviews": "bol-score 4,8 van 5",
@@ -222,21 +224,22 @@
         "2026-12-20": 460.16,
         "2026-12-21": 460.16,
         "2026-12-22": 460.16,
-        "2026-12-23": 460.16
+        "2026-12-23": 460.16,
+        "2026-12-24": 299.0
       },
-      "low_price": 460.14,
+      "low_price": 299.0,
       "ph_ean": "5060409601777",
-      "synced": "2026-12-23",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
-      "prev_price": 460.14,
-      "prev_date": "2026-12-20"
+      "synced": "2026-12-24",
+      "levering": "6 dagen",
+      "levering_check": "2026-12-24",
+      "prev_price": 460.16,
+      "prev_date": "2026-12-23"
     },
     {
       "label": null,
       "brand": "EUROM",
       "name": "Drybest 20C",
-      "price": 175.67,
+      "price": 165.39,
       "score": 8.4,
       "reviews": "bol-score 4,6 van 5",
       "oneliner": "Compressor-ontvochtiger van 20 liter per dag van het Nederlandse merk EUROM.",
@@ -316,16 +319,17 @@
         "2026-12-20": 175.57,
         "2026-12-21": 176.37,
         "2026-12-22": 175.77,
-        "2026-12-23": 175.67
+        "2026-12-23": 175.67,
+        "2026-12-24": 165.39
       },
-      "low_price": 166.49,
-      "synced": "2026-12-23",
-      "prev_price": 175.77,
-      "prev_date": "2026-12-22",
+      "low_price": 165.39,
+      "synced": "2026-12-24",
+      "prev_price": 175.67,
+      "prev_date": "2026-12-23",
       "ph_ean": "8713415370980",
       "rating": 4.6,
-      "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Op voorraad. Voor 12:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Vibrix",
@@ -359,9 +363,8 @@
       "bol_title": "Vibrix DryFlow6 Luchtontvochtiger 6 liter per dag – Tot 25 m² – Was-droog functie & afvoerslang – Ontvochtiger voor slaapkamer, badkamer en huis",
       "url": "https://www.bol.com/nl/nl/p/vibrix-dryflow6-luchtontvochtiger/9300000231102783/",
       "image": "https://media.s-bol.com/R3n1lO9oQ3yV/nRGq1q7/550x550.jpg",
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "ph": {
-        "2026-10-24": 159.0,
         "2026-10-25": 159.0,
         "2026-10-26": 159.0,
         "2026-10-27": 159.0,
@@ -419,20 +422,21 @@
         "2026-12-20": 109.0,
         "2026-12-21": 109.0,
         "2026-12-22": 109.0,
-        "2026-12-23": 109.0
+        "2026-12-23": 109.0,
+        "2026-12-24": 109.0
       },
       "low_price": 109.0,
       "prev_price": 139.95,
       "prev_date": "2026-12-16",
       "ph_ean": "8721082170437",
       "rating": 4.6,
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Qlima",
       "name": "D 812 Smart",
-      "price": 186.37,
+      "price": 186.47,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -461,9 +465,8 @@
       "bol_title": "Qlima D 812 Smart - Luchtontvochtiger - Ontvochtiger 12 Liter per dag - Voorzien van HAF en Koolstoffilter - Geschikt voor Woonkamer, Slaapkamer, Badkamer en Kelder - Bedienbaar via App - Stil in gebruik",
       "url": "https://www.bol.com/nl/nl/p/qlima-d-812-smart-luchtontvochtiger-12l-dag-geschikt-voor-woonkamer-slaapkamer-badkamer-babykamer/9300000158478960/",
       "image": "https://media.s-bol.com/RD2lGoPj3N1q/mZwKkor/550x821.jpg",
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "ph": {
-        "2026-10-24": 181.79,
         "2026-10-25": 181.79,
         "2026-10-26": 181.79,
         "2026-10-27": 181.79,
@@ -521,15 +524,16 @@
         "2026-12-20": 185.67,
         "2026-12-21": 186.47,
         "2026-12-22": 186.47,
-        "2026-12-23": 186.37
+        "2026-12-23": 186.37,
+        "2026-12-24": 186.47
       },
       "low_price": 181.79,
-      "prev_price": 186.47,
-      "prev_date": "2026-12-22",
+      "prev_price": 186.37,
+      "prev_date": "2026-12-23",
       "ph_ean": "8713508793023",
       "rating": 4.3,
-      "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Op voorraad. Voor 12:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "De'Longhi",
@@ -594,14 +598,15 @@
         "2026-12-20": 204.0,
         "2026-12-21": 204.0,
         "2026-12-22": 204.0,
-        "2026-12-23": 204.0
+        "2026-12-23": 204.0,
+        "2026-12-24": 204.0
       },
       "low_price": 198.0,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "prev_price": 198.0,
       "prev_date": "2026-12-13",
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Trotec",
@@ -635,9 +640,8 @@
       "bol_title": "TROTEC Luchtontvochtiger TTK 26 E",
       "url": "https://www.bol.com/nl/nl/p/trotec-luchtontvochtiger-ttk-26-e/9200000094379670/",
       "image": "https://media.s-bol.com/qMPyrYD7j4Jy/Ro9Bn6R/547x840.jpg",
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "ph": {
-        "2026-10-24": 109.99,
         "2026-10-25": 109.99,
         "2026-10-26": 109.99,
         "2026-10-27": 109.99,
@@ -695,13 +699,14 @@
         "2026-12-20": 109.99,
         "2026-12-21": 109.99,
         "2026-12-22": 109.99,
-        "2026-12-23": 99.99
+        "2026-12-23": 99.99,
+        "2026-12-24": 99.99
       },
       "low_price": 99.99,
       "ph_ean": "4052138016916",
       "rating": 5.0,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-23",
+      "levering": "Uiterlijk 29 december in huis",
+      "levering_check": "2026-12-24",
       "prev_price": 109.99,
       "prev_date": "2026-12-22"
     },
@@ -737,9 +742,8 @@
       "bol_title": "Dynter Luchtontvochtiger - Dehumidifier - 900 ml/dag - Extra grote 3.8L watertank - Stil (33 dB) met nachtmodus - Timerfunctie - Voor Slaapkamer, Badkamer, Kelder & Kantoor - Compact & Draagbaar - Voorkomt Schimmel & Muffe Lucht (DH251 PRO)",
       "url": "https://www.bol.com/nl/nl/p/dynter-luchtontvochtiger-dehumidifier-900-ml-dag-extra-grote-3-8l-watertank-stil-met-nachtmodus-timerfunctie-voor-slaapkamer-badkamer-kelder-kantoor-compact-draagbaar-voorkomt-schimmel-muffe-lucht/9300000245748883/",
       "image": "https://media.s-bol.com/N330OAG7p7Jp/mqj1o33/550x830.jpg",
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "ph": {
-        "2026-10-24": 89.0,
         "2026-10-25": 89.0,
         "2026-10-26": 89.0,
         "2026-10-27": 89.0,
@@ -797,15 +801,16 @@
         "2026-12-20": 82.95,
         "2026-12-21": 82.95,
         "2026-12-22": 82.95,
-        "2026-12-23": 82.95
+        "2026-12-23": 82.95,
+        "2026-12-24": 82.95
       },
       "low_price": 82.95,
       "ph_ean": "8721325892157",
       "rating": 4.6,
       "prev_price": 89.0,
       "prev_date": "2026-12-08",
-      "levering": "Op voorraad. Voor 22:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "JAP Appliances",
@@ -839,9 +844,8 @@
       "bol_title": "JAP Appliances Enivio D3 - Stille Luchtontvochtiger (<35 dB) voor in de slaapkamer en badkamer - 300ml per dag - Geschikt voor ruimtes tot 15m² - Zwart",
       "url": "https://www.bol.com/nl/nl/p/jap-enivio-d3-stille-luchtontvochtiger-luchtreiniger-voor-in-huis-slaapkamer-badkamer-en-kelder/9300000050816425/",
       "image": "https://media.s-bol.com/YVg3JrvpjQz2/VmLNXlX/504x840.jpg",
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "ph": {
-        "2026-10-24": 39.5,
         "2026-10-25": 39.5,
         "2026-10-26": 39.5,
         "2026-10-27": 39.5,
@@ -899,15 +903,16 @@
         "2026-12-20": 54.99,
         "2026-12-21": 54.99,
         "2026-12-22": 54.99,
-        "2026-12-23": 54.99
+        "2026-12-23": 54.99,
+        "2026-12-24": 54.99
       },
       "low_price": 39.5,
       "ph_ean": "8720246584233",
       "prev_price": 48.95,
       "prev_date": "2026-12-12",
       "rating": 4.3,
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Uiterlijk 4 januari in huis",
+      "levering_check": "2026-12-24"
     }
   ],
   "guide": [

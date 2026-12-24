@@ -90,14 +90,15 @@
         "2026-12-20": 275.0,
         "2026-12-21": 275.0,
         "2026-12-22": 319.0,
-        "2026-12-23": 319.0
+        "2026-12-23": 319.0,
+        "2026-12-24": 319.0
       },
       "low_price": 239.0,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "prev_price": 275.0,
       "prev_date": "2026-12-21",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Duux",
@@ -164,15 +165,16 @@
         "2026-12-20": 154.0,
         "2026-12-21": 154.0,
         "2026-12-22": 149.0,
-        "2026-12-23": 154.0
+        "2026-12-23": 154.0,
+        "2026-12-24": 154.0
       },
       "low_price": 132.99,
       "ph_ean": "8716164992243",
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "prev_price": 149.0,
       "prev_date": "2026-12-22",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Levoit",
@@ -246,21 +248,22 @@
         "2026-12-20": 259.0,
         "2026-12-21": 259.0,
         "2026-12-22": 259.0,
-        "2026-12-23": 259.0
+        "2026-12-23": 259.0,
+        "2026-12-24": 259.0
       },
       "low_price": 259.0,
       "ph_ean": "0810043373685",
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "rating": 4.3,
       "prev_price": 269.0,
       "prev_date": "2026-12-18",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "levering": "7 dagen",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Xiaomi",
       "name": "Smart Air Purifier 4 Pro",
-      "price": 229.94,
+      "price": 236.0,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -289,9 +292,8 @@
       "bol_title": "Xiaomi Smart Air Purifier 4 Pro | Luchtreiniger | 500 m³/u CADR | Tot 60 m² | PM2.5 en PM10 sensor | OLED display | App en spraakbediening | Automatische modus",
       "url": "https://www.bol.com/nl/nl/p/xiaomi-smart-air-purifier-4-pro-luchtreiniger/9300000072830557/",
       "image": "https://media.s-bol.com/BWVqEDQE5BAQ/RoO1LRE/345x840.jpg",
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "ph": {
-        "2026-10-24": 249.99,
         "2026-10-25": 249.99,
         "2026-10-26": 259.95,
         "2026-10-27": 259.95,
@@ -349,15 +351,16 @@
         "2026-12-20": 229.94,
         "2026-12-21": 229.94,
         "2026-12-22": 229.94,
-        "2026-12-23": 229.94
+        "2026-12-23": 229.94,
+        "2026-12-24": 236.0
       },
       "low_price": 219.0,
-      "prev_price": 236.0,
-      "prev_date": "2026-12-20",
+      "prev_price": 229.94,
+      "prev_date": "2026-12-23",
       "ph_ean": "6934177743665",
       "rating": 4.5,
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Rowenta",
@@ -448,16 +451,17 @@
         "2026-12-20": 139.99,
         "2026-12-21": 139.99,
         "2026-12-22": 139.99,
-        "2026-12-23": 139.99
+        "2026-12-23": 139.99,
+        "2026-12-24": 139.99
       },
       "low_price": 108.5,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "prev_price": 118.5,
       "prev_date": "2026-11-13",
       "ph_ean": "3121047260800",
       "rating": 4.2,
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Philips",
@@ -491,9 +495,8 @@
       "bol_title": "Philips Luchtreiniger PureProtect Mini AC0921/14 - Tegen Hooikoorts, Huisstofmijt, Stof en Allergie - HEPA Filter - Ruimtes tot 65 m² - Fluisterstil met Slaapstand - Automatische Stand - Luchtkwaliteitsindicator - Beige",
       "url": "https://www.bol.com/nl/nl/p/philips-pureprotect-mini-900-serie-luchtzuiveraar-ac0921-14/9300000186181889/",
       "image": "https://media.s-bol.com/NqvN0nkJDBPL/xvE01mJ/476x840.jpg",
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "ph": {
-        "2026-10-24": 120.0,
         "2026-10-25": 120.0,
         "2026-10-26": 120.0,
         "2026-10-27": 120.0,
@@ -551,20 +554,21 @@
         "2026-12-20": 127.49,
         "2026-12-21": 127.49,
         "2026-12-22": 127.49,
-        "2026-12-23": 127.49
+        "2026-12-23": 127.49,
+        "2026-12-24": 127.49
       },
       "low_price": 99.99,
       "prev_price": 121.0,
       "prev_date": "2026-12-19",
       "ph_ean": "8720389039416",
       "rating": 4.3,
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Levoit",
       "name": "Core 300S",
-      "price": 164.99,
+      "price": 169.0,
       "score": 8.3,
       "reviews": "bol-score 4,6 van 5",
       "oneliner": "Compacte Levoit met H13-filter, app en 240 m3/u.",
@@ -635,24 +639,26 @@
         "2026-12-19": 164.99,
         "2026-12-20": 164.99,
         "2026-12-21": 164.99,
-        "2026-12-22": 164.99
+        "2026-12-22": 164.99,
+        "2026-12-23": 164.99,
+        "2026-12-24": 169.0
       },
       "low_price": 152.49,
-      "synced": "2026-12-23",
-      "prev_price": 159.99,
-      "prev_date": "2026-12-18",
+      "synced": "2026-12-24",
+      "prev_price": 164.99,
+      "prev_date": "2026-12-23",
       "ph_ean": "0810043373814",
       "rating": 4.6,
-      "levering": "",
-      "levering_check": "2026-12-23"
+      "levering": "6 dagen",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Philips",
       "name": "PureProtect Water 3400-serie AC3421/13",
-      "price": 293.0,
+      "price": 285.0,
       "score": 8.3,
       "label": "Beste premium",
-      "reviews": "bol-score 4,4 van 5",
+      "reviews": "bol-score 4,5 van 5",
       "oneliner": "Luchtreiniger en luchtbevochtiger in één, met HEPA-filter en app.",
       "specs": {
         "CADR": "300 m3/u",
@@ -690,16 +696,17 @@
         "2026-12-20": 293.0,
         "2026-12-21": 293.0,
         "2026-12-22": 293.0,
-        "2026-12-23": 293.0
+        "2026-12-23": 293.0,
+        "2026-12-24": 285.0
       },
-      "low_price": 293.0,
+      "low_price": 285.0,
       "ph_ean": "8720389039270",
-      "rating": 4.4,
-      "synced": "2026-12-23",
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
-      "prev_price": 303.0,
-      "prev_date": "2026-12-16"
+      "rating": 4.5,
+      "synced": "2026-12-24",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
+      "prev_price": 293.0,
+      "prev_date": "2026-12-23"
     },
     {
       "brand": "Coway",
@@ -733,9 +740,8 @@
       "bol_title": "Coway Airmega 150 Luchtreiniger - Voor ruimtes tot 73m² - HEPA filter + koolstoffilter + Wasbaar pre-filter - 281 m³/u - Tegen stof, pollen en allergenen - Fluisterstil (20 dB) - ECARF & Quiet Mark gecertificeerd - Wit",
       "url": "https://www.bol.com/nl/nl/p/coway-airmega-150-luchtreiniger-met-greenhepa-technologie-wit/9300000075750686/",
       "image": "https://media.s-bol.com/qXgln7xLW3Bk/N3BXLv/550x772.jpg",
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "ph": {
-        "2026-10-24": 179.99,
         "2026-10-25": 179.99,
         "2026-10-26": 219.99,
         "2026-10-27": 219.99,
@@ -793,20 +799,21 @@
         "2026-12-20": 159.99,
         "2026-12-21": 219.99,
         "2026-12-22": 219.99,
-        "2026-12-23": 219.99
+        "2026-12-23": 219.99,
+        "2026-12-24": 219.99
       },
       "low_price": 149.99,
       "prev_price": 159.99,
       "prev_date": "2026-12-20",
       "ph_ean": "8809466829130",
       "rating": 4.2,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Philips",
       "name": "PureProtect 700 Series AC0721/13",
-      "price": 90.2,
+      "price": 90.3,
       "score": 7.8,
       "label": null,
       "reviews": "bol-score 4,4 van 5",
@@ -868,16 +875,17 @@
         "2026-12-20": 90.9,
         "2026-12-21": 90.9,
         "2026-12-22": 90.9,
-        "2026-12-23": 90.2
+        "2026-12-23": 90.2,
+        "2026-12-24": 90.3
       },
       "low_price": 90.2,
       "ph_ean": "8720389081132",
       "rating": 4.4,
-      "synced": "2026-12-23",
-      "prev_price": 90.9,
-      "prev_date": "2026-12-22",
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "synced": "2026-12-24",
+      "prev_price": 90.2,
+      "prev_date": "2026-12-23",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     }
   ],
   "guide": [

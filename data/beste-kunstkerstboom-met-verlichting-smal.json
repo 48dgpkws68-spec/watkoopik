@@ -62,13 +62,14 @@
         "2026-12-20": 75.3,
         "2026-12-21": 75.3,
         "2026-12-22": 74.96,
-        "2026-12-23": 74.96
+        "2026-12-23": 74.96,
+        "2026-12-24": 74.96
       },
       "low_price": 74.16,
       "ph_ean": "8720967840274",
-      "levering": "7 dagen",
-      "levering_check": "2026-12-23",
-      "synced": "2026-12-23",
+      "levering": "6 dagen",
+      "levering_check": "2026-12-24",
+      "synced": "2026-12-24",
       "rating": 4.5,
       "prev_price": 75.3,
       "prev_date": "2026-12-21"
@@ -114,13 +115,14 @@
         "2026-12-20": 160.95,
         "2026-12-21": 160.95,
         "2026-12-22": 157.95,
-        "2026-12-23": 157.95
+        "2026-12-23": 157.95,
+        "2026-12-24": 157.95
       },
       "low_price": 157.95,
       "ph_ean": "8721325475091",
-      "levering": "Op voorraad. Voor 16:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
-      "synced": "2026-12-23",
+      "levering": "Op voorraad. Voor 16:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
+      "synced": "2026-12-24",
       "prev_price": 160.95,
       "prev_date": "2026-12-21"
     },
@@ -165,13 +167,14 @@
         "2026-12-20": 79.99,
         "2026-12-21": 79.99,
         "2026-12-22": 79.99,
-        "2026-12-23": 79.99
+        "2026-12-23": 79.99,
+        "2026-12-24": 79.99
       },
       "low_price": 79.99,
       "ph_ean": "8720955365109",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-23",
-      "synced": "2026-12-23",
+      "levering_check": "2026-12-24",
+      "synced": "2026-12-24",
       "rating": 4.4,
       "prev_price": 84.9,
       "prev_date": "2026-12-15"
@@ -216,13 +219,14 @@
         "2026-12-20": 165.0,
         "2026-12-21": 165.0,
         "2026-12-22": 165.0,
-        "2026-12-23": 155.0
+        "2026-12-23": 155.0,
+        "2026-12-24": 155.0
       },
       "low_price": 155.0,
       "ph_ean": "8720955641609",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
-      "synced": "2026-12-23",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
+      "synced": "2026-12-24",
       "rating": 5.0,
       "prev_price": 165.0,
       "prev_date": "2026-12-22"
@@ -269,14 +273,15 @@
         "2026-12-20": 83.95,
         "2026-12-21": 83.95,
         "2026-12-22": 82.95,
-        "2026-12-23": 82.95
+        "2026-12-23": 82.95,
+        "2026-12-24": 82.95
       },
       "low_price": 82.95,
       "ph_ean": "8720983084706",
       "rating": 4.2,
-      "synced": "2026-12-23",
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
+      "synced": "2026-12-24",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-24",
       "prev_price": 83.95,
       "prev_date": "2026-12-21"
     },
@@ -334,9 +339,9 @@
       "low_price": 149.0,
       "ph_ean": "8718861279825",
       "rating": 4.2,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "levering": "",
-      "levering_check": "2026-12-23",
+      "levering_check": "2026-12-24",
       "prev_price": 153.99,
       "prev_date": "2026-12-12"
     },
@@ -382,14 +387,15 @@
         "2026-12-20": 69.99,
         "2026-12-21": 69.99,
         "2026-12-22": 69.99,
-        "2026-12-23": 69.99
+        "2026-12-23": 69.99,
+        "2026-12-24": 69.99
       },
       "low_price": 69.99,
       "ph_ean": "0602226069931",
-      "levering": "Uiterlijk 4 januari in huis",
-      "levering_check": "2026-12-23",
+      "levering": "Uiterlijk 5 januari in huis",
+      "levering_check": "2026-12-24",
       "rating": 3.5,
-      "synced": "2026-12-23"
+      "synced": "2026-12-24"
     },
     {
       "brand": "Costway",
@@ -441,16 +447,17 @@
         "2026-12-20": 72.99,
         "2026-12-21": 72.99,
         "2026-12-22": 72.99,
-        "2026-12-23": 72.99
+        "2026-12-23": 72.99,
+        "2026-12-24": 72.99
       },
       "low_price": 72.99,
       "ph_ean": "0015706651173",
       "rating": 3.5,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "prev_price": 79.99,
       "prev_date": "2026-12-18",
-      "levering": "Uiterlijk 4 januari in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Uiterlijk 5 januari in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Costway",
@@ -497,13 +504,14 @@
         "2026-12-20": 70.46,
         "2026-12-21": 70.46,
         "2026-12-22": 70.46,
-        "2026-12-23": 70.46
+        "2026-12-23": 70.46,
+        "2026-12-24": 70.46
       },
       "low_price": 70.46,
       "rating": 3.5,
-      "synced": "2026-12-23",
-      "levering": "Uiterlijk 4 januari in huis",
-      "levering_check": "2026-12-23"
+      "synced": "2026-12-24",
+      "levering": "Uiterlijk 5 januari in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Costway",
@@ -556,9 +564,9 @@
       "low_price": 45.99,
       "ph_ean": "0015706651159",
       "rating": 3.5,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "levering": "",
-      "levering_check": "2026-12-23",
+      "levering_check": "2026-12-24",
       "prev_price": 49.99,
       "prev_date": "2026-12-16"
     }

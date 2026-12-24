@@ -89,15 +89,16 @@
         "2026-12-20": 39.95,
         "2026-12-21": 39.95,
         "2026-12-22": 39.95,
-        "2026-12-23": 39.95
+        "2026-12-23": 39.95,
+        "2026-12-24": 39.95
       },
       "low_price": 39.95,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "rating": 4.7,
       "prev_price": 44.95,
       "prev_date": "2026-12-02",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Komfortec",
@@ -133,14 +134,15 @@
       "ph": {
         "2026-12-21": 21.99,
         "2026-12-22": 21.99,
-        "2026-12-23": 21.99
+        "2026-12-23": 21.99,
+        "2026-12-24": 21.99
       },
       "low_price": 21.99,
       "ph_ean": "4255684900290",
       "levering": "6 dagen",
-      "levering_check": "2026-12-23",
+      "levering_check": "2026-12-24",
       "rating": 4.6,
-      "synced": "2026-12-23"
+      "synced": "2026-12-24"
     },
     {
       "brand": "Van Buren",
@@ -227,16 +229,17 @@
         "2026-12-20": 129.95,
         "2026-12-21": 129.95,
         "2026-12-22": 129.95,
-        "2026-12-23": 129.95
+        "2026-12-23": 129.95,
+        "2026-12-24": 129.95
       },
       "low_price": 128.0,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "prev_price": 128.0,
       "prev_date": "2026-11-19",
       "ph_ean": "8720981900114",
       "rating": 4.8,
-      "levering": "Uiterlijk 29 december in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Uiterlijk 30 december in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Tiseco",
@@ -326,13 +329,13 @@
         "2026-12-23": 69.95
       },
       "low_price": 64.7,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "ph_ean": "5413255189973",
       "prev_price": 64.7,
       "prev_date": "2026-12-06",
       "rating": 5.0,
-      "levering": "Uiterlijk 28 december in huis",
-      "levering_check": "2026-12-23"
+      "levering": "",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Nice Dreams",
@@ -367,14 +370,15 @@
       "ph": {
         "2026-12-21": 29.99,
         "2026-12-22": 29.99,
-        "2026-12-23": 29.99
+        "2026-12-23": 29.99,
+        "2026-12-24": 29.99
       },
       "low_price": 29.99,
       "ph_ean": "8719425809595",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-23",
+      "levering_check": "2026-12-24",
       "rating": 4.7,
-      "synced": "2026-12-23"
+      "synced": "2026-12-24"
     },
     {
       "brand": "MoST",
@@ -455,14 +459,15 @@
         "2026-12-20": 68.95,
         "2026-12-21": 68.95,
         "2026-12-22": 68.95,
-        "2026-12-23": 68.95
+        "2026-12-23": 68.95,
+        "2026-12-24": 68.95
       },
       "low_price": 68.95,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "ph_ean": "8720849141291",
       "rating": 4.8,
-      "levering": "Uiterlijk 29 december in huis",
-      "levering_check": "2026-12-23",
+      "levering": "Uiterlijk 30 december in huis",
+      "levering_check": "2026-12-24",
       "prev_price": 71.0,
       "prev_date": "2026-12-18"
     },
@@ -550,14 +555,15 @@
         "2026-12-20": 19.99,
         "2026-12-21": 19.99,
         "2026-12-22": 19.99,
-        "2026-12-23": 19.99
+        "2026-12-23": 19.99,
+        "2026-12-24": 19.99
       },
       "low_price": 19.99,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "ph_ean": "8720574003376",
       "rating": 4.9,
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Uiterlijk 4 januari in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Lantara",
@@ -615,13 +621,14 @@
         "2026-12-20": 65.0,
         "2026-12-21": 65.0,
         "2026-12-22": 65.0,
-        "2026-12-23": 65.0
+        "2026-12-23": 65.0,
+        "2026-12-24": 65.0
       },
       "low_price": 65.0,
       "ph_ean": "8719075703045",
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "levering": "7 dagen",
-      "levering_check": "2026-12-23"
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "HOOMstyle",
@@ -707,16 +714,17 @@
         "2026-12-20": 22.85,
         "2026-12-21": 22.85,
         "2026-12-22": 22.85,
-        "2026-12-23": 22.85
+        "2026-12-23": 22.85,
+        "2026-12-24": 22.85
       },
       "low_price": 22.8,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "prev_price": 27.5,
       "prev_date": "2026-12-06",
       "ph_ean": "8719743079595",
       "rating": 4.9,
-      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Op voorraad. Voor 15:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Dutch Decor",
@@ -777,14 +785,15 @@
         "2026-12-20": 16.99,
         "2026-12-21": 16.99,
         "2026-12-22": 16.99,
-        "2026-12-23": 16.99
+        "2026-12-23": 16.99,
+        "2026-12-24": 16.99
       },
       "low_price": 16.99,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "prev_price": 19.99,
       "prev_date": "2026-12-09",
-      "levering": "Op voorraad. Voor 14:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Uiterlijk 30 december in huis",
+      "levering_check": "2026-12-24"
     }
   ],
   "guide": [

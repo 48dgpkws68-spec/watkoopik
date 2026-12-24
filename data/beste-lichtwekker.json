@@ -59,14 +59,15 @@
         "2026-12-20": 134.99,
         "2026-12-21": 134.99,
         "2026-12-22": 156.99,
-        "2026-12-23": 156.99
+        "2026-12-23": 156.99,
+        "2026-12-24": 156.99
       },
       "low_price": 134.99,
       "ph_ean": "8710103783367",
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
       "rating": 4.5,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "prev_price": 134.99,
       "prev_date": "2026-12-21"
     },
@@ -105,20 +106,21 @@
       "ph": {
         "2026-12-21": 194.95,
         "2026-12-22": 194.95,
-        "2026-12-23": 190.99
+        "2026-12-23": 190.99,
+        "2026-12-24": 190.99
       },
       "low_price": 190.99,
       "ph_ean": "8710103819929",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
-      "synced": "2026-12-23",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
+      "synced": "2026-12-24",
       "prev_price": 194.95,
       "prev_date": "2026-12-22"
     },
     {
       "brand": "Philips",
       "name": "Wake-up Light HF3519/01",
-      "price": 122.99,
+      "price": 119.37,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -151,16 +153,17 @@
         "2026-12-20": 133.9,
         "2026-12-21": 123.0,
         "2026-12-22": 120.16,
-        "2026-12-23": 122.99
+        "2026-12-23": 122.99,
+        "2026-12-24": 119.37
       },
-      "low_price": 120.16,
+      "low_price": 119.37,
       "ph_ean": "8710103945338",
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
       "rating": 4.5,
-      "synced": "2026-12-23",
-      "prev_price": 120.16,
-      "prev_date": "2026-12-22"
+      "synced": "2026-12-24",
+      "prev_price": 122.99,
+      "prev_date": "2026-12-23"
     },
     {
       "brand": "Philips",
@@ -198,19 +201,20 @@
         "2026-12-20": 134.0,
         "2026-12-21": 134.0,
         "2026-12-22": 134.0,
-        "2026-12-23": 134.0
+        "2026-12-23": 134.0,
+        "2026-12-24": 134.0
       },
       "low_price": 134.0,
       "ph_ean": "8710103783732",
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
       "rating": 4.6,
-      "synced": "2026-12-23"
+      "synced": "2026-12-24"
     },
     {
       "brand": "Philips Hue",
       "name": "Twilight Sleep & Wake-up Light",
-      "price": 223.07,
+      "price": 219.0,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,4 van 5",
@@ -243,14 +247,17 @@
         "2026-12-20": 223.07,
         "2026-12-21": 223.07,
         "2026-12-22": 223.07,
-        "2026-12-23": 223.07
+        "2026-12-23": 223.07,
+        "2026-12-24": 219.0
       },
-      "low_price": 223.07,
+      "low_price": 219.0,
       "ph_ean": "8720169262997",
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
+      "levering": "6 dagen",
+      "levering_check": "2026-12-24",
       "rating": 4.4,
-      "synced": "2026-12-23"
+      "synced": "2026-12-24",
+      "prev_price": 223.07,
+      "prev_date": "2026-12-23"
     },
     {
       "brand": "Swiftvein",
@@ -288,14 +295,15 @@
         "2026-12-20": 49.99,
         "2026-12-21": 49.99,
         "2026-12-22": 49.99,
-        "2026-12-23": 49.99
+        "2026-12-23": 49.99,
+        "2026-12-24": 49.99
       },
       "low_price": 49.99,
       "ph_ean": "8721161212003",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
       "rating": 4.5,
-      "synced": "2026-12-23"
+      "synced": "2026-12-24"
     },
     {
       "brand": "EQ",
@@ -333,14 +341,15 @@
         "2026-12-20": 49.99,
         "2026-12-21": 49.99,
         "2026-12-22": 49.99,
-        "2026-12-23": 49.99
+        "2026-12-23": 49.99,
+        "2026-12-24": 49.99
       },
       "low_price": 49.99,
       "ph_ean": "8720892386090",
-      "levering": "Op voorraad. Voor 14:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
       "rating": 4.7,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "prev_price": 54.99,
       "prev_date": "2026-12-19"
     },
@@ -380,14 +389,15 @@
         "2026-12-20": 36.95,
         "2026-12-21": 36.95,
         "2026-12-22": 36.95,
-        "2026-12-23": 36.95
+        "2026-12-23": 36.95,
+        "2026-12-24": 36.95
       },
       "low_price": 36.95,
       "ph_ean": "8720892328786",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
       "rating": 4.5,
-      "synced": "2026-12-23"
+      "synced": "2026-12-24"
     },
     {
       "brand": "Nuvance",
@@ -425,14 +435,15 @@
         "2026-12-20": 44.99,
         "2026-12-21": 44.99,
         "2026-12-22": 47.99,
-        "2026-12-23": 47.99
+        "2026-12-23": 47.99,
+        "2026-12-24": 47.99
       },
       "low_price": 44.99,
       "ph_ean": "8720986575928",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
       "rating": 5.0,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "prev_price": 44.99,
       "prev_date": "2026-12-21"
     },
@@ -472,14 +483,15 @@
         "2026-12-20": 53.99,
         "2026-12-21": 53.99,
         "2026-12-22": 53.99,
-        "2026-12-23": 53.99
+        "2026-12-23": 53.99,
+        "2026-12-24": 53.99
       },
       "low_price": 53.99,
       "ph_ean": "8720165578962",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
       "rating": 4.4,
-      "synced": "2026-12-23"
+      "synced": "2026-12-24"
     }
   ],
   "guide": [

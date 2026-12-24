@@ -145,7 +145,7 @@
     {
       "brand": "Xiaomi",
       "name": "Redmi Note 17 Pro 5G 6/256GB",
-      "price": 272.0,
+      "price": 299.0,
       "score": 9.0,
       "label": "Beste keuze",
       "reviews": "bol-score 5,0 van 5",
@@ -203,14 +203,15 @@
         "2026-12-20": 274.79,
         "2026-12-21": 273.99,
         "2026-12-22": 275.93,
-        "2026-12-23": 272.0
+        "2026-12-23": 272.0,
+        "2026-12-24": 299.0
       },
       "low_price": 258.0,
-      "synced": "2026-12-23",
-      "prev_price": 275.93,
-      "prev_date": "2026-12-22",
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "synced": "2026-12-24",
+      "prev_price": 272.0,
+      "prev_date": "2026-12-23",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Motorola",
@@ -271,16 +272,17 @@
         "2026-12-20": 291.53,
         "2026-12-21": 299.0,
         "2026-12-22": 299.0,
-        "2026-12-23": 289.9
+        "2026-12-23": 289.9,
+        "2026-12-24": 289.9
       },
       "low_price": 289.9,
       "ph_ean": "0840023294891",
       "rating": 4.5,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "prev_price": 299.0,
       "prev_date": "2026-12-22",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Uiterlijk 29 december in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Motorola",
@@ -326,21 +328,22 @@
         "2026-12-20": 289.0,
         "2026-12-21": 289.0,
         "2026-12-22": 289.0,
-        "2026-12-23": 289.0
+        "2026-12-23": 289.0,
+        "2026-12-24": 289.0
       },
       "low_price": 274.0,
       "ph_ean": "0840493617206",
       "rating": 4.6,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-23",
+      "levering_check": "2026-12-24",
       "prev_price": 299.0,
       "prev_date": "2026-12-18"
     },
     {
       "brand": "Samsung",
       "name": "Galaxy A27 5G 128GB",
-      "price": 295.19,
+      "price": 274.0,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -385,16 +388,17 @@
         "2026-12-20": 312.0,
         "2026-12-21": 295.19,
         "2026-12-22": 295.19,
-        "2026-12-23": 295.19
+        "2026-12-23": 295.19,
+        "2026-12-24": 274.0
       },
       "low_price": 265.0,
       "ph_ean": "8806099353476",
       "rating": 4.7,
-      "synced": "2026-12-23",
-      "prev_price": 312.0,
-      "prev_date": "2026-12-21",
-      "levering": "Op voorraad. Voor 14:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "synced": "2026-12-24",
+      "prev_price": 295.19,
+      "prev_date": "2026-12-23",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Nothing",
@@ -434,8 +438,8 @@
       "low_price": 279.0,
       "ph_ean": "6974434227538",
       "levering": "",
-      "levering_check": "2026-12-23",
-      "synced": "2026-12-23"
+      "levering_check": "2026-12-24",
+      "synced": "2026-12-24"
     },
     {
       "brand": "Motorola",
@@ -481,14 +485,15 @@
         "2026-12-20": 259.95,
         "2026-12-21": 259.95,
         "2026-12-22": 259.95,
-        "2026-12-23": 259.95
+        "2026-12-23": 259.95,
+        "2026-12-24": 259.95
       },
       "low_price": 259.95,
       "ph_ean": "0840023249549",
       "rating": 4.7,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "levering": "1 - 2 weken",
-      "levering_check": "2026-12-23"
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Motorola",
@@ -539,14 +544,14 @@
       "low_price": 259.0,
       "ph_ean": "0840023292156",
       "rating": 4.5,
-      "synced": "2026-12-23",
-      "levering": "Op voorraad. Voor 21:30 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "synced": "2026-12-24",
+      "levering": "",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Honor",
       "name": "600 Lite 5G 8/256GB",
-      "price": 299.0,
+      "price": 359.24,
       "score": 8.1,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -610,20 +615,21 @@
         "2026-12-20": 299.0,
         "2026-12-21": 299.0,
         "2026-12-22": 299.0,
-        "2026-12-23": 299.0
+        "2026-12-23": 299.0,
+        "2026-12-24": 359.24
       },
       "low_price": 262.28,
       "ph_ean": "6936520891986",
-      "synced": "2026-12-23",
-      "prev_price": 289.0,
-      "prev_date": "2026-12-03",
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "synced": "2026-12-24",
+      "prev_price": 299.0,
+      "prev_date": "2026-12-23",
+      "levering": "Uiterlijk 4 januari in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Samsung",
       "name": "Galaxy A17 5G 128GB",
-      "price": 236.99,
+      "price": 209.9,
       "score": 8.0,
       "label": "Beste prijs-kwaliteit",
       "oneliner": "Het goedkoopste toestel hier: 199 euro met OIS en 90 Hz.",
@@ -660,21 +666,22 @@
         "2026-12-20": 218.0,
         "2026-12-21": 218.0,
         "2026-12-22": 219.0,
-        "2026-12-23": 236.99
+        "2026-12-23": 236.99,
+        "2026-12-24": 209.9
       },
       "low_price": 204.99,
       "ph_ean": "8806097640240",
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
       "rating": 4.3,
-      "synced": "2026-12-23",
-      "prev_price": 219.0,
-      "prev_date": "2026-12-22"
+      "synced": "2026-12-24",
+      "prev_price": 236.99,
+      "prev_date": "2026-12-23"
     },
     {
       "brand": "Xiaomi",
       "name": "Redmi Note 17 4/128GB",
-      "price": 196.89,
+      "price": 193.0,
       "score": 7.9,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -719,16 +726,17 @@
         "2026-12-20": 182.99,
         "2026-12-21": 196.89,
         "2026-12-22": 196.89,
-        "2026-12-23": 196.89
+        "2026-12-23": 196.89,
+        "2026-12-24": 193.0
       },
       "low_price": 182.99,
       "ph_ean": "6939093006696",
       "rating": 5.0,
-      "synced": "2026-12-23",
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
-      "prev_price": 197.89,
-      "prev_date": "2026-12-21"
+      "synced": "2026-12-24",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
+      "prev_price": 196.89,
+      "prev_date": "2026-12-23"
     }
   ],
   "changelog": [

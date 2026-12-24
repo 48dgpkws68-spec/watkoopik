@@ -143,14 +143,15 @@
         "2026-12-20": 429.0,
         "2026-12-21": 429.0,
         "2026-12-22": 429.0,
-        "2026-12-23": 429.0
+        "2026-12-23": 429.0,
+        "2026-12-24": 429.0
       },
       "low_price": 429.0,
       "ph_ean": "6979181920657",
       "rating": 4.6,
-      "synced": "2026-12-23",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "synced": "2026-12-24",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Dreame",
@@ -203,21 +204,22 @@
         "2026-12-20": 399.99,
         "2026-12-21": 399.99,
         "2026-12-22": 399.99,
-        "2026-12-23": 399.99
+        "2026-12-23": 399.99,
+        "2026-12-24": 399.99
       },
       "low_price": 389.0,
       "ph_ean": "6978515256998",
       "rating": 4.6,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "prev_price": 427.0,
       "prev_date": "2026-12-15",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Ecovacs",
       "name": "Deebot T50 Omni Gen3",
-      "price": 310.99,
+      "price": 322.99,
       "score": 8.9,
       "label": "Beste prijs-kwaliteit",
       "ean": "6979463770543",
@@ -273,16 +275,17 @@
         "2026-12-20": 340.99,
         "2026-12-21": 328.99,
         "2026-12-22": 318.99,
-        "2026-12-23": 310.99
+        "2026-12-23": 310.99,
+        "2026-12-24": 322.99
       },
       "low_price": 249.0,
       "ph_ean": "6979463770543",
       "rating": 3.9,
-      "synced": "2026-12-23",
-      "prev_price": 318.99,
-      "prev_date": "2026-12-22",
+      "synced": "2026-12-24",
+      "prev_price": 310.99,
+      "prev_date": "2026-12-23",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-23"
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Roborock",
@@ -345,19 +348,20 @@
         "2026-12-20": 499.99,
         "2026-12-21": 499.99,
         "2026-12-22": 499.99,
-        "2026-12-23": 499.99
+        "2026-12-23": 499.99,
+        "2026-12-24": 499.99
       },
       "low_price": 329.99,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "prev_price": 329.99,
       "prev_date": "2026-12-13",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Dreame",
       "name": "L40 Ultra AE",
-      "price": 468.0,
+      "price": 439.0,
       "score": 8.7,
       "label": null,
       "ean": "6977328066374",
@@ -413,16 +417,17 @@
         "2026-12-20": 449.0,
         "2026-12-21": 449.0,
         "2026-12-22": 449.0,
-        "2026-12-23": 468.0
+        "2026-12-23": 468.0,
+        "2026-12-24": 439.0
       },
       "low_price": 429.0,
       "ph_ean": "6977328066374",
       "rating": 4.6,
-      "synced": "2026-12-23",
-      "prev_price": 449.0,
-      "prev_date": "2026-12-22",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "synced": "2026-12-24",
+      "prev_price": 468.0,
+      "prev_date": "2026-12-23",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Narwal",
@@ -483,16 +488,17 @@
         "2026-12-20": 399.0,
         "2026-12-21": 399.0,
         "2026-12-22": 399.0,
-        "2026-12-23": 399.0
+        "2026-12-23": 399.0,
+        "2026-12-24": 399.0
       },
       "low_price": 399.0,
       "ph_ean": "6972075735047",
       "rating": 4.3,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "prev_price": 442.7,
       "prev_date": "2026-12-10",
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "eufy",
@@ -553,16 +559,17 @@
         "2026-12-20": 379.0,
         "2026-12-21": 379.0,
         "2026-12-22": 379.0,
-        "2026-12-23": 379.0
+        "2026-12-23": 379.0,
+        "2026-12-24": 379.0
       },
       "low_price": 359.0,
       "ph_ean": "0194644178093",
       "rating": 4.3,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "prev_price": 459.0,
       "prev_date": "2026-12-06",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Dreame",
@@ -623,16 +630,17 @@
         "2026-12-20": 199.0,
         "2026-12-21": 199.0,
         "2026-12-22": 199.0,
-        "2026-12-23": 199.0
+        "2026-12-23": 199.0,
+        "2026-12-24": 199.0
       },
       "low_price": 199.0,
       "ph_ean": "6977328068606",
       "rating": 4.4,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "prev_price": 229.0,
       "prev_date": "2026-12-06",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Roborock",
@@ -682,16 +690,17 @@
         "2026-12-20": 429.0,
         "2026-12-21": 429.0,
         "2026-12-22": 429.0,
-        "2026-12-23": 429.0
+        "2026-12-23": 429.0,
+        "2026-12-24": 429.0
       },
       "low_price": 299.99,
       "ph_ean": "6936905901675",
       "rating": 4.6,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "prev_price": 299.99,
       "prev_date": "2026-12-13",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Roborock",
@@ -749,16 +758,17 @@
         "2026-12-20": 349.99,
         "2026-12-21": 349.99,
         "2026-12-22": 349.99,
-        "2026-12-23": 349.99
+        "2026-12-23": 349.99,
+        "2026-12-24": 349.99
       },
       "low_price": 189.99,
       "ph_ean": "6936905902344",
       "rating": 4.4,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "prev_price": 189.99,
       "prev_date": "2026-11-30",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     }
   ],
   "wissels": [

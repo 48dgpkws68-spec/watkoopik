@@ -969,9 +969,19 @@
     "paar": true,
     "waarom": "niet meer leverbaar bij bol",
     "bron": "data"
+   },
+   {
+    "d": "2026-12-24",
+    "t": "vervangen",
+    "uit": "Maxtron Marathon stadsfiets",
+    "in": "REX CommuterS Gates 28 inch",
+    "plek": 3,
+    "paar": true,
+    "waarom": "niet meer leverbaar bij bol",
+    "bron": "data"
    }
   ],
-  "_tot": "45a2d90dab693eb2e4e5e5a187715db138ae0f00",
+  "_tot": "8e8b728b55e7583b78932285e2018f272fcb9a26",
   "_ps": [
    {
     "brand": "REX",
@@ -984,9 +994,9 @@
     "ean": "4262508280056"
    },
    {
-    "brand": "Maxtron",
-    "name": "Marathon stadsfiets",
-    "ean": "0762740023441"
+    "brand": "REX",
+    "name": "CommuterS Gates 28 inch",
+    "ean": "4262508280094"
    },
    {
     "brand": "Watt",
@@ -1154,7 +1164,7 @@
   "start": "2026-10-21",
   "n": 10,
   "events": [],
-  "_tot": "45a2d90dab693eb2e4e5e5a187715db138ae0f00",
+  "_tot": "8e8b728b55e7583b78932285e2018f272fcb9a26",
   "_ps": [
    {
     "brand": "WOOOD",
@@ -1868,7 +1878,7 @@
     "bron": "data"
    }
   ],
-  "_tot": "45a2d90dab693eb2e4e5e5a187715db138ae0f00",
+  "_tot": "8e8b728b55e7583b78932285e2018f272fcb9a26",
   "_ps": [
    {
     "brand": "Scan",
@@ -2236,7 +2246,7 @@
     "paar": true
    }
   ],
-  "_tot": "45a2d90dab693eb2e4e5e5a187715db138ae0f00",
+  "_tot": "8e8b728b55e7583b78932285e2018f272fcb9a26",
   "_ps": [
    {
     "brand": "Dimplex",
@@ -2294,7 +2304,7 @@
   "start": "2026-10-21",
   "n": 10,
   "events": [],
-  "_tot": "45a2d90dab693eb2e4e5e5a187715db138ae0f00",
+  "_tot": "8e8b728b55e7583b78932285e2018f272fcb9a26",
   "_ps": [
    {
     "brand": "Anno 1588",
@@ -2590,9 +2600,19 @@
     "in": "Hisense 3S Serie DH3S902BW3",
     "plek": 10,
     "paar": true
+   },
+   {
+    "d": "2026-12-24",
+    "t": "vervangen",
+    "uit": "Hisense 5S Serie DH5S102BB",
+    "in": "Hisense DH5I104BBAB",
+    "plek": 2,
+    "paar": true,
+    "waarom": "niet meer leverbaar bij bol",
+    "bron": "data"
    }
   ],
-  "_tot": "45a2d90dab693eb2e4e5e5a187715db138ae0f00",
+  "_tot": "8e8b728b55e7583b78932285e2018f272fcb9a26",
   "_ps": [
    {
     "brand": "Samsung",
@@ -2601,8 +2621,8 @@
    },
    {
     "brand": "Hisense",
-    "name": "5S Serie DH5S102BB",
-    "ean": "6901101827135"
+    "name": "DH5I104BBAB",
+    "ean": "6901101834126"
    },
    {
     "brand": "AEG",

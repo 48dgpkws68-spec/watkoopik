@@ -63,13 +63,14 @@
         "2026-12-20": 50.65,
         "2026-12-21": 50.65,
         "2026-12-22": 50.65,
-        "2026-12-23": 50.65
+        "2026-12-23": 50.65,
+        "2026-12-24": 50.65
       },
       "low_price": 50.65,
       "ph_ean": "8720983084713",
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
-      "synced": "2026-12-23",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-24",
+      "synced": "2026-12-24",
       "rating": 4.2
     },
     {
@@ -113,13 +114,14 @@
         "2026-12-20": 160.95,
         "2026-12-21": 160.95,
         "2026-12-22": 157.95,
-        "2026-12-23": 157.95
+        "2026-12-23": 157.95,
+        "2026-12-24": 157.95
       },
       "low_price": 157.95,
       "ph_ean": "8721325475091",
-      "levering": "Op voorraad. Voor 16:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
-      "synced": "2026-12-23",
+      "levering": "Op voorraad. Voor 16:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
+      "synced": "2026-12-24",
       "prev_price": 160.95,
       "prev_date": "2026-12-21"
     },
@@ -169,12 +171,13 @@
         "2026-12-20": 35.95,
         "2026-12-21": 35.95,
         "2026-12-22": 34.95,
-        "2026-12-23": 34.95
+        "2026-12-23": 34.95,
+        "2026-12-24": 34.95
       },
       "low_price": 34.95,
-      "synced": "2026-12-23",
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
+      "synced": "2026-12-24",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-24",
       "prev_price": 35.95,
       "prev_date": "2026-12-21"
     },
@@ -213,13 +216,15 @@
       "image": "https://media.s-bol.com/yJyxDN6QzEqR/N9j6Bxz/282x840.jpg",
       "ph": {
         "2026-12-15": 39.99,
-        "2026-12-16": 37.99
+        "2026-12-16": 37.99,
+        "2026-12-23": 37.99,
+        "2026-12-24": 37.99
       },
       "low_price": 37.99,
       "ph_ean": "8720648410178",
-      "levering": "",
-      "levering_check": "2026-12-23",
-      "synced": "2026-12-23",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
+      "synced": "2026-12-24",
       "rating": 4.6,
       "prev_price": 39.99,
       "prev_date": "2026-12-15"
@@ -227,7 +232,7 @@
     {
       "brand": "Everlands",
       "name": "Pencil Pine 180 cm met 200 lampjes",
-      "price": 79.54,
+      "price": 80.24,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 3,5 van 5",
@@ -282,16 +287,17 @@
         "2026-12-20": 74.68,
         "2026-12-21": 76.78,
         "2026-12-22": 76.78,
-        "2026-12-23": 79.54
+        "2026-12-23": 79.54,
+        "2026-12-24": 80.24
       },
       "low_price": 49.94,
       "ph_ean": "8720194550601",
-      "synced": "2026-12-23",
-      "prev_price": 76.78,
-      "prev_date": "2026-12-22",
+      "synced": "2026-12-24",
+      "prev_price": 79.54,
+      "prev_date": "2026-12-23",
       "rating": 3.5,
       "levering": "1 - 2 weken",
-      "levering_check": "2026-12-23"
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Treb",
@@ -333,13 +339,14 @@
         "2026-12-20": 39.99,
         "2026-12-21": 39.99,
         "2026-12-22": 39.99,
-        "2026-12-23": 39.99
+        "2026-12-23": 39.99,
+        "2026-12-24": 39.99
       },
       "low_price": 39.99,
       "ph_ean": "8718533070835",
-      "levering": "Uiterlijk 28 december in huis",
-      "levering_check": "2026-12-23",
-      "synced": "2026-12-23",
+      "levering": "Uiterlijk 29 december in huis",
+      "levering_check": "2026-12-24",
+      "synced": "2026-12-24",
       "rating": 4.6
     },
     {
@@ -402,16 +409,17 @@
         "2026-12-20": 69.99,
         "2026-12-21": 69.99,
         "2026-12-22": 69.99,
-        "2026-12-23": 69.99
+        "2026-12-23": 69.99,
+        "2026-12-24": 69.99
       },
       "low_price": 69.99,
       "ph_ean": "0602226069931",
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "prev_price": 79.99,
       "prev_date": "2026-11-30",
       "rating": 3.5,
-      "levering": "Uiterlijk 4 januari in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Uiterlijk 5 januari in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Black Box Trees",
@@ -459,15 +467,16 @@
         "2026-12-20": 33.39,
         "2026-12-21": 33.39,
         "2026-12-22": 33.39,
-        "2026-12-23": 33.39
+        "2026-12-23": 33.39,
+        "2026-12-24": 33.39
       },
       "low_price": 33.39,
       "rating": 4.5,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "prev_price": 34.59,
       "prev_date": "2026-12-15",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Op voorraad. Voor 23:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Kerstkroon",
@@ -511,10 +520,10 @@
         "2026-12-15": 49.95
       },
       "low_price": 49.95,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "rating": 4.0,
       "levering": "",
-      "levering_check": "2026-12-23"
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Costway",
@@ -561,13 +570,14 @@
         "2026-12-20": 51.29,
         "2026-12-21": 51.29,
         "2026-12-22": 51.29,
-        "2026-12-23": 51.29
+        "2026-12-23": 51.29,
+        "2026-12-24": 51.29
       },
       "low_price": 51.29,
       "rating": 3.5,
-      "synced": "2026-12-23",
-      "levering": "Uiterlijk 4 januari in huis",
-      "levering_check": "2026-12-23"
+      "synced": "2026-12-24",
+      "levering": "Uiterlijk 5 januari in huis",
+      "levering_check": "2026-12-24"
     }
   ],
   "guide": [
