@@ -2489,9 +2489,19 @@
     "paar": true,
     "waarom": "niet meer leverbaar bij bol",
     "bron": "data"
+   },
+   {
+    "d": "2026-12-24",
+    "t": "vervangen",
+    "uit": "LG G5 OLED65G56LS 65 inch",
+    "in": "LG G6 OLED65G64LW 65 inch",
+    "plek": 4,
+    "paar": true,
+    "waarom": "opvolger, vorige niet meer leverbaar bij bol",
+    "bron": "data"
    }
   ],
-  "_tot": "da4aff7ebbe9c88fcab7a596e4413deeada760f1",
+  "_tot": "63398c17009d539bb5f8f87c2355a4a5d5cb4b7d",
   "_ps": [
    {
     "brand": "LG",
@@ -2510,8 +2520,8 @@
    },
    {
     "brand": "LG",
-    "name": "G5 OLED65G56LS 65 inch",
-    "ean": "8806096363591"
+    "name": "G6 OLED65G64LW 65 inch",
+    "ean": "8806096686072"
    },
    {
     "brand": "Sony",

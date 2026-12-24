@@ -717,3 +717,9 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-dekbed-kinderen | slapen | kinderdekbed | De 10 beste kinderdekbedden van 2026 | 🛏️ (google_wacht)
 [x] beste-elektrische-onderdeken-2-persoons | slapen | elektrische onderdeken 2 persoons | De 10 beste elektrische onderdekens voor 2 personen van 2026 | 🔥 (google_wacht)
 [x] beste-roeitrainer-water | sport | water roeitrainer | De 10 beste waterroeitrainers van 2026 | 🚣 (google_wacht)
+
+# ChatGPT-spoor middag 24 dec 2026 (14:13): goede voornemens, bedrag in titel
+[x] beste-hometrainer-onder-150-euro | sport | hometrainer | De 10 beste hometrainers onder 150 euro van 2026 | 🚴 (google_wacht)
+[x] beste-loopband-onder-700-euro | sport | loopband | De 10 beste loopbanden onder 700 euro van 2026 | 🏃 (google_wacht)
+[x] beste-verstelbare-halterset-onder-200-euro | sport | verstelbare halterset | De 10 beste verstelbare haltersets onder 200 euro van 2026 | 🏋️ (google_wacht)
+[x] beste-roeitrainer-onder-200-euro | sport | roeitrainer | De 10 beste roeitrainers onder 200 euro van 2026 | 🚣 (google_wacht)
