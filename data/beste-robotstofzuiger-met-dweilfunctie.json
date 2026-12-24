@@ -14,15 +14,15 @@
   ],
   "ico": "🤖",
   "color": "#2d6cb3",
-  "updated": "2026-12-16",
+  "updated": "2026-12-24",
   "reviews_total": "4.800",
   "intro": "Een robot die alleen zuigt laat de vlekken van koffie, modder en kinderhandjes gewoon liggen. Een robotstofzuiger met dweilfunctie pakt die ook aan, terwijl jij iets anders doet. Het verschil tussen modellen zit in de manier van dweilen: een sleepdoekje, trillende pads of draaiende dweilen die zichzelf in een station uitspoelen. Wij vergeleken de modellen die nu bij bol te koop zijn op dweilsysteem, zuigkracht, station, navigatie en de ervaringen van kopers. Dit zijn de tien beste, van een slimme instapper tot een robot die zelf van dweil wisselt.",
-  "verdict": "De Roborock Qrevo Edge 2 is voor de meeste huizen de beste keuze: draaiende dweilen met een arm voor de randen, een station dat met heet water spoelt en een plat profiel van 7,98 cm. Wil je zo weinig mogelijk uitgeven zonder in te leveren op het station, dan is de Dreame L10s Ultra Gen 2 de beste prijs-kwaliteit. De Dreame Matrix10 Ultra is de beste premium keuze voor wie verschillende vloeren met aparte dweilen wil laten doen.",
+  "verdict": "De Roborock Qrevo Edge 2 is voor de meeste huizen de beste keuze: draaiende dweilen met een arm voor de randen, een station dat met heet water spoelt en een plat profiel van 7,98 cm. Wil je zo weinig mogelijk uitgeven zonder in te leveren op het station, dan is de Dreame L10s Ultra Gen 2 de beste prijs-kwaliteit. De Dreame X50 Ultra Complete is de beste premium keuze voor wie hoge drempels en lage meubels heeft.",
   "products": [
     {
       "brand": "Roborock",
       "name": "Qrevo Edge 2",
-      "price": 539.0,
+      "price": 889.99,
       "score": 9.4,
       "label": "Beste keuze",
       "reviews": "bol-score 4,6 van 5",
@@ -50,9 +50,8 @@
       "bol_title": "Roborock Qrevo Edge 2-robotstofzuiger-25.000 Pa-7,98 cm ultraslank ontwerp-12 mm dweilheffing-80℃ Warmwatermopwas&Zelfreinigend Station-FlexiArm Technology-RetractSense navigatiesysteem-dubbel anti-klitssysteem-Reactieve AI en Roborock app-bediening.",
       "url": "https://www.bol.com/nl/nl/p/roborock-qrevo-edge-2-robotstofzuiger-25-000-pa-7-98-cm-ultraslank-ontwerp-12-mm-dweilheffing-80-warmwatermopwas-zelfreinigend-station-flexiarm-technology-retractsense-navigatiesysteem-dubbel-anti-klitssysteem-reactieve-ai-en-roborock-app-bediening/9300000290117498/",
       "image": "https://media.s-bol.com/gmK2GkY8Z4O6/WPWyY4o/550x662.jpg",
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "ph": {
-        "2026-10-24": 539.99,
         "2026-10-25": 539.99,
         "2026-10-26": 539.99,
         "2026-10-27": 539.99,
@@ -110,15 +109,16 @@
         "2026-12-20": 539.0,
         "2026-12-21": 539.0,
         "2026-12-22": 539.0,
-        "2026-12-23": 539.0
+        "2026-12-23": 539.0,
+        "2026-12-24": 889.99
       },
       "low_price": 489.99,
-      "prev_price": 489.99,
-      "prev_date": "2026-12-14",
+      "prev_price": 539.0,
+      "prev_date": "2026-12-23",
       "ph_ean": "6936905906601",
       "rating": 4.6,
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Dreame",
@@ -197,63 +197,57 @@
         "2026-12-20": 519.99,
         "2026-12-21": 519.99,
         "2026-12-22": 519.99,
-        "2026-12-23": 519.99
+        "2026-12-23": 519.99,
+        "2026-12-24": 519.99
       },
       "low_price": 499.39,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "ph_ean": "6977328066190",
       "prev_price": 529.99,
       "prev_date": "2026-12-15",
       "rating": 4.8,
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Dreame",
-      "name": "Matrix10 Ultra White",
-      "price": 579.0,
+      "name": "X50 Ultra Complete",
+      "price": 695.0,
       "score": 9.1,
       "label": "Beste premium",
-      "reviews": "bol-score 4,7 van 5",
-      "oneliner": "Wisselt zelf van dweil per ruimte, met 30.000 Pa.",
+      "reviews": "bol-score 4,5 van 5",
+      "oneliner": "Klimt over drempels tot 6 cm en dweilt tot onder lage meubels.",
       "specs": {
-        "Zuigkracht": "30.000 Pa",
-        "Dweilsysteem": "2 draaiende pads, automatische wissel",
-        "Station": "Legen, spoelen 100 °C, drogen, dweilwissel",
-        "Navigatie": "Laser + AI-camera"
+        "Zuigkracht": "20.000 Pa",
+        "Dweilsysteem": "2 draaiende pads, uitschuifbaar",
+        "Station": "Legen, spoelen met heet water, drogen",
+        "Navigatie": "Laser, inklapbaar"
       },
       "pros": [
-        "Kiest automatisch andere pads voor keuken, badkamer en woonkamer",
-        "Hoogste zuigkracht in deze lijst",
-        "Station spoelt met water van 100 °C",
-        "Kan drempels tot enkele centimeters nemen"
+        "Stapt over drempels tot 6 cm",
+        "Inklapbare laser, past onder lage meubels",
+        "Pad schuift uit langs plinten en poten",
+        "Station spoelt de pads met heet water"
       ],
       "cons": [
         "Duurste robot in de vergelijking",
         "Groot station waar je echt een plek voor moet hebben"
       ],
-      "ideal": "Grotere woningen met verschillende vloeren waar je niet wilt dat het badkamerpad over de keukenvloer gaat.",
-      "text": "De Matrix10 Ultra, hier in de witte uitvoering, lost een probleem op waar je bij andere dweilrobots niet altijd bij stilstaat: dezelfde pads gaan door de badkamer, de keuken en de woonkamer. Dit model heeft in het station een wisselsysteem met meerdere sets pads. Je stelt in de app in welke set bij welke ruimte hoort, de robot wisselt zelf. Dat is hygiënischer en je kunt per ruimte een ander reinigingsmiddel laten doseren.\n\nDaarnaast is hij simpelweg krachtig. Met 30.000 Pa trekt hij zand en kruimels diep uit tapijt. Het station spoelt de pads met water van 100 °C, wat vet uit de keuken beter oplost dan lauw water. Volgens kopers neemt hij hogere drempels dan de meeste robots, handig in oudere huizen. Hij kost nu 599 euro, zo'n 60 euro meer dan onze beste keuze. Het station is fors: 59 cm hoog en 46 cm breed. Je betaalt voor gemak en hygiëne, niet voor een veel schonere vloer.",
-      "ean": "6978515252549",
-      "bol_title": "Dreame Matrix10 Ultra White – Robotstofzuiger én dweil met automatische dweilwissel – 30.000 Pa zuigkracht – 100°C zelfreinigend systeem – Voor tapijt, harde vloeren en drempels",
-      "url": "https://www.bol.com/nl/nl/p/dreame-matrix10-ultra-white-robotstofzuiger-en-dweil-met-automatische-dweilwissel-30-000-pa-zuigkracht-100-c-zelfreinigend-systeem-voor-tapijt-harde-vloeren-en-drempels/9300000239190740/",
-      "image": "https://media.s-bol.com/go2xxJqv749D/r0XNxwK/550x584.jpg",
+      "ideal": "Oudere huizen met hoge drempels en lage meubels waar een gewone robot vastloopt.",
+      "text": "De Dreame X50 Ultra Complete is gebouwd voor huizen waar andere robots vastlopen. Hij heeft een klimsysteem waarmee hij volgens de specificaties drempels tot 6 centimeter neemt, ruim hoger dan de 2 centimeter die de meeste robots halen. Handig in oudere woningen met dorpels tussen de kamers. De laser op de bovenkant klapt in, zodat hij onder lage banken en bedden komt waar een gewone robot met torentje blijft hangen.\n\nMet 20.000 Pa zuigkracht trekt hij kruimels en haren goed uit tapijt. Twee draaiende pads dweilen de harde vloer en een van de pads schuift uit om dichter langs plinten en tafelpoten te komen. Het station leegt de stofbak, spoelt de pads met heet water en droogt ze. In de Complete-set zit een extra pakket borstels, filters en stofzakken. Hij kost nu 695 euro. Het station is fors: 59 cm hoog en 46 cm breed. Je betaalt vooral voor gemak in een lastig huis, niet voor een veel schonere vloer.",
+      "ean": "6977328065452",
+      "bol_title": "Dreame X50 Ultra Complete - Robotstofzuiger met dweilfunctie - Geschikt voor huisdierharen - Complete Accessoires kit - Eenvoudig schoonmaken van laag meubilair - Wit",
+      "url": "https://www.bol.com/nl/nl/p/dreame-x50-ultra-complete-robotstofzuiger-met-dweilfunctie-geschikt-voor-huisdierharen-complete-accessoires-kit-eenvoudig-schoonmaken-van-laag-meubilair/9300000221595201/",
+      "image": "https://media.s-bol.com/BMxnAkwOyDGN/o2PGJZN/550x685.jpg",
       "ph": {
-        "2026-12-16": 599.0,
-        "2026-12-18": 599.0,
-        "2026-12-19": 579.0,
-        "2026-12-20": 579.0,
-        "2026-12-21": 579.0,
-        "2026-12-22": 579.0
+        "2026-12-24": 695.0
       },
-      "low_price": 579.0,
-      "ph_ean": "6978515252549",
-      "levering": "",
-      "levering_check": "2026-12-23",
-      "rating": 4.7,
-      "synced": "2026-12-23",
-      "prev_price": 599.0,
-      "prev_date": "2026-12-18"
+      "low_price": 695.0,
+      "ph_ean": "6977328065452",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
+      "rating": 4.5,
+      "synced": "2026-12-24"
     },
     {
       "brand": "Roborock",
@@ -286,9 +280,8 @@
       "bol_title": "Roborock Qrevo Curv 2 Pro-Robotstofzuiger Met Dweilfunctie-25.000 Pa-7,98 cm Ultraslank Ontwerp-Dweilen met warm water-Reactieve AI-Obstakelherkenning-100℃ Heetwaterwas-Zelfreinigend-Automatische droging-Slimme spraakassistent",
       "url": "https://www.bol.com/nl/nl/p/roborock-qrevo-curv-2-pro-robotstofzuiger-met-dweilfunctie-25-000-pa-7-98-cm-ultraslank-ontwerp-dweilen-met-warm-water-reactieve-ai-obstakelherkenning-100-heetwaterwas-zelfreinigend-automatische-droging-slimme-spraakassistent/9300000250489671/",
       "image": "https://media.s-bol.com/xK514k1OxB0l/83XvmgL/550x404.jpg",
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "ph": {
-        "2026-10-24": 649.0,
         "2026-10-25": 649.0,
         "2026-10-26": 649.0,
         "2026-10-27": 649.0,
@@ -346,15 +339,16 @@
         "2026-12-20": 549.0,
         "2026-12-21": 549.0,
         "2026-12-22": 549.0,
-        "2026-12-23": 549.0
+        "2026-12-23": 549.0,
+        "2026-12-24": 549.0
       },
       "low_price": 549.0,
       "prev_price": 719.0,
       "prev_date": "2026-12-14",
       "ph_ean": "6936905904522",
       "rating": 4.6,
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Ecovacs",
@@ -387,7 +381,7 @@
       "bol_title": "Ecovacs Deebot T50 Pro Omni Gen3 Robotstofzuiger Met Dweilfunctie - 25.000Pa - 8.1 cm Ultradun - ZeroTangle 3.0 - TruEdge 2.0 Randreiniging - AIVI 3D 3.0 Obstakelvermijding - 75°C Heetwater - Wit",
       "url": "https://www.bol.com/nl/nl/p/ecovacs-deebot-t50-pro-omni-gen3-robotstofzuiger-met-dweilfunctie-25-000pa-8-1-cm-ultradun-zerotangle-3-0-truedge-2-0-randreiniging-aivi-3d-3-0-obstakelvermijding-75-c-heetwater-wit/9300000290135592/",
       "image": "https://media.s-bol.com/gzBgGLVpmozk/0Y4Wm17/550x580.jpg",
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "ph": {
         "2026-10-24": 419.0,
         "2026-10-25": 419.0,
@@ -454,8 +448,8 @@
       "prev_date": "2026-12-10",
       "ph_ean": "0783296427743",
       "rating": 5.0,
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "levering": "",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Dreame",
@@ -488,9 +482,8 @@
       "bol_title": "Dreame L10s Ultra Gen 2 - Robotstofzuiger en dweilcombinatie - Automatisch basisstation (75 dagen handsfree) - 10.000 Pa Vormax-zuigkracht - MopExtend RoboSwing randreiniging - DuoScrub en 10,5 mm dweiltilhoogte - App-bediening - Voor huisdierenhaar",
       "url": "https://www.bol.com/nl/nl/p/dreame-l10s-ultra-gen-2-robotstofzuiger-met-dweilfunctie-groter-bereik-krachtige-tapijtreiniging-geschikt-voor-huisdierharen/9300000187073922/",
       "image": "https://media.s-bol.com/Qr1JlAzGjYr7/2kOZkPJ/550x685.jpg",
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "ph": {
-        "2026-10-24": 312.99,
         "2026-10-25": 312.99,
         "2026-10-26": 312.99,
         "2026-10-27": 312.99,
@@ -548,20 +541,21 @@
         "2026-12-20": 279.0,
         "2026-12-21": 279.0,
         "2026-12-22": 279.0,
-        "2026-12-23": 279.0
+        "2026-12-23": 279.0,
+        "2026-12-24": 279.0
       },
       "low_price": 279.0,
       "prev_price": 289.0,
       "prev_date": "2026-12-13",
       "ph_ean": "6976233677033",
       "rating": 4.6,
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Ecovacs",
       "name": "Deebot T80 Omni",
-      "price": 389.0,
+      "price": 365.95,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,8 van 5",
@@ -589,9 +583,8 @@
       "bol_title": "ECOVACS - DEEBOT T80 Omni - Stofzuig en dweilrobot (zwart) - 18.000 Pa zuigkracht- Zelfreinigende Robotstofzuiger met Warmwater – Dweilsysteem - Automatisch Leegstation - Geschikt voor dierenharen",
       "url": "https://www.bol.com/nl/nl/p/ecovacs-deebot-t80-omni-3-stofzuig-en-dweilrobot-all-in-one-omni-station-ozmo-roller-met-waterverversingssysteem-18-000-pa-zuigkracht-truedge-2-0-randreiniging-zerotangle-3-0-dweillift-dynamische-dweilreiniging-met-warm-water/9300000229540499/",
       "image": "https://media.s-bol.com/NznDBYqo10Vm/285mzkv/550x460.jpg",
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "ph": {
-        "2026-10-24": 410.27,
         "2026-10-25": 412.44,
         "2026-10-26": 414.99,
         "2026-10-27": 412.39,
@@ -649,15 +642,16 @@
         "2026-12-20": 365.95,
         "2026-12-21": 365.95,
         "2026-12-22": 365.95,
-        "2026-12-23": 389.0
+        "2026-12-23": 389.0,
+        "2026-12-24": 365.95
       },
       "low_price": 322.99,
-      "prev_price": 365.95,
-      "prev_date": "2026-12-22",
+      "prev_price": 389.0,
+      "prev_date": "2026-12-23",
       "ph_ean": "6970135036271",
       "rating": 4.8,
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "eufy",
@@ -690,9 +684,8 @@
       "bol_title": "Eufy X10 Pro Omni Robot Stofzuiger en Mop - Dubbele dweilpads met 12 mm auto-lift en tapijtdetectie - Herkent 100+ objecten voor obstakelvermijding - Alles-in-één station voor dagelijks onderhoud",
       "url": "https://www.bol.com/nl/nl/p/eufy-x10-pro-dweilrobot-robotstofzuiger-robotstofzuiger-met-dweilfunctie-robotstofzuiger-met-laadstation-robotstofzuigers-robotstofzuigers-met-dweilfunctie-robot-stofzuiger-dweilmachine/9300000174867708/",
       "image": "https://media.s-bol.com/gzGqx6vOAQq9/P7Wg5m2/550x515.jpg",
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "ph": {
-        "2026-10-24": 419.0,
         "2026-10-25": 419.0,
         "2026-10-26": 455.33,
         "2026-10-27": 439.99,
@@ -750,20 +743,21 @@
         "2026-12-20": 379.0,
         "2026-12-21": 379.0,
         "2026-12-22": 379.0,
-        "2026-12-23": 379.0
+        "2026-12-23": 379.0,
+        "2026-12-24": 379.0
       },
       "low_price": 359.0,
       "prev_price": 459.0,
       "prev_date": "2026-12-06",
       "ph_ean": "0194644178093",
       "rating": 4.3,
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Philips",
       "name": "HomeRun 5000 XU5000/10",
-      "price": 513.46,
+      "price": 514.93,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 4,4 van 5",
@@ -790,9 +784,8 @@
       "bol_title": "Philips Homerun 5000-serie Robotstofzuiger Met Dweilfunctie - XU5000/10 - 10000 Pa Extreme Zuigkracht - Dubbele Dweilen",
       "url": "https://www.bol.com/nl/nl/p/philips-homerun-5000-serie-robotstofzuiger-met-dweilfunctie-xu5000-10-10000-pa-extreme-zuigkracht-dubbele-dweilen/9300000228747447/",
       "image": "https://media.s-bol.com/Rq7BmYKWvD8R/VOxRkAW/550x566.jpg",
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "ph": {
-        "2026-10-24": 339.99,
         "2026-10-25": 339.99,
         "2026-10-26": 339.99,
         "2026-10-27": 339.99,
@@ -849,15 +842,16 @@
         "2026-12-20": 339.99,
         "2026-12-21": 339.99,
         "2026-12-22": 513.46,
-        "2026-12-23": 513.46
+        "2026-12-23": 513.46,
+        "2026-12-24": 514.93
       },
       "low_price": 259.0,
       "ph_ean": "8720389055645",
-      "prev_price": 339.99,
-      "prev_date": "2026-12-21",
+      "prev_price": 513.46,
+      "prev_date": "2026-12-23",
       "rating": 4.4,
-      "levering": "Uiterlijk 4 januari in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Uiterlijk 5 januari in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Roborock",
@@ -890,9 +884,8 @@
       "bol_title": "Roborock Q10 PF+ - Robotstofzuiger met dweilfunctie - 10000Pa - Dubbele anti-klit - automatisch wissen - LiDAR-navigatie - 8 mm automatisch liftend mopsysteem - verboden zone - S8+/Q8 Max+ upgrade (Q10 X5+)",
       "url": "https://www.bol.com/nl/nl/p/roborock-q10-pf-robotstofzuiger-met-dweilfunctie-10000pa-dubbele-anti-klit-automatisch-wissen-lidar-navigatie-8-mm-automatisch-liftend-mopsysteem-verboden-zone-q5-max-q8-max-upgrade/9300000236410763/",
       "image": "https://media.s-bol.com/q4k4rpLDMXRp/pgRQR4y/550x396.jpg",
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "ph": {
-        "2026-10-24": 189.99,
         "2026-10-25": 189.99,
         "2026-10-26": 189.99,
         "2026-10-27": 189.99,
@@ -950,15 +943,16 @@
         "2026-12-20": 339.99,
         "2026-12-21": 339.99,
         "2026-12-22": 339.99,
-        "2026-12-23": 339.99
+        "2026-12-23": 339.99,
+        "2026-12-24": 339.99
       },
       "low_price": 179.99,
       "prev_price": 179.99,
       "prev_date": "2026-12-13",
       "ph_ean": "6936905902177",
       "rating": 4.3,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     }
   ],
   "guide": [
@@ -1021,5 +1015,13 @@
     "beste-robotstofzuiger",
     "beste-robotstofzuiger-met-dweilfunctie-onder-300-euro",
     "beste-robotstofzuiger-huisdieren"
+  ],
+  "wissels": [
+    {
+      "d": "2026-12-24",
+      "uit": "Dreame Matrix10 Ultra White",
+      "in": "Dreame X50 Ultra Complete",
+      "waarom": "niet meer leverbaar bij bol"
+    }
   ]
 }

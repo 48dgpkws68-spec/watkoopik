@@ -15,7 +15,7 @@
   ],
   "ico": "🤖",
   "color": "#24609c",
-  "updated": "2026-11-30",
+  "updated": "2026-12-24",
   "published": "2026-11-30",
   "google_wacht": true,
   "reviews_total": "",
@@ -33,7 +33,7 @@
     {
       "brand": "Ecovacs",
       "name": "Deebot T50 Omni Gen3",
-      "price": 310.99,
+      "price": 322.99,
       "score": 9.2,
       "label": "Beste keuze",
       "ean": "6979463770543",
@@ -82,16 +82,17 @@
         "2026-12-20": 340.99,
         "2026-12-21": 328.99,
         "2026-12-22": 318.99,
-        "2026-12-23": 310.99
+        "2026-12-23": 310.99,
+        "2026-12-24": 322.99
       },
       "low_price": 310.99,
       "ph_ean": "6979463770543",
       "rating": 3.9,
-      "synced": "2026-12-23",
-      "prev_price": 318.99,
-      "prev_date": "2026-12-22",
+      "synced": "2026-12-24",
+      "prev_price": 310.99,
+      "prev_date": "2026-12-23",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-23"
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Dreame",
@@ -146,79 +147,58 @@
         "2026-12-20": 399.0,
         "2026-12-21": 399.0,
         "2026-12-22": 399.0,
-        "2026-12-23": 399.0
+        "2026-12-23": 399.0,
+        "2026-12-24": 399.0
       },
       "low_price": 399.0,
-      "synced": "2026-12-23",
-      "levering": "7 dagen",
-      "levering_check": "2026-12-23"
+      "synced": "2026-12-24",
+      "levering": "6 dagen",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "MOVA",
-      "name": "E40 Ultra",
-      "price": 309.0,
+      "name": "E50 Ultra",
+      "price": 358.0,
       "score": 8.9,
       "label": null,
-      "ean": "6977728945088",
-      "oneliner": "Volledig station met hete lucht voor ruim 300 euro.",
+      "ean": "6978794734019",
+      "oneliner": "30.000 Pa en een station dat met heet water wast en warm droogt.",
       "specs": {
         "Dweil": "2 draaiende pads",
-        "Zuigkracht": "19.000 Pa",
-        "Station": "Leegt, wast, droogt met hete lucht",
-        "Tapijt": "Tapijtherkenning, mm niet vermeld"
+        "Zuigkracht": "30.000 Pa",
+        "Station": "Leegt, wast met heet water, droogt met warme lucht",
+        "Tapijt": "Laat pads achter in het station"
       },
       "pros": [
-        "Opgegeven zuigkracht van 19.000 Pa",
-        "Station droogt de pads met hete lucht",
-        "Herkent tapijt en past het dweilen aan",
-        "Hoge bol-score voor deze prijs"
+        "Opgegeven zuigkracht van 30.000 Pa, de hoogste in deze lijst",
+        "Station wast de pads met heet water en droogt met warme lucht",
+        "Laat de pads in het station achter als hij tapijt gaat zuigen",
+        "Stofzak van 4,5 liter in het station"
       ],
       "cons": [
-        "Bol noemt niet hoeveel millimeter de pads omhoog gaan",
+        "Met 9,7 cm hoger dan de meeste robots in deze lijst",
         "MOVA is een jonger merk, minder losse onderdelen"
       ],
-      "ideal": "Wie een compleet station wil en niet meer dan rond de 300 euro uitgeeft.",
-      "text": "De MOVA E40 Ultra komt van een zustermerk van Dreame en lijkt daar technisch ook op. De opgegeven zuigkracht is 19.000 Pa, ruim genoeg voor kruimels en dierenhaar op harde vloer en laagpolig tapijt. Hij navigeert met lidar en herkent tapijt, zodat hij daar anders gaat dweilen of eromheen rijdt.\n\nHet station leegt de stofbak automatisch, wast de twee draaiende pads en droogt ze met hete lucht. Dat drogen scheelt de muffe geur die je bij goedkopere dweilrobots vaak krijgt. Hoeveel millimeter de pads op tapijt omhoog gaan, staat niet in de omschrijving bij bol. Heb je dikke kleden, stel dan in de app een zone in waar hij niet dweilt. MOVA is in Nederland nog niet zo lang te koop, dus kijk of dweilpads en stofzakken bij bol leverbaar zijn. Voor de prijs krijg je wel een station dat bij andere merken pas boven 400 euro begint.",
-      "reviews": "bol-score 4,8 van 5",
-      "bol_title": "MOVA E40 Ultra – Robotstofzuiger en Dweil - 19.000 Pa Zuigkracht - Automatisch Leegstation met Hete Lucht Drogen - Slimme Navigatie & Tapijtherkenning",
-      "url": "https://www.bol.com/nl/nl/p/mova-e40-ultra-robotstofzuiger-en-dweil-19-000-pa-zuigkracht-automatisch-leegstation-met-hete-lucht-drogen-slimme-navigatie-tapijtherkenning/9300000237327319/",
-      "image": "https://media.s-bol.com/RG3Zon6kNj8R/xGoVA4q/550x635.jpg",
+      "ideal": "Wie veel zuigkracht en een compleet wassend station wil voor rond de 360 euro.",
+      "text": "De MOVA E50 Ultra komt van een zustermerk van Dreame en lijkt daar technisch ook op. De opgegeven zuigkracht is 30.000 Pa, de hoogste in deze lijst en ruim genoeg voor kruimels en dierenhaar op harde vloer en tapijt. Hij navigeert met lidar en herkent tapijt. Gaat hij een kleed zuigen, dan laat hij de pads eerst in het station achter, zodat je kleed droog blijft.\n\nHet station leegt de stofbak in een zak van 4,5 liter, wast de twee draaiende pads met heet water en droogt ze met warme lucht. Dat drogen scheelt de muffe geur die je bij goedkopere dweilrobots vaak krijgt. Let wel op de hoogte: met 9,7 cm komt hij onder minder banken dan de Ecovacs T50. MOVA is in Nederland nog niet zo lang te koop, dus kijk of dweilpads en stofzakken bij bol leverbaar zijn. Voor rond de 358 euro krijg je een station dat bij andere merken pas boven 400 euro begint.",
+      "reviews": "bol-score 4,5 van 5",
+      "bol_title": "Mova E50 Ultra Robotstofzuiger Wit - Dweilfunctie - Automatisch legen & bijvullen - 30.000 Pa zuigkracht - Grote woning - Tapijt - Parket - Harde vloeren - Huisdierenhaar - Zelfreinigend station - Randreiniging - Grote watertank - Hardnekkig vuil",
+      "url": "https://www.bol.com/nl/nl/p/mova-e50-ultra-robotstofzuiger-wit-dweilfunctie-automatisch-legen-bijvullen-30-000-pa-zuigkracht-grote-woning-tapijt-parket-harde-vloeren-huisdierenhaar-zelfreinigend-station-randreiniging-grote-watertank-hardnekkig-vuil/9300000272147518/",
+      "image": "https://media.s-bol.com/JmBoVPDJGXz2/1rOO0zm/550x538.jpg",
       "ph": {
-        "2026-12-02": 309.0,
-        "2026-12-03": 309.0,
-        "2026-12-04": 309.0,
-        "2026-12-05": 309.0,
-        "2026-12-06": 309.0,
-        "2026-12-07": 279.0,
-        "2026-12-08": 279.0,
-        "2026-12-09": 279.0,
-        "2026-12-10": 279.0,
-        "2026-12-11": 309.0,
-        "2026-12-12": 309.0,
-        "2026-12-13": 309.0,
-        "2026-12-14": 309.0,
-        "2026-12-15": 309.0,
-        "2026-12-16": 309.0,
-        "2026-12-18": 309.0,
-        "2026-12-19": 309.0,
-        "2026-12-20": 309.0,
-        "2026-12-21": 309.0,
-        "2026-12-22": 309.0,
-        "2026-12-23": 309.0
+        "2026-12-24": 358.0
       },
-      "low_price": 279.0,
-      "ph_ean": "6977728945088",
-      "rating": 4.8,
-      "synced": "2026-12-23",
-      "prev_price": 279.0,
-      "prev_date": "2026-12-10",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "low_price": 358.0,
+      "ph_ean": "6978794734019",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
+      "rating": 4.5,
+      "synced": "2026-12-24"
     },
     {
       "brand": "Ecovacs",
       "name": "Deebot X9 Pro Omni",
-      "price": 329.0,
+      "price": 329.99,
       "score": 8.7,
       "label": null,
       "ean": "6970135036400",
@@ -266,21 +246,22 @@
         "2026-12-20": 329.0,
         "2026-12-21": 329.99,
         "2026-12-22": 329.99,
-        "2026-12-23": 329.0
+        "2026-12-23": 329.0,
+        "2026-12-24": 329.99
       },
       "low_price": 329.0,
       "ph_ean": "6970135036400",
       "rating": 3.9,
-      "synced": "2026-12-23",
-      "prev_price": 329.99,
-      "prev_date": "2026-12-22",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "synced": "2026-12-24",
+      "prev_price": 329.0,
+      "prev_date": "2026-12-23",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Xiaomi",
       "name": "Robot Vacuum X20+",
-      "price": 368.99,
+      "price": 364.94,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -330,14 +311,15 @@
         "2026-12-20": 368.99,
         "2026-12-21": 368.99,
         "2026-12-22": 368.99,
-        "2026-12-23": 368.99
+        "2026-12-23": 368.99,
+        "2026-12-24": 364.94
       },
-      "low_price": 366.58,
-      "synced": "2026-12-23",
-      "prev_price": 366.58,
-      "prev_date": "2026-12-19",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "low_price": 364.94,
+      "synced": "2026-12-24",
+      "prev_price": 368.99,
+      "prev_date": "2026-12-23",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Roborock",
@@ -360,11 +342,11 @@
         "Filterset en extra dweilmoppen in de doos"
       ],
       "cons": [
-        "Duurder dan de MOVA E40 Ultra met minder zuigkracht",
+        "Duurder dan de Ecovacs T50 Omni Gen3 met minder zuigkracht",
         "Korte omschrijving bij bol: geen hoogte of accuduur"
       ],
       "ideal": "Wie een Roborock zoekt en wacht tot de prijs zakt.",
-      "text": "De Roborock QV 35A is een eenvoudiger Roborock met een dock dat net zoveel doet als dat van duurdere modellen. Het leegt de stofbak, vult de watertank van de robot bij, wast de twee draaiende dweilmoppen en droogt ze daarna. Op tapijt gaan de moppen 10 mm omhoog. De opgegeven zuigkracht is 8.000 Pa en een anti-klitborstel moet haren los houden.\n\nNavigeren doet hij met LiDAR en Reactive Tech voor obstakels. In de doos zitten volgens bol een filterset, het dock en extra dweilmoppen. De omschrijving bij bol is kort: hoogte, accuduur en de grootte van de stofzak en watertanks staan er niet in. Dat maakt vergelijken lastig. Voor dit geld krijg je bij de MOVA E40 Ultra en de Ecovacs T50 Omni Gen3 meer zuigkracht. Kies de QV 35A vooral als je bij Roborock en de Roborock-app wilt blijven.",
+      "text": "De Roborock QV 35A is een eenvoudiger Roborock met een dock dat net zoveel doet als dat van duurdere modellen. Het leegt de stofbak, vult de watertank van de robot bij, wast de twee draaiende dweilmoppen en droogt ze daarna. Op tapijt gaan de moppen 10 mm omhoog. De opgegeven zuigkracht is 8.000 Pa en een anti-klitborstel moet haren los houden.\n\nNavigeren doet hij met LiDAR en Reactive Tech voor obstakels. In de doos zitten volgens bol een filterset, het dock en extra dweilmoppen. De omschrijving bij bol is kort: hoogte, accuduur en de grootte van de stofzak en watertanks staan er niet in. Dat maakt vergelijken lastig. Voor dit geld krijg je bij de Ecovacs T50 Omni Gen3 meer zuigkracht. Kies de QV 35A vooral als je bij Roborock en de Roborock-app wilt blijven.",
       "ean": "6936905901033",
       "bol_title": "Roborock QV 35A - Robotstofzuiger - 8.000 Pa zuigkracht - Dweilfunctie - Zelfreinigend station - Anti-klitborstel",
       "url": "https://www.bol.com/nl/nl/p/roborock-qv-35a-robotstofzuiger-8000pa-met-dweilfunctie-dual-liftable-spinning-mops-anti-verstrengeling-reactive-tech-obstacle-avoidance-zelfreinigend/9300000230177332/",
@@ -392,14 +374,15 @@
         "2026-12-20": 339.99,
         "2026-12-21": 339.99,
         "2026-12-22": 339.99,
-        "2026-12-23": 339.99
+        "2026-12-23": 339.99,
+        "2026-12-24": 339.99
       },
       "low_price": 339.99,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "prev_price": 359.0,
       "prev_date": "2026-12-13",
       "levering": "1 - 2 weken",
-      "levering_check": "2026-12-23"
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Dreame",
@@ -454,19 +437,20 @@
         "2026-12-20": 279.0,
         "2026-12-21": 279.0,
         "2026-12-22": 279.0,
-        "2026-12-23": 279.0
+        "2026-12-23": 279.0,
+        "2026-12-24": 279.0
       },
       "low_price": 279.0,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "prev_price": 289.0,
       "prev_date": "2026-12-13",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Ecovacs",
       "name": "Deebot T30e Omni",
-      "price": 289.0,
+      "price": 276.99,
       "score": 8.3,
       "label": null,
       "ean": "6979463770871",
@@ -512,16 +496,17 @@
         "2026-12-20": 287.99,
         "2026-12-21": 289.0,
         "2026-12-22": 289.0,
-        "2026-12-23": 289.0
+        "2026-12-23": 289.0,
+        "2026-12-24": 276.99
       },
       "low_price": 243.99,
       "ph_ean": "6979463770871",
-      "synced": "2026-12-23",
-      "prev_price": 287.99,
-      "prev_date": "2026-12-20",
+      "synced": "2026-12-24",
+      "prev_price": 289.0,
+      "prev_date": "2026-12-23",
       "rating": 5.0,
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "levering": "Uiterlijk 31 december in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "Roborock",
@@ -551,7 +536,7 @@
       "bol_title": "Roborock Q10 S5+ Set Robotstofzuiger en Dweil met Zelflediging-Zuigkracht van 10000 Pa-Vibrerende dweilpads-Handsfree Reinigen tot 7 Weken-Dubbel Anti-klitontwerp-Automatisch dweilen-Obstakelvermijding-Zwart-S8 Plus Upgrade-2 stofzakken",
       "url": "https://www.bol.com/nl/nl/p/roborock-q10-s5-robotstofzuiger-en-dweil-met-zelflediging-zuigkracht-van-10000-pa-handsfree-reinigen-tot-7-weken-dubbel-anti-klitontwerp-automatisch-dweilen-obstakelvermijding-zwart-s8-plus-upgrade-2-stofzakken/9300000240363959/",
       "image": "https://media.s-bol.com/J3njzMV714gK/79JwGAj/550x435.jpg",
-      "price": 309.0,
+      "price": 296.29,
       "ph": {
         "2026-12-04": 329.0,
         "2026-12-05": 329.0,
@@ -571,18 +556,19 @@
         "2026-12-20": 309.0,
         "2026-12-21": 291.08,
         "2026-12-22": 309.0,
-        "2026-12-23": 309.0
+        "2026-12-23": 309.0,
+        "2026-12-24": 296.29
       },
       "low_price": 199.99,
-      "synced": "2026-12-23",
+      "synced": "2026-12-24",
       "rating": 4.4,
       "reviews": "bol-score 4,4 van 5",
       "search": "Roborock Q10 S5+",
       "score": 8.1,
-      "prev_price": 291.08,
-      "prev_date": "2026-12-21",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23"
+      "prev_price": 309.0,
+      "prev_date": "2026-12-23",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24"
     },
     {
       "brand": "MOVA",
@@ -608,7 +594,7 @@
         "Bol noemt geen lift en geen droogfunctie"
       ],
       "ideal": "Wie een wassend station wil voor zo min mogelijk geld.",
-      "text": "De MOVA E30 Ultra is de goedkoopste robot in deze lijst met een station dat de dweil zelf wast. Het station leegt ook de stofbak in een zak, zodat je weken niets hoeft te doen. MOVA is een zustermerk van Dreame en de E30 Ultra lijkt op oudere Dreame-modellen. Hij navigeert met lidar en de app laat je per kamer kiezen hoe nat hij dweilt.\n\nDe zuigkracht is lager dan bij de rest van de lijst. Voor kruimels en stof op harde vloer is dat genoeg, voor diep tapijt minder. Bol noemt geen lift voor de pads, dus stel in de app een zone in waar hij niet dweilt als je vloerkleden hebt. Ook een droogfunctie staat niet in de omschrijving. Zet het station dus niet in een afgesloten kast. Wil je wel heet drogen en meer kracht, dan kost de MOVA E40 Ultra rond de 60 euro meer.",
+      "text": "De MOVA E30 Ultra is de goedkoopste robot in deze lijst met een station dat de dweil zelf wast. Het station leegt ook de stofbak in een zak, zodat je weken niets hoeft te doen. MOVA is een zustermerk van Dreame en de E30 Ultra lijkt op oudere Dreame-modellen. Hij navigeert met lidar en de app laat je per kamer kiezen hoe nat hij dweilt.\n\nDe zuigkracht is lager dan bij de rest van de lijst. Voor kruimels en stof op harde vloer is dat genoeg, voor diep tapijt minder. Bol noemt geen lift voor de pads, dus stel in de app een zone in waar hij niet dweilt als je vloerkleden hebt. Ook een droogfunctie staat niet in de omschrijving. Zet het station dus niet in een afgesloten kast. Wil je wel heet drogen en meer kracht, dan kost de MOVA E50 Ultra rond de 30 euro meer.",
       "reviews": "bol-score 4,7 van 5",
       "bol_title": "MOVA E30 Ultra - Robotstofzuiger met Dweilfunctie - Automatisch ledigen - Zelfreinigende dweil",
       "url": "https://www.bol.com/nl/nl/p/mova-e30-ultra-robotstofzuiger-met-dweilfunctie-automatisch-ledigen-zelfreinigende-dweil/9300000186828644/",
@@ -634,14 +620,15 @@
         "2026-12-20": 327.0,
         "2026-12-21": 327.0,
         "2026-12-22": 327.0,
-        "2026-12-23": 327.0
+        "2026-12-23": 327.0,
+        "2026-12-24": 327.0
       },
       "low_price": 249.0,
       "ph_ean": "6976233679983",
       "rating": 4.7,
-      "synced": "2026-12-23",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-23",
+      "synced": "2026-12-24",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
       "prev_price": 249.0,
       "prev_date": "2026-12-18"
     }
@@ -649,7 +636,7 @@
   "guide": [
     {
       "h": "Wat de stap van 300 naar 400 euro je oplevert",
-      "p": "Onder 300 euro wast maar een paar robots hun eigen moppen. Tussen 300 en 400 euro is dat de standaard en ook in deze lijst hebben bijna alle tien een station dat de robot leegt en de dweil wast. Het verschil zit in de details. Sommige stations drogen met warme lucht, andere wassen met warm water. De opgegeven zuigkracht gaat omhoog naar 19.000 tot 25.000 Pa bij de Ecovacs T50, de Ecovacs T30e, de MOVA E40 en de Dreame L40. Ook krijg je vaker pads die uitschuiven tot aan de plint. Heb je vooral harde vloer en weinig kleden, dan doet de Dreame L10s Ultra Gen 2 het meeste al."
+      "p": "Onder 300 euro wast maar een paar robots hun eigen moppen. Tussen 300 en 400 euro is dat de standaard en ook in deze lijst hebben bijna alle tien een station dat de robot leegt en de dweil wast. Het verschil zit in de details. Sommige stations drogen met warme lucht, andere wassen met warm water. De opgegeven zuigkracht gaat omhoog naar 19.000 tot 30.000 Pa bij de Ecovacs T50, de Ecovacs T30e, de MOVA E50 en de Dreame L40. Ook krijg je vaker pads die uitschuiven tot aan de plint. Heb je vooral harde vloer en weinig kleden, dan doet de Dreame L10s Ultra Gen 2 het meeste al."
     },
     {
       "h": "Draaiende pads, uitschuivende pads of een dweilrol",
@@ -657,11 +644,11 @@
     },
     {
       "h": "Wat het station bij dit budget moet kunnen",
-      "p": "Voor 300 tot 400 euro mag je vier dingen verwachten: legen in een stofzak, schoon water bijvullen, de moppen wassen en ze drogen. Drogen voorkomt dat natte pads gaan stinken. De Ecovacs T50, de MOVA E40 Ultra en de Dreame L10s Ultra Gen 2 drogen met warme lucht. De Ecovacs X9 Pro wast met warm water. Bij de MOVA E30 Ultra staat geen droogfunctie in de omschrijving bij bol. Het station neemt ruimte in: bij de Dreame L10s Ultra Gen 2 is het 46,7 bij 38,3 cm en bijna 40 cm hoog. Meet je hoek in de gang of bijkeuken dus vooraf."
+      "p": "Voor 300 tot 400 euro mag je vier dingen verwachten: legen in een stofzak, schoon water bijvullen, de moppen wassen en ze drogen. Drogen voorkomt dat natte pads gaan stinken. De Ecovacs T50, de MOVA E50 Ultra en de Dreame L10s Ultra Gen 2 drogen met warme lucht. De Ecovacs X9 Pro en de MOVA E50 Ultra wassen met warm water. Bij de MOVA E30 Ultra staat geen droogfunctie in de omschrijving bij bol. Het station neemt ruimte in: bij de Dreame L10s Ultra Gen 2 is het 46,7 bij 38,3 cm en bijna 40 cm hoog. Meet je hoek in de gang of bijkeuken dus vooraf."
     },
     {
       "h": "Vloerkleden: kijk naar de millimeters",
-      "p": "Een dweilrobot zonder lift maakt je vloerkleed nat of moet eromheen rijden. In deze lijst gaan de pads 9 mm omhoog bij de Ecovacs T50 en T30e, 10 mm bij de Roborock QV 35A en 10,5 mm bij beide Dreames. De Xiaomi X20+ en de MOVA E40 tillen ook of herkennen tapijt, maar bol noemt geen maat. Voor laagpolige kleden is 9 mm genoeg. Bij de MOVA E30 en de Ecovacs X9 Pro noemt bol geen lift: stel dan in de app een zone in waar hij niet dweilt. De Consumentenbond schrijft dat hoogpolig tapijt voor elke robot lastig blijft."
+      "p": "Een dweilrobot zonder lift maakt je vloerkleed nat of moet eromheen rijden. In deze lijst gaan de pads 9 mm omhoog bij de Ecovacs T50 en T30e, 10 mm bij de Roborock QV 35A en 10,5 mm bij beide Dreames. De Xiaomi X20+ tilt ook, maar bol noemt geen maat. De MOVA E50 laat de pads in het station achter voor hij tapijt zuigt. Voor laagpolige kleden is 9 mm genoeg. Bij de MOVA E30 en de Ecovacs X9 Pro noemt bol geen lift: stel dan in de app een zone in waar hij niet dweilt. De Consumentenbond schrijft dat hoogpolig tapijt voor elke robot lastig blijft."
     },
     {
       "h": "Hoogte: past hij onder je bank?",
@@ -683,7 +670,7 @@
     },
     {
       "q": "Welke robots met dweilfunctie drogen of wassen hun moppen warm?",
-      "a": "In deze lijst drogen de Ecovacs T50 Omni Gen3, de Ecovacs T30e Omni, de MOVA E40 Ultra en de Dreame L10s Ultra Gen 2 de pads met warme lucht. De Ecovacs X9 Pro Omni wast de rol met warm water. Water van 75 graden noemt bol bij geen van de tien."
+      "a": "In deze lijst drogen de Ecovacs T50 Omni Gen3, de Ecovacs T30e Omni, de MOVA E50 Ultra en de Dreame L10s Ultra Gen 2 de pads met warme lucht. De Ecovacs X9 Pro Omni wast de rol met warm water en de MOVA E50 Ultra wast de pads heet. Water van 75 graden noemt bol bij geen van de tien."
     },
     {
       "q": "Maakt een robot met dweilfunctie mijn vloerkleden nat?",
@@ -734,6 +721,12 @@
       "uit": "eufy X10 Pro Omni",
       "in": "Ecovacs Deebot T30e Omni",
       "waarom": "kwam boven de prijsgrens van deze gids"
+    },
+    {
+      "d": "2026-12-24",
+      "uit": "MOVA E40 Ultra",
+      "in": "MOVA E50 Ultra",
+      "waarom": "niet meer leverbaar bij bol"
     }
   ]
 }
