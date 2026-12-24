@@ -15,7 +15,7 @@
   ],
   "ico": "📱",
   "color": "#4a3fb3",
-  "updated": "2026-12-11",
+  "updated": "2026-12-24",
   "published": "2026-11-24",
   "google_wacht": true,
   "reviews_total": "",
@@ -656,11 +656,11 @@
     },
     {
       "brand": "Xiaomi",
-      "name": "Redmi A5 3/64GB Groen",
+      "name": "Redmi A5 3/64GB Zwart",
       "price": 159.0,
       "score": 7.8,
       "label": null,
-      "reviews": "bol-score 5,0 van 5",
+      "reviews": "bol-score 4,0 van 5",
       "oneliner": "Eenvoudige telefoon met groot 120 Hz-scherm voor 159 euro.",
       "specs": {
         "Scherm": "6,88 inch LCD, HD+, 120 Hz",
@@ -680,30 +680,20 @@
         "Langzaam laden met 15 watt"
       ],
       "ideal": "Wie een simpele telefoon zoekt voor bellen, WhatsApp en wat foto's.",
-      "text": "De Xiaomi Redmi A5 kost bij bol 159 euro in groen en is de goedkoopste telefoon in deze lijst. Je krijgt een groot LCD-scherm van 6,88 inch dat met 120 Hz ververst, dus scrollen voelt soepel. De resolutie is HD+, net als bij de Redmi 15C. De accu van 5.200 mAh komt bij normaal gebruik ruim de dag door, maar laadt met 15 watt traag op.\n\nDe beperking zit in het geheugen: 3 GB werkgeheugen en 64 GB opslag. Voor bellen, WhatsApp, mail en een paar apps is dat genoeg, voor veel foto's en games niet. Opslag breid je uit met een microSD-kaart. De hoofdcamera heeft 32 megapixel en 5G ontbreekt. Voor een ouder of als reservetelefoon is dit een prima keuze, wie meer doet met zijn telefoon kiest beter de Galaxy A07 voor 6 euro meer.",
-      "ean": "6932554425050",
-      "bol_title": "Xiaomi Redmi A5 - 3GB/64GB - Groen",
-      "url": "https://www.bol.com/nl/nl/p/xiaomi-redmi-a5-3gb-64gb-groen/9300000239424776/",
-      "image": "https://media.s-bol.com/3An1YV6RP5KO/PZmWKZW/550x768.jpg",
+      "text": "De Xiaomi Redmi A5 kost bij bol 159 euro in zwart en is de goedkoopste telefoon in deze lijst. Je krijgt een groot LCD-scherm van 6,88 inch dat met 120 Hz ververst, dus scrollen voelt soepel. De resolutie is HD+, net als bij de Redmi 15C. De accu van 5.200 mAh komt bij normaal gebruik ruim de dag door, maar laadt met 15 watt traag op.\n\nDe beperking zit in het geheugen: 3 GB werkgeheugen en 64 GB opslag. Voor bellen, WhatsApp, mail en een paar apps is dat genoeg, voor veel foto's en games niet. Opslag breid je uit met een microSD-kaart. De hoofdcamera heeft 32 megapixel en 5G ontbreekt. Voor een ouder of als reservetelefoon is dit een prima keuze, wie meer doet met zijn telefoon kiest beter de Galaxy A07 voor 6 euro meer.",
+      "ean": "6932554425104",
+      "bol_title": "Xiaomi Redmi A5 - 3GB/64GB - Zwart",
+      "url": "https://www.bol.com/nl/nl/p/xiaomi-redmi-a5-3gb-64gb-zwart/9300000228001123/",
+      "image": "https://media.s-bol.com/rxVLLXyA1VnW/W6yQKNQ/550x726.jpg",
       "ph": {
-        "2026-12-11": 159.0,
-        "2026-12-12": 159.0,
-        "2026-12-13": 159.0,
-        "2026-12-14": 159.0,
-        "2026-12-15": 159.0,
-        "2026-12-16": 159.0,
-        "2026-12-18": 159.0,
-        "2026-12-19": 159.0,
-        "2026-12-20": 159.0,
-        "2026-12-21": 159.0,
-        "2026-12-22": 159.0
+        "2026-12-24": 159.0
       },
       "low_price": 159.0,
-      "ph_ean": "6932554425050",
-      "rating": 5.0,
-      "synced": "2026-12-24",
-      "levering": "",
-      "levering_check": "2026-12-24"
+      "ph_ean": "6932554425104",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-24",
+      "rating": 4.0,
+      "synced": "2026-12-24"
     }
   ],
   "wissels": [
@@ -748,6 +738,12 @@
       "uit": "Motorola moto g35 5G 128GB (241,72 euro)",
       "in": "Xiaomi Redmi Note 17 4/128GB",
       "waarom": "kwam structureel boven de prijsgrens van deze gids"
+    },
+    {
+      "d": "2026-12-24",
+      "uit": "Xiaomi Redmi A5 3/64GB Groen",
+      "in": "Xiaomi Redmi A5 3/64GB Zwart",
+      "waarom": "andere kleur, vorige niet meer leverbaar bij bol"
     }
   ]
 }
