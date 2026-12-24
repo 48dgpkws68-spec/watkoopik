@@ -847,3 +847,12 @@ Elke avond kiest de verbeterronde 1 tot 3 verbeteringen op basis van Umami, Sear
 - Social: niet gecontroleerd deze ronde.
 - Idee voor later: Prijsgrens 12 nalopen; Reviewclaims 77 (claim_check --fix); nieuwe "onder X euro"-gidsen hometrainer en sporthorloge.
 - Voor Nick: niets.
+
+## 2026-12-24 (avond)
+- Signalen: Umami en Search Console niet opgehaald (lokaal gewerkt, geen browser); bol-cijfers: niet automatisch beschikbaar.
+- Signalen: voorraad --nu 4356 EAN's, 191 niet leverbaar; Prijsgrens 15 naar 14, Reviewclaims 105 naar 9. Build OK (574 gidsen, 5719 producten), linkcontrole OK.
+- Gedaan: beste-crosstrainer-onder-300-euro: nr. 1 Fithlon (399, boven de grens) eruit, FITAGE Geluidsarm (289,99, bol-score 4,8) op 1, Christopeit CT 4 (269) erbij, kort antwoord, verdict en teksten mee, regel in wissels. Verwacht: kloppende goede-voornemensgids met bedrag in de titel.
+- Gedaan: claim_check --fix: 96 bol-scores in teksten gelijkgezet aan de echte score.
+- Social: niet gecontroleerd deze ronde.
+- Idee voor later: Prijsgrens 14 nalopen (roeitrainer-onder-300 nr. 3 en 5, oliegevulde-radiator nr. 1, smartphone-onder-300 nr. 8); 9 reviewclaims met de hand.
+- Voor Nick: niets.
