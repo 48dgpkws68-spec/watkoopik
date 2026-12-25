@@ -3,7 +3,7 @@
 Formaat: slug | cat | query | titel | emoji
 
 # GELD EERST (25 dec 2026, miljoenplan opdracht 4): deze regels gaan voor alle open regels hieronder, van boven naar beneden.
-# Waarom: commissie per 100 bezoeken, 29 okt t/m 24 dec: stofzuigers 37 euro (11 bestellingen), slapen 32 (27), kachels 27 (17), tv 26,50 (22), cadeaus 8 (6), smartphones 0,60 (1), laptops 0.
+# Waarom: gemeten opbrengst per bezoek, 29 okt t/m 24 dec: stofzuigers, slapen, kachels en tv bovenaan, dan een groot gat naar cadeaus, telefoons en computers.
 # Slapen en tv rusten op de meeste bestellingen. Stofzuigers en kachels liggen dicht bij slapen, hun onderlinge volgorde is niet zeker.
 # Nieuwste cijfers: python3 ../groeimotor/waarde.py (schrijft ../groeimotor/waarde.json). Het aantal gidsen per dag verandert hierdoor niet, alleen de volgorde.
 # Regels: hooguit 5 dezelfde producten als in een bestaande gids, minimaal 4.500 woorden, google_wacht aan. Staat er een maand bij, sla de regel tot die maand over.
@@ -265,7 +265,7 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-halterset | sport | halterset | De 10 beste haltersets van 2026 | 🏋️ (google_wacht)
 
 # weekrapport 6 dec 2026 (Search Console: luchtreiniger allergie-cluster ~100 vertoningen op positie 30-50; bol 27 orders · 131,91 euro; december = cadeaus). huisstofmijt-regel staat verderop open (regel beste-luchtreiniger-huisstofmijt), die eerst pakken.
-[-] beste-cadeau-voor-haar-onder-50-euro | cadeaus | cadeau voor haar onder 50 euro | De 10 beste cadeaus voor haar onder 50 euro van 2026 | 🎁 (25 dec 2026: cadeaus: 8 euro per 100 bezoeken en het seizoen is voorbij)
+[-] beste-cadeau-voor-haar-onder-50-euro | cadeaus | cadeau voor haar onder 50 euro | De 10 beste cadeaus voor haar onder 50 euro van 2026 | 🎁 (25 dec 2026: cadeaus: lage opbrengst per bezoek en het seizoen is voorbij)
 
 # groeimotor 4 dec 2026 (S34): januari-opvolgers kerstboomfamilie, ChatGPT-spoor; gaan voor de open regels hieronder
 [x] beste-kerstboom-opbergtas | wonen | kerstboom opbergtas | De 10 beste kerstboomopbergtassen van 2026 | 🎄 (google_wacht, S34)
@@ -313,18 +313,18 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-cadeau-6-jarige | speelgoed | speelgoed 6 jaar | De 10 beste cadeaus voor 6-jarigen van 2026 | 🎁
 [x] beste-duplo | speelgoed | lego duplo | De 10 beste DUPLO-sets van 2026 | 🧱
 [x] beste-cadeau-10-jarige | speelgoed | cadeau 10 jaar | De 10 beste cadeaus voor 10-jarigen van 2026 | 🎁
-[-] beste-rc-auto | speelgoed | rc auto | De 10 beste RC-auto's van 2026 | 🚗 (25 dec 2026: speelgoed: 11 bezoeken en 0 euro in acht weken)
-[-] beste-hoverboard | speelgoed | hoverboard | De 10 beste hoverboards van 2026 | 🛹 (25 dec 2026: speelgoed: 11 bezoeken en 0 euro in acht weken)
-[-] beste-knikkerbaan | speelgoed | knikkerbaan | De 10 beste knikkerbanen van 2026 | 🔵 (25 dec 2026: speelgoed: 11 bezoeken en 0 euro in acht weken)
-[-] beste-cadeau-4-jarige | speelgoed | speelgoed 4 jaar | De 10 beste cadeaus voor 4-jarigen van 2026 | 🧸 (25 dec 2026: speelgoed: 11 bezoeken en 0 euro in acht weken)
-[-] beste-elektrische-kinderauto | speelgoed | elektrische kinderauto | De 10 beste elektrische kinderauto's van 2026 | 🚗 (25 dec 2026: speelgoed: 11 bezoeken en 0 euro in acht weken)
-[-] beste-cadeau-2-jarige | speelgoed | speelgoed 2 jaar | De 10 beste cadeaus voor 2-jarigen van 2026 | 🧸 (25 dec 2026: speelgoed: 11 bezoeken en 0 euro in acht weken)
+[-] beste-rc-auto | speelgoed | rc auto | De 10 beste RC-auto's van 2026 | 🚗 (25 dec 2026: speelgoed: weinig bezoek en geen opbrengst in acht weken)
+[-] beste-hoverboard | speelgoed | hoverboard | De 10 beste hoverboards van 2026 | 🛹 (25 dec 2026: speelgoed: weinig bezoek en geen opbrengst in acht weken)
+[-] beste-knikkerbaan | speelgoed | knikkerbaan | De 10 beste knikkerbanen van 2026 | 🔵 (25 dec 2026: speelgoed: weinig bezoek en geen opbrengst in acht weken)
+[-] beste-cadeau-4-jarige | speelgoed | speelgoed 4 jaar | De 10 beste cadeaus voor 4-jarigen van 2026 | 🧸 (25 dec 2026: speelgoed: weinig bezoek en geen opbrengst in acht weken)
+[-] beste-elektrische-kinderauto | speelgoed | elektrische kinderauto | De 10 beste elektrische kinderauto's van 2026 | 🚗 (25 dec 2026: speelgoed: weinig bezoek en geen opbrengst in acht weken)
+[-] beste-cadeau-2-jarige | speelgoed | speelgoed 2 jaar | De 10 beste cadeaus voor 2-jarigen van 2026 | 🧸 (25 dec 2026: speelgoed: weinig bezoek en geen opbrengst in acht weken)
 [ ] beste-switch-2-games | gaming | nintendo switch 2 games | De 10 beste Nintendo Switch 2-games van 2026 | 🎮
-[-] beste-loopfiets | speelgoed | loopfiets | De 10 beste loopfietsen van 2026 | 🚲 (25 dec 2026: speelgoed: 11 bezoeken en 0 euro in acht weken)
-[-] beste-kindercamera | speelgoed | kindercamera | De 10 beste kindercamera's van 2026 | 📷 (25 dec 2026: speelgoed: 11 bezoeken en 0 euro in acht weken)
-[-] beste-poppenhuis | speelgoed | poppenhuis | De 10 beste poppenhuizen van 2026 | 🏠 (25 dec 2026: speelgoed: 11 bezoeken en 0 euro in acht weken)
-[-] beste-houten-treinbaan | speelgoed | houten treinbaan | De 10 beste houten treinbanen van 2026 | 🚂 (25 dec 2026: speelgoed: 11 bezoeken en 0 euro in acht weken)
-[-] beste-gezelschapsspel | speelgoed | gezelschapsspel volwassenen | De 10 beste gezelschapsspellen van 2026 | 🎲 (25 dec 2026: speelgoed: 11 bezoeken en 0 euro in acht weken)
+[-] beste-loopfiets | speelgoed | loopfiets | De 10 beste loopfietsen van 2026 | 🚲 (25 dec 2026: speelgoed: weinig bezoek en geen opbrengst in acht weken)
+[-] beste-kindercamera | speelgoed | kindercamera | De 10 beste kindercamera's van 2026 | 📷 (25 dec 2026: speelgoed: weinig bezoek en geen opbrengst in acht weken)
+[-] beste-poppenhuis | speelgoed | poppenhuis | De 10 beste poppenhuizen van 2026 | 🏠 (25 dec 2026: speelgoed: weinig bezoek en geen opbrengst in acht weken)
+[-] beste-houten-treinbaan | speelgoed | houten treinbaan | De 10 beste houten treinbanen van 2026 | 🚂 (25 dec 2026: speelgoed: weinig bezoek en geen opbrengst in acht weken)
+[-] beste-gezelschapsspel | speelgoed | gezelschapsspel volwassenen | De 10 beste gezelschapsspellen van 2026 | 🎲 (25 dec 2026: speelgoed: weinig bezoek en geen opbrengst in acht weken)
 
 # weekrapport 8 nov 2026: tv-accessoires, prullenbak, budget-smartphone en boxspring scoren (bol-orders + Umami-kliks); luchtreiniger-zoekvraag uit Search Console
 [ ] beste-prullenbak | huishouden | prullenbak | De 10 beste prullenbakken van 2026 | 🗑️
@@ -520,46 +520,46 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-bluetooth-tracker | telefoon | bluetooth tracker | De 10 beste bluetooth trackers van 2026 | 📍
 [x] beste-tv-32-inch | elektronica | 32 inch tv | De 10 beste 32 inch tv's van 2026 | 📺
 [x] beste-all-in-one-pc | computer | all in one pc | De 10 beste all-in-one pc's van 2026 | 🖥️
-[-] beste-desktop-pc | computer | desktop pc | De 10 beste desktop pc's van 2026 | 🖥️ (25 dec 2026: computers en toebehoren: laptops, tablets en schermen 0 euro bij 37 bezoeken in acht weken)
+[-] beste-desktop-pc | computer | desktop pc | De 10 beste desktop pc's van 2026 | 🖥️ (25 dec 2026: computers en toebehoren: geen opbrengst in acht weken)
 [x] beste-chromebook | computer | chromebook | De 10 beste Chromebooks van 2026 | 💻
-[-] beste-2-in-1-laptop | computer | 2 in 1 laptop | De 10 beste 2-in-1 laptops van 2026 | 💻 (25 dec 2026: computers en toebehoren: laptops, tablets en schermen 0 euro bij 37 bezoeken in acht weken)
-[-] beste-ipad | computer | ipad | De 10 beste iPads van 2026 | 📱 (25 dec 2026: computers en toebehoren: laptops, tablets en schermen 0 euro bij 37 bezoeken in acht weken)
+[-] beste-2-in-1-laptop | computer | 2 in 1 laptop | De 10 beste 2-in-1 laptops van 2026 | 💻 (25 dec 2026: computers en toebehoren: geen opbrengst in acht weken)
+[-] beste-ipad | computer | ipad | De 10 beste iPads van 2026 | 📱 (25 dec 2026: computers en toebehoren: geen opbrengst in acht weken)
 [ ] beste-tv-standaard | elektronica | tv standaard | De 10 beste tv-standaards van 2026 | 📺
-[-] beste-seniorentelefoon | telefoon | seniorentelefoon | De 10 beste seniorentelefoons van 2026 | ☎️ (25 dec 2026: telefoons: 0,60 euro per 100 bezoeken)
+[-] beste-seniorentelefoon | telefoon | seniorentelefoon | De 10 beste seniorentelefoons van 2026 | ☎️ (25 dec 2026: telefoons: bijna geen opbrengst per bezoek)
 [ ] beste-streaming-stick | elektronica | chromecast | De 10 beste streamingsticks van 2026 | 📺
 [-] beste-externe-harde-schijf | computer | externe harde schijf | De 10 beste externe harde schijven van 2026 | 💾 (25 dec 2026: harde schijven en opslag: computersoort, die verdient niets)
-[-] beste-klaptelefoon | telefoon | klaptelefoon | De 10 beste klaptelefoons van 2026 | 📱 (25 dec 2026: telefoons: 0,60 euro per 100 bezoeken)
+[-] beste-klaptelefoon | telefoon | klaptelefoon | De 10 beste klaptelefoons van 2026 | 📱 (25 dec 2026: telefoons: bijna geen opbrengst per bezoek)
 [ ] beste-mediaspeler | elektronica | android tv box | De 10 beste mediaspelers van 2026 | 📺
 [-] beste-ssd | computer | ssd 1tb | De 10 beste SSD's van 2026 | 💾 (25 dec 2026: harde schijven en opslag: computersoort, die verdient niets)
-[-] beste-dect-telefoon | telefoon | dect telefoon | De 10 beste DECT-telefoons van 2026 | ☎️ (25 dec 2026: telefoons: 0,60 euro per 100 bezoeken)
+[-] beste-dect-telefoon | telefoon | dect telefoon | De 10 beste DECT-telefoons van 2026 | ☎️ (25 dec 2026: telefoons: bijna geen opbrengst per bezoek)
 [ ] beste-dvb-t-antenne | elektronica | binnenantenne | De 10 beste tv-antennes van 2026 | 📡
 [-] beste-nas | computer | nas | De 10 beste NAS-systemen van 2026 | 🗄️ (25 dec 2026: harde schijven en opslag: computersoort, die verdient niets)
 [ ] beste-smartwatch-dames | telefoon | smartwatch dames | De 10 beste damessmartwatches van 2026 | ⌚
 [ ] beste-blu-ray-speler | elektronica | blu ray speler | De 10 beste blu-rayspelers van 2026 | 💿
 [x] beste-koffiezetapparaat | keuken | filterkoffiezetapparaat | De 10 beste filterkoffiezetapparaten van 2026 | ☕
-[-] beste-router | computer | wifi router | De 10 beste routers van 2026 | 📡 (25 dec 2026: computers en toebehoren: laptops, tablets en schermen 0 euro bij 37 bezoeken in acht weken)
+[-] beste-router | computer | wifi router | De 10 beste routers van 2026 | 📡 (25 dec 2026: computers en toebehoren: geen opbrengst in acht weken)
 [ ] beste-smartwatch-heren | telefoon | smartwatch heren | De 10 beste herensmartwatches van 2026 | ⌚
 [ ] beste-mini-beamer | elektronica | mini beamer | De 10 beste mini-beamers van 2026 | 📽️
 [ ] beste-volautomatische-koffiemachine | keuken | volautomatische koffiemachine | De 10 beste volautomatische koffiemachines van 2026 | ☕
 [ ] beste-sensor-prullenbak | huishouden | sensor prullenbak | De 10 beste sensorprullenbakken van 2026 | 🗑️
-[-] beste-mesh-wifi | computer | mesh wifi | De 10 beste mesh wifi-systemen van 2026 | 📡 (25 dec 2026: computers en toebehoren: laptops, tablets en schermen 0 euro bij 37 bezoeken in acht weken)
+[-] beste-mesh-wifi | computer | mesh wifi | De 10 beste mesh wifi-systemen van 2026 | 📡 (25 dec 2026: computers en toebehoren: geen opbrengst in acht weken)
 [ ] beste-apple-watch | telefoon | apple watch | De 10 beste Apple Watches van 2026 | ⌚
 [ ] beste-projectiescherm | elektronica | projectiescherm | De 10 beste projectieschermen van 2026 | 🎬
 [ ] beste-koffiecupmachine | keuken | nespresso machine | De 10 beste cupmachines van 2026 | ☕
 [ ] beste-afvalscheidingsbak | huishouden | afvalscheiding prullenbak | De 10 beste afvalscheidingsbakken van 2026 | ♻️
-[-] beste-toetsenbord | computer | toetsenbord | De 10 beste toetsenborden van 2026 | ⌨️ (25 dec 2026: goedkoop klein spul: laagste prijsklassen, 11 tot 18 cent per klik)
+[-] beste-toetsenbord | computer | toetsenbord | De 10 beste toetsenborden van 2026 | ⌨️ (25 dec 2026: goedkoop klein spul: laagste opbrengst per klik)
 [x] beste-smartwatch-onder-100-euro | telefoon | smartwatch goedkoop | De 10 beste smartwatches onder 100 euro van 2026 | ⌚
 [ ] beste-universele-afstandsbediening | elektronica | universele afstandsbediening | De 10 beste universele afstandsbedieningen van 2026 | 🎛️
 [ ] beste-senseo | keuken | senseo | De 10 beste Senseo-apparaten van 2026 | ☕
 [ ] beste-wasmand | huishouden | wasmand | De 10 beste wasmanden van 2026 | 🧺
 [ ] beste-loungeset | klussen | loungeset | De 10 beste loungesets van 2026 | 🌿
-[-] beste-draadloze-muis | computer | draadloze muis | De 10 beste draadloze muizen van 2026 | 🖱️ (25 dec 2026: goedkoop klein spul: laagste prijsklassen, 11 tot 18 cent per klik)
+[-] beste-draadloze-muis | computer | draadloze muis | De 10 beste draadloze muizen van 2026 | 🖱️ (25 dec 2026: goedkoop klein spul: laagste opbrengst per klik)
 [ ] beste-smart-ring | telefoon | smart ring | De 10 beste smart rings van 2026 | 💍
-[-] beste-hdmi-kabel | elektronica | hdmi kabel 2.1 | De 10 beste HDMI-kabels van 2026 | 🔌 (25 dec 2026: goedkoop klein spul: laagste prijsklassen, 11 tot 18 cent per klik)
+[-] beste-hdmi-kabel | elektronica | hdmi kabel 2.1 | De 10 beste HDMI-kabels van 2026 | 🔌 (25 dec 2026: goedkoop klein spul: laagste opbrengst per klik)
 [ ] beste-dolce-gusto | keuken | dolce gusto apparaat | De 10 beste Dolce Gusto-apparaten van 2026 | ☕
 [ ] beste-tuinset | klussen | tuinset | De 10 beste tuinsets van 2026 | 🌿
 [x] beste-lichtwekker | slapen | lichtwekker | De 10 beste lichtwekkers van 2026 | 🌅
-[-] beste-webcam | computer | webcam | De 10 beste webcams van 2026 | 📷 (25 dec 2026: computers en toebehoren: laptops, tablets en schermen 0 euro bij 37 bezoeken in acht weken)
+[-] beste-webcam | computer | webcam | De 10 beste webcams van 2026 | 📷 (25 dec 2026: computers en toebehoren: geen opbrengst in acht weken)
 [x] beste-keramische-kachel | wonen | keramische kachel | De 10 beste keramische kachels van 2026 | 🔥
 [x] beste-warmtekussen | verzorging | elektrisch warmtekussen | De 10 beste elektrische warmtekussens van 2026 | 🔥
 [x] beste-winterdekbed | slapen | winterdekbed | De 10 beste winterdekbedden van 2026 | ❄️
