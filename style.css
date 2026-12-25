@@ -603,3 +603,8 @@ section .wrap.narrow.rv{background:rgba(18,10,40,.5);border:1px solid var(--line
 @media (max-width:400px){.sec-head{flex-wrap:wrap}}
 /* laptop: score niet meer achter de vaste knopkolom */
 @media (min-width:641px){.tbl-p th,.tbl-p td{padding-left:7px;padding-right:7px}.tbl-p td.bc .btn .arr{display:none}.tbl-p td.bc .btn{padding-left:13px;padding-right:13px}}
+/* 25 dec 2026: laatste bol-prijs op kaarten als bol nu niet levert */
+.nb{display:block;font-family:inherit;font-weight:500;font-size:.72rem;line-height:1.2;opacity:.75}
+/* 25 dec 2026: menu paste onder 1.290 px niet, de hele pagina werd breder dan het scherm */
+@media (min-width:981px){.nav-links{gap:0}.nav-links a{padding:8px 9px}.nav .search-nav{min-width:0;width:216px}}
+@media (min-width:981px) and (max-width:1199px){.nav-cta{display:none}.nav-links a{padding:8px 6px;font-size:.86rem}.nav .search-nav{width:200px}}

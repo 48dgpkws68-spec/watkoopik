@@ -308,6 +308,29 @@ def winkel(p):
     return "bol", bol_link(p)
 def shop_link(p):
     return winkel(p)[1]
+# 25 dec 2026 (nacontrole): biedt bol het product nu niet aan, dan is de prijs de LAATSTE gemeten bol-prijs en geen actuele.
+# Overal waar we een prijs noemen staat dat er dan bij, met de dag van de laatste echte meting (veld ph) in plaats van de controledatum.
+def bij_bol(p): return winkel(p)[0] == "bol"
+def meetdag(p):
+    ph = p.get("ph") or {}
+    return nldate(max(ph)) if ph else ""
+def prijs_t(p):
+    """Prijs in lopende tekst: "€ 289" of "laatst € 289 bij bol"."""
+    return eur(p["price"]) if bij_bol(p) else "laatst %s bij bol" % eur(p["price"])
+def prijs_h(p):
+    """Prijs op een kaart (html)."""
+    return eur(p["price"]) if bij_bol(p) else '%s<small class="nb">laatst bij bol</small>' % eur(p["price"])
+def voor_t(p):
+    """"voor € 289" of "(laatst € 289 bij bol, daar nu niet leverbaar)"."""
+    return "voor %s" % eur(p["price"]) if bij_bol(p) else "(laatst %s bij bol, daar nu niet leverbaar)" % eur(p["price"])
+# Amazon-uitwijk: "Bekijk bij Amazon" alleen als het model zelf op amazon.nl is teruggevonden (_src/amazon.json); anders zegt de knop
+# eerlijk "Zoek bij Amazon", want de link gaat naar de zoekpagina. Terugdraaien: AMAZON_LABEL = False.
+AMAZON_LABEL = True
+_AMZ_MODEL = {str(x["ean"]): x["stand"] for x in json.load(open(os.path.join(ROOT, "_src", "amazon.json"), encoding="utf-8"))["modellen"]}
+def winkel_knop(p):
+    wn = winkel(p)[0]
+    if wn == "Amazon" and AMAZON_LABEL and _AMZ_MODEL.get(str(p.get("ean") or "")) != "gevonden": return "Zoek bij Amazon"
+    return "Bekijk bij " + wn
 def bol_link(p):
     q = p.get("search") or "%s %s" % (p["brand"], p["name"])
     target = p.get("url") or "https://www.bol.com/nl/nl/s/?searchtext=" + urllib.parse.quote_plus(q)
@@ -335,8 +358,8 @@ def shop_a(p, g, cls="btn btn-buy magnet", plek="kaart"):
     tekst = "prijs" if plek == "kaart" else "standaard"
     wn, wurl = winkel(p)
     if wn != "bol":  # bol levert niet: knop naar de uitwijkwinkel, geen bol-prijs in het label
-        return '<a class="%s" href="%s" rel="sponsored nofollow noopener" target="_blank" data-umami-event="%s-klik" data-umami-event-gids="%s" data-umami-event-product="%s" data-umami-event-positie="%s" data-umami-event-plek="%s" data-umami-event-tekst="uitwijk">Bekijk bij %s <span class="arr">→</span></a>' % (
-            cls, e(wurl), wn.lower(), g["slug"], e("%s %s" % (p["brand"], p["name"])), p.get("rank", ""), plek, wn)
+        return '<a class="%s" href="%s" rel="sponsored nofollow noopener" target="_blank" data-umami-event="%s-klik" data-umami-event-gids="%s" data-umami-event-product="%s" data-umami-event-positie="%s" data-umami-event-plek="%s" data-umami-event-tekst="uitwijk">%s <span class="arr">→</span></a>' % (
+            cls, e(wurl), wn.lower(), g["slug"], e("%s %s" % (p["brand"], p["name"])), p.get("rank", ""), plek, winkel_knop(p))
     # S38/E59 (8 dec 2026): podiumknop van nr. 1 toont de eigen gemeten dagprijs + datum. Terugdraaien: PODIUM_PRIJS_AAN = False.
     if PODIUM_PRIJS_AAN and plek == "podium" and str(p.get("rank", "")) == "1" and isinstance(p.get("price"), (int, float)) and p["price"] > 0:
         label = "Bekijk bij bol · %s <small style=\"opacity:.8;font-weight:400\">(gemeten %s)</small>" % (eur(p["price"]), e(" ".join(chk_date(p, g).split()[:2])))
@@ -455,13 +478,19 @@ def kort_antwoord(g, ps):
     lo = min(ok, key=lambda p: p["price"])
     d = nldate(max((p.get("synced") or g.get("updated", TODAY.isoformat())) for p in ok))
     nm = lambda p: "%s %s" % (p["brand"], p["name"])
-    s = "Kort antwoord (prijzen gecontroleerd op %s): de beste keuze is de <b>%s</b> voor %s bij bol." % (e(d), kort_a(top, g, e(nm(top))), eur(top["price"]))
+    if bij_bol(top): s = "Kort antwoord (prijzen gecontroleerd op %s): de beste keuze is de <b>%s</b> voor %s bij bol." % (e(d), kort_a(top, g, e(nm(top))), eur(top["price"]))
+    else: s = "Kort antwoord (gecontroleerd op %s): de beste keuze is de <b>%s</b>. Bij bol is dit model nu niet leverbaar, de laatste prijs daar was %s." % (e(d), kort_a(top, g, e(nm(top))), eur(top["price"]))
     if g.get("kort_reden"): s += " " + e(g["kort_reden"])  # 25 nov 2026 (N54): optionele reden voor nr. 1
-    if bv and bv is not lo: s += " Beste prijs-kwaliteit: %s voor %s." % (e(nm(bv)), eur(bv["price"]))
-    if lo is not top: s += " Goedkoopste in deze top %d: %s voor %s." % (len(ps), kort_a(lo, g, e(nm(lo))), eur(lo["price"]))
+    if bv and bv is not lo: s += " Beste prijs-kwaliteit: %s %s." % (e(nm(bv)), voor_t(bv))
+    if lo is not top: s += " Goedkoopste in deze top %d: %s %s." % (len(ps), kort_a(lo, g, e(nm(lo))), voor_t(lo))
     return '<p class="kort">%s</p>' % s
 
+def chk_txt(p, g):
+    if bij_bol(p): return "Prijs bij bol gecontroleerd op %s" % chk_date(p, g)
+    d = meetdag(p)
+    return "Laatste prijs bij bol%s, daar nu niet leverbaar" % ((" (%s)" % d) if d else "")
 def chk_html(p, g, short=False):
+    if not bij_bol(p): return '<small class="chk">%s</small>' % (("laatst bij bol" if short else e(chk_txt(p, g))))
     d = chk_date(p, g)
     if short: d = " ".join(d.split()[:2])[:6].rstrip()
     return '<small class="chk">%s %s</small>' % ("bij bol," if short else "Prijs bij bol gecontroleerd op", e(d))
@@ -724,8 +753,9 @@ def hist_box(p):
     h = hist_of(p)
     if not h: return ""
     if h["high"] - h["low"] < 0.01: txt = "Op alle %d meetdagen sinds %s kostte hij %s bij bol: de prijs is stabiel." % (h["n"], nldate(h["first"]), eur(p["price"]))
-    else: txt = "Gemeten op %d dagen sinds %s: laagste %s, hoogste %s, gemiddeld %s. Nu %s, dat is %s." % (h["n"], nldate(h["first"]), eur(h["low"]), eur(h["high"]), eur(round(h["avg"], 2)), eur(p["price"]), rel_txt(h["rel"]))
-    tag = ' <span class="ph-tag">laagste gemeten prijs</span>' if p["price"] <= h["low"] + 0.01 and h["high"] - h["low"] >= 0.01 else ""
+    else: txt = "Gemeten op %d dagen sinds %s: laagste %s, hoogste %s, gemiddeld %s. %s %s, dat is %s." % (h["n"], nldate(h["first"]), eur(h["low"]), eur(h["high"]), eur(round(h["avg"], 2)), "Nu" if bij_bol(p) else "De laatste meting was", eur(p["price"]), rel_txt(h["rel"]))
+    if not bij_bol(p): txt = txt.replace(": de prijs is stabiel.", ".") + " Bij bol is hij nu niet leverbaar."
+    tag = ' <span class="ph-tag">laagste gemeten prijs</span>' if bij_bol(p) and p["price"] <= h["low"] + 0.01 and h["high"] - h["low"] >= 0.01 else ""
     pu = prijs_url(p)
     more = (' <a href="../%s" data-umami-event="prijspagina-link">Alle gemeten prijzen</a>' % pu) if pu else ""
     return '<div class="ph-box%s">%s<div><b>Prijsverloop bij bol</b>%s<p>%s%s</p></div></div>' % (" low" if tag else "", spark(h), tag, e(txt), more)
@@ -738,14 +768,14 @@ def hist_section(g):
         if not h: continue
         hs.append((p, h))
         rows.append('<tr><td><span class="rk">%d</span></td><td class="nm">%s %s</td><td><b>%s</b></td><td>%s</td><td>%s</td><td>%s</td><td class="sp">%s</td></tr>' % (
-            p["rank"], e(p["brand"]), e(p["name"]), eur(p["price"]), eur(h["low"]), eur(h["high"]), e(rel_txt(h["rel"])), spark(h, 96, 26)))
+            p["rank"], e(p["brand"]), e(p["name"]), prijs_h(p), eur(h["low"]), eur(h["high"]), e(rel_txt(h["rel"])), spark(h, 96, 26)))
     if len(hs) < 3: _HS[g["slug"]] = ""; return ""
     first = min(h["first"] for p, h in hs)
-    under = [p for p, h in hs if h["rel"] <= -0.015]
-    lowest = [p for p, h in hs if p["price"] <= h["low"] + 0.01 and h["high"] - h["low"] >= 0.01]
+    under = [p for p, h in hs if h["rel"] <= -0.015 and bij_bol(p)]
+    lowest = [p for p, h in hs if bij_bol(p) and p["price"] <= h["low"] + 0.01 and h["high"] - h["low"] >= 0.01]
     big = max(hs, key=lambda x: (x[1]["high"] - x[1]["low"]) / x[1]["high"])
     s = "Wij noteren elke dag de bol-prijs van deze %d modellen, sinds %s. " % (len(hs), nldate(first))
-    s += ("%d van de %d staan nu onder hun gemiddelde prijs" % (len(under), len(hs))) if under else "Geen enkel model staat nu duidelijk onder zijn gemiddelde prijs"
+    s += ("%d van de %d %s nu onder %s gemiddelde prijs" % (len(under), len(hs), "staat" if len(under) == 1 else "staan", "zijn" if len(under) == 1 else "hun")) if under else "Geen enkel model staat nu duidelijk onder zijn gemiddelde prijs"
     s += (" en %d kost%s nu het minst sinds we meten. " % (len(lowest), "" if len(lowest) == 1 else "en")) if lowest else ". "
     sw = (big[1]["high"] - big[1]["low"]) / big[1]["high"]
     if sw >= 0.05: s += "De grootste schommeling zagen we bij de %s %s: tussen %s en %s." % (big[0]["brand"], big[0]["name"], eur(big[1]["low"]), eur(big[1]["high"]))
@@ -763,6 +793,7 @@ def hist_faq(g):
     q = "Is de %s %s nu goedkoop?" % (p["brand"], p["name"])
     if h["high"] - h["low"] < 0.01: a = "De prijs is stabiel: op alle %d dagen dat wij hem sinds %s bij bol maten kostte hij %s. Wachten op een lagere prijs levert bij dit model tot nu toe niets op." % (h["n"], nldate(h["first"]), eur(p["price"]))
     else: a = "Hij kost nu %s bij bol. Sinds %s maten wij op %d dagen een laagste prijs van %s (op %s) en een hoogste van %s. De huidige prijs ligt %s van %s." % (eur(p["price"]), nldate(h["first"]), h["n"], eur(h["low"]), nldate(h["low_day"]), eur(h["high"]), rel_txt(h["rel"]), eur(round(h["avg"], 2)))
+    if not bij_bol(p): a = "Bij bol is hij nu niet leverbaar. De laatste prijs die wij daar maten was %s%s. Sinds %s maten wij op %d dagen een laagste prijs van %s en een hoogste van %s." % (eur(p["price"]), (" (%s)" % meetdag(p)) if meetdag(p) else "", nldate(h["first"]), h["n"], eur(h["low"]), eur(h["high"]))
     return {"q": q, "a": a}
 
 # ---------- logboek per gids (groeimotor N32 stap 3, 13 nov 2026) ----------
@@ -794,8 +825,8 @@ def logboek_html(g):
             continue
         hi_day = h["days"][max(i for i, v in enumerate(h["vals"]) if v == h["high"])]
         n_ch = sum(1 for a, b in zip(h["vals"], h["vals"][1:]) if abs(a - b) >= 0.01)
-        pr.append("<li>%s: eerste meting %s op %s, laagste %s op %s, hoogste %s op %s, nu %s. De prijs veranderde %d keer in %d meetdagen.</li>" % (
-            nm, eur(h["vals"][0]), dagmaand(h["first"]), eur(h["low"]), dagmaand(h["low_day"]), eur(h["high"]), dagmaand(hi_day), eur(p["price"]), n_ch, h["n"]))
+        pr.append("<li>%s: eerste meting %s op %s, laagste %s op %s, hoogste %s op %s, %s. De prijs veranderde %d keer in %d meetdagen.</li>" % (
+            nm, eur(h["vals"][0]), dagmaand(h["first"]), eur(h["low"]), dagmaand(h["low_day"]), eur(h["high"]), dagmaand(hi_day), ("nu %s" if bij_bol(p) else "laatste meting %s, nu niet leverbaar bij bol") % eur(p["price"]), n_ch, h["n"]))
     days = {}
     for ev in lb.get("events", []): days.setdefault(ev["d"], []).append(ev)
     ch = []
@@ -838,7 +869,7 @@ def pop_html(g):
     if not ps: return ""
     pl = x["plek"]
     rows = "".join('<li><span class="pop-n">%d</span><div><b>%s %s</b><small>Nr. %d in onze top %d · %s</small></div>%s</li>' % (
-        pl[str(p["ean"])], e(p["brand"]), e(p["name"]), p["rank"], len(g["products"]), eur(p["price"]), shop_a(p, g, "btn btn-buy btn-sm", "populair")) for p in ps[:3])
+        pl[str(p["ean"])], e(p["brand"]), e(p["name"]), p["rank"], len(g["products"]), prijs_t(p), shop_a(p, g, "btn btn-buy btn-sm", "populair")) for p in ps[:3])
     return '<div class="pop rv" id="populair"><h2>Populair bij bol</h2><p>Zoek je op bol naar &ldquo;%s&rdquo; en sorteer je op populariteit, dan %s van onze top %d bij de eerste 100. %s (gemeten op %s).</p><ol>%s</ol><p class="pop-note">Populariteit is de eigen sortering van bol. Dat zegt iets over wat veel mensen kiezen, niet automatisch over wat het beste is: daarvoor is onze ranglijst.</p></div>' % (
         e(x["query"]), "staat 1" if len(ps) == 1 else "staan alle %d" % len(ps) if len(ps) == len(g["products"]) else "staan %d" % len(ps), len(g["products"]),
         "Dit is het model, met zijn plek in die lijst" if len(ps) == 1 else "Dit zijn ze, met hun plek in die lijst" if len(ps) < 4 else "Dit zijn de hoogste, met hun plek in die lijst", e(nldate(x["datum"])), rows)
@@ -1133,7 +1164,7 @@ def page(path, title, desc, body, active=None, extra="", root=None, img=""):
 def gcard(g, root=""):
     p = win(g)
     return '''<a class="gc ring tilt rv" href="%s%s" data-cat-item="%s"><div class="gc-img"><span class="tag">Top %d</span>%s</div><div class="gc-body"><h3>%s</h3><p>%s</p><div class="gc-win"><span>Winnaar: <b>%s %s</b></span><span class="pr">%s</span></div></div></a>''' % (
-        root, g["url"], g["cat"], len(g["products"]), img_of(p), e(g["title"]), e(g["intro"][:130].rsplit(" ", 1)[0] + "…"), e(p["brand"]), e(p["name"]), eur(p["price"]))
+        root, g["url"], g["cat"], len(g["products"]), img_of(p), e(g["title"]), e(g["intro"][:130].rsplit(" ", 1)[0] + "…"), e(p["brand"]), e(p["name"]), prijs_h(p))
 
 def mq_items(root="", gl=None):
     items = []
@@ -1162,7 +1193,7 @@ chips = "".join('<a href="%s">%s</a>' % (g["url"], e(g["short"])) for g in popul
 def top3card(i, g):
     p = win(g)
     return '<a class="t3" href="%s" data-umami-event="home-top3" data-umami-event-gids="%s" data-umami-event-positie="%d">%s<span><small>Nr. 1 %s</small><b>%s %s</b><em>%s</em></span></a>' % (
-        g["url"], g["slug"], i + 1, ('<img src="%s" alt="" width="56" height="56">' % e(p["image"])) if p.get("image") else "", e(g["short"].lower()), e(p["brand"]), e(p["name"]), eur(p["price"]))
+        g["url"], g["slug"], i + 1, ('<img src="%s" alt="" width="56" height="56">' % e(p["image"])) if p.get("image") else "", e(g["short"].lower()), e(p["brand"]), e(p["name"]), prijs_h(p))
 top3 = '<div class="hero-top3"><span class="t3-lbl">Populair deze week</span><div class="t3-row">%s</div></div>' % "".join(top3card(i, g) for i, g in enumerate([g for g in popular if win(g).get("image")][:3]))
 # N24 (groeimotor 11 nov): wie na een video het domein intypt landt op home; toon daar de gidsen van de laatst geplaatste video's
 # (Instagram, TikTok, YouTube; laatste 3 dagen) in plaats van 'Populair deze week' (1 klik op 44 weergaven in 7 dagen).
@@ -1200,7 +1231,7 @@ winners = [g for g in popular if win(g).get("image")]
 def wincard(g):
     p = win(g)
     return '''<a class="wincard" href="%s"><div class="im"><span class="crown">Nr. 1 %s</span><img src="%s" alt="%s %s" loading="lazy"></div><div class="bd"><small>%s · winnaar</small><h3>%s %s</h3><div class="pr">%s</div></div></a>''' % (
-        g["url"], e(g["short"].lower()), e(p["image"]), e(p["brand"]), e(p["name"]), e(g["short"]), e(p["brand"]), e(p["name"]), eur(p["price"]))
+        g["url"], e(g["short"].lower()), e(p["image"]), e(p["brand"]), e(p["name"]), e(g["short"]), e(p["brand"]), e(p["name"]), prijs_h(p))
 wh = 24
 winband = '<div class="mq winband">%s</div><div class="mq winband rev" style="margin-top:14px">%s</div>' % (
     '<div class="mq-track">%s</div>' % ("".join(wincard(g) for g in winners[:wh]) * 2),
@@ -1360,7 +1391,7 @@ def k2_html(g):
                 href = "../%s#p%d" % (bg["url"], p["rank"]) if p else ""
             if not p or (p["brand"], p["name"]) in seen or p["price"] >= top_price: continue
             seen.add((p["brand"], p["name"]))
-            items.append('<a href="%s" data-umami-event="budget-link" data-umami-event-gids="%s" data-umami-event-budget="%d">Onder %d euro: <b>%s %s</b> · %s</a>' % (href, e(g["slug"]), b, b, e(p["brand"]), e(p["name"]), eur(p["price"])))
+            items.append('<a href="%s" data-umami-event="budget-link" data-umami-event-gids="%s" data-umami-event-budget="%d">Onder %d euro: <b>%s %s</b> · %s</a>' % (href, e(g["slug"]), b, b, e(p["brand"]), e(p["name"]), prijs_t(p)))
             if len(items) == 5: break
         if not items: return ""
         return '<div class="k2"><span class="upg-lbl">Vast budget?</span><p>De beste %d inch tv per budget, uit onze budgetgidsen:</p><div class="k2-l">%s</div></div>' % (inch, "".join(items))
@@ -1414,15 +1445,15 @@ for g in guides:
     rows = "".join('<tr><td><span class="rk%s">%d</span></td><td class="nm"><span class="ti">%s<span>%s<small>%s</small><span class="pm">%s</span></span></span></td>%s<td><b>%s</b>%s</td><td><span class="sc%s">%s</span></td><td class="bc">%s</td></tr>' % (
         " r1" if p["rank"] == 1 else "", p["rank"], ('<img src="%s" alt="" loading="lazy">' % e(p["image"])) if p.get("image") else "", e(p["brand"]), e(p["name"]), eur(p["price"]).replace(" ", "&nbsp;") + ("" if winkel(p)[0] == "bol" else "<i>laatst bij bol</i>"),
         "".join("<td>%s</td>" % e(str(p["specs"].get(k, "-"))) for k in keys), eur(p["price"]).replace(" ", "&nbsp;"), chk_html(p, g, True), " hi" if p["score"] >= 9 else "", p["score"], shop_a(p, g, "btn btn-buy btn-sm", "tabel")) for p in ps)
-    table = '<div class="tbl tbl-p rv"><table><thead><tr><th>#</th><th>Model</th>%s<th>Prijs</th><th>Score</th><th class="bc"><span class="sr">Kopen</span></th></tr></thead><tbody>%s</tbody></table></div><p class="muted tbl-bron">Prijzen gemeten bij bol. Bij een andere winkel kan de prijs anders zijn.</p>' % ("".join("<th>%s</th>" % e(k) for k in keys), rows)
+    table = '<div class="tbl tbl-p rv"><table><thead><tr><th>#</th><th>Model</th>%s<th>Prijs</th><th>Score</th><th class="bc"><span class="sr">Kopen</span></th></tr></thead><tbody>%s</tbody></table></div><p class="muted tbl-bron">Prijzen gemeten bij bol. Bij een andere winkel kan de prijs anders zijn.%s</p>' % ("".join("<th>%s</th>" % e(k) for k in keys), rows, "" if all(bij_bol(p) for p in ps) else " Staat er laatst bij bol, dan levert bol dit model nu niet en is dit de laatste prijs die wij daar maten.")
     cards = "".join('''<article class="pr-card%s rv" id="p%d"><div class="pr-head"><div class="pr-img"><span class="n">%d</span>%s</div><div>%s<h2>%s %s</h2>
 <div class="pr-meta"><span class="price">%s</span><span>%s <b>%s</b>/10</span>%s</div>%s<div class="specs">%s</div></div></div>
 <div class="pr-txt">%s</div><div class="pc"><div class="pros"><h4>Pluspunten</h4><ul>%s</ul></div><div class="cons"><h4>Minpunten</h4><ul>%s</ul></div></div>
-%s<div class="ideal"><b>Ideaal voor:</b> %s</div><div class="buy">%s%s<small>Prijs bij bol gecontroleerd op %s</small></div>%s%s</article>''' % (
+%s<div class="ideal"><b>Ideaal voor:</b> %s</div><div class="buy">%s%s<small>%s</small></div>%s%s</article>''' % (
         " top" if p["rank"] == 1 else "", p["rank"], p["rank"], img_of(p), ('<span class="pr-lbl">%s</span>' % e(p["label"])) if p.get("label") else "", e(p["brand"]), e(p["name"]),
-        eur(p["price"]), stars(p["score"]), p["score"], ('<span>%s</span>' % e(rev_txt(p))) if rev_txt(p) else "", lever_chip(p, g) + bars(p, g), "".join("<span><b>%s:</b> %s</span>" % (e(k), e(str(v))) for k, v in p["specs"].items()),
+        prijs_h(p), stars(p["score"]), p["score"], ('<span>%s</span>' % e(rev_txt(p))) if rev_txt(p) else "", lever_chip(p, g) + bars(p, g), "".join("<span><b>%s:</b> %s</span>" % (e(k), e(str(v))) for k, v in p["specs"].items()),
         "".join("<p>%s</p>" % e(t) for t in p["text"].split("\n\n")), "".join("<li>%s</li>" % e(x) for x in p["pros"]), "".join("<li>%s</li>" % e(x) for x in p["cons"]),
-        hist_box(p), e(p["ideal"]), shop_a(p, g), amazon_a(p, g), e(chk_date(p, g)), pa_html(p, g), upgrade_tip(g) if p["rank"] == 1 else "") for p in ps)
+        hist_box(p), e(p["ideal"]), shop_a(p, g), amazon_a(p, g), e(chk_txt(p, g)), pa_html(p, g), upgrade_tip(g) if p["rank"] == 1 else "") for p in ps)
     guide_html = "".join("<h3>%s</h3>%s" % (e(s["h"]), "".join("<p>%s</p>" % e(t) for t in s["p"].split("\n\n"))) for s in g["guide"]) + cl_more(g) + zus_tip(g)
     # optioneel veld "kies" (groeimotor N6, 6 nov 2026): beslispunten + wanneer nr. 2 of 3, met eigen koopknop
     kq = g.get("kies") or {}
@@ -1510,7 +1541,7 @@ for g in guides:
 <div class="sticky-buy">%s<div><b>Nr. 1: %s %s</b>%s</div>%s</div>''' % (
         g["cat"], CATS[g["cat"]][0], (('<a href="../%s">%s</a> › ' % (hubc["hub"], e(cap1(hubc["meervoud"])))) if hubc else "") + e(g["short"]), cl_nav(g), CATS[g["cat"]][0], e(g["title"]), kort_antwoord(g, ps), e(g["intro"]), e(nldate(gmod(g))), len(ps), "",
         own_pos(g, "boven"), podium, own_pos(g, "onder") + k2_html(g) + combi_html(g) + tvd_link(g) + "".join('<a class="vs-link" href="../vs/%s.html" data-umami-event="vs-link"><b>Twijfel je tussen nr. %d en nr. %d?</b> %s %s of %s %s: wie wint per situatie →</a>' % (v["slug"], v["pa"]["rank"], v["pb"]["rank"], e(v["pa"]["brand"]), e(v["pa"]["name"]), e(v["pb"]["brand"]), e(v["pb"]["name"])) for v in VS_BY_GUIDE.get(g["slug"], [])), len(ps), table + kosten_html(g), pop, cards, hist_section(g) + logboek_html(g), kies_html + nk_html + oh_html, e(g["verdict"]), shop_a(top, g, plek="eindoordeel"), zoekterm_vorm(zoekterm(g))[1], e(zoekterm(g)), guide_html, faq, PREF_BTN, toc, '<li><a href="#populair">Populair bij bol</a></li>' if pop else "", ('<li><a href="#prijsverloop">Prijsverloop</a></li>' if hist_section(g) else "") + ('<li><a href="#logboek">Logboek</a></li>' if logboek_html(g) else ""), ('<li><a href="#zo-kies-je">Zo kies je</a></li>' if kies_html else "") + ('<li><a href="#wanneer-niet-kopen">Wanneer niet kopen</a></li>' if nk_html else "") + ('<li><a href="#onafhankelijke-tests">Onafhankelijke tests</a></li>' if oh_html else ""), CATS[g["cat"]][0].lower(), g["cat"], len(by_cat[g["cat"]]), "".join(gcard(x, root) for x in rel),
-        ('<img src="%s" alt="">' % e(top["image"])) if top.get("image") else "", e(top["brand"]), e(top["name"]), "" if ab_variant(g["slug"]) == "prijs" else eur(top["price"]), shop_a(top, g, "btn btn-buy btn-sm", "sticky"))
+        ('<img src="%s" alt="">' % e(top["image"])) if top.get("image") else "", e(top["brand"]), e(top["name"]), "" if ab_variant(g["slug"]) == "prijs" else prijs_h(top), shop_a(top, g, "btn btn-buy btn-sm", "sticky"))
     bv = next((p for p in ps if p.get("label") == "Beste prijs-kwaliteit"), ps[1])
     seo = zoekterm(g)  # zoekterm voor titel en meta; query blijft de bol-zoekterm
     lidw, _, ww = zoekterm_vorm(seo)
@@ -1530,10 +1561,11 @@ for g in guides:
     _b = "Beste %s %d" % (seo, YEAR)
     title = fit_title("%s: top %d vergeleken | watkoopik" % (_b, len(ps)), "%s: top %d vergeleken" % (_b, len(ps)), "%s: top %d | watkoopik" % (_b, len(ps)), "%s | watkoopik" % _b, "%s: top %d" % (_b, len(ps)), _b, g["title"])
     desc = "%s beste %s van %d %s de %s %s (%s). Slimste koop: %s %s voor %s. Bekijk de volledige top %d met plus- en minpunten, koopgids en FAQ." % (
-        lidw, seo, YEAR, ww, top["brand"], top["name"], eur(top["price"]), bv["brand"], bv["name"], eur(bv["price"]), len(ps))
+        lidw, seo, YEAR, ww, top["brand"], top["name"], prijs_t(top), bv["brand"], bv["name"], eur(bv["price"]), len(ps))
+    if not bij_bol(bv): desc = desc.replace(" voor %s. Bekijk" % eur(bv["price"]), " (%s). Bekijk" % prijs_t(bv))
     # optionele vaste titel/meta op echte Search Console-zoekvragen ({top} = huidige nr. 1)
     if g.get("meta_title"): title = g["meta_title"]
-    if g.get("meta_desc"): desc = g["meta_desc"].replace("{top}", "%s %s" % (top["brand"], top["name"]))
+    if g.get("meta_desc"): desc = re.sub(r"\b([Tt]op) (?:[5-9]|10)\b", lambda m: "%s %d" % (m.group(1), len(ps)), g["meta_desc"].replace("{top}", "%s %s" % (top["brand"], top["name"])))
     desc = fit_desc(desc, ["Bekijk de volledige top %d met koopgids en FAQ." % len(ps), "Bekijk de volledige top %d." % len(ps)] + FILL)
     page(g["url"], title, desc, body, extra=extra, img=og_img(g, top))
 
@@ -1626,7 +1658,7 @@ if not PREVIEW: _tvd_page()
 def vs_page(v):
     g, a, b = v["g"], v["pa"], v["pb"]; root = "../"
     keys = list(a["specs"].keys())
-    rows = [("Plek in onze top 10", "Nr. %d" % a["rank"], "Nr. %d" % b["rank"]), ("Prijs bij bol", eur(a["price"]), eur(b["price"])), ("Onze score", "%s/10" % a["score"], "%s/10" % b["score"]), ("Score bij bol", rev_txt(a) or "-", rev_txt(b) or "-")]
+    rows = [("Plek in onze top 10", "Nr. %d" % a["rank"], "Nr. %d" % b["rank"]), ("Prijs bij bol",) + tuple(eur(x["price"]) + ("" if bij_bol(x) else " (laatst, nu niet leverbaar)") for x in (a, b)), ("Onze score", "%s/10" % a["score"], "%s/10" % b["score"]), ("Score bij bol", rev_txt(a) or "-", rev_txt(b) or "-")]
     rows += [(k, str(a["specs"].get(k, "-")), str(b["specs"].get(k, "-"))) for k in keys]
     tbl = '<div class="tbl"><table><thead><tr><th>Specificatie</th><th>%s %s</th><th>%s %s</th></tr></thead><tbody>%s</tbody></table></div>' % (
         e(a["brand"]), e(a["name"]), e(b["brand"]), e(b["name"]), "".join("<tr><td>%s</td><td>%s</td><td>%s</td></tr>" % (e(r[0]), e(r[1]), e(r[2])) for r in rows))
@@ -1647,7 +1679,7 @@ def vs_page(v):
     ld = [{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"}, {"@type": "ListItem", "position": 2, "name": "Vergelijkingen", "item": SITE + "/vs/"}, {"@type": "ListItem", "position": 3, "name": t, "item": SITE + "/vs/%s.html" % v["slug"]}]}]
     tt = "%s: welke kies je? | watkoopik" % t
     if len(tt) > 70: tt = "%s %s vs %s %s | watkoopik" % (a["brand"], a["name"].split()[0], b["brand"], b["name"].split()[0])
-    page("vs/%s.html" % v["slug"], tt, "%s %s (%s) of %s %s (%s)? Specificaties naast elkaar en per situatie de winnaar. %s" % (a["brand"], a["name"], eur(a["price"]), b["brand"], b["name"], eur(b["price"]), v["verdict"][:90].rsplit(" ", 1)[0] + "."), body,
+    page("vs/%s.html" % v["slug"], tt, "%s %s (%s) of %s %s (%s)? Specificaties naast elkaar en per situatie de winnaar. %s" % (a["brand"], a["name"], prijs_t(a), b["brand"], b["name"], prijs_t(b), v["verdict"][:90].rsplit(" ", 1)[0] + "."), body,
          extra='<script type="application/ld+json">%s</script>' % json.dumps(ld, ensure_ascii=False), img=a.get("image", ""))
 for v in VS_PAGES: vs_page(v)
 # Verlopen vergelijkingen (product niet meer in de gids): noindex-doorverwijzing naar de gids, zodat oude URL's niet 404'en of verouderd blijven (sinds 26 okt 2026)
@@ -1686,6 +1718,7 @@ def big_chart(h, w=640, ht=220):
 PRIJS_KORT_AAN = True
 def prijs_kort(p, g, h, nm):
     s = "Kort antwoord (prijs gecontroleerd op %s): de <b>%s</b> kost nu %s bij bol." % (e(chk_date(p, g)), e(nm), eur(p["price"]))
+    if not bij_bol(p): s = "Kort antwoord: de <b>%s</b> is nu niet leverbaar bij bol. De laatste prijs die wij daar maten was %s%s." % (e(nm), eur(p["price"]), (" op %s" % e(meetdag(p))) if meetdag(p) else "")
     laag = "de laagste was %s op %s" % (eur(h["low"]), e(nldate(h["low_day"])))
     if h["high"] - h["low"] < 0.01: s += " Dat was hij op alle %d meetdagen sinds %s: wachten leverde tot nu toe niets op." % (h["n"], e(nldate(h["first"])))
     elif p["price"] <= h["low"] + 0.01: s += " Dat is de laagste prijs die wij sinds %s hebben gemeten (%d meetdagen)." % (e(nldate(h["first"])), h["n"])
@@ -1700,23 +1733,24 @@ def prijs_page(k, x):
         intro = "Wij noteren elke dag de prijs van de %s bij bol. Op alle %d meetdagen sinds %s kostte hij %s: de prijs is stabiel." % (nm, h["n"], nldate(h["first"]), eur(p["price"]))
         moment = "Wachten op een lagere prijs heeft bij dit model tot nu toe niets opgeleverd. Zakt hij minstens 10%, dan staat hij meteen op onze aanbiedingenpagina."
     else:
-        intro = "Wij noteren elke dag de prijs van de %s bij bol. Sinds %s maten we op %d dagen een laagste prijs van %s (op %s) en een hoogste van %s. Gemiddeld was het %s. Nu kost hij %s, dat is %s." % (
-            nm, nldate(h["first"]), h["n"], eur(h["low"]), nldate(h["low_day"]), eur(h["high"]), eur(round(h["avg"], 2)), eur(p["price"]), rel_txt(h["rel"]))
+        intro = "Wij noteren elke dag de prijs van de %s bij bol. Sinds %s maten we op %d dagen een laagste prijs van %s (op %s) en een hoogste van %s. Gemiddeld was het %s. %s %s, dat is %s." % (
+            nm, nldate(h["first"]), h["n"], eur(h["low"]), nldate(h["low_day"]), eur(h["high"]), eur(round(h["avg"], 2)), "Nu kost hij" if bij_bol(p) else "De laatste prijs was", eur(p["price"]), rel_txt(h["rel"]))
         if p["price"] <= h["low"] + 0.01: moment = "Dit is de laagste prijs die wij voor dit model hebben gemeten."
         elif h["rel"] <= -0.03: moment = "Hij zit nu onder zijn gemiddelde prijs, maar niet op het laagste punt: dat was %s op %s." % (eur(h["low"]), nldate(h["low_day"]))
         elif h["rel"] >= 0.03: moment = "Hij is nu duurder dan gemiddeld. De laagste prijs die wij maten was %s op %s. Geen haast? Dan loont wachten op een daling misschien." % (eur(h["low"]), nldate(h["low_day"]))
         else: moment = "De prijs zit rond het gemiddelde van onze metingen. Een echte daling van 10% of meer zie je meteen op onze aanbiedingenpagina."
+    if not bij_bol(p): moment = "Bol levert dit model nu niet, dit is de laatste prijs die wij daar maten. Verderop staan andere modellen uit deze gids."
     if TODAY < datetime.date(2026, 11, 27): moment += " Black Friday valt op 27 november: omdat wij elke dag meten, zie je hier dan of een korting echt lager is dan de weken ervoor."
     days = h["days"][::-1][:30]; vals = h["vals"][::-1][:30]
     trs = "".join("<tr><td>%s</td><td><b>%s</b></td><td>%s</td></tr>" % (e(nldate(d)), eur(v), ("" if i + 1 >= len(vals) or abs(v - vals[i + 1]) < 0.01 else ("%s %s" % ("omlaag" if v < vals[i + 1] else "omhoog", eur(round(abs(v - vals[i + 1]), 2)))))) for i, (d, v) in enumerate(zip(days, vals)))
     plekken = "".join('<li>Nr. %d in de <a href="../%s#p%d">%s</a>%s</li>' % (pp["rank"], gg["url"], pp["rank"], e(gg["title"].lower().replace("de 10 beste", "top 10 van de beste")), (" · %s" % e(pp["label"])) if pp.get("label") else "") for gg, pp in sorted(x["in"], key=lambda t: t[1]["rank"]))
     specs = "".join("<tr><td>%s</td><td>%s</td></tr>" % (e(kk), e(str(vv))) for kk, vv in p["specs"].items())
     alts = [q for q in g["products"][:4] if q is not p][:3]
-    alt = "".join('<a class="rw rv" href="../%s"><div class="rw-img">%s</div><div><h3>%s %s</h3><small>Nr. %d · nu %s</small></div><b>→</b></a>' % (
-        prijs_url(q) or "%s#p%d" % (g["url"], q["rank"]), img_of(q), e(q["brand"]), e(q["name"]), q["rank"], eur(q["price"])) for q in alts)
+    alt = "".join('<a class="rw rv" href="../%s"><div class="rw-img">%s</div><div><h3>%s %s</h3><small>Nr. %d · %s</small></div><b>→</b></a>' % (
+        prijs_url(q) or "%s#p%d" % (g["url"], q["rank"]), img_of(q), e(q["brand"]), e(q["name"]), q["rank"], ("nu " if bij_bol(q) else "") + prijs_t(q)) for q in alts)
     body = '''<div class="wrap"><nav class="crumbs"><a href="../">Home</a> › <a href="./">Prijsverloop</a> › <a href="../%s">%s</a></nav>
 <div class="ghero"><span class="kick">Prijsverloop bij bol</span><h1 class="split">%s: prijs en prijsverloop</h1>%s<p class="disc disc-top">Bevat affiliatelinks, <a href="../disclaimer.html">zo verdienen wij</a>. Alleen prijzen die wij zelf bij bol hebben gemeten, geen adviesprijzen.</p>%s</div>
-<div class="pp-top rv"><div class="pp-img">%s</div><div><div class="pp-now"><span>Nu bij bol</span><b>%s</b></div><p>%s</p><div style="display:flex;gap:10px;flex-wrap:wrap">%s</div><small class="muted">Prijs gecontroleerd op %s</small></div></div>
+<div class="pp-top rv"><div class="pp-img">%s</div><div><div class="pp-now"><span>%s</span><b>%s</b></div><p>%s</p><div style="display:flex;gap:10px;flex-wrap:wrap">%s</div><small class="muted">%s</small></div></div>
 <h2 class="rv" style="margin-top:26px">Zo bewoog de prijs</h2>%s<div class="pp-wrap rv">%s</div>
 <h2 class="rv" style="margin-top:26px">In onze top 10's</h2><ul class="pp-in">%s</ul><p>%s</p>
 <h2 class="rv" style="margin-top:26px">Alle metingen</h2><div class="tbl"><table><thead><tr><th>Datum</th><th>Prijs bij bol</th><th>Verandering</th></tr></thead><tbody>%s</tbody></table></div>
@@ -1727,7 +1761,7 @@ def prijs_page(k, x):
         g["url"], e(g["short"]), e(nm),
         prijs_kort(p, g, h, nm) if PRIJS_KORT_AAN else '<p class="intro">%s</p>' % e(intro),
         ('<div style="margin:12px 0 4px">%s</div>' % shop_a(p, g, "btn btn-buy magnet", "prijskort")) if PRIJS_KORT_AAN else "",
-        img_of(p), eur(p["price"]), e(moment), shop_a(p, g, "btn btn-buy magnet", "prijspagina") + amazon_a(p, g, "prijspagina"), e(chk_date(p, g)),
+        img_of(p), "Nu bij bol" if bij_bol(p) else "Laatst bij bol", eur(p["price"]), e(moment), shop_a(p, g, "btn btn-buy magnet", "prijspagina") + amazon_a(p, g, "prijspagina"), e(chk_txt(p, g)),
         ('<p>%s</p>' % e(intro)) if PRIJS_KORT_AAN else "", big_chart(h), plekken, e(p["oneliner"]), trs, specs, "".join("<li>%s</li>" % e(t) for t in p["pros"]), "".join("<li>%s</li>" % e(t) for t in p["cons"]), e(p["ideal"]), alt, N_PROD)
     url = "prijs/%s.html" % x["slug"]
     prod = {"@context": "https://schema.org", "@type": "Product", "name": nm, "brand": {"@type": "Brand", "name": p["brand"]}, "description": p["oneliner"],
@@ -1738,7 +1772,7 @@ def prijs_page(k, x):
     ld = [prod, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"}, {"@type": "ListItem", "position": 2, "name": "Prijsverloop", "item": SITE + "/prijs/"}, {"@type": "ListItem", "position": 3, "name": nm, "item": SITE + "/" + url}]}]
     tt = "%s prijs: verloop bij bol | watkoopik" % nm
     if len(tt) > 68: tt = "%s prijsverloop | watkoopik" % nm[:50].rsplit(" ", 1)[0]
-    ds = ("Nu %s bij bol. Op %d dagen gemeten sinds %s: laagste %s, hoogste %s. Elke dag bijgewerkt met eigen metingen." % (eur(p["price"]), h["n"], nldate(h["first"]), eur(h["low"]), eur(h["high"])))
+    ds = ("%s bij bol%s. Op %d dagen gemeten sinds %s: laagste %s, hoogste %s. Elke dag bijgewerkt met eigen metingen." % (("Nu " if bij_bol(p) else "Laatst ") + eur(p["price"]), "" if bij_bol(p) else ", daar nu niet leverbaar", h["n"], nldate(h["first"]), eur(h["low"]), eur(h["high"])))
     page(url, tt, ds, body, extra='<script type="application/ld+json">%s</script>' % json.dumps(ld, ensure_ascii=False), img=p.get("image", ""))
 for k, x in PRIJS.items(): prijs_page(k, x)
 # Verlopen prijspagina's (model staat in geen enkele gids meer of heeft te weinig metingen): noindex-doorverwijzing naar de gids uit
@@ -1765,7 +1799,7 @@ if PRIJS:
     page("prijs/index.html", "Prijsverloop per model: eigen metingen bij bol | watkoopik", "Van %d populaire modellen uit onze top 10's zie je elke gemeten bol-prijs: laagste, hoogste en nu. Elke dag bijgewerkt." % len(PRIJS),
          '''<section style="padding-top:34px"><div class="wrap"><nav class="crumbs"><a href="../">Home</a> › Prijsverloop</nav><span class="kick" style="margin-top:14px">Prijsverloop</span><h1 class="split" style="font-size:clamp(1.9rem,5vw,3.2rem)">Wat kostte dit model de afgelopen weken?</h1>
 <p class="muted" style="max-width:720px">Wij meten elke dag de bol-prijs van alle producten in onze gidsen. Van de populairste modellen zie je hier elke meting: de laagste prijs, de hoogste en waar de prijs nu staat. Handig vlak voor Black Friday en de feestdagen.</p><div class="rows" style="margin-top:18px">%s</div></div></section>''' % "".join(
-             '<a class="rw rv" href="%s.html"><div class="rw-img">%s</div><div><h3>%s %s</h3><small>Nu %s · %s</small></div><b>→</b></a>' % (x["slug"], img_of(x["p"]), e(x["p"]["brand"]), e(x["p"]["name"]), eur(x["p"]["price"]), e(rel_txt(hist_of(x["p"])["rel"]))) for x in _pl), root="../")
+             '<a class="rw rv" href="%s.html"><div class="rw-img">%s</div><div><h3>%s %s</h3><small>%s · %s</small></div><b>→</b></a>' % (x["slug"], img_of(x["p"]), e(x["p"]["brand"]), e(x["p"]["name"]), ("Nu %s" if bij_bol(x["p"]) else "Laatst %s bij bol") % eur(x["p"]["price"]), e(rel_txt(hist_of(x["p"])["rel"]))) for x in _pl), root="../")
 
 # ---------- cadeaus ----------
 _cg = by_cat.get("cadeaus", [])
@@ -1976,7 +2010,7 @@ for g in guides:
         {"max": lo, "label": "Tot %s" % eur(lo), "hint": "Zo voordelig mogelijk"},
         {"max": mid, "label": "Tot %s" % eur(mid), "hint": "Middenklasse"},
         {"max": 99999, "label": "Geen limiet", "hint": "Het beste is goed genoeg"}],
-        "products": [{"name": "%s %s" % (p["brand"], p["name"]), "price": p["price"], "priceTxt": eur_n(p["price"]), "score": p["score"], "oneliner": p["oneliner"], "image": p.get("image", ""), "link": shop_link(p), "winkel": winkel(p)[0]} for p in g["products"]]}
+        "products": [{"name": "%s %s" % (p["brand"], p["name"]), "price": p["price"], "priceTxt": eur_n(p["price"]), "score": p["score"], "oneliner": p["oneliner"], "image": p.get("image", ""), "link": shop_link(p), "winkel": winkel(p)[0], **({} if bij_bol(p) else {"knop": winkel_knop(p)})} for p in g["products"]]}
 q_opts = "".join('<button data-k="gids" data-v="%s"><b>%s</b><small>%s</small></button>' % (g["slug"], e(g["short"]), CATS[g["cat"]][0]) for g in guides)
 qbody = '''<section data-hue="1" style="padding-top:34px"><div class="wrap">
 <div style="text-align:center;max-width:680px;margin:0 auto 24px"><span class="kick">Keuzehulp</span><h1 class="split" style="font-size:clamp(1.9rem,5vw,3.2rem)">In drie vragen naar jouw beste keuze</h1><p class="muted">Kies een product, je budget en wat je het belangrijkst vindt. Wij rekenen de rest uit op basis van onze vergelijking.</p></div>
@@ -1997,7 +2031,7 @@ def best_value(g):
     lab = next((p for p in g["products"] if p.get("label") == "Beste prijs-kwaliteit"), None)
     return lab or max(g["products"], key=lambda p: p["score"] / p["price"])
 sv = "".join('<a class="rw rv" href="%s"><div class="rw-img">%s</div><div><h3>%s %s</h3><small>Slimste koop bij %s · score %s</small></div><b style="font-family:Sora">%s</b></a>' % (
-    g["url"], img_of(best_value(g)), e(best_value(g)["brand"]), e(best_value(g)["name"]), e(g["short"].lower()), best_value(g)["score"], eur(best_value(g)["price"])) for g in guides)
+    g["url"], img_of(best_value(g)), e(best_value(g)["brand"]), e(best_value(g)["name"]), e(g["short"].lower()), best_value(g)["score"], prijs_h(best_value(g))) for g in guides)
 page("slimste-koop.html", "De slimste koop per productsoort | watkoopik", "Per productsoort het product met de beste prijs-kwaliteitverhouding uit onze %d top 10-gidsen. Zo zie je in één lijst waar je het meest krijgt voor je geld." % len(guides),
      '<section data-hue="1" style="padding-top:34px"><div class="wrap narrow"><span class="kick">Prijs-kwaliteit</span><h1 class="split" style="font-size:clamp(1.9rem,5vw,3.2rem)">De slimste koop per productsoort</h1><p class="muted">Niet het duurste, wel het verstandigste: per gids het model dat de meeste kwaliteit per euro biedt.</p><div class="rows" style="margin-top:20px">%s</div></div></section>' % sv, "slimste-koop.html")
 
@@ -2008,14 +2042,14 @@ def hub_page(c):
     ms = c["members"]; main = ms[0]; top = win(main); bv = best_value(main); n = len(ms)
     allp = [p for g in ms for p in g["products"]]
     prices = sorted(p["price"] for p in allp)
-    good = sorted((p for p in allp if p["score"] >= 8), key=lambda p: p["price"])
+    good = sorted((p for p in allp if p["score"] >= 8 and bij_bol(p)), key=lambda p: p["price"])
     chk = max((p.get("synced") or g.get("updated", "")) for g in ms for p in g["products"])
     rows = "".join('<tr><td class="nm"><a href="../%s"><b>%s</b></a></td><td>%s %s</td><td><b>%s</b></td><td>%s %s</td><td><b>%s</b></td><td><a class="more" href="../%s">Top 10 →</a></td></tr>' % (
-        g["url"], e(g["short"]), e(win(g)["brand"]), e(win(g)["name"]), eur(win(g)["price"]), e(best_value(g)["brand"]), e(best_value(g)["name"]), eur(best_value(g)["price"]), g["url"]) for g in ms)
+        g["url"], e(g["short"]), e(win(g)["brand"]), e(win(g)["name"]), prijs_h(win(g)), e(best_value(g)["brand"]), e(best_value(g)["name"]), prijs_h(best_value(g)), g["url"]) for g in ms)
     faq = []
     if c.get("faq", True):
-        faq = [("Wat is de beste %s van %d?" % (c["enkel"], YEAR), "In onze vergelijking is dat de %s %s voor %s. Dat model staat op nummer 1 in onze gids %s. Zoek je iets specifieks, kies dan hierboven de gids die bij jouw situatie past." % (top["brand"], top["name"], eur(top["price"]), main["title"].lower())),
-               ("%s %s is de slimste koop?" % (welk(c), c["enkel"]), "De %s %s voor %s biedt volgens onze vergelijking de meeste kwaliteit per euro. Je vindt hem in onze gids %s." % (bv["brand"], bv["name"], eur(bv["price"]), main["title"].lower()))]
+        faq = [("Wat is de beste %s van %d?" % (c["enkel"], YEAR), "In onze vergelijking is dat de %s %s %s. Dat model staat op nummer 1 in onze gids %s. Zoek je iets specifieks, kies dan hierboven de gids die bij jouw situatie past." % (top["brand"], top["name"], voor_t(top), main["title"].lower())),
+               ("%s %s is de slimste koop?" % (welk(c), c["enkel"]), "De %s %s %s biedt volgens onze vergelijking de meeste kwaliteit per euro. Je vindt hem in onze gids %s." % (bv["brand"], bv["name"], voor_t(bv), main["title"].lower()))]
         if good:
             faq.append(("Wat kost een goede %s?" % c["enkel"], "In onze %d gidsen kost de goedkoopste aanrader met een score van 8 of hoger %s, de %s %s. De helft van alle %d modellen die wij vergelijken kost tussen %s en %s. De duurste topmodellen kosten %s." % (
                 n, eur(good[0]["price"]), good[0]["brand"], good[0]["name"], len(allp), eur(prices[len(prices) // 4]), eur(prices[3 * len(prices) // 4]), eur(prices[-1]))))
@@ -2040,7 +2074,7 @@ def hub_page(c):
           {"@context": "https://schema.org", "@type": "ItemList", "name": hub_q(c), "url": url_abs, "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": SITE + "/" + g["url"], "name": g["title"]} for i, g in enumerate(ms)]}]
     if faq: ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]})
     title = (c.get("title") or "%s %s kopen in {YEAR}? {n} gidsen op een rij | watkoopik" % (welk(c), c["enkel"])).replace("{YEAR}", str(YEAR)).replace("{n}", str(n))
-    desc = "Onze nr. 1: %s %s (%s). Bekijk alle %d gidsen voor %s naast elkaar: %s. Met per gids de beste keuze en de slimste koop." % (top["brand"], top["name"], eur(top["price"]), n, c["meervoud"], lijst([low1(g["short"]) for g in ms[:4]]))
+    desc = "Onze nr. 1: %s %s (%s). Bekijk alle %d gidsen voor %s naast elkaar: %s. Met per gids de beste keuze en de slimste koop." % (top["brand"], top["name"], prijs_t(top), n, c["meervoud"], lijst([low1(g["short"]) for g in ms[:4]]))
     page(c["hub"], title, desc, body, extra="".join('<script type="application/ld+json">%s</script>' % json.dumps(x, ensure_ascii=False) for x in ld), img=og_img(main, top))
 for c in HUBS: hub_page(c)
 
@@ -2127,8 +2161,8 @@ if not PREVIEW:
         L += ["## %s" % CATS[k][0], ""]
         for g in sorted(by_cat[k], key=lambda x: x["title"]):
             t = win(g); bv = next((p for p in g["products"] if p.get("label") == "Beste prijs-kwaliteit"), None)
-            s = "- [%s](%s/%s): nr. 1 %s %s (%s)" % (g["title"], SITE, g["url"], t["brand"], t["name"], eur(t["price"]))
-            if bv and bv is not t: s += "; slimste koop %s %s (%s)" % (bv["brand"], bv["name"], eur(bv["price"]))
+            s = "- [%s](%s/%s): nr. 1 %s %s (%s)" % (g["title"], SITE, g["url"], t["brand"], t["name"], prijs_t(t))
+            if bv and bv is not t: s += "; slimste koop %s %s (%s)" % (bv["brand"], bv["name"], prijs_t(bv))
             L.append(s + "; bijgewerkt %s" % gmod(g))
         L.append("")
     txt = "\n".join(L); check(txt, "llms.txt"); wr("llms.txt", txt)
