@@ -86,7 +86,7 @@
     {
       "brand": "Triumph Tree",
       "name": "Slim Forest Frosted 215 x 117 cm",
-      "price": 174.49,
+      "price": 119.99,
       "score": 9.2,
       "label": "Beste keuze",
       "reviews": "bol-score 5,0 van 5",
@@ -124,14 +124,18 @@
         "2026-12-19": 174.49,
         "2026-12-20": 174.49,
         "2026-12-21": 174.49,
-        "2026-12-22": 174.49
+        "2026-12-22": 174.49,
+        "2026-12-24": 174.49,
+        "2026-12-25": 119.99
       },
-      "low_price": 174.49,
+      "low_price": 119.99,
       "ph_ean": "8712799685239",
-      "levering": "",
-      "levering_check": "2026-12-24",
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-25",
       "rating": 5.0,
-      "synced": "2026-12-24"
+      "synced": "2026-12-25",
+      "prev_price": 174.49,
+      "prev_date": "2026-12-24"
     },
     {
       "brand": "HOOMstyle",
@@ -173,13 +177,14 @@
         "2026-12-21": 150.0,
         "2026-12-22": 150.0,
         "2026-12-23": 132.5,
-        "2026-12-24": 132.5
+        "2026-12-24": 132.5,
+        "2026-12-25": 132.5
       },
       "low_price": 132.5,
       "ph_ean": "8720955640954",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24",
-      "synced": "2026-12-24",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-25",
+      "synced": "2026-12-25",
       "rating": 4.1,
       "prev_price": 150.0,
       "prev_date": "2026-12-22"
@@ -226,13 +231,14 @@
         "2026-12-21": 179.99,
         "2026-12-22": 178.0,
         "2026-12-23": 179.99,
-        "2026-12-24": 179.99
+        "2026-12-24": 179.99,
+        "2026-12-25": 179.99
       },
       "low_price": 139.99,
       "ph_ean": "8720093398526",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24",
-      "synced": "2026-12-24",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-25",
+      "synced": "2026-12-25",
       "rating": 5.0,
       "prev_price": 178.0,
       "prev_date": "2026-12-22"
@@ -278,13 +284,14 @@
         "2026-12-21": 179.0,
         "2026-12-22": 179.0,
         "2026-12-23": 179.0,
-        "2026-12-24": 179.0
+        "2026-12-24": 179.0,
+        "2026-12-25": 179.0
       },
       "low_price": 179.0,
       "ph_ean": "8719323084391",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24",
-      "synced": "2026-12-24",
+      "levering_check": "2026-12-25",
+      "synced": "2026-12-25",
       "rating": 4.3
     },
     {
@@ -328,13 +335,14 @@
         "2026-12-21": 107.95,
         "2026-12-22": 107.95,
         "2026-12-23": 107.95,
-        "2026-12-24": 107.95
+        "2026-12-24": 107.95,
+        "2026-12-25": 107.95
       },
       "low_price": 107.95,
       "ph_ean": "8721569480424",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24",
-      "synced": "2026-12-24",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-25",
+      "synced": "2026-12-25",
       "rating": 4.2
     },
     {
@@ -394,15 +402,16 @@
         "2026-12-21": 125.0,
         "2026-12-22": 125.0,
         "2026-12-23": 119.0,
-        "2026-12-24": 119.0
+        "2026-12-24": 119.0,
+        "2026-12-25": 119.0
       },
       "low_price": 119.0,
       "ph_ean": "8718532241533",
-      "synced": "2026-12-24",
+      "synced": "2026-12-25",
       "prev_price": 125.0,
       "prev_date": "2026-12-22",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-25"
     },
     {
       "brand": "Black Box Trees",
@@ -447,9 +456,9 @@
       "low_price": 144.99,
       "ph_ean": "8720362940777",
       "levering": "",
-      "levering_check": "2026-12-24",
+      "levering_check": "2026-12-25",
       "rating": 4.8,
-      "synced": "2026-12-24"
+      "synced": "2026-12-25"
     },
     {
       "brand": "Royal Christmas",
@@ -507,15 +516,16 @@
         "2026-12-21": 99.0,
         "2026-12-22": 99.0,
         "2026-12-23": 99.0,
-        "2026-12-24": 99.0
+        "2026-12-24": 99.0,
+        "2026-12-25": 99.0
       },
       "low_price": 99.0,
       "ph_ean": "8717931854382",
-      "synced": "2026-12-24",
+      "synced": "2026-12-25",
       "prev_price": 119.0,
       "prev_date": "2026-12-16",
-      "levering": "6 dagen",
-      "levering_check": "2026-12-24"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2026-12-25"
     },
     {
       "brand": "Triumph Tree",
@@ -584,15 +594,16 @@
         "2026-12-21": 71.95,
         "2026-12-22": 70.95,
         "2026-12-23": 70.95,
-        "2026-12-24": 70.95
+        "2026-12-24": 70.95,
+        "2026-12-25": 70.95
       },
       "low_price": 69.99,
       "ph_ean": "8718861510645",
-      "synced": "2026-12-24",
+      "synced": "2026-12-25",
       "prev_price": 71.95,
       "prev_date": "2026-12-21",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-24"
+      "levering": "Uiterlijk 31 december in huis",
+      "levering_check": "2026-12-25"
     },
     {
       "brand": "Black Box Trees",
@@ -646,16 +657,17 @@
         "2026-12-21": 76.95,
         "2026-12-22": 75.95,
         "2026-12-23": 75.95,
-        "2026-12-24": 75.95
+        "2026-12-24": 75.95,
+        "2026-12-25": 75.95
       },
       "low_price": 75.95,
       "ph_ean": "8720362914112",
       "rating": 4.0,
-      "synced": "2026-12-24",
+      "synced": "2026-12-25",
       "prev_price": 76.95,
       "prev_date": "2026-12-21",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-24"
+      "levering": "Uiterlijk 31 december in huis",
+      "levering_check": "2026-12-25"
     }
   ],
   "wissels": [

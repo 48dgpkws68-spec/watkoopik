@@ -34,7 +34,7 @@
     {
       "brand": "Philips",
       "name": "3000 series HR2041/41",
-      "price": 43.99,
+      "price": 38.0,
       "score": 9.1,
       "label": "Beste keuze",
       "reviews": "bol-score 4,4 van 5",
@@ -73,16 +73,17 @@
         "2026-12-21": 41.99,
         "2026-12-22": 41.99,
         "2026-12-23": 38.0,
-        "2026-12-24": 43.99
+        "2026-12-24": 43.99,
+        "2026-12-25": 38.0
       },
       "low_price": 38.0,
       "ph_ean": "8720389001390",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24",
+      "levering_check": "2026-12-25",
       "rating": 4.4,
-      "synced": "2026-12-24",
-      "prev_price": 38.0,
-      "prev_date": "2026-12-23"
+      "synced": "2026-12-25",
+      "prev_price": 43.99,
+      "prev_date": "2026-12-24"
     },
     {
       "brand": "KitchenMonster",
@@ -125,14 +126,15 @@
         "2026-12-21": 39.95,
         "2026-12-22": 39.95,
         "2026-12-23": 39.95,
-        "2026-12-24": 39.95
+        "2026-12-24": 39.95,
+        "2026-12-25": 39.95
       },
       "low_price": 39.95,
       "ph_ean": "8720828011515",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-25",
       "rating": 4.5,
-      "synced": "2026-12-24"
+      "synced": "2026-12-25"
     },
     {
       "brand": "Olvy Kitchen",
@@ -175,14 +177,15 @@
         "2026-12-21": 39.99,
         "2026-12-22": 39.99,
         "2026-12-23": 39.99,
-        "2026-12-24": 42.99
+        "2026-12-24": 42.99,
+        "2026-12-25": 42.99
       },
       "low_price": 39.99,
       "ph_ean": "8721008788838",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24",
+      "levering_check": "2026-12-25",
       "rating": 4.4,
-      "synced": "2026-12-24",
+      "synced": "2026-12-25",
       "prev_price": 39.99,
       "prev_date": "2026-12-23"
     },
@@ -231,15 +234,15 @@
       },
       "low_price": 49.99,
       "ph_ean": "8719979275136",
-      "levering": "Uiterlijk 29 december in huis",
-      "levering_check": "2026-12-24",
+      "levering": "",
+      "levering_check": "2026-12-25",
       "rating": 4.1,
-      "synced": "2026-12-24"
+      "synced": "2026-12-25"
     },
     {
       "brand": "Magic Bullet",
       "name": "Original",
-      "price": 46.95,
+      "price": 49.95,
       "score": 8.4,
       "label": "Beste personal blender",
       "reviews": "bol-score 4,1 van 5",
@@ -277,19 +280,22 @@
         "2026-12-21": 46.95,
         "2026-12-22": 46.95,
         "2026-12-23": 46.95,
-        "2026-12-24": 46.95
+        "2026-12-24": 46.95,
+        "2026-12-25": 49.95
       },
       "low_price": 46.95,
       "ph_ean": "8720663020581",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24",
+      "levering_check": "2026-12-25",
       "rating": 4.1,
-      "synced": "2026-12-24"
+      "synced": "2026-12-25",
+      "prev_price": 46.95,
+      "prev_date": "2026-12-24"
     },
     {
       "brand": "Tefal",
       "name": "Lightmix BL1C04",
-      "price": 39.99,
+      "price": 34.95,
       "score": 8.3,
       "label": "Beste draagbare",
       "reviews": "bol-score 4,8 van 5",
@@ -327,21 +333,22 @@
         "2026-12-21": 34.95,
         "2026-12-22": 34.95,
         "2026-12-23": 34.95,
-        "2026-12-24": 39.99
+        "2026-12-24": 39.99,
+        "2026-12-25": 34.95
       },
       "low_price": 34.95,
       "ph_ean": "3016661178146",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24",
+      "levering_check": "2026-12-25",
       "rating": 4.8,
-      "synced": "2026-12-24",
-      "prev_price": 34.95,
-      "prev_date": "2026-12-23"
+      "synced": "2026-12-25",
+      "prev_price": 39.99,
+      "prev_date": "2026-12-24"
     },
     {
       "brand": "Princess",
       "name": "Blender Glas 1000",
-      "price": 32.99,
+      "price": 33.0,
       "score": 8.0,
       "label": "Goedkoop met glas",
       "reviews": "bol-score 3,9 van 5",
@@ -379,21 +386,22 @@
         "2026-12-21": 31.99,
         "2026-12-22": 31.99,
         "2026-12-23": 31.99,
-        "2026-12-24": 32.99
+        "2026-12-24": 32.99,
+        "2026-12-25": 33.0
       },
       "low_price": 31.99,
       "ph_ean": "8713016104397",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24",
+      "levering_check": "2026-12-25",
       "rating": 3.9,
-      "synced": "2026-12-24",
+      "synced": "2026-12-25",
       "prev_price": 31.99,
       "prev_date": "2026-12-23"
     },
     {
       "brand": "Tristar",
       "name": "BL-4489",
-      "price": 29.99,
+      "price": 33.99,
       "score": 7.9,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 3,9 van 5",
@@ -431,16 +439,17 @@
         "2026-12-21": 29.99,
         "2026-12-22": 29.99,
         "2026-12-23": 29.99,
-        "2026-12-24": 29.99
+        "2026-12-24": 29.99,
+        "2026-12-25": 33.99
       },
       "low_price": 29.99,
       "ph_ean": "8711658520414",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-25",
       "rating": 3.9,
-      "synced": "2026-12-24",
-      "prev_price": 31.99,
-      "prev_date": "2026-12-20"
+      "synced": "2026-12-25",
+      "prev_price": 29.99,
+      "prev_date": "2026-12-24"
     },
     {
       "brand": "Philips",
@@ -483,21 +492,22 @@
         "2026-12-21": 30.0,
         "2026-12-22": 30.0,
         "2026-12-23": 30.0,
-        "2026-12-24": 30.0
+        "2026-12-24": 30.0,
+        "2026-12-25": 30.0
       },
       "low_price": 29.99,
       "ph_ean": "8720389063350",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24",
+      "levering_check": "2026-12-25",
       "rating": 4.3,
-      "synced": "2026-12-24",
+      "synced": "2026-12-25",
       "prev_price": 32.99,
       "prev_date": "2026-12-15"
     },
     {
       "brand": "Tomado",
       "name": "TTB1501B",
-      "price": 22.99,
+      "price": 24.95,
       "score": 7.4,
       "label": "Goedkoopste",
       "reviews": "bol-score 3,8 van 5",
@@ -535,14 +545,17 @@
         "2026-12-21": 22.99,
         "2026-12-22": 22.99,
         "2026-12-23": 22.99,
-        "2026-12-24": 22.99
+        "2026-12-24": 22.99,
+        "2026-12-25": 24.95
       },
       "low_price": 22.99,
       "ph_ean": "8712876501568",
-      "levering": "Op voorraad. Voor 12:00 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24",
+      "levering": "Uiterlijk 30 december in huis",
+      "levering_check": "2026-12-25",
       "rating": 3.8,
-      "synced": "2026-12-24"
+      "synced": "2026-12-25",
+      "prev_price": 22.99,
+      "prev_date": "2026-12-24"
     }
   ],
   "guide": [

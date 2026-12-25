@@ -67,14 +67,15 @@
         "2026-12-21": 189.95,
         "2026-12-22": 189.95,
         "2026-12-23": 189.95,
-        "2026-12-24": 189.95
+        "2026-12-24": 189.95,
+        "2026-12-25": 189.95
       },
       "low_price": 189.95,
       "ph_ean": "8720929477654",
       "rating": 4.9,
-      "synced": "2026-12-24",
-      "levering": "Uiterlijk 30 december in huis",
-      "levering_check": "2026-12-24"
+      "synced": "2026-12-25",
+      "levering": "Uiterlijk 31 december in huis",
+      "levering_check": "2026-12-25"
     },
     {
       "brand": "Maison Noelle",
@@ -121,14 +122,15 @@
         "2026-12-21": 107.95,
         "2026-12-22": 107.95,
         "2026-12-23": 107.95,
-        "2026-12-24": 107.95
+        "2026-12-24": 107.95,
+        "2026-12-25": 107.95
       },
       "low_price": 107.95,
       "ph_ean": "8721569480424",
       "rating": 4.2,
-      "synced": "2026-12-24",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24"
+      "synced": "2026-12-25",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-25"
     },
     {
       "brand": "Sinaopus",
@@ -178,16 +180,16 @@
       "low_price": 179.96,
       "ph_ean": "0754175290475",
       "rating": 5.0,
-      "synced": "2026-12-24",
+      "synced": "2026-12-25",
       "prev_price": 187.96,
       "prev_date": "2026-12-11",
       "levering": "",
-      "levering_check": "2026-12-24"
+      "levering_check": "2026-12-25"
     },
     {
       "brand": "Ozocozy",
       "name": "Kunstkerstboom 210 cm met LED",
-      "price": 99.99,
+      "price": 79.99,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -228,21 +230,22 @@
         "2026-12-21": 99.99,
         "2026-12-22": 99.99,
         "2026-12-23": 99.99,
-        "2026-12-24": 99.99
+        "2026-12-24": 99.99,
+        "2026-12-25": 79.99
       },
-      "low_price": 99.99,
+      "low_price": 79.99,
       "ph_ean": "8721008069210",
       "rating": 4.5,
-      "synced": "2026-12-24",
+      "synced": "2026-12-25",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24",
-      "prev_price": 119.99,
-      "prev_date": "2026-12-16"
+      "levering_check": "2026-12-25",
+      "prev_price": 99.99,
+      "prev_date": "2026-12-24"
     },
     {
       "brand": "Everlands",
       "name": "Kiens Fir 210 cm met 550 LED",
-      "price": 179.99,
+      "price": 249.99,
       "score": 8.8,
       "label": "Beste premium",
       "reviews": "bol-score 5,0 van 5",
@@ -276,14 +279,18 @@
         "2026-12-19": 179.99,
         "2026-12-20": 179.99,
         "2026-12-21": 179.99,
-        "2026-12-22": 179.99
+        "2026-12-22": 179.99,
+        "2026-12-24": 179.99,
+        "2026-12-25": 249.99
       },
       "low_price": 179.99,
       "ph_ean": "8720725373037",
-      "levering": "",
-      "levering_check": "2026-12-24",
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-25",
       "rating": 5.0,
-      "synced": "2026-12-24"
+      "synced": "2026-12-25",
+      "prev_price": 179.99,
+      "prev_date": "2026-12-24"
     },
     {
       "brand": "AG",
@@ -329,14 +336,15 @@
         "2026-12-21": 139.0,
         "2026-12-22": 139.0,
         "2026-12-23": 139.0,
-        "2026-12-24": 139.0
+        "2026-12-24": 139.0,
+        "2026-12-25": 139.0
       },
       "low_price": 139.0,
       "ph_ean": "8721398608020",
       "rating": 4.1,
-      "synced": "2026-12-24",
-      "levering": "6 dagen",
-      "levering_check": "2026-12-24",
+      "synced": "2026-12-25",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2026-12-25",
       "prev_price": 149.99,
       "prev_date": "2026-12-14"
     },
@@ -384,14 +392,15 @@
         "2026-12-21": 125.0,
         "2026-12-22": 125.0,
         "2026-12-23": 125.0,
-        "2026-12-24": 125.0
+        "2026-12-24": 125.0,
+        "2026-12-25": 125.0
       },
       "low_price": 125.0,
       "ph_ean": "8717591889571",
       "rating": 4.3,
-      "synced": "2026-12-24",
-      "levering": "6 dagen",
-      "levering_check": "2026-12-24"
+      "synced": "2026-12-25",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2026-12-25"
     },
     {
       "brand": "AG",
@@ -437,18 +446,19 @@
         "2026-12-21": 149.99,
         "2026-12-22": 149.99,
         "2026-12-23": 149.99,
-        "2026-12-24": 149.99
+        "2026-12-24": 149.99,
+        "2026-12-25": 149.99
       },
       "low_price": 149.99,
       "ph_ean": "8721398608716",
-      "synced": "2026-12-24",
-      "levering": "6 dagen",
-      "levering_check": "2026-12-24"
+      "synced": "2026-12-25",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2026-12-25"
     },
     {
       "brand": "Everlands",
       "name": "Pencil Pine 210 cm met 280 lampjes",
-      "price": 98.35,
+      "price": 69.99,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -481,16 +491,17 @@
         "2026-12-21": 69.99,
         "2026-12-22": 88.96,
         "2026-12-23": 95.84,
-        "2026-12-24": 98.35
+        "2026-12-24": 98.35,
+        "2026-12-25": 69.99
       },
       "low_price": 69.99,
       "ph_ean": "8720194550793",
       "levering": "1 - 2 weken",
-      "levering_check": "2026-12-24",
+      "levering_check": "2026-12-25",
       "rating": 5.0,
-      "synced": "2026-12-24",
-      "prev_price": 95.84,
-      "prev_date": "2026-12-23"
+      "synced": "2026-12-25",
+      "prev_price": 98.35,
+      "prev_date": "2026-12-24"
     },
     {
       "brand": "COSTWAY",
@@ -538,9 +549,9 @@
       },
       "low_price": 106.99,
       "ph_ean": "0672669080831",
-      "synced": "2026-12-24",
+      "synced": "2026-12-25",
       "levering": "",
-      "levering_check": "2026-12-24",
+      "levering_check": "2026-12-25",
       "prev_price": 117.99,
       "prev_date": "2026-12-16"
     }

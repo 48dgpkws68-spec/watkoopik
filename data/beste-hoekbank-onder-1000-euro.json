@@ -32,7 +32,7 @@
     {
       "brand": "Beliani",
       "name": "Oslo hoekbank fluweel lichtgrijs rechts",
-      "price": 839.99,
+      "price": 881.99,
       "score": 9.2,
       "label": "Beste keuze",
       "reviews": "bol-score 5,0 van 5",
@@ -92,13 +92,16 @@
         "2026-12-21": 839.99,
         "2026-12-22": 839.99,
         "2026-12-23": 839.99,
-        "2026-12-24": 839.99
+        "2026-12-24": 839.99,
+        "2026-12-25": 881.99
       },
       "low_price": 839.99,
       "ph_ean": "4251682220514",
-      "synced": "2026-12-24",
+      "synced": "2026-12-25",
       "levering": "Uiterlijk 4 januari in huis",
-      "levering_check": "2026-12-24"
+      "levering_check": "2026-12-25",
+      "prev_price": 839.99,
+      "prev_date": "2026-12-24"
     },
     {
       "brand": "Meubella",
@@ -163,13 +166,14 @@
         "2026-12-21": 749.0,
         "2026-12-22": 749.0,
         "2026-12-23": 749.0,
-        "2026-12-24": 749.0
+        "2026-12-24": 749.0,
+        "2026-12-25": 749.0
       },
       "low_price": 749.0,
       "ph_ean": "8721527495774",
-      "synced": "2026-12-24",
-      "levering": "Op voorraad. Voor 12:00 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24"
+      "synced": "2026-12-25",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-25"
     },
     {
       "brand": "Xbro",
@@ -235,20 +239,21 @@
         "2026-12-21": 399.99,
         "2026-12-22": 399.99,
         "2026-12-23": 399.99,
-        "2026-12-24": 399.99
+        "2026-12-24": 399.99,
+        "2026-12-25": 399.99
       },
       "low_price": 379.99,
       "ph_ean": "6975977522852",
-      "synced": "2026-12-24",
+      "synced": "2026-12-25",
       "prev_price": 379.99,
       "prev_date": "2026-11-30",
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-24"
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2026-12-25"
     },
     {
       "brand": "Beliani",
       "name": "Breda hoekbank 4-zits corduroy beige rechts",
-      "price": 889.99,
+      "price": 933.99,
       "score": 8.8,
       "label": "Beste premium",
       "reviews": "bol-score 5,0 van 5",
@@ -290,14 +295,17 @@
         "2026-12-21": 889.99,
         "2026-12-22": 889.99,
         "2026-12-23": 889.99,
-        "2026-12-24": 889.99
+        "2026-12-24": 889.99,
+        "2026-12-25": 933.99
       },
       "low_price": 889.99,
       "ph_ean": "4069605037008",
       "rating": 5.0,
-      "synced": "2026-12-24",
+      "synced": "2026-12-25",
       "levering": "Uiterlijk 4 januari in huis",
-      "levering_check": "2026-12-24"
+      "levering_check": "2026-12-25",
+      "prev_price": 889.99,
+      "prev_date": "2026-12-24"
     },
     {
       "brand": "Lisomme",
@@ -362,13 +370,14 @@
         "2026-12-21": 761.0,
         "2026-12-22": 761.0,
         "2026-12-23": 761.0,
-        "2026-12-24": 761.0
+        "2026-12-24": 761.0,
+        "2026-12-25": 761.0
       },
       "low_price": 761.0,
       "ph_ean": "8721145202174",
-      "synced": "2026-12-24",
-      "levering": "Uiterlijk 29 december in huis",
-      "levering_check": "2026-12-24"
+      "synced": "2026-12-25",
+      "levering": "Uiterlijk 30 december in huis",
+      "levering_check": "2026-12-25"
     },
     {
       "brand": "Beddenbriljant",
@@ -434,15 +443,16 @@
         "2026-12-21": 479.92,
         "2026-12-22": 479.92,
         "2026-12-23": 479.92,
-        "2026-12-24": 479.92
+        "2026-12-24": 479.92,
+        "2026-12-25": 479.92
       },
       "low_price": 455.95,
       "ph_ean": "7434015359373",
-      "synced": "2026-12-24",
+      "synced": "2026-12-25",
       "prev_price": 549.0,
       "prev_date": "2026-12-16",
-      "levering": "Op voorraad. Voor 12:00 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-25"
     },
     {
       "brand": "Meubella",
@@ -489,13 +499,14 @@
         "2026-12-21": 849.0,
         "2026-12-22": 849.0,
         "2026-12-23": 849.0,
-        "2026-12-24": 849.0
+        "2026-12-24": 849.0,
+        "2026-12-25": 849.0
       },
       "low_price": 849.0,
       "ph_ean": "8721613601843",
-      "synced": "2026-12-24",
-      "levering": "Op voorraad. Voor 12:00 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24"
+      "synced": "2026-12-25",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-25"
     },
     {
       "brand": "Zetelsenbedden",
@@ -557,15 +568,16 @@
         "2026-12-21": 899.0,
         "2026-12-22": 899.0,
         "2026-12-23": 899.0,
-        "2026-12-24": 899.0
+        "2026-12-24": 899.0,
+        "2026-12-25": 899.0
       },
       "low_price": 698.0,
       "ph_ean": "6096120032087",
-      "synced": "2026-12-24",
+      "synced": "2026-12-25",
       "prev_price": 698.0,
       "prev_date": "2026-12-07",
       "levering": "1 - 2 weken",
-      "levering_check": "2026-12-24"
+      "levering_check": "2026-12-25"
     },
     {
       "brand": "Vente-unique",
@@ -631,15 +643,16 @@
         "2026-12-21": 421.99,
         "2026-12-22": 421.99,
         "2026-12-23": 421.99,
-        "2026-12-24": 421.99
+        "2026-12-24": 421.99,
+        "2026-12-25": 421.99
       },
       "low_price": 421.99,
       "ph_ean": "3517920619153",
-      "synced": "2026-12-24",
+      "synced": "2026-12-25",
       "prev_price": 441.99,
       "prev_date": "2026-12-16",
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-24"
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2026-12-25"
     },
     {
       "brand": "OKWISH",
@@ -686,14 +699,15 @@
         "2026-12-21": 439.99,
         "2026-12-22": 439.99,
         "2026-12-23": 439.99,
-        "2026-12-24": 439.99
+        "2026-12-24": 439.99,
+        "2026-12-25": 439.99
       },
       "low_price": 439.99,
       "ph_ean": "4070861570604",
       "rating": 4.0,
-      "synced": "2026-12-24",
+      "synced": "2026-12-25",
       "levering": "Uiterlijk 6 januari in huis",
-      "levering_check": "2026-12-24",
+      "levering_check": "2026-12-25",
       "prev_price": 455.99,
       "prev_date": "2026-12-18"
     }

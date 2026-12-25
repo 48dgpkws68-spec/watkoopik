@@ -16,7 +16,7 @@
   ],
   "ico": "📺",
   "color": "#1b3fb3",
-  "updated": "2026-12-18",
+  "updated": "2026-12-25",
   "published": "2026-11-26",
   "google_wacht": true,
   "reviews_total": "",
@@ -93,16 +93,17 @@
         "2026-12-21": 319.0,
         "2026-12-22": 319.0,
         "2026-12-23": 319.0,
-        "2026-12-24": 319.0
+        "2026-12-24": 319.0,
+        "2026-12-25": 319.0
       },
       "low_price": 299.0,
       "ph_ean": "6942351430973",
       "rating": 4.5,
-      "synced": "2026-12-24",
+      "synced": "2026-12-25",
       "prev_price": 349.0,
       "prev_date": "2026-12-16",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24"
+      "levering_check": "2026-12-25"
     },
     {
       "brand": "Hisense",
@@ -142,14 +143,15 @@
         "2026-12-21": 297.0,
         "2026-12-22": 297.0,
         "2026-12-23": 297.0,
-        "2026-12-24": 297.0
+        "2026-12-24": 297.0,
+        "2026-12-25": 297.0
       },
       "low_price": 297.0,
       "ph_ean": "6942351430102",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24",
+      "levering_check": "2026-12-25",
       "rating": 5.0,
-      "synced": "2026-12-24"
+      "synced": "2026-12-25"
     },
     {
       "brand": "Hisense",
@@ -197,14 +199,15 @@
         "2026-12-21": 379.0,
         "2026-12-22": 379.0,
         "2026-12-23": 340.0,
-        "2026-12-24": 340.0
+        "2026-12-24": 340.0,
+        "2026-12-25": 340.0
       },
       "low_price": 340.0,
       "ph_ean": "6942351418407",
       "rating": 4.3,
-      "synced": "2026-12-24",
+      "synced": "2026-12-25",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24",
+      "levering_check": "2026-12-25",
       "prev_price": 379.0,
       "prev_date": "2026-12-22"
     },
@@ -269,16 +272,17 @@
         "2026-12-21": 359.0,
         "2026-12-22": 359.0,
         "2026-12-23": 359.0,
-        "2026-12-24": 359.0
+        "2026-12-24": 359.0,
+        "2026-12-25": 359.0
       },
       "low_price": 349.0,
       "ph_ean": "8718863051658",
       "rating": 4.3,
-      "synced": "2026-12-24",
+      "synced": "2026-12-25",
       "prev_price": 399.0,
       "prev_date": "2026-12-09",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24"
+      "levering_check": "2026-12-25"
     },
     {
       "brand": "Samsung",
@@ -339,9 +343,9 @@
       "low_price": 399.0,
       "ph_ean": "8806097090366",
       "rating": 4.8,
-      "synced": "2026-12-24",
-      "levering": "Uiterlijk 30 december in huis",
-      "levering_check": "2026-12-24"
+      "synced": "2026-12-25",
+      "levering": "",
+      "levering_check": "2026-12-25"
     },
     {
       "brand": "Philips",
@@ -384,14 +388,15 @@
         "2026-12-21": 379.0,
         "2026-12-22": 379.0,
         "2026-12-23": 379.0,
-        "2026-12-24": 379.0
+        "2026-12-24": 379.0,
+        "2026-12-25": 379.0
       },
       "low_price": 379.0,
       "ph_ean": "8718863051702",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24",
+      "levering_check": "2026-12-25",
       "rating": 5.0,
-      "synced": "2026-12-24"
+      "synced": "2026-12-25"
     },
     {
       "brand": "CHiQ",
@@ -454,88 +459,84 @@
         "2026-12-21": 289.0,
         "2026-12-22": 289.0,
         "2026-12-23": 289.0,
-        "2026-12-24": 289.0
+        "2026-12-24": 289.0,
+        "2026-12-25": 289.0
       },
       "low_price": 289.0,
       "ph_ean": "8592344205804",
       "rating": 4.3,
-      "synced": "2026-12-24",
+      "synced": "2026-12-25",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-24",
+      "levering_check": "2026-12-25",
       "prev_price": 309.0,
       "prev_date": "2026-12-16"
     },
     {
-      "brand": "Samsung",
-      "name": "UE43U7090H",
-      "price": 329.0,
-      "score": 7.7,
+      "brand": "Xiaomi",
+      "name": "TV A Pro 2026 43 inch",
+      "price": 289.0,
+      "score": 8.1,
       "label": null,
-      "reviews": "bol-score 4,6 van 5",
-      "oneliner": "4K-tv van Samsung uit 2026 met drie jaar extra garantie.",
+      "ean": "6941948705630",
+      "oneliner": "Compacte Google TV met een gamestand van 120 Hz.",
       "specs": {
-        "Paneel": "LED, direct led",
-        "Verversing": "60 Hz",
-        "HDR": "HDR10+",
-        "HDMI en VRR": "3x HDMI 2.1, eARC, ALLM, VRR onduidelijk",
-        "Smart-tv": "Tizen",
-        "Stroomverbruik (SDR)": "51 W · klasse F (EU-label)"
+        "Formaat": "43 inch",
+        "Paneel": "QLED",
+        "Verversing": "50/60 Hz, 120 Hz-stand via HDMI",
+        "HDMI 2.1": "Niet opgegeven",
+        "VRR en ALLM": "Niet opgegeven",
+        "Input lag": "Niet opgegeven",
+        "Stroomverbruik (SDR)": "Niet opgegeven"
       },
       "pros": [
-        "Tizen met AirPlay en Google Cast",
-        "Drie jaar extra garantie via bol",
-        "CI+ voor kijken zonder kastje",
-        "HDR10+"
+        "Gamestand van 120 Hz volgens de opgave bij bol",
+        "Google TV met Chromecast",
+        "Goedkoopste weg naar een 120 Hz-stand in deze lijst"
       ],
       "cons": [
-        "Gewoon led-paneel zonder quantum dots",
-        "VRR: omschrijving en specificaties bij bol spreken elkaar tegen",
-        "Geen Dolby Vision"
+        "Geen native paneel van 120 Hz",
+        "VRR en input lag niet opgegeven",
+        "Bescheiden helderheid voor HDR"
       ],
-      "ideal": "Wie een Samsung wil voor gewoon tv-kijken en zekerheid belangrijker vindt dan beeldtechniek.",
-      "text": "De Samsung UE43U7090H kost 349 euro en is de instap-4K-tv van Samsung uit 2026. Je betaalt hier niet voor een beter paneel: het is een gewone led-tv zonder quantum dots, waar de Hisense 43E7S voor hetzelfde bedrag Hi-QLED en Dolby Vision heeft. Wat je wel krijgt, is zekerheid. Bij bol hoort er drie jaar extra garantie bij en volgens de productinformatie kom je met het Made for NL-pakket op vijf jaar garantie uit.\n\nTizen heeft de bekende Nederlandse apps en Samsung TV Plus met gratis zenders. Met AirPlay en Google Cast stuur je video vanaf je telefoon naar het scherm. Via CI+ kijk je bij aanbieders zoals Ziggo zonder los kastje. HDR10+ wordt ondersteund en de Crystal Processor 4K schaalt gewone zenders op. Over VRR is bol niet eenduidig: de omschrijving noemt ALLM, VRR en HGiG, de specificaties zeggen geen VRR. De speakers leveren 20 watt. De bol-score is 4,6 van 5. Een veilige keuze voor wie vooral lineair tv kijkt.",
-      "ean": "8806099138912",
-      "bol_title": "Samsung UE43U7090H - 43 inch - 4K LED - 2026 + 3 jaar extra garantie - Smart TV",
-      "url": "https://www.bol.com/nl/nl/p/samsung-ue43u7090h-43-inch-4k-led-2026-smart-tv/9300000332667099/",
-      "image": "https://media.s-bol.com/K36gx5OzBzBl/28v1q1z/550x348.jpg",
+      "ideal": "Wie aan een bureau of in de slaapkamer gamet en Google TV wil.",
+      "text": "De Xiaomi TV A Pro 2026 in 43 inch is de kleine broer van de 55 inch Xiaomi in deze lijst. Bol noemt in de titel een gamestand van 120 Hz. Net als bij de 55 inch gaat het om een stand die het paneel opvoert, niet om een paneel dat standaard op 120 Hz draait. Vaak werkt zo'n stand alleen op een lagere resolutie. Voor 4K op 120 beelden per seconde kies je daarom een Hisense PRO-model.\n\nWat je wel krijgt is een QLED-paneel met HDR10+ en Filmmaker Mode, Dolby Audio en DTS. Google TV geeft de grootste appwinkel en ingebouwde Chromecast. Of VRR en ALLM werken, staat niet in de opgave bij bol, dus reken er niet op. Op 43 inch zit je prettig op 1 tot 1,5 meter, aan een bureau of in een slaapkamer. Met 289 euro is hij de goedkoopste tv in deze lijst.",
+      "reviews": "bol-score 4,3 van 5",
+      "bol_title": "Xiaomi TV A Pro 2026 43 inch | 4K QLED Google TV | HDR10+ & Filmmaker Mode | 120Hz gaming | Dolby Audio & DTS-X | 94% DCI-P3 | AirPlay, Google Cast & Miracast | Google Assistant",
+      "url": "https://www.bol.com/nl/nl/p/xiaomi-tv-a-pro-2026-43-inch-4k-qled-tv/9300000231021635/",
+      "image": "https://media.s-bol.com/JoqgkJ41nrwv/Z4jn42J/550x330.jpg",
       "ph": {
-        "2026-11-26": 329.0,
-        "2026-11-27": 329.0,
-        "2026-11-28": 329.0,
-        "2026-11-29": 329.0,
-        "2026-11-30": 329.0,
-        "2026-12-01": 349.0,
-        "2026-12-02": 349.0,
-        "2026-12-03": 349.0,
-        "2026-12-04": 349.0,
-        "2026-12-05": 349.0,
-        "2026-12-06": 349.0,
-        "2026-12-07": 349.0,
-        "2026-12-08": 349.0,
-        "2026-12-09": 349.0,
-        "2026-12-10": 349.0,
-        "2026-12-11": 349.0,
-        "2026-12-12": 349.0,
-        "2026-12-13": 349.0,
-        "2026-12-14": 349.0,
-        "2026-12-15": 349.0,
-        "2026-12-16": 349.0,
-        "2026-12-18": 349.0,
-        "2026-12-19": 349.0,
-        "2026-12-20": 349.0,
-        "2026-12-21": 349.0,
-        "2026-12-22": 349.0,
-        "2026-12-23": 329.0,
-        "2026-12-24": 329.0
+        "2026-12-02": 376.16,
+        "2026-12-03": 376.16,
+        "2026-12-04": 376.16,
+        "2026-12-05": 376.16,
+        "2026-12-06": 376.16,
+        "2026-12-07": 376.16,
+        "2026-12-08": 376.16,
+        "2026-12-09": 376.16,
+        "2026-12-10": 375.47,
+        "2026-12-11": 375.47,
+        "2026-12-12": 367.36,
+        "2026-12-13": 367.36,
+        "2026-12-14": 367.36,
+        "2026-12-15": 367.36,
+        "2026-12-16": 367.36,
+        "2026-12-18": 289.0,
+        "2026-12-19": 289.0,
+        "2026-12-20": 289.0,
+        "2026-12-21": 289.0,
+        "2026-12-22": 289.0,
+        "2026-12-23": 289.0,
+        "2026-12-24": 289.0,
+        "2026-12-25": 289.0
       },
-      "low_price": 329.0,
-      "ph_ean": "8806099138912",
-      "rating": 4.6,
-      "synced": "2026-12-24",
-      "prev_price": 349.0,
-      "prev_date": "2026-12-22",
+      "low_price": 289.0,
+      "ph_ean": "6941948705630",
+      "rating": 4.3,
+      "synced": "2026-12-25",
+      "prev_price": 367.36,
+      "prev_date": "2026-12-16",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24"
+      "levering_check": "2026-12-25"
     },
     {
       "brand": "LG",
@@ -598,15 +599,16 @@
         "2026-12-21": 339.0,
         "2026-12-22": 349.0,
         "2026-12-23": 349.0,
-        "2026-12-24": 349.0
+        "2026-12-24": 349.0,
+        "2026-12-25": 349.0
       },
       "low_price": 318.0,
       "ph_ean": "8806096738856",
-      "synced": "2026-12-24",
+      "synced": "2026-12-25",
       "prev_price": 339.0,
       "prev_date": "2026-12-21",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24"
+      "levering_check": "2026-12-25"
     },
     {
       "brand": "Salora",
@@ -669,16 +671,17 @@
         "2026-12-21": 359.0,
         "2026-12-22": 359.0,
         "2026-12-23": 359.0,
-        "2026-12-24": 359.0
+        "2026-12-24": 359.0,
+        "2026-12-25": 359.0
       },
       "low_price": 350.0,
       "ph_ean": "8720085001755",
       "rating": 4.5,
-      "synced": "2026-12-24",
+      "synced": "2026-12-25",
       "prev_price": 350.0,
       "prev_date": "2026-11-30",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24"
+      "levering_check": "2026-12-25"
     }
   ],
   "guide": [
@@ -696,7 +699,7 @@
     },
     {
       "h": "QLED, NanoCell of gewone led?",
-      "p": "QLED gebruikt quantum dots voor vollere kleuren: je vindt ze op de Hisense-modellen, de Philips 43PQS7801, de CHiQ en de Salora. NanoCell van LG is een filterlaag zonder quantum dots. De Samsung UE43U7090H en UE43U8070F en de Philips 43PUS8001 met Ambilight zijn gewone led-tv's, net als de Hisense 43A6S."
+      "p": "QLED gebruikt quantum dots voor vollere kleuren: je vindt ze op de Hisense-modellen, de Philips 43PQS7801, de CHiQ en de Salora. NanoCell van LG is een filterlaag zonder quantum dots. De Samsung UE43U8070F en de Philips 43PUS8001 met Ambilight zijn gewone led-tv's, net als de Hisense 43A6S."
     },
     {
       "h": "Welk smart-tv-systeem kies je?",
@@ -775,6 +778,12 @@
       "uit": "Philips Ambilight 43PUS8001/12",
       "in": "LG 43UA73006LA",
       "waarom": "kwam boven de prijsgrens van deze gids"
+    },
+    {
+      "d": "2026-12-25",
+      "uit": "Samsung UE43U7090H",
+      "in": "Xiaomi TV A Pro 2026 43 inch",
+      "waarom": "niet meer leverbaar bij bol"
     }
   ]
 }

@@ -9,8 +9,44 @@
    "prijs": 210.0,
    "ean": "0810123671519",
    "laagste_30d": 147.97,
-   "dagen_boven": 3,
-   "dagen_gemeten": 5,
+   "dagen_boven": 4,
+   "dagen_gemeten": 6,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-airfryer-onder-50-euro",
+   "grens": 50,
+   "plek": 2,
+   "product": "Tristar FR-9418 Airfryer XXL 8L",
+   "prijs": 54.99,
+   "ean": "8711387998416",
+   "laagste_30d": 43.99,
+   "dagen_boven": 1,
+   "dagen_gemeten": 16,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-airfryer-onder-50-euro",
+   "grens": 50,
+   "plek": 3,
+   "product": "KitchenBrothers Airfryer XL 7,2L",
+   "prijs": 51.99,
+   "ean": "8720195254195",
+   "laagste_30d": 49.99,
+   "dagen_boven": 1,
+   "dagen_gemeten": 16,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-airfryer-onder-50-euro",
+   "grens": 50,
+   "plek": 5,
+   "product": "Princess Airfryer 5,2L Digitaal",
+   "prijs": 54.99,
+   "ean": "8713016099549",
+   "laagste_30d": 42.99,
+   "dagen_boven": 1,
+   "dagen_gemeten": 16,
    "reden": "boven grens"
   },
   {
@@ -18,10 +54,10 @@
    "grens": 50,
    "plek": 2,
    "product": "LEGO Botanicals Roze boeket 10342",
-   "prijs": 53.95,
+   "prijs": 60.99,
    "ean": "5702017812540",
    "laagste_30d": 35.99,
-   "dagen_boven": 4,
+   "dagen_boven": 5,
    "dagen_gemeten": 59,
    "reden": "boven grens"
   },
@@ -30,11 +66,11 @@
    "grens": 50,
    "plek": 9,
    "product": "JBL Tune 530BT koptelefoon",
-   "prijs": 58.89,
+   "prijs": 52.64,
    "ean": "1200130029974",
    "laagste_30d": 48.99,
-   "dagen_boven": 1,
-   "dagen_gemeten": 3,
+   "dagen_boven": 2,
+   "dagen_gemeten": 4,
    "reden": "boven grens"
   },
   {
@@ -45,8 +81,8 @@
    "prijs": 79.95,
    "ean": "8719326949451",
    "laagste_30d": 47.95,
-   "dagen_boven": 3,
-   "dagen_gemeten": 14,
+   "dagen_boven": 4,
+   "dagen_gemeten": 15,
    "reden": "boven grens"
   },
   {
@@ -62,6 +98,18 @@
    "reden": "boven grens"
   },
   {
+   "slug": "beste-kunstkerstboom-met-verlichting-210-cm-onder-200-euro",
+   "grens": 200,
+   "plek": 5,
+   "product": "Everlands Kiens Fir 210 cm met 550 LED",
+   "prijs": 249.99,
+   "ean": "8720725373037",
+   "laagste_30d": 179.99,
+   "dagen_boven": 1,
+   "dagen_gemeten": 8,
+   "reden": "boven grens"
+  },
+  {
    "slug": "beste-laptop-onder-1000-euro",
    "grens": 1000,
    "plek": 7,
@@ -69,8 +117,8 @@
    "prijs": 1049.0,
    "ean": "4711721049464",
    "laagste_30d": 929.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 3,
+   "dagen_boven": 2,
+   "dagen_gemeten": 4,
    "reden": "boven grens"
   },
   {

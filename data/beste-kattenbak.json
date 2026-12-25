@@ -26,7 +26,7 @@
     {
       "brand": "Flamingo",
       "name": "Trini kattentoilet met kap maat L taupe",
-      "price": 19.99,
+      "price": 29.8,
       "score": 9.3,
       "label": "Beste keuze",
       "reviews": "bol-score 4,5 van 5",
@@ -59,21 +59,22 @@
         "2026-12-21": 29.8,
         "2026-12-22": 29.8,
         "2026-12-23": 29.8,
-        "2026-12-24": 19.99
+        "2026-12-24": 19.99,
+        "2026-12-25": 29.8
       },
       "low_price": 19.99,
       "ph_ean": "5400585288469",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24",
+      "levering": "Uiterlijk 31 december in huis",
+      "levering_check": "2026-12-25",
       "rating": 4.5,
-      "synced": "2026-12-24",
-      "prev_price": 29.8,
-      "prev_date": "2026-12-23"
+      "synced": "2026-12-25",
+      "prev_price": 19.99,
+      "prev_date": "2026-12-24"
     },
     {
       "brand": "Savic",
       "name": "Nestor kattenbak met inklapbare voorkant grijs/wit",
-      "price": 25.2,
+      "price": 24.04,
       "score": 9.0,
       "label": null,
       "reviews": "bol-score 4,1 van 5",
@@ -106,16 +107,17 @@
         "2026-12-21": 23.99,
         "2026-12-22": 24.79,
         "2026-12-23": 26.69,
-        "2026-12-24": 25.2
+        "2026-12-24": 25.2,
+        "2026-12-25": 24.04
       },
       "low_price": 23.99,
       "ph_ean": "5411388022716",
-      "levering": "Op voorraad. Voor 20:00 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-25",
       "rating": 4.1,
-      "synced": "2026-12-24",
-      "prev_price": 26.69,
-      "prev_date": "2026-12-23"
+      "synced": "2026-12-25",
+      "prev_price": 25.2,
+      "prev_date": "2026-12-24"
     },
     {
       "brand": "Moderna",
@@ -153,14 +155,15 @@
         "2026-12-21": 18.0,
         "2026-12-22": 18.0,
         "2026-12-23": 18.58,
-        "2026-12-24": 18.58
+        "2026-12-24": 18.58,
+        "2026-12-25": 18.58
       },
       "low_price": 18.0,
       "ph_ean": "5412087019472",
-      "levering": "Op voorraad. Voor 20:00 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24",
+      "levering": "Uiterlijk 31 december in huis",
+      "levering_check": "2026-12-25",
       "rating": 4.5,
-      "synced": "2026-12-24",
+      "synced": "2026-12-25",
       "prev_price": 18.0,
       "prev_date": "2026-12-22"
     },
@@ -200,14 +203,15 @@
         "2026-12-21": 38.99,
         "2026-12-22": 38.99,
         "2026-12-23": 38.99,
-        "2026-12-24": 38.99
+        "2026-12-24": 38.99,
+        "2026-12-25": 38.99
       },
       "low_price": 38.99,
       "ph_ean": "0022517440810",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24",
+      "levering_check": "2026-12-25",
       "rating": 4.5,
-      "synced": "2026-12-24"
+      "synced": "2026-12-25"
     },
     {
       "brand": "Savic",
@@ -245,14 +249,15 @@
         "2026-12-21": 39.4,
         "2026-12-22": 38.6,
         "2026-12-23": 40.8,
-        "2026-12-24": 44.78
+        "2026-12-24": 44.78,
+        "2026-12-25": 44.78
       },
       "low_price": 38.6,
       "ph_ean": "5411388020019",
-      "levering": "Op voorraad. Voor 20:00 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-25",
       "rating": 4.1,
-      "synced": "2026-12-24",
+      "synced": "2026-12-25",
       "prev_price": 40.8,
       "prev_date": "2026-12-23"
     },
@@ -292,14 +297,15 @@
         "2026-12-21": 48.5,
         "2026-12-22": 48.5,
         "2026-12-23": 48.5,
-        "2026-12-24": 48.5
+        "2026-12-24": 48.5,
+        "2026-12-25": 48.5
       },
       "low_price": 48.5,
       "ph_ean": "5400585200737",
       "levering": "Uiterlijk 29 december in huis",
-      "levering_check": "2026-12-24",
+      "levering_check": "2026-12-25",
       "rating": 4.5,
-      "synced": "2026-12-24"
+      "synced": "2026-12-25"
     },
     {
       "brand": "Devoko",
@@ -337,14 +343,15 @@
         "2026-12-21": 169.99,
         "2026-12-22": 169.99,
         "2026-12-23": 169.99,
-        "2026-12-24": 169.99
+        "2026-12-24": 169.99,
+        "2026-12-25": 169.99
       },
       "low_price": 169.99,
       "ph_ean": "6980561907137",
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-24",
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2026-12-25",
       "rating": 4.6,
-      "synced": "2026-12-24"
+      "synced": "2026-12-25"
     },
     {
       "brand": "Curver",
@@ -382,14 +389,15 @@
         "2026-12-21": 42.85,
         "2026-12-22": 42.85,
         "2026-12-23": 42.85,
-        "2026-12-24": 51.99
+        "2026-12-24": 51.99,
+        "2026-12-25": 51.99
       },
       "low_price": 42.85,
       "ph_ean": "3253920615008",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24",
+      "levering_check": "2026-12-25",
       "rating": 4.3,
-      "synced": "2026-12-24",
+      "synced": "2026-12-25",
       "prev_price": 42.85,
       "prev_date": "2026-12-23"
     },
@@ -421,7 +429,7 @@
       ],
       "ideal": "Wie een toploader wil proberen zonder veel geld uit te geven.",
       "text": "IRIS Ohyama is een Japans merk met een grote Europese vestiging dat veel kunststof producten voor huis en dier maakt. De TECL-20 is hun eenvoudigste toploader. Net als bij de Catit springt je kat via een opening in het deksel naar binnen. Het deksel heeft een rooster waar de korrels bij het uitstappen tussen de pootjes uit vallen. Doordat de wanden aan alle kanten hoog zijn, plast je kat nooit over de rand. Een schepje zit bij de bak.\n\nVoor 24,99 euro is dit de voordeligste manier om te ontdekken of je kat een toploader accepteert. Wil hij het niet, dan ben je weinig geld kwijt. De score bij bol is 4,0 van 5. Er is ook een iets grotere PUNT-530 van hetzelfde merk voor 29,99 euro. Net als bij elke toploader geldt: niet doen bij een kat met stijve gewrichten, overgewicht of een kitten jonger dan een maand of vier.",
-      "bol_title": "Iris Ohyama Top Entry Kattenbak TECL-20  - Kunststof - Grijs/Wit - Met schepje",
+      "bol_title": "IRIS Top Entry Kattenbak TECL-20 – Kunststof – Grijs/Wit – Inclusief schepje",
       "url": "https://www.bol.com/nl/nl/p/iris-ohyama-top-entry-kattenbak-tecl-20-kunststof-grijs-wit-met-schepje/9300000111244712/",
       "image": "https://media.s-bol.com/RjmPRoxMxqjV/08ElqNV/550x482.jpg",
       "ph": {
@@ -429,19 +437,20 @@
         "2026-12-21": 24.99,
         "2026-12-22": 24.99,
         "2026-12-23": 24.99,
-        "2026-12-24": 24.99
+        "2026-12-24": 24.99,
+        "2026-12-25": 24.99
       },
       "low_price": 24.99,
       "ph_ean": "8716382197703",
-      "levering": "Uiterlijk 30 december in huis",
-      "levering_check": "2026-12-24",
+      "levering": "Uiterlijk 31 december in huis",
+      "levering_check": "2026-12-25",
       "rating": 4.0,
-      "synced": "2026-12-24"
+      "synced": "2026-12-25"
     },
     {
       "brand": "Savic",
       "name": "Iriz open kattenbak grijs",
-      "price": 15.49,
+      "price": 14.5,
       "score": 8.0,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -474,16 +483,17 @@
         "2026-12-21": 14.5,
         "2026-12-22": 14.5,
         "2026-12-23": 15.49,
-        "2026-12-24": 15.49
+        "2026-12-24": 15.49,
+        "2026-12-25": 14.5
       },
       "low_price": 14.5,
       "ph_ean": "5411388026417",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24",
+      "levering_check": "2026-12-25",
       "rating": 4.5,
-      "synced": "2026-12-24",
-      "prev_price": 14.5,
-      "prev_date": "2026-12-22"
+      "synced": "2026-12-25",
+      "prev_price": 15.49,
+      "prev_date": "2026-12-24"
     }
   ],
   "guide": [

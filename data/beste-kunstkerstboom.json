@@ -78,11 +78,11 @@
       "low_price": 132.05,
       "ph_ean": "8717591888970",
       "rating": 5.0,
-      "synced": "2026-12-24",
+      "synced": "2026-12-25",
       "prev_price": 159.0,
       "prev_date": "2026-12-10",
       "levering": "",
-      "levering_check": "2026-12-24"
+      "levering_check": "2026-12-25"
     },
     {
       "brand": "Triumph Tree",
@@ -129,14 +129,15 @@
         "2026-12-21": 67.95,
         "2026-12-22": 66.95,
         "2026-12-23": 66.95,
-        "2026-12-24": 66.95
+        "2026-12-24": 66.95,
+        "2026-12-25": 66.95
       },
       "low_price": 66.95,
       "ph_ean": "8718861510638",
       "rating": 3.7,
-      "synced": "2026-12-24",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-24",
+      "synced": "2026-12-25",
+      "levering": "Uiterlijk 31 december in huis",
+      "levering_check": "2026-12-25",
       "prev_price": 67.95,
       "prev_date": "2026-12-21"
     },
@@ -183,9 +184,9 @@
       "low_price": 144.99,
       "ph_ean": "8720362940777",
       "levering": "",
-      "levering_check": "2026-12-24",
+      "levering_check": "2026-12-25",
       "rating": 4.8,
-      "synced": "2026-12-24"
+      "synced": "2026-12-25"
     },
     {
       "brand": "Royal Christmas",
@@ -225,9 +226,9 @@
       "low_price": 189.05,
       "ph_ean": "8717591890157",
       "levering": "",
-      "levering_check": "2026-12-24",
+      "levering_check": "2026-12-25",
       "rating": 5.0,
-      "synced": "2026-12-24"
+      "synced": "2026-12-25"
     },
     {
       "brand": "Everlands",
@@ -269,14 +270,15 @@
         "2026-12-21": 132.49,
         "2026-12-22": 132.49,
         "2026-12-23": 134.95,
-        "2026-12-24": 134.95
+        "2026-12-24": 134.95,
+        "2026-12-25": 134.95
       },
       "low_price": 132.49,
       "ph_ean": "8720093398519",
-      "levering": "6 dagen",
-      "levering_check": "2026-12-24",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2026-12-25",
       "rating": 5.0,
-      "synced": "2026-12-24",
+      "synced": "2026-12-25",
       "prev_price": 132.49,
       "prev_date": "2026-12-22"
     },
@@ -359,16 +361,17 @@
         "2026-12-21": 89.0,
         "2026-12-22": 89.0,
         "2026-12-23": 89.0,
-        "2026-12-24": 89.0
+        "2026-12-24": 89.0,
+        "2026-12-25": 89.0
       },
       "low_price": 79.99,
-      "synced": "2026-12-24",
+      "synced": "2026-12-25",
       "prev_price": 79.99,
       "prev_date": "2026-12-08",
       "ph_ean": "8717931854375",
       "rating": 4.5,
-      "levering": "6 dagen",
-      "levering_check": "2026-12-24"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2026-12-25"
     },
     {
       "brand": "Black Box Trees",
@@ -409,19 +412,20 @@
         "2026-12-21": 46.98,
         "2026-12-22": 46.98,
         "2026-12-23": 46.98,
-        "2026-12-24": 46.98
+        "2026-12-24": 46.98,
+        "2026-12-25": 46.98
       },
       "low_price": 46.98,
       "ph_ean": "8720967840328",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-25",
       "rating": 4.5,
-      "synced": "2026-12-24"
+      "synced": "2026-12-25"
     },
     {
       "brand": "Triumph Tree",
       "name": "Slim Forest Frosted 215 x 117 cm",
-      "price": 174.49,
+      "price": 119.99,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -456,19 +460,23 @@
         "2026-12-19": 174.49,
         "2026-12-20": 174.49,
         "2026-12-21": 174.49,
-        "2026-12-22": 174.49
+        "2026-12-22": 174.49,
+        "2026-12-24": 174.49,
+        "2026-12-25": 119.99
       },
-      "low_price": 174.49,
+      "low_price": 119.99,
       "ph_ean": "8712799685239",
-      "levering": "",
-      "levering_check": "2026-12-24",
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-25",
       "rating": 5.0,
-      "synced": "2026-12-24"
+      "synced": "2026-12-25",
+      "prev_price": 174.49,
+      "prev_date": "2026-12-24"
     },
     {
       "brand": "Everlands",
       "name": "Pencil Pine besneeuwd 240 cm",
-      "price": 65.97,
+      "price": 69.99,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 4,9 van 5",
@@ -543,16 +551,17 @@
         "2026-12-21": 69.99,
         "2026-12-22": 63.96,
         "2026-12-23": 69.99,
-        "2026-12-24": 65.97
+        "2026-12-24": 65.97,
+        "2026-12-25": 69.99
       },
       "low_price": 50.99,
-      "synced": "2026-12-24",
+      "synced": "2026-12-25",
       "ph_ean": "8718533661408",
       "rating": 4.9,
-      "prev_price": 69.99,
-      "prev_date": "2026-12-23",
-      "levering": "1 - 2 weken",
-      "levering_check": "2026-12-24"
+      "prev_price": 65.97,
+      "prev_date": "2026-12-24",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-25"
     },
     {
       "brand": "Triumph Tree",
@@ -599,16 +608,17 @@
         "2026-12-21": 206.1,
         "2026-12-22": 206.1,
         "2026-12-23": 128.99,
-        "2026-12-24": 128.99
+        "2026-12-24": 128.99,
+        "2026-12-25": 128.99
       },
       "low_price": 82.95,
       "ph_ean": "8712799685918",
       "rating": 4.3,
-      "synced": "2026-12-24",
+      "synced": "2026-12-25",
       "prev_price": 206.1,
       "prev_date": "2026-12-22",
-      "levering": "Uiterlijk 4 januari in huis",
-      "levering_check": "2026-12-24"
+      "levering": "Uiterlijk 5 januari in huis",
+      "levering_check": "2026-12-25"
     }
   ],
   "guide": [

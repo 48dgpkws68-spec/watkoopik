@@ -96,21 +96,22 @@
         "2026-12-21": 128.99,
         "2026-12-22": 120.87,
         "2026-12-23": 137.0,
-        "2026-12-24": 128.99
+        "2026-12-24": 128.99,
+        "2026-12-25": 128.99
       },
       "low_price": 120.87,
-      "synced": "2026-12-24",
+      "synced": "2026-12-25",
       "prev_price": 137.0,
       "prev_date": "2026-12-23",
       "ph_ean": "0622356320450",
       "rating": 4.7,
-      "levering": "6 dagen",
-      "levering_check": "2026-12-24"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-25"
     },
     {
       "brand": "Philips",
       "name": "1000 Series Airfryer NA120/00 4,2 l",
-      "price": 84.99,
+      "price": 91.0,
       "score": 8.9,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,6 van 5",
@@ -166,15 +167,16 @@
         "2026-12-21": 74.8,
         "2026-12-22": 91.0,
         "2026-12-23": 91.0,
-        "2026-12-24": 84.99
+        "2026-12-24": 84.99,
+        "2026-12-25": 91.0
       },
       "low_price": 65.95,
       "ph_ean": "8720389033827",
-      "synced": "2026-12-24",
-      "prev_price": 91.0,
-      "prev_date": "2026-12-23",
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-24"
+      "synced": "2026-12-25",
+      "prev_price": 84.99,
+      "prev_date": "2026-12-24",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-25"
     },
     {
       "brand": "SMEG",
@@ -206,7 +208,6 @@
       "url": "https://www.bol.com/nl/nl/p/smeg-klf03creu-waterkoker-creme-1-7l/9200000080511882/",
       "image": "https://media.s-bol.com/OjvZzPXLvyMQ/68A1ZDn/550x684.jpg",
       "ph": {
-        "2026-10-25": 128.25,
         "2026-10-26": 128.81,
         "2026-10-27": 128.81,
         "2026-10-28": 128.81,
@@ -264,22 +265,23 @@
         "2026-12-21": 115.34,
         "2026-12-22": 139.0,
         "2026-12-23": 139.0,
-        "2026-12-24": 139.0
+        "2026-12-24": 139.0,
+        "2026-12-25": 139.0
       },
       "low_price": 114.83,
-      "synced": "2026-12-24",
+      "synced": "2026-12-25",
       "reviews": "bol-score 4,4 van 5",
       "prev_price": 115.34,
       "prev_date": "2026-12-21",
       "ph_ean": "8017709227852",
       "rating": 4.4,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24"
+      "levering_check": "2026-12-25"
     },
     {
       "brand": "Krups",
       "name": "Nespresso Essenza Mini XN1101 (wit)",
-      "price": 74.99,
+      "price": 86.0,
       "score": 8.8,
       "label": null,
       "oneliner": "Kleinste Nespresso, zet in een halve minuut espresso.",
@@ -347,15 +349,16 @@
         "2026-12-21": 74.99,
         "2026-12-22": 74.99,
         "2026-12-23": 74.99,
-        "2026-12-24": 74.99
+        "2026-12-24": 74.99,
+        "2026-12-25": 86.0
       },
       "low_price": 74.99,
-      "synced": "2026-12-24",
-      "prev_price": 85.99,
-      "prev_date": "2026-12-19",
+      "synced": "2026-12-25",
+      "prev_price": 74.99,
+      "prev_date": "2026-12-24",
       "rating": 4.6,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24"
+      "levering_check": "2026-12-25"
     },
     {
       "brand": "MEATER",
@@ -418,17 +421,18 @@
         "2026-12-21": 99.0,
         "2026-12-22": 99.0,
         "2026-12-23": 99.0,
-        "2026-12-24": 99.0
+        "2026-12-24": 99.0,
+        "2026-12-25": 99.0
       },
       "low_price": 99.0,
-      "synced": "2026-12-24",
-      "levering": "Op voorraad. Voor 12:00 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24"
+      "synced": "2026-12-25",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-25"
     },
     {
       "brand": "Braun",
       "name": "MultiQuick 5 Pro MQ55.254M",
-      "price": 54.99,
+      "price": 62.65,
       "score": 8.7,
       "label": null,
       "oneliner": "Krachtige staafmixer met hakmolen en 25 snelheden.",
@@ -455,7 +459,6 @@
       "url": "https://www.bol.com/nl/nl/p/braun-multiquick-5-pro-mq55-254m-staafmixer/9300000178745266/",
       "image": "https://media.s-bol.com/q012lm8jErP2/M8OmBq3/550x455.jpg",
       "ph": {
-        "2026-10-25": 63.99,
         "2026-10-26": 63.99,
         "2026-10-27": 63.99,
         "2026-10-28": 63.99,
@@ -513,17 +516,18 @@
         "2026-12-21": 54.99,
         "2026-12-22": 54.99,
         "2026-12-23": 54.99,
-        "2026-12-24": 54.99
+        "2026-12-24": 54.99,
+        "2026-12-25": 62.65
       },
       "low_price": 54.99,
-      "synced": "2026-12-24",
+      "synced": "2026-12-25",
       "reviews": "bol-score 4,7 van 5",
       "ph_ean": "8021098003980",
       "rating": 4.7,
-      "prev_price": 67.99,
-      "prev_date": "2026-12-06",
+      "prev_price": 54.99,
+      "prev_date": "2026-12-24",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24"
+      "levering_check": "2026-12-25"
     },
     {
       "brand": "Ninja",
@@ -610,14 +614,14 @@
         "2026-12-16": 83.99
       },
       "low_price": 64.99,
-      "synced": "2026-12-24",
+      "synced": "2026-12-25",
       "reviews": "bol-score 4,6 van 5",
       "prev_price": 74.99,
       "prev_date": "2026-12-13",
       "ph_ean": "0622356239769",
       "rating": 4.6,
       "levering": "",
-      "levering_check": "2026-12-24"
+      "levering_check": "2026-12-25"
     },
     {
       "brand": "ProfiCook",
@@ -649,7 +653,6 @@
       "url": "https://www.bol.com/nl/nl/p/proficook-sv-1112-sous-vide-koker/9200000065244157/",
       "image": "https://media.s-bol.com/8ZgjgqEol39g/Wno5wGJ/550x391.jpg",
       "ph": {
-        "2026-10-25": 79.95,
         "2026-10-26": 79.95,
         "2026-10-27": 79.95,
         "2026-10-28": 79.95,
@@ -707,22 +710,23 @@
         "2026-12-21": 82.95,
         "2026-12-22": 79.95,
         "2026-12-23": 79.95,
-        "2026-12-24": 79.95
+        "2026-12-24": 79.95,
+        "2026-12-25": 79.95
       },
       "low_price": 72.0,
-      "synced": "2026-12-24",
+      "synced": "2026-12-25",
       "reviews": "bol-score 4,8 van 5",
       "ph_ean": "4006160111224",
       "prev_price": 82.95,
       "prev_date": "2026-12-21",
       "rating": 4.8,
-      "levering": "6 dagen",
-      "levering_check": "2026-12-24"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-25"
     },
     {
       "brand": "KitchenAid",
       "name": "Artisan handmixer 5KHM9212EER",
-      "price": 111.59,
+      "price": 130.5,
       "score": 8.4,
       "label": null,
       "oneliner": "Stijlvolle handmixer met negen snelheden.",
@@ -750,19 +754,22 @@
       "url": "https://www.bol.com/nl/nl/p/kitchenaid-artisan-5khm9212eer-handmixer-85-w-keizer-rood-9-snelheden/9300000260287682/",
       "image": "https://media.s-bol.com/xDnEWpVpljpl/MQ1OnjA/550x818.jpg",
       "ph": {
-        "2026-12-24": 111.59
+        "2026-12-24": 111.59,
+        "2026-12-25": 130.5
       },
       "low_price": 111.59,
       "ph_ean": "5413184911539",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24",
+      "levering_check": "2026-12-25",
       "rating": 3.6,
-      "synced": "2026-12-24"
+      "synced": "2026-12-25",
+      "prev_price": 111.59,
+      "prev_date": "2026-12-24"
     },
     {
       "brand": "Philips",
       "name": "Baristina melkopschuimer BAR311/60 zwart",
-      "price": 83.99,
+      "price": 83.0,
       "score": 8.2,
       "label": null,
       "oneliner": "Compacte melkopschuimer voor warm en koud schuim.",
@@ -785,7 +792,7 @@
       "ideal": "Wie thuis cappuccino, latte of ijskoffie wil maken.",
       "text": "Een melkopschuimer maakt van gewone koffie iets bijzonders en daarom is het een fijn klein cadeau. De Philips Baristina BAR311/60 hoort bij de Baristina-lijn van Philips, maar werkt los van elke koffiemachine. Hij maakt warm schuim voor een cappuccino of latte en koud schuim voor ijskoffie. Dat lukt volgens Philips ook met plantaardige melk zoals amandel- of sojamelk. Het opschuimen duurt minder dan 130 seconden.\n\nDe binnenkant heeft een antikleeflaag en de garde, het deksel en de meegeleverde lepel mogen in de vaatwasser. De capaciteit is 120 milliliter, genoeg voor ongeveer twee kopjes. Temperatuur instellen kan niet. Het zwarte apparaat is 11,2 cm breed en 19,5 cm hoog, dus hij neemt weinig plek in op het aanrecht. Philips geeft 2 jaar garantie. Bij bol kost hij 79 euro en staat hij op een 4,3 van 5. Omdat hij met elke koffiemachine werkt, hoef je niet te weten welk apparaat de ontvanger heeft.",
       "ean": "8720389035647",
-      "reviews": "bol-score 4,3 van 5",
+      "reviews": "bol-score 4,4 van 5",
       "bol_title": "Philips Baristina Melkopschuimer BAR311/60 - Zwart",
       "url": "https://www.bol.com/nl/nl/p/philips-baristina-melkopschuimer-bar311-60-zwart/9300000186181908/",
       "image": "https://media.s-bol.com/Vz75A8ryD0LB/31O4MVA/550x803.jpg",
@@ -802,16 +809,17 @@
         "2026-12-21": 81.99,
         "2026-12-22": 81.99,
         "2026-12-23": 80.71,
-        "2026-12-24": 83.99
+        "2026-12-24": 83.99,
+        "2026-12-25": 83.0
       },
       "low_price": 79.0,
       "ph_ean": "8720389035647",
-      "rating": 4.3,
-      "synced": "2026-12-24",
+      "rating": 4.4,
+      "synced": "2026-12-25",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24",
-      "prev_price": 80.71,
-      "prev_date": "2026-12-23"
+      "levering_check": "2026-12-25",
+      "prev_price": 83.99,
+      "prev_date": "2026-12-24"
     }
   ],
   "guide": [
