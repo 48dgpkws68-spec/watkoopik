@@ -464,7 +464,7 @@ def kort_antwoord(g, ps):
 def chk_html(p, g, short=False):
     d = chk_date(p, g)
     if short: d = " ".join(d.split()[:2])[:6].rstrip()
-    return '<small class="chk">%s %s</small>' % ("bij bol, gecontroleerd" if short else "Prijs bij bol gecontroleerd op", e(d))
+    return '<small class="chk">%s %s</small>' % ("bij bol," if short else "Prijs bij bol gecontroleerd op", e(d))
 
 # ---------- bezorgbelofte van bol (winstplan punt 6, 11 dec 2026) ----------
 # tools/bol_sync.py bewaart offer.deliveryDescription (levering) en de checkdatum (levering_check). Alleen echte bol-tekst:

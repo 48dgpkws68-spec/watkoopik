@@ -15,6 +15,9 @@ for f in sorted(glob.glob(os.path.join(ROOT, "data", "beste-*.json"))):
     except Exception: pass
 # N51 (24 nov 2026): tv-deals is googlebot-noindex en staat niet in de sitemap, wel bij Bing melden
 if "https://watkoopik.nl/aanbiedingen/tv-deals.html" not in urls: urls.append("https://watkoopik.nl/aanbiedingen/tv-deals.html")
+# E69 (25 dec 2026): gidsen die alleen voor Google verborgen zijn (_src/kernset.json) staan in sitemap-bing.xml, ook die melden
+_b = os.path.join(ROOT, "sitemap-bing.xml")
+if os.path.exists(_b): urls += [u for u in re.findall(r"<loc>([^<]+)</loc>", open(_b).read()) if u not in urls]
 body = json.dumps({"host": "watkoopik.nl", "key": KEY, "keyLocation": "https://watkoopik.nl/%s.txt" % KEY, "urlList": urls}).encode()
 req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body, headers={"Content-Type": "application/json; charset=utf-8"})
 try:
