@@ -21,7 +21,7 @@
   "reviews_total": "",
   "meta_title": "Beste smartphone onder 500 euro 2026: 10 telefoons vergeleken",
   "meta_desc": "De beste smartphone onder 500 euro van 2026 is de {top}. Tien telefoons van 350 tot 485 euro vergeleken op scherm, chip, accu, camera, updates en dagprijs bij bol.",
-  "intro": "Kies een smartphone onder 500 euro als je hem vijf jaar of langer wilt gebruiken: Samsung en Google geven in deze klasse zeven jaar updates. Wil je kunnen inzoomen, kies dan een toestel met een telelens met 3x optische zoom, zoals de Samsung Galaxy S24 FE. Speel je zware games, dan zijn de OnePlus Nord 6 met 7.500 mAh en de POCO X8 Pro met 512 GB opslag het snelst. Wij vergeleken de toestellen die nu bij bol te koop zijn op scherm, chip, accu, camera en updates. Alle tien kosten tussen 349 en 485 euro.",
+  "intro": "Kies een smartphone onder 500 euro als je hem vijf jaar of langer wilt gebruiken: Samsung en Google geven in deze klasse zeven jaar updates. Wil je kunnen inzoomen, kies dan een toestel met een telelens met 3x optische zoom, zoals de Samsung Galaxy S24 FE. Speel je zware games, dan zijn de OnePlus Nord 6 met 7.500 mAh en de POCO X8 Pro met 100 watt laden het snelst. Wij vergeleken de toestellen die nu bij bol te koop zijn op scherm, chip, accu, camera en updates. Alle tien kosten tussen 349 en 485 euro.",
   "verdict": "De Google Pixel 10a is de beste smartphone onder 500 euro: zeven jaar updates, een accu van 5.100 mAh en de beeldverwerking van Google voor 454 euro. De beste prijs-kwaliteit is de Samsung Galaxy A57 5G met 128 GB opslag voor 419 euro: licht, waterdicht volgens IP68 en met een camera met OIS. Wil je inzoomen, dan is de Samsung Galaxy S24 FE de premium keuze met een telelens met 3x optische zoom voor rond 470 euro. Voor de langste accuduur kies je de OnePlus Nord 6.",
   "rel": [
     "beste-smartphone-onder-400-euro",
@@ -89,21 +89,22 @@
         "2026-12-22": 454.0,
         "2026-12-23": 454.0,
         "2026-12-24": 440.99,
-        "2026-12-25": 454.0
+        "2026-12-25": 454.0,
+        "2026-12-26": 454.0
       },
       "low_price": 419.0,
       "ph_ean": "0840353949737",
       "rating": 4.6,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "prev_price": 440.99,
       "prev_date": "2026-12-24",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "OnePlus",
       "name": "Nord 6 5G 8/256GB",
-      "price": 509.0,
+      "price": 505.0,
       "score": 9.1,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -159,16 +160,17 @@
         "2026-12-22": 489.0,
         "2026-12-23": 499.0,
         "2026-12-24": 499.0,
-        "2026-12-25": 509.0
+        "2026-12-25": 509.0,
+        "2026-12-26": 505.0
       },
       "low_price": 453.0,
       "ph_ean": "6921815631422",
       "rating": 4.7,
-      "synced": "2026-12-25",
-      "prev_price": 499.0,
-      "prev_date": "2026-12-24",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-25"
+      "synced": "2026-12-26",
+      "prev_price": 509.0,
+      "prev_date": "2026-12-25",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "Samsung",
@@ -205,14 +207,15 @@
       "ph": {
         "2026-12-23": 409.0,
         "2026-12-24": 409.0,
-        "2026-12-25": 409.0
+        "2026-12-25": 409.0,
+        "2026-12-26": 409.0
       },
       "low_price": 409.0,
       "ph_ean": "8806099035211",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25",
+      "levering_check": "2026-12-26",
       "rating": 4.8,
-      "synced": "2026-12-25"
+      "synced": "2026-12-26"
     },
     {
       "brand": "Samsung",
@@ -260,34 +263,35 @@
         "2026-12-22": 378.0,
         "2026-12-23": 395.0,
         "2026-12-24": 395.0,
-        "2026-12-25": 395.0
+        "2026-12-25": 395.0,
+        "2026-12-26": 395.0
       },
       "low_price": 378.0,
       "ph_ean": "8806099028305",
       "rating": 4.7,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "prev_price": 378.0,
       "prev_date": "2026-12-22",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "POCO",
-      "name": "X8 Pro 5G 8/512GB",
-      "price": 479.99,
+      "name": "X8 Pro 5G 8/256GB Groen",
+      "price": 389.0,
       "score": 8.8,
       "label": null,
-      "reviews": "bol-score 4,7 van 5",
-      "oneliner": "Snelle Dimensity-chip, 512 GB opslag en 100 watt laden.",
+      "reviews": "bol-score 5,0 van 5",
+      "oneliner": "Snelle Dimensity-chip, 256 GB opslag en 100 watt laden.",
       "specs": {
         "Scherm": "6,59 inch AMOLED, 1.5K, 120 Hz",
-        "Chip en geheugen": "Dimensity 8500-Ultra, 8 GB / 512 GB",
+        "Chip en geheugen": "Dimensity 8500-Ultra, 8 GB / 256 GB",
         "Accu": "6.500 mAh, 100 W",
         "Hoofdcamera": "50 MP",
         "Updates": "Minimaal 36 maanden (bol)"
       },
       "pros": [
-        "512 GB opslag",
+        "256 GB opslag voor ruim 100 euro minder dan de 512 GB-versie",
         "Dimensity 8500-Ultra voor zware games",
         "Accu van 6.500 mAh met 100 watt laden",
         "IP68 stof- en waterdicht"
@@ -297,40 +301,21 @@
         "Updatetermijn korter dan bij Samsung en Google",
         "Beeldstabilisatie staat tegenstrijdig vermeld bij bol"
       ],
-      "ideal": "Wie snelheid en veel opslag wil voor minder dan 500 euro.",
-      "text": "De POCO X8 Pro kost bij bol 479,99 euro in de uitvoering met 8 GB werkgeheugen en 512 GB opslag. Bol noemt levering uiterlijk 8 december. De Dimensity 8500-Ultra is een chip die Xiaomi zelf in de vlaggenschipklasse plaatst. Met 512 GB opslag is dit een telefoon voor games en voor wie veel video's en foto's lokaal bewaart. Het AMOLED-scherm van 6,59 inch heeft een 1.5K-resolutie en 120 Hz.\n\nDe accu van 6.500 mAh laadt met maximaal 100 watt. De behuizing is stof- en waterdicht volgens IP68. De camera is eenvoudiger: een hoofdcamera van 50 megapixel en een selfiecamera van 20 megapixel. Bol noemt minimaal 36 maanden updates, korter dan bij Samsung en Google. Kopers op bol geven hem een 4,7 van 5. De POCO F8 Pro stond hier eerder, maar kost bij bol nu meer dan 500 euro.",
-      "ean": "6932554412470",
-      "bol_title": "Xiaomi POCO X8 Pro - 8 GB RAM - 512 GB - Zwart - Flagship Dimensity 8500-Ultra - 6500mAh batterij met 100W HyperCharge - 1.5K 120Hz ultra-helder AMOLED display",
-      "url": "https://www.bol.com/nl/nl/p/xiaomi-poco-x8-pro-8gb-512gb-zwart-6500mah-100w-hypercharge-dimensity-8500-ultra-ip68-120hz-amoled/9300000266610823/",
-      "image": "https://media.s-bol.com/VBVy9O6NkMBv/N9BE2op/550x655.jpg",
+      "ideal": "Wie veel snelheid wil voor minder dan 400 euro.",
+      "text": "De POCO X8 Pro kost bij bol 389 euro in de groene uitvoering met 8 GB werkgeheugen en 256 GB opslag. De Dimensity 8500-Ultra is een chip die Xiaomi zelf in de vlaggenschipklasse plaatst. Met 256 GB opslag is er genoeg ruimte voor games, video's en foto's. Het AMOLED-scherm van 6,59 inch heeft een 1.5K-resolutie en 120 Hz.\n\nDe accu van 6.500 mAh laadt met maximaal 100 watt. De behuizing is stof- en waterdicht volgens IP68. De camera is eenvoudiger: een hoofdcamera van 50 megapixel en een selfiecamera van 20 megapixel. Bol noemt minimaal 36 maanden updates, korter dan bij Samsung en Google. Kopers op bol geven hem een 4,7 van 5. De POCO F8 Pro stond hier eerder, maar kost bij bol nu meer dan 500 euro.",
+      "ean": "6932554492489",
+      "bol_title": "Xiaomi POCO X8 Pro - 8 GB RAM - 256 GB - Groen - Flagship Dimensity 8500-Ultra - 6500mAh batterij met 100W HyperCharge - 1.5K 120Hz ultra-helder AMOLED display",
+      "url": "https://www.bol.com/nl/nl/p/xiaomi-poco-x8-pro-8gb-256gb-groen/9300000269480605/",
+      "image": "https://media.s-bol.com/D5V7Ak50mxRK/L8zY2lr/550x655.jpg",
       "ph": {
-        "2026-12-03": 479.99,
-        "2026-12-04": 479.99,
-        "2026-12-05": 479.99,
-        "2026-12-06": 479.99,
-        "2026-12-07": 479.99,
-        "2026-12-08": 479.99,
-        "2026-12-09": 479.99,
-        "2026-12-10": 479.99,
-        "2026-12-11": 479.99,
-        "2026-12-12": 479.99,
-        "2026-12-13": 479.99,
-        "2026-12-14": 479.99,
-        "2026-12-15": 479.99,
-        "2026-12-16": 479.99,
-        "2026-12-18": 479.99,
-        "2026-12-19": 479.99,
-        "2026-12-20": 479.99,
-        "2026-12-21": 479.99,
-        "2026-12-22": 479.99,
-        "2026-12-23": 479.99
+        "2026-12-26": 389.0
       },
-      "low_price": 479.99,
-      "ph_ean": "6932554412470",
-      "rating": 4.7,
-      "synced": "2026-12-25",
-      "levering": "",
-      "levering_check": "2026-12-25"
+      "low_price": 389.0,
+      "ph_ean": "6932554492489",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-26",
+      "rating": 5.0,
+      "synced": "2026-12-26"
     },
     {
       "brand": "OnePlus",
@@ -373,14 +358,15 @@
         "2026-12-22": 439.0,
         "2026-12-23": 439.0,
         "2026-12-24": 439.0,
-        "2026-12-25": 439.0
+        "2026-12-25": 439.0,
+        "2026-12-26": 439.0
       },
       "low_price": 439.0,
       "ph_ean": "6921815629849",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-25",
+      "levering_check": "2026-12-26",
       "rating": 4.7,
-      "synced": "2026-12-25"
+      "synced": "2026-12-26"
     },
     {
       "brand": "Google",
@@ -441,16 +427,17 @@
         "2026-12-22": 472.0,
         "2026-12-23": 384.9,
         "2026-12-24": 384.9,
-        "2026-12-25": 384.9
+        "2026-12-25": 384.9,
+        "2026-12-26": 384.9
       },
       "low_price": 384.0,
       "ph_ean": "0840353919808",
       "rating": 4.3,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "prev_price": 472.0,
       "prev_date": "2026-12-22",
-      "levering": "Uiterlijk 6 januari in huis",
-      "levering_check": "2026-12-25"
+      "levering": "Uiterlijk 7 januari in huis",
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "Motorola",
@@ -511,16 +498,17 @@
         "2026-12-22": 475.0,
         "2026-12-23": 475.0,
         "2026-12-24": 475.0,
-        "2026-12-25": 475.0
+        "2026-12-25": 475.0,
+        "2026-12-26": 475.0
       },
       "low_price": 410.19,
       "ph_ean": "0840493608020",
       "rating": 5.0,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "prev_price": 431.5,
       "prev_date": "2026-12-21",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "Samsung",
@@ -563,14 +551,15 @@
         "2026-12-22": 469.99,
         "2026-12-23": 469.99,
         "2026-12-24": 469.99,
-        "2026-12-25": 469.99
+        "2026-12-25": 469.99,
+        "2026-12-26": 469.99
       },
       "low_price": 469.99,
       "ph_ean": "8806095726311",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-25",
+      "levering_check": "2026-12-26",
       "rating": 4.7,
-      "synced": "2026-12-25"
+      "synced": "2026-12-26"
     },
     {
       "brand": "Google",
@@ -626,14 +615,15 @@
         "2026-12-22": 349.9,
         "2026-12-23": 349.9,
         "2026-12-24": 349.9,
-        "2026-12-25": 349.9
+        "2026-12-25": 349.9,
+        "2026-12-26": 349.9
       },
       "low_price": 349.0,
       "ph_ean": "0840353922372",
       "rating": 4.3,
-      "synced": "2026-12-25",
-      "levering": "Uiterlijk 6 januari in huis",
-      "levering_check": "2026-12-25",
+      "synced": "2026-12-26",
+      "levering": "Uiterlijk 7 januari in huis",
+      "levering_check": "2026-12-26",
       "prev_price": 359.9,
       "prev_date": "2026-12-19"
     }
@@ -726,6 +716,12 @@
       "uit": "Fairphone (Gen. 6) 8/256GB",
       "in": "Google Pixel 9a 128GB",
       "waarom": "kwam boven de prijsgrens van deze gids"
+    },
+    {
+      "d": "2026-12-26",
+      "uit": "POCO X8 Pro 5G 8/512GB",
+      "in": "POCO X8 Pro 5G 8/256GB Groen",
+      "waarom": "512 GB niet meer leverbaar bij bol, 256 GB in groen wel"
     }
   ]
 }

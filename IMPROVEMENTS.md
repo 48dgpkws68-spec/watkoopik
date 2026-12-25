@@ -856,3 +856,12 @@ Elke avond kiest de verbeterronde 1 tot 3 verbeteringen op basis van Umami, Sear
 - Social: niet gecontroleerd deze ronde.
 - Idee voor later: Prijsgrens 14 nalopen (roeitrainer-onder-300 nr. 3 en 5, oliegevulde-radiator nr. 1, smartphone-onder-300 nr. 8); 9 reviewclaims met de hand.
 - Voor Nick: niets.
+
+## 2026-12-25 (avond)
+- Signalen: Umami en Search Console niet opgehaald (lokaal gewerkt, geen browser); bol-cijfers: niet automatisch beschikbaar.
+- Signalen: voorraad --nu 4456 EAN's, 178 niet leverbaar; Prijsgrens 22 naar 20, Reviewclaims 35 naar 10. Build OK (586 gidsen, 5839 producten), linkcontrole OK.
+- Gedaan: beste-roeitrainer-onder-300-euro: Fithlon Mag Row (nu 599) en MERACH waterroeier (nu 349,99) vervangen door Mytrox magnetisch (164,99, bol 4,7) en Luxari (84,95, bol 4,4); verdict, gidstekst en wissels mee. Verwacht: kloppende goede-voornemensgids met bedrag in de titel.
+- Gedaan: claim_check --fix en kies_prijs --fix (6 haakjesprijzen).
+- Social: niet gecontroleerd deze ronde.
+- Idee voor later: Prijsgrens 20 (oliegevulde-radiator nr. 1, laptop-onder-1000 nr. 7, smartphone-onder-300 nr. 8, daglichtlamp-onder-50 nr. 3); 10 reviewclaims met de hand.
+- Voor Nick: niets.
