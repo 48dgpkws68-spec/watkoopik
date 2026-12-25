@@ -469,6 +469,17 @@ def kort_a(p, g, naam):
     wn, wurl = winkel(p)
     return '<a href="%s" style="color:inherit;text-decoration:underline;text-underline-offset:2px" rel="sponsored nofollow noopener" target="_blank" data-umami-event="%s-klik" data-umami-event-gids="%s" data-umami-event-product="%s" data-umami-event-positie="%s" data-umami-event-plek="kort" data-umami-event-tekst="naam">%s</a>' % (
         e(wurl), wn.lower(), g["slug"], e("%s %s" % (p["brand"], p["name"])), p.get("rank", ""), naam)
+# 25 dec 2026: prijzen bewegen elke dag. In een gids "onder N euro" staat eerlijk bij een product dat nu duurder is dan N: "nu boven € N".
+# Is de nummer 1 te duur, dan noemt het korte antwoord meteen de beste keuze die nu wel binnen het budget past. Marge 2 procent (299 of 305 telt als 300).
+def budget_van(g):
+    m = re.search(r"onder-(\d+)-euro", g["slug"])
+    return int(m.group(1)) if m else None
+def te_duur(p, g):
+    b = budget_van(g)
+    return bool(b and p.get("price") and p["price"] > b * 1.02)
+def boven_budget(p, g):
+    return '<small class="chk" style="color:#b4431f;font-weight:600">nu boven %s</small>' % eur(budget_van(g)) if te_duur(p, g) else ""
+
 def kort_antwoord(g, ps):
     """23 nov 2026 (ChatGPT-plan): het antwoord in de eerste 200 tekens onder de H1: nr. 1, beste prijs-kwaliteit en goedkoopste, met prijs en controledatum."""
     ok = [p for p in ps if p.get("price")]
@@ -481,6 +492,11 @@ def kort_antwoord(g, ps):
     if bij_bol(top): s = "Kort antwoord (prijzen gecontroleerd op %s): de beste keuze is de <b>%s</b> voor %s bij bol." % (e(d), kort_a(top, g, e(nm(top))), eur(top["price"]))
     else: s = "Kort antwoord (gecontroleerd op %s): de beste keuze is de <b>%s</b>. Bij bol is dit model nu niet leverbaar, de laatste prijs daar was %s." % (e(d), kort_a(top, g, e(nm(top))), eur(top["price"]))
     if g.get("kort_reden"): s += " " + e(g["kort_reden"])  # 25 nov 2026 (N54): optionele reden voor nr. 1
+    if te_duur(top, g):
+        past = next((p for p in ok if bij_bol(p) and not te_duur(p, g)), None)
+        s += " Die kost nu meer dan %s." % eur(budget_van(g))
+        if past: s += " Binnen het budget is de <b>%s</b> voor %s nu de beste keuze." % (kort_a(past, g, e(nm(past))), eur(past["price"]))
+    if bv and te_duur(bv, g): bv = None
     if bv and bv is not lo: s += " Beste prijs-kwaliteit: %s %s." % (e(nm(bv)), voor_t(bv))
     if lo is not top: s += " Goedkoopste in deze top %d: %s %s." % (len(ps), kort_a(lo, g, e(nm(lo))), voor_t(lo))
     return '<p class="kort">%s</p>' % s
@@ -490,10 +506,10 @@ def chk_txt(p, g):
     d = meetdag(p)
     return "Laatste prijs bij bol%s, daar nu niet leverbaar" % ((" (%s)" % d) if d else "")
 def chk_html(p, g, short=False):
-    if not bij_bol(p): return '<small class="chk">%s</small>' % (("laatst bij bol" if short else e(chk_txt(p, g))))
+    if not bij_bol(p): return '<small class="chk">%s</small>' % (("laatst bij bol" if short else e(chk_txt(p, g)))) + boven_budget(p, g)
     d = chk_date(p, g)
     if short: d = " ".join(d.split()[:2])[:6].rstrip()
-    return '<small class="chk">%s %s</small>' % ("bij bol," if short else "Prijs bij bol gecontroleerd op", e(d))
+    return '<small class="chk">%s %s</small>' % ("bij bol," if short else "Prijs bij bol gecontroleerd op", e(d)) + boven_budget(p, g)
 
 # ---------- bezorgbelofte van bol (winstplan punt 6, 11 dec 2026) ----------
 # tools/bol_sync.py bewaart offer.deliveryDescription (levering) en de checkdatum (levering_check). Alleen echte bol-tekst:
