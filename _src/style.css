@@ -601,3 +601,5 @@ section .wrap.narrow.rv{background:rgba(18,10,40,.5);border:1px solid var(--line
 /* 25 dec 2026: brede tabel op aanbiedingen/tv-deals schuift binnen de tabel, niet de hele pagina */
 .tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
 @media (max-width:400px){.sec-head{flex-wrap:wrap}}
+/* laptop: score niet meer achter de vaste knopkolom */
+@media (min-width:641px){.tbl-p th,.tbl-p td{padding-left:7px;padding-right:7px}.tbl-p td.bc .btn .arr{display:none}.tbl-p td.bc .btn{padding-left:13px;padding-right:13px}}

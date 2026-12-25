@@ -1413,7 +1413,7 @@ for g in guides:
     keys = list(ps[0]["specs"].keys())[:3]
     rows = "".join('<tr><td><span class="rk%s">%d</span></td><td class="nm"><span class="ti">%s<span>%s<small>%s</small><span class="pm">%s</span></span></span></td>%s<td><b>%s</b>%s</td><td><span class="sc%s">%s</span></td><td class="bc">%s</td></tr>' % (
         " r1" if p["rank"] == 1 else "", p["rank"], ('<img src="%s" alt="" loading="lazy">' % e(p["image"])) if p.get("image") else "", e(p["brand"]), e(p["name"]), eur(p["price"]).replace(" ", "&nbsp;") + ("" if winkel(p)[0] == "bol" else "<i>laatst bij bol</i>"),
-        "".join("<td>%s</td>" % e(str(p["specs"].get(k, "-"))) for k in keys), eur(p["price"]), chk_html(p, g, True), " hi" if p["score"] >= 9 else "", p["score"], shop_a(p, g, "btn btn-buy btn-sm", "tabel")) for p in ps)
+        "".join("<td>%s</td>" % e(str(p["specs"].get(k, "-"))) for k in keys), eur(p["price"]).replace(" ", "&nbsp;"), chk_html(p, g, True), " hi" if p["score"] >= 9 else "", p["score"], shop_a(p, g, "btn btn-buy btn-sm", "tabel")) for p in ps)
     table = '<div class="tbl tbl-p rv"><table><thead><tr><th>#</th><th>Model</th>%s<th>Prijs</th><th>Score</th><th class="bc"><span class="sr">Kopen</span></th></tr></thead><tbody>%s</tbody></table></div><p class="muted tbl-bron">Prijzen gemeten bij bol. Bij een andere winkel kan de prijs anders zijn.</p>' % ("".join("<th>%s</th>" % e(k) for k in keys), rows)
     cards = "".join('''<article class="pr-card%s rv" id="p%d"><div class="pr-head"><div class="pr-img"><span class="n">%d</span>%s</div><div>%s<h2>%s %s</h2>
 <div class="pr-meta"><span class="price">%s</span><span>%s <b>%s</b>/10</span>%s</div>%s<div class="specs">%s</div></div></div>
