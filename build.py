@@ -1726,6 +1726,16 @@ def prijs_kort(p, g, h, nm):
     else: s += " Dat is %s %s het gemiddelde van onze metingen sinds %s; %s." % (eur(round(abs(p["price"] - h["avg"]), 2)), "onder" if h["rel"] < 0 else "boven", e(nldate(h["first"])), laag)
     s += ' Hij staat op nr. %d in onze <a href="../%s#p%d" data-umami-event="prijskort-gids">%s</a>.' % (p["rank"], g["url"], p["rank"], e(g["title"].lower().replace("de 10 beste", "top 10 van de beste")))
     return '<p class="kort">%s</p>' % s
+# 25 dec 2026 (miljoenplan, opdracht 4): geen Amazon-links op de pagina's onder /prijs/. Amazon staat prijsverloop naast zijn partnerlinks niet toe.
+# Levert bol niet en heeft Coolblue het model ook niet, dan gaat de knop naar onze gids met de andere modellen.
+# Terugdraaien: PRIJS_AMAZON = True.
+PRIJS_AMAZON = False
+def prijs_hoofdknop(p, g, plek):
+    if PRIJS_AMAZON or winkel(p)[0] != "Amazon": return shop_a(p, g, "btn btn-buy magnet", plek)
+    return '<a class="btn btn-buy magnet" href="../%s" data-umami-event="prijs-naar-gids" data-umami-event-gids="%s" data-umami-event-product="%s" data-umami-event-plek="%s">Bekijk de hele gids <span class="arr">→</span></a>' % (
+        g["url"], g["slug"], e("%s %s" % (p["brand"], p["name"])), plek)
+def prijs_knoppen(p, g, plek):
+    return prijs_hoofdknop(p, g, plek) + (amazon_a if PRIJS_AMAZON else coolblue_a)(p, g, plek)
 def prijs_page(k, x):
     p, g = x["p"], x["in"][0][0]
     g = next(gg for gg, pp in x["in"] if pp is p); h = hist_of(p); nm = "%s %s" % (p["brand"], p["name"]); root = "../"
@@ -1760,8 +1770,8 @@ def prijs_page(k, x):
 <p class="muted" style="margin:24px 0 40px">Hoe wij meten: elke dag halen wij de prijs van alle %d producten uit onze gidsen op bij bol. Een dag zonder meting vullen we niet aan. <a href="../zo-kiezen-wij.html">Zo kiezen wij</a> · <a href="../aanbiedingen/">echte prijsdalingen</a>.</p></div>''' % (
         g["url"], e(g["short"]), e(nm),
         prijs_kort(p, g, h, nm) if PRIJS_KORT_AAN else '<p class="intro">%s</p>' % e(intro),
-        ('<div style="margin:12px 0 4px">%s</div>' % shop_a(p, g, "btn btn-buy magnet", "prijskort")) if PRIJS_KORT_AAN else "",
-        img_of(p), "Nu bij bol" if bij_bol(p) else "Laatst bij bol", eur(p["price"]), e(moment), shop_a(p, g, "btn btn-buy magnet", "prijspagina") + amazon_a(p, g, "prijspagina"), e(chk_txt(p, g)),
+        ('<div style="margin:12px 0 4px">%s</div>' % prijs_hoofdknop(p, g, "prijskort")) if PRIJS_KORT_AAN else "",
+        img_of(p), "Nu bij bol" if bij_bol(p) else "Laatst bij bol", eur(p["price"]), e(moment), prijs_knoppen(p, g, "prijspagina"), e(chk_txt(p, g)),
         ('<p>%s</p>' % e(intro)) if PRIJS_KORT_AAN else "", big_chart(h), plekken, e(p["oneliner"]), trs, specs, "".join("<li>%s</li>" % e(t) for t in p["pros"]), "".join("<li>%s</li>" % e(t) for t in p["cons"]), e(p["ideal"]), alt, N_PROD)
     url = "prijs/%s.html" % x["slug"]
     prod = {"@context": "https://schema.org", "@type": "Product", "name": nm, "brand": {"@type": "Brand", "name": p["brand"]}, "description": p["oneliner"],
@@ -1775,6 +1785,9 @@ def prijs_page(k, x):
     ds = ("%s bij bol%s. Op %d dagen gemeten sinds %s: laagste %s, hoogste %s. Elke dag bijgewerkt met eigen metingen." % (("Nu " if bij_bol(p) else "Laatst ") + eur(p["price"]), "" if bij_bol(p) else ", daar nu niet leverbaar", h["n"], nldate(h["first"]), eur(h["low"]), eur(h["high"])))
     page(url, tt, ds, body, extra='<script type="application/ld+json">%s</script>' % json.dumps(ld, ensure_ascii=False), img=p.get("image", ""))
 for k, x in PRIJS.items(): prijs_page(k, x)
+if not PRIJS_AMAZON:   # bewaking: een Amazon-link op een prijspagina houdt de bouw tegen
+    for x in PRIJS.values():
+        if re.search(r'href="[^"]*(?:amazon\.|amzn\.)', open(os.path.join(OUT, "prijs", x["slug"] + ".html"), encoding="utf-8").read()): raise SystemExit("Amazon-link op prijs/%s.html, zie PRIJS_AMAZON in build.py" % x["slug"])
 # Verlopen prijspagina's (model staat in geen enkele gids meer of heeft te weinig metingen): noindex-doorverwijzing naar de gids uit
 # het kruimelpad, zodat een oude URL (ChatGPT haalt ze aan) geen verouderde prijs blijft tonen (29 nov 2026, S25).
 _pp_live = {"%s.html" % x["slug"] for x in PRIJS.values()} | {"index.html"}
