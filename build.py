@@ -1016,6 +1016,12 @@ ZUS_TIPS = {
     "beste-smartphone": ("Koop je een los toestel? Vergelijk dan op onze zustersite Wattgas ook", "wattgas.nl/sim-only/vergelijken/", "sim only-abonnementen"),
     "beste-autostoel": ("Ben je ook toe aan een ruimere auto? Op onze zustersite leasekenner vergelijken we", "leasekenner.nl/beste-private-lease-gezinsauto.html", "gezinsauto's in private lease"),
 }
+# 25 dec 2026: de sim only-link stond alleen op beste-smartphone (0 bezoekers in 14 dagen), het bezoek zit op de telefoongidsen per budget.
+# Op deze zeven gidsen staat hij onder de vergelijkingstabel in plaats van onder de koopgids.
+ZUS_BOVEN = {"beste-smartphone", "beste-smartphone-onder-200-euro", "beste-smartphone-onder-300-euro", "beste-smartphone-onder-400-euro", "beste-smartphone-onder-500-euro",
+             "beste-smartphone-met-goede-camera-onder-300-euro", "beste-samsung-smartphone", "beste-iphone"}
+for _s in ZUS_BOVEN:
+    ZUS_TIPS[_s] = ("Koop je het toestel los? Dan heb je alleen nog een sim only-abonnement nodig. Op onze zustersite Wattgas", "wattgas.nl/sim-only/vergelijken/", "vergelijk je de prijzen van sim only-bundels")
 def zus_tip(g):
     t = ZUS_TIPS.get(g["slug"])
     return '<p class="cl-more">%s <a href="https://%s">%s</a>.</p>' % (e(t[0]), t[1], e(t[2])) if t else ""
@@ -1460,7 +1466,7 @@ for g in guides:
         prijs_h(p), stars(p["score"]), p["score"], ('<span>%s</span>' % e(rev_txt(p))) if rev_txt(p) else "", lever_chip(p, g) + bars(p, g), "".join("<span><b>%s:</b> %s</span>" % (e(k), e(str(v))) for k, v in p["specs"].items()),
         "".join("<p>%s</p>" % e(t) for t in p["text"].split("\n\n")), "".join("<li>%s</li>" % e(x) for x in p["pros"]), "".join("<li>%s</li>" % e(x) for x in p["cons"]),
         hist_box(p), e(p["ideal"]), shop_a(p, g), amazon_a(p, g), e(chk_txt(p, g)), pa_html(p, g), upgrade_tip(g) if p["rank"] == 1 else "") for p in ps)
-    guide_html = "".join("<h3>%s</h3>%s" % (e(s["h"]), "".join("<p>%s</p>" % e(t) for t in s["p"].split("\n\n"))) for s in g["guide"]) + cl_more(g) + zus_tip(g)
+    guide_html = "".join("<h3>%s</h3>%s" % (e(s["h"]), "".join("<p>%s</p>" % e(t) for t in s["p"].split("\n\n"))) for s in g["guide"]) + cl_more(g) + ("" if g["slug"] in ZUS_BOVEN else zus_tip(g))
     # optioneel veld "kies" (groeimotor N6, 6 nov 2026): beslispunten + wanneer nr. 2 of 3, met eigen koopknop
     kq = g.get("kies") or {}
     byr = {p["rank"]: p for p in ps}
@@ -1546,7 +1552,7 @@ for g in guides:
 </div>
 <div class="sticky-buy">%s<div><b>Nr. 1: %s %s</b>%s</div>%s</div>''' % (
         g["cat"], CATS[g["cat"]][0], (('<a href="../%s">%s</a> › ' % (hubc["hub"], e(cap1(hubc["meervoud"])))) if hubc else "") + e(g["short"]), cl_nav(g), CATS[g["cat"]][0], e(g["title"]), kort_antwoord(g, ps), e(g["intro"]), e(nldate(gmod(g))), len(ps), "",
-        own_pos(g, "boven"), podium, own_pos(g, "onder") + k2_html(g) + combi_html(g) + tvd_link(g) + "".join('<a class="vs-link" href="../vs/%s.html" data-umami-event="vs-link"><b>Twijfel je tussen nr. %d en nr. %d?</b> %s %s of %s %s: wie wint per situatie →</a>' % (v["slug"], v["pa"]["rank"], v["pb"]["rank"], e(v["pa"]["brand"]), e(v["pa"]["name"]), e(v["pb"]["brand"]), e(v["pb"]["name"])) for v in VS_BY_GUIDE.get(g["slug"], [])), len(ps), table + kosten_html(g), pop, cards, hist_section(g) + logboek_html(g), kies_html + nk_html + oh_html, e(g["verdict"]), shop_a(top, g, plek="eindoordeel"), zoekterm_vorm(zoekterm(g))[1], e(zoekterm(g)), guide_html, faq, PREF_BTN, toc, '<li><a href="#populair">Populair bij bol</a></li>' if pop else "", ('<li><a href="#prijsverloop">Prijsverloop</a></li>' if hist_section(g) else "") + ('<li><a href="#logboek">Logboek</a></li>' if logboek_html(g) else ""), ('<li><a href="#zo-kies-je">Zo kies je</a></li>' if kies_html else "") + ('<li><a href="#wanneer-niet-kopen">Wanneer niet kopen</a></li>' if nk_html else "") + ('<li><a href="#onafhankelijke-tests">Onafhankelijke tests</a></li>' if oh_html else ""), CATS[g["cat"]][0].lower(), g["cat"], len(by_cat[g["cat"]]), "".join(gcard(x, root) for x in rel),
+        own_pos(g, "boven"), podium, own_pos(g, "onder") + k2_html(g) + combi_html(g) + tvd_link(g) + "".join('<a class="vs-link" href="../vs/%s.html" data-umami-event="vs-link"><b>Twijfel je tussen nr. %d en nr. %d?</b> %s %s of %s %s: wie wint per situatie →</a>' % (v["slug"], v["pa"]["rank"], v["pb"]["rank"], e(v["pa"]["brand"]), e(v["pa"]["name"]), e(v["pb"]["brand"]), e(v["pb"]["name"])) for v in VS_BY_GUIDE.get(g["slug"], [])), len(ps), table + kosten_html(g) + (zus_tip(g) if g["slug"] in ZUS_BOVEN else ""), pop, cards, hist_section(g) + logboek_html(g), kies_html + nk_html + oh_html, e(g["verdict"]), shop_a(top, g, plek="eindoordeel"), zoekterm_vorm(zoekterm(g))[1], e(zoekterm(g)), guide_html, faq, PREF_BTN, toc, '<li><a href="#populair">Populair bij bol</a></li>' if pop else "", ('<li><a href="#prijsverloop">Prijsverloop</a></li>' if hist_section(g) else "") + ('<li><a href="#logboek">Logboek</a></li>' if logboek_html(g) else ""), ('<li><a href="#zo-kies-je">Zo kies je</a></li>' if kies_html else "") + ('<li><a href="#wanneer-niet-kopen">Wanneer niet kopen</a></li>' if nk_html else "") + ('<li><a href="#onafhankelijke-tests">Onafhankelijke tests</a></li>' if oh_html else ""), CATS[g["cat"]][0].lower(), g["cat"], len(by_cat[g["cat"]]), "".join(gcard(x, root) for x in rel),
         ('<img src="%s" alt="">' % e(top["image"])) if top.get("image") else "", e(top["brand"]), e(top["name"]), "" if ab_variant(g["slug"]) == "prijs" else prijs_h(top), shop_a(top, g, "btn btn-buy btn-sm", "sticky"))
     bv = next((p for p in ps if p.get("label") == "Beste prijs-kwaliteit"), ps[1])
     seo = zoekterm(g)  # zoekterm voor titel en meta; query blijft de bol-zoekterm
