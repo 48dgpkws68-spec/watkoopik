@@ -11,8 +11,8 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-steelstofzuiger-met-dweilfunctie | huishouden | steelstofzuiger met dweilfunctie | De 10 beste steelstofzuigers met dweilfunctie van 2026 | 🧹 (google_wacht)
 [x] beste-tapijtreiniger | huishouden | tapijtreiniger | De 10 beste tapijtreinigers van 2026 | 🧽 (google_wacht)
 [x] beste-stofzuiger-zonder-zak | huishouden | stofzuiger zonder zak | De 10 beste stofzuigers zonder zak van 2026 | 🌀 (google_wacht, tegenhanger van beste-stofzuiger-met-zak)
-[ ] beste-thuisbatterij-met-stekker | klussen | thuisbatterij met stekker | De 10 beste thuisbatterijen met stekker van 2026 | 🔋 (google_wacht, salderen stopt op 1 januari 2027, geen besparing beloven)
-[ ] beste-powerstation | klussen | powerstation | De 10 beste powerstations van 2026 | 🔋 (google_wacht)
+[x] beste-thuisbatterij-met-stekker | klussen | thuisbatterij met stekker | De 10 beste thuisbatterijen met stekker van 2026 | 🔋 (google_wacht, salderen stopt op 1 januari 2027, geen besparing beloven)
+[x] beste-powerstation | klussen | powerstation | De 10 beste powerstations van 2026 | 🔋 (google_wacht)
 [ ] beste-ipl-apparaat | verzorging | ipl apparaat | De 10 beste IPL-apparaten van 2026 | ✨ (google_wacht)
 [ ] beste-sta-op-stoel | wonen | sta op stoel | De 10 beste sta-opstoelen van 2026 | 🪑 (google_wacht, geen medische uitspraken)
 [ ] beste-eetkamerstoelen | wonen | eetkamerstoelen | De 10 beste eetkamerstoelen van 2026 | 🪑 (google_wacht)
@@ -762,3 +762,7 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-loopband-onder-700-euro | sport | loopband | De 10 beste loopbanden onder 700 euro van 2026 | 🏃 (google_wacht)
 [x] beste-verstelbare-halterset-onder-200-euro | sport | verstelbare halterset | De 10 beste verstelbare haltersets onder 200 euro van 2026 | 🏋️ (google_wacht)
 [x] beste-roeitrainer-onder-200-euro | sport | roeitrainer | De 10 beste roeitrainers onder 200 euro van 2026 | 🚣 (google_wacht)
+
+# ChatGPT-spoor middag 25 dec 2026: goede voornemens + slapen met bedrag
+[x] beste-fitnessbank-onder-200-euro | sport | fitnessbank | De 10 beste fitnessbanken onder 200 euro van 2026 | 🏋️ (google_wacht)
+[x] beste-dekbed-200x220-onder-100-euro | slapen | dekbed 200x220 | De 10 beste dekbedden 200x220 onder 100 euro van 2026 | 🛌 (google_wacht)
