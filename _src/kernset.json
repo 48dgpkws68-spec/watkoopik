@@ -1,0 +1,628 @@
+{
+ "experiment": "E69",
+ "datum": "2026-12-25",
+ "aan": true,
+ "sitemap_bing": true,
+ "regel": "Verborgen = mocht Google zien op 24 dec, niet in de kern, geen enkele bestelling, winkelklik of bezoeker van een zoekmachine sinds 29 okt en geen enkel bezoek van 27 nov t/m 24 dec (echte bezoekers uit NL en BE, bots eruit). Gidsen met bezoek of bestellingen blijven dus zichtbaar, ook buiten de kern.",
+ "kern": [
+  "beste-4-seizoenen-dekbed",
+  "beste-accuboormachine-beginners",
+  "beste-boxspring",
+  "beste-bureaulamp",
+  "beste-daglichtlamp",
+  "beste-dashcam",
+  "beste-dashcam-voor-en-achter",
+  "beste-dekbed",
+  "beste-droogrek",
+  "beste-elektrische-inbouwhaard",
+  "beste-elektrische-kachel",
+  "beste-elektrische-kachel-badkamer",
+  "beste-elektrische-kachel-slaapkamer",
+  "beste-elektrische-openhaard",
+  "beste-elektrische-tandenborstel",
+  "beste-flanellen-dekbedovertrek",
+  "beste-fohn",
+  "beste-gaming-headset",
+  "beste-gaming-pc",
+  "beste-gaming-stoel",
+  "beste-gaming-tv",
+  "beste-handdoekradiator",
+  "beste-hoekbank",
+  "beste-hoofdkussen",
+  "beste-infraroodpaneel",
+  "beste-instant-camera",
+  "beste-keramische-kachel",
+  "beste-kinderwagen",
+  "beste-koffiemachine-bonen-onder-500",
+  "beste-koptelefoon-onder-100-euro",
+  "beste-krultang",
+  "beste-loopband-onder-bureau",
+  "beste-luchtontvochtiger",
+  "beste-luchtreiniger",
+  "beste-luchtreiniger-allergie",
+  "beste-luchtreiniger-katten",
+  "beste-luchtreiniger-slaapkamer",
+  "beste-mini-led-tv",
+  "beste-nat-droogzuiger",
+  "beste-oordopjes-slapen",
+  "beste-oordopjes-sporten",
+  "beste-pelletkachel",
+  "beste-plaid",
+  "beste-raamwisser",
+  "beste-relaxfauteuil",
+  "beste-rijstkoker",
+  "beste-robotstofzuiger-met-dweilfunctie",
+  "beste-samsung-smartphone",
+  "beste-smartphone-onder-300-euro",
+  "beste-soundbar",
+  "beste-speelkeuken",
+  "beste-steelstofzuiger",
+  "beste-stijltang",
+  "beste-stofzuiger-huisdieren",
+  "beste-stoomreiniger",
+  "beste-tablet-kinderen",
+  "beste-televisie",
+  "beste-tondeuse",
+  "beste-topper",
+  "beste-tv-32-inch",
+  "beste-tv-43-inch",
+  "beste-tv-50-inch",
+  "beste-tv-55-inch",
+  "beste-tv-65-inch",
+  "beste-tv-75-inch",
+  "beste-tv-85-inch",
+  "beste-tv-onder-1000-euro",
+  "beste-tv-onder-200-euro",
+  "beste-tv-onder-300-euro",
+  "beste-tv-onder-500-euro",
+  "beste-tv-onder-750-euro",
+  "beste-ventilatorkachel",
+  "beste-videodeurbel-zonder-abonnement",
+  "beste-voetenwarmer",
+  "beste-warmtekussen",
+  "beste-wekker",
+  "beste-winterdekbed",
+  "beste-zit-sta-bureau"
+ ],
+ "verborgen": [
+  "beste-all-in-one-pc",
+  "beste-bedframe",
+  "beste-beveiligingscamera",
+  "beste-bluetooth-tracker",
+  "beste-bordspel",
+  "beste-duplo",
+  "beste-espressomachine-beginners",
+  "beste-flessenwarmer",
+  "beste-grasmaaier",
+  "beste-grasmaaier-kleine-tuin",
+  "beste-hogedrukreiniger",
+  "beste-kerstcadeau-voor-ouders",
+  "beste-koelkast",
+  "beste-laptop-ouderen",
+  "beste-lego",
+  "beste-lego-technic",
+  "beste-lego-voor-volwassenen",
+  "beste-luchtbevochtiger",
+  "beste-macbook",
+  "beste-magnetron",
+  "beste-monitor",
+  "beste-playmobil",
+  "beste-sinterklaascadeau-voor-volwassenen",
+  "beste-tablet",
+  "beste-tablet-ouderen",
+  "beste-tv-voor-sport",
+  "beste-ventilator",
+  "beste-vriezer",
+  "beste-wasmachine"
+ ],
+ "canonical": {
+  "beste-elektrische-onderdeken-2-persoons": "beste-elektrische-deken-2-persoons"
+ },
+ "zichtbaar_door_bezoek_of_bestelling": {
+  "beste-accuboormachine": {
+   "bezoeken_sinds_29_okt": 3,
+   "laatste_bezoek": "2026-11-08",
+   "bestellingen": 0
+  },
+  "beste-actiecamera": {
+   "bezoeken_sinds_29_okt": 7,
+   "laatste_bezoek": "2026-12-15",
+   "bestellingen": 0
+  },
+  "beste-adventskalender": {
+   "bezoeken_sinds_29_okt": 29,
+   "laatste_bezoek": "2026-12-20",
+   "bestellingen": 2
+  },
+  "beste-afzuigkap": {
+   "bezoeken_sinds_29_okt": 2,
+   "laatste_bezoek": "2026-12-13",
+   "bestellingen": 0
+  },
+  "beste-airfryer": {
+   "bezoeken_sinds_29_okt": 3,
+   "laatste_bezoek": "2026-11-23",
+   "bestellingen": 0
+  },
+  "beste-airfryer-1-persoon": {
+   "bezoeken_sinds_29_okt": 5,
+   "laatste_bezoek": "2026-11-29",
+   "bestellingen": 0
+  },
+  "beste-amerikaanse-koelkast": {
+   "bezoeken_sinds_29_okt": 2,
+   "laatste_bezoek": "2026-11-16",
+   "bestellingen": 0
+  },
+  "beste-babyfoon": {
+   "bezoeken_sinds_29_okt": 5,
+   "laatste_bezoek": "2026-11-15",
+   "bestellingen": 0
+  },
+  "beste-bank": {
+   "bezoeken_sinds_29_okt": 6,
+   "laatste_bezoek": "2026-12-20",
+   "bestellingen": 0
+  },
+  "beste-bbq": {
+   "bezoeken_sinds_29_okt": 1,
+   "laatste_bezoek": "2026-12-03",
+   "bestellingen": 0
+  },
+  "beste-beamer": {
+   "bezoeken_sinds_29_okt": 5,
+   "laatste_bezoek": "2026-12-14",
+   "bestellingen": 0
+  },
+  "beste-blender": {
+   "bezoeken_sinds_29_okt": 2,
+   "laatste_bezoek": "2026-11-09",
+   "bestellingen": 0
+  },
+  "beste-bluetooth-speaker": {
+   "bezoeken_sinds_29_okt": 3,
+   "laatste_bezoek": "2026-11-25",
+   "bestellingen": 0
+  },
+  "beste-broodrooster": {
+   "bezoeken_sinds_29_okt": 4,
+   "laatste_bezoek": "2026-12-12",
+   "bestellingen": 0
+  },
+  "beste-bureaustoel": {
+   "bezoeken_sinds_29_okt": 5,
+   "laatste_bezoek": "2026-12-16",
+   "bestellingen": 0
+  },
+  "beste-bureaustoel-rugklachten": {
+   "bezoeken_sinds_29_okt": 2,
+   "laatste_bezoek": "2026-11-09",
+   "bestellingen": 0
+  },
+  "beste-cadeau-1-jarige": {
+   "bezoeken_sinds_29_okt": 7,
+   "laatste_bezoek": "2026-12-13",
+   "bestellingen": 0
+  },
+  "beste-cadeau-10-jarige": {
+   "bezoeken_sinds_29_okt": 6,
+   "laatste_bezoek": "2026-12-14",
+   "bestellingen": 0
+  },
+  "beste-cadeau-3-jarige": {
+   "bezoeken_sinds_29_okt": 12,
+   "laatste_bezoek": "2026-12-13",
+   "bestellingen": 0
+  },
+  "beste-cadeau-5-jarige": {
+   "bezoeken_sinds_29_okt": 8,
+   "laatste_bezoek": "2026-12-14",
+   "bestellingen": 0
+  },
+  "beste-cadeau-6-jarige": {
+   "bezoeken_sinds_29_okt": 4,
+   "laatste_bezoek": "2026-12-03",
+   "bestellingen": 0
+  },
+  "beste-cadeau-8-jarige": {
+   "bezoeken_sinds_29_okt": 7,
+   "laatste_bezoek": "2026-12-14",
+   "bestellingen": 0
+  },
+  "beste-cadeau-voor-haar-onder-100-euro": {
+   "bezoeken_sinds_29_okt": 15,
+   "laatste_bezoek": "2026-12-16",
+   "bestellingen": 1
+  },
+  "beste-cadeau-voor-haar-onder-25-euro": {
+   "bezoeken_sinds_29_okt": 7,
+   "laatste_bezoek": "2026-12-22",
+   "bestellingen": 0
+  },
+  "beste-cadeau-voor-haar-onder-50-euro": {
+   "bezoeken_sinds_29_okt": 3,
+   "laatste_bezoek": "2026-12-15",
+   "bestellingen": 0
+  },
+  "beste-cadeau-voor-hem-onder-100-euro": {
+   "bezoeken_sinds_29_okt": 15,
+   "laatste_bezoek": "2026-12-15",
+   "bestellingen": 0
+  },
+  "beste-cadeau-voor-hem-onder-25-euro": {
+   "bezoeken_sinds_29_okt": 7,
+   "laatste_bezoek": "2026-12-12",
+   "bestellingen": 0
+  },
+  "beste-cadeau-voor-hem-onder-50-euro": {
+   "bezoeken_sinds_29_okt": 20,
+   "laatste_bezoek": "2026-12-22",
+   "bestellingen": 0
+  },
+  "beste-cadeau-voor-thuiswerkers": {
+   "bezoeken_sinds_29_okt": 3,
+   "laatste_bezoek": "2026-12-13",
+   "bestellingen": 0
+  },
+  "beste-cadeau-voor-tieners": {
+   "bezoeken_sinds_29_okt": 15,
+   "laatste_bezoek": "2026-12-12",
+   "bestellingen": 0
+  },
+  "beste-draadloze-oordopjes": {
+   "bezoeken_sinds_29_okt": 2,
+   "laatste_bezoek": "2026-12-14",
+   "bestellingen": 0
+  },
+  "beste-drone": {
+   "bezoeken_sinds_29_okt": 2,
+   "laatste_bezoek": "2026-12-14",
+   "bestellingen": 0
+  },
+  "beste-elektrische-deken": {
+   "bezoeken_sinds_29_okt": 6,
+   "laatste_bezoek": "2026-11-29",
+   "bestellingen": 0
+  },
+  "beste-elektrische-fiets": {
+   "bezoeken_sinds_29_okt": 6,
+   "laatste_bezoek": "2026-12-22",
+   "bestellingen": 0
+  },
+  "beste-elektrische-kachel-woonkamer": {
+   "bezoeken_sinds_29_okt": 7,
+   "laatste_bezoek": "2026-12-02",
+   "bestellingen": 0
+  },
+  "beste-elektrische-kachel-zuinig": {
+   "bezoeken_sinds_29_okt": 4,
+   "laatste_bezoek": "2026-11-26",
+   "bestellingen": 0
+  },
+  "beste-espressomachine": {
+   "bezoeken_sinds_29_okt": 4,
+   "laatste_bezoek": "2026-12-08",
+   "bestellingen": 0
+  },
+  "beste-gaming-laptop": {
+   "bezoeken_sinds_29_okt": 2,
+   "laatste_bezoek": "2026-12-08",
+   "bestellingen": 0
+  },
+  "beste-gaming-monitor": {
+   "bezoeken_sinds_29_okt": 2,
+   "laatste_bezoek": "2026-11-23",
+   "bestellingen": 0
+  },
+  "beste-gaskachel": {
+   "bezoeken_sinds_29_okt": 2,
+   "laatste_bezoek": "2026-11-27",
+   "bestellingen": 0
+  },
+  "beste-hometrainer": {
+   "bezoeken_sinds_29_okt": 1,
+   "laatste_bezoek": "2026-12-05",
+   "bestellingen": 0
+  },
+  "beste-hometrainer-klein": {
+   "bezoeken_sinds_29_okt": 6,
+   "laatste_bezoek": "2026-12-14",
+   "bestellingen": 0
+  },
+  "beste-hoofdkussen-nekklachten": {
+   "bezoeken_sinds_29_okt": 4,
+   "laatste_bezoek": "2026-12-24",
+   "bestellingen": 0
+  },
+  "beste-inductiekookplaat": {
+   "bezoeken_sinds_29_okt": 3,
+   "laatste_bezoek": "2026-12-06",
+   "bestellingen": 0
+  },
+  "beste-iphone": {
+   "bezoeken_sinds_29_okt": 6,
+   "laatste_bezoek": "2026-12-22",
+   "bestellingen": 0
+  },
+  "beste-kerstcadeau-onder-25-euro": {
+   "bezoeken_sinds_29_okt": 13,
+   "laatste_bezoek": "2026-12-20",
+   "bestellingen": 2
+  },
+  "beste-kerstcadeau-onder-50-euro": {
+   "bezoeken_sinds_29_okt": 11,
+   "laatste_bezoek": "2026-12-15",
+   "bestellingen": 1
+  },
+  "beste-kerstcadeau-voor-haar": {
+   "bezoeken_sinds_29_okt": 2,
+   "laatste_bezoek": "2026-12-01",
+   "bestellingen": 0
+  },
+  "beste-kerstcadeau-voor-hem": {
+   "bezoeken_sinds_29_okt": 1,
+   "laatste_bezoek": "2026-11-10",
+   "bestellingen": 0
+  },
+  "beste-kerstcadeau-voor-kinderen": {
+   "bezoeken_sinds_29_okt": 7,
+   "laatste_bezoek": "2026-12-24",
+   "bestellingen": 1
+  },
+  "beste-kerstverlichting-buiten": {
+   "bezoeken_sinds_29_okt": 9,
+   "laatste_bezoek": "2026-12-13",
+   "bestellingen": 0
+  },
+  "beste-keukencadeau": {
+   "bezoeken_sinds_29_okt": 6,
+   "laatste_bezoek": "2026-11-29",
+   "bestellingen": 0
+  },
+  "beste-keukenmachine": {
+   "bezoeken_sinds_29_okt": 1,
+   "laatste_bezoek": "2026-11-21",
+   "bestellingen": 0
+  },
+  "beste-kledingkast": {
+   "bezoeken_sinds_29_okt": 5,
+   "laatste_bezoek": "2026-11-23",
+   "bestellingen": 0
+  },
+  "beste-koffiemachine": {
+   "bezoeken_sinds_29_okt": 2,
+   "laatste_bezoek": "2026-11-16",
+   "bestellingen": 0
+  },
+  "beste-koptelefoon": {
+   "bezoeken_sinds_29_okt": 6,
+   "laatste_bezoek": "2026-12-14",
+   "bestellingen": 0
+  },
+  "beste-kunstkerstboom": {
+   "bezoeken_sinds_29_okt": 67,
+   "laatste_bezoek": "2026-12-09",
+   "bestellingen": 4
+  },
+  "beste-kunstkerstboom-180-cm": {
+   "bezoeken_sinds_29_okt": 23,
+   "laatste_bezoek": "2026-12-15",
+   "bestellingen": 0
+  },
+  "beste-kunstkerstboom-met-verlichting": {
+   "bezoeken_sinds_29_okt": 85,
+   "laatste_bezoek": "2026-12-24",
+   "bestellingen": 6
+  },
+  "beste-kunstkerstboom-met-verlichting-210-cm": {
+   "bezoeken_sinds_29_okt": 33,
+   "laatste_bezoek": "2026-12-14",
+   "bestellingen": 3
+  },
+  "beste-kunstkerstboom-onder-100-euro": {
+   "bezoeken_sinds_29_okt": 19,
+   "laatste_bezoek": "2026-12-20",
+   "bestellingen": 2
+  },
+  "beste-ladyshave": {
+   "bezoeken_sinds_29_okt": 4,
+   "laatste_bezoek": "2026-12-11",
+   "bestellingen": 0
+  },
+  "beste-laptop": {
+   "bezoeken_sinds_29_okt": 1,
+   "laatste_bezoek": "2026-12-06",
+   "bestellingen": 0
+  },
+  "beste-laptop-thuiswerken": {
+   "bezoeken_sinds_29_okt": 2,
+   "laatste_bezoek": "2026-12-02",
+   "bestellingen": 0
+  },
+  "beste-laptop-voor-studenten": {
+   "bezoeken_sinds_29_okt": 4,
+   "laatste_bezoek": "2026-11-17",
+   "bestellingen": 0
+  },
+  "beste-loopband": {
+   "bezoeken_sinds_29_okt": 5,
+   "laatste_bezoek": "2026-12-07",
+   "bestellingen": 0
+  },
+  "beste-luchtontvochtiger-slaapkamer": {
+   "bezoeken_sinds_29_okt": 7,
+   "laatste_bezoek": "2026-12-20",
+   "bestellingen": 0
+  },
+  "beste-massagepistool": {
+   "bezoeken_sinds_29_okt": 5,
+   "laatste_bezoek": "2026-12-15",
+   "bestellingen": 0
+  },
+  "beste-matras": {
+   "bezoeken_sinds_29_okt": 10,
+   "laatste_bezoek": "2026-12-09",
+   "bestellingen": 0
+  },
+  "beste-matras-rugklachten": {
+   "bezoeken_sinds_29_okt": 1,
+   "laatste_bezoek": "2026-12-13",
+   "bestellingen": 0
+  },
+  "beste-mobiele-airco": {
+   "bezoeken_sinds_29_okt": 5,
+   "laatste_bezoek": "2026-12-17",
+   "bestellingen": 0
+  },
+  "beste-nintendo-switch": {
+   "bezoeken_sinds_29_okt": 2,
+   "laatste_bezoek": "2026-12-14",
+   "bestellingen": 0
+  },
+  "beste-oled-tv": {
+   "bezoeken_sinds_29_okt": 14,
+   "laatste_bezoek": "2026-12-08",
+   "bestellingen": 0
+  },
+  "beste-oven": {
+   "bezoeken_sinds_29_okt": 2,
+   "laatste_bezoek": "2026-11-28",
+   "bestellingen": 0
+  },
+  "beste-playstation-5": {
+   "bezoeken_sinds_29_okt": 4,
+   "laatste_bezoek": "2026-12-02",
+   "bestellingen": 0
+  },
+  "beste-qled-tv": {
+   "bezoeken_sinds_29_okt": 2,
+   "laatste_bezoek": "2026-11-23",
+   "bestellingen": 0
+  },
+  "beste-robotstofzuiger": {
+   "bezoeken_sinds_29_okt": 5,
+   "laatste_bezoek": "2026-12-24",
+   "bestellingen": 0
+  },
+  "beste-robotstofzuiger-huisdieren": {
+   "bezoeken_sinds_29_okt": 4,
+   "laatste_bezoek": "2026-11-10",
+   "bestellingen": 0
+  },
+  "beste-sapcentrifuge": {
+   "bezoeken_sinds_29_okt": 4,
+   "laatste_bezoek": "2026-11-28",
+   "bestellingen": 0
+  },
+  "beste-scheerapparaat": {
+   "bezoeken_sinds_29_okt": 3,
+   "laatste_bezoek": "2026-12-08",
+   "bestellingen": 0
+  },
+  "beste-sinterklaas-schoencadeautjes": {
+   "bezoeken_sinds_29_okt": 1,
+   "laatste_bezoek": "2026-11-21",
+   "bestellingen": 0
+  },
+  "beste-sinterklaascadeau-onder-25-euro": {
+   "bezoeken_sinds_29_okt": 12,
+   "laatste_bezoek": "2026-11-26",
+   "bestellingen": 0
+  },
+  "beste-sinterklaascadeau-onder-50-euro": {
+   "bezoeken_sinds_29_okt": 2,
+   "laatste_bezoek": "2026-11-23",
+   "bestellingen": 0
+  },
+  "beste-sinterklaascadeau-voor-kinderen": {
+   "bezoeken_sinds_29_okt": 7,
+   "laatste_bezoek": "2026-11-25",
+   "bestellingen": 0
+  },
+  "beste-slimme-thermostaat": {
+   "bezoeken_sinds_29_okt": 1,
+   "laatste_bezoek": "2026-11-11",
+   "bestellingen": 0
+  },
+  "beste-smartphone": {
+   "bezoeken_sinds_29_okt": 3,
+   "laatste_bezoek": "2026-11-23",
+   "bestellingen": 0
+  },
+  "beste-smartwatch": {
+   "bezoeken_sinds_29_okt": 3,
+   "laatste_bezoek": "2026-12-08",
+   "bestellingen": 0
+  },
+  "beste-smartwatch-ouderen": {
+   "bezoeken_sinds_29_okt": 4,
+   "laatste_bezoek": "2026-12-16",
+   "bestellingen": 0
+  },
+  "beste-staafmixer": {
+   "bezoeken_sinds_29_okt": 1,
+   "laatste_bezoek": "2026-11-24",
+   "bestellingen": 0
+  },
+  "beste-stille-stofzuiger": {
+   "bezoeken_sinds_29_okt": 7,
+   "laatste_bezoek": "2026-11-23",
+   "bestellingen": 0
+  },
+  "beste-stofzuiger": {
+   "bezoeken_sinds_29_okt": 5,
+   "laatste_bezoek": "2026-11-28",
+   "bestellingen": 0
+  },
+  "beste-stofzuiger-met-zak": {
+   "bezoeken_sinds_29_okt": 6,
+   "laatste_bezoek": "2026-12-16",
+   "bestellingen": 0
+  },
+  "beste-tech-cadeau-onder-100-euro": {
+   "bezoeken_sinds_29_okt": 26,
+   "laatste_bezoek": "2026-12-20",
+   "bestellingen": 1
+  },
+  "beste-terrasverwarmer": {
+   "bezoeken_sinds_29_okt": 6,
+   "laatste_bezoek": "2026-12-13",
+   "bestellingen": 0
+  },
+  "beste-tv-ambilight": {
+   "bezoeken_sinds_29_okt": 6,
+   "laatste_bezoek": "2026-12-06",
+   "bestellingen": 0
+  },
+  "beste-videodeurbel": {
+   "bezoeken_sinds_29_okt": 5,
+   "laatste_bezoek": "2026-12-04",
+   "bestellingen": 0
+  },
+  "beste-wanddroogrek": {
+   "bezoeken_sinds_29_okt": 5,
+   "laatste_bezoek": "2026-12-14",
+   "bestellingen": 0
+  },
+  "beste-warmtepompdroger": {
+   "bezoeken_sinds_29_okt": 9,
+   "laatste_bezoek": "2026-11-30",
+   "bestellingen": 0
+  },
+  "beste-was-droogcombinatie": {
+   "bezoeken_sinds_29_okt": 3,
+   "laatste_bezoek": "2026-12-03",
+   "bestellingen": 0
+  },
+  "beste-waterkoker": {
+   "bezoeken_sinds_29_okt": 7,
+   "laatste_bezoek": "2026-12-08",
+   "bestellingen": 0
+  },
+  "beste-weegschaal": {
+   "bezoeken_sinds_29_okt": 7,
+   "laatste_bezoek": "2026-12-08",
+   "bestellingen": 0
+  }
+ }
+}

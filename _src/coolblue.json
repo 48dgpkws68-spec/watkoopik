@@ -1,0 +1,1037 @@
+{
+ "uitleg": "Waar mag een Coolblue-link staan? Alleen als de productsoort (regex op de slug zonder 'beste-', eerste treffer wint) hieronder staat EN het merk in de lijst. Merken bevestigd op 25 dec 2026 met een zoekmachine beperkt tot coolblue.nl (merkfilters en productpagina's); coolblue.nl zelf niet automatisch uitlezen, dat weigert de site. Merk of soort niet bevestigd = geen link. knop=true: echte tweede knop in podium en productkaart (E68). Gebruikt door build.py coolblue_ok().",
+ "nooit_cat": [
+  "slapen",
+  "cadeaus",
+  "speelgoed",
+  "kind",
+  "reizen",
+  "hobby",
+  "sport"
+ ],
+ "sport_wel": [
+  "horloge",
+  "oordopjes en koptelefoon"
+ ],
+ "naar_amazon_bij_uitverkocht": [
+  "telefoon",
+  "tablet"
+ ],
+ "soorten": [
+  {
+   "soort": "robotstofzuiger",
+   "slug": "^(robotstofzuiger|dweilrobot)",
+   "merken": [
+    "Dreame",
+    "Ecovacs",
+    "eufy",
+    "MOVA",
+    "Roborock",
+    "iRobot",
+    "Bosch",
+    "Rowenta",
+    "Dyson",
+    "Samsung"
+   ],
+   "knop": true,
+   "bron": [
+    "https://www.coolblue.nl/robotstofzuigers",
+    "https://www.coolblue.nl/robotstofzuigers/met-dweilfunctie",
+    "https://www.coolblue.nl/robotstofzuigers/de-beste-robotstofzuigers"
+   ]
+  },
+  {
+   "soort": "kruimeldief",
+   "slug": "^kruimeldief",
+   "merken": [
+    "Black+Decker"
+   ],
+   "knop": true,
+   "bron": [
+    "https://www.coolblue.nl/kruimeldieven"
+   ]
+  },
+  {
+   "soort": "stofzuiger",
+   "slug": "^(steelstofzuiger|stille-stofzuiger|stofzuiger)",
+   "merken": [
+    "Bosch",
+    "AEG",
+    "Miele",
+    "Rowenta",
+    "Dyson",
+    "Philips",
+    "Samsung",
+    "Black+Decker",
+    "Nilfisk",
+    "Numatic"
+   ],
+   "knop": true,
+   "bron": [
+    "https://www.coolblue.nl/stofzuigers",
+    "https://www.coolblue.nl/stofzuigers/steelstofzuigers"
+   ]
+  },
+  {
+   "soort": "vloerreiniger",
+   "slug": "^nat-droog-vloerreiniger",
+   "merken": [
+    "Philips",
+    "Rowenta",
+    "Tineco"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/elektrische-dweilen",
+    "https://www.coolblue.nl/stofzuigers/met-dweilfunctie"
+   ]
+  },
+  {
+   "soort": "raamwisser",
+   "slug": "^raamwisser",
+   "merken": [
+    "Kärcher"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/ruitenreinigers"
+   ]
+  },
+  {
+   "soort": "stoomreiniger",
+   "slug": "^stoomreiniger",
+   "merken": [
+    "Kärcher",
+    "Vileda",
+    "Black+Decker"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/stoomreinigers",
+    "https://www.coolblue.nl/stoomreinigers/karcher"
+   ]
+  },
+  {
+   "soort": "kachel",
+   "slug": "^(elektrische-kachel|ventilatorkachel|keramische-kachel|oliegevulde-radiator)",
+   "merken": [
+    "Eurom",
+    "Mill",
+    "Duux",
+    "Philips",
+    "Dyson",
+    "De'Longhi"
+   ],
+   "knop": true,
+   "bron": [
+    "https://www.coolblue.nl/elektrische-kachels",
+    "https://www.coolblue.nl/elektrische-kachels/voor-woonkamer",
+    "https://www.coolblue.nl/elektrische-kachels/voor-slaapkamer"
+   ]
+  },
+  {
+   "soort": "tv",
+   "slug": "(^|-)tv(-|$)|^televisie",
+   "merken": [
+    "Samsung",
+    "Philips",
+    "Hisense",
+    "LG",
+    "TCL",
+    "Sony",
+    "Panasonic"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/televisies/smart-tv"
+   ]
+  },
+  {
+   "soort": "beamer",
+   "slug": "^beamer",
+   "merken": [
+    "Epson",
+    "BenQ",
+    "XGIMI",
+    "Hisense"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/beamers/full-hd",
+    "https://www.coolblue.nl/beamers/laser-beamers"
+   ]
+  },
+  {
+   "soort": "headset",
+   "slug": "^gaming-headset",
+   "merken": [
+    "HyperX",
+    "JBL",
+    "Logitech G",
+    "SteelSeries",
+    "Corsair",
+    "Razer",
+    "Sony",
+    "Turtle Beach"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/gaming-headsets/bedraad",
+    "https://www.coolblue.nl/gaming-headsets/draadloos"
+   ]
+  },
+  {
+   "soort": "oordopjes en koptelefoon",
+   "slug": "^(koptelefoon|draadloze-oordopjes|oordopjes-sporten)",
+   "merken": [
+    "JBL",
+    "Sony",
+    "Bose",
+    "Soundcore",
+    "Soundcore by Anker",
+    "Sennheiser",
+    "Samsung",
+    "Apple",
+    "Marshall",
+    "Shokz",
+    "JLab",
+    "Skullcandy",
+    "Beats",
+    "Nothing",
+    "Bowers & Wilkins"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/oordopjes/noise-cancelling",
+    "https://www.coolblue.nl/oordopjes/in-ear",
+    "https://www.coolblue.nl/oordopjes/earbuds"
+   ]
+  },
+  {
+   "soort": "speaker en soundbar",
+   "slug": "^(bluetooth-speaker|soundbar)",
+   "merken": [
+    "Sonos",
+    "Bose",
+    "Samsung",
+    "JBL",
+    "Sony",
+    "Marshall",
+    "Denon"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/tv-speakers",
+    "https://www.coolblue.nl/draadloze-speakers/bluetooth-speakers"
+   ]
+  },
+  {
+   "soort": "wasdroger",
+   "slug": "^(wasdroger|warmtepompdroger)",
+   "merken": [
+    "AEG",
+    "Bosch",
+    "Samsung",
+    "Miele",
+    "Siemens",
+    "Beko",
+    "Whirlpool"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/wasdrogers",
+    "https://www.coolblue.nl/wasdrogers/wasdroger-merken"
+   ]
+  },
+  {
+   "soort": "wasmachine",
+   "slug": "^(wasmachine|was-droogcombinatie)",
+   "merken": [
+    "AEG",
+    "Bosch",
+    "Samsung",
+    "Miele",
+    "Siemens",
+    "Beko",
+    "Whirlpool",
+    "LG"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/was-droogcombinaties/top-10",
+    "https://www.coolblue.nl/was-droogcombinaties/vanaf-10-kg-vulgewicht"
+   ]
+  },
+  {
+   "soort": "vaatwasser",
+   "slug": "^vaatwasser",
+   "merken": [
+    "Bosch",
+    "Siemens",
+    "AEG",
+    "Miele",
+    "Samsung",
+    "Beko",
+    "ETNA",
+    "Whirlpool",
+    "Inventum"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/vaatwassers/inbouw/geintegreerde-vaatwassers",
+    "https://www.coolblue.nl/vaatwassers/energiezuinige-vaatwassers"
+   ]
+  },
+  {
+   "soort": "koelkast",
+   "slug": "^(koelkast|amerikaanse-koelkast)",
+   "merken": [
+    "Samsung",
+    "LG",
+    "Bosch",
+    "Siemens",
+    "AEG",
+    "ETNA",
+    "SMEG",
+    "Beko",
+    "Liebherr",
+    "Inventum"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/koelkasten/vrijstaand/koel-vriescombinaties",
+    "https://www.coolblue.nl/koelkasten/vrijstaand/amerikaanse-koelkasten"
+   ]
+  },
+  {
+   "soort": "vriezer",
+   "slug": "^vriezer",
+   "merken": [
+    "Liebherr",
+    "Bosch",
+    "Siemens",
+    "Beko"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/vriezers"
+   ]
+  },
+  {
+   "soort": "magnetron",
+   "slug": "^(magnetron|combimagnetron)",
+   "merken": [
+    "Samsung",
+    "Sharp",
+    "Whirlpool",
+    "Bosch",
+    "Siemens",
+    "AEG",
+    "ETNA",
+    "Beko",
+    "Panasonic",
+    "Inventum"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/magnetrons/combi-magnetrons",
+    "https://www.coolblue.nl/magnetrons/vrijstaand/solo-magnetrons"
+   ]
+  },
+  {
+   "soort": "kookplaat",
+   "slug": "^inductiekookplaat",
+   "merken": [
+    "AEG",
+    "Bosch",
+    "ETNA",
+    "Inventum",
+    "Samsung",
+    "SMEG",
+    "Siemens",
+    "Whirlpool"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/kookplaten/inductie/4-pits-kookplaten",
+    "https://www.coolblue.nl/kookplaten/inductie/5-pits-kookplaten"
+   ]
+  },
+  {
+   "soort": "oven",
+   "slug": "^oven",
+   "merken": [
+    "Bosch",
+    "Siemens",
+    "AEG",
+    "ETNA",
+    "Samsung",
+    "Whirlpool",
+    "Beko",
+    "Miele"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/ovens/inbouw/heteluchtovens",
+    "https://www.coolblue.nl/ovens/inbouw/combi-ovens"
+   ]
+  },
+  {
+   "soort": "fornuis",
+   "slug": "^fornuis",
+   "merken": [
+    "Beko",
+    "Bosch",
+    "Siemens",
+    "SMEG",
+    "ETNA",
+    "AEG",
+    "Inventum"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/fornuizen",
+    "https://www.coolblue.nl/fornuizen/gas"
+   ]
+  },
+  {
+   "soort": "afzuigkap",
+   "slug": "^afzuigkap",
+   "merken": [
+    "Siemens",
+    "AEG",
+    "ETNA",
+    "Bosch",
+    "Inventum",
+    "Whirlpool",
+    "SMEG"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/afzuigkappen"
+   ]
+  },
+  {
+   "soort": "airfryer",
+   "slug": "^airfryer",
+   "merken": [
+    "Philips",
+    "Tefal",
+    "Ninja",
+    "Cosori",
+    "Inventum",
+    "Moulinex"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/airfryers/met-2-lades",
+    "https://www.coolblue.nl/airfryers/automatische-bakprogrammas"
+   ]
+  },
+  {
+   "soort": "koffie",
+   "slug": "^(koffie|espresso)",
+   "merken": [
+    "De'Longhi",
+    "Krups",
+    "Philips",
+    "Sage",
+    "Siemens",
+    "Melitta",
+    "Jura"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/koffiezetapparaten/espressomachines/aanbieding",
+    "https://www.coolblue.nl/koffiezetapparaten/dubbel-bonenreservoir"
+   ]
+  },
+  {
+   "soort": "keukenmachine",
+   "slug": "^keukenmachine",
+   "merken": [
+    "KitchenAid",
+    "Kenwood",
+    "Bosch",
+    "SMEG",
+    "Magimix"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/keukenmixers/top-10",
+    "https://www.coolblue.nl/keukenmachines/best-getest"
+   ]
+  },
+  {
+   "soort": "blender",
+   "slug": "^blender",
+   "merken": [
+    "Tefal",
+    "Ninja",
+    "Moulinex"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/blenders"
+   ]
+  },
+  {
+   "soort": "staafmixer",
+   "slug": "^staafmixer",
+   "merken": [
+    "Braun",
+    "Bosch",
+    "Bamix",
+    "Kenwood",
+    "KitchenAid",
+    "Philips",
+    "SMEG",
+    "Tefal"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/staafmixers"
+   ]
+  },
+  {
+   "soort": "handmixer",
+   "slug": "^handmixer",
+   "merken": [
+    "Braun",
+    "Bosch",
+    "KitchenAid",
+    "Kenwood",
+    "Philips"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/handmixers"
+   ]
+  },
+  {
+   "soort": "waterkoker",
+   "slug": "^waterkoker",
+   "merken": [
+    "Philips",
+    "Tefal",
+    "Bosch",
+    "SMEG",
+    "KitchenAid"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/waterkokers"
+   ]
+  },
+  {
+   "soort": "broodrooster",
+   "slug": "^broodrooster",
+   "merken": [
+    "SMEG",
+    "Philips",
+    "WMF",
+    "Tefal"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/product/928340/wmf-kitchenminis-xxl-broodrooster-zwart.html",
+    "https://www.coolblue.nl/product/859905/tefal-smart-light-tt6408-broodrooster.html",
+    "https://www.coolblue.nl/product/744084/smeg-tsf01bleu-zwart.html"
+   ]
+  },
+  {
+   "soort": "contactgrill",
+   "slug": "^contactgrill",
+   "merken": [
+    "Tefal",
+    "Braun",
+    "Philips"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/contactgrills"
+   ]
+  },
+  {
+   "soort": "gourmetstel",
+   "slug": "^gourmetstel",
+   "merken": [
+    "Princess",
+    "Tefal",
+    "Philips"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/gourmetstellen"
+   ]
+  },
+  {
+   "soort": "broodbakmachine",
+   "slug": "^broodbakmachine",
+   "merken": [
+    "Inventum",
+    "Panasonic",
+    "DOMO"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/broodbakmachines"
+   ]
+  },
+  {
+   "soort": "rijstkoker",
+   "slug": "^rijstkoker",
+   "merken": [
+    "Russell Hobbs",
+    "Tefal",
+    "Solis"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/rijstkokers"
+   ]
+  },
+  {
+   "soort": "slowcooker",
+   "slug": "^slowcooker",
+   "merken": [
+    "Tefal",
+    "Russell Hobbs",
+    "GreenPan"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/slowcookers"
+   ]
+  },
+  {
+   "soort": "soepmaker",
+   "slug": "^soepmaker",
+   "merken": [
+    "Tefal",
+    "Moulinex",
+    "DOMO"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/blenders/soepmakers"
+   ]
+  },
+  {
+   "soort": "strijkijzer",
+   "slug": "^(strijkijzer|stoomgenerator)",
+   "merken": [
+    "Philips",
+    "Tefal",
+    "Braun"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/strijkijzers/stoomgeneratoren",
+    "https://www.coolblue.nl/strijkijzers/stoomstrijkijzers"
+   ]
+  },
+  {
+   "soort": "scheren en trimmen",
+   "slug": "^(scheerapparaat|baardtrimmer|tondeuse)",
+   "merken": [
+    "Philips",
+    "Braun",
+    "Remington",
+    "BaByliss",
+    "Wahl"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/trimmers",
+    "https://www.coolblue.nl/baardtrimmers",
+    "https://www.coolblue.nl/tondeuses",
+    "https://www.coolblue.nl/scheren/philips"
+   ]
+  },
+  {
+   "soort": "tandenborstel",
+   "slug": "^elektrische-tandenborstel",
+   "merken": [
+    "Philips",
+    "Philips Sonicare",
+    "Oral-B"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/elektrische-tandenborstels/top-10"
+   ]
+  },
+  {
+   "soort": "föhn",
+   "slug": "^fohn",
+   "merken": [
+    "BaByliss",
+    "Dyson",
+    "Philips",
+    "Remington",
+    "Rowenta",
+    "Braun"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/fohns"
+   ]
+  },
+  {
+   "soort": "stijltang",
+   "slug": "^stijltang",
+   "merken": [
+    "BaByliss",
+    "Dyson",
+    "Remington",
+    "Philips"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/stijltangen"
+   ]
+  },
+  {
+   "soort": "krultang",
+   "slug": "^krultang",
+   "merken": [
+    "BaByliss",
+    "Philips",
+    "Remington",
+    "Rowenta"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/krultangen"
+   ]
+  },
+  {
+   "soort": "heteluchtborstel",
+   "slug": "^heteluchtborstel",
+   "merken": [
+    "Dyson",
+    "BaByliss",
+    "Remington",
+    "Rowenta",
+    "Shark"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/krulborstels"
+   ]
+  },
+  {
+   "soort": "weegschaal",
+   "slug": "^(slimme-weegschaal|personenweegschaal|weegschaal)",
+   "merken": [
+    "Withings",
+    "Garmin",
+    "Beurer"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/personenweegschalen/bluetooth"
+   ]
+  },
+  {
+   "soort": "luchtreiniger",
+   "slug": "^luchtreiniger",
+   "merken": [
+    "Philips",
+    "Dyson",
+    "Winix"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/luchtreinigers/hepa-filter-ingebouwd",
+    "https://www.coolblue.nl/luchtreinigers/slimme-luchtreinigers"
+   ]
+  },
+  {
+   "soort": "luchtontvochtiger",
+   "slug": "^luchtontvochtiger",
+   "merken": [
+    "De'Longhi",
+    "Duux",
+    "Eurom",
+    "Philips",
+    "Qlima",
+    "Stadler Form"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/luchtontvochtigers/condensatie-luchtontvochtigers"
+   ]
+  },
+  {
+   "soort": "luchtbevochtiger",
+   "slug": "^luchtbevochtiger",
+   "merken": [
+    "Philips",
+    "Duux",
+    "Stadler Form"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/luchtbevochtigers"
+   ]
+  },
+  {
+   "soort": "mobiele airco",
+   "slug": "^mobiele-airco",
+   "merken": [
+    "Eurom",
+    "Duux",
+    "De'Longhi"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/aircos/mobiele-aircos"
+   ]
+  },
+  {
+   "soort": "ventilator",
+   "slug": "^ventilator($|-)",
+   "merken": [
+    "Duux",
+    "Dyson",
+    "Philips"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/ventilatoren/stille-ventilatoren",
+    "https://www.coolblue.nl/ventilatoren/philips"
+   ]
+  },
+  {
+   "soort": "laptop",
+   "slug": "^(laptop|chromebook|macbook|gaming-laptop)",
+   "merken": [
+    "Lenovo",
+    "HP",
+    "ASUS",
+    "Acer",
+    "Apple",
+    "MSI",
+    "Microsoft",
+    "Samsung"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/laptops/windows-home",
+    "https://www.coolblue.nl/laptops/snelle-laptops"
+   ]
+  },
+  {
+   "soort": "desktop",
+   "slug": "^(all-in-one-pc|gaming-pc)",
+   "merken": [
+    "HP",
+    "Lenovo",
+    "Apple",
+    "ASUS",
+    "Acer",
+    "MSI"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/desktops",
+    "https://www.coolblue.nl/desktops/all-in-one-pcs"
+   ]
+  },
+  {
+   "soort": "monitor",
+   "slug": "^(pc-monitor|monitor|gaming-monitor|ultrawide-monitor)($|-)",
+   "merken": [
+    "AOC",
+    "iiyama",
+    "LG",
+    "Philips",
+    "Samsung",
+    "ASUS",
+    "Dell",
+    "MSI"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/monitoren/blauwlicht-filter-ingebouwd",
+    "https://www.coolblue.nl/en/monitors/built-in-blue-light-filter"
+   ]
+  },
+  {
+   "soort": "tablet",
+   "slug": "^tablet",
+   "merken": [
+    "Samsung",
+    "Apple",
+    "Lenovo",
+    "OnePlus"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/tablets/android",
+    "https://www.coolblue.nl/tablets/mini-tablets"
+   ]
+  },
+  {
+   "soort": "telefoon",
+   "slug": "^(smartphone|samsung-smartphone|iphone)",
+   "merken": [
+    "Samsung",
+    "Apple",
+    "Motorola",
+    "Xiaomi",
+    "Google",
+    "OnePlus",
+    "Nothing"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/mobiele-telefoons/smartphones"
+   ]
+  },
+  {
+   "soort": "printer",
+   "slug": "^printer",
+   "merken": [
+    "HP",
+    "Canon",
+    "Epson",
+    "Brother"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/printers/a4-printers"
+   ]
+  },
+  {
+   "soort": "actiecamera",
+   "slug": "^actiecamera",
+   "merken": [
+    "DJI",
+    "GoPro",
+    "Insta360"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/videocameras/action-cameras"
+   ]
+  },
+  {
+   "soort": "camera en deurbel",
+   "slug": "^(beveiligingscamera|videodeurbel)",
+   "merken": [
+    "eufy",
+    "Ring",
+    "Reolink",
+    "Tapo",
+    "TP-Link",
+    "IMOU"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/deurbellen/camera-ingebouwd",
+    "https://www.coolblue.nl/ip-cameras/beveiligingscameras"
+   ]
+  },
+  {
+   "soort": "horloge",
+   "slug": "^(smartwatch|sporthorloge)",
+   "merken": [
+    "Garmin",
+    "Apple",
+    "Samsung",
+    "Polar",
+    "Huawei"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/smartwatches/sporthorloges",
+    "https://www.coolblue.nl/smartwatches/grote-smartwatches"
+   ]
+  },
+  {
+   "soort": "e-reader",
+   "slug": "^e-reader",
+   "merken": [
+    "Kobo",
+    "PocketBook"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/en/e-readers"
+   ]
+  },
+  {
+   "soort": "powerbank",
+   "slug": "^powerbank",
+   "merken": [
+    "Anker",
+    "Belkin",
+    "Xtorm"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/powerbanks/10000-mah-accucapaciteit"
+   ]
+  },
+  {
+   "soort": "console",
+   "slug": "^(nintendo-switch|playstation-5)",
+   "merken": [
+    "Nintendo",
+    "Sony"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/consoles/gaming-deals",
+    "https://www.coolblue.nl/en/consoles/playstation5"
+   ]
+  },
+  {
+   "soort": "slimme verwarming",
+   "slug": "^(slimme-thermostaat|slimme-radiatorknop)",
+   "merken": [
+    "tado",
+    "Bosch"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/thermostaten/thermostaatknoppen",
+    "https://www.coolblue.nl/thermostaten/slimme-thermostaten"
+   ]
+  },
+  {
+   "soort": "accuboormachine",
+   "slug": "^accuboormachine",
+   "merken": [
+    "Bosch",
+    "Bosch Professional",
+    "Makita",
+    "DeWalt",
+    "Black+Decker"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/boormachines/accuboormachines"
+   ]
+  },
+  {
+   "soort": "tuingereedschap",
+   "slug": "^(heggenschaar|bladblazer|grasmaaier)",
+   "merken": [
+    "Bosch",
+    "Makita",
+    "GARDENA",
+    "Black+Decker"
+   ],
+   "knop": false,
+   "bron": [
+    "https://www.coolblue.nl/tuingereedschap/makita",
+    "https://www.coolblue.nl/tuingereedschap/gardena",
+    "https://www.coolblue.nl/tuingereedschap/bosch/aanbieding"
+   ]
+  }
+ ]
+}

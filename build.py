@@ -3,7 +3,7 @@
 Inhoud komt uit data/*.json. Gebruik: python3 build.py (of ./deploy.sh "bericht").
 Vorige versie van de bouwmotor: build_v1.py (niet meer gebruikt).
 Copyregel: geen em/en-dashes, geen ", en"."""
-import os, re, sys, json, subprocess, hashlib, glob, html, datetime, urllib.parse
+import os, re, sys, json, subprocess, hashlib, glob, html, datetime, unicodedata, urllib.parse
 CONTACT_MAIL = "nick@4neon.nl"   # 23 nov 2026: hallo@watkoopik.nl had geen MX (mail kwam nergens aan); GoDaddy-doorsturen kost geld bij nieuwe domeinen
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -264,14 +264,40 @@ def nldate(iso):
     except Exception: return str(iso)
 
 # 12 dec 2026 (Nick: "zorg dat elke klik goed uitkomt"): verkoopt bol het product nu niet (tools/voorraad.py vlak voor elke
-# deploy, zie beschikbaar()), dan gaat elke knop en tekstlink naar een winkel die het wel kan leveren: Coolblue (via Awin) in de
-# categorieen waar Coolblue sterk is, anders Amazon.nl met tag. Label en Umami-event volgen de winkel. Terugdraaien: UITWIJK_AAN = False.
+# deploy, zie beschikbaar()), dan gaat elke knop en tekstlink naar een winkel die het wel kan leveren: Coolblue (via Awin) als
+# coolblue_uitwijk() ja geeft, anders Amazon.nl met tag. Label en Umami-event volgen de winkel. Terugdraaien: UITWIJK_AAN = False.
 UITWIJK_AAN = True
-COOLBLUE_CATS = {"elektronica", "telefoon", "computer", "gaming", "huishouden", "keuken", "verzorging", "klussen"}
+# 25 dec 2026 (E68): Coolblue alleen waar Coolblue de productsoort EN het merk verkoopt. Tot nu toe ging een derde van de Coolblue-kliks
+# naar een lege zoekpagina (dekbedden, kerstbomen, CHiQ-tv's). Soorten, merken en bronnen staan in _src/coolblue.json.
+# Terugdraaien: COOLBLUE_FILTER = False (link overal, zoals t/m 24 dec) en COOLBLUE_KNOP_AAN = False (tweede knop weer een tekstlink).
+COOLBLUE_FILTER = True
+COOLBLUE_KNOP_AAN = True
+COOLBLUE_CATS = {"elektronica", "telefoon", "computer", "gaming", "huishouden", "keuken", "verzorging", "klussen"}   # alleen nog zonder COOLBLUE_FILTER
+_CB = json.load(open(os.path.join(ROOT, "_src", "coolblue.json"), encoding="utf-8"))
+def _merk(s):
+    return re.sub(r"[^a-z0-9]", "", "".join(c for c in unicodedata.normalize("NFD", s.lower()) if not unicodedata.combining(c)))
+_CB_SOORTEN = [(x["soort"], re.compile(x["slug"]), {_merk(m) for m in x["merken"]}, x["knop"]) for x in _CB["soorten"]]
+def coolblue_soort(slug, cat):
+    """De regel uit _src/coolblue.json die bij deze gids hoort, of None als Coolblue deze soort niet (aantoonbaar) verkoopt."""
+    kort = re.sub(r"^beste-", "", slug or "")
+    t = next((x for x in _CB_SOORTEN if x[1].search(kort)), None)
+    if t and cat in _CB["nooit_cat"] and not (cat == "sport" and t[0] in _CB["sport_wel"]): return None
+    return t
+def coolblue_ok(p, slug=None):
+    """Verkoopt Coolblue dit merk in deze productsoort?"""
+    if not COOLBLUE_FILTER: return True
+    t = coolblue_soort(slug or p.get("_slug"), p.get("_cat"))
+    return bool(t) and _merk(p["brand"]) in t[2]
+def coolblue_uitwijk(p):
+    """Mag de hoofdknop naar Coolblue als bol niet levert? Telefoons en tablets naar Amazon: die betaalt daar meer."""
+    if COOLBLUE_MODUS == "uit": return False
+    if not COOLBLUE_FILTER: return p.get("_cat") in COOLBLUE_CATS
+    t = coolblue_soort(p.get("_slug"), p.get("_cat"))
+    return coolblue_ok(p) and t[0] not in _CB["naar_amazon_bij_uitverkocht"]
 def winkel(p):
     """("bol"|"Coolblue"|"Amazon", url) voor de hoofdknop van dit product."""
     if UITWIJK_AAN and p.get("url") and beschikbaar(p) == "https://schema.org/OutOfStock":
-        if COOLBLUE_MODUS != "uit" and p.get("_cat") in COOLBLUE_CATS: return "Coolblue", coolblue_link(p, {"slug": p.get("_slug", "")})
+        if coolblue_uitwijk(p): return "Coolblue", coolblue_link(p, {"slug": p.get("_slug", "")})
         return "Amazon", amazon_link(p)
     return "bol", bol_link(p)
 def shop_link(p):
@@ -324,7 +350,7 @@ def amazon_link(p):
     return "https://www.amazon.com/s?k=%s&tag=%s" % (urllib.parse.quote_plus(q), AMZ_TAG)
 # Coolblue als extra winkel via Awin (8 dec 2026, aanmelding Coolblue NL mid 85161 verstuurd met promotieruimte watkoopik.nl 3659420).
 # COOLBLUE_MODUS: "uit" (tot Coolblue de aanmelding goedkeurt), "uitverkocht" (tekstlink alleen als bol volgens eigen meting geen
-# aanbod heeft, zie beschikbaar()), "overal" (tekstlink onder elke bol-knop; alleen als experiment, bol mag niet dalen).
+# aanbod heeft, zie beschikbaar()), "overal" (onder elke bol-knop waar coolblue_ok() ja geeft).
 COOLBLUE_MODUS = "overal"   # 10 dec 2026: Coolblue NL goedgekeurd (Nick), tracking getest (awc gezet). Meten t/m 24 dec: bol-kliks per bezoeker mogen niet dalen, anders terug naar "uitverkocht"
 AWIN_AFF, COOLBLUE_MID = "3179969", "85161"
 def coolblue_link(p, g):
@@ -335,6 +361,11 @@ def coolblue_a(p, g, plek="kaart"):
     if COOLBLUE_MODUS == "uit": return ""
     if winkel(p)[0] == "Coolblue": return ""
     if COOLBLUE_MODUS == "uitverkocht" and beschikbaar(p) != "https://schema.org/OutOfStock": return ""
+    if not coolblue_ok(p): return ""
+    t = coolblue_soort(p.get("_slug"), p.get("_cat"))
+    if COOLBLUE_KNOP_AAN and t and t[3] and plek in ("podium", "kaart"):   # E68: stofzuigers en kachels betalen bij Coolblue het best
+        return '<a class="btn btn-light btn-cb%s" href="%s" rel="sponsored nofollow noopener" target="_blank" data-umami-event="coolblue-klik" data-umami-event-gids="%s" data-umami-event-product="%s" data-umami-event-positie="%s" data-umami-event-plek="%s" data-umami-event-tekst="knop">Bekijk bij Coolblue <span class="arr">→</span></a>' % (
+            " btn-sm" if plek == "podium" else "", e(coolblue_link(p, g)), g["slug"], e("%s %s" % (p["brand"], p["name"])), p.get("rank", ""), plek)
     return ' <a class="amz-link" href="%s" rel="sponsored nofollow noopener" target="_blank" data-umami-event="coolblue-klik" data-umami-event-gids="%s" data-umami-event-product="%s" data-umami-event-positie="%s" data-umami-event-plek="%s">of bij Coolblue</a>' % (
         e(coolblue_link(p, g)), g["slug"], e("%s %s" % (p["brand"], p["name"])), p.get("rank", ""), plek)
 def amazon_a(p, g, plek="kaart"):
@@ -342,7 +373,7 @@ def amazon_a(p, g, plek="kaart"):
     return coolblue_a(p, g, plek) + '<a class="amz-link" href="%s" rel="sponsored nofollow noopener" target="_blank" data-umami-event="amazon-klik" data-umami-event-gids="%s" data-umami-event-product="%s" data-umami-event-positie="%s" data-umami-event-plek="%s">of bekijk bij Amazon</a>' % (
         e(amazon_link(p)), g["slug"], e("%s %s" % (p["brand"], p["name"])), p.get("rank", ""), plek)
 
-# Prijsalarm (8 dec 2026): bij elk product een klein formulier "mail mij als deze prijs daalt". De dienst draait op de VPS
+# Prijsalarm (8 dec 2026): bij nummer 1 (tot 25 dec bij elk product) een klein formulier "mail mij als deze prijs daalt". De dienst draait op de VPS
 # (/opt/prijsalarm, formulier.1v1battles.com/pa/*): dubbele opt-in, dagelijkse controle op de bol-prijs uit data/<slug>.json,
 # mail alleen bij minstens 5% EN 5 euro daling, hooguit 1 mail per alarm per 7 dagen. Alles in PRIJSALARM.md.
 # Blijft False tot Nick een Brevo-SMTP-sleutel heeft gemaakt en AAN=1 op de server staat. Met False is de uitvoer gelijk aan voorheen.
@@ -364,7 +395,8 @@ PA_JS = ('<script>document.addEventListener("submit",function(v){var f=v.target;
          '.catch(function(){m.textContent=fout;b.disabled=false})});</script>')
 def pa_html(p, g):
     """Prijsalarm-formulier onder de koopknop van een productkaart (alleen als PRIJSALARM_AAN)."""
-    if not PRIJSALARM_AAN or not p.get("ean") or not p.get("price"): return ""
+    # 25 dec 2026: alleen nog bij nummer 1 (was 9 tot 10 formulieren per gids, 0 aanmeldingen sinds 8 dec)
+    if not PRIJSALARM_AAN or p.get("rank") != 1 or not p.get("ean") or not p.get("price"): return ""
     naam = "%s %s" % (p["brand"], p["name"]); i = "pa-%s" % p["rank"]
     return ('<form class="pa" action="%s" method="post" data-gids="%s" data-product="%s"><label for="%s"><b>Prijsalarm:</b> mail mij als deze prijs daalt</label>'
             '<div class="pa-rij"><input type="email" id="%s" name="email" placeholder="Je e-mailadres" autocomplete="email" maxlength="254" required>'
@@ -593,6 +625,13 @@ for g in guides: by_cat.setdefault(g["cat"], []).append(g)
 # Snoeien (N32, 13 nov 2026): gidsen met "noindex": true in de data krijgen noindex,follow en staan niet in sitemap.xml; ze blijven gewoon bestaan en gelinkt (tools/snoei.py)
 # AI2 (16 nov 2026, N40): "google_wacht": true = nieuwe smalle gids voor ChatGPT/Bing, voor Google nog in de wacht (zelfde behandeling als noindex: googlebot noindex, uit sitemap.xml, wel IndexNow). Verder een gewone gids.
 NOINDEX = {g["url"] for g in guides if g.get("noindex") or g.get("google_wacht")}
+# Kern voor Google (E69, 25 dec 2026): gidsen in "verborgen" van _src/kernset.json zijn alleen voor Google noindex; Bing en ChatGPT houden
+# ze. Geen databestanden gewijzigd. Schakelaar: python3 tools/kernset.py --aan of --uit, daarna bouwen.
+try: KERN = json.load(open(os.path.join(ROOT, "_src", "kernset.json"), encoding="utf-8"))
+except Exception: KERN = {}
+if not KERN.get("aan"): KERN = {}
+NOINDEX |= {"beste/%s.html" % s for s in KERN.get("verborgen", [])} & {g["url"] for g in guides}
+CANON_NAAR = {"beste/%s.html" % a: "beste/%s.html" % b for a, b in KERN.get("canonical", {}).items() if {"beste/%s.html" % a, "beste/%s.html" % b} <= {g["url"] for g in guides}}
 # AI1 (14 nov 2026): gesnoeide gidsen zijn alleen voor Google noindex (meta googlebot). Bing en daarmee ChatGPT
 # (78% van het bezoek) mogen ze blijven opnemen; ze blijven wel uit sitemap.xml. Google volgt de strengste van robots + googlebot.
 def robots_meta(path):
@@ -792,17 +831,17 @@ def pop_html(g):
     x, ps = pop_of(g)
     if not ps: return ""
     pl = x["plek"]
-    rows = "".join('<li><span class="pop-n">%d</span><div><b>%s %s</b><small>Nr. %d in onze top 10 · %s</small></div>%s</li>' % (
-        pl[str(p["ean"])], e(p["brand"]), e(p["name"]), p["rank"], eur(p["price"]), shop_a(p, g, "btn btn-buy btn-sm", "populair")) for p in ps[:3])
-    return '<div class="pop rv" id="populair"><h2>Populair bij bol</h2><p>Zoek je op bol naar &ldquo;%s&rdquo; en sorteer je op populariteit, dan %s van onze top 10 bij de eerste 100. %s (gemeten op %s).</p><ol>%s</ol><p class="pop-note">Populariteit is de eigen sortering van bol. Dat zegt iets over wat veel mensen kiezen, niet automatisch over wat het beste is: daarvoor is onze ranglijst.</p></div>' % (
-        e(x["query"]), "staat 1" if len(ps) == 1 else "staan alle %d" % len(ps) if len(ps) == len(g["products"]) else "staan %d" % len(ps),
+    rows = "".join('<li><span class="pop-n">%d</span><div><b>%s %s</b><small>Nr. %d in onze top %d · %s</small></div>%s</li>' % (
+        pl[str(p["ean"])], e(p["brand"]), e(p["name"]), p["rank"], len(g["products"]), eur(p["price"]), shop_a(p, g, "btn btn-buy btn-sm", "populair")) for p in ps[:3])
+    return '<div class="pop rv" id="populair"><h2>Populair bij bol</h2><p>Zoek je op bol naar &ldquo;%s&rdquo; en sorteer je op populariteit, dan %s van onze top %d bij de eerste 100. %s (gemeten op %s).</p><ol>%s</ol><p class="pop-note">Populariteit is de eigen sortering van bol. Dat zegt iets over wat veel mensen kiezen, niet automatisch over wat het beste is: daarvoor is onze ranglijst.</p></div>' % (
+        e(x["query"]), "staat 1" if len(ps) == 1 else "staan alle %d" % len(ps) if len(ps) == len(g["products"]) else "staan %d" % len(ps), len(g["products"]),
         "Dit is het model, met zijn plek in die lijst" if len(ps) == 1 else "Dit zijn ze, met hun plek in die lijst" if len(ps) < 4 else "Dit zijn de hoogste, met hun plek in die lijst", e(nldate(x["datum"])), rows)
 def pop_faq(g):
     x, ps = pop_of(g)
     if not ps: return None
     p = ps[0]; pl = x["plek"]
     q = "Welke %s is het populairst bij bol?" % g["query"]
-    a = "Van onze top 10 staat de %s %s het hoogst als je op bol zoekt naar \"%s\" en sorteert op populariteit: plek %d (gemeten op %s)." % (p["brand"], p["name"], x["query"], pl[str(p["ean"])], nldate(x["datum"]))
+    a = "Van onze top %d staat de %s %s het hoogst als je op bol zoekt naar \"%s\" en sorteert op populariteit: plek %d (gemeten op %s)." % (len(g["products"]), p["brand"], p["name"], x["query"], pl[str(p["ean"])], nldate(x["datum"]))
     if len(ps) > 1: a += " Daarna volgt de %s %s op plek %d." % (ps[1]["brand"], ps[1]["name"], pl[str(ps[1]["ean"])])
     a += " In onze eigen ranglijst is de %s %s nr. %d." % (p["brand"], p["name"], p["rank"]) if p["rank"] != 1 else " Dat is ook onze nr. 1."
     return {"q": q, "a": a}
@@ -979,12 +1018,12 @@ def og_img(g, top):
     Wisselt de nr. 1 (andere foto), dan wordt de kaart opnieuw gemaakt en krijgt de URL een nieuwe ?v= zodat deelplatforms niet het oude beeld tonen."""
     rel = "og/%s.jpg" % g["slug"]
     path = os.path.join(ROOT, rel)
-    sig = hashlib.md5((g["title"] + "|" + (top.get("image") or "")).encode("utf-8")).hexdigest()[:8]
+    sig = hashlib.md5((g["title"] + "|" + (top.get("image") or "") + ("" if len(g["products"]) == 10 else "|%d" % len(g["products"]))).encode("utf-8")).hexdigest()[:8]
     if OG:
         if OG_META.get(g["slug"]) != sig and os.path.exists(path) and g["slug"] in OG_META:
             os.remove(path)
         if not os.path.exists(path):
-            try: OG.card(path, g["title"], "Top 10 · %s" % CATS[g["cat"]][0], g.get("color"), top.get("image"))
+            try: OG.card(path, g["title"], "Top %d · %s" % (len(g["products"]), CATS[g["cat"]][0]), g.get("color"), top.get("image"))
             except Exception: pass
         if os.path.exists(path) and OG_META.get(g["slug"]) != sig:
             OG_META[g["slug"]] = sig; OG_META["_dirty"] = 1
@@ -992,7 +1031,8 @@ def og_img(g, top):
 
 def head(title, desc, path, root, extra="", img=""):
     # map/index.html: canonical = map/ (zelfde URL als sitemap en interne links; check 17 nov 2026)
-    canon = CANON + "/" + (path[:-len("index.html")] if path.endswith("/index.html") else path)
+    path_c = CANON_NAAR.get(path, path)   # dubbel paar zonder bezoek: canonical naar de zustergids (_src/kernset.json)
+    canon = CANON + "/" + (path_c[:-len("index.html")] if path.endswith("/index.html") else path_c)
     return '''<!doctype html>
 <html lang="nl">
 <head>
@@ -1086,8 +1126,8 @@ def page(path, title, desc, body, active=None, extra="", root=None, img=""):
 # ---------- bouwstenen ----------
 def gcard(g, root=""):
     p = win(g)
-    return '''<a class="gc ring tilt rv" href="%s%s" data-cat-item="%s"><div class="gc-img"><span class="tag">Top 10</span>%s</div><div class="gc-body"><h3>%s</h3><p>%s</p><div class="gc-win"><span>Winnaar: <b>%s %s</b></span><span class="pr">%s</span></div></div></a>''' % (
-        root, g["url"], g["cat"], img_of(p), e(g["title"]), e(g["intro"][:130].rsplit(" ", 1)[0] + "…"), e(p["brand"]), e(p["name"]), eur(p["price"]))
+    return '''<a class="gc ring tilt rv" href="%s%s" data-cat-item="%s"><div class="gc-img"><span class="tag">Top %d</span>%s</div><div class="gc-body"><h3>%s</h3><p>%s</p><div class="gc-win"><span>Winnaar: <b>%s %s</b></span><span class="pr">%s</span></div></div></a>''' % (
+        root, g["url"], g["cat"], len(g["products"]), img_of(p), e(g["title"]), e(g["intro"][:130].rsplit(" ", 1)[0] + "…"), e(p["brand"]), e(p["name"]), eur(p["price"]))
 
 def mq_items(root="", gl=None):
     items = []
@@ -1365,10 +1405,10 @@ for g in guides:
     podium = "".join('''<div class="pd%s"><span class="lbl">%s</span><div class="im">%s</div><h3>%s %s</h3><div class="pr">%s</div>%s<p>%s</p>%s</div>''' % (
         " first" if i == 0 else "", e(p["label"]), img_of(p), e(p["brand"]), e(p["name"]), eur(p["price"]), chk_html(p, g) + lever_chip(p, g), e(p["oneliner"]), shop_a(p, g, "btn btn-buy btn-sm magnet", "podium") + amazon_a(p, g, "podium")) for i, p in enumerate(labs))
     keys = list(ps[0]["specs"].keys())[:3]
-    rows = "".join('<tr><td><span class="rk%s">%d</span></td><td class="nm"><span class="ti">%s<span>%s<small>%s</small></span></span></td>%s<td><b>%s</b>%s</td><td><span class="sc%s">%s</span></td><td class="bc">%s</td></tr>' % (
-        " r1" if p["rank"] == 1 else "", p["rank"], ('<img src="%s" alt="" loading="lazy">' % e(p["image"])) if p.get("image") else "", e(p["brand"]), e(p["name"]),
+    rows = "".join('<tr><td><span class="rk%s">%d</span></td><td class="nm"><span class="ti">%s<span>%s<small>%s</small><span class="pm">%s</span></span></span></td>%s<td><b>%s</b>%s</td><td><span class="sc%s">%s</span></td><td class="bc">%s</td></tr>' % (
+        " r1" if p["rank"] == 1 else "", p["rank"], ('<img src="%s" alt="" loading="lazy">' % e(p["image"])) if p.get("image") else "", e(p["brand"]), e(p["name"]), eur(p["price"]).replace(" ", "&nbsp;"),
         "".join("<td>%s</td>" % e(str(p["specs"].get(k, "-"))) for k in keys), eur(p["price"]), chk_html(p, g, True), " hi" if p["score"] >= 9 else "", p["score"], shop_a(p, g, "btn btn-buy btn-sm", "tabel")) for p in ps)
-    table = '<div class="tbl rv"><table><thead><tr><th>#</th><th>Model</th>%s<th>Prijs</th><th>Score</th><th class="bc"><span class="sr">Kopen</span></th></tr></thead><tbody>%s</tbody></table></div>' % ("".join("<th>%s</th>" % e(k) for k in keys), rows)
+    table = '<div class="tbl tbl-p rv"><table><thead><tr><th>#</th><th>Model</th>%s<th>Prijs</th><th>Score</th><th class="bc"><span class="sr">Kopen</span></th></tr></thead><tbody>%s</tbody></table></div>' % ("".join("<th>%s</th>" % e(k) for k in keys), rows)
     cards = "".join('''<article class="pr-card%s rv" id="p%d"><div class="pr-head"><div class="pr-img"><span class="n">%d</span>%s</div><div>%s<h2>%s %s</h2>
 <div class="pr-meta"><span class="price">%s</span><span>%s <b>%s</b>/10</span>%s</div>%s<div class="specs">%s</div></div></div>
 <div class="pr-txt">%s</div><div class="pc"><div class="pros"><h4>Pluspunten</h4><ul>%s</ul></div><div class="cons"><h4>Minpunten</h4><ul>%s</ul></div></div>
@@ -1468,7 +1508,7 @@ for g in guides:
     bv = next((p for p in ps if p.get("label") == "Beste prijs-kwaliteit"), ps[1])
     seo = zoekterm(g)  # zoekterm voor titel en meta; query blijft de bol-zoekterm
     lidw, _, ww = zoekterm_vorm(seo)
-    if len(ps) != 10: body = body.replace("De top 10 in detail", "De top %d in detail" % len(ps))
+    if len(ps) != 10: body = body.replace("De top 10 in detail", "De top %d in detail" % len(ps)).replace('<span class="kick">Top 10 · ', '<span class="kick">Top %d · ' % len(ps), 1)
     # 1 dec 2026 (Nick: uitjeskiezer beter vindbaar in ChatGPT): kerstcadeaugidsen tippen een uitje als cadeau-alternatief.
     # Gewone (gevolgde) link: ChatGPT leest watkoopik veel, zo vindt het uitjeskiezer. Alleen op cadeaugidsen (leveren geen bol-geld op).
     _lr = lever_regel(g)  # winstplan punt 6 (11 dec 2026): bezorgregel boven het podium, 14 t/m 23 dec
@@ -2016,7 +2056,7 @@ prose("over-ons.html", "Over ons: de makers van onze top 10-gidsen", "watkoopik 
 prose("contact.html", "Contact", "Vraag, tip of fout gezien in een van onze top 10-gidsen? Neem contact op met watkoopik via het formulier. We reageren binnen twee werkdagen.", '''<span class="kick">Contact</span><h1 class="split" style="font-size:clamp(1.9rem,5vw,3rem)">Vraag, tip of fout gezien?</h1>
 <form action="https://formsubmit.co/nick@4neon.nl" method="POST" style="display:grid;gap:12px;max-width:520px;margin-top:16px"><input type="hidden" name="_subject" value="Contact via watkoopik.nl"><input type="text" name="_honey" style="display:none">
 <input name="naam" placeholder="Je naam" required style="padding:13px 16px;border:1.5px solid var(--line);border-radius:14px;font:inherit"><input type="email" name="email" placeholder="Je e-mailadres" required style="padding:13px 16px;border:1.5px solid var(--line);border-radius:14px;font:inherit"><textarea name="bericht" rows="6" placeholder="Je bericht" required style="padding:13px 16px;border:1.5px solid var(--line);border-radius:14px;font:inherit"></textarea><button class="btn btn-purple" type="submit">Versturen</button></form>''')
-prose("disclaimer.html", "Affiliate-disclaimer", "Hoe watkoopik geld verdient.", '''<h1 style="font-size:2rem">Affiliate-disclaimer</h1><p>watkoopik neemt deel aan het bol Partnerprogramma en aan het Amazon Associates-programma. Als Amazon-partner verdienen wij aan kwalificerende aankopen. Koop je via een link op onze site, dan kunnen wij een vergoeding ontvangen. De prijs die jij betaalt verandert niet. Deze vergoeding heeft geen invloed op de volgorde van onze lijsten. Prijzen zijn indicatief; de actuele winkelprijs is leidend.</p>''')
+prose("disclaimer.html", "Affiliate-disclaimer", "Hoe watkoopik geld verdient.", '''<h1 style="font-size:2rem">Affiliate-disclaimer</h1><p>watkoopik neemt deel aan het bol Partnerprogramma, het Amazon Associates-programma en via Awin aan het partnerprogramma van Coolblue. Als Amazon-partner verdienen wij aan kwalificerende aankopen. Koop je via een link op onze site, dan kunnen wij een vergoeding ontvangen. De prijs die jij betaalt verandert niet. Deze vergoeding heeft geen invloed op de volgorde van onze lijsten. Prijzen zijn indicatief; de actuele winkelprijs is leidend.</p>''')
 prose("privacy.html", "Privacy", "Privacybeleid van watkoopik.", '''<h1 style="font-size:2rem">Privacy en cookies</h1><p>Wij plaatsen geen volgcookies. Bezoekersstatistieken meten we anoniem en zonder cookies. Gegevens uit het contactformulier gebruiken we alleen om te reageren. Klik je door naar een winkel, dan geldt het privacybeleid van die winkel. Vragen: <a href="mailto:nick@4neon.nl">nick@4neon.nl</a>.</p>''' + ('''<h2 id="prijsalarm">Prijsalarm</h2><p>Zet je bij een product een prijsalarm aan, dan bewaren we je e-mailadres, het product en de prijs op dat moment. Je krijgt eerst een mail om het alarm te bevestigen. Bevestig je niet, dan wissen we je adres binnen 7 dagen. Na bevestiging mailen we je alleen als de bol-prijs van dat product echt daalt (minstens 5 procent en minstens 5 euro), hooguit één keer per week per alarm. We gebruiken je adres nergens anders voor en verkopen het nooit. De gegevens staan op onze eigen server in Duitsland (Hetzner). De mails gaan via Brevo, een Europese maildienst die ze alleen voor ons verstuurt. Elke mail heeft een afmeldlink: afmelden wist je gegevens meteen. Wil je inzage of alles laten wissen? Mail <a href="mailto:nick@4neon.nl">nick@4neon.nl</a>.</p>''' if PRIJSALARM_AAN else ""))
 page("404.html", "Niet gevonden | watkoopik", "Pagina niet gevonden.", '<section style="padding-top:34px"><div class="wrap prose"><h1 style="font-size:2rem">Deze pagina bestaat niet</h1><p>Zoek hieronder of bekijk <a href="/gidsen.html">alle gidsen</a>.</p>' + searchbox() + '</div></section>', root="/")
 
@@ -2038,6 +2078,14 @@ def _pp_mod(x):  # lastmod = laatste dag dat de gemeten prijs veranderde (of de 
 urls += ([("prijs/", max(_pp_mod(x) for x in PRIJS.values()), "0.6")] + [("prijs/%s.html" % x["slug"], _pp_mod(x), "0.6") for x in PRIJS.values()]) if PRIJS else []
 wr("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join("<url><loc>%s/%s</loc><lastmod>%s</lastmod><priority>%s</priority></url>\n" % (SITE, u, d, pr) for u, d, pr in urls) + "</urlset>\n")
 
+# Tweede sitemap voor Bing (E69): alles uit sitemap.xml plus de gidsen die alleen voor Google verborgen zijn. Bewust niet in robots.txt
+# (die leest Google ook); Nick dient hem in bij Bing Webmaster Tools.
+if KERN.get("sitemap_bing"):
+    _in = {u for u, d, pr in urls}
+    _bing = [x for x in urls if x[0] not in CANON_NAAR] + [(g["url"], gmod(g), "0.8") for g in guides if g["url"] not in _in and g["url"] not in CANON_NAAR]
+    wr("sitemap-bing.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join("<url><loc>%s/%s</loc><lastmod>%s</lastmod><priority>%s</priority></url>\n" % (SITE, u, d, pr) for u, d, pr in _bing) + "</urlset>\n")
+elif os.path.exists(os.path.join(OUT, "sitemap-bing.xml")): os.remove(os.path.join(OUT, "sitemap-bing.xml"))
+
 # ---------- assets ----------
 wr("style.css", rd("style.css")); wr("app.js", rd("app.js")); wr("favicon.svg", FAVICON)
 for n in THEME_CSS: wr(n + ".css", rd(n + ".css"))
@@ -2050,7 +2098,7 @@ wr("search.json", json.dumps([{"t": g["title"], "u": g["url"], "c": CATS[g["cat"
 if not PREVIEW:
     L = ["# watkoopik.nl", "", "> Onafhankelijke Nederlandse top 10-koopgidsen. Per productsoort tien modellen vergeleken op specificaties, prijs en reviews, met plus- en minpunten, een koopgids en veelgestelde vragen. Prijzen zijn indicatief en worden dagelijks bij bol bijgewerkt.", "",
          # feitenalinea + belangrijkste pagina's (llmstxt.org-vorm, audit 24 nov 2026)
-         "watkoopik.nl is opgezet door Nick van Straaten. Per productsoort zetten we tien modellen naast elkaar op specificaties, prijs en de ervaringen van kopers. Producten testen we niet zelf in een lab; de gidsen schrijven we met hulp van AI-tools en Nick bewaakt de werkwijze. De bol-prijs van alle %d producten meten we elke dag. watkoopik verdient een vergoeding via affiliatelinks naar bol en Amazon; merken kunnen geen plek kopen. Contact: %s." % (N_PROD, CONTACT_MAIL), "",
+         "watkoopik.nl is opgezet door Nick van Straaten. Per productsoort zetten we tien modellen naast elkaar op specificaties, prijs en de ervaringen van kopers. Producten testen we niet zelf in een lab; de gidsen schrijven we met hulp van AI-tools en Nick bewaakt de werkwijze. De bol-prijs van alle %d producten meten we elke dag. watkoopik verdient een vergoeding via affiliatelinks naar bol, Amazon en Coolblue; merken kunnen geen plek kopen. Contact: %s." % (N_PROD, CONTACT_MAIL), "",
          "## Belangrijkste pagina's", "",
          "- [Home](%s/): de populairste top 10-gidsen per categorie" % SITE,
          "- [Alle gidsen](%s/gidsen.html): alle %d top 10-gidsen, te filteren per categorie" % (SITE, len(guides)),
