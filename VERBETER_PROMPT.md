@@ -43,7 +43,7 @@ GRENZEN (nooit doen):
  - Geen geld uitgeven, geen abonnementen, geen advertenties, geen accounts aanmaken, geen wachtwoorden invoeren.
  - Geen nieuwe websites of domeinen; alles blijft binnen watkoopik.nl.
  - Geen volledig visueel herontwerp; kleine, gemeten verbeteringen.
- - Geen producten van Pegasus Depot of G&C Systems. Nooit "getest" claimen. Nooit em- of en-dashes, nooit ", en".
+ - Geen producten van bol-verkoper Pegasus Depot. Nooit "getest" claimen. Nooit em- of en-dashes, nooit ", en".
  - Geen DM's, geen koude berichten, geen massaal volgen of ontvolgen.
  - Verwijder nooit gidsen, data of het Google-verificatiebestand google4218b8e7509e4b91.html.
  - Verander de routine-prompts (PINTEREST_PROMPT.md, REEL_PROMPT.md, ENGAGE_PROMPT.md, REPORT_PROMPT.md) alleen in kleine, gemotiveerde stappen en noteer dat.

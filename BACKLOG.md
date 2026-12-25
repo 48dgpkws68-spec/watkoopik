@@ -43,8 +43,8 @@ Formaat: slug | cat | query | titel | emoji
 [-] beste-gaming-laptop-onder-800-euro | computer | gaming laptop onder 800 euro | De 10 beste gaming laptops onder 800 euro van 2026 | 🎮 (google_wacht, laptopladder) (14 dec nacht: bol heeft geen gaming laptop met RTX onder 736 euro, goedkoopste MSI Thin 15 849)
 [-] beste-gaming-laptop-onder-1000-euro | computer | gaming laptop onder 1000 euro | De 10 beste gaming laptops onder 1000 euro van 2026 | 🎮 (google_wacht, laptopladder) (14 dec ochtend: bol levert maar 2 gaming laptops onder 920 euro, MSI Thin 15 849 en ASUS TUF F16 899)
 [-] beste-gaming-laptop-onder-1200-euro | computer | gaming laptop onder 1200 euro | De 10 beste gaming laptops onder 1200 euro van 2026 | 🎮 (google_wacht, laptopladder) (14 dec middag: bol levert onder 1104 euro alleen MSI Thin 15 849 en ASUS TUF F16 899, ladder bij bol op)
-# CATEGORIERANGORDE (winstplan punt 11, gemeten 11 dec 2026 met python3 ../groeimotor/verkopen.py: 95 bestellingen in 28 dagen, 488,57 commissie). Kies bij twijfel tussen open regels de hoogste categorie:
-#  1. Slapen en wonen (dekbed, topper, matras, kussen, plaid, kerst): 5,8% bij bol en 26-112 euro commissie per categorie. 2. Sport en fitness (loopband, drinkfles, luchtbed): 5,8-6,6%. 3. Dure elektronica en witgoed (tv, robotstofzuiger, koelkast, kachel, luchtreiniger): 3,3% maar hoge bonnen (tv 80,89 uit 6 regels). 4. Speelgoed 4,1%, verzorging 5%: alleen als ChatGPT-vraag sterk is. Telefoon, tablet en gaming-accessoires: geen nieuwe gidsen (3,3% op bonnen onder 30 euro).
+# CATEGORIERANGORDE (winstplan punt 11, gemeten 11 dec 2026 met python3 ../groeimotor/verkopen.py). Kies bij twijfel tussen open regels de hoogste categorie:
+#  1. Slapen en wonen (dekbed, topper, matras, kussen, plaid, kerst): leveren het meest op. 2. Sport en fitness (loopband, drinkfles, luchtbed): 5,8-6,6%. 3. Dure elektronica en witgoed (tv, robotstofzuiger, koelkast, kachel, luchtreiniger): 3,3% maar hoge bonnen. 4. Speelgoed 4,1%, verzorging 5%: alleen als ChatGPT-vraag sterk is. Telefoon, tablet en gaming-accessoires: geen nieuwe gidsen (3,3% op bonnen onder 30 euro).
 # Telefoonaccessoires geschrapt (winstplan 11 dec 2026): geen gidsen over hoesjes, screenprotectors, opladers, snelladers, powerbanks of oplaadstations (0,02 euro per klik). Niet opnieuw toevoegen.
 
 # ChatGPT-spoor nachtrun 25 dec 2026: vier nieuwe productsoorten (keuken, winter/buiten, gereedschap, auto/wintersport)
@@ -264,7 +264,7 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-roeitrainer | sport | roeitrainer | De 10 beste roeitrainers van 2026 | 🚣 (google_wacht)
 [x] beste-halterset | sport | halterset | De 10 beste haltersets van 2026 | 🏋️ (google_wacht)
 
-# weekrapport 6 dec 2026 (Search Console: luchtreiniger allergie-cluster ~100 vertoningen op positie 30-50; bol 27 orders · 131,91 euro; december = cadeaus). huisstofmijt-regel staat verderop open (regel beste-luchtreiniger-huisstofmijt), die eerst pakken.
+# weekrapport 6 dec 2026 (Search Console: luchtreiniger allergie-cluster ~100 vertoningen op positie 30-50; december = cadeaus). huisstofmijt-regel staat verderop open (regel beste-luchtreiniger-huisstofmijt), die eerst pakken.
 [-] beste-cadeau-voor-haar-onder-50-euro | cadeaus | cadeau voor haar onder 50 euro | De 10 beste cadeaus voor haar onder 50 euro van 2026 | 🎁 (25 dec 2026: cadeaus: lage opbrengst per bezoek en het seizoen is voorbij)
 
 # groeimotor 4 dec 2026 (S34): januari-opvolgers kerstboomfamilie, ChatGPT-spoor; gaan voor de open regels hieronder
@@ -283,7 +283,7 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-cadeau-1-jarige | speelgoed | speelgoed 1 jaar | De 10 beste cadeaus voor 1-jarigen van 2026 | 🧸
 [x] beste-speelkeuken | speelgoed | speelkeuken | De 10 beste speelkeukens van 2026 | 🍳
 [x] beste-playmobil | speelgoed | playmobil | De 10 beste Playmobil-sets van 2026 | 🏰
-# weekrapport 29 nov 2026 (Black Friday-week t/m 1 dec: eerst dure producten; vanaf 2 dec gaan de open speelgoed- en cadeauregels verderop weer voor). 34 bol-orders en 184,85 euro commissie in 7 dagen: tv's (Philips 55 inch, Samsung 50 inch, LG 43 inch), robotstofzuigers met dweil (3x Dreame L10s Ultra van 289 euro + eufy), kunstkerstboom 210 cm (26 bol-kliks, 2x Triumph Tree van 179 euro), sfeerhaard en oliegevulde radiator.
+# weekrapport 29 nov 2026 (Black Friday-week t/m 1 dec: eerst dure producten; vanaf 2 dec gaan de open speelgoed- en cadeauregels verderop weer voor). Best verkocht in 7 dagen: tv's (Philips 55 inch, Samsung 50 inch, LG 43 inch), robotstofzuigers met dweil (3x Dreame L10s Ultra van 289 euro + eufy), kunstkerstboom 210 cm (26 bol-kliks, 2x Triumph Tree van 179 euro), sfeerhaard en oliegevulde radiator.
 [x] beste-robotstofzuiger-met-dweilfunctie-onder-400-euro | huishouden | robotstofzuiger met dweilfunctie onder 400 euro | De 10 beste robotstofzuigers met dweilfunctie onder 400 euro van 2026 | 🤖 (google_wacht, ChatGPT-spoor 30 nov)
 [x] beste-tv-55-inch-onder-600-euro | elektronica | 55 inch tv onder 600 euro | De 10 beste tv's van 55 inch onder 600 euro van 2026 | 📺 (google_wacht, ChatGPT-spoor 30 nov)
 [x] beste-kunstkerstboom-onder-200-euro | wonen | kunstkerstboom onder 200 euro | De 10 beste kunstkerstbomen onder 200 euro van 2026 | 🎄 (google_wacht, ChatGPT-spoor 30 nov middag)
