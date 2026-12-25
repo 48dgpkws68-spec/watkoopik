@@ -1604,9 +1604,19 @@
     "paar": true,
     "waarom": "niet meer leverbaar bij bol",
     "bron": "data"
+   },
+   {
+    "d": "2026-12-25",
+    "t": "vervangen",
+    "uit": "LG 50QNED86A6C",
+    "in": "LG 50QNED87A6D",
+    "plek": 5,
+    "paar": true,
+    "waarom": "niet meer leverbaar bij bol",
+    "bron": "data"
    }
   ],
-  "_tot": "1b07aa508ee213c4ff168fa5cc95775069846884",
+  "_tot": "18e44b4013badb2085fe9d12687d0cb3321200f5",
   "_ps": [
    {
     "brand": "Hisense",
@@ -1630,8 +1640,8 @@
    },
    {
     "brand": "LG",
-    "name": "50QNED86A6C",
-    "ean": "8806096396520"
+    "name": "50QNED87A6D",
+    "ean": "8806096383827"
    },
    {
     "brand": "Hisense",
@@ -1743,9 +1753,19 @@
     "in": "Apple MacBook Air 13 inch M2 (2022) 8 GB 256 GB",
     "plek": 1,
     "paar": true
+   },
+   {
+    "d": "2026-12-25",
+    "t": "vervangen",
+    "uit": "ASUS Vivobook 15 X1504VA-BQ2961W Core i5 16 GB 512 GB",
+    "in": "ASUS Vivobook 15 X1504VA-BQ5487W Core 5 16 GB 512 GB",
+    "plek": 7,
+    "paar": true,
+    "waarom": "andere uitvoering, vorige niet meer leverbaar",
+    "bron": "data"
    }
   ],
-  "_tot": "604a72bf6d29a8a8604494eae84cfd0b47654882",
+  "_tot": "18e44b4013badb2085fe9d12687d0cb3321200f5",
   "_ps": [
    {
     "brand": "Apple",
@@ -1779,8 +1799,8 @@
    },
    {
     "brand": "ASUS",
-    "name": "Vivobook 15 X1504VA-BQ2961W Core i5 16 GB 512 GB",
-    "ean": "4711636040044"
+    "name": "Vivobook 15 X1504VA-BQ5487W Core 5 16 GB 512 GB",
+    "ean": "4711636498289"
    },
    {
     "brand": "Acer",
@@ -2650,9 +2670,19 @@
     "paar": true,
     "waarom": "niet meer leverbaar bij bol",
     "bron": "data"
+   },
+   {
+    "d": "2026-12-25",
+    "t": "vervangen",
+    "uit": "Hisense 3S Serie DH3S902BW3",
+    "in": "Hisense 3S Serie DH3S802BW2",
+    "plek": 10,
+    "paar": true,
+    "waarom": "niet meer leverbaar bij bol",
+    "bron": "data"
    }
   ],
-  "_tot": "1b07aa508ee213c4ff168fa5cc95775069846884",
+  "_tot": "18e44b4013badb2085fe9d12687d0cb3321200f5",
   "_ps": [
    {
     "brand": "Samsung",
@@ -2701,8 +2731,8 @@
    },
    {
     "brand": "Hisense",
-    "name": "3S Serie DH3S902BW3",
-    "ean": "6901101829610"
+    "name": "3S Serie DH3S802BW2",
+    "ean": "6901101829634"
    }
   ]
  },

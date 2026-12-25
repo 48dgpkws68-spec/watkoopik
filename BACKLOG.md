@@ -7,10 +7,10 @@ Formaat: slug | cat | query | titel | emoji
 # Slapen en tv rusten op de meeste bestellingen. Stofzuigers en kachels liggen dicht bij slapen, hun onderlinge volgorde is niet zeker.
 # Nieuwste cijfers: python3 ../groeimotor/waarde.py (schrijft ../groeimotor/waarde.json). Het aantal gidsen per dag verandert hierdoor niet, alleen de volgorde.
 # Regels: hooguit 5 dezelfde producten als in een bestaande gids, minimaal 4.500 woorden, google_wacht aan. Staat er een maand bij, sla de regel tot die maand over.
-[ ] beste-steelstofzuiger-onder-300-euro | huishouden | steelstofzuiger onder 300 euro | De 10 beste steelstofzuigers onder 300 euro van 2026 | 🧹 (google_wacht, alleen modellen van 200 tot 300 euro, zo geen overlap met de gids onder 200 euro)
-[ ] beste-steelstofzuiger-met-dweilfunctie | huishouden | steelstofzuiger met dweilfunctie | De 10 beste steelstofzuigers met dweilfunctie van 2026 | 🧹 (google_wacht)
-[ ] beste-tapijtreiniger | huishouden | tapijtreiniger | De 10 beste tapijtreinigers van 2026 | 🧽 (google_wacht)
-[ ] beste-stofzuiger-zonder-zak | huishouden | stofzuiger zonder zak | De 10 beste stofzuigers zonder zak van 2026 | 🌀 (google_wacht, tegenhanger van beste-stofzuiger-met-zak)
+[x] beste-steelstofzuiger-onder-300-euro | huishouden | steelstofzuiger onder 300 euro | De 10 beste steelstofzuigers onder 300 euro van 2026 | 🧹 (google_wacht, alleen modellen van 200 tot 300 euro, zo geen overlap met de gids onder 200 euro)
+[x] beste-steelstofzuiger-met-dweilfunctie | huishouden | steelstofzuiger met dweilfunctie | De 10 beste steelstofzuigers met dweilfunctie van 2026 | 🧹 (google_wacht)
+[x] beste-tapijtreiniger | huishouden | tapijtreiniger | De 10 beste tapijtreinigers van 2026 | 🧽 (google_wacht)
+[x] beste-stofzuiger-zonder-zak | huishouden | stofzuiger zonder zak | De 10 beste stofzuigers zonder zak van 2026 | 🌀 (google_wacht, tegenhanger van beste-stofzuiger-met-zak)
 [ ] beste-thuisbatterij-met-stekker | klussen | thuisbatterij met stekker | De 10 beste thuisbatterijen met stekker van 2026 | 🔋 (google_wacht, salderen stopt op 1 januari 2027, geen besparing beloven)
 [ ] beste-powerstation | klussen | powerstation | De 10 beste powerstations van 2026 | 🔋 (google_wacht)
 [ ] beste-ipl-apparaat | verzorging | ipl apparaat | De 10 beste IPL-apparaten van 2026 | ✨ (google_wacht)
