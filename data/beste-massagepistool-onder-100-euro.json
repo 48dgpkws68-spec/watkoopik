@@ -15,7 +15,7 @@
   ],
   "ico": "💪",
   "color": "#b3361b",
-  "updated": "2026-12-08",
+  "updated": "2026-12-25",
   "published": "2026-12-08",
   "reviews_total": "",
   "google_wacht": true,
@@ -71,14 +71,15 @@
         "2026-12-21": 89.0,
         "2026-12-22": 89.0,
         "2026-12-23": 89.0,
-        "2026-12-24": 89.0
+        "2026-12-24": 89.0,
+        "2026-12-25": 89.0
       },
       "low_price": 79.99,
       "ph_ean": "8720892514295",
       "rating": 4.7,
-      "synced": "2026-12-24",
+      "synced": "2026-12-25",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24",
+      "levering_check": "2026-12-25",
       "prev_price": 79.99,
       "prev_date": "2026-12-16"
     },
@@ -127,14 +128,15 @@
         "2026-12-21": 79.65,
         "2026-12-22": 79.65,
         "2026-12-23": 79.65,
-        "2026-12-24": 79.65
+        "2026-12-24": 79.65,
+        "2026-12-25": 79.65
       },
       "low_price": 79.65,
       "ph_ean": "8720844039968",
       "rating": 4.8,
-      "synced": "2026-12-24",
-      "levering": "7 dagen",
-      "levering_check": "2026-12-24"
+      "synced": "2026-12-25",
+      "levering": "6 dagen",
+      "levering_check": "2026-12-25"
     },
     {
       "brand": "Northwall",
@@ -181,16 +183,17 @@
         "2026-12-21": 55.99,
         "2026-12-22": 55.99,
         "2026-12-23": 55.99,
-        "2026-12-24": 59.95
+        "2026-12-24": 59.95,
+        "2026-12-25": 59.95
       },
       "low_price": 49.99,
       "ph_ean": "5430001973761",
       "rating": 4.6,
-      "synced": "2026-12-24",
+      "synced": "2026-12-25",
       "prev_price": 55.99,
       "prev_date": "2026-12-23",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24"
+      "levering_check": "2026-12-25"
     },
     {
       "brand": "MusclePro",
@@ -237,14 +240,15 @@
         "2026-12-21": 34.95,
         "2026-12-22": 34.95,
         "2026-12-23": 34.95,
-        "2026-12-24": 34.95
+        "2026-12-24": 34.95,
+        "2026-12-25": 34.95
       },
       "low_price": 29.95,
       "ph_ean": "8720892187796",
       "rating": 4.6,
-      "synced": "2026-12-24",
+      "synced": "2026-12-25",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24",
+      "levering_check": "2026-12-25",
       "prev_price": 29.95,
       "prev_date": "2026-12-13"
     },
@@ -293,14 +297,15 @@
         "2026-12-21": 59.0,
         "2026-12-22": 59.0,
         "2026-12-23": 59.0,
-        "2026-12-24": 59.0
+        "2026-12-24": 59.0,
+        "2026-12-25": 59.0
       },
       "low_price": 44.99,
       "ph_ean": "8720892514219",
       "rating": 4.7,
-      "synced": "2026-12-24",
+      "synced": "2026-12-25",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24",
+      "levering_check": "2026-12-25",
       "prev_price": 149.0,
       "prev_date": "2026-12-21"
     },
@@ -349,28 +354,28 @@
         "2026-12-21": 59.99,
         "2026-12-22": 59.99,
         "2026-12-23": 59.99,
-        "2026-12-24": 59.99
+        "2026-12-24": 59.99,
+        "2026-12-25": 59.99
       },
       "low_price": 45.99,
       "ph_ean": "8720989000007",
       "rating": 4.6,
-      "synced": "2026-12-24",
+      "synced": "2026-12-25",
       "prev_price": 64.99,
       "prev_date": "2026-12-16",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24"
+      "levering_check": "2026-12-25"
     },
     {
       "brand": "Beurer",
-      "name": "MG 97 PowerReload Compact",
+      "name": "MG 99 Massage Gun",
       "price": 59.99,
       "score": 8.3,
       "label": null,
-      "reviews": "bol-score 4,4 van 5",
-      "oneliner": "Compacte massage gun van het Duitse merk Beurer met 5 standen.",
+      "oneliner": "Massage gun van het Duitse merk Beurer met 5 standen en 4 opzetstukken.",
       "specs": {
-        "Type": "Compact",
-        "Extra": "5 standen",
+        "Type": "Standaard",
+        "Extra": "5 intensiteiten, 4 opzetstukken",
         "Geschikt voor": "Wie kiest voor een bekend merk"
       },
       "pros": [
@@ -384,26 +389,21 @@
         "Minder standen dan de concurrentie"
       ],
       "ideal": "Wie liever een bekend merk koopt met goede service dan het meeste voor zijn geld.",
-      "text": "De Beurer MG 97 PowerReload Compact is de keuze voor wie waarde hecht aan een bekend merk. Beurer maakt al jaren gezondheidsproducten en heeft een goede klantenservice in Nederland en België. Dat geeft zekerheid als er na een jaar iets met de accu of de motor gebeurt. Het pistool is compact en ligt prettig in de hand, ook als je je eigen schouders masseert.\n\nMet 5 standen is de bediening eenvoudig: je kiest snel een stand zonder door menu's te klikken. Voor rond de 60 euro krijg je wel minder dan bij Northwall of Maicura, die voor hetzelfde geld meer opzetstukken en meer kracht bieden. Daar betaal je dus voor de naam en de service. Gebruik je hem vooral voor ontspanning en wil je geen gedoe, dan is dit een prima keuze. Zoek je het meeste pistool voor je geld, kijk dan hoger in deze lijst.",
-      "ean": "4211125106386",
-      "bol_title": "Beurer MG 97 PowerReload Compact Massage Gun – Massage Apparaat & Massagepistool voor Spieren – 5 Standen – 5 Opzetstukken – 10 mm Amplitude – Tot 4 Uur Accu – 3 Jaar Garantie",
-      "url": "https://www.bol.com/nl/nl/p/beurer-mg-97-powerreload-compact-massage-gun-massage-apparaat-massagepistool-voor-spieren-5-standen-5-opzetstukken-10-mm-amplitude-tot-4-uur-accu-3-jaar-garantie/9300000361740833/",
-      "image": "https://media.s-bol.com/gzz5DEnzgrDY/0YzzvlK/550x534.jpg",
+      "text": "De Beurer MG 99 is de keuze voor wie waarde hecht aan een bekend merk. Beurer maakt al jaren gezondheidsproducten en heeft een goede klantenservice in Nederland en België. Dat geeft zekerheid als er na een jaar iets met de accu of de motor gebeurt. Het pistool ligt prettig in de hand, heeft 4 opzetstukken en de accu gaat volgens Beurer tot 5 uur mee.\n\nMet 5 standen is de bediening eenvoudig: je kiest snel een stand zonder door menu's te klikken. Voor 59,99 euro krijg je wel minder dan bij Northwall of Maicura, die voor hetzelfde geld meer opzetstukken en meer kracht bieden. Daar betaal je dus voor de naam en de service. Gebruik je hem vooral voor ontspanning en wil je geen gedoe, dan is dit een prima keuze. Zoek je het meeste pistool voor je geld, kijk dan hoger in deze lijst.",
+      "ean": "4211125650032",
+      "ph_ean": "4211125650032",
+      "bol_title": "Beurer MG 99 Massage Gun - Massageapparaat - Triggerpoints - 5 Intensiteitsniveaus - 4 Opzetstukken - 5 Uur draadloos gebruik - Krachtig vermogen - 3 Jaar garantie",
+      "url": "https://www.bol.com/nl/nl/p/beurer-mg-99-massage-gun-massageapparaat-triggerpoints-5-intensiteitsniveaus-4-opzetstukken/9300000056970176/",
+      "image": "https://media.s-bol.com/OnKAZQL0W8rN/RgY20Zz/550x547.jpg",
       "ph": {
-        "2026-12-08": 59.99,
-        "2026-12-09": 59.99,
-        "2026-12-10": 59.99,
-        "2026-12-11": 59.99,
-        "2026-12-12": 59.99,
-        "2026-12-13": 59.99,
-        "2026-12-14": 59.99
+        "2026-12-25": 59.99
       },
       "low_price": 59.99,
-      "ph_ean": "4211125106386",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-25",
       "rating": 4.4,
-      "synced": "2026-12-24",
-      "levering": "",
-      "levering_check": "2026-12-24"
+      "reviews": "bol-score 4,4 van 5",
+      "synced": "2026-12-25"
     },
     {
       "brand": "FITAGE",
@@ -450,16 +450,17 @@
         "2026-12-21": 44.99,
         "2026-12-22": 44.99,
         "2026-12-23": 44.99,
-        "2026-12-24": 49.99
+        "2026-12-24": 49.99,
+        "2026-12-25": 49.99
       },
       "low_price": 31.99,
       "ph_ean": "8721139120019",
       "rating": 4.5,
-      "synced": "2026-12-24",
+      "synced": "2026-12-25",
       "prev_price": 44.99,
       "prev_date": "2026-12-23",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24"
+      "levering_check": "2026-12-25"
     },
     {
       "brand": "2BEHEALTHY",
@@ -505,14 +506,15 @@
         "2026-12-21": 59.95,
         "2026-12-22": 59.95,
         "2026-12-23": 59.95,
-        "2026-12-24": 59.95
+        "2026-12-24": 59.95,
+        "2026-12-25": 59.95
       },
       "low_price": 49.95,
       "ph_ean": "8721008363448",
       "rating": 4.4,
-      "synced": "2026-12-24",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24",
+      "synced": "2026-12-25",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-25",
       "prev_price": 49.95,
       "prev_date": "2026-12-15"
     },
@@ -561,14 +563,15 @@
         "2026-12-21": 29.95,
         "2026-12-22": 29.95,
         "2026-12-23": 29.95,
-        "2026-12-24": 29.95
+        "2026-12-24": 29.95,
+        "2026-12-25": 29.95
       },
       "low_price": 29.95,
       "ph_ean": "8720094183404",
       "rating": 4.4,
-      "synced": "2026-12-24",
-      "levering": "6 dagen",
-      "levering_check": "2026-12-24"
+      "synced": "2026-12-25",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-25"
     }
   ],
   "guide": [
@@ -621,6 +624,14 @@
     {
       "q": "Wanneer is een massagepistool goedkoper?",
       "a": "Rond Black Friday en in januari zijn massagepistolen vaak in de aanbieding. Kijk bij elk model in deze gids naar onze prijsgeschiedenis."
+    }
+  ],
+  "wissels": [
+    {
+      "d": "2026-12-25",
+      "uit": "Beurer MG 97 PowerReload Compact",
+      "in": "Beurer MG 99 Massage Gun",
+      "waarom": "niet meer leverbaar bij bol"
     }
   ]
 }
