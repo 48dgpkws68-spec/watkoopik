@@ -1185,6 +1185,12 @@ except Exception:
 _by_slug = {g["slug"]: g for g in guides}
 popular = [_by_slug[s] for s in _pop if s in _by_slug]
 popular += [g for g in guides if g not in popular]
+# na kerst (25 dec 2026): van 25 december t/m 30 september zakken kerst-, advent- en Sinterklaasgidsen onderaan de populairlijst (hero, chips,
+# winnaarsband). De lijst telt weergaven van 7 dagen en bleef anders tot begin januari kerstbomen tonen. Gaat vanzelf aan en uit.
+def kerst_zakt(slug, d=None):
+    d = d or TODAY
+    return 0 if (10, 1) <= (d.month, d.day) <= (12, 24) or not re.search(r"kerst|sinterklaas|adventskalender", slug) else 1
+popular.sort(key=lambda g: kerst_zakt(g["slug"]))
 # hero-band en winnaarsband: alleen de 60 / 48 populairste gidsen (was alle gidsen x2, ruim 700 afbeeldingen met blur op mobiel)
 items = mq_items(gl=popular)[:60]
 half = len(items) // 2
@@ -1248,7 +1254,7 @@ seizoen = [_by_slug[s] for s in SEIZOEN_SLUGS if s in _by_slug]
 # Goede voornemens en winter: fitness, airfryer, weegschaal, smartwatch, warmte, licht en slapen (dekbedden verkochten al op 9 en 10 dec).
 JANUARI_SLUGS = ["beste-hometrainer", "beste-loopband-onder-300-euro", "beste-airfryer-onder-100-euro", "beste-weegschaal", "beste-smartwatch",
                  "beste-elektrische-deken", "beste-daglichtlamp", "beste-donzen-dekbed", "beste-topper-zijslaper", "beste-matras-180x200"]
-JANUARI_VAN, JANUARI_TOT = datetime.date(2026, 12, 26), datetime.date(2027, 1, 31)
+JANUARI_VAN, JANUARI_TOT = datetime.date(2026, 12, 25), datetime.date(2027, 1, 31)
 januari = [_by_slug[s] for s in JANUARI_SLUGS if s in _by_slug]
 def seizoen_sec(root=""):
     if januari and JANUARI_VAN <= TODAY <= JANUARI_TOT:
