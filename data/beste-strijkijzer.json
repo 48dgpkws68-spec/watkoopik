@@ -429,57 +429,44 @@
     },
     {
       "brand": "Philips",
-      "name": "PerfectCare 7000 Series PSG7200/20",
-      "price": 279.0,
+      "name": "PerfectCare 7000 Series PSG7150/30",
+      "price": 242.99,
       "score": 8.8,
       "label": null,
-      "reviews": "",
+      "reviews": "bol-score 4,5 van 5",
       "oneliner": "Toegankelijke Philips-stoomgenerator met OptimalTEMP en een Elite-zoolplaat.",
       "specs": {
         "Type": "Stoomgenerator",
-        "Vermogen": "3.120 W",
+        "Druk": "8 bar",
         "Stoomstoot": "600 g",
-        "Waterreservoir": "1,5 l",
+        "Waterreservoir": "1,8 l",
         "Zoolplaat": "SteamGlide Elite"
       },
       "pros": [
         "OptimalTEMP zonder instellen",
         "Stoomstoot tot 600 gram",
-        "SteamGlide Elite-zoolplaat",
-        "Functies van de 8000-serie voor minder geld"
+        "Automatische stoom via bewegingssensor",
+        "Licht strijkijzer van 800 gram"
       ],
       "cons": [
-        "Reservoir kleiner dan bij de 8000-serie",
+        "Basisstation neemt ruimte in",
         "Ontkalken blijft handwerk"
       ],
       "ideal": "Wie voor het eerst een stoomgenerator koopt en het OptimalTEMP-gemak wil voor een lager bedrag.",
-      "text": "De Philips PerfectCare 7000 PSG7200/20 is de toegankelijke stoomgenerator van Philips, in het blauw. Je krijgt dezelfde OptimalTEMP-techniek als bij het topmodel, dus geen temperatuurinstelling en geen risico op brandplekken op strijkbare stoffen. Van jeans naar zijde strijk je zonder iets aan te passen. Dat maakt hem prettig voor wie niet van strijken houdt en het zo snel mogelijk achter de rug wil hebben.\n\nOp papier doet hij weinig onder voor de 8000-serie: een stoomstoot tot 600 gram en dezelfde SteamGlide Elite-zoolplaat. Het afneembare reservoir van 1,5 liter is iets kleiner, maar volgens Philips goed voor ongeveer een uur strijken. In de ECO-stand gebruikt hij minder energie en Easy De-Calc waarschuwt met een lampje als je moet ontkalken. Het strijkijzer zelf is licht en schakelt automatisch uit als je het even laat staan. Wie twijfelt of een generator iets voor hem is, kan hier zonder groot risico instappen.",
-      "ean": "8720389065170",
-      "bol_title": "Philips 7000 series PerfectCare-stoomgenerator uit de 7000-serie",
-      "url": "https://www.bol.com/nl/nl/p/philips-7000-series-perfectcare-stoomgenerator-uit-de-7000-serie/9300000229179426/",
-      "image": "https://media.s-bol.com/18y8NMK8OPjV/jqmMNMl/550x340.jpg",
+      "text": "De Philips PerfectCare 7000 PSG7150/30 is de toegankelijke stoomgenerator van Philips. Je krijgt dezelfde OptimalTEMP-techniek als bij het topmodel, dus geen temperatuurinstelling en geen risico op brandplekken op strijkbare stoffen. Van jeans naar zijde strijk je zonder iets aan te passen. Dat maakt hem prettig voor wie niet van strijken houdt en het zo snel mogelijk achter de rug wil hebben.\n\nOp papier doet hij weinig onder voor de 8000-serie: 8 bar druk, een stoomstoot tot 600 gram en de SteamGlide Elite-zoolplaat. Een bewegingssensor herkent wanneer je strijkt en geeft dan vanzelf stoom. Het afneembare reservoir houdt 1,8 liter. Easy De-Calc helpt bij het ontkalken en het strijkijzer schakelt automatisch uit als je het even laat staan. Met 800 gram is het strijkijzer licht genoeg om gordijnen verticaal te stomen. Wie twijfelt of een generator iets voor hem is, kan hier zonder groot risico instappen.",
+      "ean": "8720389001741",
+      "bol_title": "Philips PerfectCare 7000 Series PSG7150/30 - Stoomgenerator - 8 Bar - 600 g/min Stoomstoot - 1,8L Waterreservoir - SteamGlide Elite-zoolplaat - Lichtgewicht & Krachtig",
+      "url": "https://www.bol.com/nl/nl/p/philips-perfectcare-7000-serie-psg7150-30-stoomgenerator/9300000045571255/",
+      "image": "https://media.s-bol.com/Bk2YW09yrnDQ/3657mW9/550x483.jpg",
       "ph": {
-        "2026-12-11": 269.0,
-        "2026-12-12": 269.0,
-        "2026-12-13": 269.0,
-        "2026-12-14": 291.98,
-        "2026-12-15": 291.98,
-        "2026-12-16": 301.0,
-        "2026-12-18": 284.68,
-        "2026-12-19": 273.0,
-        "2026-12-20": 273.0,
-        "2026-12-21": 273.0,
-        "2026-12-22": 273.0,
-        "2026-12-23": 273.0,
-        "2026-12-24": 279.0
+        "2026-12-25": 242.99
       },
-      "low_price": 269.0,
-      "ph_ean": "8720389065170",
+      "low_price": 242.99,
+      "ph_ean": "8720389001741",
       "synced": "2026-12-25",
-      "levering": "",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
       "levering_check": "2026-12-25",
-      "prev_price": 273.0,
-      "prev_date": "2026-12-23"
+      "rating": 4.5
     },
     {
       "brand": "Rowenta",
@@ -1035,5 +1022,13 @@
     }
   ],
   "published": "2026-10-13",
-  "noindex": true
+  "noindex": true,
+  "wissels": [
+    {
+      "d": "2026-12-25",
+      "uit": "Philips PerfectCare 7000 Series PSG7200/20",
+      "in": "Philips PerfectCare 7000 Series PSG7150/30",
+      "waarom": "niet meer leverbaar bij bol"
+    }
+  ]
 }

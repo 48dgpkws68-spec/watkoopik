@@ -394,9 +394,9 @@
     },
     {
       "brand": "Acer",
-      "name": "Chromebook Plus 516 CB516-1H-30VZ Core 3 8 GB 128 GB",
-      "ean": "4711721276273",
-      "price": 539.0,
+      "name": "Chromebook Plus 516 CB516-1H-320T Core 3 8 GB 128 GB",
+      "ean": "4711721015643",
+      "price": 569.0,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 4,8 van 5",
@@ -420,23 +420,15 @@
       ],
       "ideal": "Wie vooral in de browser werkt en een groot scherm wil.",
       "text": "De Acer Chromebook Plus 516 is een ruim Chromebook met een 16 inch scherm in WUXGA (1920 x 1200). Door die iets hogere verhouding zie je meer van een document of webpagina dan op een gewoon Full HD-scherm. Binnenin zit een Intel Core 3-processor met 8 GB werkgeheugen en 128 GB opslag.\n\nChromeOS draait op die hardware heel vlot. De laptop start in een paar seconden op en updates gaan automatisch op de achtergrond. Het toetsenbord heeft verlichting, handig in de avond. Het label Plus betekent dat Google extra functies meelevert, zoals AI-hulp in Docs en betere videobellen. Je kunt geen Windows-programma's installeren, alleen apps uit de Play Store en webapps. Werk je vooral met Gmail, Google Docs, Microsoft 365 online en streamingdiensten, dan is dit een zorgeloze keuze met een prettig groot scherm.",
-      "bol_title": "Acer Chromebook Plus 516 CB516-1H-30VZ - 16 inch - Core 3 - 8GB - 128GB - Verlicht toetsenbord - Grijs",
-      "url": "https://www.bol.com/nl/nl/p/acer-chromebook-plus-516-cb516-1h-30vz-16-inch-core-3-8gb-128gb-verlicht-toetsenbord-grijs/9300000337441613/",
-      "image": "https://media.s-bol.com/74EpxG6EK0Yw/zvLrmo5/550x545.jpg",
+      "bol_title": "Acer Chromebook Plus 516 CB516-1H-320T - 16 inch - Core 3 - 8GB - 128GB - Verlicht toetsenbord - Grijs",
+      "url": "https://www.bol.com/nl/nl/p/acer-chromebook-plus-516-cb516-1h-320t-intel-core-3-100u-16-wuxga-ips-8-gb-lpddr5-128-gb-ufs-grijs/9300000263156697/",
+      "image": "https://media.s-bol.com/746WRp0EVjK1/XogpkE8/550x420.jpg",
       "ph": {
-        "2026-12-13": 539.0,
-        "2026-12-14": 539.0,
-        "2026-12-15": 539.0,
-        "2026-12-16": 539.0,
-        "2026-12-18": 539.0,
-        "2026-12-19": 539.0,
-        "2026-12-20": 539.0,
-        "2026-12-21": 539.0,
-        "2026-12-22": 539.0
+        "2026-12-25": 569.0
       },
-      "low_price": 539.0,
-      "ph_ean": "4711721276273",
-      "levering": "",
+      "low_price": 569.0,
+      "ph_ean": "4711721015643",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
       "levering_check": "2026-12-25",
       "rating": 4.8,
       "synced": "2026-12-25"
@@ -598,6 +590,14 @@
     {
       "q": "Is een Chromebook onder 600 euro een goede keuze?",
       "a": "Als je vooral in de browser werkt wel. De Acer Chromebook Plus 516 heeft een groot 16 inch scherm en een verlicht toetsenbord. Windows-programma's kun je er niet op installeren."
+    }
+  ],
+  "wissels": [
+    {
+      "d": "2026-12-25",
+      "uit": "Acer Chromebook Plus 516 CB516-1H-30VZ Core 3 8 GB 128 GB",
+      "in": "Acer Chromebook Plus 516 CB516-1H-320T Core 3 8 GB 128 GB",
+      "waarom": "andere uitvoering, vorige niet meer leverbaar"
     }
   ]
 }
