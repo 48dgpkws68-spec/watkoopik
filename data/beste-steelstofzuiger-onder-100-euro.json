@@ -119,14 +119,15 @@
         "2026-12-21": 84.99,
         "2026-12-22": 84.99,
         "2026-12-23": 84.99,
-        "2026-12-24": 84.99
+        "2026-12-24": 84.99,
+        "2026-12-25": 84.99
       },
       "low_price": 84.99,
       "ph_ean": "6941812771921",
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-24",
+      "levering": "Uiterlijk 4 januari in huis",
+      "levering_check": "2026-12-25",
       "rating": 4.0,
-      "synced": "2026-12-24"
+      "synced": "2026-12-25"
     },
     {
       "brand": "Rowenta",
@@ -166,14 +167,15 @@
         "2026-12-21": 95.0,
         "2026-12-22": 95.0,
         "2026-12-23": 99.99,
-        "2026-12-24": 99.99
+        "2026-12-24": 99.99,
+        "2026-12-25": 99.99
       },
       "low_price": 95.0,
       "ph_ean": "3221614001819",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24",
+      "levering_check": "2026-12-25",
       "rating": 4.0,
-      "synced": "2026-12-24",
+      "synced": "2026-12-25",
       "prev_price": 95.0,
       "prev_date": "2026-12-22"
     },
@@ -215,19 +217,20 @@
         "2026-12-21": 74.99,
         "2026-12-22": 74.99,
         "2026-12-23": 74.99,
-        "2026-12-24": 74.99
+        "2026-12-24": 74.99,
+        "2026-12-25": 74.99
       },
       "low_price": 74.99,
       "ph_ean": "6955543381489",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24",
+      "levering_check": "2026-12-25",
       "rating": 4.7,
-      "synced": "2026-12-24"
+      "synced": "2026-12-25"
     },
     {
       "brand": "Princess",
       "name": "Dynamic Storm",
-      "price": 89.99,
+      "price": 99.99,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -262,14 +265,17 @@
         "2026-12-21": 89.99,
         "2026-12-22": 89.99,
         "2026-12-23": 89.99,
-        "2026-12-24": 89.99
+        "2026-12-24": 89.99,
+        "2026-12-25": 99.99
       },
       "low_price": 89.99,
       "ph_ean": "8712836981461",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-25",
       "rating": 4.3,
-      "synced": "2026-12-24"
+      "synced": "2026-12-25",
+      "prev_price": 89.99,
+      "prev_date": "2026-12-24"
     },
     {
       "brand": "Black+Decker",
@@ -277,7 +283,7 @@
       "price": 53.47,
       "score": 8.3,
       "label": null,
-      "reviews": "bol-score 4,7 van 5",
+      "reviews": "bol-score 4,6 van 5",
       "oneliner": "Snoerstofzuiger 3-in-1 die nooit leeg raakt halverwege de kamer.",
       "specs": {
         "Type": "Met snoer, 6 m",
@@ -309,14 +315,15 @@
         "2026-12-21": 62.8,
         "2026-12-22": 62.9,
         "2026-12-23": 62.9,
-        "2026-12-24": 53.47
+        "2026-12-24": 53.47,
+        "2026-12-25": 53.47
       },
       "low_price": 52.99,
       "ph_ean": "8432406480032",
-      "levering": "Uiterlijk 4 januari in huis",
-      "levering_check": "2026-12-24",
-      "rating": 4.7,
-      "synced": "2026-12-24",
+      "levering": "Uiterlijk 5 januari in huis",
+      "levering_check": "2026-12-25",
+      "rating": 4.6,
+      "synced": "2026-12-25",
       "prev_price": 62.9,
       "prev_date": "2026-12-23"
     },
@@ -358,14 +365,15 @@
         "2026-12-21": 64.99,
         "2026-12-22": 64.99,
         "2026-12-23": 64.99,
-        "2026-12-24": 64.99
+        "2026-12-24": 64.99,
+        "2026-12-25": 64.99
       },
       "low_price": 64.99,
       "ph_ean": "6955543367810",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24",
+      "levering_check": "2026-12-25",
       "rating": 4.6,
-      "synced": "2026-12-24"
+      "synced": "2026-12-25"
     },
     {
       "brand": "Princess",
@@ -405,14 +413,15 @@
         "2026-12-21": 89.99,
         "2026-12-22": 89.99,
         "2026-12-23": 89.99,
-        "2026-12-24": 89.99
+        "2026-12-24": 89.99,
+        "2026-12-25": 89.99
       },
       "low_price": 89.99,
       "ph_ean": "8712836981485",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24",
+      "levering_check": "2026-12-25",
       "rating": 4.3,
-      "synced": "2026-12-24"
+      "synced": "2026-12-25"
     },
     {
       "brand": "BISSELL",
@@ -452,21 +461,22 @@
         "2026-12-21": 51.47,
         "2026-12-22": 51.47,
         "2026-12-23": 51.47,
-        "2026-12-24": 51.99
+        "2026-12-24": 51.99,
+        "2026-12-25": 51.99
       },
       "low_price": 51.47,
       "ph_ean": "0011120236033",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24",
+      "levering_check": "2026-12-25",
       "rating": 4.2,
-      "synced": "2026-12-24",
+      "synced": "2026-12-25",
       "prev_price": 51.47,
       "prev_date": "2026-12-23"
     },
     {
       "brand": "Bestron",
       "name": "AVC850 draadloze steelstofzuiger",
-      "price": 80.19,
+      "price": 76.18,
       "score": 7.9,
       "label": null,
       "reviews": "bol-score 3,7 van 5",
@@ -501,21 +511,22 @@
         "2026-12-21": 80.19,
         "2026-12-22": 80.19,
         "2026-12-23": 80.19,
-        "2026-12-24": 80.19
+        "2026-12-24": 80.19,
+        "2026-12-25": 76.18
       },
-      "low_price": 80.19,
+      "low_price": 76.18,
       "ph_ean": "8712184053650",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24",
+      "levering_check": "2026-12-25",
       "rating": 3.7,
-      "synced": "2026-12-24",
-      "prev_price": 96.8,
-      "prev_date": "2026-12-19"
+      "synced": "2026-12-25",
+      "prev_price": 80.19,
+      "prev_date": "2026-12-24"
     },
     {
       "brand": "Tristar",
       "name": "SZ-2350 steelstofzuiger 2-in-1",
-      "price": 38.03,
+      "price": 38.01,
       "score": 7.8,
       "label": null,
       "reviews": "bol-score 4,0 van 5",
@@ -550,16 +561,17 @@
         "2026-12-21": 37.34,
         "2026-12-22": 38.03,
         "2026-12-23": 43.69,
-        "2026-12-24": 38.03
+        "2026-12-24": 38.03,
+        "2026-12-25": 38.01
       },
       "low_price": 37.34,
       "ph_ean": "8712836988118",
-      "levering": "Op voorraad. Voor 16:00 uur besteld, maandag in huis",
-      "levering_check": "2026-12-24",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-25",
       "rating": 4.0,
-      "synced": "2026-12-24",
-      "prev_price": 43.69,
-      "prev_date": "2026-12-23"
+      "synced": "2026-12-25",
+      "prev_price": 38.03,
+      "prev_date": "2026-12-24"
     }
   ]
 }

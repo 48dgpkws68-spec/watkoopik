@@ -64,14 +64,15 @@
         "2026-12-21": 399.0,
         "2026-12-22": 399.0,
         "2026-12-23": 399.0,
-        "2026-12-24": 399.0
+        "2026-12-24": 399.0,
+        "2026-12-25": 399.0
       },
       "low_price": 399.0,
       "ph_ean": "8720938061707",
       "levering": "Uiterlijk 30 december in huis",
-      "levering_check": "2026-12-24",
+      "levering_check": "2026-12-25",
       "rating": 4.3,
-      "synced": "2026-12-24"
+      "synced": "2026-12-25"
     },
     {
       "brand": "Bealife",
@@ -114,14 +115,15 @@
         "2026-12-21": 295.99,
         "2026-12-22": 295.99,
         "2026-12-23": 295.99,
-        "2026-12-24": 295.99
+        "2026-12-24": 295.99,
+        "2026-12-25": 295.99
       },
       "low_price": 295.99,
       "ph_ean": "6973900316394",
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-24",
+      "levering": "Uiterlijk 4 januari in huis",
+      "levering_check": "2026-12-25",
       "rating": 4.3,
-      "synced": "2026-12-24"
+      "synced": "2026-12-25"
     },
     {
       "brand": "Vente-unique",
@@ -164,13 +166,14 @@
         "2026-12-21": 892.99,
         "2026-12-22": 892.99,
         "2026-12-23": 892.99,
-        "2026-12-24": 892.99
+        "2026-12-24": 892.99,
+        "2026-12-25": 892.99
       },
       "low_price": 892.99,
       "ph_ean": "3666471089080",
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-24",
-      "synced": "2026-12-24"
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2026-12-25",
+      "synced": "2026-12-25"
     },
     {
       "brand": "Troonz",
@@ -212,14 +215,15 @@
         "2026-12-21": 319.0,
         "2026-12-22": 319.0,
         "2026-12-23": 319.0,
-        "2026-12-24": 319.0
+        "2026-12-24": 319.0,
+        "2026-12-25": 319.0
       },
       "low_price": 319.0,
       "ph_ean": "8721249735882",
-      "levering": "Uiterlijk 29 december in huis",
-      "levering_check": "2026-12-24",
+      "levering": "Uiterlijk 30 december in huis",
+      "levering_check": "2026-12-25",
       "rating": 4.9,
-      "synced": "2026-12-24"
+      "synced": "2026-12-25"
     },
     {
       "brand": "Dunlopillo",
@@ -262,13 +266,14 @@
         "2026-12-21": 1092.99,
         "2026-12-22": 1092.99,
         "2026-12-23": 1092.99,
-        "2026-12-24": 1092.99
+        "2026-12-24": 1092.99,
+        "2026-12-25": 1092.99
       },
       "low_price": 1092.99,
       "ph_ean": "3666471057379",
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-24",
-      "synced": "2026-12-24"
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2026-12-25",
+      "synced": "2026-12-25"
     },
     {
       "brand": "Furniture",
@@ -311,19 +316,20 @@
         "2026-12-21": 749.0,
         "2026-12-22": 749.0,
         "2026-12-23": 749.0,
-        "2026-12-24": 749.0
+        "2026-12-24": 749.0,
+        "2026-12-25": 749.0
       },
       "low_price": 749.0,
       "ph_ean": "8721779090079",
-      "levering": "1 - 2 weken",
-      "levering_check": "2026-12-24",
+      "levering": "Uiterlijk 8 januari in huis",
+      "levering_check": "2026-12-25",
       "rating": 5.0,
-      "synced": "2026-12-24"
+      "synced": "2026-12-25"
     },
     {
       "brand": "Beliani",
       "name": "EKSJO slaapbank",
-      "price": 849.99,
+      "price": 891.99,
       "score": 8.6,
       "label": null,
       "reviews": "",
@@ -361,18 +367,21 @@
         "2026-12-21": 849.99,
         "2026-12-22": 849.99,
         "2026-12-23": 849.99,
-        "2026-12-24": 849.99
+        "2026-12-24": 849.99,
+        "2026-12-25": 891.99
       },
       "low_price": 849.99,
       "ph_ean": "4251682202244",
       "levering": "Uiterlijk 4 januari in huis",
-      "levering_check": "2026-12-24",
-      "synced": "2026-12-24"
+      "levering_check": "2026-12-25",
+      "synced": "2026-12-25",
+      "prev_price": 849.99,
+      "prev_date": "2026-12-24"
     },
     {
       "brand": "Beliani",
       "name": "NASSJO hoekslaapbank rechts",
-      "price": 689.99,
+      "price": 723.99,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,0 van 5",
@@ -410,16 +419,17 @@
         "2026-12-21": 669.99,
         "2026-12-22": 689.99,
         "2026-12-23": 689.99,
-        "2026-12-24": 689.99
+        "2026-12-24": 689.99,
+        "2026-12-25": 723.99
       },
       "low_price": 669.99,
       "ph_ean": "4069605033413",
       "levering": "Uiterlijk 4 januari in huis",
-      "levering_check": "2026-12-24",
+      "levering_check": "2026-12-25",
       "rating": 4.0,
-      "synced": "2026-12-24",
-      "prev_price": 669.99,
-      "prev_date": "2026-12-21"
+      "synced": "2026-12-25",
+      "prev_price": 689.99,
+      "prev_date": "2026-12-24"
     },
     {
       "brand": "Vente-unique",
@@ -462,14 +472,15 @@
         "2026-12-21": 468.99,
         "2026-12-22": 468.99,
         "2026-12-23": 468.99,
-        "2026-12-24": 468.99
+        "2026-12-24": 468.99,
+        "2026-12-25": 468.99
       },
       "low_price": 468.99,
       "ph_ean": "3517920798155",
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-24",
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2026-12-25",
       "rating": 4.0,
-      "synced": "2026-12-24"
+      "synced": "2026-12-25"
     },
     {
       "brand": "Trendmix",
@@ -511,14 +522,15 @@
         "2026-12-21": 164.95,
         "2026-12-22": 164.95,
         "2026-12-23": 164.95,
-        "2026-12-24": 164.95
+        "2026-12-24": 164.95,
+        "2026-12-25": 164.95
       },
       "low_price": 164.95,
       "ph_ean": "8721161931201",
-      "levering": "6 dagen",
-      "levering_check": "2026-12-24",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2026-12-25",
       "rating": 4.5,
-      "synced": "2026-12-24"
+      "synced": "2026-12-25"
     }
   ],
   "guide": [

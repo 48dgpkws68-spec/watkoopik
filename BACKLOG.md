@@ -21,10 +21,10 @@ Formaat: slug | cat | query | titel | emoji
 # Telefoonaccessoires geschrapt (winstplan 11 dec 2026): geen gidsen over hoesjes, screenprotectors, opladers, snelladers, powerbanks of oplaadstations (0,02 euro per klik). Niet opnieuw toevoegen.
 
 # ChatGPT-spoor nachtrun 25 dec 2026: vier nieuwe productsoorten (keuken, winter/buiten, gereedschap, auto/wintersport)
-[ ] beste-wafelijzer | keuken | wafelijzer | De 10 beste wafelijzers van 2026 | 🧇 (google_wacht)
-[ ] beste-thermosfles | keuken | thermosfles | De 10 beste thermosflessen van 2026 | 🫖 (google_wacht)
-[ ] beste-schuurmachine | klussen | schuurmachine | De 10 beste schuurmachines van 2026 | 🪚 (google_wacht)
-[ ] beste-dakkoffer | auto | dakkoffer | De 10 beste dakkoffers van 2026 | 🚗 (google_wacht)
+[x] beste-wafelijzer | keuken | wafelijzer | De 10 beste wafelijzers van 2026 | 🧇 (google_wacht)
+[x] beste-thermosfles | keuken | thermosfles | De 10 beste thermosflessen van 2026 | 🫖 (google_wacht)
+[x] beste-schuurmachine | klussen | schuurmachine | De 10 beste schuurmachines van 2026 | 🪚 (google_wacht)
+[x] beste-dakkoffer | auto | dakkoffer | De 10 beste dakkoffers van 2026 | 🚗 (google_wacht)
 
 # ChatGPT-spoor ochtend 24 dec 2026 (07:13): seizoenswissel, slapen maat+bedrag en goede voornemens
 [x] beste-topper-140x200-onder-150-euro | slapen | topper 140x200 | De 10 beste toppers 140x200 onder 150 euro van 2026 | 🛏️ (google_wacht)

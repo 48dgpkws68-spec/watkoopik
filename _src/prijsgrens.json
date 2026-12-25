@@ -129,8 +129,20 @@
    "prijs": 119.99,
    "ean": "5060596026346",
    "laagste_30d": 94.99,
-   "dagen_boven": 4,
-   "dagen_gemeten": 6,
+   "dagen_boven": 5,
+   "dagen_gemeten": 7,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-robotstofzuiger-met-dweilfunctie-onder-200-euro",
+   "grens": 200,
+   "plek": 3,
+   "product": "Roborock Q7 BF+",
+   "prijs": 243.0,
+   "ean": "6936905901934",
+   "laagste_30d": 159.99,
+   "dagen_boven": 1,
+   "dagen_gemeten": 5,
    "reden": "boven grens"
   },
   {
@@ -141,8 +153,8 @@
    "prijs": 599.0,
    "ean": "8720726388382",
    "laagste_30d": 289.0,
-   "dagen_boven": 3,
-   "dagen_gemeten": 16,
+   "dagen_boven": 4,
+   "dagen_gemeten": 17,
    "reden": "boven grens"
   },
   {
@@ -153,8 +165,8 @@
    "prijs": 349.99,
    "ean": "6978235141604",
    "laagste_30d": 289.99,
-   "dagen_boven": 1,
-   "dagen_gemeten": 16,
+   "dagen_boven": 2,
+   "dagen_gemeten": 17,
    "reden": "boven grens"
   },
   {
@@ -170,6 +182,18 @@
    "reden": "boven grens"
   },
   {
+   "slug": "beste-smartphone-onder-200-euro",
+   "grens": 200,
+   "plek": 9,
+   "product": "Motorola moto g06 power 4/256GB Tapestry",
+   "prijs": 200.99,
+   "ean": "0840493605302",
+   "laagste_30d": 180.0,
+   "dagen_boven": 6,
+   "dagen_gemeten": 14,
+   "reden": "boven grens"
+  },
+  {
    "slug": "beste-smartphone-onder-300-euro",
    "grens": 300,
    "plek": 8,
@@ -182,6 +206,30 @@
    "reden": "boven grens"
   },
   {
+   "slug": "beste-smartphone-onder-500-euro",
+   "grens": 500,
+   "plek": 2,
+   "product": "OnePlus Nord 6 5G 8/256GB",
+   "prijs": 509.0,
+   "ean": "6921815631422",
+   "laagste_30d": 453.0,
+   "dagen_boven": 1,
+   "dagen_gemeten": 27,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-smartwatch-onder-50-euro",
+   "grens": 50,
+   "plek": 9,
+   "product": "Siltcon Auréa Smartwatch",
+   "prijs": 54.95,
+   "ean": "8721082920667",
+   "laagste_30d": 49.95,
+   "dagen_boven": 1,
+   "dagen_gemeten": 13,
+   "reden": "boven grens"
+  },
+  {
    "slug": "beste-tv-onder-1500-euro",
    "grens": 1500,
    "plek": 4,
@@ -189,8 +237,8 @@
    "prijs": 1549.0,
    "ean": "8806096362426",
    "laagste_30d": 1342.0,
-   "dagen_boven": 2,
-   "dagen_gemeten": 8,
+   "dagen_boven": 3,
+   "dagen_gemeten": 9,
    "reden": "boven grens"
   },
   {
@@ -198,11 +246,11 @@
    "grens": 50,
    "plek": 10,
    "product": "Nedis SmartLife Video Deurbel Full HD 1080p",
-   "prijs": 51.67,
+   "prijs": 50.3,
    "ean": "5412810470006",
    "laagste_30d": 44.99,
-   "dagen_boven": 2,
-   "dagen_gemeten": 10,
+   "dagen_boven": 3,
+   "dagen_gemeten": 11,
    "reden": "boven grens"
   },
   {
@@ -210,11 +258,11 @@
    "grens": 600,
    "plek": 4,
    "product": "Samsung DV9UDG52A0AHEN",
-   "prijs": 637.15,
+   "prijs": 638.0,
    "ean": "8806097064763",
    "laagste_30d": 577.99,
-   "dagen_boven": 3,
-   "dagen_gemeten": 22,
+   "dagen_boven": 4,
+   "dagen_gemeten": 23,
    "reden": "boven grens"
   }
  ]
