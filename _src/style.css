@@ -422,7 +422,7 @@ footer .fine{border-top:1px solid var(--line);margin-top:34px;padding-top:18px;f
   .pd h3,.pd.first h3{font-size:.98rem;margin:0}
   .pd .pr{font-size:1.1rem;margin:0}
   .pd p{display:none}
-  .pd .btn{padding:8px 14px;font-size:.84rem}
+  .pd .btn{padding:8px 14px;font-size:.84rem;grid-column:2}
   .pr-card{padding:16px;border-radius:22px}
   .pr-head{grid-template-columns:96px minmax(0,1fr);gap:14px}
   .pr-card h2{font-size:1.1rem}
