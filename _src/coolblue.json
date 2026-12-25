@@ -1,5 +1,5 @@
 {
- "uitleg": "Waar mag een Coolblue-link staan? Alleen als de productsoort (regex op de slug zonder 'beste-', eerste treffer wint) hieronder staat EN het merk in de lijst. Merken bevestigd op 25 dec 2026 met een zoekmachine beperkt tot coolblue.nl (merkfilters en productpagina's); coolblue.nl zelf niet automatisch uitlezen, dat weigert de site. Merk of soort niet bevestigd = geen link. knop=true: echte tweede knop in podium en productkaart (E68). Gebruikt door build.py coolblue_ok().",
+ "uitleg": "Waar mag een Coolblue-link staan? Alleen als de productsoort (regex op de slug zonder 'beste-', eerste treffer wint) hieronder staat EN het merk in de lijst. Merken bevestigd op 25 dec 2026 met een zoekmachine beperkt tot coolblue.nl (merkfilters en productpagina's); coolblue.nl zelf niet automatisch uitlezen, dat weigert de site. Merk of soort niet bevestigd = geen link. knop=true: echte tweede knop in podium en productkaart (E68). Modellen (blok 'modellen', opgezocht 25 dec 2026 met dezelfde zoekmachine): 'gevonden' = productpagina of overzicht bij Coolblue gevonden, alleen dan een echte knop (hoofdknop bij uitverkocht bij bol, tweede knop bij stofzuigers en kachels); 'weg' = staat er als nooit meer leverbaar en 'niet_gevonden' = opgezocht en niet teruggevonden, dan geen enkele Coolblue-link; model staat er niet in = niet opgezocht, dan hooguit de tekstlink. deel = stuk van merk plus naam zonder leestekens, langste treffer wint. Gebruikt door build.py coolblue_ok(), coolblue_model().",
  "nooit_cat": [
   "slapen",
   "cadeaus",
@@ -1032,6 +1032,719 @@
     "https://www.coolblue.nl/tuingereedschap/gardena",
     "https://www.coolblue.nl/tuingereedschap/bosch/aanbieding"
    ]
+  }
+ ],
+ "modellen": [
+  {
+   "merk": "LG",
+   "deel": "50qned86a6c",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/product/963264"
+  },
+  {
+   "merk": "LG",
+   "deel": "oled48b68la",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/product/977604"
+  },
+  {
+   "merk": "Dell",
+   "deel": "p3425we",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/product/980854"
+  },
+  {
+   "merk": "MSI",
+   "deel": "mag341cqp",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/product/944698"
+  },
+  {
+   "merk": "Dyson",
+   "deel": "airwrapidstraightwavy",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/product/967970"
+  },
+  {
+   "merk": "Sony",
+   "deel": "dualsenseoplaadstation",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/product/869594"
+  },
+  {
+   "merk": "Samsung",
+   "deel": "ue43u8070f",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/product/964255"
+  },
+  {
+   "merk": "TCL",
+   "deel": "43p79l",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/product/978476"
+  },
+  {
+   "merk": "Krups",
+   "deel": "ea8110",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/product/803360"
+  },
+  {
+   "merk": "Beko",
+   "deel": "fne1074n",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/vriezers/tafelmodel-vriezers"
+  },
+  {
+   "merk": "Dreame",
+   "deel": "d20proplus",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/product/968563"
+  },
+  {
+   "merk": "Dreame",
+   "deel": "x50ultracomplete",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/product/959385"
+  },
+  {
+   "merk": "Dreame",
+   "deel": "l10sultragen3",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/robotstofzuigers/top-10"
+  },
+  {
+   "merk": "Dreame",
+   "deel": "l50ultraae",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/product/976620"
+  },
+  {
+   "merk": "Ecovacs",
+   "deel": "t30eomni",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/product/980725"
+  },
+  {
+   "merk": "Ecovacs",
+   "deel": "t50omnigen3",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/product/978085"
+  },
+  {
+   "merk": "Ecovacs",
+   "deel": "t50proomnigen3",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/product/978084"
+  },
+  {
+   "merk": "Ecovacs",
+   "deel": "t80omni",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/product/965010"
+  },
+  {
+   "merk": "Ecovacs",
+   "deel": "t90proomni",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/robotstofzuigers/ecovacs"
+  },
+  {
+   "merk": "eufy",
+   "deel": "x10proomni",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/product/947263"
+  },
+  {
+   "merk": "eufy",
+   "deel": "omnie25",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/product/964684"
+  },
+  {
+   "merk": "Roborock",
+   "deel": "qrevocurvx",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/product/967212"
+  },
+  {
+   "merk": "Roborock",
+   "deel": "saros10r",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/product/962154"
+  },
+  {
+   "merk": "Roborock",
+   "deel": "saros20sonic",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/product/979683"
+  },
+  {
+   "merk": "iRobot",
+   "deel": "roomba105combo",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/product/961276"
+  },
+  {
+   "merk": "iRobot",
+   "deel": "roomba205",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/product/961278"
+  },
+  {
+   "merk": "MOVA",
+   "deel": "e30ultra",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/product/964808"
+  },
+  {
+   "merk": "MOVA",
+   "deel": "e50ultra",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/product/981049"
+  },
+  {
+   "merk": "Samsung",
+   "deel": "jet60turbo",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/product/952719"
+  },
+  {
+   "merk": "Philips",
+   "deel": "xc8057",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/product/935448"
+  },
+  {
+   "merk": "AEG",
+   "deel": "ap91ab21dg",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/product/977296"
+  },
+  {
+   "merk": "AEG",
+   "deel": "ap51ah18sw",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/stofzuigers/steelstofzuigers/aeg"
+  },
+  {
+   "merk": "AEG",
+   "deel": "ab71u2dg",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/stofzuigers/stille-stofzuigers"
+  },
+  {
+   "merk": "AEG",
+   "deel": "ab61a4db",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/stofzuigers/traditionele-stofzuigers"
+  },
+  {
+   "merk": "Bosch",
+   "deel": "bgb6sil0l",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/product/986345"
+  },
+  {
+   "merk": "Bosch",
+   "deel": "bgb8pet0l",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/stofzuigers/stofzuigers-met-zak/bosch"
+  },
+  {
+   "merk": "Miele",
+   "deel": "guardm1",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/product/958409"
+  },
+  {
+   "merk": "Miele",
+   "deel": "guardl1catdog",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/stofzuigers/stofzuigers-met-zak/miele/miele-guard-l1"
+  },
+  {
+   "merk": "Miele",
+   "deel": "guardl1comforthepa",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/stofzuigers/stofzuigers-met-zak/miele/miele-guard-l1"
+  },
+  {
+   "merk": "Rowenta",
+   "deel": "xforceflex960aqua",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/product/925050"
+  },
+  {
+   "merk": "Dyson",
+   "deel": "v12detectslimsubmarine",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/product/983319"
+  },
+  {
+   "merk": "Dyson",
+   "deel": "v10konical",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/product/980343"
+  },
+  {
+   "merk": "Dyson",
+   "deel": "v15detectabsolute",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/product/911104"
+  },
+  {
+   "merk": "Eurom",
+   "deel": "alutherm1500wifi",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/elektrische-kachels/eurom"
+  },
+  {
+   "merk": "Eurom",
+   "deel": "hotshot2000",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/product/853781"
+  },
+  {
+   "merk": "Eurom",
+   "deel": "safetconvect2400",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/product/885797"
+  },
+  {
+   "merk": "Dreame",
+   "deel": "l10sultragen2",
+   "stand": "weg",
+   "bron": "https://www.coolblue.nl/product/954779"
+  },
+  {
+   "merk": "Dreame",
+   "deel": "l40ultraae",
+   "stand": "weg",
+   "bron": "https://www.coolblue.nl/product/965446"
+  },
+  {
+   "merk": "Dreame",
+   "deel": "l40sproultra",
+   "stand": "weg",
+   "bron": "https://www.coolblue.nl/product/964412"
+  },
+  {
+   "merk": "Dreame",
+   "deel": "x40ultracomplete",
+   "stand": "weg",
+   "bron": "https://www.coolblue.nl/product/947957"
+  },
+  {
+   "merk": "Ecovacs",
+   "deel": "x9proomni",
+   "stand": "weg",
+   "bron": "https://www.coolblue.nl/product/965009"
+  },
+  {
+   "merk": "iRobot",
+   "deel": "combo10max",
+   "stand": "weg",
+   "bron": "https://www.coolblue.nl/product/952654"
+  },
+  {
+   "merk": "Samsung",
+   "deel": "bespokejetai",
+   "stand": "weg",
+   "bron": "https://www.coolblue.nl/product/931871"
+  },
+  {
+   "merk": "Rowenta",
+   "deel": "ro7473",
+   "stand": "weg",
+   "bron": "https://www.coolblue.nl/product/868500"
+  },
+  {
+   "merk": "Rowenta",
+   "deel": "rh6545",
+   "stand": "weg",
+   "bron": "https://www.coolblue.nl/product/821334"
+  },
+  {
+   "merk": "De'Longhi",
+   "deel": "trrs0920",
+   "stand": "weg",
+   "bron": "https://www.coolblue.nl/product/896611"
+  },
+  {
+   "merk": "Mill",
+   "deel": "co1200wifi3",
+   "stand": "weg",
+   "bron": "https://www.coolblue.nl/product/879887"
+  },
+  {
+   "merk": "Mill",
+   "deel": "sg2000mec",
+   "stand": "weg",
+   "bron": "https://www.coolblue.nl/product/753816"
+  },
+  {
+   "merk": "Mill",
+   "deel": "oil2000wifi3",
+   "stand": "weg",
+   "bron": "https://www.coolblue.nl/product/879889"
+  },
+  {
+   "merk": "Eurom",
+   "deel": "saniwallheat2000",
+   "stand": "weg",
+   "bron": "https://www.coolblue.nl/product/854982"
+  },
+  {
+   "merk": "Bosch",
+   "deel": "piv975dc1e",
+   "stand": "weg",
+   "bron": "https://www.coolblue.nl/product/675369"
+  },
+  {
+   "merk": "MSI",
+   "deel": "b14wgk042nl",
+   "stand": "weg",
+   "bron": "https://www.coolblue.nl/product/969125"
+  },
+  {
+   "merk": "ASUS",
+   "deel": "tp3407sacoreultra5",
+   "stand": "weg",
+   "bron": "https://www.coolblue.nl/product/976246"
+  },
+  {
+   "merk": "Samsung",
+   "deel": "ue43u7090h",
+   "stand": "niet_gevonden"
+  },
+  {
+   "merk": "TCL",
+   "deel": "65t69c",
+   "stand": "niet_gevonden"
+  },
+  {
+   "merk": "TCL",
+   "deel": "85q6c",
+   "stand": "niet_gevonden"
+  },
+  {
+   "merk": "LG",
+   "deel": "55qned86b6b",
+   "stand": "niet_gevonden"
+  },
+  {
+   "merk": "Philips",
+   "deel": "65pqs8601",
+   "stand": "niet_gevonden"
+  },
+  {
+   "merk": "DOMO",
+   "deel": "b3971",
+   "stand": "niet_gevonden"
+  },
+  {
+   "merk": "DOMO",
+   "deel": "do705bl",
+   "stand": "niet_gevonden"
+  },
+  {
+   "merk": "Russell Hobbs",
+   "deel": "2878056",
+   "stand": "niet_gevonden"
+  },
+  {
+   "merk": "Remington",
+   "deel": "as7100",
+   "stand": "niet_gevonden"
+  },
+  {
+   "merk": "Bosch",
+   "deel": "bbhf214g",
+   "stand": "niet_gevonden"
+  },
+  {
+   "merk": "Hisense",
+   "deel": "55e8s",
+   "stand": "niet_gevonden"
+  },
+  {
+   "merk": "Acer",
+   "deel": "c934t",
+   "stand": "niet_gevonden"
+  },
+  {
+   "merk": "Acer",
+   "deel": "cb5161h30vz",
+   "stand": "niet_gevonden"
+  },
+  {
+   "merk": "ASUS",
+   "deel": "x1504vabq2961w",
+   "stand": "niet_gevonden"
+  },
+  {
+   "merk": "HP",
+   "deel": "fc0655nd",
+   "stand": "niet_gevonden"
+  },
+  {
+   "merk": "JBL",
+   "deel": "flipessentialse",
+   "stand": "niet_gevonden"
+  },
+  {
+   "merk": "Lenovo",
+   "deel": "91df004amh",
+   "stand": "niet_gevonden"
+  },
+  {
+   "merk": "Reolink",
+   "deel": "homehubmini",
+   "stand": "niet_gevonden"
+  },
+  {
+   "merk": "Dreame",
+   "deel": "d20airplus",
+   "stand": "niet_gevonden"
+  },
+  {
+   "merk": "Ecovacs",
+   "deel": "x11proomni",
+   "stand": "niet_gevonden"
+  },
+  {
+   "merk": "eufy",
+   "deel": "autoemptyc10",
+   "stand": "niet_gevonden"
+  },
+  {
+   "merk": "Roborock",
+   "deel": "q10s5",
+   "stand": "niet_gevonden"
+  },
+  {
+   "merk": "Roborock",
+   "deel": "qv35s",
+   "stand": "niet_gevonden"
+  },
+  {
+   "merk": "Roborock",
+   "deel": "qv35a",
+   "stand": "niet_gevonden"
+  },
+  {
+   "merk": "Roborock",
+   "deel": "curv2pro",
+   "stand": "niet_gevonden"
+  },
+  {
+   "merk": "Roborock",
+   "deel": "qrevoedge2",
+   "stand": "niet_gevonden"
+  },
+  {
+   "merk": "Samsung",
+   "deel": "jet75epet",
+   "stand": "niet_gevonden"
+  },
+  {
+   "merk": "Philips",
+   "deel": "bhs732",
+   "stand": "niet_gevonden"
+  },
+  {
+   "merk": "Bosch",
+   "deel": "bcs711pet",
+   "stand": "niet_gevonden"
+  },
+  {
+   "merk": "Bosch",
+   "deel": "bcs711xxl",
+   "stand": "niet_gevonden"
+  },
+  {
+   "merk": "Bosch",
+   "deel": "unlimited7proanimal",
+   "stand": "niet_gevonden"
+  },
+  {
+   "merk": "De'Longhi",
+   "deel": "tch8093er",
+   "stand": "niet_gevonden"
+  },
+  {
+   "merk": "Eurom",
+   "deel": "vk2001",
+   "stand": "niet_gevonden"
+  },
+  {
+   "merk": "Numatic",
+   "deel": "hvr16011",
+   "stand": "niet_gevonden"
+  },
+  {
+   "merk": "Nilfisk",
+   "deel": "onepetcare",
+   "stand": "niet_gevonden"
+  },
+  {
+   "merk": "Philips",
+   "deel": "55oled761",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/product/981666"
+  },
+  {
+   "merk": "Philips",
+   "deel": "42oled811",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/product/981669"
+  },
+  {
+   "merk": "Philips",
+   "deel": "55pqs8501",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/product/981656"
+  },
+  {
+   "merk": "Philips",
+   "deel": "40pqs6901",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/product/981639"
+  },
+  {
+   "merk": "eufy",
+   "deel": "c30met",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/product/951892"
+  },
+  {
+   "merk": "Ring",
+   "deel": "batteryvideodoorbell2k",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/product/980601"
+  },
+  {
+   "merk": "Philips",
+   "deel": "bar400",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/product/977291"
+  },
+  {
+   "merk": "Sage",
+   "deel": "ses876",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/product/912609"
+  },
+  {
+   "merk": "Bosch",
+   "deel": "wgb266aonl",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/product/983329"
+  },
+  {
+   "merk": "Bose",
+   "deel": "soundlinkmax",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/product/949156"
+  },
+  {
+   "merk": "JBL",
+   "deel": "endurancerace2",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/product/955160"
+  },
+  {
+   "merk": "Huawei",
+   "deel": "watchfit5",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/product/978997"
+  },
+  {
+   "merk": "Philips",
+   "deel": "na22100",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/product/965664"
+  },
+  {
+   "merk": "Philips",
+   "deel": "hd754780",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/product/704989"
+  },
+  {
+   "merk": "Samsung",
+   "deel": "galaxya275g128gb",
+   "stand": "gevonden",
+   "bron": "https://www.coolblue.nl/product/980833"
+  },
+  {
+   "merk": "Remington",
+   "deel": "d5220",
+   "stand": "weg",
+   "bron": "https://www.coolblue.nl/product/776712"
+  },
+  {
+   "merk": "Makita",
+   "deel": "dlm330rt",
+   "stand": "weg",
+   "bron": "https://www.coolblue.nl/product/900403"
+  },
+  {
+   "merk": "DeWalt",
+   "deel": "dcd777s2t",
+   "stand": "weg",
+   "bron": "https://www.coolblue.nl/product/792038"
+  },
+  {
+   "merk": "Samsung",
+   "deel": "ue75m82h",
+   "stand": "niet_gevonden"
+  },
+  {
+   "merk": "Samsung",
+   "deel": "ue50du7172",
+   "stand": "niet_gevonden"
+  },
+  {
+   "merk": "Hisense",
+   "deel": "65a6s",
+   "stand": "niet_gevonden"
+  },
+  {
+   "merk": "LG",
+   "deel": "65nu850b6",
+   "stand": "niet_gevonden"
+  },
+  {
+   "merk": "Kärcher",
+   "deel": "wv1plus",
+   "stand": "niet_gevonden"
+  },
+  {
+   "merk": "Imou",
+   "deel": "doorbell3",
+   "stand": "niet_gevonden"
+  },
+  {
+   "merk": "Acer",
+   "deel": "ag1571p76s2",
+   "stand": "niet_gevonden"
+  },
+  {
+   "merk": "Acer",
+   "deel": "anv15a31r34k",
+   "stand": "niet_gevonden"
+  },
+  {
+   "merk": "LG",
+   "deel": "f4wr9009s2w",
+   "stand": "niet_gevonden"
+  },
+  {
+   "merk": "Braun",
+   "deel": "si9661",
+   "stand": "niet_gevonden"
   }
  ]
 }

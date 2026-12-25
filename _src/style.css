@@ -591,8 +591,13 @@ section .wrap.narrow.rv{background:rgba(18,10,40,.5);border:1px solid var(--line
 .tbl-p td.nm .ti{display:block}
 .tbl-p td.nm img,.tbl-p .chk,.tbl-p td.bc .btn .arr{display:none}
 .tbl-p .nm .pm{display:block;margin-top:3px;font-weight:800;white-space:nowrap}
+.tbl-p .nm .pm i{display:block;font-style:normal;font-weight:400;font-size:.74rem;opacity:.75}
 .tbl-p td.bc .btn{display:block;padding:10px 6px;font-size:.78rem;white-space:normal;text-align:center;line-height:1.2}
 }
 /* E68: tweede winkelknop (Coolblue) onder de bol-knop */
 .pd .btn-cb{margin-top:8px}
 @media (max-width:640px){.pd .btn-cb,.pd .amz-link{grid-column:2;justify-self:start}}
+.tbl-bron{margin:8px 0 0;font-size:.85rem}
+/* 25 dec 2026: brede tabel op aanbiedingen/tv-deals schuift binnen de tabel, niet de hele pagina */
+.tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+@media (max-width:400px){.sec-head{flex-wrap:wrap}}

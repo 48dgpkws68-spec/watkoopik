@@ -3,7 +3,7 @@
  "datum": "2026-12-25",
  "aan": true,
  "sitemap_bing": true,
- "regel": "Verborgen = mocht Google zien op 24 dec, niet in de kern, geen enkele bestelling, winkelklik of bezoeker van een zoekmachine sinds 29 okt en geen enkel bezoek van 27 nov t/m 24 dec (echte bezoekers uit NL en BE, bots eruit). Gidsen met bezoek of bestellingen blijven dus zichtbaar, ook buiten de kern.",
+ "regel": "Verborgen = mocht Google zien op 24 dec, niet in de kern en sinds 29 okt 0 bestellingen, 0 winkelkliks en 0 bezoekers, ook in de ruwe Umami-telling met bots en alle landen. Gidsen met ook maar 1 bezoek of bestelling blijven zichtbaar, ook buiten de kern.",
  "kern": [
   "beste-4-seizoenen-dekbed",
   "beste-accuboormachine-beginners",
@@ -85,35 +85,13 @@
   "beste-zit-sta-bureau"
  ],
  "verborgen": [
-  "beste-all-in-one-pc",
-  "beste-bedframe",
   "beste-beveiligingscamera",
-  "beste-bluetooth-tracker",
   "beste-bordspel",
-  "beste-duplo",
   "beste-espressomachine-beginners",
-  "beste-flessenwarmer",
   "beste-grasmaaier",
   "beste-grasmaaier-kleine-tuin",
-  "beste-hogedrukreiniger",
-  "beste-kerstcadeau-voor-ouders",
-  "beste-koelkast",
-  "beste-laptop-ouderen",
-  "beste-lego",
-  "beste-lego-technic",
-  "beste-lego-voor-volwassenen",
-  "beste-luchtbevochtiger",
-  "beste-macbook",
-  "beste-magnetron",
-  "beste-monitor",
-  "beste-playmobil",
-  "beste-sinterklaascadeau-voor-volwassenen",
-  "beste-tablet",
   "beste-tablet-ouderen",
-  "beste-tv-voor-sport",
-  "beste-ventilator",
-  "beste-vriezer",
-  "beste-wasmachine"
+  "beste-vriezer"
  ],
  "canonical": {
   "beste-elektrische-onderdeken-2-persoons": "beste-elektrische-deken-2-persoons"
@@ -624,5 +602,29 @@
    "laatste_bezoek": "2026-12-08",
    "bestellingen": 0
   }
- }
+ },
+ "zichtbaar_gebleven_na_keuring": [
+  "beste-all-in-one-pc",
+  "beste-bedframe",
+  "beste-bluetooth-tracker",
+  "beste-duplo",
+  "beste-flessenwarmer",
+  "beste-hogedrukreiniger",
+  "beste-kerstcadeau-voor-ouders",
+  "beste-koelkast",
+  "beste-laptop-ouderen",
+  "beste-lego",
+  "beste-lego-technic",
+  "beste-lego-voor-volwassenen",
+  "beste-luchtbevochtiger",
+  "beste-macbook",
+  "beste-magnetron",
+  "beste-monitor",
+  "beste-playmobil",
+  "beste-sinterklaascadeau-voor-volwassenen",
+  "beste-tablet",
+  "beste-tv-voor-sport",
+  "beste-ventilator",
+  "beste-wasmachine"
+ ]
 }

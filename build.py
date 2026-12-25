@@ -283,17 +283,23 @@ def coolblue_soort(slug, cat):
     t = next((x for x in _CB_SOORTEN if x[1].search(kort)), None)
     if t and cat in _CB["nooit_cat"] and not (cat == "sport" and t[0] in _CB["sport_wel"]): return None
     return t
+_CB_MODELLEN = sorted(((_merk(x["merk"]), x["deel"], x["stand"]) for x in _CB.get("modellen", [])), key=lambda x: -len(x[1]))
+def coolblue_model(p):
+    """"gevonden", "weg", "niet_gevonden" of None (niet opgezocht) voor dit model, uit _src/coolblue.json."""
+    m, naam = _merk(p["brand"]), _merk("%s %s" % (p["brand"], p["name"]))
+    return next((st for mk, deel, st in _CB_MODELLEN if mk == m and deel in naam), None)
 def coolblue_ok(p, slug=None):
-    """Verkoopt Coolblue dit merk in deze productsoort?"""
+    """Verkoopt Coolblue dit merk in deze productsoort, en is het model niet aantoonbaar weg of onvindbaar?"""
     if not COOLBLUE_FILTER: return True
+    if coolblue_model(p) in ("weg", "niet_gevonden"): return False
     t = coolblue_soort(slug or p.get("_slug"), p.get("_cat"))
     return bool(t) and _merk(p["brand"]) in t[2]
 def coolblue_uitwijk(p):
-    """Mag de hoofdknop naar Coolblue als bol niet levert? Telefoons en tablets naar Amazon: die betaalt daar meer."""
+    """Mag de hoofdknop naar Coolblue als bol niet levert? Alleen als het model zelf daar is teruggevonden. Telefoons en tablets naar Amazon: die betaalt daar meer."""
     if COOLBLUE_MODUS == "uit": return False
     if not COOLBLUE_FILTER: return p.get("_cat") in COOLBLUE_CATS
     t = coolblue_soort(p.get("_slug"), p.get("_cat"))
-    return coolblue_ok(p) and t[0] not in _CB["naar_amazon_bij_uitverkocht"]
+    return coolblue_ok(p) and coolblue_model(p) == "gevonden" and t[0] not in _CB["naar_amazon_bij_uitverkocht"]
 def winkel(p):
     """("bol"|"Coolblue"|"Amazon", url) voor de hoofdknop van dit product."""
     if UITWIJK_AAN and p.get("url") and beschikbaar(p) == "https://schema.org/OutOfStock":
@@ -363,7 +369,7 @@ def coolblue_a(p, g, plek="kaart"):
     if COOLBLUE_MODUS == "uitverkocht" and beschikbaar(p) != "https://schema.org/OutOfStock": return ""
     if not coolblue_ok(p): return ""
     t = coolblue_soort(p.get("_slug"), p.get("_cat"))
-    if COOLBLUE_KNOP_AAN and t and t[3] and plek in ("podium", "kaart"):   # E68: stofzuigers en kachels betalen bij Coolblue het best
+    if COOLBLUE_KNOP_AAN and t and t[3] and coolblue_model(p) == "gevonden" and plek in ("podium", "kaart"):   # E68: stofzuigers en kachels betalen bij Coolblue het best
         return '<a class="btn btn-light btn-cb%s" href="%s" rel="sponsored nofollow noopener" target="_blank" data-umami-event="coolblue-klik" data-umami-event-gids="%s" data-umami-event-product="%s" data-umami-event-positie="%s" data-umami-event-plek="%s" data-umami-event-tekst="knop">Bekijk bij Coolblue <span class="arr">→</span></a>' % (
             " btn-sm" if plek == "podium" else "", e(coolblue_link(p, g)), g["slug"], e("%s %s" % (p["brand"], p["name"])), p.get("rank", ""), plek)
     return ' <a class="amz-link" href="%s" rel="sponsored nofollow noopener" target="_blank" data-umami-event="coolblue-klik" data-umami-event-gids="%s" data-umami-event-product="%s" data-umami-event-positie="%s" data-umami-event-plek="%s">of bij Coolblue</a>' % (
@@ -458,7 +464,7 @@ def kort_antwoord(g, ps):
 def chk_html(p, g, short=False):
     d = chk_date(p, g)
     if short: d = " ".join(d.split()[:2])[:6].rstrip()
-    return '<small class="chk">%s %s</small>' % ("gecontroleerd" if short else "Prijs gecontroleerd op", e(d))
+    return '<small class="chk">%s %s</small>' % ("bij bol, gecontroleerd" if short else "Prijs bij bol gecontroleerd op", e(d))
 
 # ---------- bezorgbelofte van bol (winstplan punt 6, 11 dec 2026) ----------
 # tools/bol_sync.py bewaart offer.deliveryDescription (levering) en de checkdatum (levering_check). Alleen echte bol-tekst:
@@ -1406,13 +1412,13 @@ for g in guides:
         " first" if i == 0 else "", e(p["label"]), img_of(p), e(p["brand"]), e(p["name"]), eur(p["price"]), chk_html(p, g) + lever_chip(p, g), e(p["oneliner"]), shop_a(p, g, "btn btn-buy btn-sm magnet", "podium") + amazon_a(p, g, "podium")) for i, p in enumerate(labs))
     keys = list(ps[0]["specs"].keys())[:3]
     rows = "".join('<tr><td><span class="rk%s">%d</span></td><td class="nm"><span class="ti">%s<span>%s<small>%s</small><span class="pm">%s</span></span></span></td>%s<td><b>%s</b>%s</td><td><span class="sc%s">%s</span></td><td class="bc">%s</td></tr>' % (
-        " r1" if p["rank"] == 1 else "", p["rank"], ('<img src="%s" alt="" loading="lazy">' % e(p["image"])) if p.get("image") else "", e(p["brand"]), e(p["name"]), eur(p["price"]).replace(" ", "&nbsp;"),
+        " r1" if p["rank"] == 1 else "", p["rank"], ('<img src="%s" alt="" loading="lazy">' % e(p["image"])) if p.get("image") else "", e(p["brand"]), e(p["name"]), eur(p["price"]).replace(" ", "&nbsp;") + ("" if winkel(p)[0] == "bol" else "<i>laatst bij bol</i>"),
         "".join("<td>%s</td>" % e(str(p["specs"].get(k, "-"))) for k in keys), eur(p["price"]), chk_html(p, g, True), " hi" if p["score"] >= 9 else "", p["score"], shop_a(p, g, "btn btn-buy btn-sm", "tabel")) for p in ps)
-    table = '<div class="tbl tbl-p rv"><table><thead><tr><th>#</th><th>Model</th>%s<th>Prijs</th><th>Score</th><th class="bc"><span class="sr">Kopen</span></th></tr></thead><tbody>%s</tbody></table></div>' % ("".join("<th>%s</th>" % e(k) for k in keys), rows)
+    table = '<div class="tbl tbl-p rv"><table><thead><tr><th>#</th><th>Model</th>%s<th>Prijs</th><th>Score</th><th class="bc"><span class="sr">Kopen</span></th></tr></thead><tbody>%s</tbody></table></div><p class="muted tbl-bron">Prijzen gemeten bij bol. Bij een andere winkel kan de prijs anders zijn.</p>' % ("".join("<th>%s</th>" % e(k) for k in keys), rows)
     cards = "".join('''<article class="pr-card%s rv" id="p%d"><div class="pr-head"><div class="pr-img"><span class="n">%d</span>%s</div><div>%s<h2>%s %s</h2>
 <div class="pr-meta"><span class="price">%s</span><span>%s <b>%s</b>/10</span>%s</div>%s<div class="specs">%s</div></div></div>
 <div class="pr-txt">%s</div><div class="pc"><div class="pros"><h4>Pluspunten</h4><ul>%s</ul></div><div class="cons"><h4>Minpunten</h4><ul>%s</ul></div></div>
-%s<div class="ideal"><b>Ideaal voor:</b> %s</div><div class="buy">%s%s<small>Prijs gecontroleerd op %s</small></div>%s%s</article>''' % (
+%s<div class="ideal"><b>Ideaal voor:</b> %s</div><div class="buy">%s%s<small>Prijs bij bol gecontroleerd op %s</small></div>%s%s</article>''' % (
         " top" if p["rank"] == 1 else "", p["rank"], p["rank"], img_of(p), ('<span class="pr-lbl">%s</span>' % e(p["label"])) if p.get("label") else "", e(p["brand"]), e(p["name"]),
         eur(p["price"]), stars(p["score"]), p["score"], ('<span>%s</span>' % e(rev_txt(p))) if rev_txt(p) else "", lever_chip(p, g) + bars(p, g), "".join("<span><b>%s:</b> %s</span>" % (e(k), e(str(v))) for k, v in p["specs"].items()),
         "".join("<p>%s</p>" % e(t) for t in p["text"].split("\n\n")), "".join("<li>%s</li>" % e(x) for x in p["pros"]), "".join("<li>%s</li>" % e(x) for x in p["cons"]),
@@ -1522,13 +1528,13 @@ for g in guides:
         body = body.replace('<div class="pref-wrap">', '<p class="uitje-tip" style="margin:22px 0 0;padding:14px 16px;border-radius:12px;background:#f6f3ec;font-size:15px">Liever samen iets beleven dan iets uitpakken? Bekijk %s op <a href="https://uitjeskiezer.nl/%s" data-umami-event="uitjeskiezer-tip" data-umami-event-gids="%s">uitjeskiezer.nl</a>.</p><div class="pref-wrap">' % (_t, _u, g["slug"]), 1)
     # title max 60 (audit 24 nov 2026): zoekwoord voorop, eerst "| watkoopik" eraf, dan de staart; jaartal blijft
     _b = "Beste %s %d" % (seo, YEAR)
-    title = fit_title("%s: top 10 vergeleken | watkoopik" % _b, "%s: top 10 vergeleken" % _b, "%s: top 10 | watkoopik" % _b, "%s | watkoopik" % _b, "%s: top 10" % _b, _b, g["title"])
-    desc = "%s beste %s van %d %s de %s %s (%s). Slimste koop: %s %s voor %s. Bekijk de volledige top 10 met plus- en minpunten, koopgids en FAQ." % (
-        lidw, seo, YEAR, ww, top["brand"], top["name"], eur(top["price"]), bv["brand"], bv["name"], eur(bv["price"]))
+    title = fit_title("%s: top %d vergeleken | watkoopik" % (_b, len(ps)), "%s: top %d vergeleken" % (_b, len(ps)), "%s: top %d | watkoopik" % (_b, len(ps)), "%s | watkoopik" % _b, "%s: top %d" % (_b, len(ps)), _b, g["title"])
+    desc = "%s beste %s van %d %s de %s %s (%s). Slimste koop: %s %s voor %s. Bekijk de volledige top %d met plus- en minpunten, koopgids en FAQ." % (
+        lidw, seo, YEAR, ww, top["brand"], top["name"], eur(top["price"]), bv["brand"], bv["name"], eur(bv["price"]), len(ps))
     # optionele vaste titel/meta op echte Search Console-zoekvragen ({top} = huidige nr. 1)
     if g.get("meta_title"): title = g["meta_title"]
     if g.get("meta_desc"): desc = g["meta_desc"].replace("{top}", "%s %s" % (top["brand"], top["name"]))
-    desc = fit_desc(desc, ["Bekijk de volledige top 10 met koopgids en FAQ.", "Bekijk de volledige top 10."] + FILL)
+    desc = fit_desc(desc, ["Bekijk de volledige top %d met koopgids en FAQ." % len(ps), "Bekijk de volledige top %d." % len(ps)] + FILL)
     page(g["url"], title, desc, body, extra=extra, img=og_img(g, top))
 
 # ---------- aanbiedingen ----------
