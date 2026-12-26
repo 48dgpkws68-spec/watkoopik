@@ -865,3 +865,9 @@ Elke avond kiest de verbeterronde 1 tot 3 verbeteringen op basis van Umami, Sear
 - Social: niet gecontroleerd deze ronde.
 - Idee voor later: Prijsgrens 20 (oliegevulde-radiator nr. 1, laptop-onder-1000 nr. 7, smartphone-onder-300 nr. 8, daglichtlamp-onder-50 nr. 3); 10 reviewclaims met de hand.
 - Voor Nick: niets.
+
+## 2026-12-26 (voorraadronde 8, nacht)
+- Signalen: voorraadmeting 01:58: 205 plekken niet leverbaar, 38 in top 3, bijna alles in kerstgidsen (overgeslagen, kerst is voorbij). Niet-kerst: 100 plekken, 3 in top 3 (roeitrainer nr. 1 Concept2 overgeslagen, niet op bol).
+- Gedaan: 12 wissels in 12 gidsen: sodastream nr. 1 (Duo wit), tv-55-inch-onder-400 nr. 3 (Horizon Diamant 55HL5530U/C), daarna plek 4 tot 10 in de best bezochte gidsen: elektrische-kachel-slaapkamer 7, steelstofzuiger-onder-200 10, robotstofzuiger-met-dweilfunctie-onder-200 5, tv-43-inch-onder-300 9, tv-43-inch-onder-400 5, smartphone-onder-200 8, luchtontvochtiger-onder-100 7, luchtreiniger 7, luchtreiniger-pollen 7, robotstofzuiger 7. Teksten, verdict, FAQ en wissels mee.
+- Idee voor later: overige niet-kerst plekken 4 tot 10 (zie _voorraad.json); kerstgidsen na de feestdagen opruimen of op slot.
+- Voor Nick: niets.

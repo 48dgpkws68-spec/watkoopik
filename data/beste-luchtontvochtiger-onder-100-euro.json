@@ -15,7 +15,7 @@
   ],
   "ico": "💧",
   "color": "#2f6f9f",
-  "updated": "2026-12-05",
+  "updated": "2026-12-26",
   "published": "2026-12-05",
   "google_wacht": true,
   "reviews_total": "",
@@ -76,16 +76,17 @@
         "2026-12-22": 82.95,
         "2026-12-23": 82.95,
         "2026-12-24": 82.95,
-        "2026-12-25": 82.95
+        "2026-12-25": 82.95,
+        "2026-12-26": 82.95
       },
       "low_price": 82.95,
       "ph_ean": "8721325892157",
       "rating": 4.6,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "prev_price": 89.0,
       "prev_date": "2026-12-08",
       "levering": "Uiterlijk 29 december in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "LEENON",
@@ -139,14 +140,15 @@
         "2026-12-22": 87.69,
         "2026-12-23": 87.69,
         "2026-12-24": 87.69,
-        "2026-12-25": 87.69
+        "2026-12-25": 87.69,
+        "2026-12-26": 87.69
       },
       "low_price": 87.69,
       "ph_ean": "0788856597720",
       "rating": 4.9,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "levering": "Uiterlijk 4 januari in huis",
-      "levering_check": "2026-12-25",
+      "levering_check": "2026-12-26",
       "prev_price": 89.99,
       "prev_date": "2026-12-13"
     },
@@ -200,14 +202,15 @@
         "2026-12-22": 59.95,
         "2026-12-23": 59.95,
         "2026-12-24": 59.95,
-        "2026-12-25": 59.95
+        "2026-12-25": 59.95,
+        "2026-12-26": 59.95
       },
       "low_price": 59.95,
       "ph_ean": "8720892460134",
       "rating": 4.4,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "Trotec",
@@ -259,14 +262,15 @@
         "2026-12-22": 79.99,
         "2026-12-23": 79.99,
         "2026-12-24": 79.99,
-        "2026-12-25": 79.99
+        "2026-12-25": 79.99,
+        "2026-12-26": 79.99
       },
       "low_price": 79.99,
       "ph_ean": "4052138016862",
       "rating": 3.0,
-      "synced": "2026-12-25",
-      "levering": "Uiterlijk 30 december in huis",
-      "levering_check": "2026-12-25"
+      "synced": "2026-12-26",
+      "levering": "Uiterlijk 31 december in huis",
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "Erikssøn",
@@ -318,14 +322,15 @@
         "2026-12-22": 53.49,
         "2026-12-23": 53.49,
         "2026-12-24": 53.49,
-        "2026-12-25": 53.49
+        "2026-12-25": 53.49,
+        "2026-12-26": 53.49
       },
       "low_price": 53.49,
       "ph_ean": "8720828027936",
       "rating": 3.3,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "AtmosPure",
@@ -377,71 +382,57 @@
         "2026-12-22": 44.99,
         "2026-12-23": 44.99,
         "2026-12-24": 44.99,
-        "2026-12-25": 44.99
+        "2026-12-25": 44.99,
+        "2026-12-26": 44.99
       },
       "low_price": 44.99,
       "ph_ean": "8720892262851",
       "rating": 4.3,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25",
+      "levering_check": "2026-12-26",
       "prev_price": 49.99,
       "prev_date": "2026-12-13"
     },
     {
-      "brand": "Strex",
-      "name": "Luchtontvochtiger Compact 600 ml",
-      "price": 49.95,
+      "brand": "Pollux",
+      "name": "Luchtontvochtiger 1,7 liter",
+      "price": 44.99,
       "score": 7.9,
       "label": null,
-      "reviews": "bol-score 3,8 van 5",
-      "oneliner": "Compacte zwarte Peltier-ontvochtiger voor kleine ruimtes.",
+      "reviews": "bol-score 5,0 van 5",
+      "oneliner": "Stille mini-ontvochtiger met grote tank en timer.",
       "specs": {
         "Techniek": "Peltier",
-        "Ontvochtiging": "600 ml per dag",
-        "Watertank": "ca. 1,5 l",
-        "Ruimte": "tot ca. 15 m²",
-        "Geluid": "ca. 35 dB"
+        "Ontvochtiging": "tot 350 ml per dag",
+        "Watertank": "1,7 liter",
+        "Ruimte": "slaapkamer, werkkamer",
+        "Geluid": "44 dB in slaapstand"
       },
       "pros": [
-        "Iets meer capaciteit dan de meeste mini-modellen",
-        "Strak zwart ontwerp",
-        "Eenvoudige bediening met één knop"
+        "Grote tank van 1,7 liter",
+        "Timer van 8, 12 of 24 uur",
+        "Verbruikt 22,5 watt"
       ],
       "cons": [
-        "Wisselende bol-score",
-        "Tank moet vaak geleegd worden"
+        "Haalt maar 350 ml per dag weg",
+        "Alleen voor kleine ruimtes"
       ],
-      "ideal": "Wie een eenvoudige ontvochtiger zoekt die niet opvalt in de kamer.",
-      "text": "De Strex Compact haalt volgens de fabrikant tot 600 ml per dag uit de lucht. Dat is net iets meer dan de AtmosPure en de Auronic in dezelfde prijsklasse. Het zwarte ontwerp valt minder op dan de witte kastjes van de meeste concurrenten, wat in een woonkamer of studeerkamer prettig kan zijn. De bediening is eenvoudig: één knop voor aan en uit.\n\nDe score bij bol is wisselend. Een deel van de kopers is tevreden over de stilte en het formaat, anderen vinden dat er te weinig water in de tank komt. Ook hier geldt dat Peltier-ontvochtigers het beste werken in een warme, kleine ruimte. Bij een hoge luchtvochtigheid is de tank snel vol en moet je hem dagelijks legen. Voor een badkamer zonder raam of een kast met muffe lucht doet hij zijn werk. Wil je meer zekerheid over de prestaties, dan is de Komodo voor tien euro meer een betere koop.",
-      "ean": "8720828295779",
-      "bol_title": "Strex Luchtontvochtiger - Compact en Stil - Mini Luchtontvochter - 600ml/dag - Zwart",
-      "url": "https://www.bol.com/nl/nl/p/strex-luchtontvochtiger-extreem-stil-600ml-dag-zwart-geschikt-voor-huis-slaapkamer-kantoor/9300000168647911/",
-      "image": "https://media.s-bol.com/BjJAAw2Jlnpx/KrXAm88/539x840.jpg",
+      "ideal": "Wie in een slaapkamer of kast een beetje vocht wil weghalen.",
+      "text": "De Pollux is een kleine ontvochtiger die volgens de fabrikant tot 350 ml per dag uit de lucht haalt. Dat is minder dan de andere compacte modellen in deze lijst, maar de tank is met 1,7 liter juist groot. Je hoeft hem dus niet elke dag te legen. Zit de tank vol, dan schakelt hij zelf uit.\n\nHij verbruikt 22,5 watt en heeft een slaapstand met een opgegeven 44 dB. Met de timer laat je hem 8, 12 of 24 uur draaien. De verlichting in zeven kleuren kun je gebruiken of laten. Voor een vochtige badkamer of een hele woonkamer is hij te licht. Bij bol staat hij op 5,0, op basis van nog weinig reviews.",
+      "ean": "8721249760372",
+      "bol_title": "Pollux – Luchtontvochtiger – 1,7L Watertank – Mini Luchtontvochtiger – Ontvochtigt tot 350 ml per dag – Luchtontvochtiger Slaapkamer – Slaapmodus – Timer – 7 Kleuren Verlichting – Automatische Uitschakeling",
+      "url": "https://www.bol.com/nl/nl/p/pollux-luchtontvochtiger-1-7l-watertank-mini-luchtontvochtiger-ontvochtigt-tot-350-ml-per-dag-luchtontvochtiger-slaapkamer-slaapmodus-timer-7-kleuren-verlichting-automatische-uitschakeling/9300000440911164/",
+      "image": "https://media.s-bol.com/4MMPDA63XyXg/XQ9MwXv/550x608.jpg",
       "ph": {
-        "2026-12-05": 49.95,
-        "2026-12-06": 49.95,
-        "2026-12-07": 49.95,
-        "2026-12-08": 49.95,
-        "2026-12-09": 49.95,
-        "2026-12-10": 49.95,
-        "2026-12-11": 49.95,
-        "2026-12-12": 49.95,
-        "2026-12-13": 49.95,
-        "2026-12-14": 49.95,
-        "2026-12-15": 49.95,
-        "2026-12-16": 49.95,
-        "2026-12-18": 49.95,
-        "2026-12-19": 49.95,
-        "2026-12-20": 49.95,
-        "2026-12-21": 49.95
+        "2026-12-26": 44.99
       },
-      "low_price": 49.95,
-      "ph_ean": "8720828295779",
-      "rating": 3.8,
-      "synced": "2026-12-25",
-      "levering": "",
-      "levering_check": "2026-12-25"
+      "low_price": 44.99,
+      "ph_ean": "8721249760372",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-26",
+      "rating": 5.0,
+      "synced": "2026-12-26"
     },
     {
       "brand": "Auronic",
@@ -493,16 +484,17 @@
         "2026-12-22": 37.99,
         "2026-12-23": 44.99,
         "2026-12-24": 44.99,
-        "2026-12-25": 44.99
+        "2026-12-25": 44.99,
+        "2026-12-26": 44.99
       },
       "low_price": 37.99,
       "ph_ean": "8720195254737",
       "rating": 4.1,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "prev_price": 37.99,
       "prev_date": "2026-12-22",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "Trotec",
@@ -555,19 +547,20 @@
         "2026-12-22": 34.99,
         "2026-12-23": 34.99,
         "2026-12-24": 34.99,
-        "2026-12-25": 34.99
+        "2026-12-25": 34.99,
+        "2026-12-26": 34.99
       },
       "low_price": 34.99,
       "ph_ean": "4052138016954",
       "rating": 3.7,
-      "synced": "2026-12-25",
-      "levering": "Uiterlijk 30 december in huis",
-      "levering_check": "2026-12-25"
+      "synced": "2026-12-26",
+      "levering": "Uiterlijk 31 december in huis",
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "Laavir",
       "name": "2-in-1 Ontvochtiger en Luchtreiniger",
-      "price": 43.95,
+      "price": 49.95,
       "score": 7.8,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -589,7 +582,7 @@
         "Filter is geen volwaardige luchtreiniger"
       ],
       "ideal": "Wie in een kleine slaapkamer of kantoor stil wil ontvochtigen.",
-      "text": "De Laavir combineert een kleine Peltier-ontvochtiger met een eenvoudig luchtfilter. Hij haalt tot 350 ml vocht per dag uit de lucht en heeft een tank van 1 liter. Met rond de 30 dB is hij erg stil, waardoor je hem zonder problemen in een slaapkamer of thuiskantoor kunt laten draaien.\n\nDe capaciteit is laag voor de prijs. Voor hetzelfde geld koop je de AtmosPure of de Strex, die meer water weghalen. Het luchtfilter vangt wat stof op, maar is geen vervanging voor een echte luchtreiniger met HEPA-filter. Zie het als een extraatje. De score bij bol is redelijk en kopers noemen vooral de stilte als pluspunt. Wil je een kleine, rustige ruimte iets droger maken en vind je een stil apparaat belangrijker dan capaciteit, dan is dit een nette optie. Voor een badkamer of kelder met echte vochtproblemen kies je beter voor een model met meer vermogen.",
+      "text": "De Laavir combineert een kleine Peltier-ontvochtiger met een eenvoudig luchtfilter. Hij haalt tot 350 ml vocht per dag uit de lucht en heeft een tank van 1 liter. Met rond de 30 dB is hij erg stil, waardoor je hem zonder problemen in een slaapkamer of thuiskantoor kunt laten draaien.\n\nDe capaciteit is laag voor de prijs. Voor hetzelfde geld koop je de AtmosPure, die meer water weghaalt. Het luchtfilter vangt wat stof op, maar is geen vervanging voor een echte luchtreiniger met HEPA-filter. Zie het als een extraatje. De score bij bol is redelijk en kopers noemen vooral de stilte als pluspunt. Wil je een kleine, rustige ruimte iets droger maken en vind je een stil apparaat belangrijker dan capaciteit, dan is dit een nette optie. Voor een badkamer of kelder met echte vochtproblemen kies je beter voor een model met meer vermogen.",
       "ean": "8721154100584",
       "bol_title": "Laavir® Luchtontvochtiger – 2-in-1 Ontvochtiger & Luchtreiniger – Fluisterstil – 350 ml/dag – 1000 ml Waterreservoir – LED Verlichting – Voor Slaapkamer, Badkamer, Kelder – Zwart",
       "url": "https://www.bol.com/nl/nl/p/laavir-luchtontvochtiger-2-in-1-ontvochtiger-luchtreiniger-fluisterstil-350-ml-dag-1000-ml-waterreservoir-led-verlichting-voor-slaapkamer-badkamer-kelder-zwart/9300000231218209/",
@@ -614,16 +607,17 @@
         "2026-12-22": 39.95,
         "2026-12-23": 43.95,
         "2026-12-24": 43.95,
-        "2026-12-25": 43.95
+        "2026-12-25": 43.95,
+        "2026-12-26": 49.95
       },
       "low_price": 34.95,
       "ph_ean": "8721154100584",
       "rating": 4.3,
-      "synced": "2026-12-25",
-      "prev_price": 39.95,
-      "prev_date": "2026-12-22",
+      "synced": "2026-12-26",
+      "prev_price": 43.95,
+      "prev_date": "2026-12-25",
       "levering": "Uiterlijk 30 december in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     }
   ],
   "guide": [
@@ -676,5 +670,13 @@
   ],
   "rel": [
     "beste-luchtontvochtiger"
+  ],
+  "wissels": [
+    {
+      "d": "2026-12-26",
+      "uit": "Strex Luchtontvochtiger Compact 600 ml",
+      "in": "Pollux Luchtontvochtiger 1,7 liter",
+      "waarom": "niet meer leverbaar bij bol"
+    }
   ]
 }

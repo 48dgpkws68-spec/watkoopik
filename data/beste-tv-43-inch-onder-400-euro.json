@@ -16,7 +16,7 @@
   ],
   "ico": "📺",
   "color": "#1b3fb3",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "published": "2026-11-26",
   "google_wacht": true,
   "reviews_total": "",
@@ -30,7 +30,7 @@
   ],
   "kort_reden": "Waarom: Dolby Vision IQ én HDR10+ op een Hi-QLED-paneel uit 2026, met VRR en ALLM. Een ander model loont alleen voor Ambilight, webOS of Tizen.",
   "intro": "Kies een 43 inch tv als je op 1,5 tot 2,5 meter van het scherm zit, bijvoorbeeld in een slaapkamer of kleine woonkamer. Tot 300 euro krijg je al 4K en vaak QLED. Tussen 300 en 400 euro betaal je vooral voor een bekend merk, webOS of Tizen, vier HDMI-poorten of meer HDR-formaten. Een echt paneel van 144 Hz kost op 43 inch nu meer dan 400 euro. Wij vergeleken de 43 inch tv's die nu bij bol onder 400 euro te koop zijn op paneel, HDR, aansluitingen, smart-tv-systeem en dagprijs.",
-  "verdict": "De Hisense 43E7S is de beste 43 inch tv onder 400 euro: Hi-QLED, Dolby Vision IQ en HDR10+ voor rond 349 euro. De Hisense 43A6S is de beste prijs-kwaliteit: 4K met Dolby Vision voor 297 euro. Kijk je veel films, dan is de Hisense 43E7Q met Dolby Vision IQ en HDR10+ voor 379 euro de premium keuze. Wil je Ambilight, kies dan de Philips 43PUS8001. Wil je Tizen, kies dan de Samsung UE43U8070F.",
+  "verdict": "De Hisense 43E7S is de beste 43 inch tv onder 400 euro: Hi-QLED, Dolby Vision IQ en HDR10+ voor rond 349 euro. De Hisense 43A6S is de beste prijs-kwaliteit: 4K met Dolby Vision voor 297 euro. Kijk je veel films, dan is de Hisense 43E7Q met Dolby Vision IQ en HDR10+ voor 379 euro de premium keuze. Wil je Ambilight, kies dan de Philips 43PUS8001. Wil je webOS, kies dan de LG 43UT73006LA.",
   "products": [
     {
       "brand": "Hisense",
@@ -94,16 +94,17 @@
         "2026-12-22": 319.0,
         "2026-12-23": 319.0,
         "2026-12-24": 319.0,
-        "2026-12-25": 319.0
+        "2026-12-25": 319.0,
+        "2026-12-26": 319.0
       },
       "low_price": 299.0,
       "ph_ean": "6942351430973",
       "rating": 4.5,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "prev_price": 349.0,
       "prev_date": "2026-12-16",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "Hisense",
@@ -144,14 +145,15 @@
         "2026-12-22": 297.0,
         "2026-12-23": 297.0,
         "2026-12-24": 297.0,
-        "2026-12-25": 297.0
+        "2026-12-25": 297.0,
+        "2026-12-26": 297.0
       },
       "low_price": 297.0,
       "ph_ean": "6942351430102",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25",
+      "levering_check": "2026-12-26",
       "rating": 5.0,
-      "synced": "2026-12-25"
+      "synced": "2026-12-26"
     },
     {
       "brand": "Hisense",
@@ -200,14 +202,15 @@
         "2026-12-22": 379.0,
         "2026-12-23": 340.0,
         "2026-12-24": 340.0,
-        "2026-12-25": 340.0
+        "2026-12-25": 340.0,
+        "2026-12-26": 340.0
       },
       "low_price": 340.0,
       "ph_ean": "6942351418407",
       "rating": 4.3,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25",
+      "levering_check": "2026-12-26",
       "prev_price": 379.0,
       "prev_date": "2026-12-22"
     },
@@ -273,79 +276,58 @@
         "2026-12-22": 359.0,
         "2026-12-23": 359.0,
         "2026-12-24": 359.0,
-        "2026-12-25": 359.0
+        "2026-12-25": 359.0,
+        "2026-12-26": 359.0
       },
       "low_price": 349.0,
       "ph_ean": "8718863051658",
       "rating": 4.3,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "prev_price": 399.0,
       "prev_date": "2026-12-09",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
-      "brand": "Samsung",
-      "name": "UE43U8070F",
-      "price": 399.0,
+      "brand": "LG",
+      "name": "43UT73006LA",
+      "price": 375.0,
       "score": 8.1,
       "label": null,
       "reviews": "bol-score 4,8 van 5",
-      "oneliner": "Samsung met Tizen, HDR10+ en zeven jaar upgrades.",
+      "oneliner": "LG met webOS, vier upgrades en een bol-score van 4,8.",
       "specs": {
-        "Paneel": "LED, edge-lit",
+        "Paneel": "4K led",
         "Verversing": "60 Hz",
-        "HDR": "HDR10+",
-        "HDMI en VRR": "3x HDMI 2.1, eARC, geen VRR",
-        "Smart-tv": "Tizen",
-        "Stroomverbruik (SDR)": "52 W · klasse G (opgave bol)"
+        "HDR": "HDR10 Pro",
+        "HDMI en VRR": "eARC, HGiG",
+        "Smart-tv": "webOS (4 upgrades in 5 jaar)",
+        "Stroomverbruik (SDR)": "klasse niet opgegeven door bol"
       },
       "pros": [
-        "Tizen met groot app-aanbod en zeven jaar upgrades volgens Samsung",
-        "HDR10+",
-        "Metalen behuizing met dunne rand",
-        "Drie USB-poorten"
+        "Bol-score 4,8",
+        "webOS met vier beloofde upgrades",
+        "Filmmaker Mode en eARC"
       ],
       "cons": [
-        "Edge-lit: minder egaal licht dan direct led",
-        "Geen VRR",
-        "Energieklasse G"
+        "Gewone led, geen QLED",
+        "Model uit 2024"
       ],
-      "ideal": "Wie een Samsung met Tizen zoekt en vooral tv kijkt en streamt.",
-      "text": "De Samsung UE43U8070F is een 4K led-tv uit 2025 voor 399 euro. Hij draait op Tizen, het systeem van Samsung met een groot app-aanbod. Samsung belooft er zeven jaar upgrades voor. Via Samsung TV Plus krijg je gratis zenders erbij. De behuizing is van metaal met een dunne rand.\n\nHet paneel is een gewoon led-paneel met verlichting aan de rand en draait op 60 Hz. Voor HDR ondersteunt hij HDR10+. Er zijn drie HDMI 2.1-poorten met eARC, maar volgens bol geen VRR. Bol noemt energieklasse G en 52 watt. Bol-kopers geven hem gemiddeld 4,8 van 5. Hij past bij wie al een Samsung-telefoon of andere Samsung-apparaten heeft.",
-      "ean": "8806097090366",
-      "bol_title": "Samsung UE43U8070F - 43 inch - 4K LED - 2025 - Smart TV",
-      "url": "https://www.bol.com/nl/nl/p/samsung-ue43u8070f-televisie-43-inch-crystal-uhd-smart-tv-benelux-model/9300000231563290/",
-      "image": "https://media.s-bol.com/0kKx4NMoLnGG/j2Q704z/550x347.jpg",
+      "ideal": "Wie een groot merk met lange software-ondersteuning wil.",
+      "text": "De LG 43UT73006LA is een 4K led-tv uit 2024 voor 375 euro. Hij draait op webOS, het systeem van LG. Via het webOS Re:New-programma belooft LG vier upgrades in vijf jaar. De alpha 5-processor van de zevende generatie past beeld en geluid automatisch aan. Filmmaker Mode laat films zien zoals de maker ze bedoelde.\n\nHet paneel is een gewone led zonder quantum dots, met HDR10 Pro. Voor gamers noemt LG HGiG en via eARC sluit je een soundbar aan. Wil je vollere kleuren, kies dan een QLED in deze lijst. Bij bol scoort hij 4,8, de hoogste score in deze lijst.",
+      "ean": "8806084490797",
+      "bol_title": "LG 43UT73006LA - 43 inch - 4K LED - 2024 - Smart TV",
+      "url": "https://www.bol.com/nl/nl/p/lg-43ut73006la-43-inch-4k-led-2024/9300000176604416/",
+      "image": "https://media.s-bol.com/gEB9xPX26vz9/4xLqj3J/550x354.jpg",
       "ph": {
-        "2026-12-03": 399.0,
-        "2026-12-04": 399.0,
-        "2026-12-05": 399.0,
-        "2026-12-06": 399.0,
-        "2026-12-07": 399.0,
-        "2026-12-08": 399.0,
-        "2026-12-09": 399.0,
-        "2026-12-10": 399.0,
-        "2026-12-11": 399.0,
-        "2026-12-12": 399.0,
-        "2026-12-13": 399.0,
-        "2026-12-14": 399.0,
-        "2026-12-15": 399.0,
-        "2026-12-16": 399.0,
-        "2026-12-18": 399.0,
-        "2026-12-19": 399.0,
-        "2026-12-20": 399.0,
-        "2026-12-21": 399.0,
-        "2026-12-22": 399.0,
-        "2026-12-23": 399.0,
-        "2026-12-24": 399.0
+        "2026-12-26": 375.0
       },
-      "low_price": 399.0,
-      "ph_ean": "8806097090366",
+      "low_price": 375.0,
+      "ph_ean": "8806084490797",
+      "levering": "Uiterlijk 30 december in huis",
+      "levering_check": "2026-12-26",
       "rating": 4.8,
-      "synced": "2026-12-25",
-      "levering": "",
-      "levering_check": "2026-12-25"
+      "synced": "2026-12-26"
     },
     {
       "brand": "Philips",
@@ -389,14 +371,15 @@
         "2026-12-22": 379.0,
         "2026-12-23": 379.0,
         "2026-12-24": 379.0,
-        "2026-12-25": 379.0
+        "2026-12-25": 379.0,
+        "2026-12-26": 379.0
       },
       "low_price": 379.0,
       "ph_ean": "8718863051702",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25",
+      "levering_check": "2026-12-26",
       "rating": 5.0,
-      "synced": "2026-12-25"
+      "synced": "2026-12-26"
     },
     {
       "brand": "CHiQ",
@@ -460,14 +443,15 @@
         "2026-12-22": 289.0,
         "2026-12-23": 289.0,
         "2026-12-24": 289.0,
-        "2026-12-25": 289.0
+        "2026-12-25": 289.0,
+        "2026-12-26": 289.0
       },
       "low_price": 289.0,
       "ph_ean": "8592344205804",
       "rating": 4.3,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-25",
+      "levering_check": "2026-12-26",
       "prev_price": 309.0,
       "prev_date": "2026-12-16"
     },
@@ -527,16 +511,17 @@
         "2026-12-22": 289.0,
         "2026-12-23": 289.0,
         "2026-12-24": 289.0,
-        "2026-12-25": 289.0
+        "2026-12-25": 289.0,
+        "2026-12-26": 289.0
       },
       "low_price": 289.0,
       "ph_ean": "6941948705630",
       "rating": 4.3,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "prev_price": 367.36,
       "prev_date": "2026-12-16",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "LG",
@@ -570,7 +555,7 @@
       "ean": "8806096738856",
       "bol_title": "LG 43NU850B6LA - 43 inch - 4K Nanocell - 2026",
       "url": "https://www.bol.com/nl/nl/p/lg-nano-4k-uhd-ai-43nu850b6la-109-2-cm-4k-ultra-hd-smart-tv-wifi-zwart/9300000284733929/",
-      "image": "https://media.s-bol.com/Jmv4knJxDz4J/vo03XZn/550x358.jpg",
+      "image": "https://media.s-bol.com/rO2j70A5OKVE/wmY8ylR/550x375.jpg",
       "ph": {
         "2026-11-26": 319.0,
         "2026-11-27": 318.0,
@@ -600,15 +585,16 @@
         "2026-12-22": 349.0,
         "2026-12-23": 349.0,
         "2026-12-24": 349.0,
-        "2026-12-25": 349.0
+        "2026-12-25": 349.0,
+        "2026-12-26": 349.0
       },
       "low_price": 318.0,
       "ph_ean": "8806096738856",
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "prev_price": 339.0,
       "prev_date": "2026-12-21",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "Salora",
@@ -672,16 +658,17 @@
         "2026-12-22": 359.0,
         "2026-12-23": 359.0,
         "2026-12-24": 359.0,
-        "2026-12-25": 359.0
+        "2026-12-25": 359.0,
+        "2026-12-26": 359.0
       },
       "low_price": 350.0,
       "ph_ean": "8720085001755",
       "rating": 4.5,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "prev_price": 350.0,
       "prev_date": "2026-11-30",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     }
   ],
   "guide": [
@@ -699,7 +686,7 @@
     },
     {
       "h": "QLED, NanoCell of gewone led?",
-      "p": "QLED gebruikt quantum dots voor vollere kleuren: je vindt ze op de Hisense-modellen, de Philips 43PQS7801, de CHiQ en de Salora. NanoCell van LG is een filterlaag zonder quantum dots. De Samsung UE43U8070F en de Philips 43PUS8001 met Ambilight zijn gewone led-tv's, net als de Hisense 43A6S."
+      "p": "QLED gebruikt quantum dots voor vollere kleuren: je vindt ze op de Hisense-modellen, de Philips 43PQS7801, de CHiQ en de Salora. NanoCell van LG is een filterlaag zonder quantum dots. De LG 43UT73006LA en de Philips 43PUS8001 met Ambilight zijn gewone led-tv's, net als de Hisense 43A6S."
     },
     {
       "h": "Welk smart-tv-systeem kies je?",
@@ -737,6 +724,12 @@
     }
   ],
   "wissels": [
+    {
+      "d": "2026-12-26",
+      "uit": "Samsung UE43U8070F",
+      "in": "LG 43UT73006LA",
+      "waarom": "niet meer leverbaar bij bol"
+    },
     {
       "d": "2026-12-18",
       "uit": "Philips 43PUS7001/12",

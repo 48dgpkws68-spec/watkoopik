@@ -15,7 +15,7 @@
   ],
   "ico": "🤖",
   "color": "#1f6f8b",
-  "updated": "2026-12-21",
+  "updated": "2026-12-26",
   "published": "2026-11-29",
   "google_wacht": true,
   "reviews_total": "",
@@ -80,14 +80,15 @@
         "2026-12-22": 199.0,
         "2026-12-23": 199.0,
         "2026-12-24": 199.0,
-        "2026-12-25": 199.0
+        "2026-12-25": 199.0,
+        "2026-12-26": 199.0
       },
       "low_price": 199.0,
       "ph_ean": "6977328068606",
       "rating": 4.4,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "Xiaomi",
@@ -147,16 +148,17 @@
         "2026-12-22": 184.0,
         "2026-12-23": 184.0,
         "2026-12-24": 184.0,
-        "2026-12-25": 184.0
+        "2026-12-25": 184.0,
+        "2026-12-26": 184.0
       },
       "low_price": 184.0,
       "ph_ean": "6932554432416",
       "rating": 4.5,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "prev_price": 189.0,
       "prev_date": "2026-12-09",
-      "levering": "Uiterlijk 29 december in huis",
-      "levering_check": "2026-12-25"
+      "levering": "Uiterlijk 30 december in huis",
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "Roborock",
@@ -196,21 +198,22 @@
         "2026-12-22": 159.99,
         "2026-12-23": 159.99,
         "2026-12-24": 159.99,
-        "2026-12-25": 243.0
+        "2026-12-25": 243.0,
+        "2026-12-26": 243.0
       },
       "low_price": 159.99,
       "ph_ean": "6936905901934",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25",
+      "levering_check": "2026-12-26",
       "rating": 4.3,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "prev_price": 159.99,
       "prev_date": "2026-12-24"
     },
     {
       "brand": "Xiaomi",
       "name": "S40",
-      "price": 165.0,
+      "price": 163.2,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
       "oneliner": "10.000 Pa en lasernavigatie voor rond 163 euro.",
@@ -262,74 +265,57 @@
         "2026-12-22": 149.99,
         "2026-12-23": 149.99,
         "2026-12-24": 166.0,
-        "2026-12-25": 165.0
+        "2026-12-25": 165.0,
+        "2026-12-26": 163.2
       },
       "low_price": 149.99,
       "ph_ean": "6932554440893",
       "rating": 5.0,
-      "synced": "2026-12-25",
-      "prev_price": 166.0,
-      "prev_date": "2026-12-24",
+      "synced": "2026-12-26",
+      "prev_price": 165.0,
+      "prev_date": "2026-12-25",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
-      "brand": "Narwal",
-      "name": "Freo S",
-      "price": 160.87,
+      "brand": "Roborock",
+      "name": "Q7 M5",
+      "price": 129.99,
       "score": 8.2,
       "label": null,
-      "reviews": "bol-score 3,0 van 5",
-      "oneliner": "Leegstation en LiDAR voor rond 161 euro.",
+      "reviews": "bol-score 4,4 van 5",
+      "oneliner": "LiDAR-robot met dweilopzet en 10.000 Pa voor 130 euro.",
       "specs": {
-        "Dweil en watertank": "Vlakke dweil, 250 ml (stof en water samen)",
-        "Zuigkracht": "8.000 Pa (titel bol)",
-        "Station": "Leegt de stofbak",
+        "Dweil en watertank": "Afneembare dweilopzet, 270 ml, 3 standen",
+        "Zuigkracht": "10.000 Pa",
+        "Station": "Alleen laadstation",
         "Tapijt": "Geen lift genoemd",
-        "Accu en hoogte": "Accuduur niet bij bol, 10 cm"
+        "Accu en hoogte": "tot 150 min, hoogte niet bij bol"
       },
       "pros": [
-        "Station leegt de stofbak vanzelf",
-        "LiDAR-navigatie",
-        "Drempels tot 2 cm",
-        "Lage prijs voor een robot met station"
+        "LiDAR-navigatie met kaart in de app",
+        "Waterstroom in drie standen",
+        "Dubbel anti-klitsysteem voor haar"
       ],
       "cons": [
-        "Nog geen beoordelingen op bol",
-        "Klein reservoir van 250 ml voor stof en water samen",
-        "Vlakke dweil die je zelf uitspoelt"
+        "Geen station dat de stofbak leegt",
+        "Dweilpad spoel je zelf uit"
       ],
-      "ideal": "Wie een robot met leegstation wil voor zo weinig mogelijk geld.",
-      "text": "De Narwal Freo S kost bij bol rond 161 euro en heeft een station dat de stofbak leegt. In de titel noemt bol 8.000 Pa zuigkracht. Hij navigeert met LiDAR en neemt drempels tot 2 cm. De robot is 10 cm hoog.\n\nDweilen doet hij met een vlakke dweil op een houder, die je zelf uitspoelt. Stof en water zitten in één reservoir van 250 ml. Dat is klein. Een lift bij tapijt noemt bol niet. Beoordelingen van kopers staan er op bol nog niet. Wil je een station voor zo weinig mogelijk geld, dan zijn deze Narwal en de Roborock Q7 BF+ de goedkoopste opties in deze lijst.",
-      "ean": "7611210910053",
-      "bol_title": "Narwal Freo S - Robotstofzuiger met Dweilfunctie - 8.000 Pa - Zelflegend Station - LiDAR",
-      "url": "https://www.bol.com/nl/nl/p/narwal-freo-s-robotstofzuiger-met-dweilfunctie-8-000-pa-zelflegend-station-lidar/9300000383505220/",
-      "image": "https://media.s-bol.com/mvZoQqqm05NA/ZYqLR22/550x650.jpg",
+      "ideal": "Wie voor weinig geld een slimme robot wil die ook dweilt.",
+      "text": "De Roborock Q7 M5 kost bij bol rond 130 euro en navigeert met LiDAR. Hij maakt in de app een kaart van je huis, waarin je verboden zones en schema's instelt. Roborock noemt 10.000 Pa zuigkracht en een kam op de hoofdborstel tegen klitten van haar.\n\nDweilen doet hij met een afneembare opzet met een watertank van 270 ml. De waterstroom stel je in drie standen in. De stofbak is 400 ml en de accu gaat volgens Roborock tot 150 minuten mee. Een station dat de stofbak leegt heeft hij niet: je leegt hem zelf en spoelt de dweilpad uit. Met 4,4 bij bol is hij een van de goedkoopste robots met LiDAR in deze lijst.",
+      "ean": "6936905901187",
+      "bol_title": "Roborock Q7 M5–Robotstofzuiger met dweilfunctie–10000 Pa sterke zuigkracht–Dubbel antiklitsysteem– 150 min gebruiksduur– LiDAR-navigatie–Stofzuigerrobot voor tapijt– Dierenharen–Zwart–Q5 PRO Upgrade",
+      "url": "https://www.bol.com/nl/nl/p/roborock-q7-m5-robotstofzuiger-met-dweilfunctie-10-000-pa-sterke-zuigkracht-dubbel-antiklitsysteem-150-min-gebruiksduur-lidar-navigatie-stofzuigerrobot-voor-tapijt-dierenharen-zwart/9300000231422401/",
+      "image": "https://media.s-bol.com/qz52m2VVK8Ak/J8Ew9jy/550x547.jpg",
       "ph": {
-        "2026-12-07": 164.99,
-        "2026-12-08": 164.99,
-        "2026-12-09": 164.99,
-        "2026-12-10": 164.99,
-        "2026-12-11": 164.99,
-        "2026-12-12": 164.99,
-        "2026-12-13": 164.99,
-        "2026-12-14": 164.99,
-        "2026-12-15": 164.99,
-        "2026-12-16": 164.99,
-        "2026-12-18": 164.99,
-        "2026-12-19": 164.99,
-        "2026-12-20": 164.99,
-        "2026-12-21": 160.87,
-        "2026-12-22": 160.87
+        "2026-12-26": 129.99
       },
-      "low_price": 160.87,
-      "ph_ean": "7611210910053",
-      "synced": "2026-12-25",
-      "levering": "",
-      "levering_check": "2026-12-25",
-      "prev_price": 164.99,
-      "prev_date": "2026-12-20",
-      "rating": 3.0
+      "low_price": 129.99,
+      "ph_ean": "6936905901187",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-26",
+      "rating": 4.4,
+      "synced": "2026-12-26"
     },
     {
       "brand": "iRobot",
@@ -389,16 +375,17 @@
         "2026-12-22": 188.99,
         "2026-12-23": 188.99,
         "2026-12-24": 188.99,
-        "2026-12-25": 188.99
+        "2026-12-25": 188.99,
+        "2026-12-26": 188.99
       },
       "low_price": 161.66,
       "ph_ean": "5061042263162",
       "rating": 4.2,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "prev_price": 185.23,
       "prev_date": "2026-12-21",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "Tapo",
@@ -458,16 +445,17 @@
         "2026-12-22": 133.0,
         "2026-12-23": 133.0,
         "2026-12-24": 133.0,
-        "2026-12-25": 133.0
+        "2026-12-25": 133.0,
+        "2026-12-26": 133.0
       },
       "low_price": 129.0,
       "ph_ean": "8885020625165",
       "rating": 4.2,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "prev_price": 129.0,
       "prev_date": "2026-12-05",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "iRobot",
@@ -509,14 +497,15 @@
         "2026-12-22": 164.99,
         "2026-12-23": 164.99,
         "2026-12-24": 164.99,
-        "2026-12-25": 164.99
+        "2026-12-25": 164.99,
+        "2026-12-26": 164.99
       },
       "low_price": 164.99,
       "ph_ean": "5061042263261",
       "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
-      "levering_check": "2026-12-25",
+      "levering_check": "2026-12-26",
       "rating": 4.2,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "prev_price": 169.99,
       "prev_date": "2026-12-18"
     },
@@ -575,16 +564,17 @@
         "2026-12-22": 153.99,
         "2026-12-23": 153.99,
         "2026-12-24": 153.99,
-        "2026-12-25": 153.99
+        "2026-12-25": 153.99,
+        "2026-12-26": 153.99
       },
       "low_price": 153.99,
       "ph_ean": "3221616143661",
       "rating": 4.1,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "prev_price": 177.06,
       "prev_date": "2026-12-15",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "Shark",
@@ -644,14 +634,15 @@
         "2026-12-22": 183.39,
         "2026-12-23": 195.0,
         "2026-12-24": 189.0,
-        "2026-12-25": 189.0
+        "2026-12-25": 189.0,
+        "2026-12-26": 189.0
       },
       "low_price": 183.39,
       "ph_ean": "0622356298308",
       "rating": 4.0,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25",
+      "levering_check": "2026-12-26",
       "prev_price": 195.0,
       "prev_date": "2026-12-23"
     }
@@ -663,7 +654,7 @@
     },
     {
       "h": "Leegstation of losse robot: wat kost het verschil?",
-      "p": "Een leegstation hoeft niet duur te zijn. De goedkoopste robots met station in deze lijst zijn de Roborock Q7 BF+ van 160 euro en de Narwal Freo S van rond 161 euro. Met een station leeg je de stofbak niet meer na elke beurt. Je koopt wel stofzakken bij en het station vraagt een plek bij een stopcontact."
+      "p": "Een leegstation hoeft niet duur te zijn. De goedkoopste robot met station in deze lijst is de Roborock Q7 BF+. De Roborock Q7 M5 van rond 130 euro heeft geen station. Met een station leeg je de stofbak niet meer na elke beurt. Je koopt wel stofzakken bij en het station vraagt een plek bij een stopcontact."
     },
     {
       "h": "Zuigkracht: van 5.300 tot 13.000 Pa",
@@ -671,7 +662,7 @@
     },
     {
       "h": "Watertank: reken op 200 tot 250 ml",
-      "p": "Bol noemt de watertank bij drie robots: 200 ml bij de Roomba 105 Combo, 210 ml bij de Xiaomi H40 en 250 ml bij de Roomba 105 Combo met AutoEmpty Dock. De Narwal Freo S heeft één reservoir van 250 ml voor stof en water samen. Bij de andere zes staat de inhoud er niet. Geen van de tien vult zelf water bij. Voor een appartement of een benedenverdieping is een volle tank bedoeld. Bij een groot huis vul je tussendoor bij."
+      "p": "Bol noemt de watertank bij drie robots: 200 ml bij de Roomba 105 Combo, 210 ml bij de Xiaomi H40 en 250 ml bij de Roomba 105 Combo met AutoEmpty Dock. De Roborock Q7 M5 heeft een stofbak van 400 ml en een watertank van 270 ml. Bij de andere zes staat de inhoud er niet. Geen van de tien vult zelf water bij. Voor een appartement of een benedenverdieping is een volle tank bedoeld. Bij een groot huis vul je tussendoor bij."
     },
     {
       "h": "Vloerkleden: tillen, omrijden of zelf een zone tekenen",
@@ -709,6 +700,12 @@
     }
   ],
   "wissels": [
+    {
+      "d": "2026-12-26",
+      "uit": "Narwal Freo S",
+      "in": "Roborock Q7 M5",
+      "waarom": "niet meer leverbaar bij bol"
+    },
     {
       "d": "2026-12-21",
       "uit": "Dreame D20 Air Plus",

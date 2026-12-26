@@ -14,7 +14,7 @@
   ],
   "ico": "🌼",
   "color": "#0f766e",
-  "updated": "2026-12-13",
+  "updated": "2026-12-26",
   "published": "2026-12-13",
   "reviews_total": "",
   "seo": "luchtreiniger tegen pollen",
@@ -65,14 +65,15 @@
         "2026-12-22": 319.0,
         "2026-12-23": 319.0,
         "2026-12-24": 319.0,
-        "2026-12-25": 319.0
+        "2026-12-25": 319.0,
+        "2026-12-26": 319.0
       },
       "low_price": 259.0,
       "ph_ean": "8720389039317",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25",
+      "levering_check": "2026-12-26",
       "rating": 4.7,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "prev_price": 275.0,
       "prev_date": "2026-12-21"
     },
@@ -118,14 +119,15 @@
         "2026-12-22": 239.99,
         "2026-12-23": 239.99,
         "2026-12-24": 239.99,
-        "2026-12-25": 239.99
+        "2026-12-25": 239.99,
+        "2026-12-26": 239.99
       },
       "low_price": 169.99,
       "ph_ean": "8809239758742",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25",
+      "levering_check": "2026-12-26",
       "rating": 4.7,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "prev_price": 169.99,
       "prev_date": "2026-12-20"
     },
@@ -171,14 +173,15 @@
         "2026-12-22": 349.99,
         "2026-12-23": 349.99,
         "2026-12-24": 299.99,
-        "2026-12-25": 299.99
+        "2026-12-25": 299.99,
+        "2026-12-26": 299.99
       },
       "low_price": 239.99,
       "ph_ean": "8809825509505",
       "levering": "Uiterlijk 30 december in huis",
-      "levering_check": "2026-12-25",
+      "levering_check": "2026-12-26",
       "rating": 4.6,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "prev_price": 349.99,
       "prev_date": "2026-12-23"
     },
@@ -224,14 +227,15 @@
         "2026-12-22": 499.99,
         "2026-12-23": 499.99,
         "2026-12-24": 394.99,
-        "2026-12-25": 394.99
+        "2026-12-25": 394.99,
+        "2026-12-26": 394.99
       },
       "low_price": 359.99,
       "ph_ean": "8809825509604",
       "levering": "Uiterlijk 30 december in huis",
-      "levering_check": "2026-12-25",
+      "levering_check": "2026-12-26",
       "rating": 4.6,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "prev_price": 499.99,
       "prev_date": "2026-12-23"
     },
@@ -274,14 +278,15 @@
         "2026-12-22": 190.0,
         "2026-12-23": 190.0,
         "2026-12-24": 189.0,
-        "2026-12-25": 189.0
+        "2026-12-25": 189.0,
+        "2026-12-26": 189.0
       },
       "low_price": 189.0,
       "ph_ean": "8720389064678",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25",
+      "levering_check": "2026-12-26",
       "rating": 4.6,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "prev_price": 190.0,
       "prev_date": "2026-12-23"
     },
@@ -327,71 +332,60 @@
         "2026-12-22": 149.0,
         "2026-12-23": 149.0,
         "2026-12-24": 149.0,
-        "2026-12-25": 149.0
+        "2026-12-25": 149.0,
+        "2026-12-26": 149.0
       },
       "low_price": 149.0,
       "ph_ean": "8809490586054",
       "levering": "Uiterlijk 30 december in huis",
-      "levering_check": "2026-12-25",
+      "levering_check": "2026-12-26",
       "rating": 4.3,
-      "synced": "2026-12-25"
+      "synced": "2026-12-26"
     },
     {
       "brand": "Levoit",
-      "name": "Core 300S",
-      "price": 169.0,
+      "name": "Core 200S",
+      "price": 107.49,
       "score": 8.6,
       "label": null,
-      "reviews": "bol-score 4,6 van 5",
-      "oneliner": "Compacte slimme reiniger met H13-filter voor de slaapkamer.",
+      "reviews": "bol-score 5,0 van 5",
+      "oneliner": "Kleine stille reiniger met H13-filter en app.",
       "specs": {
-        "CADR": "240 m³/u",
-        "Ruimte": "tot 52 m²",
-        "Filter": "H13 HEPA 3-laags",
-        "Sensor": "ja, met app"
+        "CADR": "niet opgegeven",
+        "Ruimte": "tot 17 m² (5 keer per uur)",
+        "Filter": "H13 True HEPA",
+        "Sensor": "geen"
       },
       "pros": [
-        "Compact en stil",
-        "Stille slaapstand rond 22 dB",
-        "App met schema's"
+        "H13 True HEPA-filter",
+        "Vanaf 24 dB en display uit te zetten",
+        "App en spraakbediening"
       ],
       "cons": [
-        "Minder geschikt voor grote woonkamers",
-        "Filter vaker vervangen bij hoog gebruik"
+        "Bedoeld voor kamers tot 17 m²",
+        "Geen luchtkwaliteitssensor"
       ],
-      "ideal": "Wie een slaapkamer of werkkamer pollenvrij wil houden.",
-      "text": "De Levoit Core 300S is een compacte reiniger met een H13 HEPA-filter. Met 240 m³/u past hij goed bij een slaapkamer of werkkamer tot ongeveer 25 m², waar hij de lucht dan vijf keer per uur ververst. Voor een grote woonkamer is hij te licht. Het filter vangt pollen, huisstof en huidschilfers.\n\nEen sensor meet fijnstof en stuurt de automatische stand. In de VeSync app stel je schema's in, bijvoorbeeld een stand hoog terwijl je aan het werk bent. De slaapstand is stil genoeg om naast je bed te draaien en de lampjes gaan dan uit. Het apparaat is rond en klein, zodat het op een dressoir of naast je bureau past. Het vervangfilter is ook bij andere merken te koop. Een fijne keuze als je vooral in één kamer last hebt van hooikoorts. Het filter is ook in goedkopere varianten van andere merken te koop, wat de jaarlijkse kosten drukt.",
-      "ean": "0810043373814",
+      "ideal": "Wie in een slaapkamer schone lucht wil zonder geluid.",
+      "text": "De Levoit Core 200S is een compacte reiniger met een H13 True HEPA-filter. Dat vangt volgens Levoit 99,97 procent van de deeltjes van 0,3 micrometer, waaronder pollen, huisstof en huidschilfers. Levoit noemt een kamer tot 17 m², waar hij de lucht vijf keer per uur ververst. Hij past dus bij een slaapkamer, niet bij een woonkamer.\n\nOp de laagste stand maakt hij volgens Levoit 24 dB en het display zet je uit, zodat hij 's nachts kan blijven draaien. Een luchtkwaliteitssensor ontbreekt: je kiest zelf de stand of zet een schema in de VeSync-app. Met een actief koolfilter haalt hij ook geuren weg.",
+      "ean": "0810043372190",
       "search": "Levoit Core 300S",
-      "bol_title": "Levoit Core 300S - Slimme Luchtreiniger",
-      "url": "https://www.bol.com/nl/nl/p/levoit-core-300s-luchtreiniger/9300000074133165/",
-      "image": "https://media.s-bol.com/Rrl6YnDZ9NG0/zGM2kO/550x655.jpg",
+      "bol_title": "Levoit Core 200s Smart True HEPA Air Purifier - Luchtreiniger",
+      "url": "https://www.bol.com/nl/nl/p/levoit-core-200s-smart-true-hepa-air-purifier-luchtreiniger/9300000052333150/",
+      "image": "https://media.s-bol.com/N4J9DWr4nv78/79AypQA/523x840.jpg",
       "ph": {
-        "2026-12-13": 152.49,
-        "2026-12-14": 152.49,
-        "2026-12-16": 152.49,
-        "2026-12-18": 159.99,
-        "2026-12-19": 164.99,
-        "2026-12-20": 164.99,
-        "2026-12-21": 164.99,
-        "2026-12-22": 164.99,
-        "2026-12-23": 164.99,
-        "2026-12-24": 169.0,
-        "2026-12-25": 169.0
+        "2026-12-26": 107.49
       },
-      "low_price": 152.49,
-      "ph_ean": "0810043373814",
+      "low_price": 107.49,
+      "ph_ean": "0810043372190",
       "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
-      "levering_check": "2026-12-25",
-      "rating": 4.6,
-      "synced": "2026-12-25",
-      "prev_price": 164.99,
-      "prev_date": "2026-12-23"
+      "levering_check": "2026-12-26",
+      "rating": 5.0,
+      "synced": "2026-12-26"
     },
     {
       "brand": "Xiaomi",
       "name": "Smart Air Purifier 4 Lite",
-      "price": 129.99,
+      "price": 138.88,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -430,16 +424,17 @@
         "2026-12-22": 137.21,
         "2026-12-23": 138.47,
         "2026-12-24": 129.99,
-        "2026-12-25": 129.99
+        "2026-12-25": 129.99,
+        "2026-12-26": 138.88
       },
       "low_price": 129.0,
       "ph_ean": "6934177751158",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25",
+      "levering_check": "2026-12-26",
       "rating": 4.3,
-      "synced": "2026-12-25",
-      "prev_price": 138.47,
-      "prev_date": "2026-12-23"
+      "synced": "2026-12-26",
+      "prev_price": 129.99,
+      "prev_date": "2026-12-25"
     },
     {
       "brand": "Blueair",
@@ -483,14 +478,15 @@
         "2026-12-22": 88.79,
         "2026-12-23": 88.79,
         "2026-12-24": 88.79,
-        "2026-12-25": 84.35
+        "2026-12-25": 84.35,
+        "2026-12-26": 84.35
       },
       "low_price": 84.35,
       "ph_ean": "0689122009155",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25",
+      "levering_check": "2026-12-26",
       "rating": 4.2,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "prev_price": 88.79,
       "prev_date": "2026-12-24"
     },
@@ -536,14 +532,15 @@
         "2026-12-22": 124.99,
         "2026-12-23": 124.99,
         "2026-12-24": 99.99,
-        "2026-12-25": 99.99
+        "2026-12-25": 99.99,
+        "2026-12-26": 99.99
       },
       "low_price": 83.99,
       "ph_ean": "8809825508829",
       "levering": "Uiterlijk 30 december in huis",
-      "levering_check": "2026-12-25",
+      "levering_check": "2026-12-26",
       "rating": 4.6,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "prev_price": 124.99,
       "prev_date": "2026-12-23"
     }
@@ -581,7 +578,7 @@
     },
     {
       "q": "Welke luchtreiniger tegen pollen is het beste voor de slaapkamer?",
-      "a": "Kies een stille reiniger van minstens 200 m³/u met een slaapstand, zoals de Philips PureProtect Quiet 2200 of de Levoit Core 300S."
+      "a": "Kies een stille reiniger van minstens 200 m³/u met een slaapstand, zoals de Philips PureProtect Quiet 2200, of voor een kleine kamer de Levoit Core 200S."
     },
     {
       "q": "Moet de luchtreiniger tegen pollen de hele dag aan?",
@@ -604,5 +601,13 @@
     "beste-luchtreiniger",
     "beste-luchtreiniger-allergie",
     "beste-luchtreiniger-huisstofmijt"
+  ],
+  "wissels": [
+    {
+      "d": "2026-12-26",
+      "uit": "Levoit Core 300S",
+      "in": "Levoit Core 200S",
+      "waarom": "niet meer leverbaar bij bol"
+    }
   ]
 }
