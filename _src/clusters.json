@@ -5,7 +5,7 @@
   "meervoud": "tv's",
   "cat": "elektronica",
   "main": "beste-televisie",
-  "match": "^(televisie|(oled|qled|mini-led|gaming)-tv(-.+)?|tv-.+)$",
+  "match": "^(televisie|(oled|qled|mini-led|gaming)-tv(-.+)?|tv-(?!meubel).+)$",
   "intro": "Een tv koop je voor jaren, dus het formaat en de schermtechniek moeten kloppen. Wij vergelijken tv's in losse gidsen per formaat, per techniek en per budget. Weet je al hoeveel inch je wilt, kies dan de gids voor dat formaat. Twijfel je tussen OLED, QLED en Mini LED, dan zie je hieronder per techniek de beste keuze. Alle prijzen controleren we elke dag bij bol."
  },
  {

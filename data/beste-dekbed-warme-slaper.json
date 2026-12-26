@@ -135,14 +135,15 @@
         "2026-12-22": 219.95,
         "2026-12-23": 219.95,
         "2026-12-24": 219.95,
-        "2026-12-25": 219.95
+        "2026-12-25": 219.95,
+        "2026-12-26": 219.95
       },
       "low_price": 219.95,
       "ph_ean": "4000863085004",
       "rating": 5.0,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "Cool Cotton",
@@ -195,14 +196,15 @@
         "2026-12-22": 64.95,
         "2026-12-23": 64.95,
         "2026-12-24": 64.95,
-        "2026-12-25": 64.95
+        "2026-12-25": 64.95,
+        "2026-12-26": 64.95
       },
       "low_price": 64.95,
       "ph_ean": "8720256479031",
       "rating": 4.7,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "KOALA HUG",
@@ -255,14 +257,15 @@
         "2026-12-22": 489.0,
         "2026-12-23": 489.0,
         "2026-12-24": 489.0,
-        "2026-12-25": 489.0
+        "2026-12-25": 489.0,
+        "2026-12-26": 489.0
       },
       "low_price": 489.0,
       "ph_ean": "8720726762021",
       "rating": 5.0,
-      "synced": "2026-12-25",
-      "levering": "6 dagen",
-      "levering_check": "2026-12-25"
+      "synced": "2026-12-26",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, donderdag in huis",
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "Ten Cate",
@@ -315,14 +318,15 @@
         "2026-12-22": 239.95,
         "2026-12-23": 239.95,
         "2026-12-24": 239.95,
-        "2026-12-25": 239.95
+        "2026-12-25": 239.95,
+        "2026-12-26": 239.95
       },
       "low_price": 179.99,
       "ph_ean": "8718734723059",
       "rating": 5.0,
-      "synced": "2026-12-25",
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-25",
+      "synced": "2026-12-26",
+      "levering": "Uiterlijk 8 januari in huis",
+      "levering_check": "2026-12-26",
       "prev_price": 179.99,
       "prev_date": "2026-12-13"
     },
@@ -377,16 +381,17 @@
         "2026-12-22": 97.49,
         "2026-12-23": 97.49,
         "2026-12-24": 97.49,
-        "2026-12-25": 97.49
+        "2026-12-25": 97.49,
+        "2026-12-26": 97.49
       },
       "low_price": 95.05,
       "ph_ean": "8720986801768",
       "rating": 4.6,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "prev_price": 95.05,
       "prev_date": "2026-12-13",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "Terschellinger",
@@ -439,21 +444,22 @@
         "2026-12-22": 209.0,
         "2026-12-23": 209.0,
         "2026-12-24": 209.0,
-        "2026-12-25": 209.0
+        "2026-12-25": 209.0,
+        "2026-12-26": 209.0
       },
       "low_price": 169.0,
       "ph_ean": "8720256479413",
       "rating": 4.7,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25",
+      "levering_check": "2026-12-26",
       "prev_price": 169.0,
       "prev_date": "2026-12-13"
     },
     {
       "brand": "Kayori",
       "name": "Juhi Lente/Herfst Dekbed Tencel 200x220",
-      "price": 348.95,
+      "price": 348.75,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -501,21 +507,22 @@
         "2026-12-22": 348.95,
         "2026-12-23": 348.9,
         "2026-12-24": 348.95,
-        "2026-12-25": 348.95
+        "2026-12-25": 348.95,
+        "2026-12-26": 348.75
       },
       "low_price": 348.65,
       "ph_ean": "8720994518269",
       "rating": 5.0,
-      "synced": "2026-12-25",
-      "prev_price": 348.9,
-      "prev_date": "2026-12-23",
+      "synced": "2026-12-26",
+      "prev_price": 348.95,
+      "prev_date": "2026-12-25",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "Polydaun",
       "name": "Lysa Tencel Dekbed All Year 200x220",
-      "price": 159.9,
+      "price": 159.65,
       "score": 8.6,
       "label": null,
       "reviews": "",
@@ -563,15 +570,16 @@
         "2026-12-22": 159.9,
         "2026-12-23": 159.85,
         "2026-12-24": 159.9,
-        "2026-12-25": 159.9
+        "2026-12-25": 159.9,
+        "2026-12-26": 159.65
       },
-      "low_price": 159.7,
+      "low_price": 159.65,
       "ph_ean": "8714736927402",
-      "synced": "2026-12-25",
-      "prev_price": 159.85,
-      "prev_date": "2026-12-23",
+      "synced": "2026-12-26",
+      "prev_price": 159.9,
+      "prev_date": "2026-12-25",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "Texels Comfort",
@@ -624,14 +632,15 @@
         "2026-12-22": 125.0,
         "2026-12-23": 139.0,
         "2026-12-24": 139.0,
-        "2026-12-25": 139.0
+        "2026-12-25": 139.0,
+        "2026-12-26": 139.0
       },
       "low_price": 125.0,
       "ph_ean": "8721067012028",
       "rating": 5.0,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "levering": "Uiterlijk 30 december in huis",
-      "levering_check": "2026-12-25",
+      "levering_check": "2026-12-26",
       "prev_price": 125.0,
       "prev_date": "2026-12-22"
     },
@@ -686,14 +695,15 @@
         "2026-12-22": 89.95,
         "2026-12-23": 89.95,
         "2026-12-24": 89.95,
-        "2026-12-25": 89.95
+        "2026-12-25": 89.95,
+        "2026-12-26": 89.95
       },
       "low_price": 89.95,
       "ph_ean": "8720256479123",
       "rating": 4.7,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     }
   ]
 }

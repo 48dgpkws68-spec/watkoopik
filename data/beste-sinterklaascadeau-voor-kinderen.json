@@ -25,7 +25,7 @@
     {
       "brand": "LEGO",
       "name": "City Brandweerkazerne en brandweerauto 60414",
-      "price": 64.99,
+      "price": 59.99,
       "score": 9.4,
       "label": "Beste keuze",
       "ean": "5702017582962",
@@ -109,16 +109,17 @@
         "2026-12-22": 59.99,
         "2026-12-23": 64.99,
         "2026-12-24": 64.99,
-        "2026-12-25": 64.99
+        "2026-12-25": 64.99,
+        "2026-12-26": 59.99
       },
       "low_price": 51.99,
-      "synced": "2026-12-25",
-      "prev_price": 59.99,
-      "prev_date": "2026-12-22",
+      "synced": "2026-12-26",
+      "prev_price": 64.99,
+      "prev_date": "2026-12-25",
       "ph_ean": "5702017582962",
       "rating": 5.0,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "Ravensburger",
@@ -207,21 +208,22 @@
         "2026-12-22": 19.99,
         "2026-12-23": 19.99,
         "2026-12-24": 24.99,
-        "2026-12-25": 24.99
+        "2026-12-25": 24.99,
+        "2026-12-26": 24.99
       },
       "low_price": 19.99,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "prev_price": 19.99,
       "prev_date": "2026-12-23",
       "ph_ean": "4005556264421",
       "rating": 4.7,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "VTech",
       "name": "KidiZoom Duo FX",
-      "price": 65.0,
+      "price": 66.13,
       "score": 9.0,
       "label": "Beste premium",
       "ean": "3417765199233",
@@ -305,16 +307,17 @@
         "2026-12-22": 66.63,
         "2026-12-23": 66.99,
         "2026-12-24": 66.99,
-        "2026-12-25": 65.0
+        "2026-12-25": 65.0,
+        "2026-12-26": 66.13
       },
       "low_price": 52.99,
-      "synced": "2026-12-25",
-      "prev_price": 66.99,
-      "prev_date": "2026-12-24",
+      "synced": "2026-12-26",
+      "prev_price": 65.0,
+      "prev_date": "2026-12-25",
       "ph_ean": "3417765199233",
       "rating": 4.9,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "Nintendo",
@@ -403,21 +406,22 @@
         "2026-12-22": 46.99,
         "2026-12-23": 46.99,
         "2026-12-24": 46.99,
-        "2026-12-25": 46.99
+        "2026-12-25": 46.99,
+        "2026-12-26": 46.99
       },
       "low_price": 46.99,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "prev_price": 49.99,
       "prev_date": "2026-11-11",
       "ph_ean": "0045496420314",
       "rating": 4.9,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "PLAYMOBIL",
       "name": "City Life Schoolbus 71329",
-      "price": 34.39,
+      "price": 36.23,
       "score": 8.9,
       "label": null,
       "ean": "4008789713292",
@@ -501,21 +505,22 @@
         "2026-12-22": 36.23,
         "2026-12-23": 36.23,
         "2026-12-24": 34.39,
-        "2026-12-25": 34.39
+        "2026-12-25": 34.39,
+        "2026-12-26": 36.23
       },
       "low_price": 32.27,
-      "synced": "2026-12-25",
-      "prev_price": 36.23,
-      "prev_date": "2026-12-23",
+      "synced": "2026-12-26",
+      "prev_price": 34.39,
+      "prev_date": "2026-12-25",
       "ph_ean": "4008789713292",
       "rating": 4.8,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "Ravensburger",
       "name": "tiptoi Starter Set Nijntje",
-      "price": 45.32,
+      "price": 57.5,
       "score": 8.8,
       "label": null,
       "ean": "4005556002092",
@@ -597,16 +602,18 @@
         "2026-12-20": 47.5,
         "2026-12-21": 45.32,
         "2026-12-22": 60.0,
-        "2026-12-23": 45.32
+        "2026-12-23": 45.32,
+        "2026-12-25": 45.32,
+        "2026-12-26": 57.5
       },
       "low_price": 42.99,
-      "synced": "2026-12-25",
-      "prev_price": 60.0,
-      "prev_date": "2026-12-22",
+      "synced": "2026-12-26",
+      "prev_price": 45.32,
+      "prev_date": "2026-12-25",
       "ph_ean": "4005556002092",
       "rating": 4.7,
-      "levering": "",
-      "levering_check": "2026-12-25"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "Clementoni",
@@ -689,16 +696,17 @@
         "2026-12-22": 29.99,
         "2026-12-23": 29.99,
         "2026-12-24": 29.99,
-        "2026-12-25": 29.99
+        "2026-12-25": 29.99,
+        "2026-12-26": 29.99
       },
       "low_price": 26.99,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "ph_ean": "8005125562091",
       "prev_price": 26.99,
       "prev_date": "2026-12-10",
       "rating": 4.7,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "LEGO",
@@ -763,15 +771,16 @@
         "2026-12-22": 37.69,
         "2026-12-23": 37.69,
         "2026-12-24": 37.69,
-        "2026-12-25": 37.69
+        "2026-12-25": 37.69,
+        "2026-12-26": 37.69
       },
       "low_price": 37.69,
       "ph_ean": "5702017583518",
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "prev_price": 40.26,
       "prev_date": "2026-12-19",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "Hama",
@@ -860,21 +869,22 @@
         "2026-12-22": 14.39,
         "2026-12-23": 14.39,
         "2026-12-24": 14.39,
-        "2026-12-25": 14.39
+        "2026-12-25": 14.39,
+        "2026-12-26": 14.39
       },
       "low_price": 14.39,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "ph_ean": "0028178087449",
       "rating": 5.0,
       "prev_price": 19.79,
       "prev_date": "2026-12-07",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "SmartGames",
       "name": "IQ Puzzler Pro",
-      "price": 12.51,
+      "price": 12.99,
       "score": 8.5,
       "label": null,
       "ean": "5414301518587",
@@ -958,16 +968,17 @@
         "2026-12-22": 10.19,
         "2026-12-23": 10.19,
         "2026-12-24": 12.51,
-        "2026-12-25": 12.51
+        "2026-12-25": 12.51,
+        "2026-12-26": 12.99
       },
       "low_price": 9.99,
-      "synced": "2026-12-25",
-      "prev_price": 10.19,
-      "prev_date": "2026-12-23",
+      "synced": "2026-12-26",
+      "prev_price": 12.51,
+      "prev_date": "2026-12-25",
       "ph_ean": "5414301518587",
       "rating": 4.8,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     }
   ],
   "guide": [

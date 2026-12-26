@@ -64,21 +64,22 @@
         "2026-12-22": 149.0,
         "2026-12-23": 164.0,
         "2026-12-24": 149.0,
-        "2026-12-25": 149.0
+        "2026-12-25": 149.0,
+        "2026-12-26": 149.0
       },
       "low_price": 149.0,
       "ph_ean": "0622356240550",
       "rating": 4.6,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25",
+      "levering_check": "2026-12-26",
       "prev_price": 164.0,
       "prev_date": "2026-12-23"
     },
     {
       "brand": "Philips",
       "name": "5000 Series Blender HR3030/00",
-      "price": 81.0,
+      "price": 85.0,
       "score": 8.8,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,3 van 5",
@@ -107,9 +108,8 @@
       "bol_title": "Philips 5000 series HR3030/00 - Blender - 1200 Watt - Zwart",
       "url": "https://www.bol.com/nl/nl/p/philips-5000-series-hr3030-00-blender-uit-de-5000-serie/9300000177050838/",
       "image": "https://media.s-bol.com/3Lk7Wzm6GE6n/EqgYy4l/550x715.jpg",
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "ph": {
-        "2026-10-26": 85.5,
         "2026-10-27": 85.5,
         "2026-10-28": 85.5,
         "2026-10-29": 85.5,
@@ -167,15 +167,16 @@
         "2026-12-22": 89.06,
         "2026-12-23": 89.06,
         "2026-12-24": 81.0,
-        "2026-12-25": 81.0
+        "2026-12-25": 81.0,
+        "2026-12-26": 85.0
       },
       "low_price": 70.0,
-      "prev_price": 89.06,
-      "prev_date": "2026-12-23",
+      "prev_price": 81.0,
+      "prev_date": "2026-12-25",
       "ph_ean": "8720389032639",
       "rating": 4.3,
-      "levering": "Uiterlijk 8 januari in huis",
-      "levering_check": "2026-12-25"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "Vitamix",
@@ -208,9 +209,8 @@
       "bol_title": "Vitamix A2500i Ascent - high performance blender - 3 programma's - 2.2 PK motor - 2 liter kan - 10 jaar garantie - zwart",
       "url": "https://www.bol.com/nl/nl/p/vitamix-a2500i-ascent-blender-zwart/9200000084146403/",
       "image": "https://media.s-bol.com/9OWkZVxW3yGD/k86R5NN/463x840.jpg",
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "ph": {
-        "2026-10-26": 679.0,
         "2026-10-27": 679.0,
         "2026-10-28": 687.0,
         "2026-10-29": 692.0,
@@ -268,7 +268,8 @@
         "2026-12-22": 687.0,
         "2026-12-23": 687.0,
         "2026-12-24": 687.0,
-        "2026-12-25": 687.0
+        "2026-12-25": 687.0,
+        "2026-12-26": 687.0
       },
       "low_price": 679.0,
       "prev_price": 690.0,
@@ -276,12 +277,12 @@
       "ph_ean": "0703113631887",
       "rating": 4.2,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "Nutribullet",
       "name": "Pro 900",
-      "price": 79.95,
+      "price": 71.95,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -339,20 +340,21 @@
         "2026-12-22": 74.95,
         "2026-12-23": 74.95,
         "2026-12-24": 74.95,
-        "2026-12-25": 79.95
+        "2026-12-25": 79.95,
+        "2026-12-26": 71.95
       },
-      "low_price": 74.95,
+      "low_price": 71.95,
       "ph_ean": "8720663026194",
-      "synced": "2026-12-25",
-      "prev_price": 74.95,
-      "prev_date": "2026-12-24",
+      "synced": "2026-12-26",
+      "prev_price": 79.95,
+      "prev_date": "2026-12-25",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "KitchenAid",
       "name": "Artisan K400 5KSB4026",
-      "price": 266.99,
+      "price": 262.99,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 4,8 van 5",
@@ -380,10 +382,9 @@
       "ean": "8003437239632",
       "url": "https://www.bol.com/nl/nl/p/kitchenaid-blender-artisan-glazen-kan-van-1-4-l-1200w-smoothie-maker-almond-cream/9300000010380842/",
       "image": "https://media.s-bol.com/xEKR08qLk1kJ/y8YV8wP/403x840.jpg",
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "bol_title": "KitchenAid Artisan K400 5KSB4026EAC - Blender - Amandelwit",
       "ph": {
-        "2026-10-26": 283.06,
         "2026-10-27": 283.06,
         "2026-10-28": 283.06,
         "2026-10-29": 283.06,
@@ -441,15 +442,16 @@
         "2026-12-22": 293.69,
         "2026-12-23": 299.69,
         "2026-12-24": 306.44,
-        "2026-12-25": 266.99
+        "2026-12-25": 266.99,
+        "2026-12-26": 262.99
       },
       "low_price": 250.31,
-      "prev_price": 306.44,
-      "prev_date": "2026-12-24",
+      "prev_price": 266.99,
+      "prev_date": "2026-12-25",
       "ph_ean": "8003437239632",
       "rating": 4.8,
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "DOMO",
@@ -502,16 +504,17 @@
         "2026-12-22": 68.7,
         "2026-12-23": 68.7,
         "2026-12-24": 68.7,
-        "2026-12-25": 68.7
+        "2026-12-25": 68.7,
+        "2026-12-26": 68.7
       },
       "low_price": 66.64,
       "ph_ean": "5411397138132",
       "rating": 4.6,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "prev_price": 69.5,
       "prev_date": "2026-12-15",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "Bosch",
@@ -588,15 +591,16 @@
         "2026-12-22": 170.0,
         "2026-12-23": 170.0,
         "2026-12-24": 159.0,
-        "2026-12-25": 159.0
+        "2026-12-25": 159.0,
+        "2026-12-26": 159.0
       },
       "low_price": 159.0,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "ph_ean": "4242005216017",
       "prev_price": 170.0,
       "prev_date": "2026-12-23",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "Magimix",
@@ -630,9 +634,8 @@
       "bol_title": "Magimix Power Blender - Smoothie Maker 1,8 Liter - Ice Crusher - Zwart",
       "url": "https://www.bol.com/nl/nl/p/magimix-power-blender-smoothie-maker-1-8-liter-ice-crusher-zwart/9200000084416440/",
       "image": "https://media.s-bol.com/5PQ1665ZrZz8/Vmzgzqz/357x840.jpg",
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "ph": {
-        "2026-10-26": 188.0,
         "2026-10-27": 198.0,
         "2026-10-28": 185.99,
         "2026-10-29": 185.99,
@@ -690,7 +693,8 @@
         "2026-12-22": 214.99,
         "2026-12-23": 217.99,
         "2026-12-24": 207.99,
-        "2026-12-25": 209.99
+        "2026-12-25": 209.99,
+        "2026-12-26": 209.99
       },
       "low_price": 185.99,
       "prev_price": 207.99,
@@ -698,12 +702,12 @@
       "ph_ean": "3519280020105",
       "rating": 4.5,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "Tefal",
       "name": "PerfectMix+ BL871A",
-      "price": 100.47,
+      "price": 100.97,
       "score": 8.1,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -732,9 +736,8 @@
       "bol_title": "Tefal PerfectMix+ BL871A - High-Speed Blender - 1.5L - 1200W - Dune - Voor Smoothies en IJscrushen",
       "url": "https://www.bol.com/nl/nl/p/tefal-perfectmix-bl871a-high-speed-blender-dune/9300000140755803/",
       "image": "https://media.s-bol.com/7Pk3NB1OrRxB/qQDDB10/550x644.jpg",
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "ph": {
-        "2026-10-26": 113.0,
         "2026-10-27": 113.0,
         "2026-10-28": 113.0,
         "2026-10-29": 113.0,
@@ -792,15 +795,16 @@
         "2026-12-22": 101.7,
         "2026-12-23": 109.0,
         "2026-12-24": 101.47,
-        "2026-12-25": 100.47
+        "2026-12-25": 100.47,
+        "2026-12-26": 100.97
       },
       "low_price": 88.83,
-      "prev_price": 101.47,
-      "prev_date": "2026-12-24",
+      "prev_price": 100.47,
+      "prev_date": "2026-12-25",
       "ph_ean": "3016667248560",
       "rating": 4.7,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-25"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "Tefal",
@@ -835,7 +839,6 @@
       "url": "https://www.bol.com/nl/nl/p/tefal-blendforce-ii-bl4208-blender/9200000097198092/",
       "image": "https://media.s-bol.com/7Gk4BKQ9RDB8/O7N6OzQ/550x813.jpg",
       "ph": {
-        "2026-10-26": 53.1,
         "2026-10-27": 53.1,
         "2026-10-28": 52.9,
         "2026-10-29": 52.7,
@@ -893,16 +896,17 @@
         "2026-12-22": 52.1,
         "2026-12-23": 52.1,
         "2026-12-24": 52.1,
-        "2026-12-25": 52.1
+        "2026-12-25": 52.1,
+        "2026-12-26": 52.1
       },
       "low_price": 37.99,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "prev_price": 37.99,
       "prev_date": "2026-12-20",
       "ph_ean": "3016661151361",
       "rating": 4.3,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     }
   ],
   "guide": [

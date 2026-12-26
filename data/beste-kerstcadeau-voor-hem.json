@@ -103,16 +103,17 @@
         "2026-12-22": 101.0,
         "2026-12-23": 101.0,
         "2026-12-24": 101.0,
-        "2026-12-25": 101.0
+        "2026-12-25": 101.0,
+        "2026-12-26": 101.0
       },
       "low_price": 99.95,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "ph_ean": "1200130019272",
       "rating": 4.7,
       "prev_price": 99.95,
       "prev_date": "2026-12-16",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "Philips",
@@ -197,13 +198,13 @@
         "2026-12-25": 41.99
       },
       "low_price": 41.99,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "prev_price": 75.0,
       "prev_date": "2026-12-23",
       "ph_ean": "8720689027342",
       "rating": 4.4,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25"
+      "levering": "",
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "Garmin",
@@ -263,16 +264,17 @@
         "2026-12-22": 173.5,
         "2026-12-23": 173.5,
         "2026-12-24": 173.5,
-        "2026-12-25": 173.5
+        "2026-12-25": 173.5,
+        "2026-12-26": 173.5
       },
       "low_price": 173.5,
       "ph_ean": "0753759326609",
       "rating": 4.6,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "prev_price": 179.0,
       "prev_date": "2026-12-09",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "Sony",
@@ -354,16 +356,17 @@
         "2026-12-22": 71.09,
         "2026-12-23": 70.99,
         "2026-12-24": 65.99,
-        "2026-12-25": 71.09
+        "2026-12-25": 71.09,
+        "2026-12-26": 71.09
       },
       "low_price": 65.99,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "prev_price": 65.99,
       "prev_date": "2026-12-24",
       "ph_ean": "4548736142428",
       "rating": 4.3,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "MEATER",
@@ -427,12 +430,13 @@
         "2026-12-22": 99.0,
         "2026-12-23": 99.0,
         "2026-12-24": 99.0,
-        "2026-12-25": 99.0
+        "2026-12-25": 99.0,
+        "2026-12-26": 99.0
       },
       "low_price": 99.0,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "LEGO",
@@ -511,16 +515,17 @@
         "2026-12-22": 149.99,
         "2026-12-23": 149.99,
         "2026-12-24": 149.99,
-        "2026-12-25": 149.99
+        "2026-12-25": 149.99,
+        "2026-12-26": 149.99
       },
       "low_price": 131.99,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "prev_price": 149.49,
       "prev_date": "2026-12-01",
       "ph_ean": "5702017816296",
       "rating": 4.9,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "Rituals",
@@ -528,7 +533,7 @@
       "price": 56.5,
       "score": 8.5,
       "label": null,
-      "reviews": "bol-score 4,8 van 5",
+      "reviews": "bol-score 4,7 van 5",
       "oneliner": "Verzorgingsset in cadeaudoos met douchegel, shampoo, scrub en parfum.",
       "specs": {
         "Soort": "Verzorgingsset",
@@ -605,21 +610,21 @@
         "2026-12-23": 56.5
       },
       "low_price": 49.0,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "prev_price": 52.5,
       "prev_date": "2026-11-27",
       "ph_ean": "8719134100105",
-      "rating": 4.8,
+      "rating": 4.7,
       "levering": "",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "Stanley",
       "name": "Classic Legendary thermosfles 750 ml",
-      "price": 55.0,
+      "price": 52.99,
       "score": 8.5,
       "label": null,
-      "reviews": "bol-score 4,7 van 5",
+      "reviews": "bol-score 4,6 van 5",
       "oneliner": "Onverwoestbare thermosfles die koffie urenlang heet houdt.",
       "specs": {
         "Soort": "Thermosfles",
@@ -695,16 +700,17 @@
         "2026-12-22": 43.15,
         "2026-12-23": 43.99,
         "2026-12-24": 107.0,
-        "2026-12-25": 55.0
+        "2026-12-25": 55.0,
+        "2026-12-26": 52.99
       },
       "low_price": 42.98,
-      "synced": "2026-12-25",
-      "prev_price": 107.0,
-      "prev_date": "2026-12-24",
+      "synced": "2026-12-26",
+      "prev_price": 55.0,
+      "prev_date": "2026-12-25",
       "ph_ean": "1200185004612",
-      "rating": 4.7,
+      "rating": 4.6,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "Victorinox",
@@ -788,16 +794,17 @@
         "2026-12-22": 36.08,
         "2026-12-23": 36.08,
         "2026-12-24": 36.08,
-        "2026-12-25": 36.08
+        "2026-12-25": 36.08,
+        "2026-12-26": 36.08
       },
       "low_price": 34.28,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "ph_ean": "7611160100283",
       "rating": 4.7,
       "prev_price": 34.28,
       "prev_date": "2026-12-06",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "Whisiskey",
@@ -881,16 +888,17 @@
         "2026-12-22": 28.49,
         "2026-12-23": 28.49,
         "2026-12-24": 28.49,
-        "2026-12-25": 28.49
+        "2026-12-25": 28.49,
+        "2026-12-26": 28.49
       },
       "low_price": 28.49,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "ph_ean": "8720174772429",
       "prev_price": 29.99,
       "prev_date": "2026-12-07",
       "rating": 4.8,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     }
   ],
   "guide": [

@@ -102,16 +102,17 @@
         "2026-12-22": 139.0,
         "2026-12-23": 145.0,
         "2026-12-24": 145.0,
-        "2026-12-25": 145.0
+        "2026-12-25": 145.0,
+        "2026-12-26": 145.0
       },
       "low_price": 139.0,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "prev_price": 139.0,
       "prev_date": "2026-12-22",
       "ph_ean": "5060569866320",
       "rating": 5.0,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-25"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "LEGO",
@@ -188,18 +189,18 @@
         "2026-12-16": 34.99
       },
       "low_price": 29.99,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "prev_price": 39.36,
       "prev_date": "2026-12-10",
       "ph_ean": "5702017224336",
       "rating": 4.9,
       "levering": "",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "Garmin",
       "name": "Vivoactive 6 (42 mm, Lunar Goud)",
-      "price": 234.95,
+      "price": 228.95,
       "score": 9.1,
       "label": "Beste premium",
       "reviews": "bol-score 4,6 van 5",
@@ -277,21 +278,22 @@
         "2026-12-22": 228.95,
         "2026-12-23": 228.95,
         "2026-12-24": 228.95,
-        "2026-12-25": 234.95
+        "2026-12-25": 234.95,
+        "2026-12-26": 228.95
       },
       "low_price": 228.95,
-      "synced": "2026-12-25",
-      "prev_price": 228.95,
-      "prev_date": "2026-12-24",
+      "synced": "2026-12-26",
+      "prev_price": 234.95,
+      "prev_date": "2026-12-25",
       "ph_ean": "0753759342814",
       "rating": 4.6,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-25"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "Kobo",
       "name": "Clara BW e-reader",
-      "price": 169.99,
+      "price": 164.0,
       "score": 9.0,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -369,16 +371,17 @@
         "2026-12-22": 164.0,
         "2026-12-23": 169.0,
         "2026-12-24": 169.99,
-        "2026-12-25": 169.99
+        "2026-12-25": 169.99,
+        "2026-12-26": 164.0
       },
       "low_price": 149.0,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "ph_ean": "0681495009558",
       "rating": 4.5,
-      "prev_price": 169.0,
-      "prev_date": "2026-12-23",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-25"
+      "prev_price": 169.99,
+      "prev_date": "2026-12-25",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "Marshall",
@@ -461,21 +464,22 @@
         "2026-12-22": 118.0,
         "2026-12-23": 118.0,
         "2026-12-24": 118.0,
-        "2026-12-25": 118.0
+        "2026-12-25": 118.0,
+        "2026-12-26": 118.0
       },
       "low_price": 106.99,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "prev_price": 120.0,
       "prev_date": "2026-12-07",
       "ph_ean": "7340055402255",
       "rating": 4.8,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "Philips",
       "name": "Wake-up Light HF3519/01",
-      "price": 118.76,
+      "price": 119.6,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -553,16 +557,17 @@
         "2026-12-22": 120.16,
         "2026-12-23": 122.99,
         "2026-12-24": 119.37,
-        "2026-12-25": 118.76
+        "2026-12-25": 118.76,
+        "2026-12-26": 119.6
       },
       "low_price": 89.99,
-      "synced": "2026-12-25",
-      "prev_price": 119.37,
-      "prev_date": "2026-12-24",
+      "synced": "2026-12-26",
+      "prev_price": 118.76,
+      "prev_date": "2026-12-25",
       "ph_ean": "8710103945338",
       "rating": 4.5,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "Therabody",
@@ -625,14 +630,15 @@
         "2026-12-22": 99.0,
         "2026-12-23": 99.0,
         "2026-12-24": 99.0,
-        "2026-12-25": 99.0
+        "2026-12-25": 99.0,
+        "2026-12-26": 99.0
       },
       "low_price": 99.0,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "prev_price": 131.75,
       "prev_date": "2026-12-15",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "Fujifilm",
@@ -694,15 +700,16 @@
         "2026-12-22": 97.17,
         "2026-12-23": 97.17,
         "2026-12-24": 97.17,
-        "2026-12-25": 97.17
+        "2026-12-25": 97.17,
+        "2026-12-26": 97.17
       },
       "low_price": 86.79,
       "ph_ean": "4547410489101",
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "prev_price": 86.79,
       "prev_date": "2026-12-21",
-      "levering": "Uiterlijk 30 december in huis",
-      "levering_check": "2026-12-25"
+      "levering": "Uiterlijk 31 december in huis",
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "Beurer",
@@ -762,21 +769,22 @@
         "2026-12-22": 51.0,
         "2026-12-23": 51.0,
         "2026-12-24": 59.99,
-        "2026-12-25": 59.99
+        "2026-12-25": 59.99,
+        "2026-12-26": 59.99
       },
       "low_price": 51.0,
       "ph_ean": "4211125421069",
       "rating": 4.1,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "prev_price": 51.0,
       "prev_date": "2026-12-23",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "Apple",
       "name": "AirTag (2e generatie)",
-      "price": 31.49,
+      "price": 30.99,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -854,16 +862,17 @@
         "2026-12-22": 31.18,
         "2026-12-23": 30.99,
         "2026-12-24": 30.99,
-        "2026-12-25": 31.49
+        "2026-12-25": 31.49,
+        "2026-12-26": 30.99
       },
       "low_price": 28.79,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "ph_ean": "0195950667363",
       "rating": 4.6,
-      "prev_price": 30.99,
-      "prev_date": "2026-12-24",
+      "prev_price": 31.49,
+      "prev_date": "2026-12-25",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     }
   ],
   "guide": [

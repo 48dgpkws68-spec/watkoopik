@@ -55,14 +55,15 @@
         "2026-12-22": 302.0,
         "2026-12-23": 307.0,
         "2026-12-24": 300.95,
-        "2026-12-25": 300.95
+        "2026-12-25": 300.95,
+        "2026-12-26": 300.95
       },
       "low_price": 300.95,
       "ph_ean": "8806094413748",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-25",
+      "levering_check": "2026-12-26",
       "rating": 4.8,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "prev_price": 307.0,
       "prev_date": "2026-12-23"
     },
@@ -131,15 +132,16 @@
         "2026-12-22": 75.0,
         "2026-12-23": 75.0,
         "2026-12-24": 75.0,
-        "2026-12-25": 73.99
+        "2026-12-25": 73.99,
+        "2026-12-26": 73.99
       },
       "low_price": 54.99,
       "ph_ean": "0711719827597",
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "prev_price": 75.0,
       "prev_date": "2026-12-24",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-25"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "Sony",
@@ -206,15 +208,16 @@
         "2026-12-22": 186.0,
         "2026-12-23": 186.0,
         "2026-12-24": 186.0,
-        "2026-12-25": 186.0
+        "2026-12-25": 186.0,
+        "2026-12-26": 186.0
       },
       "low_price": 169.0,
       "ph_ean": "4548736170964",
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "prev_price": 169.0,
       "prev_date": "2026-12-16",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "Sony",
@@ -286,11 +289,11 @@
       },
       "low_price": 339.99,
       "ph_ean": "0711719454298",
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "prev_price": 469.0,
       "prev_date": "2026-12-23",
       "levering": "",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "Sony",
@@ -358,13 +361,14 @@
         "2026-12-22": 99.98,
         "2026-12-23": 99.99,
         "2026-12-24": 99.99,
-        "2026-12-25": 99.99
+        "2026-12-25": 99.99,
+        "2026-12-26": 99.99
       },
       "low_price": 99.95,
       "ph_ean": "0711719071273",
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25",
+      "levering_check": "2026-12-26",
       "prev_price": 99.95,
       "prev_date": "2026-12-15"
     },
@@ -404,14 +408,15 @@
         "2026-12-22": 179.0,
         "2026-12-23": 179.0,
         "2026-12-24": 179.0,
-        "2026-12-25": 179.0
+        "2026-12-25": 179.0,
+        "2026-12-26": 179.0
       },
       "low_price": 179.0,
       "ph_ean": "5099206057302",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25",
+      "levering_check": "2026-12-26",
       "rating": 4.6,
-      "synced": "2026-12-25"
+      "synced": "2026-12-26"
     },
     {
       "brand": "Sony",
@@ -448,14 +453,15 @@
         "2026-12-22": 29.99,
         "2026-12-23": 29.99,
         "2026-12-24": 29.99,
-        "2026-12-25": 29.97
+        "2026-12-25": 29.97,
+        "2026-12-26": 29.97
       },
       "low_price": 29.97,
       "ph_ean": "0711719579533",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25",
+      "levering_check": "2026-12-26",
       "rating": 4.4,
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "prev_price": 29.99,
       "prev_date": "2026-12-24"
     },
@@ -497,9 +503,9 @@
       "low_price": 29.99,
       "ph_ean": "0711719374107",
       "levering": "",
-      "levering_check": "2026-12-25",
+      "levering_check": "2026-12-26",
       "rating": 4.8,
-      "synced": "2026-12-25"
+      "synced": "2026-12-26"
     },
     {
       "brand": "Sony",
@@ -533,7 +539,7 @@
       "url": "https://www.bol.com/nl/nl/p/sony-ps5-dualsense-edge-draadloze-controller/9300000128468554/",
       "image": "https://media.s-bol.com/BkrExQwWm2lJ/57G4k7A/550x398.jpg",
       "ph_ean": "0711719028918",
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "ph": {
         "2026-11-27": 174.0,
         "2026-11-28": 174.0,
@@ -562,13 +568,14 @@
         "2026-12-22": 179.99,
         "2026-12-23": 179.99,
         "2026-12-24": 179.99,
-        "2026-12-25": 179.99
+        "2026-12-25": 179.99,
+        "2026-12-26": 179.99
       },
       "low_price": 174.0,
       "prev_price": 199.99,
       "prev_date": "2026-12-16",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "Sony",
@@ -636,13 +643,14 @@
         "2026-12-22": 85.99,
         "2026-12-23": 88.99,
         "2026-12-24": 89.0,
-        "2026-12-25": 89.0
+        "2026-12-25": 89.0,
+        "2026-12-26": 89.0
       },
       "low_price": 59.99,
       "ph_ean": "0711719567929",
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25",
+      "levering_check": "2026-12-26",
       "prev_price": 88.99,
       "prev_date": "2026-12-23"
     }

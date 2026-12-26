@@ -57,14 +57,15 @@
       "ph": {
         "2026-12-23": 289.99,
         "2026-12-24": 289.99,
-        "2026-12-25": 289.99
+        "2026-12-25": 289.99,
+        "2026-12-26": 289.99
       },
       "low_price": 289.99,
       "ph_ean": "8721225882708",
       "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-25",
+      "levering_check": "2026-12-26",
       "rating": 5.0,
-      "synced": "2026-12-25"
+      "synced": "2026-12-26"
     },
     {
       "brand": "Avalo",
@@ -100,14 +101,15 @@
       "ph": {
         "2026-12-23": 199.95,
         "2026-12-24": 199.95,
-        "2026-12-25": 199.95
+        "2026-12-25": 199.95,
+        "2026-12-26": 199.95
       },
       "low_price": 199.95,
       "ph_ean": "8721098880214",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25",
+      "levering_check": "2026-12-26",
       "rating": 4.2,
-      "synced": "2026-12-25"
+      "synced": "2026-12-26"
     },
     {
       "brand": "VirtuFit",
@@ -143,14 +145,15 @@
       "ph": {
         "2026-12-23": 279.0,
         "2026-12-24": 279.0,
-        "2026-12-25": 279.0
+        "2026-12-25": 279.0,
+        "2026-12-26": 279.0
       },
       "low_price": 279.0,
       "ph_ean": "8720828510438",
       "levering": "Uiterlijk 30 december in huis",
-      "levering_check": "2026-12-25",
+      "levering_check": "2026-12-26",
       "rating": 4.1,
-      "synced": "2026-12-25"
+      "synced": "2026-12-26"
     },
     {
       "brand": "Duke Fitness",
@@ -186,14 +189,15 @@
       "ph": {
         "2026-12-23": 249.0,
         "2026-12-24": 249.0,
-        "2026-12-25": 249.0
+        "2026-12-25": 249.0,
+        "2026-12-26": 249.0
       },
       "low_price": 249.0,
       "ph_ean": "4251294112856",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-25",
+      "levering_check": "2026-12-26",
       "rating": 5.0,
-      "synced": "2026-12-25"
+      "synced": "2026-12-26"
     },
     {
       "brand": "Thryve",
@@ -229,14 +233,15 @@
       "ph": {
         "2026-12-23": 199.95,
         "2026-12-24": 199.95,
-        "2026-12-25": 199.95
+        "2026-12-25": 199.95,
+        "2026-12-26": 199.95
       },
       "low_price": 199.95,
       "ph_ean": "8720598012965",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25",
+      "levering_check": "2026-12-26",
       "rating": 4.8,
-      "synced": "2026-12-25"
+      "synced": "2026-12-26"
     },
     {
       "brand": "AJ-Sports",
@@ -272,22 +277,23 @@
       "ph": {
         "2026-12-23": 209.99,
         "2026-12-24": 209.99,
-        "2026-12-25": 209.99
+        "2026-12-25": 209.99,
+        "2026-12-26": 209.99
       },
       "low_price": 209.99,
       "ph_ean": "8721225882685",
       "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-25",
+      "levering_check": "2026-12-26",
       "rating": 5.0,
-      "synced": "2026-12-25"
+      "synced": "2026-12-26"
     },
     {
       "brand": "Wenoker",
       "name": "JC312",
-      "price": 189.99,
+      "price": 209.99,
       "score": 8.2,
       "label": null,
-      "reviews": "",
+      "reviews": "bol-score 5,0 van 5",
       "oneliner": "Hoogste draagvermogen in de lijst: 160 kg voor 190 euro.",
       "specs": {
         "Vliegwiel": "8,5 kg",
@@ -316,13 +322,17 @@
       "ph": {
         "2026-12-23": 189.99,
         "2026-12-24": 189.99,
-        "2026-12-25": 189.99
+        "2026-12-25": 189.99,
+        "2026-12-26": 209.99
       },
       "low_price": 189.99,
       "ph_ean": "8711727836163",
-      "levering": "Uiterlijk 6 januari in huis",
-      "levering_check": "2026-12-25",
-      "synced": "2026-12-25"
+      "levering": "Uiterlijk 7 januari in huis",
+      "levering_check": "2026-12-26",
+      "synced": "2026-12-26",
+      "prev_price": 189.99,
+      "prev_date": "2026-12-25",
+      "rating": 5.0
     },
     {
       "brand": "AJ-Sports",
@@ -358,14 +368,15 @@
       "ph": {
         "2026-12-23": 169.99,
         "2026-12-24": 169.99,
-        "2026-12-25": 169.99
+        "2026-12-25": 169.99,
+        "2026-12-26": 169.99
       },
       "low_price": 169.99,
       "ph_ean": "8721225882715",
       "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-25",
+      "levering_check": "2026-12-26",
       "rating": 5.0,
-      "synced": "2026-12-25"
+      "synced": "2026-12-26"
     },
     {
       "brand": "Lugia",
@@ -402,14 +413,15 @@
       "ph": {
         "2026-12-23": 139.95,
         "2026-12-24": 139.95,
-        "2026-12-25": 139.95
+        "2026-12-25": 139.95,
+        "2026-12-26": 139.95
       },
       "low_price": 139.95,
       "ph_ean": "8720892450630",
       "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-25",
+      "levering_check": "2026-12-26",
       "rating": 4.5,
-      "synced": "2026-12-25"
+      "synced": "2026-12-26"
     },
     {
       "brand": "Wenoker",
@@ -446,13 +458,14 @@
       "ph": {
         "2026-12-23": 229.0,
         "2026-12-24": 180.49,
-        "2026-12-25": 180.49
+        "2026-12-25": 180.49,
+        "2026-12-26": 180.49
       },
       "low_price": 180.49,
       "ph_ean": "8711727816165",
-      "levering": "Uiterlijk 6 januari in huis",
-      "levering_check": "2026-12-25",
-      "synced": "2026-12-25",
+      "levering": "Uiterlijk 7 januari in huis",
+      "levering_check": "2026-12-26",
+      "synced": "2026-12-26",
       "prev_price": 229.0,
       "prev_date": "2026-12-23"
     }
