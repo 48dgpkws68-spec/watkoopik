@@ -871,3 +871,9 @@ Elke avond kiest de verbeterronde 1 tot 3 verbeteringen op basis van Umami, Sear
 - Gedaan: 12 wissels in 12 gidsen: sodastream nr. 1 (Duo wit), tv-55-inch-onder-400 nr. 3 (Horizon Diamant 55HL5530U/C), daarna plek 4 tot 10 in de best bezochte gidsen: elektrische-kachel-slaapkamer 7, steelstofzuiger-onder-200 10, robotstofzuiger-met-dweilfunctie-onder-200 5, tv-43-inch-onder-300 9, tv-43-inch-onder-400 5, smartphone-onder-200 8, luchtontvochtiger-onder-100 7, luchtreiniger 7, luchtreiniger-pollen 7, robotstofzuiger 7. Teksten, verdict, FAQ en wissels mee.
 - Idee voor later: overige niet-kerst plekken 4 tot 10 (zie _voorraad.json); kerstgidsen na de feestdagen opruimen of op slot.
 - Voor Nick: niets.
+
+## 2026-12-26 (voorraadronde 9, ochtend)
+- Signalen: voorraadmeting 04:51: 161 EAN's niet leverbaar, 200 plekken waarvan 38 in top 3; buiten kerst 104 plekken (incl. sinterklaas/advent), 3 in top 3 (roeitrainer nr. 1 Concept2 overgeslagen, sinterklaas/advent seizoen voorbij).
+- Gedaan: 2 wissels in 2 gidsen: matras-onder-300 nr. 8 (Moonia Premium Kasjmier 140x200 27 cm, 299,99), blender-onder-50 nr. 4 (Golermo 2-in-1 2,5 liter, 28,99; label Grootste kan klopt nu echt, Philips nr. 1 heeft 1,9 liter). Verzwaringsdeken nr. 10 (Ella kind 3,2 kg) is weer leverbaar, geen wissel. beste-tv-meubel stond al live (200).
+- Idee voor later: plek 4 in accuboormachine-beginners (VONROC set), broodbakmachine, gaming-monitor, infraroodpaneel enz. (zie _voorraad.json).
+- Voor Nick: niets.
