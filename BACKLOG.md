@@ -770,3 +770,9 @@ Formaat: slug | cat | query | titel | emoji
 # ChatGPT-spoor 26 dec 2026: slapen maat+bedrag (seizoenswissel)
 [x] beste-boxspring-90x200-onder-400-euro | slapen | boxspring 90x200 | De 10 beste boxsprings 90x200 onder 400 euro van 2026 | 🛏️ (google_wacht)
 [x] beste-matras-120x200-onder-250-euro | slapen | matras 120x200 | De 10 beste matrassen 120x200 onder 250 euro van 2026 | 🛏️ (google_wacht)
+
+# ChatGPT-spoor middag 26 dec 2026 (14:13): seizoenswissel, slapen maat+bedrag en goede voornemens
+[x] beste-topper-180x200-onder-200-euro | slapen | topper 180x200 | De 10 beste toppers 180x200 onder 200 euro van 2026 | 🛏️ (google_wacht)
+[x] beste-dekbed-200x220-onder-150-euro | slapen | dekbed 200x220 | De 10 beste dekbedden 200x220 onder 150 euro van 2026 | 🛌 (google_wacht)
+[x] beste-loopband-onder-200-euro | sport | loopband | De 10 beste loopbanden onder 200 euro van 2026 | 🏃 (google_wacht)
+[x] beste-spinningfiets-onder-500-euro | sport | spinningfiets | De 10 beste spinningfietsen onder 500 euro van 2026 | 🚴 (google_wacht)
