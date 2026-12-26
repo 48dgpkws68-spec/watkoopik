@@ -16,7 +16,7 @@
   "updated": "2026-12-21",
   "reviews_total": "14.200",
   "intro": "De luidsprekers in een moderne tv zijn dun en klinken daardoor vaak blikkerig. Een soundbar lost dat op zonder een kast vol speakers. Wij vergeleken soundbars op kanalen, Dolby Atmos, basweergave, spraakverstaanbaarheid, aansluitingen en streaming. Per product staat de score bij bol erbij. Het resultaat zijn tien soundbars voor elk budget: van een compacte bar onder de tv in de slaapkamer tot een compleet thuisbioscoopsysteem met losse subwoofer en achterspeakers.",
-  "verdict": "De Sonos Arc Ultra is de beste soundbar van 2026: hij geeft overtuigend Dolby Atmos uit één bar, verrassend veel bas zonder subwoofer en dialogen blijven goed verstaanbaar. De Sonos Beam (Gen 2) is de beste prijs-kwaliteit voor gemiddelde woonkamers. Wil je een echte thuisbioscoop met alles erbij, dan is de Samsung HW-Q990H de beste premium keuze met subwoofer en achterspeakers in de doos.",
+  "verdict": "De Sonos Arc Ultra is de beste soundbar van 2026: hij geeft overtuigend Dolby Atmos uit één bar, verrassend veel bas zonder subwoofer en dialogen blijven goed verstaanbaar. De Sonos Beam Ultra is de compacte Atmos-keuze voor gemiddelde woonkamers. Wil je een echte thuisbioscoop met alles erbij, dan is de Samsung HW-Q990H de beste premium keuze met subwoofer en achterspeakers in de doos.",
   "products": [
     {
       "brand": "Sonos",
@@ -50,9 +50,8 @@
       "bol_title": "Sonos Arc Ultra - Soundbar - Dolby Atmos - 9.1.4 Surround Sound - Wifi & Bluetooth - Zwart",
       "url": "https://www.bol.com/nl/nl/p/sonos-arc-ultra-zwart/9300000193676148/",
       "image": "https://media.s-bol.com/YDj0pMRjolKY/Z6Xx6X8/550x188.jpg",
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "ph": {
-        "2026-10-26": 999.0,
         "2026-10-27": 999.0,
         "2026-10-28": 999.0,
         "2026-10-29": 999.0,
@@ -110,7 +109,8 @@
         "2026-12-22": 799.0,
         "2026-12-23": 799.0,
         "2026-12-24": 799.0,
-        "2026-12-25": 799.0
+        "2026-12-25": 799.0,
+        "2026-12-26": 799.0
       },
       "low_price": 799.0,
       "prev_price": 849.0,
@@ -118,111 +118,53 @@
       "ph_ean": "8720862502857",
       "rating": 5.0,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "Sonos",
-      "name": "Beam (Gen 2)",
-      "price": 384.0,
+      "name": "Beam Ultra",
+      "price": 699.0,
       "score": 8.9,
-      "label": "Beste prijs-kwaliteit",
-      "reviews": "bol-score 4,7 van 5",
-      "oneliner": "Compacte bar met virtueel Atmos voor een redelijke prijs.",
+      "label": null,
+      "oneliner": "Compacte Sonos-soundbar met Dolby Atmos en slimme spraakverbetering.",
       "specs": {
-        "Kanalen": "5.0 (virtueel Atmos)",
-        "Dolby Atmos": "Ja, virtueel",
-        "Subwoofer": "Optioneel",
+        "Kanalen": "7.1.2",
+        "Dolby Atmos": "Ja",
+        "Subwoofer": "Geen, los uit te breiden",
         "Aansluiting": "HDMI eARC",
-        "Streaming": "Wifi, AirPlay 2"
+        "Streaming": "Wifi, Bluetooth, AirPlay 2"
       },
       "pros": [
-        "Klein formaat past onder tv's vanaf 43 inch",
-        "Heldere stemmen dankzij centerkanaal",
-        "Uitbreidbaar met Sub Mini en achterspeakers",
-        "Sterke app en goede updates"
+        "Echte Atmos-hoogte uit een compacte behuizing",
+        "Spraakverbetering maakt dialogen goed verstaanbaar",
+        "Uit te breiden met Sonos Sub en achterspeakers",
+        "Werkt met de rest van een Sonos-systeem"
       ],
       "cons": [
-        "Atmos is virtueel, geen naar boven gerichte speakers",
-        "Geen Bluetooth"
+        "Duurder dan de vorige Beam",
+        "Geen optische ingang voor oudere tv's"
       ],
-      "ideal": "Middelgrote woonkamers met een tv tot 65 inch waar je een flinke stap boven het tv-geluid wilt.",
-      "text": "De Beam (Gen 2) is al jaren een van de bestverkochte soundbars en dat is goed te verklaren. Hij is maar 65 centimeter breed, dus hij past ook onder kleinere tv's. Binnenin zitten vijf versterkers en een centrale tweeter die stemmen naar voren haalt. Dolby Atmos wordt virtueel nagebootst: het effect is minder overtuigend dan bij de Arc Ultra, maar de ruimte is wel duidelijk groter dan bij tv-luidsprekers.\n\nNet als bij alle Sonos-producten draait veel om de app. Daar stel je bas, hoge tonen en nachtstand in en koppel je muziekdiensten zoals Spotify. Gebruikers prijzen vooral de verstaanbaarheid en het gemak van installatie via HDMI eARC. Bluetooth ontbreekt, dus muziek gaat via wifi of AirPlay. Voor wie later meer wil, is de Beam uit te breiden met een Sub Mini.",
-      "ean": "8717755778123",
-      "bol_title": "Sonos Beam (Gen 2) - Smart soundbar - Dolby Atmos - Wifi - HDMI eARC - Wit",
-      "url": "https://www.bol.com/nl/nl/p/sonos-beam-soundbar-wit/9300000051308768/",
-      "image": "https://media.s-bol.com/g7R389ww2YgG/Z4AQxrv/550x73.jpg",
-      "synced": "2026-12-25",
+      "ideal": "Wie een compacte soundbar met Atmos wil die later kan groeien tot een volledig Sonos-systeem.",
+      "text": "De Beam Ultra is de opvolger van de populaire Beam Gen 2 en vult het gat tussen die kleine soundbar en de grote Arc Ultra. Hij is nog steeds compact genoeg voor een tv-meubel onder een 50 of 55 inch tv, maar geeft met 7.1.2 kanalen een veel duidelijker hoogte-effect bij Dolby Atmos-films. Je sluit hem aan met een enkele HDMI eARC-kabel, waarna je hem gewoon met de afstandsbediening van je tv bedient.\n\nSterk punt is de spraakverbetering. Die haalt stemmen naar voren zonder dat de muziek en effecten dun gaan klinken, wat vooral bij series met zacht gesproken dialoog prettig is. Via wifi en AirPlay 2 speel je ook muziek af. Wil je later meer bas of echt surroundgeluid, dan koppel je een Sonos Sub of twee Era-speakers. Nadeel is de prijs, die flink hoger ligt dan bij de oude Beam. Ook mist een optische ingang, dus een oudere tv zonder HDMI ARC heeft een adapter nodig.",
+      "ean": "8720862506480",
+      "bol_title": "Sonos Beam Ultra - Soundbar - Dolby Atmos - AI-spraakverbetering - WiFi - Bluetooth - Zwart",
+      "url": "https://www.bol.com/nl/nl/p/sonos-beam-ultra-soundbar-dolby-atmos-ai-spraakverbetering-wifi-bluetooth-zwart/9300000378448187/",
+      "image": "https://media.s-bol.com/3L16l6g1ZRv4/p8rKKMp/550x366.jpg",
       "ph": {
-        "2026-10-26": 469.0,
-        "2026-10-27": 469.0,
-        "2026-10-28": 469.0,
-        "2026-10-29": 469.0,
-        "2026-10-30": 469.0,
-        "2026-10-31": 469.0,
-        "2026-11-01": 469.0,
-        "2026-11-02": 469.0,
-        "2026-11-03": 469.0,
-        "2026-11-04": 469.0,
-        "2026-11-05": 469.0,
-        "2026-11-06": 469.0,
-        "2026-11-07": 469.0,
-        "2026-11-08": 469.0,
-        "2026-11-09": 469.0,
-        "2026-11-10": 469.0,
-        "2026-11-11": 489.0,
-        "2026-11-12": 489.0,
-        "2026-11-13": 489.0,
-        "2026-11-14": 489.0,
-        "2026-11-16": 349.0,
-        "2026-11-17": 349.0,
-        "2026-11-18": 349.0,
-        "2026-11-19": 349.0,
-        "2026-11-20": 349.0,
-        "2026-11-21": 349.0,
-        "2026-11-22": 349.0,
-        "2026-11-23": 349.0,
-        "2026-11-24": 349.0,
-        "2026-11-25": 349.0,
-        "2026-11-26": 349.0,
-        "2026-11-27": 349.0,
-        "2026-11-28": 349.0,
-        "2026-11-29": 349.0,
-        "2026-11-30": 349.0,
-        "2026-12-01": 384.0,
-        "2026-12-02": 384.0,
-        "2026-12-03": 349.0,
-        "2026-12-04": 349.0,
-        "2026-12-07": 349.0,
-        "2026-12-08": 349.0,
-        "2026-12-09": 349.0,
-        "2026-12-10": 349.0,
-        "2026-12-11": 349.0,
-        "2026-12-12": 349.0,
-        "2026-12-13": 349.0,
-        "2026-12-14": 349.0,
-        "2026-12-15": 349.0,
-        "2026-12-16": 349.0,
-        "2026-12-18": 349.0,
-        "2026-12-19": 349.0,
-        "2026-12-20": 349.0,
-        "2026-12-21": 349.0,
-        "2026-12-22": 349.0,
-        "2026-12-23": 349.0,
-        "2026-12-24": 349.0,
-        "2026-12-25": 384.0
+        "2026-12-26": 699.0
       },
-      "low_price": 349.0,
-      "prev_price": 349.0,
-      "prev_date": "2026-12-24",
-      "ph_ean": "8717755778123",
-      "rating": 4.7,
+      "low_price": 699.0,
+      "ph_ean": "8720862506480",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26",
+      "rating": 4.5,
+      "reviews": "bol-score 4,5 van 5",
+      "synced": "2026-12-26"
     },
     {
       "brand": "Samsung",
       "name": "HW-Q990H",
-      "price": 972.73,
+      "price": 992.18,
       "score": 9.2,
       "label": "Beste premium",
       "reviews": "bol-score 5,0 van 5",
@@ -255,21 +197,22 @@
         "2026-12-22": 999.0,
         "2026-12-23": 999.0,
         "2026-12-24": 999.0,
-        "2026-12-25": 972.73
+        "2026-12-25": 972.73,
+        "2026-12-26": 992.18
       },
       "low_price": 972.73,
       "ph_ean": "8806099034757",
       "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-25",
+      "levering_check": "2026-12-26",
       "rating": 5.0,
-      "synced": "2026-12-25",
-      "prev_price": 999.0,
-      "prev_date": "2026-12-24"
+      "synced": "2026-12-26",
+      "prev_price": 972.73,
+      "prev_date": "2026-12-25"
     },
     {
       "brand": "Sony",
       "name": "Bravia Theatre Bar 7",
-      "price": 449.0,
+      "price": 444.95,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 4,8 van 5",
@@ -350,16 +293,17 @@
         "2026-12-22": 485.0,
         "2026-12-23": 449.0,
         "2026-12-24": 449.0,
-        "2026-12-25": 449.0
+        "2026-12-25": 449.0,
+        "2026-12-26": 444.95
       },
-      "low_price": 449.0,
-      "synced": "2026-12-25",
-      "prev_price": 485.0,
-      "prev_date": "2026-12-22",
+      "low_price": 444.95,
+      "synced": "2026-12-26",
+      "prev_price": 449.0,
+      "prev_date": "2026-12-25",
       "ph_ean": "4548736174047",
       "rating": 4.8,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, donderdag in huis",
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "Bose",
@@ -427,15 +371,16 @@
         "2026-12-22": 379.0,
         "2026-12-23": 379.0,
         "2026-12-24": 379.0,
-        "2026-12-25": 379.0
+        "2026-12-25": 379.0,
+        "2026-12-26": 379.0
       },
       "low_price": 329.95,
       "ph_ean": "0017817856164",
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "prev_price": 417.0,
       "prev_date": "2026-12-11",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "JBL",
@@ -469,9 +414,8 @@
       "bol_title": "JBL Bar 1000MK2 - 7.1.4 Dolby Atmos Soundbar - Draadloze Subwoofer & Afneembare Surround Speakers - Premium Home Cinema Systeem - DTS:X - HDMI eARC - WiFi, AirPlay & Chromecast - Zwart",
       "url": "https://www.bol.com/nl/nl/p/jbl-bar-1000mk2-soundbar-zwart/9300000193746664/",
       "image": "https://media.s-bol.com/q0B7BmxY0EPG/NkVMQkD/550x409.jpg",
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "ph": {
-        "2026-10-26": 948.0,
         "2026-10-27": 963.0,
         "2026-10-28": 963.0,
         "2026-10-29": 963.0,
@@ -529,7 +473,8 @@
         "2026-12-22": 951.0,
         "2026-12-23": 951.0,
         "2026-12-24": 951.0,
-        "2026-12-25": 951.0
+        "2026-12-25": 951.0,
+        "2026-12-26": 951.0
       },
       "low_price": 936.0,
       "prev_price": 936.0,
@@ -537,7 +482,7 @@
       "ph_ean": "1200130020124",
       "rating": 4.8,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "Samsung",
@@ -570,9 +515,8 @@
       "bol_title": "Samsung HW-Q700D - Soundbar - Buitenlands Model",
       "url": "https://www.bol.com/nl/nl/p/samsung-hw-q700d-soundbar-europees-model/9300000177100667/",
       "image": "https://media.s-bol.com/g9N9gD28B18G/v2mEAj8/550x157.jpg",
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "ph": {
-        "2026-10-26": 384.99,
         "2026-10-27": 384.99,
         "2026-10-28": 384.99,
         "2026-10-29": 384.99,
@@ -630,13 +574,14 @@
         "2026-12-22": 384.99,
         "2026-12-23": 384.99,
         "2026-12-24": 384.99,
-        "2026-12-25": 384.99
+        "2026-12-25": 384.99,
+        "2026-12-26": 384.99
       },
       "low_price": 384.99,
       "ph_ean": "8806095439594",
       "rating": 4.3,
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "LG",
@@ -669,7 +614,7 @@
       "bol_title": "LG DS70TY 3.1.1 Dolby Atmos Soundbar – Bioscoopgeluid voor Thuis – 400 W – Draadloze Subwoofer – Bluetooth 5.0",
       "url": "https://www.bol.com/nl/nl/p/lg-ds70ty-soundbar/9300000175056750/",
       "image": "https://media.s-bol.com/kkx1YVWgWgPv/YE9gkLY/550x169.jpg",
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "ph_ean": "8806087999587",
       "rating": 5.0,
       "ph": {
@@ -700,13 +645,14 @@
         "2026-12-22": 282.45,
         "2026-12-23": 282.45,
         "2026-12-24": 283.85,
-        "2026-12-25": 284.5
+        "2026-12-25": 284.5,
+        "2026-12-26": 284.5
       },
       "low_price": 269.0,
       "prev_price": 283.85,
       "prev_date": "2026-12-24",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "JBL",
@@ -739,9 +685,8 @@
       "bol_title": "JBL Bar 300MK2 - Dolby Atmos Soundbar - 5.0 Home Cinema Systeem - Ingebouwde Bas - HDMI eARC - WiFi, AirPlay & Chromecast - Compacte TV Soundbar - Zwart",
       "url": "https://www.bol.com/nl/nl/p/jbl-bar-300mk2-soundbar-zwart/9300000193746657/",
       "image": "https://media.s-bol.com/4oZ6ywWpRyV6/PNPmlpA/550x214.jpg",
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "ph": {
-        "2026-10-26": 429.0,
         "2026-10-27": 429.0,
         "2026-10-28": 429.0,
         "2026-10-29": 429.0,
@@ -799,7 +744,8 @@
         "2026-12-22": 389.0,
         "2026-12-23": 389.0,
         "2026-12-24": 389.0,
-        "2026-12-25": 389.0
+        "2026-12-25": 389.0,
+        "2026-12-26": 389.0
       },
       "low_price": 389.0,
       "prev_price": 429.0,
@@ -807,7 +753,7 @@
       "ph_ean": "1200130020308",
       "rating": 4.8,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     },
     {
       "brand": "Sony",
@@ -878,16 +824,17 @@
         "2026-12-22": 272.99,
         "2026-12-23": 272.99,
         "2026-12-24": 272.99,
-        "2026-12-25": 272.99
+        "2026-12-25": 272.99,
+        "2026-12-26": 272.99
       },
       "low_price": 272.99,
       "ph_ean": "4548736134362",
-      "synced": "2026-12-25",
+      "synced": "2026-12-26",
       "rating": 5.0,
       "prev_price": 302.0,
       "prev_date": "2026-11-21",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-25"
+      "levering_check": "2026-12-26"
     }
   ],
   "guide": [
@@ -919,7 +866,7 @@
   "faq": [
     {
       "q": "Wat is de beste soundbar van 2026?",
-      "a": "Op basis van onze vergelijking is de Sonos Arc Ultra de beste soundbar van 2026. Hij combineert overtuigend Dolby Atmos met sterke bas zonder losse subwoofer. Zoek je de beste prijs-kwaliteit, kijk dan naar de Sonos Beam (Gen 2)."
+      "a": "Op basis van onze vergelijking is de Sonos Arc Ultra de beste soundbar van 2026. Hij combineert overtuigend Dolby Atmos met sterke bas zonder losse subwoofer. Zoek je een compacte soundbar met Atmos, kijk dan naar de Sonos Beam Ultra."
     },
     {
       "q": "Welke soundbar past bij mijn tv?",
@@ -944,6 +891,12 @@
   ],
   "published": "2026-10-14",
   "wissels": [
+    {
+      "d": "2026-12-26",
+      "uit": "Sonos Beam (Gen 2)",
+      "in": "Sonos Beam Ultra",
+      "waarom": "niet meer leverbaar bij bol"
+    },
     {
       "d": "2026-12-21",
       "uit": "Samsung HW-Q990F",
