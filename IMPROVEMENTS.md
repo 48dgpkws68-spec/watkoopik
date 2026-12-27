@@ -877,3 +877,14 @@ Elke avond kiest de verbeterronde 1 tot 3 verbeteringen op basis van Umami, Sear
 - Gedaan: 2 wissels in 2 gidsen: matras-onder-300 nr. 8 (Moonia Premium Kasjmier 140x200 27 cm, 299,99), blender-onder-50 nr. 4 (Golermo 2-in-1 2,5 liter, 28,99; label Grootste kan klopt nu echt, Philips nr. 1 heeft 1,9 liter). Verzwaringsdeken nr. 10 (Ella kind 3,2 kg) is weer leverbaar, geen wissel. beste-tv-meubel stond al live (200).
 - Idee voor later: plek 4 in accuboormachine-beginners (VONROC set), broodbakmachine, gaming-monitor, infraroodpaneel enz. (zie _voorraad.json).
 - Voor Nick: niets.
+
+## 2026-12-26 (avond)
+- Signalen: Umami en Search Console niet opgehaald (lokaal gewerkt, geen browser); bol-cijfers: niet automatisch beschikbaar.
+- Signalen: voorraad --nu 4557 EAN's, 182 niet leverbaar; geen enkele in hometrainer, loopband, loopband-onder-300, airfryer, crosstrainer, halterset, fitnessbank. Build OK (598 gidsen, 5959 producten), linkcontrole OK, Prijsgrens 25, Reviewclaims 30.
+- Gedaan: C1 januari-gidsen (winstplan) ronde 5 (tweede doorgang): hometrainer, loopband, loopband-onder-300-euro, airfryer: alle 40 leverbaar, bol_sync --all, kies_prijs --fix (4 haakjesprijzen), updated op vandaag. Verwacht: kloppende prijzen en datum in de goede-voornemenspiek.
+- Social: niet gecontroleerd deze ronde.
+- Idee voor later: Prijsgrens 25 nalopen (gestegen na feestdagen); claim_check --fix; 62 losse bedragen in kies.
+- Voor Nick: niets.
+
+## 2026-12-27 (nacht 01:30)
+- Gedaan: accuboormachine-beginners nr. 4: VONROC CD510DC (niet leverbaar) vervangen door FERM F-POWER CDM1158 20V (42,99, bol 4,7); verdict, Einhell-tekst en 2 FAQ-antwoorden mee aangepast. Voor Nick: niets.
