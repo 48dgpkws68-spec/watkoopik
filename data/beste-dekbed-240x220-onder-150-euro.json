@@ -33,7 +33,7 @@
     {
       "brand": "Slaapspeciaal",
       "name": "Premium 4-Seizoenen Wollen Dekbed 240x220",
-      "price": 125.75,
+      "price": 199.0,
       "score": 9.2,
       "label": "Beste keuze",
       "reviews": "bol-score 4,6 van 5",
@@ -65,13 +65,16 @@
       "ph": {
         "2026-12-24": 125.75,
         "2026-12-25": 125.75,
-        "2026-12-26": 125.75
+        "2026-12-26": 125.75,
+        "2026-12-27": 199.0
       },
       "low_price": 125.75,
       "ph_ean": "8720986801775",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-26",
-      "synced": "2026-12-26"
+      "levering_check": "2026-12-27",
+      "synced": "2026-12-27",
+      "prev_price": 125.75,
+      "prev_date": "2026-12-26"
     },
     {
       "brand": "Ten Cate",
@@ -108,13 +111,14 @@
       "ph": {
         "2026-12-24": 79.95,
         "2026-12-25": 79.95,
-        "2026-12-26": 79.95
+        "2026-12-26": 79.95,
+        "2026-12-27": 79.95
       },
       "low_price": 79.95,
       "ph_ean": "8720812897873",
       "levering": "Uiterlijk 8 januari in huis",
-      "levering_check": "2026-12-26",
-      "synced": "2026-12-26"
+      "levering_check": "2026-12-27",
+      "synced": "2026-12-27"
     },
     {
       "brand": "Balette",
@@ -151,13 +155,14 @@
       "ph": {
         "2026-12-24": 119.95,
         "2026-12-25": 119.95,
-        "2026-12-26": 119.95
+        "2026-12-26": 119.95,
+        "2026-12-27": 119.95
       },
       "low_price": 119.95,
       "ph_ean": "4022108844597",
       "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-26",
-      "synced": "2026-12-26"
+      "levering_check": "2026-12-27",
+      "synced": "2026-12-27"
     },
     {
       "brand": "iSleep",
@@ -194,13 +199,14 @@
       "ph": {
         "2026-12-24": 129.95,
         "2026-12-25": 129.95,
-        "2026-12-26": 129.95
+        "2026-12-26": 129.95,
+        "2026-12-27": 129.95
       },
       "low_price": 129.95,
       "ph_ean": "8721067001473",
       "levering": "Uiterlijk 30 december in huis",
-      "levering_check": "2026-12-26",
-      "synced": "2026-12-26"
+      "levering_check": "2026-12-27",
+      "synced": "2026-12-27"
     },
     {
       "brand": "Texel",
@@ -237,13 +243,14 @@
       "ph": {
         "2026-12-24": 89.95,
         "2026-12-25": 89.95,
-        "2026-12-26": 89.95
+        "2026-12-26": 89.95,
+        "2026-12-27": 89.95
       },
       "low_price": 89.95,
       "ph_ean": "8438476401212",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-26",
-      "synced": "2026-12-26"
+      "levering_check": "2026-12-27",
+      "synced": "2026-12-27"
     },
     {
       "brand": "Slaapspeciaal",
@@ -280,13 +287,14 @@
       "ph": {
         "2026-12-24": 79.0,
         "2026-12-25": 79.0,
-        "2026-12-26": 79.0
+        "2026-12-26": 79.0,
+        "2026-12-27": 79.0
       },
       "low_price": 79.0,
       "ph_ean": "8719425809946",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-26",
-      "synced": "2026-12-26"
+      "levering_check": "2026-12-27",
+      "synced": "2026-12-27"
     },
     {
       "brand": "Avenue",
@@ -323,13 +331,14 @@
       "ph": {
         "2026-12-24": 75.0,
         "2026-12-25": 75.0,
-        "2026-12-26": 75.0
+        "2026-12-26": 75.0,
+        "2026-12-27": 75.0
       },
       "low_price": 75.0,
       "ph_ean": "8720618169952",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26",
-      "synced": "2026-12-26"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27",
+      "synced": "2026-12-27"
     },
     {
       "brand": "Ten Cate",
@@ -366,13 +375,14 @@
       "ph": {
         "2026-12-24": 69.99,
         "2026-12-25": 69.99,
-        "2026-12-26": 69.99
+        "2026-12-26": 69.99,
+        "2026-12-27": 69.99
       },
       "low_price": 69.99,
       "ph_ean": "8718734728436",
       "levering": "Uiterlijk 8 januari in huis",
-      "levering_check": "2026-12-26",
-      "synced": "2026-12-26"
+      "levering_check": "2026-12-27",
+      "synced": "2026-12-27"
     },
     {
       "brand": "Cool Cotton",
@@ -409,13 +419,14 @@
       "ph": {
         "2026-12-24": 74.95,
         "2026-12-25": 74.95,
-        "2026-12-26": 74.95
+        "2026-12-26": 74.95,
+        "2026-12-27": 74.95
       },
       "low_price": 74.95,
       "ph_ean": "8720256479055",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26",
-      "synced": "2026-12-26"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27",
+      "synced": "2026-12-27"
     },
     {
       "brand": "Slaapspeciaal",
@@ -452,13 +463,14 @@
       "ph": {
         "2026-12-24": 49.95,
         "2026-12-25": 49.95,
-        "2026-12-26": 49.95
+        "2026-12-26": 49.95,
+        "2026-12-27": 49.95
       },
       "low_price": 49.95,
       "ph_ean": "8719425804941",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-26",
-      "synced": "2026-12-26"
+      "levering_check": "2026-12-27",
+      "synced": "2026-12-27"
     }
   ],
   "guide": [

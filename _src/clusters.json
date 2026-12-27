@@ -250,10 +250,10 @@
  {
   "key": "fohn",
   "enkel": "föhn of stijltang",
-  "meervoud": "föhns, stijl- en krultangen",
+  "meervoud": "föhns, multistylers, stijl- en krultangen",
   "cat": "verzorging",
   "main": "beste-fohn",
-  "match": "^(fohn|stijltang|krultang)$",
+  "match": "^(fohn|stijltang|krultang|multistyler)$",
   "intro": "Voor je haar telt vooral de temperatuurregeling: te heet beschadigt, te koel werkt niet goed. Een föhn met ionentechniek droogt sneller en geeft minder pluis. Bij stijl- en krultangen let je op de plaatbreedte, de opwarmtijd en een automatische uitschakeling. Hieronder staan al onze gidsen naast elkaar."
  },
  {

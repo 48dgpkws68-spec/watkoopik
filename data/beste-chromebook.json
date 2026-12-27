@@ -58,14 +58,15 @@
       "ph": {
         "2026-12-24": 569.0,
         "2026-12-25": 569.0,
-        "2026-12-26": 569.0
+        "2026-12-26": 569.0,
+        "2026-12-27": 569.0
       },
       "low_price": 569.0,
       "ph_ean": "4711721015643",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27",
       "rating": 4.8,
-      "synced": "2026-12-26"
+      "synced": "2026-12-27"
     },
     {
       "brand": "Lenovo",
@@ -110,14 +111,15 @@
         "2026-12-23": 399.01,
         "2026-12-24": 399.01,
         "2026-12-25": 399.01,
-        "2026-12-26": 399.01
+        "2026-12-26": 399.01,
+        "2026-12-27": 399.01
       },
       "low_price": 399.01,
       "ph_ean": "0199276096685",
       "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-26",
+      "levering_check": "2026-12-27",
       "rating": 5.0,
-      "synced": "2026-12-26"
+      "synced": "2026-12-27"
     },
     {
       "brand": "Lenovo",
@@ -162,14 +164,15 @@
         "2026-12-23": 799.01,
         "2026-12-24": 799.01,
         "2026-12-25": 799.01,
-        "2026-12-26": 799.01
+        "2026-12-26": 799.01,
+        "2026-12-27": 799.01
       },
       "low_price": 799.01,
       "ph_ean": "0199275967412",
       "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-26",
+      "levering_check": "2026-12-27",
       "rating": 5.0,
-      "synced": "2026-12-26"
+      "synced": "2026-12-27"
     },
     {
       "brand": "Acer",
@@ -214,14 +217,15 @@
         "2026-12-23": 479.0,
         "2026-12-24": 479.0,
         "2026-12-25": 479.0,
-        "2026-12-26": 479.0
+        "2026-12-26": 479.0,
+        "2026-12-27": 479.0
       },
       "low_price": 479.0,
       "ph_ean": "4711721015575",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27",
       "rating": 4.5,
-      "synced": "2026-12-26"
+      "synced": "2026-12-27"
     },
     {
       "brand": "Lenovo",
@@ -266,18 +270,19 @@
         "2026-12-23": 372.0,
         "2026-12-24": 372.0,
         "2026-12-25": 372.0,
-        "2026-12-26": 372.0
+        "2026-12-26": 372.0,
+        "2026-12-27": 372.0
       },
       "low_price": 372.0,
       "ph_ean": "0199272106340",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-26",
-      "synced": "2026-12-26"
+      "levering_check": "2026-12-27",
+      "synced": "2026-12-27"
     },
     {
       "brand": "Acer",
       "name": "Chromebook Spin 314 CP314-2HN-C1EY",
-      "price": 479.0,
+      "price": 579.0,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,9 van 5",
@@ -317,19 +322,22 @@
         "2026-12-23": 479.0,
         "2026-12-24": 479.0,
         "2026-12-25": 479.0,
-        "2026-12-26": 479.0
+        "2026-12-26": 479.0,
+        "2026-12-27": 579.0
       },
       "low_price": 479.0,
       "ph_ean": "4711721276143",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27",
       "rating": 4.9,
-      "synced": "2026-12-26"
+      "synced": "2026-12-27",
+      "prev_price": 479.0,
+      "prev_date": "2026-12-26"
     },
     {
       "brand": "ASUS",
       "name": "Chromebook CM14 CM1405CM4A-S60224",
-      "price": 279.0,
+      "price": 319.0,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -369,14 +377,17 @@
         "2026-12-23": 279.0,
         "2026-12-24": 279.0,
         "2026-12-25": 279.0,
-        "2026-12-26": 279.0
+        "2026-12-26": 279.0,
+        "2026-12-27": 319.0
       },
       "low_price": 279.0,
       "ph_ean": "4711636537810",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27",
       "rating": 5.0,
-      "synced": "2026-12-26"
+      "synced": "2026-12-27",
+      "prev_price": 279.0,
+      "prev_date": "2026-12-26"
     },
     {
       "brand": "ASUS",
@@ -421,14 +432,15 @@
         "2026-12-23": 484.0,
         "2026-12-24": 484.0,
         "2026-12-25": 484.0,
-        "2026-12-26": 484.0
+        "2026-12-26": 484.0,
+        "2026-12-27": 484.0
       },
       "low_price": 469.0,
       "ph_ean": "4711636515511",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27",
       "rating": 5.0,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "prev_price": 469.0,
       "prev_date": "2026-12-16"
     },
@@ -469,9 +481,9 @@
       "low_price": 299.0,
       "ph_ean": "4711721316689",
       "levering": "",
-      "levering_check": "2026-12-26",
+      "levering_check": "2026-12-27",
       "reviews": "",
-      "synced": "2026-12-26"
+      "synced": "2026-12-27"
     },
     {
       "brand": "Acer",
@@ -516,14 +528,15 @@
         "2026-12-23": 629.0,
         "2026-12-24": 629.0,
         "2026-12-25": 629.0,
-        "2026-12-26": 629.0
+        "2026-12-26": 629.0,
+        "2026-12-27": 629.0
       },
       "low_price": 629.0,
       "ph_ean": "4711721270219",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27",
       "rating": 5.0,
-      "synced": "2026-12-26"
+      "synced": "2026-12-27"
     }
   ],
   "guide": [

@@ -9,8 +9,8 @@
    "prijs": 210.0,
    "ean": "0810123671519",
    "laagste_30d": 147.97,
-   "dagen_boven": 5,
-   "dagen_gemeten": 7,
+   "dagen_boven": 6,
+   "dagen_gemeten": 8,
    "reden": "boven grens"
   },
   {
@@ -21,8 +21,8 @@
    "prijs": 59.99,
    "ean": "8712836998773",
    "laagste_30d": 44.99,
-   "dagen_boven": 1,
-   "dagen_gemeten": 17,
+   "dagen_boven": 2,
+   "dagen_gemeten": 18,
    "reden": "boven grens"
   },
   {
@@ -33,8 +33,8 @@
    "prijs": 54.99,
    "ean": "8711387998416",
    "laagste_30d": 43.99,
-   "dagen_boven": 2,
-   "dagen_gemeten": 17,
+   "dagen_boven": 3,
+   "dagen_gemeten": 18,
    "reden": "boven grens"
   },
   {
@@ -45,8 +45,8 @@
    "prijs": 51.99,
    "ean": "8720195254195",
    "laagste_30d": 49.99,
-   "dagen_boven": 2,
-   "dagen_gemeten": 17,
+   "dagen_boven": 3,
+   "dagen_gemeten": 18,
    "reden": "boven grens"
   },
   {
@@ -57,8 +57,8 @@
    "prijs": 54.99,
    "ean": "8713016099549",
    "laagste_30d": 42.99,
-   "dagen_boven": 2,
-   "dagen_gemeten": 17,
+   "dagen_boven": 3,
+   "dagen_gemeten": 18,
    "reden": "boven grens"
   },
   {
@@ -69,7 +69,7 @@
    "prijs": 53.95,
    "ean": "5702017812540",
    "laagste_30d": 35.99,
-   "dagen_boven": 6,
+   "dagen_boven": 7,
    "dagen_gemeten": 59,
    "reden": "boven grens"
   },
@@ -81,7 +81,43 @@
    "prijs": 52.0,
    "ean": "1200130029974",
    "laagste_30d": 48.99,
-   "dagen_boven": 3,
+   "dagen_boven": 4,
+   "dagen_gemeten": 6,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-dekbed-200x220-onder-100-euro",
+   "grens": 100,
+   "plek": 3,
+   "product": "Slaapspeciaal Premium 4-Seizoenen Wollen Dekbed 200x220",
+   "prijs": 179.0,
+   "ean": "8720986801768",
+   "laagste_30d": 97.49,
+   "dagen_boven": 1,
+   "dagen_gemeten": 3,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-dekbed-240x220-onder-150-euro",
+   "grens": 150,
+   "plek": 1,
+   "product": "Slaapspeciaal Premium 4-Seizoenen Wollen Dekbed 240x220",
+   "prijs": 199.0,
+   "ean": "8720986801775",
+   "laagste_30d": 125.75,
+   "dagen_boven": 1,
+   "dagen_gemeten": 4,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-dekbed-onder-150-euro",
+   "grens": 150,
+   "plek": 2,
+   "product": "Slaapspeciaal Premium 4-Seizoenen Wollen Dekbed 240x220",
+   "prijs": 199.0,
+   "ean": "8720986801775",
+   "laagste_30d": 125.75,
+   "dagen_boven": 1,
    "dagen_gemeten": 5,
    "reden": "boven grens"
   },

@@ -61,14 +61,15 @@
         "2026-12-23": 142.7,
         "2026-12-24": 146.7,
         "2026-12-25": 148.3,
-        "2026-12-26": 141.99
+        "2026-12-26": 141.99,
+        "2026-12-27": 141.99
       },
       "low_price": 141.99,
       "ph_ean": "5025232915378",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-26",
+      "levering_check": "2026-12-27",
       "rating": 4.7,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "prev_price": 148.3,
       "prev_date": "2026-12-25"
     },
@@ -110,14 +111,15 @@
         "2026-12-23": 207.95,
         "2026-12-24": 207.95,
         "2026-12-25": 207.95,
-        "2026-12-26": 207.95
+        "2026-12-26": 207.95,
+        "2026-12-27": 207.95
       },
       "low_price": 207.95,
       "ph_ean": "5025232915415",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27",
       "rating": 4.8,
-      "synced": "2026-12-26"
+      "synced": "2026-12-27"
     },
     {
       "brand": "DOMO",
@@ -150,20 +152,21 @@
       "url": "https://www.bol.com/nl/nl/p/domo-b3976-broodbakmachine-17-programma-s-500-1000g-glutenvrij-programma-wit/9300000179011034/",
       "image": "https://media.s-bol.com/vvA8yxoLWoGL/mZYr6Z3/550x590.jpg",
       "ph": {
-        "2026-12-26": 99.95
+        "2026-12-26": 99.95,
+        "2026-12-27": 99.95
       },
       "low_price": 99.95,
       "ph_ean": "5411397161499",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27",
       "rating": 4.4,
       "reviews": "bol-score 4,4 van 5",
-      "synced": "2026-12-26"
+      "synced": "2026-12-27"
     },
     {
       "brand": "DOMO",
       "name": "B3971 broodbakmachine met dispenser rvs",
-      "price": 99.99,
+      "price": 159.95,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 4,4 van 5",
@@ -196,19 +199,23 @@
         "2026-12-21": 99.99,
         "2026-12-22": 99.99,
         "2026-12-23": 99.99,
-        "2026-12-24": 99.99
+        "2026-12-24": 99.99,
+        "2026-12-26": 99.99,
+        "2026-12-27": 159.95
       },
       "low_price": 99.99,
       "ph_ean": "5411397131447",
-      "levering": "",
-      "levering_check": "2026-12-26",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27",
       "rating": 4.4,
-      "synced": "2026-12-26"
+      "synced": "2026-12-27",
+      "prev_price": 99.99,
+      "prev_date": "2026-12-26"
     },
     {
       "brand": "Unold",
       "name": "68456 Backmeister Edel broodbakmachine rvs",
-      "price": 143.51,
+      "price": 148.99,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,8 van 5",
@@ -243,60 +250,59 @@
         "2026-12-23": 129.99,
         "2026-12-24": 144.99,
         "2026-12-25": 148.99,
-        "2026-12-26": 143.51
+        "2026-12-26": 143.51,
+        "2026-12-27": 148.99
       },
       "low_price": 129.99,
       "ph_ean": "4011689684562",
-      "levering": "Uiterlijk 30 december in huis",
-      "levering_check": "2026-12-26",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-27",
       "rating": 4.8,
-      "synced": "2026-12-26",
-      "prev_price": 148.99,
-      "prev_date": "2026-12-25"
+      "synced": "2026-12-27",
+      "prev_price": 147.99,
+      "prev_date": "2026-12-27"
     },
     {
-      "brand": "Moulinex",
-      "name": "Pain & Delice OW240E30 broodbakmachine",
-      "price": 119.0,
+      "brand": "Fornello",
+      "name": "Supremo MBF10 broodbakmachine met notendispenser",
+      "price": 149.95,
       "score": 8.6,
       "label": null,
-      "reviews": "bol-score 4,5 van 5",
-      "ean": "3045385783435",
-      "oneliner": "Bakt niet alleen brood, maar maakt ook yoghurt en verse kaas.",
+      "reviews": "bol-score 4,7 van 5",
+      "ean": "8720964581767",
+      "oneliner": "PFAS-vrije keramische bakpan, notendispenser en uitlegvideo's voor beginners.",
       "specs": {
-        "Broodgewicht": "500, 750 of 1000 gram",
-        "Programma's": "20, waarvan 3 glutenvrij",
-        "Vermogen": "720 watt",
-        "Extra ingrediënten": "Zelf toevoegen na signaal",
-        "Garantie": "2 jaar"
+        "Broodgewicht": "500 tot 1000 gram",
+        "Programma's": "19, waaronder glutenvrij",
+        "Vermogen": "710 watt",
+        "Extra ingrediënten": "Automatische dispenser",
+        "Garantie": "3 jaar"
       },
       "pros": [
-        "Accessoires voor yoghurt, drinkyoghurt en verse kaas",
-        "Drie glutenvrije programma's: hartig, zoet en cake",
-        "Onderdelen volgens Moulinex 15 jaar leverbaar",
-        "Timer tot 15 uur"
+        "Keramische bakpan zonder PFAS of teflon",
+        "Automatische dispenser voor noten en rozijnen",
+        "Receptenboek en Nederlandstalige uitlegvideo's",
+        "Timer tot 15 uur en warmhoudfunctie"
       ],
       "cons": [
-        "Zuivelstanden zijn overbodig als je alleen brood bakt",
-        "Geen automatische dispenser",
-        "Geen zuurdesemprogramma"
+        "Duurder dan de DOMO B3976 die hetzelfde gewicht bakt",
+        "Bakpan en kneedhaak niet vaatwasserbestendig",
+        "Jong merk met nog weinig geschiedenis"
       ],
-      "ideal": "Huishoudens die naast brood ook zelf yoghurt, jam of havermout willen maken.",
-      "text": "De Moulinex OW240E30 is de veelzijdigste machine van deze lijst. Van de twintig programma's zijn er zeven voor gewoon brood en drie voor glutenvrij. De rest gaat over andere dingen: gistdeeg, pasta, cake, jam, granen, havermoutpap en zuivel. Voor yoghurt, drinkyoghurt en cottagecheese zitten de hulpstukken in de doos. Maak je nu yoghurt in een los apparaat, dan kan dat de deur uit.\n\nBrood bak je in 500, 750 of 1000 gram met drie bruiningsniveaus. Bij de juiste programma's hoor je een seintje om noten of rozijnen toe te voegen. Het vermogen is 720 watt, hoger dan bij de meeste kilomachines hier. Dat zegt iets over hoe snel hij opwarmt en niet automatisch over een hogere rekening. Interessant voor de lange termijn is dat Moulinex belooft onderdelen vijftien jaar te leveren. Een versleten bakblik of kneedhaak hoeft dan niet het einde van de machine te zijn. Voor 119 euro is dit een goede koop als je de extra standen gebruikt. Wil je alleen volkorenbrood, dan doet de DOMO B3976 dat voor ongeveer 19 euro minder.",
-      "bol_title": "Moulinex Pain & Delice OW240E30 - Broodbakmachine",
-      "url": "https://www.bol.com/nl/nl/p/moulinex-pain-delice-ow240e30-broodbakmachine/9200000058177197/",
-      "image": "https://media.s-bol.com/mBzLRMxOoE0/550x351.jpg",
+      "ideal": "Beginners die zonder PFAS willen bakken en graag stap voor stap uitleg krijgen.",
+      "text": "De Fornello Supremo is gemaakt voor wie voor het eerst brood bakt en geen antiaanbaklaag met PFAS in huis wil. De bakpan heeft een keramische laag in plaats van teflon. Volgens de fabrikant laat het brood daardoor makkelijk los en is de pan snel schoon. Wel moet je hem met de hand afwassen, want de vaatwasser is niet toegestaan.\n\nJe bakt broden van 500 tot 1000 gram met negentien programma's, waaronder glutenvrij, spelt, stokbrood, pizzadeeg, pasta, cake en jam. Een automatische dispenser gooit noten en rozijnen op het goede moment in het deeg, ook als je 's nachts slaapt. Met de timer stel je het programma tot 15 uur vooruit in. Bij de machine horen een receptenboek en uitlegvideo's, handig als je nog moet leren hoe deeg eruit hoort te zien. Fornello geeft 3 jaar fabrieksgarantie. Met ongeveer 150 euro is hij duurder dan de DOMO B3976, je betaalt vooral voor de PFAS-vrije pan en de dispenser. Kopers op bol geven gemiddeld een 4,7.",
+      "ph_ean": "8720964581767",
+      "rating": 4.7,
+      "bol_title": "Fornello Supremo Broodbakmachine - Uitlegvideo’s - Bakpan PFAS vrij - Broodmachine - Zuurdesem - Glutenvrij",
+      "url": "https://www.bol.com/nl/nl/p/fornello-broodbakmachine-incl-uitlegvideo-s-notendispenser-keramisch-bakpan-pfas-vrij/9300000196530197/",
+      "image": "https://media.s-bol.com/mJ8z0rxA7N19/XLo9kG8/550x550.jpg",
       "ph": {
-        "2026-12-21": 119.0,
-        "2026-12-22": 119.0,
-        "2026-12-23": 119.0
+        "2026-12-27": 149.95
       },
-      "low_price": 119.0,
-      "ph_ean": "3045385783435",
-      "levering": "",
-      "levering_check": "2026-12-26",
-      "rating": 4.5,
-      "synced": "2026-12-26"
+      "low_price": 149.95,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-27",
+      "synced": "2026-12-27"
     },
     {
       "brand": "Tristar",
@@ -336,14 +342,15 @@
         "2026-12-23": 59.99,
         "2026-12-24": 59.99,
         "2026-12-25": 59.99,
-        "2026-12-26": 59.99
+        "2026-12-26": 59.99,
+        "2026-12-27": 59.99
       },
       "low_price": 59.99,
       "ph_ean": "8713016038685",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-26",
+      "levering_check": "2026-12-27",
       "rating": 4.5,
-      "synced": "2026-12-26"
+      "synced": "2026-12-27"
     },
     {
       "brand": "DOMO",
@@ -383,14 +390,15 @@
         "2026-12-23": 90.99,
         "2026-12-24": 90.99,
         "2026-12-25": 126.8,
-        "2026-12-26": 126.8
+        "2026-12-26": 126.8,
+        "2026-12-27": 126.8
       },
       "low_price": 90.99,
       "ph_ean": "5411397161482",
-      "levering": "Uiterlijk 30 december in huis",
-      "levering_check": "2026-12-26",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27",
       "rating": 4.4,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "prev_price": 90.99,
       "prev_date": "2026-12-24"
     },
@@ -432,14 +440,15 @@
         "2026-12-23": 69.99,
         "2026-12-24": 69.99,
         "2026-12-25": 69.99,
-        "2026-12-26": 69.99
+        "2026-12-26": 69.99,
+        "2026-12-27": 69.99
       },
       "low_price": 69.99,
       "ph_ean": "8713016084606",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-26",
+      "levering_check": "2026-12-27",
       "rating": 4.3,
-      "synced": "2026-12-26"
+      "synced": "2026-12-27"
     },
     {
       "brand": "Inventum",
@@ -479,14 +488,15 @@
         "2026-12-23": 99.99,
         "2026-12-24": 99.99,
         "2026-12-25": 125.76,
-        "2026-12-26": 125.76
+        "2026-12-26": 125.76,
+        "2026-12-27": 125.76
       },
       "low_price": 99.99,
       "ph_ean": "8712876105018",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27",
       "rating": 3.8,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "prev_price": 99.99,
       "prev_date": "2026-12-24"
     }
@@ -494,7 +504,7 @@
   "guide": [
     {
       "h": "Welk formaat broodbakmachine past bij je huishouden?",
-      "p": "Begin bij het gewicht van het brood en pas daarna bij de programma's. Een gesneden heel brood uit de supermarkt weegt meestal rond de 800 gram. Een zelfgebakken brood zonder conserveermiddelen is na een dag of twee op zijn best als toast. Je wilt dus een brood dat je in één tot twee dagen opeet.\n\nWoon je alleen, dan is 500 tot 650 gram genoeg. De DOMO B3971, de DOMO B3976 en de Moulinex OW240E30 hebben een stand van 500 gram. Voor twee personen is 750 tot 800 gram handig. Met drie of vier mensen kom je uit op een kilo. Dat kunnen de Panasonics, de Unold, de Moulinex, de Tristar en de DOMO B3971. Eet je met meer mensen, of gaan er elke dag lunchtrommels mee, dan zijn de DOMO B3977 tot 1500 gram en de Inventum BM125 tot 1200 gram logischer.\n\nEen grote machine half vullen werkt slecht. Het deeg bereikt dan de wanden niet en je krijgt een laag, breed brood. Kijk daarom ook naar de kleinste stand. Bij de B3977 is dat 1000 gram.\n\nLet daarnaast op de plek. De Panasonics zijn 40,8 centimeter breed en 36,2 centimeter hoog, dus meet de hoogte onder je bovenkastjes. Het deksel moet ook open kunnen. De DOMO B3976 is met 36 bij 25 bij 30 centimeter nog goed weg te zetten. Reken op 4 tot 7 kilo gewicht als je hem telkens uit de kast wilt tillen."
+      "p": "Begin bij het gewicht van het brood en pas daarna bij de programma's. Een gesneden heel brood uit de supermarkt weegt meestal rond de 800 gram. Een zelfgebakken brood zonder conserveermiddelen is na een dag of twee op zijn best als toast. Je wilt dus een brood dat je in één tot twee dagen opeet.\n\nWoon je alleen, dan is 500 tot 650 gram genoeg. De DOMO B3971, de DOMO B3976 en de Fornello Supremo hebben een stand van 500 gram. Voor twee personen is 750 tot 800 gram handig. Met drie of vier mensen kom je uit op een kilo. Dat kunnen de Panasonics, de Unold, de Fornello, de Tristar en de DOMO B3971. Eet je met meer mensen, of gaan er elke dag lunchtrommels mee, dan zijn de DOMO B3977 tot 1500 gram en de Inventum BM125 tot 1200 gram logischer.\n\nEen grote machine half vullen werkt slecht. Het deeg bereikt dan de wanden niet en je krijgt een laag, breed brood. Kijk daarom ook naar de kleinste stand. Bij de B3977 is dat 1000 gram.\n\nLet daarnaast op de plek. De Panasonics zijn 40,8 centimeter breed en 36,2 centimeter hoog, dus meet de hoogte onder je bovenkastjes. Het deksel moet ook open kunnen. De DOMO B3976 is met 36 bij 25 bij 30 centimeter nog goed weg te zetten. Reken op 4 tot 7 kilo gewicht als je hem telkens uit de kast wilt tillen."
     },
     {
       "h": "Wat kost een zelfgebakken brood?",
@@ -502,15 +512,15 @@
     },
     {
       "h": "Programma's: welke gebruik je echt?",
-      "p": "De tien machines hebben 12 tot 30 programma's. Meer is niet vanzelf beter. De meeste mensen komen uit op drie of vier standen die elke week terugkomen: wit of gewoon, volkoren, een snelle stand en alleen deeg.\n\nHet volkorenprogramma is belangrijker dan het lijkt. Volkorenmeel neemt langzamer water op en rijst zwaarder. Het heeft daarom een langer schema nodig. Test Aankoop schrijft dat een brood al snel drie tot vier uur duurt en een volkorenbrood tot vijf uur. Bak je volkoren op de gewone stand, dan krijg je sneller een compact brood.\n\nDe deegstand is de meest onderschatte. De machine kneedt en laat rijzen, waarna jij er pizza, bolletjes of een vloerbrood van maakt in je eigen oven. Zo krijg je de knapperige korst die een broodbakmachine zelf niet haalt.\n\nZuurdesem is een apart verhaal. Een eigen programma daarvoor vonden we alleen bij de Panasonic SD-R2530 en de DOMO B3977. Je moet nog steeds zelf een starter maken en voeden. Met een instelbaar eigen programma, zoals bij de Unold Edel en de DOMO B3971, kun je ook een lange rijs nabootsen.\n\nJam, yoghurt en cake zijn leuk als extra. De Moulinex OW240E30 gaat daarin het verst en levert hulpstukken voor zuivel mee. Koop een machine er alleen om als je dat nu al regelmatig maakt. Snelle standen besparen vooral tijd. Volgens Test Aankoop schelen ze nauwelijks stroom."
+      "p": "De tien machines hebben 12 tot 30 programma's. Meer is niet vanzelf beter. De meeste mensen komen uit op drie of vier standen die elke week terugkomen: wit of gewoon, volkoren, een snelle stand en alleen deeg.\n\nHet volkorenprogramma is belangrijker dan het lijkt. Volkorenmeel neemt langzamer water op en rijst zwaarder. Het heeft daarom een langer schema nodig. Test Aankoop schrijft dat een brood al snel drie tot vier uur duurt en een volkorenbrood tot vijf uur. Bak je volkoren op de gewone stand, dan krijg je sneller een compact brood.\n\nDe deegstand is de meest onderschatte. De machine kneedt en laat rijzen, waarna jij er pizza, bolletjes of een vloerbrood van maakt in je eigen oven. Zo krijg je de knapperige korst die een broodbakmachine zelf niet haalt.\n\nZuurdesem is een apart verhaal. Een eigen programma daarvoor vonden we alleen bij de Panasonic SD-R2530 en de DOMO B3977. Je moet nog steeds zelf een starter maken en voeden. Met een instelbaar eigen programma, zoals bij de Unold Edel en de DOMO B3971, kun je ook een lange rijs nabootsen.\n\nJam, yoghurt en cake zijn leuk als extra. De Princess en de Tristar hebben ook een yoghurtstand. Koop een machine er alleen om als je dat nu al regelmatig maakt. Snelle standen besparen vooral tijd. Volgens Test Aankoop schelen ze nauwelijks stroom."
     },
     {
       "h": "Glutenvrij brood uit een machine: wat mag je verwachten?",
-      "p": "Alle tien machines hebben minstens één glutenvrije stand. Dat betekent niet dat het resultaat overal even goed is. De Consumentenbond publiceerde op 29 oktober 2026 een test van vijftien broodbakmachines. Witbrood lukte in alle machines. Bij volkoren liepen de resultaten uiteen. Glutenvrij was het moeilijkst: meer dan de helft kreeg daarvoor een onvoldoende. Geen enkele machine was goed in alle broodsoorten. Welke modellen het best scoorden, staat achter de betaalmuur. Wij noemen daarom geen testwinnaar.\n\nGlutenvrij deeg is eigenlijk een dik beslag. Er is geen gluten dat het luchtig houdt, dus lang kneden en twee keer rijzen helpt niet. Een goed programma mengt kort, laat één keer rijzen en bakt lang genoeg. Machines met meerdere glutenvrije standen geven je meer ruimte om dat af te stemmen. De Panasonics hebben er vier, de Moulinex drie. De andere modellen in deze lijst noemen er één, voor zover de fabrikant het aantal vermeldt.\n\nGebruik in het begin een glutenvrije broodmix en volg het recept op het pak of uit het boekje van de machine. Los rijstmeel of boekweitmeel gedraagt zich anders en geeft zonder bindmiddel een kruimelig brood. Schraap na vijf minuten mengen de hoeken van het blik los met een siliconen spatel, want glutenvrij beslag blijft daar hangen.\n\nHeb je coeliakie, gebruik de machine dan alleen voor glutenvrij brood. In de hoeken, onder de kneedhaak en in een dispenser blijven snel resten gewoon meel achter. Een tweede bakblik en kneedhaak zijn het minimum als je huisgenoten wel gewoon brood eten."
+      "p": "Alle tien machines hebben minstens één glutenvrije stand. Dat betekent niet dat het resultaat overal even goed is. De Consumentenbond publiceerde op 29 oktober 2026 een test van vijftien broodbakmachines. Witbrood lukte in alle machines. Bij volkoren liepen de resultaten uiteen. Glutenvrij was het moeilijkst: meer dan de helft kreeg daarvoor een onvoldoende. Geen enkele machine was goed in alle broodsoorten. Welke modellen het best scoorden, staat achter de betaalmuur. Wij noemen daarom geen testwinnaar.\n\nGlutenvrij deeg is eigenlijk een dik beslag. Er is geen gluten dat het luchtig houdt, dus lang kneden en twee keer rijzen helpt niet. Een goed programma mengt kort, laat één keer rijzen en bakt lang genoeg. Machines met meerdere glutenvrije standen geven je meer ruimte om dat af te stemmen. De Panasonics hebben er vier. De andere modellen in deze lijst noemen er één, voor zover de fabrikant het aantal vermeldt.\n\nGebruik in het begin een glutenvrije broodmix en volg het recept op het pak of uit het boekje van de machine. Los rijstmeel of boekweitmeel gedraagt zich anders en geeft zonder bindmiddel een kruimelig brood. Schraap na vijf minuten mengen de hoeken van het blik los met een siliconen spatel, want glutenvrij beslag blijft daar hangen.\n\nHeb je coeliakie, gebruik de machine dan alleen voor glutenvrij brood. In de hoeken, onder de kneedhaak en in een dispenser blijven snel resten gewoon meel achter. Een tweede bakblik en kneedhaak zijn het minimum als je huisgenoten wel gewoon brood eten."
     },
     {
       "h": "Timer, dispenser en warmhouden in de praktijk",
-      "p": "Met de timer vul je 's avonds het blik en staat er 's ochtends brood. De Panasonics, Inventums en de Princess gaan tot 13 uur vooruit, de Moulinex en DOMO's tot 15 uur. Voor een nacht is dat ruim genoeg. De volgorde in het blik telt wel. Houd gist en water gescheiden tot het kneden begint, anders gaat de gist te vroeg aan het werk. Bij de meeste merken gaat het water onderin, dan het meel en bovenop een kuiltje met gist. Panasonic draait dat om. Volg dus je eigen handleiding.\n\nGebruik de timer niet met verse melk, eieren of andere producten die uren in een warme keuken bederven. Kies dan water met melkpoeder. Test Aankoop raadt aan om thuis te zijn als het programma eindigt.\n\nEen dispenser is vooral nuttig in combinatie met die timer. De Panasonic SD-R2530 en de DOMO B3971 gooien noten en rozijnen zelf in het deeg. Andere modellen piepen en daar slaap je doorheen. Doe je de noten meteen bij het begin in het blik, dan worden ze fijngemalen en kunnen ze de antiaanbaklaag beschadigen.\n\nWarmhouden klinkt goed, maar is een noodoplossing. Brood dat een uur in een warm, vochtig blik blijft, krijgt een zachte en soms klamme korst. Haal het er liever na tien tot vijftien minuten uit en laat het op een rooster afkoelen. DOMO adviseert om vijftien tot twintig minuten te wachten met snijden. Het kneden begint vaak midden in de nacht, dus zet de machine niet tegen de slaapkamermuur."
+      "p": "Met de timer vul je 's avonds het blik en staat er 's ochtends brood. De Panasonics, Inventums en de Princess gaan tot 13 uur vooruit, de Fornello en DOMO's tot 15 uur. Voor een nacht is dat ruim genoeg. De volgorde in het blik telt wel. Houd gist en water gescheiden tot het kneden begint, anders gaat de gist te vroeg aan het werk. Bij de meeste merken gaat het water onderin, dan het meel en bovenop een kuiltje met gist. Panasonic draait dat om. Volg dus je eigen handleiding.\n\nGebruik de timer niet met verse melk, eieren of andere producten die uren in een warme keuken bederven. Kies dan water met melkpoeder. Test Aankoop raadt aan om thuis te zijn als het programma eindigt.\n\nEen dispenser is vooral nuttig in combinatie met die timer. De Panasonic SD-R2530, de DOMO B3971 en de Fornello Supremo gooien noten en rozijnen zelf in het deeg. Andere modellen piepen en daar slaap je doorheen. Doe je de noten meteen bij het begin in het blik, dan worden ze fijngemalen en kunnen ze de antiaanbaklaag beschadigen.\n\nWarmhouden klinkt goed, maar is een noodoplossing. Brood dat een uur in een warm, vochtig blik blijft, krijgt een zachte en soms klamme korst. Haal het er liever na tien tot vijftien minuten uit en laat het op een rooster afkoelen. DOMO adviseert om vijftien tot twintig minuten te wachten met snijden. Het kneden begint vaak midden in de nacht, dus zet de machine niet tegen de slaapkamermuur."
     },
     {
       "h": "Veelgemaakte fouten en hoe je ze oplost",
@@ -553,6 +563,12 @@
       "d": "2026-12-26",
       "uit": "Inventum BM55 broodbakmachine zwart",
       "in": "DOMO B3976 broodbakmachine wit",
+      "waarom": "niet meer leverbaar bij bol"
+    },
+    {
+      "d": "2026-12-27",
+      "uit": "Moulinex Pain & Delice OW240E30 broodbakmachine",
+      "in": "Fornello Supremo MBF10 broodbakmachine met notendispenser",
       "waarom": "niet meer leverbaar bij bol"
     }
   ]

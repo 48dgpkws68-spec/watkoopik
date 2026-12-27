@@ -53,13 +53,14 @@
       "ph": {
         "2026-12-24": 589.0,
         "2026-12-25": 648.0,
-        "2026-12-26": 648.0
+        "2026-12-26": 648.0,
+        "2026-12-27": 648.0
       },
       "low_price": 589.0,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27",
       "rating": 4.0,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "prev_price": 589.0,
       "prev_date": "2026-12-24"
     },
@@ -94,20 +95,21 @@
       "url": "https://www.bol.com/nl/nl/p/de-longhi-dedica-arte-ec9155-mb-half-automatisch-espressomachine-2-5-l/9300000269213929/",
       "image": "https://media.s-bol.com/3MvZ1DQL2xwO/PjvqDzy/550x406.jpg",
       "ph": {
-        "2026-12-26": 357.0
+        "2026-12-26": 357.0,
+        "2026-12-27": 357.0
       },
       "low_price": 357.0,
       "ph_ean": "8004399036826",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27",
       "rating": 4.8,
       "reviews": "bol-score 4,8 van 5",
-      "synced": "2026-12-26"
+      "synced": "2026-12-27"
     },
     {
       "brand": "Sage",
       "name": "the Bambino Plus SES500 mat zwart",
-      "price": 518.0,
+      "price": 439.0,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 4,9 van 5",
@@ -142,20 +144,21 @@
         "2026-12-23": 498.0,
         "2026-12-24": 498.0,
         "2026-12-25": 529.0,
-        "2026-12-26": 518.0
+        "2026-12-26": 518.0,
+        "2026-12-27": 439.0
       },
-      "low_price": 482.0,
+      "low_price": 439.0,
       "ph_ean": "9312432031882",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26",
-      "synced": "2026-12-26",
-      "prev_price": 529.0,
-      "prev_date": "2026-12-25"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27",
+      "synced": "2026-12-27",
+      "prev_price": 518.0,
+      "prev_date": "2026-12-26"
     },
     {
       "brand": "De'Longhi",
       "name": "Dedica Style EC685.M",
-      "price": 123.83,
+      "price": 153.0,
       "score": 8.5,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,3 van 5",
@@ -183,9 +186,8 @@
       "bol_title": "De'Longhi Dedica Style EC685.M - Pistonmachine - Metal",
       "url": "https://www.bol.com/nl/nl/p/de-longhi-dedica-style-ec685-m-pistonmachine-zilver/9200000075880772/",
       "image": "https://media.s-bol.com/KjqVMryQLjNx/v2OWlXM/550x780.jpg",
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "ph": {
-        "2026-10-27": 134.0,
         "2026-10-28": 134.0,
         "2026-10-29": 134.0,
         "2026-10-30": 134.0,
@@ -243,15 +245,16 @@
         "2026-12-23": 153.0,
         "2026-12-24": 123.83,
         "2026-12-25": 123.83,
-        "2026-12-26": 123.83
+        "2026-12-26": 123.83,
+        "2026-12-27": 153.0
       },
       "low_price": 123.83,
-      "prev_price": 153.0,
-      "prev_date": "2026-12-23",
+      "prev_price": 123.83,
+      "prev_date": "2026-12-26",
       "ph_ean": "8004399331198",
       "rating": 4.3,
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-26"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "Gaggia",
@@ -284,9 +287,8 @@
       "bol_title": "Gaggia Classic Evo Pro - Espressomachine - Pistonmachine - 15bar - RVS",
       "url": "https://www.bol.com/nl/nl/p/gaggia-classic-evo-pro-design-rvs-2023/9300000144038293/",
       "image": "https://media.s-bol.com/R9zxjkrRV8QL/jZmqOEy/508x840.jpg",
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "ph": {
-        "2026-10-27": 449.0,
         "2026-10-28": 449.0,
         "2026-10-29": 449.0,
         "2026-10-30": 449.0,
@@ -344,17 +346,18 @@
         "2026-12-23": 449.0,
         "2026-12-24": 449.0,
         "2026-12-25": 449.0,
-        "2026-12-26": 449.0
+        "2026-12-26": 449.0,
+        "2026-12-27": 449.0
       },
       "low_price": 449.0,
       "ph_ean": "8720389025419",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "Sage",
       "name": "the Barista Pro SES878",
-      "price": 647.0,
+      "price": 657.0,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -382,9 +385,8 @@
       "bol_title": "Sage SES878BSS the Barista Pro Brushed Stainless Steel - Pistonmachine - Thermojet - Espressomachine",
       "url": "https://www.bol.com/nl/nl/p/sage-the-barista-pro-brushed-stainless-steel-pistonmachine-rvs/9200000107738951/",
       "image": "https://media.s-bol.com/w3rPyEmk8xKM/voBGzx0/550x617.jpg",
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "ph": {
-        "2026-10-27": 659.0,
         "2026-10-28": 659.0,
         "2026-10-29": 659.0,
         "2026-10-30": 659.0,
@@ -442,15 +444,16 @@
         "2026-12-23": 647.08,
         "2026-12-24": 647.08,
         "2026-12-25": 647.08,
-        "2026-12-26": 647.0
+        "2026-12-26": 647.0,
+        "2026-12-27": 657.0
       },
       "low_price": 599.0,
-      "prev_price": 647.08,
-      "prev_date": "2026-12-25",
+      "prev_price": 647.0,
+      "prev_date": "2026-12-26",
       "ph_ean": "9312432032834",
       "rating": 4.7,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26"
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "Lelit",
@@ -483,9 +486,8 @@
       "bol_title": "Lelit PL41 - Pistonmachine",
       "url": "https://www.bol.com/nl/nl/p/lelit-pl41-pistonmachine/9300000020617820/",
       "image": "https://media.s-bol.com/B7BoDp1G05y2/LowGKA/550x731.jpg",
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "ph": {
-        "2026-10-27": 529.0,
         "2026-10-28": 529.0,
         "2026-10-29": 529.0,
         "2026-10-30": 529.0,
@@ -543,14 +545,15 @@
         "2026-12-23": 564.95,
         "2026-12-24": 564.95,
         "2026-12-25": 564.95,
-        "2026-12-26": 564.95
+        "2026-12-26": 564.95,
+        "2026-12-27": 564.95
       },
       "low_price": 529.0,
       "prev_price": 529.0,
       "prev_date": "2026-12-16",
       "ph_ean": "8009437001088",
       "levering": "Uiterlijk 8 januari in huis",
-      "levering_check": "2026-12-26"
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "Lelit",
@@ -617,12 +620,13 @@
         "2026-12-23": 1228.95,
         "2026-12-24": 1228.95,
         "2026-12-25": 1228.95,
-        "2026-12-26": 1228.95
+        "2026-12-26": 1228.95,
+        "2026-12-27": 1228.95
       },
       "low_price": 1228.95,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "levering": "Uiterlijk 8 januari in huis",
-      "levering_check": "2026-12-26"
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "De'Longhi",
@@ -686,15 +690,16 @@
         "2026-12-23": 729.0,
         "2026-12-24": 730.0,
         "2026-12-25": 699.0,
-        "2026-12-26": 718.0
+        "2026-12-26": 718.0,
+        "2026-12-27": 718.0
       },
       "low_price": 675.23,
       "ph_ean": "8004399026889",
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "prev_price": 699.0,
       "prev_date": "2026-12-25",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26"
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "Solis",
@@ -727,9 +732,8 @@
       "bol_title": "Solis Barista Perfetta Plus 1170 V2 Pistonmachine - Heerlijke Koffie Binnen 1 Minuut - Compacte en Hoogwaardige Espressomachine - Melkschuimsysteem - Zilver",
       "url": "https://www.bol.com/nl/nl/p/solis-barista-perfetta-plus-1170-v2-pistonmachine-espressomachine-koffiemachine-met-bonen-zilver/9300000125633867/",
       "image": "https://media.s-bol.com/YXo1prDNNrx9/X7vXwW/466x840.jpg",
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "ph": {
-        "2026-10-27": 379.27,
         "2026-10-28": 379.27,
         "2026-10-29": 379.27,
         "2026-10-30": 379.27,
@@ -787,15 +791,16 @@
         "2026-12-23": 350.9,
         "2026-12-24": 350.9,
         "2026-12-25": 329.0,
-        "2026-12-26": 329.0
+        "2026-12-26": 329.0,
+        "2026-12-27": 329.0
       },
       "low_price": 315.9,
       "prev_price": 350.9,
       "prev_date": "2026-12-24",
       "ph_ean": "7611210980810",
       "rating": 4.0,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27"
     }
   ],
   "guide": [

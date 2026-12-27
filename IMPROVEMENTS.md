@@ -888,3 +888,8 @@ Elke avond kiest de verbeterronde 1 tot 3 verbeteringen op basis van Umami, Sear
 
 ## 2026-12-27 (nacht 01:30)
 - Gedaan: accuboormachine-beginners nr. 4: VONROC CD510DC (niet leverbaar) vervangen door FERM F-POWER CDM1158 20V (42,99, bol 4,7); verdict, Einhell-tekst en 2 FAQ-antwoorden mee aangepast. Voor Nick: niets.
+
+## 2026-12-27 (nacht 02:30)
+- Gedaan: 4 voorraadwissels (oud niet leverbaar bij bol): broodbakmachine nr. 6 Moulinex OW240E30 -> Fornello Supremo MBF10 (149,95, bol 4,7; gidsteksten over 500 gram, timer, dispenser en zuivel mee aangepast); gaming-monitor nr. 4 LG 27GX790A-B -> MSI MAG 272QP QD-OLED X50 500 Hz (570,95, bol 4,7); infraroodpaneel nr. 4 Quality Heating QH-OR -> Ecosun Exclusive Slim 700 W (265,00, bol 4,7); kruik nr. 4 Kufl 80 cm -> BOTC lange kruik 72 cm (19,98, bol 4,7; verdict, gids en FAQ mee).
+- Open: laptop-onder-400-euro nr. 4 Acer Chromebook 314 C934T (touch, 8 GB) niet leverbaar; geen nieuwe leverbare touchscreen-laptop onder 400 gevonden (alleen refurbished), nog te wisselen.
+- Voor Nick: niets.
