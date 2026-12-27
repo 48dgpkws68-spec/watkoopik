@@ -85,18 +85,19 @@
         "2026-12-23": 729.0,
         "2026-12-24": 729.0,
         "2026-12-25": 729.0,
-        "2026-12-26": 729.0
+        "2026-12-26": 729.0,
+        "2026-12-27": 729.0
       },
       "low_price": 729.0,
       "ph_ean": "0199276776228",
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-26"
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "Acer",
       "name": "Aspire AL16-53P-503B Core Ultra 5 16 GB 512 GB",
-      "price": 659.0,
+      "price": 780.0,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -139,14 +140,17 @@
         "2026-12-23": 659.0,
         "2026-12-24": 659.0,
         "2026-12-25": 659.0,
-        "2026-12-26": 659.0
+        "2026-12-26": 659.0,
+        "2026-12-27": 780.0
       },
       "low_price": 659.0,
       "ph_ean": "4711474976987",
       "rating": 5.0,
-      "synced": "2026-12-26",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26"
+      "synced": "2026-12-27",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27",
+      "prev_price": 659.0,
+      "prev_date": "2026-12-26"
     },
     {
       "brand": "Lenovo",
@@ -217,16 +221,17 @@
         "2026-12-23": 679.0,
         "2026-12-24": 679.0,
         "2026-12-25": 679.0,
-        "2026-12-26": 679.0
+        "2026-12-26": 679.0,
+        "2026-12-27": 679.0
       },
       "low_price": 599.0,
       "ph_ean": "0199275372988",
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "rating": 4.6,
       "prev_price": 649.0,
       "prev_date": "2026-12-16",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "ASUS",
@@ -274,10 +279,10 @@
       },
       "low_price": 699.0,
       "ph_ean": "4711636651943",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26",
+      "levering": "",
+      "levering_check": "2026-12-27",
       "rating": 5.0,
-      "synced": "2026-12-26"
+      "synced": "2026-12-27"
     },
     {
       "brand": "Acer",
@@ -321,21 +326,22 @@
         "2026-12-23": 695.0,
         "2026-12-24": 699.0,
         "2026-12-25": 734.99,
-        "2026-12-26": 749.0
+        "2026-12-26": 749.0,
+        "2026-12-27": 749.0
       },
       "low_price": 695.0,
       "ph_ean": "4711474625861",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27",
       "rating": 4.2,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "prev_price": 734.99,
       "prev_date": "2026-12-25"
     },
     {
       "brand": "MSI",
       "name": "Modern 15 F13MG-469NL Core i5 16 GB 1 TB",
-      "price": 649.0,
+      "price": 699.0,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -364,19 +370,22 @@
       "bol_title": "MSI Modern 15 F13MG-469NL - Laptop - Core i5 - 16GB/1000GB - 15.6 inch",
       "url": "https://www.bol.com/nl/nl/p/msi-modern-15-f13mg-469nl-laptop-15-6-inch/9300000224390004/",
       "image": "https://media.s-bol.com/gOyMApwQAG5r/mZjr7GO/550x309.jpg",
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "ph": {
         "2026-12-22": 649.0,
         "2026-12-23": 649.0,
         "2026-12-24": 649.0,
         "2026-12-25": 649.0,
-        "2026-12-26": 649.0
+        "2026-12-26": 649.0,
+        "2026-12-27": 699.0
       },
       "ph_ean": "4711377306546",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27",
       "low_price": 649.0,
-      "rating": 4.3
+      "rating": 4.3,
+      "prev_price": 649.0,
+      "prev_date": "2026-12-26"
     },
     {
       "brand": "HP",
@@ -420,13 +429,14 @@
         "2026-12-23": 729.0,
         "2026-12-24": 729.0,
         "2026-12-25": 729.0,
-        "2026-12-26": 729.0
+        "2026-12-26": 729.0,
+        "2026-12-27": 729.0
       },
       "low_price": 699.0,
       "ph_ean": "0199642655119",
       "levering": "Op voorraad. Voor 23:59 uur besteld, donderdag in huis",
-      "levering_check": "2026-12-26",
-      "synced": "2026-12-26",
+      "levering_check": "2026-12-27",
+      "synced": "2026-12-27",
       "prev_price": 699.0,
       "prev_date": "2026-12-16"
     },
@@ -499,16 +509,17 @@
         "2026-12-23": 695.0,
         "2026-12-24": 699.0,
         "2026-12-25": 699.0,
-        "2026-12-26": 699.0
+        "2026-12-26": 699.0,
+        "2026-12-27": 699.0
       },
       "low_price": 549.0,
       "ph_ean": "4711474969170",
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "rating": 4.2,
       "prev_price": 695.0,
       "prev_date": "2026-12-23",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "Acer",
@@ -579,21 +590,22 @@
         "2026-12-23": 599.0,
         "2026-12-24": 599.0,
         "2026-12-25": 599.0,
-        "2026-12-26": 599.0
+        "2026-12-26": 599.0,
+        "2026-12-27": 599.0
       },
       "low_price": 469.0,
       "ph_ean": "4711721044216",
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "rating": 4.8,
       "prev_price": 469.0,
       "prev_date": "2026-11-30",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "ASUS",
       "name": "Vivobook S14 S5408QA Snapdragon X 8 GB 256 GB",
-      "price": 489.0,
+      "price": 599.0,
       "score": 7.9,
       "label": null,
       "reviews": "bol-score 4,0 van 5",
@@ -660,16 +672,17 @@
         "2026-12-23": 489.0,
         "2026-12-24": 489.0,
         "2026-12-25": 489.0,
-        "2026-12-26": 489.0
+        "2026-12-26": 489.0,
+        "2026-12-27": 599.0
       },
       "low_price": 469.0,
       "ph_ean": "4711636699402",
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "rating": 4.0,
-      "prev_price": 549.0,
-      "prev_date": "2026-12-07",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26"
+      "prev_price": 489.0,
+      "prev_date": "2026-12-26",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, donderdag in huis",
+      "levering_check": "2026-12-27"
     }
   ],
   "guide": [

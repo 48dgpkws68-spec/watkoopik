@@ -26,7 +26,7 @@
     {
       "brand": "BrellaVio",
       "name": "XL draadloos massagekussen met rugsluiting",
-      "price": 49.95,
+      "price": 54.95,
       "score": 9.2,
       "label": "Beste keuze",
       "reviews": "bol-score 4,3 van 5",
@@ -61,14 +61,17 @@
         "2026-12-23": 49.95,
         "2026-12-24": 49.95,
         "2026-12-25": 49.95,
-        "2026-12-26": 49.95
+        "2026-12-26": 49.95,
+        "2026-12-27": 54.95
       },
       "low_price": 49.95,
       "ph_ean": "8719326949420",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27",
       "rating": 4.3,
-      "synced": "2026-12-26"
+      "synced": "2026-12-27",
+      "prev_price": 49.95,
+      "prev_date": "2026-12-26"
     },
     {
       "brand": "Beurer",
@@ -108,21 +111,22 @@
         "2026-12-23": 49.99,
         "2026-12-24": 49.99,
         "2026-12-25": 49.99,
-        "2026-12-26": 49.99
+        "2026-12-26": 49.99,
+        "2026-12-27": 49.99
       },
       "low_price": 38.99,
       "ph_ean": "4211125644048",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27",
       "rating": 4.4,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "prev_price": 38.99,
       "prev_date": "2026-12-22"
     },
     {
       "brand": "Beurer",
       "name": "MG 254 shiatsu massagestoel",
-      "price": 159.99,
+      "price": 154.99,
       "score": 8.9,
       "label": "Beste premium",
       "reviews": "bol-score 4,5 van 5",
@@ -155,13 +159,16 @@
       "ph": {
         "2026-12-24": 159.99,
         "2026-12-25": 159.99,
-        "2026-12-26": 159.99
+        "2026-12-26": 159.99,
+        "2026-12-27": 154.99
       },
-      "low_price": 159.99,
+      "low_price": 154.99,
       "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-26",
+      "levering_check": "2026-12-27",
       "rating": 4.5,
-      "synced": "2026-12-26"
+      "synced": "2026-12-27",
+      "prev_price": 159.99,
+      "prev_date": "2026-12-26"
     },
     {
       "brand": "Medisana",
@@ -201,19 +208,20 @@
         "2026-12-23": 50.0,
         "2026-12-24": 50.0,
         "2026-12-25": 50.0,
-        "2026-12-26": 50.0
+        "2026-12-26": 50.0,
+        "2026-12-27": 50.0
       },
       "low_price": 50.0,
       "ph_ean": "4015588889967",
       "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-26",
+      "levering_check": "2026-12-27",
       "rating": 4.9,
-      "synced": "2026-12-26"
+      "synced": "2026-12-27"
     },
     {
       "brand": "Auronic",
       "name": "Shiatsu massagekussen met armlussen",
-      "price": 35.99,
+      "price": 39.99,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,4 van 5",
@@ -248,14 +256,17 @@
         "2026-12-23": 35.99,
         "2026-12-24": 35.99,
         "2026-12-25": 35.99,
-        "2026-12-26": 35.99
+        "2026-12-26": 35.99,
+        "2026-12-27": 39.99
       },
       "low_price": 35.99,
       "ph_ean": "8720195254805",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27",
       "rating": 4.4,
-      "synced": "2026-12-26"
+      "synced": "2026-12-27",
+      "prev_price": 35.99,
+      "prev_date": "2026-12-26"
     },
     {
       "brand": "Lifeproducts",
@@ -295,14 +306,15 @@
         "2026-12-23": 49.95,
         "2026-12-24": 49.95,
         "2026-12-25": 49.95,
-        "2026-12-26": 49.95
+        "2026-12-26": 49.95,
+        "2026-12-27": 49.95
       },
       "low_price": 44.99,
       "ph_ean": "8720726233316",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27",
       "rating": 4.5,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "prev_price": 44.99,
       "prev_date": "2026-12-21"
     },
@@ -348,17 +360,17 @@
       },
       "low_price": 49.99,
       "ph_ean": "4211125644130",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26",
+      "levering": "",
+      "levering_check": "2026-12-27",
       "rating": 4.4,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "prev_price": 49.99,
       "prev_date": "2026-12-25"
     },
     {
       "brand": "Lifeproducts",
       "name": "Draadloos massagekussen met opbergtas",
-      "price": 54.99,
+      "price": 59.99,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,4 van 5",
@@ -393,19 +405,22 @@
         "2026-12-23": 54.99,
         "2026-12-24": 54.99,
         "2026-12-25": 54.99,
-        "2026-12-26": 54.99
+        "2026-12-26": 54.99,
+        "2026-12-27": 59.99
       },
       "low_price": 54.99,
       "ph_ean": "8719326634739",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27",
       "rating": 4.4,
-      "synced": "2026-12-26"
+      "synced": "2026-12-27",
+      "prev_price": 54.99,
+      "prev_date": "2026-12-26"
     },
     {
       "brand": "Health Bay",
       "name": "Human Feel draadloos nekmassageapparaat",
-      "price": 48.98,
+      "price": 59.95,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 4,2 van 5",
@@ -440,14 +455,17 @@
         "2026-12-23": 48.98,
         "2026-12-24": 48.98,
         "2026-12-25": 48.98,
-        "2026-12-26": 48.98
+        "2026-12-26": 48.98,
+        "2026-12-27": 59.95
       },
       "low_price": 48.98,
       "ph_ean": "8720387424573",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27",
       "rating": 4.2,
-      "synced": "2026-12-26"
+      "synced": "2026-12-27",
+      "prev_price": 48.98,
+      "prev_date": "2026-12-26"
     },
     {
       "brand": "Medisana",
@@ -487,14 +505,15 @@
         "2026-12-23": 44.8,
         "2026-12-24": 44.7,
         "2026-12-25": 44.7,
-        "2026-12-26": 44.8
+        "2026-12-26": 44.8,
+        "2026-12-27": 44.8
       },
       "low_price": 44.7,
       "ph_ean": "4015588889356",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27",
       "rating": 4.2,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "prev_price": 44.7,
       "prev_date": "2026-12-25"
     }

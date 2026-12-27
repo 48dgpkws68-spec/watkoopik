@@ -76,14 +76,15 @@
         "2026-12-23": 23.88,
         "2026-12-24": 23.88,
         "2026-12-25": 23.88,
-        "2026-12-26": 23.88
+        "2026-12-26": 23.88,
+        "2026-12-27": 23.88
       },
       "low_price": 19.99,
       "ph_ean": "8718532504300",
       "rating": 4.8,
-      "synced": "2026-12-26",
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-26",
+      "synced": "2026-12-27",
+      "levering": "Uiterlijk 31 december in huis",
+      "levering_check": "2026-12-27",
       "prev_price": 19.99,
       "prev_date": "2026-12-16"
     },
@@ -133,14 +134,15 @@
         "2026-12-23": 21.24,
         "2026-12-24": 21.24,
         "2026-12-25": 21.24,
-        "2026-12-26": 21.24
+        "2026-12-26": 21.24,
+        "2026-12-27": 21.24
       },
       "low_price": 19.99,
       "ph_ean": "8720573747981",
       "rating": 4.7,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "levering": "Uiterlijk 30 december in huis",
-      "levering_check": "2026-12-26",
+      "levering_check": "2026-12-27",
       "prev_price": 19.99,
       "prev_date": "2026-12-18"
     },
@@ -183,9 +185,9 @@
       "low_price": 34.95,
       "ph_ean": "7318306360821",
       "rating": 5.0,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "levering": "",
-      "levering_check": "2026-12-26"
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "Anna's Collection",
@@ -232,13 +234,14 @@
         "2026-12-23": 23.86,
         "2026-12-24": 23.86,
         "2026-12-25": 23.86,
-        "2026-12-26": 23.86
+        "2026-12-26": 23.86,
+        "2026-12-27": 23.86
       },
       "low_price": 23.86,
       "ph_ean": "8713619420023",
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-26",
+      "levering_check": "2026-12-27",
       "prev_price": 25.54,
       "prev_date": "2026-12-14"
     },
@@ -287,19 +290,20 @@
         "2026-12-23": 19.95,
         "2026-12-24": 19.95,
         "2026-12-25": 19.95,
-        "2026-12-26": 19.95
+        "2026-12-26": 19.95,
+        "2026-12-27": 19.95
       },
       "low_price": 19.95,
       "ph_ean": "4046806080538",
       "rating": 3.5,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "levering": "Op voorraad. Voor 23:59 uur besteld, donderdag in huis",
-      "levering_check": "2026-12-26"
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "Levano",
       "name": "Kerstverlichting 400 LED 8 m warm wit",
-      "price": 27.99,
+      "price": 26.99,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -341,14 +345,17 @@
         "2026-12-23": 27.99,
         "2026-12-24": 27.99,
         "2026-12-25": 27.99,
-        "2026-12-26": 27.99
+        "2026-12-26": 27.99,
+        "2026-12-27": 26.99
       },
-      "low_price": 27.99,
+      "low_price": 26.99,
       "ph_ean": "4745092970546",
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-26",
-      "rating": 5.0
+      "levering_check": "2026-12-27",
+      "rating": 5.0,
+      "prev_price": 27.99,
+      "prev_date": "2026-12-26"
     },
     {
       "brand": "Cheqo",
@@ -395,13 +402,14 @@
         "2026-12-23": 29.99,
         "2026-12-24": 29.99,
         "2026-12-25": 29.99,
-        "2026-12-26": 29.99
+        "2026-12-26": 29.99,
+        "2026-12-27": 29.99
       },
       "low_price": 29.99,
       "ph_ean": "8721046078441",
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-26"
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "Micro Cluster",
@@ -444,14 +452,15 @@
         "2026-12-19": 19.94,
         "2026-12-24": 19.94,
         "2026-12-25": 19.99,
-        "2026-12-26": 19.99
+        "2026-12-26": 19.99,
+        "2026-12-27": 19.99
       },
       "low_price": 19.94,
       "ph_ean": "8719202305944",
       "rating": 3.8,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-26",
+      "levering_check": "2026-12-27",
       "prev_price": 19.94,
       "prev_date": "2026-12-24"
     },
@@ -500,14 +509,15 @@
         "2026-12-23": 31.99,
         "2026-12-24": 31.99,
         "2026-12-25": 31.99,
-        "2026-12-26": 31.99
+        "2026-12-26": 31.99,
+        "2026-12-27": 31.99
       },
       "low_price": 31.99,
       "ph_ean": "4745010993152",
       "rating": 4.5,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-26",
+      "levering_check": "2026-12-27",
       "prev_price": 32.99,
       "prev_date": "2026-12-18"
     },
@@ -556,13 +566,14 @@
         "2026-12-23": 33.99,
         "2026-12-24": 33.99,
         "2026-12-25": 33.99,
-        "2026-12-26": 33.99
+        "2026-12-26": 33.99,
+        "2026-12-27": 33.99
       },
       "low_price": 33.99,
       "ph_ean": "8721046078519",
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-26"
+      "levering_check": "2026-12-27"
     }
   ],
   "guide": [

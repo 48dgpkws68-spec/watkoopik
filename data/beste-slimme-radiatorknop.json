@@ -24,7 +24,7 @@
     {
       "brand": "tado",
       "name": "Slimme Radiatorknop X Starterskit",
-      "price": 89.0,
+      "price": 132.22,
       "score": 9.3,
       "label": "Beste keuze",
       "reviews": "bol-score 4,4 van 5",
@@ -103,16 +103,17 @@
         "2026-12-23": 89.0,
         "2026-12-24": 89.0,
         "2026-12-25": 89.0,
-        "2026-12-26": 89.0
+        "2026-12-26": 89.0,
+        "2026-12-27": 132.22
       },
       "low_price": 89.0,
-      "synced": "2026-12-26",
-      "prev_price": 139.0,
-      "prev_date": "2026-12-09",
+      "synced": "2026-12-27",
+      "prev_price": 89.0,
+      "prev_date": "2026-12-26",
       "ph_ean": "4260328612118",
       "rating": 4.4,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "Danfoss",
@@ -196,16 +197,17 @@
         "2026-12-23": 55.94,
         "2026-12-24": 55.94,
         "2026-12-25": 55.94,
-        "2026-12-26": 55.94
+        "2026-12-26": 55.94,
+        "2026-12-27": 55.94
       },
       "low_price": 51.97,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "prev_price": 54.09,
       "prev_date": "2026-12-07",
       "ph_ean": "5702425245329",
       "rating": 4.2,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "Honeywell Home",
@@ -294,14 +296,15 @@
         "2026-12-23": 96.99,
         "2026-12-24": 96.99,
         "2026-12-25": 96.99,
-        "2026-12-26": 96.99
+        "2026-12-26": 96.99,
+        "2026-12-27": 96.99
       },
       "low_price": 96.99,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "ph_ean": "5059085004187",
       "rating": 3.7,
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-26"
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "Netatmo",
@@ -390,19 +393,20 @@
         "2026-12-23": 199.99,
         "2026-12-24": 199.99,
         "2026-12-25": 199.99,
-        "2026-12-26": 199.99
+        "2026-12-26": 199.99,
+        "2026-12-27": 199.99
       },
       "low_price": 199.99,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "ph_ean": "3700730501941",
       "rating": 3.6,
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-26"
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "brennenstuhl",
       "name": "Connect Zigbee Radiatorknop HT CZ 01",
-      "price": 39.9,
+      "price": 46.0,
       "score": 8.5,
       "label": null,
       "reviews": "",
@@ -470,15 +474,16 @@
         "2026-12-23": 42.0,
         "2026-12-24": 46.0,
         "2026-12-25": 39.9,
-        "2026-12-26": 39.9
+        "2026-12-26": 39.9,
+        "2026-12-27": 46.0
       },
       "low_price": 33.15,
       "ph_ean": "4007123672066",
-      "synced": "2026-12-26",
-      "prev_price": 46.0,
-      "prev_date": "2026-12-24",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26"
+      "synced": "2026-12-27",
+      "prev_price": 39.9,
+      "prev_date": "2026-12-26",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "Quality Heating",
@@ -540,14 +545,15 @@
         "2026-12-23": 38.0,
         "2026-12-24": 38.0,
         "2026-12-25": 38.0,
-        "2026-12-26": 38.0
+        "2026-12-26": 38.0,
+        "2026-12-27": 38.0
       },
       "low_price": 38.0,
       "ph_ean": "8721184313961",
       "rating": 4.0,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "levering": "Uiterlijk 30 december in huis",
-      "levering_check": "2026-12-26"
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "Bosch",
@@ -587,14 +593,15 @@
         "2026-12-23": 78.95,
         "2026-12-24": 102.51,
         "2026-12-25": 102.51,
-        "2026-12-26": 78.95
+        "2026-12-26": 78.95,
+        "2026-12-27": 78.95
       },
       "low_price": 78.95,
       "ph_ean": "4057749694492",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27",
       "rating": 3.8,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "prev_price": 102.51,
       "prev_date": "2026-12-25"
     },
@@ -684,15 +691,16 @@
         "2026-12-23": 104.99,
         "2026-12-24": 104.99,
         "2026-12-25": 104.99,
-        "2026-12-26": 104.99
+        "2026-12-26": 104.99,
+        "2026-12-27": 104.99
       },
       "low_price": 93.99,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "prev_price": 93.99,
       "prev_date": "2026-12-16",
       "ph_ean": "3800235268322",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "AQIOS",
@@ -780,14 +788,15 @@
         "2026-12-23": 119.95,
         "2026-12-24": 119.95,
         "2026-12-25": 119.95,
-        "2026-12-26": 119.95
+        "2026-12-26": 119.95,
+        "2026-12-27": 119.95
       },
       "low_price": 119.95,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "ph_ean": "5419980322166",
       "rating": 4.2,
       "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-26"
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "Hombli",
@@ -867,16 +876,17 @@
         "2026-12-23": 129.89,
         "2026-12-24": 129.89,
         "2026-12-25": 129.89,
-        "2026-12-26": 129.89
+        "2026-12-26": 129.89,
+        "2026-12-27": 129.89
       },
       "low_price": 129.89,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "prev_price": 139.95,
       "prev_date": "2026-12-10",
       "ph_ean": "8719323919785",
       "rating": 3.7,
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-26"
+      "levering_check": "2026-12-27"
     }
   ],
   "guide": [

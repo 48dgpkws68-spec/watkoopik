@@ -21,7 +21,7 @@
     {
       "brand": "ghd",
       "name": "Platinum+",
-      "price": 199.0,
+      "price": 219.0,
       "score": 9.4,
       "label": "Beste keuze",
       "reviews": "bol-score 4,9 van 5",
@@ -65,14 +65,17 @@
         "2026-12-23": 199.0,
         "2026-12-24": 199.0,
         "2026-12-25": 199.0,
-        "2026-12-26": 199.0
+        "2026-12-26": 199.0,
+        "2026-12-27": 219.0
       },
       "low_price": 199.0,
       "ph_ean": "5060777128319",
       "rating": 4.9,
-      "synced": "2026-12-26",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26"
+      "synced": "2026-12-27",
+      "levering": "Uiterlijk 31 december in huis",
+      "levering_check": "2026-12-27",
+      "prev_price": 199.0,
+      "prev_date": "2026-12-26"
     },
     {
       "brand": "Remington",
@@ -105,10 +108,9 @@
       "ean": "4008496759323",
       "url": "https://www.bol.com/nl/nl/p/remington-s8500-stijltang/9200000010161746/",
       "image": "https://media.s-bol.com/BLkPxZo2KGlQ/550x659.jpg",
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "bol_title": "Remington Shine Therapy S8500 - Stijltang",
       "ph": {
-        "2026-10-27": 32.99,
         "2026-10-28": 32.99,
         "2026-10-29": 32.99,
         "2026-10-30": 32.99,
@@ -166,15 +168,16 @@
         "2026-12-23": 32.99,
         "2026-12-24": 32.99,
         "2026-12-25": 32.99,
-        "2026-12-26": 32.9
+        "2026-12-26": 32.9,
+        "2026-12-27": 32.9
       },
       "low_price": 30.05,
       "prev_price": 32.99,
       "prev_date": "2026-12-25",
       "ph_ean": "4008496759323",
       "rating": 4.5,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "Dyson",
@@ -241,20 +244,21 @@
         "2026-12-23": 377.0,
         "2026-12-24": 349.0,
         "2026-12-25": 349.0,
-        "2026-12-26": 377.0
+        "2026-12-26": 377.0,
+        "2026-12-27": 377.0
       },
       "low_price": 349.0,
       "ph_ean": "5025155141861",
-      "synced": "2026-12-26",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26",
+      "synced": "2026-12-27",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27",
       "prev_price": 349.0,
       "prev_date": "2026-12-25"
     },
     {
       "brand": "BaByliss",
       "name": "2-in-1 Advanced Steam Shine Styler ST496E",
-      "price": 59.99,
+      "price": 73.99,
       "score": 8.6,
       "label": null,
       "oneliner": "Stoomstijltang met brede platen waarmee je ook krult.",
@@ -287,19 +291,22 @@
         "2026-12-23": 59.99,
         "2026-12-24": 59.99,
         "2026-12-25": 59.99,
-        "2026-12-26": 59.99
+        "2026-12-26": 59.99,
+        "2026-12-27": 73.99
       },
       "low_price": 59.99,
       "ph_ean": "3030050153408",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27",
       "rating": 4.2,
-      "synced": "2026-12-26"
+      "synced": "2026-12-27",
+      "prev_price": 59.99,
+      "prev_date": "2026-12-26"
     },
     {
       "brand": "ghd",
       "name": "Gold",
-      "price": 165.0,
+      "price": 176.55,
       "score": 9.0,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -327,9 +334,8 @@
       "bol_title": "ghd gold® styler® – Stijltang – Keramische Coating en Ionen Technologie – Voor Alle Haartypes – Zwart",
       "url": "https://www.bol.com/nl/nl/p/ghd-professional-gold-stijltang-goud/9200000105658605/",
       "image": "https://media.s-bol.com/NwRn39EnJX2D/g5X9Mv3/550x407.jpg",
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "ph": {
-        "2026-10-27": 176.55,
         "2026-10-28": 176.55,
         "2026-10-29": 176.55,
         "2026-10-30": 176.55,
@@ -387,15 +393,16 @@
         "2026-12-23": 165.0,
         "2026-12-24": 165.0,
         "2026-12-25": 165.0,
-        "2026-12-26": 165.0
+        "2026-12-26": 165.0,
+        "2026-12-27": 176.55
       },
       "low_price": 155.0,
-      "prev_price": 161.0,
-      "prev_date": "2026-12-14",
+      "prev_price": 165.0,
+      "prev_date": "2026-12-26",
       "ph_ean": "5060478659938",
       "rating": 5.0,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "Philips",
@@ -428,7 +435,7 @@
       "ean": "8710103974161",
       "url": "https://www.bol.com/nl/nl/p/philips-7000-series-bhs732-00-stijltang-metallic-blauwgroen/9300000075302441/",
       "image": "https://media.s-bol.com/BZGxmowMPQXo/qjpE6D3/550x426.jpg",
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "bol_title": "Philips 7000 Series BHS732/00 - Stijltang - Metallic blauwgroen",
       "ph": {
         "2026-10-23": 89.99,
@@ -494,7 +501,7 @@
       "ph_ean": "8710103974161",
       "rating": 4.5,
       "levering": "",
-      "levering_check": "2026-12-26"
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "Dyson",
@@ -527,10 +534,9 @@
       "ean": "5025155118764",
       "url": "https://www.bol.com/nl/nl/p/dyson-corrale-coolshine-stijltang-jasper-plum/9300000383476927/",
       "image": "https://media.s-bol.com/yL8AxgW95wkg/vQq2Q9X/250x200.jpg",
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "bol_title": "Dyson Corrale CoolShine™ - Stijltang - Ceramic Pink Rose Gold",
       "ph": {
-        "2026-10-27": 299.0,
         "2026-10-28": 299.0,
         "2026-10-29": 299.0,
         "2026-10-30": 299.0,
@@ -588,12 +594,13 @@
         "2026-12-23": 299.0,
         "2026-12-24": 299.0,
         "2026-12-25": 299.0,
-        "2026-12-26": 299.0
+        "2026-12-26": 299.0,
+        "2026-12-27": 299.0
       },
       "low_price": 299.0,
       "ph_ean": "5025155118764",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-26"
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "Rowenta",
@@ -627,9 +634,8 @@
       "bol_title": "Rowenta Ultimate Experience SF8230 - Stijltang",
       "url": "https://www.bol.com/nl/nl/p/rowenta-ultimate-experience-sf8230-stijltang/9300000082390914/",
       "image": "https://media.s-bol.com/mz6DrXjKBQnr/2xXQyqM/550x237.jpg",
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "ph": {
-        "2026-10-27": 71.39,
         "2026-10-28": 71.39,
         "2026-10-29": 71.39,
         "2026-10-30": 56.08,
@@ -683,7 +689,8 @@
         "2026-12-23": 89.94,
         "2026-12-24": 89.94,
         "2026-12-25": 89.94,
-        "2026-12-26": 89.94
+        "2026-12-26": 89.94,
+        "2026-12-27": 89.94
       },
       "low_price": 48.09,
       "prev_price": 91.91,
@@ -691,7 +698,7 @@
       "ph_ean": "3121040083901",
       "rating": 4.3,
       "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-26"
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "Remington",
@@ -724,10 +731,9 @@
       "ean": "5038061110456",
       "url": "https://www.bol.com/nl/nl/p/remington-hydraluxe-pro-s9001-stijltang-stoomstijltang/9300000008250531/",
       "image": "https://media.s-bol.com/g2MKGlgzwxlY/550x528.jpg",
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "bol_title": "Remington Hydraluxe Pro S9001 Stijltang - Stoomstijltang",
       "ph": {
-        "2026-10-27": 83.1,
         "2026-10-28": 83.1,
         "2026-10-29": 83.1,
         "2026-10-30": 83.1,
@@ -785,20 +791,21 @@
         "2026-12-23": 82.9,
         "2026-12-24": 82.9,
         "2026-12-25": 82.9,
-        "2026-12-26": 82.9
+        "2026-12-26": 82.9,
+        "2026-12-27": 82.9
       },
       "low_price": 73.3,
       "prev_price": 82.4,
       "prev_date": "2026-11-24",
       "ph_ean": "5038061110456",
       "rating": 4.1,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "CHI",
       "name": "G2",
-      "price": 104.03,
+      "price": 107.6,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -826,9 +833,8 @@
       "bol_title": "CHI G2 - Stijltang - Keramische platen - Ionische technologie - Mat zwart",
       "url": "https://www.bol.com/nl/nl/p/chi-g2-stijltang-mat-zwart/9200000036340848/",
       "image": "https://media.s-bol.com/P6YRmR8LPQrz/r0x268E/550x475.jpg",
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "ph": {
-        "2026-10-27": 124.4,
         "2026-10-28": 124.4,
         "2026-10-29": 124.4,
         "2026-10-30": 120.6,
@@ -886,15 +892,16 @@
         "2026-12-23": 110.0,
         "2026-12-24": 102.68,
         "2026-12-25": 102.95,
-        "2026-12-26": 104.03
+        "2026-12-26": 104.03,
+        "2026-12-27": 107.6
       },
       "low_price": 93.2,
-      "prev_price": 102.95,
-      "prev_date": "2026-12-25",
+      "prev_price": 104.03,
+      "prev_date": "2026-12-26",
       "ph_ean": "0633911780701",
       "rating": 4.7,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27"
     }
   ],
   "guide": [

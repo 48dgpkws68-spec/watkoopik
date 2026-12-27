@@ -99,14 +99,15 @@
         "2026-12-23": 297.0,
         "2026-12-24": 297.0,
         "2026-12-25": 297.0,
-        "2026-12-26": 297.0
+        "2026-12-26": 297.0,
+        "2026-12-27": 297.0
       },
       "low_price": 297.0,
       "ph_ean": "6942351430102",
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "rating": 5.0,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26"
+      "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "CHiQ",
@@ -172,14 +173,15 @@
         "2026-12-23": 269.0,
         "2026-12-24": 269.0,
         "2026-12-25": 269.0,
-        "2026-12-26": 269.0
+        "2026-12-26": 269.0,
+        "2026-12-27": 269.0
       },
       "low_price": 249.0,
       "ph_ean": "8592344205651",
       "rating": 4.6,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-26",
+      "levering_check": "2026-12-27",
       "label": "Beste prijs-kwaliteit",
       "prev_price": 249.0,
       "prev_date": "2026-12-21"
@@ -241,13 +243,14 @@
         "2026-12-23": 279.95,
         "2026-12-24": 279.95,
         "2026-12-25": 279.95,
-        "2026-12-26": 279.95
+        "2026-12-26": 279.95,
+        "2026-12-27": 279.95
       },
       "low_price": 279.95,
       "ph_ean": "4061275250664",
-      "synced": "2026-12-26",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26"
+      "synced": "2026-12-27",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "CHiQ",
@@ -289,19 +292,20 @@
         "2026-12-23": 279.0,
         "2026-12-24": 279.0,
         "2026-12-25": 279.0,
-        "2026-12-26": 279.0
+        "2026-12-26": 279.0,
+        "2026-12-27": 279.0
       },
       "low_price": 279.0,
       "ph_ean": "8592344206092",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27",
       "rating": 4.3,
-      "synced": "2026-12-26"
+      "synced": "2026-12-27"
     },
     {
       "brand": "CHiQ",
       "name": "L43QST",
-      "price": 239.99,
+      "price": 249.99,
       "score": 7.9,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -361,15 +365,16 @@
         "2026-12-23": 239.99,
         "2026-12-24": 239.99,
         "2026-12-25": 239.99,
-        "2026-12-26": 239.99
+        "2026-12-26": 239.99,
+        "2026-12-27": 249.99
       },
       "low_price": 229.99,
       "ph_ean": "8592344206047",
-      "synced": "2026-12-26",
-      "prev_price": 249.99,
-      "prev_date": "2026-12-06",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26"
+      "synced": "2026-12-27",
+      "prev_price": 239.99,
+      "prev_date": "2026-12-26",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "Horizon",
@@ -414,14 +419,15 @@
         "2026-12-23": 289.0,
         "2026-12-24": 289.0,
         "2026-12-25": 289.0,
-        "2026-12-26": 289.0
+        "2026-12-26": 289.0,
+        "2026-12-27": 289.0
       },
       "low_price": 289.0,
       "ph_ean": "5949494026293",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26",
+      "levering": "Op voorraad. Voor 17:30 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27",
       "rating": 5.0,
-      "synced": "2026-12-26"
+      "synced": "2026-12-27"
     },
     {
       "brand": "Koorui",
@@ -458,7 +464,7 @@
       "low_price": 229.0,
       "ph_ean": "6940017328787",
       "rating": 3.7,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "ph": {
         "2026-12-03": 229.0,
         "2026-12-04": 229.0,
@@ -482,10 +488,11 @@
         "2026-12-23": 229.0,
         "2026-12-24": 229.0,
         "2026-12-25": 229.0,
-        "2026-12-26": 229.0
+        "2026-12-26": 229.0,
+        "2026-12-27": 229.0
       },
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26"
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "Horizon",
@@ -554,13 +561,14 @@
         "2026-12-23": 279.0,
         "2026-12-24": 279.0,
         "2026-12-25": 279.0,
-        "2026-12-26": 279.0
+        "2026-12-26": 279.0,
+        "2026-12-27": 279.0
       },
       "low_price": 279.0,
       "ph_ean": "5949494018205",
-      "synced": "2026-12-26",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26"
+      "synced": "2026-12-27",
+      "levering": "Op voorraad. Voor 17:30 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "CHiQ",
@@ -594,14 +602,15 @@
       "url": "https://www.bol.com/nl/nl/p/chiq-u43qm10v-smart-tv-43-inch-qled-pro-google-tv-uhd-4k-randloos-metal-design-dolby-audio-2025-nieuw/9300000243399423/",
       "image": "https://media.s-bol.com/mvKOgBZXGnmp/w0N6O9M/550x353.jpg",
       "ph": {
-        "2026-12-26": 289.0
+        "2026-12-26": 289.0,
+        "2026-12-27": 289.0
       },
       "low_price": 289.0,
       "ph_ean": "8592344205804",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-26",
+      "levering_check": "2026-12-27",
       "rating": 4.3,
-      "synced": "2026-12-26"
+      "synced": "2026-12-27"
     },
     {
       "brand": "Salora",
@@ -638,7 +647,7 @@
       "image": "https://media.s-bol.com/8REZvMP4qO5l/ywNJDrV/550x354.jpg",
       "low_price": 279.0,
       "ph_ean": "8720085004732",
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "ph": {
         "2026-12-03": 279.0,
         "2026-12-04": 279.0,
@@ -662,10 +671,11 @@
         "2026-12-23": 279.0,
         "2026-12-24": 279.0,
         "2026-12-25": 279.0,
-        "2026-12-26": 279.0
+        "2026-12-26": 279.0,
+        "2026-12-27": 279.0
       },
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27"
     }
   ],
   "guide": [

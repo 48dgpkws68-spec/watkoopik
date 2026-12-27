@@ -93,12 +93,12 @@
       "low_price": 399.0,
       "ph_ean": "8592344206115",
       "rating": 4.3,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "prev_price": 409.0,
       "prev_date": "2026-12-16",
       "label": "Beste keuze",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-26"
+      "levering": "",
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "CHiQ",
@@ -179,14 +179,14 @@
         "2026-12-26": 429.0
       },
       "low_price": 409.0,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "ph_ean": "8592344205507",
       "rating": 4.8,
       "prev_price": 439.0,
       "prev_date": "2026-12-16",
       "label": "Beste premium",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-26"
+      "levering": "",
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "Samsung",
@@ -222,7 +222,7 @@
       "low_price": 449.0,
       "ph_ean": "8806099133863",
       "rating": 4.6,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "ph": {
         "2026-12-03": 449.0,
         "2026-12-04": 449.0,
@@ -246,16 +246,17 @@
         "2026-12-23": 449.0,
         "2026-12-24": 449.0,
         "2026-12-25": 449.0,
-        "2026-12-26": 449.0
+        "2026-12-26": 449.0,
+        "2026-12-27": 449.0
       },
       "label": "Beste prijs-kwaliteit",
-      "levering": "Op voorraad. Nu besteld, maandag 28 december in huis",
-      "levering_check": "2026-12-26"
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "Philips",
       "name": "Ambilight 55PQS8501/12",
-      "price": 499.0,
+      "price": 485.0,
       "score": 8.1,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -299,16 +300,17 @@
         "2026-12-23": 499.0,
         "2026-12-24": 499.0,
         "2026-12-25": 499.0,
-        "2026-12-26": 499.0
+        "2026-12-26": 499.0,
+        "2026-12-27": 485.0
       },
       "low_price": 485.0,
       "ph_ean": "8718863051757",
       "rating": 5.0,
-      "synced": "2026-12-26",
-      "levering": "Op voorraad. Nu besteld, maandag 28 december in huis",
-      "levering_check": "2026-12-26",
-      "prev_price": 485.0,
-      "prev_date": "2026-12-16"
+      "synced": "2026-12-27",
+      "levering": "Uiterlijk 30 december in huis",
+      "levering_check": "2026-12-27",
+      "prev_price": 499.0,
+      "prev_date": "2026-12-26"
     },
     {
       "brand": "LG",
@@ -344,7 +346,7 @@
       "low_price": 439.0,
       "ph_ean": "8806096340295",
       "rating": 4.4,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "ph": {
         "2026-12-03": 439.0,
         "2026-12-04": 439.0,
@@ -368,10 +370,11 @@
         "2026-12-23": 439.0,
         "2026-12-24": 439.0,
         "2026-12-25": 439.0,
-        "2026-12-26": 439.0
+        "2026-12-26": 439.0,
+        "2026-12-27": 439.0
       },
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-26"
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "Xiaomi",
@@ -461,16 +464,17 @@
         "2026-12-23": 481.86,
         "2026-12-24": 437.95,
         "2026-12-25": 437.95,
-        "2026-12-26": 437.95
+        "2026-12-26": 437.95,
+        "2026-12-27": 437.95
       },
       "low_price": 437.95,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "ph_ean": "6941948705722",
       "rating": 4.3,
       "prev_price": 481.86,
       "prev_date": "2026-12-23",
-      "levering": "Op voorraad. Nu besteld, maandag 28 december in huis",
-      "levering_check": "2026-12-26"
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "Samsung",
@@ -506,7 +510,7 @@
       "low_price": 369.0,
       "ph_ean": "8806099138974",
       "rating": 4.6,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "ph": {
         "2026-12-03": 399.0,
         "2026-12-04": 399.0,
@@ -530,10 +534,11 @@
         "2026-12-23": 369.0,
         "2026-12-24": 369.0,
         "2026-12-25": 369.0,
-        "2026-12-26": 369.0
+        "2026-12-26": 369.0,
+        "2026-12-27": 369.0
       },
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27",
       "prev_price": 399.0,
       "prev_date": "2026-12-22"
     },
@@ -591,14 +596,15 @@
         "2026-12-23": 399.0,
         "2026-12-24": 399.0,
         "2026-12-25": 399.0,
-        "2026-12-26": 399.0
+        "2026-12-26": 399.0,
+        "2026-12-27": 399.0
       },
       "low_price": 399.0,
       "ph_ean": "5905683274401",
       "rating": 5.0,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-26"
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "Philips",
@@ -643,14 +649,15 @@
         "2026-12-23": 315.0,
         "2026-12-24": 413.76,
         "2026-12-25": 419.76,
-        "2026-12-26": 419.76
+        "2026-12-26": 419.76,
+        "2026-12-27": 419.76
       },
       "low_price": 309.0,
       "ph_ean": "8718863051603",
       "rating": 5.0,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-26",
+      "levering_check": "2026-12-27",
       "prev_price": 413.76,
       "prev_date": "2026-12-24"
     }

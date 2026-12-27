@@ -65,15 +65,15 @@
       },
       "low_price": 138.3,
       "ph_ean": "6942103132001",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-26",
+      "levering": "",
+      "levering_check": "2026-12-27",
       "rating": 4.7,
-      "synced": "2026-12-26"
+      "synced": "2026-12-27"
     },
     {
       "brand": "Garmin",
       "name": "Forerunner 55",
-      "price": 134.0,
+      "price": 137.95,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -104,14 +104,17 @@
       "ph": {
         "2026-12-24": 134.0,
         "2026-12-25": 134.0,
-        "2026-12-26": 134.0
+        "2026-12-26": 134.0,
+        "2026-12-27": 137.95
       },
       "low_price": 134.0,
       "ph_ean": "0753759279639",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27",
       "rating": 4.6,
-      "synced": "2026-12-26"
+      "synced": "2026-12-27",
+      "prev_price": 134.0,
+      "prev_date": "2026-12-26"
     },
     {
       "brand": "OnePlus",
@@ -147,14 +150,15 @@
       "ph": {
         "2026-12-24": 128.0,
         "2026-12-25": 128.0,
-        "2026-12-26": 116.81
+        "2026-12-26": 116.81,
+        "2026-12-27": 116.81
       },
       "low_price": 116.81,
       "ph_ean": "6921815625766",
       "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-26",
+      "levering_check": "2026-12-27",
       "rating": 4.7,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "prev_price": 128.0,
       "prev_date": "2026-12-25"
     },
@@ -192,14 +196,15 @@
       "ph": {
         "2026-12-24": 78.95,
         "2026-12-25": 78.95,
-        "2026-12-26": 78.95
+        "2026-12-26": 78.95,
+        "2026-12-27": 78.95
       },
       "low_price": 78.95,
       "ph_ean": "6970100377842",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27",
       "rating": 4.8,
-      "synced": "2026-12-26"
+      "synced": "2026-12-27"
     },
     {
       "brand": "Huawei",
@@ -235,14 +240,15 @@
       "ph": {
         "2026-12-24": 122.95,
         "2026-12-25": 122.95,
-        "2026-12-26": 122.95
+        "2026-12-26": 122.95,
+        "2026-12-27": 122.95
       },
       "low_price": 122.95,
       "ph_ean": "6942103155024",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27",
       "rating": 4.5,
-      "synced": "2026-12-26"
+      "synced": "2026-12-27"
     },
     {
       "brand": "Amazfit",
@@ -278,14 +284,15 @@
       "ph": {
         "2026-12-24": 95.0,
         "2026-12-25": 95.0,
-        "2026-12-26": 95.0
+        "2026-12-26": 95.0,
+        "2026-12-27": 95.0
       },
       "low_price": 95.0,
       "ph_ean": "6972596106708",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
-      "levering_check": "2026-12-26",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, donderdag in huis",
+      "levering_check": "2026-12-27",
       "rating": 4.7,
-      "synced": "2026-12-26"
+      "synced": "2026-12-27"
     },
     {
       "brand": "Xiaomi",
@@ -321,14 +328,15 @@
       "ph": {
         "2026-12-24": 103.41,
         "2026-12-25": 103.41,
-        "2026-12-26": 103.41
+        "2026-12-26": 103.41,
+        "2026-12-27": 103.41
       },
       "low_price": 103.41,
       "ph_ean": "6941812707432",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27",
       "rating": 4.2,
-      "synced": "2026-12-26"
+      "synced": "2026-12-27"
     },
     {
       "brand": "REDMI",
@@ -364,21 +372,22 @@
       "ph": {
         "2026-12-24": 87.95,
         "2026-12-25": 87.95,
-        "2026-12-26": 99.99
+        "2026-12-26": 99.99,
+        "2026-12-27": 99.99
       },
       "low_price": 87.95,
       "ph_ean": "6932554452667",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27",
       "rating": 4.1,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "prev_price": 87.95,
       "prev_date": "2026-12-25"
     },
     {
       "brand": "Honor",
       "name": "Watch 6",
-      "price": 139.0,
+      "price": 145.0,
       "score": 8.0,
       "label": null,
       "reviews": "bol-score 4,2 van 5",
@@ -409,14 +418,17 @@
       "ph": {
         "2026-12-24": 139.0,
         "2026-12-25": 139.0,
-        "2026-12-26": 139.0
+        "2026-12-26": 139.0,
+        "2026-12-27": 145.0
       },
       "low_price": 139.0,
       "ph_ean": "6942785105249",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27",
       "rating": 4.2,
-      "synced": "2026-12-26"
+      "synced": "2026-12-27",
+      "prev_price": 139.0,
+      "prev_date": "2026-12-26"
     },
     {
       "brand": "Samsung",
@@ -457,10 +469,10 @@
       },
       "low_price": 139.0,
       "ph_ean": "8806092521926",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, donderdag in huis",
-      "levering_check": "2026-12-26",
+      "levering": "",
+      "levering_check": "2026-12-27",
       "rating": 4.1,
-      "synced": "2026-12-26"
+      "synced": "2026-12-27"
     }
   ],
   "guide": [

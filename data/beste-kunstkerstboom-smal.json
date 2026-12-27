@@ -26,7 +26,7 @@
     {
       "brand": "Black Box Trees",
       "name": "Harma Slim 185 cm",
-      "price": 50.65,
+      "price": 45.95,
       "score": 9.2,
       "label": "Beste keuze",
       "oneliner": "Smalle frosted boom van 63 cm breed met 699 takken.",
@@ -66,14 +66,17 @@
         "2026-12-23": 50.65,
         "2026-12-24": 50.65,
         "2026-12-25": 50.65,
-        "2026-12-26": 50.65
+        "2026-12-26": 50.65,
+        "2026-12-27": 45.95
       },
-      "low_price": 50.65,
+      "low_price": 45.95,
       "ph_ean": "8720983084713",
       "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-26",
-      "synced": "2026-12-26",
-      "rating": 4.3
+      "levering_check": "2026-12-27",
+      "synced": "2026-12-27",
+      "rating": 4.3,
+      "prev_price": 50.65,
+      "prev_date": "2026-12-26"
     },
     {
       "brand": "XMS-Trees",
@@ -119,13 +122,14 @@
         "2026-12-23": 157.95,
         "2026-12-24": 157.95,
         "2026-12-25": 160.95,
-        "2026-12-26": 160.95
+        "2026-12-26": 160.95,
+        "2026-12-27": 160.95
       },
       "low_price": 157.95,
       "ph_ean": "8721325475091",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-26",
-      "synced": "2026-12-26",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2026-12-27",
+      "synced": "2026-12-27",
       "prev_price": 157.95,
       "prev_date": "2026-12-24"
     },
@@ -178,19 +182,20 @@
         "2026-12-23": 34.95,
         "2026-12-24": 34.95,
         "2026-12-25": 34.95,
-        "2026-12-26": 34.95
+        "2026-12-26": 34.95,
+        "2026-12-27": 34.95
       },
       "low_price": 34.95,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-26",
+      "levering_check": "2026-12-27",
       "prev_price": 35.95,
       "prev_date": "2026-12-21"
     },
     {
       "brand": "ChristmasGoodz",
       "name": "Smalle kunstkerstboom 180 cm groen",
-      "price": 37.99,
+      "price": 39.99,
       "score": 8.8,
       "label": null,
       "oneliner": "Groene potloodboom van 55 cm breed voor 40 euro.",
@@ -226,16 +231,17 @@
         "2026-12-23": 37.99,
         "2026-12-24": 37.99,
         "2026-12-25": 37.99,
-        "2026-12-26": 37.99
+        "2026-12-26": 37.99,
+        "2026-12-27": 39.99
       },
       "low_price": 37.99,
       "ph_ean": "8720648410178",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-26",
-      "synced": "2026-12-26",
+      "levering_check": "2026-12-27",
+      "synced": "2026-12-27",
       "rating": 4.6,
-      "prev_price": 39.99,
-      "prev_date": "2026-12-15"
+      "prev_price": 37.99,
+      "prev_date": "2026-12-26"
     },
     {
       "brand": "Everlands",
@@ -300,12 +306,12 @@
       },
       "low_price": 49.94,
       "ph_ean": "8720194550601",
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "prev_price": 79.54,
       "prev_date": "2026-12-23",
       "rating": 3.5,
       "levering": "",
-      "levering_check": "2026-12-26"
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "Treb",
@@ -350,13 +356,14 @@
         "2026-12-23": 39.99,
         "2026-12-24": 39.99,
         "2026-12-25": 39.99,
-        "2026-12-26": 39.99
+        "2026-12-26": 39.99,
+        "2026-12-27": 39.99
       },
       "low_price": 39.99,
       "ph_ean": "8718533070835",
       "levering": "Uiterlijk 30 december in huis",
-      "levering_check": "2026-12-26",
-      "synced": "2026-12-26",
+      "levering_check": "2026-12-27",
+      "synced": "2026-12-27",
       "rating": 4.6
     },
     {
@@ -422,21 +429,22 @@
         "2026-12-23": 69.99,
         "2026-12-24": 69.99,
         "2026-12-25": 69.99,
-        "2026-12-26": 69.99
+        "2026-12-26": 69.99,
+        "2026-12-27": 69.99
       },
       "low_price": 69.99,
       "ph_ean": "0602226069931",
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "prev_price": 79.99,
       "prev_date": "2026-11-30",
       "rating": 3.5,
       "levering": "Uiterlijk 7 januari in huis",
-      "levering_check": "2026-12-26"
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "Black Box Trees",
       "name": "Charlton smal 155 cm met sneeuw",
-      "price": 33.39,
+      "price": 36.09,
       "score": 8.0,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -482,15 +490,16 @@
         "2026-12-23": 33.39,
         "2026-12-24": 33.39,
         "2026-12-25": 33.39,
-        "2026-12-26": 33.39
+        "2026-12-26": 33.39,
+        "2026-12-27": 36.09
       },
       "low_price": 33.39,
       "rating": 4.5,
-      "synced": "2026-12-26",
-      "prev_price": 34.59,
-      "prev_date": "2026-12-15",
+      "synced": "2026-12-27",
+      "prev_price": 33.39,
+      "prev_date": "2026-12-26",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-26"
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "Kerstkroon",
@@ -534,15 +543,15 @@
         "2026-12-15": 49.95
       },
       "low_price": 49.95,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "rating": 4.0,
       "levering": "",
-      "levering_check": "2026-12-26"
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "Costway",
       "name": "Potloodboom 150 cm besneeuwd met 130 LED",
-      "price": 51.29,
+      "price": 53.99,
       "score": 7.7,
       "label": null,
       "reviews": "bol-score 3,5 van 5",
@@ -587,13 +596,16 @@
         "2026-12-23": 51.29,
         "2026-12-24": 51.29,
         "2026-12-25": 51.29,
-        "2026-12-26": 51.29
+        "2026-12-26": 51.29,
+        "2026-12-27": 53.99
       },
       "low_price": 51.29,
       "rating": 3.5,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "levering": "Uiterlijk 7 januari in huis",
-      "levering_check": "2026-12-26"
+      "levering_check": "2026-12-27",
+      "prev_price": 51.29,
+      "prev_date": "2026-12-26"
     }
   ],
   "guide": [

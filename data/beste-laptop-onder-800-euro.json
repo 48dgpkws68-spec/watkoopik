@@ -71,13 +71,14 @@
         "2026-12-23": 699.0,
         "2026-12-24": 699.0,
         "2026-12-25": 749.0,
-        "2026-12-26": 749.0
+        "2026-12-26": 749.0,
+        "2026-12-27": 749.0
       },
       "low_price": 668.0,
       "ph_ean": "0198990485195",
       "levering": "Op voorraad. Voor 23:59 uur besteld, donderdag in huis",
-      "levering_check": "2026-12-26",
-      "synced": "2026-12-26",
+      "levering_check": "2026-12-27",
+      "synced": "2026-12-27",
       "prev_price": 699.0,
       "prev_date": "2026-12-24"
     },
@@ -125,14 +126,15 @@
         "2026-12-23": 679.0,
         "2026-12-24": 679.0,
         "2026-12-25": 679.0,
-        "2026-12-26": 679.0
+        "2026-12-26": 679.0,
+        "2026-12-27": 679.0
       },
       "low_price": 649.0,
       "ph_ean": "0199275372988",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27",
       "rating": 4.6,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "prev_price": 649.0,
       "prev_date": "2026-12-16"
     },
@@ -170,20 +172,21 @@
       "ph": {
         "2026-12-24": 519.0,
         "2026-12-25": 519.0,
-        "2026-12-26": 519.0
+        "2026-12-26": 519.0,
+        "2026-12-27": 519.0
       },
       "low_price": 519.0,
       "ph_ean": "8581704213177",
       "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-26",
+      "levering_check": "2026-12-27",
       "rating": 4.8,
-      "synced": "2026-12-26"
+      "synced": "2026-12-27"
     },
     {
       "brand": "Lenovo",
       "name": "V15 G4 AMN Ryzen 5 16 GB 512 GB Windows 11 Pro",
       "ean": "0199272049524",
-      "price": 679.0,
+      "price": 749.0,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -223,22 +226,23 @@
         "2026-12-23": 679.0,
         "2026-12-24": 679.0,
         "2026-12-25": 679.0,
-        "2026-12-26": 679.0
+        "2026-12-26": 679.0,
+        "2026-12-27": 749.0
       },
       "low_price": 624.99,
       "ph_ean": "0199272049524",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27",
       "rating": 4.5,
-      "synced": "2026-12-26",
-      "prev_price": 624.99,
-      "prev_date": "2026-12-18"
+      "synced": "2026-12-27",
+      "prev_price": 679.0,
+      "prev_date": "2026-12-26"
     },
     {
       "brand": "MSI",
       "name": "Modern 15 F13MG Core i5 16 GB 1 TB",
       "ean": "4711377306546",
-      "price": 649.0,
+      "price": 699.0,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -278,20 +282,23 @@
         "2026-12-23": 649.0,
         "2026-12-24": 649.0,
         "2026-12-25": 649.0,
-        "2026-12-26": 649.0
+        "2026-12-26": 649.0,
+        "2026-12-27": 699.0
       },
       "low_price": 649.0,
       "ph_ean": "4711377306546",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27",
       "rating": 4.3,
-      "synced": "2026-12-26"
+      "synced": "2026-12-27",
+      "prev_price": 649.0,
+      "prev_date": "2026-12-26"
     },
     {
       "brand": "Acer",
       "name": "Aspire AL16-53P Core Ultra 5 16 GB 512 GB",
       "ean": "4711474976987",
-      "price": 659.0,
+      "price": 780.0,
       "score": 8.8,
       "label": "Beste premium",
       "reviews": "bol-score 5,0 van 5",
@@ -331,14 +338,17 @@
         "2026-12-23": 659.0,
         "2026-12-24": 659.0,
         "2026-12-25": 659.0,
-        "2026-12-26": 659.0
+        "2026-12-26": 659.0,
+        "2026-12-27": 780.0
       },
       "low_price": 659.0,
       "ph_ean": "4711474976987",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27",
       "rating": 5.0,
-      "synced": "2026-12-26"
+      "synced": "2026-12-27",
+      "prev_price": 659.0,
+      "prev_date": "2026-12-26"
     },
     {
       "brand": "Acer",
@@ -383,14 +393,15 @@
         "2026-12-23": 695.4,
         "2026-12-24": 695.4,
         "2026-12-25": 695.4,
-        "2026-12-26": 679.0
+        "2026-12-26": 679.0,
+        "2026-12-27": 679.0
       },
       "low_price": 679.0,
       "ph_ean": "4711474818263",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27",
       "rating": 4.1,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "prev_price": 695.4,
       "prev_date": "2026-12-25"
     },
@@ -437,14 +448,15 @@
         "2026-12-23": 599.0,
         "2026-12-24": 599.0,
         "2026-12-25": 599.0,
-        "2026-12-26": 599.0
+        "2026-12-26": 599.0,
+        "2026-12-27": 599.0
       },
       "low_price": 589.0,
       "ph_ean": "8721008528717",
       "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
-      "levering_check": "2026-12-26",
+      "levering_check": "2026-12-27",
       "rating": 4.5,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "prev_price": 589.0,
       "prev_date": "2026-12-16"
     },
@@ -491,14 +503,15 @@
         "2026-12-23": 643.99,
         "2026-12-24": 649.99,
         "2026-12-25": 649.99,
-        "2026-12-26": 649.99
+        "2026-12-26": 649.99,
+        "2026-12-27": 649.99
       },
       "low_price": 630.99,
       "ph_ean": "0810201776761",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27",
       "rating": 5.0,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "prev_price": 643.99,
       "prev_date": "2026-12-23"
     },
@@ -506,7 +519,7 @@
       "brand": "Acer",
       "name": "Aspire AL15-48P Ryzen 7 8 GB 512 GB",
       "ean": "4711121778834",
-      "price": 539.0,
+      "price": 579.0,
       "score": 8.0,
       "label": null,
       "reviews": "bol-score 4,1 van 5",
@@ -545,14 +558,17 @@
         "2026-12-23": 539.0,
         "2026-12-24": 539.0,
         "2026-12-25": 539.0,
-        "2026-12-26": 539.0
+        "2026-12-26": 539.0,
+        "2026-12-27": 579.0
       },
       "low_price": 539.0,
       "ph_ean": "4711121778834",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27",
       "rating": 4.1,
-      "synced": "2026-12-26"
+      "synced": "2026-12-27",
+      "prev_price": 539.0,
+      "prev_date": "2026-12-26"
     }
   ],
   "guide": [

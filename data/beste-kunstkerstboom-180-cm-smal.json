@@ -25,7 +25,7 @@
     {
       "brand": "Black Box Trees",
       "name": "Harma Slim 185 cm",
-      "price": 50.65,
+      "price": 45.95,
       "score": 9.2,
       "label": "Beste keuze",
       "oneliner": "Smalle frosted boom van 63 cm breed met 699 takken.",
@@ -65,14 +65,17 @@
         "2026-12-23": 50.65,
         "2026-12-24": 50.65,
         "2026-12-25": 50.65,
-        "2026-12-26": 50.65
+        "2026-12-26": 50.65,
+        "2026-12-27": 45.95
       },
-      "low_price": 50.65,
+      "low_price": 45.95,
       "ph_ean": "8720983084713",
       "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-26",
-      "synced": "2026-12-26",
-      "rating": 4.3
+      "levering_check": "2026-12-27",
+      "synced": "2026-12-27",
+      "rating": 4.3,
+      "prev_price": 50.65,
+      "prev_date": "2026-12-26"
     },
     {
       "brand": "XMS-Trees",
@@ -118,20 +121,21 @@
         "2026-12-23": 157.95,
         "2026-12-24": 157.95,
         "2026-12-25": 160.95,
-        "2026-12-26": 160.95
+        "2026-12-26": 160.95,
+        "2026-12-27": 160.95
       },
       "low_price": 157.95,
       "ph_ean": "8721325475091",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-26",
-      "synced": "2026-12-26",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2026-12-27",
+      "synced": "2026-12-27",
       "prev_price": 157.95,
       "prev_date": "2026-12-24"
     },
     {
       "brand": "ChristmasGoodz",
       "name": "Smalle kunstkerstboom 180 cm groen",
-      "price": 37.99,
+      "price": 39.99,
       "score": 8.9,
       "label": "Beste prijs-kwaliteit",
       "oneliner": "Groene potloodboom van 55 cm breed voor 40 euro.",
@@ -167,16 +171,17 @@
         "2026-12-23": 37.99,
         "2026-12-24": 37.99,
         "2026-12-25": 37.99,
-        "2026-12-26": 37.99
+        "2026-12-26": 37.99,
+        "2026-12-27": 39.99
       },
       "low_price": 37.99,
       "ph_ean": "8720648410178",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-26",
-      "synced": "2026-12-26",
+      "levering_check": "2026-12-27",
+      "synced": "2026-12-27",
       "rating": 4.6,
-      "prev_price": 39.99,
-      "prev_date": "2026-12-15"
+      "prev_price": 37.99,
+      "prev_date": "2026-12-26"
     },
     {
       "brand": "Treb",
@@ -221,13 +226,14 @@
         "2026-12-23": 39.99,
         "2026-12-24": 39.99,
         "2026-12-25": 39.99,
-        "2026-12-26": 39.99
+        "2026-12-26": 39.99,
+        "2026-12-27": 39.99
       },
       "low_price": 39.99,
       "ph_ean": "8718533070835",
       "levering": "Uiterlijk 30 december in huis",
-      "levering_check": "2026-12-26",
-      "synced": "2026-12-26",
+      "levering_check": "2026-12-27",
+      "synced": "2026-12-27",
       "rating": 4.6
     },
     {
@@ -284,16 +290,17 @@
         "2026-12-23": 54.89,
         "2026-12-24": 54.89,
         "2026-12-25": 54.89,
-        "2026-12-26": 54.89
+        "2026-12-26": 54.89,
+        "2026-12-27": 54.89
       },
       "low_price": 54.89,
       "ph_ean": "8720629443324",
       "rating": 4.2,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "prev_price": 55.0,
       "prev_date": "2026-12-12",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26"
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "Costway",
@@ -340,19 +347,20 @@
         "2026-12-23": 69.99,
         "2026-12-24": 69.99,
         "2026-12-25": 69.99,
-        "2026-12-26": 69.99
+        "2026-12-26": 69.99,
+        "2026-12-27": 69.99
       },
       "low_price": 69.99,
       "ph_ean": "0602226069931",
       "levering": "Uiterlijk 7 januari in huis",
-      "levering_check": "2026-12-26",
+      "levering_check": "2026-12-27",
       "rating": 3.5,
-      "synced": "2026-12-26"
+      "synced": "2026-12-27"
     },
     {
       "brand": "COSTWAY",
       "name": "Slanke kunstkerstboom 180 cm met sneeuw en 250 RGB-leds",
-      "price": 76.14,
+      "price": 84.99,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 3,5 van 5",
@@ -403,16 +411,17 @@
         "2026-12-23": 76.14,
         "2026-12-24": 76.14,
         "2026-12-25": 76.14,
-        "2026-12-26": 76.14
+        "2026-12-26": 76.14,
+        "2026-12-27": 84.99
       },
       "low_price": 76.14,
       "ph_ean": "0602226110022",
       "rating": 3.5,
-      "synced": "2026-12-26",
-      "prev_price": 84.99,
-      "prev_date": "2026-12-05",
+      "synced": "2026-12-27",
+      "prev_price": 76.14,
+      "prev_date": "2026-12-26",
       "levering": "Uiterlijk 7 januari in huis",
-      "levering_check": "2026-12-26"
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "Kerstkroon",
@@ -450,8 +459,8 @@
       "low_price": 49.95,
       "ph_ean": "8721532843980",
       "levering": "",
-      "levering_check": "2026-12-26",
-      "synced": "2026-12-26",
+      "levering_check": "2026-12-27",
+      "synced": "2026-12-27",
       "rating": 4.0
     },
     {
@@ -509,9 +518,9 @@
       "low_price": 149.0,
       "ph_ean": "8718861279825",
       "rating": 4.2,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "levering": "",
-      "levering_check": "2026-12-26",
+      "levering_check": "2026-12-27",
       "prev_price": 153.99,
       "prev_date": "2026-12-12"
     },
@@ -563,12 +572,13 @@
         "2026-12-23": 34.95,
         "2026-12-24": 34.95,
         "2026-12-25": 34.95,
-        "2026-12-26": 34.95
+        "2026-12-26": 34.95,
+        "2026-12-27": 34.95
       },
       "low_price": 34.95,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-26",
+      "levering_check": "2026-12-27",
       "prev_price": 35.95,
       "prev_date": "2026-12-21"
     }

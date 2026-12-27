@@ -84,13 +84,14 @@
         "2026-12-23": 999.0,
         "2026-12-24": 999.0,
         "2026-12-25": 999.0,
-        "2026-12-26": 999.0
+        "2026-12-26": 999.0,
+        "2026-12-27": 999.0
       },
       "low_price": 999.0,
       "ph_ean": "8806096361924",
-      "synced": "2026-12-26",
-      "levering": "Op voorraad. Nu besteld, maandag 28 december in huis",
-      "levering_check": "2026-12-26"
+      "synced": "2026-12-27",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "Sony",
@@ -172,16 +173,17 @@
         "2026-12-23": 1999.0,
         "2026-12-24": 1999.0,
         "2026-12-25": 1999.0,
-        "2026-12-26": 1999.0
+        "2026-12-26": 1999.0,
+        "2026-12-27": 1999.0
       },
       "low_price": 1899.0,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "ph_ean": "4548736178335",
       "prev_price": 2089.0,
       "prev_date": "2026-12-06",
       "rating": 4.0,
-      "levering": "Op voorraad. Nu besteld, maandag 28 december in huis",
-      "levering_check": "2026-12-26"
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "Samsung",
@@ -189,7 +191,7 @@
       "price": 1649.0,
       "score": 9.1,
       "label": null,
-      "reviews": "",
+      "reviews": "bol-score 5,0 van 5",
       "oneliner": "Oled op 144 Hz met vier HDMI 2.1-poorten voor gamers.",
       "specs": {
         "Formaat": "65 inch",
@@ -262,15 +264,17 @@
         "2026-12-23": 1689.0,
         "2026-12-24": 1649.0,
         "2026-12-25": 1649.0,
-        "2026-12-26": 1649.0
+        "2026-12-26": 1649.0,
+        "2026-12-27": 1649.0
       },
       "low_price": 1549.0,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "prev_price": 1689.0,
       "prev_date": "2026-12-23",
       "ph_ean": "8806099124229",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-26"
+      "levering_check": "2026-12-27",
+      "rating": 5.0
     },
     {
       "brand": "Samsung",
@@ -351,16 +355,17 @@
         "2026-12-23": 849.0,
         "2026-12-24": 815.0,
         "2026-12-25": 819.0,
-        "2026-12-26": 819.0
+        "2026-12-26": 819.0,
+        "2026-12-27": 819.0
       },
       "low_price": 789.0,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "prev_price": 815.0,
       "prev_date": "2026-12-24",
       "ph_ean": "8806099134341",
       "rating": 4.5,
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-26"
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "Hisense",
@@ -368,7 +373,7 @@
       "price": 699.0,
       "score": 8.8,
       "label": null,
-      "reviews": "bol-score 4,6 van 5",
+      "reviews": "bol-score 4,4 van 5",
       "oneliner": "65 inch Mini LED met native 144 Hz voor 699 euro.",
       "specs": {
         "Formaat": "65 inch",
@@ -409,10 +414,10 @@
       },
       "low_price": 699.0,
       "ph_ean": "6942351434773",
-      "rating": 4.6,
-      "synced": "2026-12-26",
-      "levering": "Op voorraad. Nu besteld, maandag 28 december in huis",
-      "levering_check": "2026-12-26"
+      "rating": 4.4,
+      "synced": "2026-12-27",
+      "levering": "",
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "Samsung",
@@ -493,15 +498,16 @@
         "2026-12-23": 1199.0,
         "2026-12-24": 1199.0,
         "2026-12-25": 1099.0,
-        "2026-12-26": 1099.0
+        "2026-12-26": 1099.0,
+        "2026-12-27": 1099.0
       },
       "low_price": 1019.0,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "ph_ean": "8806099129613",
       "prev_price": 1199.0,
       "prev_date": "2026-12-24",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-26"
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "Samsung",
@@ -560,14 +566,15 @@
         "2026-12-23": 1149.0,
         "2026-12-24": 1149.0,
         "2026-12-25": 1149.0,
-        "2026-12-26": 1149.0
+        "2026-12-26": 1149.0,
+        "2026-12-27": 1149.0
       },
       "low_price": 1149.0,
       "ph_ean": "8806099134044",
       "rating": 4.5,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-26"
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "TCL",
@@ -575,7 +582,7 @@
       "price": 799.0,
       "score": 8.9,
       "label": null,
-      "reviews": "bol-score 5,0 van 5",
+      "reviews": "bol-score 3,7 van 5",
       "oneliner": "Mini LED met pieken tot 2.000 nits, 144 Hz en Google TV.",
       "specs": {
         "Paneel": "SQD-Mini LED",
@@ -614,10 +621,10 @@
       },
       "low_price": 799.0,
       "ph_ean": "5901292531782",
-      "levering": "Op voorraad. Nu besteld, maandag 28 december in huis",
-      "levering_check": "2026-12-26",
-      "rating": 5.0,
-      "synced": "2026-12-26"
+      "levering": "",
+      "levering_check": "2026-12-27",
+      "rating": 3.7,
+      "synced": "2026-12-27"
     },
     {
       "brand": "Hisense",
@@ -625,7 +632,7 @@
       "price": 899.0,
       "score": 8.3,
       "label": null,
-      "reviews": "bol-score 4,6 van 5",
+      "reviews": "bol-score 4,4 van 5",
       "oneliner": "75 inch Mini LED met native 144 Hz voor onder de 900 euro.",
       "specs": {
         "Formaat": "75 inch",
@@ -670,10 +677,10 @@
       },
       "low_price": 899.0,
       "ph_ean": "6942351433967",
-      "rating": 4.6,
-      "synced": "2026-12-26",
-      "levering": "Op voorraad. Nu besteld, maandag 28 december in huis",
-      "levering_check": "2026-12-26"
+      "rating": 4.4,
+      "synced": "2026-12-27",
+      "levering": "",
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "Hisense",
@@ -760,16 +767,17 @@
         "2026-12-23": 730.0,
         "2026-12-24": 730.0,
         "2026-12-25": 731.0,
-        "2026-12-26": 731.0
+        "2026-12-26": 731.0,
+        "2026-12-27": 731.0
       },
       "low_price": 699.0,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "ph_ean": "6942351437149",
       "prev_price": 730.0,
       "prev_date": "2026-12-24",
       "rating": 5.0,
-      "levering": "Op voorraad. Nu besteld, maandag 28 december in huis",
-      "levering_check": "2026-12-26"
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-27"
     }
   ],
   "guide": [

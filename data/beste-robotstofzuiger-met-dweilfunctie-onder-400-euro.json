@@ -33,7 +33,7 @@
     {
       "brand": "Ecovacs",
       "name": "Deebot T50 Omni Gen3",
-      "price": 327.42,
+      "price": 328.99,
       "score": 9.2,
       "label": "Beste keuze",
       "ean": "6979463770543",
@@ -85,16 +85,17 @@
         "2026-12-23": 310.99,
         "2026-12-24": 322.99,
         "2026-12-25": 316.99,
-        "2026-12-26": 327.42
+        "2026-12-26": 327.42,
+        "2026-12-27": 328.99
       },
       "low_price": 310.99,
       "ph_ean": "6979463770543",
       "rating": 3.9,
-      "synced": "2026-12-26",
-      "prev_price": 316.99,
-      "prev_date": "2026-12-25",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
-      "levering_check": "2026-12-26"
+      "synced": "2026-12-27",
+      "prev_price": 327.42,
+      "prev_date": "2026-12-26",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "Dreame",
@@ -152,12 +153,13 @@
         "2026-12-23": 399.0,
         "2026-12-24": 399.0,
         "2026-12-25": 399.0,
-        "2026-12-26": 399.0
+        "2026-12-26": 399.0,
+        "2026-12-27": 399.0
       },
       "low_price": 399.0,
-      "synced": "2026-12-26",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-26"
+      "synced": "2026-12-27",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "MOVA",
@@ -192,19 +194,20 @@
       "ph": {
         "2026-12-24": 358.0,
         "2026-12-25": 358.0,
-        "2026-12-26": 358.0
+        "2026-12-26": 358.0,
+        "2026-12-27": 358.0
       },
       "low_price": 358.0,
       "ph_ean": "6978794734019",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27",
       "rating": 4.5,
-      "synced": "2026-12-26"
+      "synced": "2026-12-27"
     },
     {
       "brand": "Ecovacs",
       "name": "Deebot X9 Pro Omni",
-      "price": 329.0,
+      "price": 329.99,
       "score": 8.7,
       "label": null,
       "ean": "6970135036400",
@@ -255,16 +258,17 @@
         "2026-12-23": 329.0,
         "2026-12-24": 329.99,
         "2026-12-25": 329.0,
-        "2026-12-26": 329.0
+        "2026-12-26": 329.0,
+        "2026-12-27": 329.99
       },
       "low_price": 329.0,
       "ph_ean": "6970135036400",
       "rating": 3.9,
-      "synced": "2026-12-26",
-      "prev_price": 329.99,
-      "prev_date": "2026-12-24",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26"
+      "synced": "2026-12-27",
+      "prev_price": 329.0,
+      "prev_date": "2026-12-26",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "Xiaomi",
@@ -322,14 +326,15 @@
         "2026-12-23": 368.99,
         "2026-12-24": 364.94,
         "2026-12-25": 366.95,
-        "2026-12-26": 366.95
+        "2026-12-26": 366.95,
+        "2026-12-27": 366.95
       },
       "low_price": 364.94,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "prev_price": 364.94,
       "prev_date": "2026-12-24",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26"
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "Roborock",
@@ -387,14 +392,15 @@
         "2026-12-23": 339.99,
         "2026-12-24": 339.99,
         "2026-12-25": 339.0,
-        "2026-12-26": 339.0
+        "2026-12-26": 339.0,
+        "2026-12-27": 339.0
       },
       "low_price": 339.0,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "prev_price": 339.99,
       "prev_date": "2026-12-24",
       "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-26"
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "Dreame",
@@ -452,14 +458,15 @@
         "2026-12-23": 279.0,
         "2026-12-24": 279.0,
         "2026-12-25": 289.0,
-        "2026-12-26": 289.0
+        "2026-12-26": 289.0,
+        "2026-12-27": 289.0
       },
       "low_price": 279.0,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "prev_price": 279.0,
       "prev_date": "2026-12-24",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26"
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "Ecovacs",
@@ -513,16 +520,17 @@
         "2026-12-23": 289.0,
         "2026-12-24": 276.99,
         "2026-12-25": 289.0,
-        "2026-12-26": 289.0
+        "2026-12-26": 289.0,
+        "2026-12-27": 289.0
       },
       "low_price": 243.99,
       "ph_ean": "6979463770871",
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "prev_price": 276.99,
       "prev_date": "2026-12-24",
       "rating": 5.0,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26"
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "Roborock",
@@ -552,7 +560,7 @@
       "bol_title": "Roborock Q10 S5+ Set Robotstofzuiger en Dweil met Zelflediging-Zuigkracht van 10000 Pa-Vibrerende dweilpads-Handsfree Reinigen tot 7 Weken-Dubbel Anti-klitontwerp-Automatisch dweilen-Obstakelvermijding-Zwart-S8 Plus Upgrade-2 stofzakken",
       "url": "https://www.bol.com/nl/nl/p/roborock-q10-s5-robotstofzuiger-en-dweil-met-zelflediging-zuigkracht-van-10000-pa-handsfree-reinigen-tot-7-weken-dubbel-anti-klitontwerp-automatisch-dweilen-obstakelvermijding-zwart-s8-plus-upgrade-2-stofzakken/9300000240363959/",
       "image": "https://media.s-bol.com/J3njzMV714gK/79JwGAj/550x435.jpg",
-      "price": 296.29,
+      "price": 309.0,
       "ph": {
         "2026-12-04": 329.0,
         "2026-12-05": 329.0,
@@ -575,18 +583,19 @@
         "2026-12-23": 309.0,
         "2026-12-24": 296.29,
         "2026-12-25": 296.29,
-        "2026-12-26": 296.29
+        "2026-12-26": 296.29,
+        "2026-12-27": 309.0
       },
       "low_price": 199.99,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "rating": 4.4,
       "reviews": "bol-score 4,4 van 5",
       "search": "Roborock Q10 S5+",
       "score": 8.1,
-      "prev_price": 309.0,
-      "prev_date": "2026-12-23",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-26"
+      "prev_price": 296.29,
+      "prev_date": "2026-12-26",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "MOVA",
@@ -641,14 +650,15 @@
         "2026-12-23": 327.0,
         "2026-12-24": 327.0,
         "2026-12-25": 327.0,
-        "2026-12-26": 327.0
+        "2026-12-26": 327.0,
+        "2026-12-27": 327.0
       },
       "low_price": 249.0,
       "ph_ean": "6976233679983",
       "rating": 4.7,
-      "synced": "2026-12-26",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26",
+      "synced": "2026-12-27",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27",
       "prev_price": 249.0,
       "prev_date": "2026-12-18"
     }

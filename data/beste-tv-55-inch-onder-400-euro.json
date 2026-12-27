@@ -172,14 +172,15 @@
         "2026-12-23": 379.99,
         "2026-12-24": 379.99,
         "2026-12-25": 379.99,
-        "2026-12-26": 379.99
+        "2026-12-26": 379.99,
+        "2026-12-27": 379.99
       },
       "low_price": 379.99,
       "ph_ean": "3700638501906",
       "rating": 4.7,
-      "synced": "2026-12-26",
-      "levering": "Op voorraad. Nu besteld, maandag 28 december in huis",
-      "levering_check": "2026-12-26"
+      "synced": "2026-12-27",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "Horizon",
@@ -242,16 +243,17 @@
         "2026-12-23": 399.0,
         "2026-12-24": 399.0,
         "2026-12-25": 399.0,
-        "2026-12-26": 399.0
+        "2026-12-26": 399.0,
+        "2026-12-27": 399.0
       },
       "low_price": 389.1,
       "ph_ean": "5949494027795",
       "rating": 5.0,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "prev_price": 389.1,
       "prev_date": "2026-11-30",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26"
+      "levering": "Op voorraad. Voor 22:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "Horizon",
@@ -286,13 +288,14 @@
       "url": "https://www.bol.com/nl/nl/p/horizon-smart-tv-55-inch-4k-led-diamant-serie-ultra-hd-wifi-netflix-frameless-slim-design/9300000197763226/",
       "image": "https://media.s-bol.com/xE7oqZqr1xn3/J6M3Jjo/550x353.jpg",
       "ph": {
-        "2026-12-26": 389.0
+        "2026-12-26": 389.0,
+        "2026-12-27": 389.0
       },
       "low_price": 389.0,
       "ph_ean": "5949494026255",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26",
-      "synced": "2026-12-26"
+      "levering": "Op voorraad. Voor 22:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27",
+      "synced": "2026-12-27"
     },
     {
       "brand": "CHiQ",
@@ -338,10 +341,10 @@
       },
       "low_price": 399.0,
       "ph_ean": "8592344206115",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-26",
+      "levering": "",
+      "levering_check": "2026-12-27",
       "rating": 4.3,
-      "synced": "2026-12-26"
+      "synced": "2026-12-27"
     },
     {
       "brand": "Salora",
@@ -399,14 +402,15 @@
         "2026-12-23": 389.0,
         "2026-12-24": 389.0,
         "2026-12-25": 389.0,
-        "2026-12-26": 389.0
+        "2026-12-26": 389.0,
+        "2026-12-27": 389.0
       },
       "low_price": 389.0,
       "ph_ean": "8720085002509",
       "rating": 4.3,
-      "synced": "2026-12-26",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-26"
+      "synced": "2026-12-27",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "PEAQ",
@@ -448,13 +452,14 @@
         "2026-12-23": 377.0,
         "2026-12-24": 377.0,
         "2026-12-25": 377.0,
-        "2026-12-26": 377.0
+        "2026-12-26": 377.0,
+        "2026-12-27": 377.0
       },
       "low_price": 377.0,
       "ph_ean": "4049011215108",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-26",
-      "synced": "2026-12-26"
+      "levering_check": "2026-12-27",
+      "synced": "2026-12-27"
     }
   ],
   "wissels": [

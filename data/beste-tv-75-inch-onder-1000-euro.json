@@ -100,16 +100,16 @@
       "low_price": 698.0,
       "ph_ean": "6942351431901",
       "rating": 4.5,
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "prev_price": 699.0,
       "prev_date": "2026-12-24",
-      "levering": "Op voorraad. Nu besteld, maandag 28 december in huis",
-      "levering_check": "2026-12-26"
+      "levering": "",
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "Samsung",
       "name": "UE75M74H",
-      "price": 849.0,
+      "price": 823.0,
       "score": 9.0,
       "label": "Beste premium",
       "reviews": "bol-score 4,8 van 5",
@@ -160,14 +160,17 @@
         "2026-12-23": 849.0,
         "2026-12-24": 849.0,
         "2026-12-25": 849.0,
-        "2026-12-26": 849.0
+        "2026-12-26": 849.0,
+        "2026-12-27": 823.0
       },
-      "low_price": 849.0,
+      "low_price": 823.0,
       "ph_ean": "8806099134648",
       "rating": 4.8,
-      "synced": "2026-12-26",
-      "levering": "Op voorraad. Nu besteld, maandag 28 december in huis",
-      "levering_check": "2026-12-26"
+      "synced": "2026-12-27",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-27",
+      "prev_price": 849.0,
+      "prev_date": "2026-12-26"
     },
     {
       "brand": "Xiaomi",
@@ -222,13 +225,14 @@
         "2026-12-23": 948.99,
         "2026-12-24": 948.99,
         "2026-12-25": 948.99,
-        "2026-12-26": 948.99
+        "2026-12-26": 948.99,
+        "2026-12-27": 948.99
       },
       "low_price": 948.99,
       "ph_ean": "6941948709300",
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-26"
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "Samsung",
@@ -295,15 +299,16 @@
         "2026-12-23": 829.0,
         "2026-12-24": 829.0,
         "2026-12-25": 829.0,
-        "2026-12-26": 829.0
+        "2026-12-26": 829.0,
+        "2026-12-27": 829.0
       },
       "low_price": 779.0,
       "ph_ean": "8806099134358",
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "prev_price": 799.0,
       "prev_date": "2026-12-18",
       "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-26"
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "Xiaomi",
@@ -370,19 +375,20 @@
         "2026-12-23": 749.0,
         "2026-12-24": 749.0,
         "2026-12-25": 749.0,
-        "2026-12-26": 749.0
+        "2026-12-26": 749.0,
+        "2026-12-27": 749.0
       },
       "low_price": 749.0,
       "ph_ean": "6941948705043",
       "rating": 4.3,
-      "synced": "2026-12-26",
-      "levering": "Op voorraad. Nu besteld, maandag 28 december in huis",
-      "levering_check": "2026-12-26"
+      "synced": "2026-12-27",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "Philips",
       "name": "75PQS7801/12",
-      "price": 649.0,
+      "price": 799.99,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -441,20 +447,21 @@
         "2026-12-23": 798.0,
         "2026-12-24": 798.0,
         "2026-12-25": 799.99,
-        "2026-12-26": 649.0
+        "2026-12-26": 649.0,
+        "2026-12-27": 799.99
       },
       "low_price": 649.0,
       "ph_ean": "8718863051696",
-      "synced": "2026-12-26",
-      "prev_price": 799.99,
-      "prev_date": "2026-12-25",
-      "levering": "Uiterlijk 30 december in huis",
-      "levering_check": "2026-12-26"
+      "synced": "2026-12-27",
+      "prev_price": 649.0,
+      "prev_date": "2026-12-26",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "LG",
       "name": "75NU850B6LA",
-      "price": 679.0,
+      "price": 701.75,
       "score": 8.2,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 5,0 van 5",
@@ -510,16 +517,17 @@
         "2026-12-23": 689.85,
         "2026-12-24": 689.5,
         "2026-12-25": 700.25,
-        "2026-12-26": 679.0
+        "2026-12-26": 679.0,
+        "2026-12-27": 701.75
       },
       "low_price": 619.0,
       "ph_ean": "8806096703243",
-      "synced": "2026-12-26",
-      "prev_price": 700.25,
-      "prev_date": "2026-12-25",
+      "synced": "2026-12-27",
+      "prev_price": 679.0,
+      "prev_date": "2026-12-26",
       "rating": 5.0,
-      "levering": "Uiterlijk 30 december in huis",
-      "levering_check": "2026-12-26"
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "Hisense",
@@ -527,7 +535,7 @@
       "price": 899.0,
       "score": 8.1,
       "label": null,
-      "reviews": "bol-score 4,6 van 5",
+      "reviews": "bol-score 4,4 van 5",
       "oneliner": "Mini LED met native 144 Hz en subwoofer op 75 inch.",
       "specs": {
         "Paneel": "Hi-QLED Mini LED",
@@ -571,15 +579,15 @@
       },
       "low_price": 899.0,
       "ph_ean": "6942351433967",
-      "rating": 4.6,
-      "synced": "2026-12-26",
-      "levering": "Op voorraad. Nu besteld, maandag 28 december in huis",
-      "levering_check": "2026-12-26"
+      "rating": 4.4,
+      "synced": "2026-12-27",
+      "levering": "",
+      "levering_check": "2026-12-27"
     },
     {
       "brand": "Samsung",
       "name": "UE75U7090H",
-      "price": 629.0,
+      "price": 699.0,
       "score": 8.0,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -618,14 +626,17 @@
         "2026-12-23": 629.0,
         "2026-12-24": 629.0,
         "2026-12-25": 629.0,
-        "2026-12-26": 629.0
+        "2026-12-26": 629.0,
+        "2026-12-27": 699.0
       },
       "low_price": 629.0,
       "ph_ean": "8806099133924",
-      "levering": "Op voorraad. Nu besteld, maandag 28 december in huis",
-      "levering_check": "2026-12-26",
+      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
+      "levering_check": "2026-12-27",
       "rating": 4.6,
-      "synced": "2026-12-26"
+      "synced": "2026-12-27",
+      "prev_price": 629.0,
+      "prev_date": "2026-12-26"
     },
     {
       "brand": "LG",
@@ -689,15 +700,16 @@
         "2026-12-23": 739.0,
         "2026-12-24": 739.0,
         "2026-12-25": 739.0,
-        "2026-12-26": 739.0
+        "2026-12-26": 739.0,
+        "2026-12-27": 739.0
       },
       "low_price": 669.0,
       "ph_ean": "8806096716168",
-      "synced": "2026-12-26",
+      "synced": "2026-12-27",
       "prev_price": 749.0,
       "prev_date": "2026-12-02",
       "levering": "Uiterlijk 30 december in huis",
-      "levering_check": "2026-12-26"
+      "levering_check": "2026-12-27"
     }
   ],
   "guide": [
