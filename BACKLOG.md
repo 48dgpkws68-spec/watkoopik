@@ -776,3 +776,111 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-dekbed-200x220-onder-150-euro | slapen | dekbed 200x220 | De 10 beste dekbedden 200x220 onder 150 euro van 2026 | 🛌 (google_wacht)
 [x] beste-loopband-onder-200-euro | sport | loopband | De 10 beste loopbanden onder 200 euro van 2026 | 🏃 (google_wacht)
 [x] beste-spinningfiets-onder-500-euro | sport | spinningfiets | De 10 beste spinningfietsen onder 500 euro van 2026 | 🚴 (google_wacht)
+
+# Uit master 27 dec 2026
+[ ] beste-melkopschuimer | keuken | melkopschuimer | De 10 beste melkopschuimers van 2026 | 🥛
+[ ] beste-parasol | klussen | zweefparasol | De 10 beste parasols van 2026 | ⛱️
+[ ] beste-kussen-nekklachten | slapen | kussen nekklachten | De 10 beste kussens tegen nekklachten van 2026 | 😴
+[ ] beste-koffiemolen | keuken | koffiemolen | De 10 beste koffiemolens van 2026 | ☕
+[ ] beste-kledingstomer | huishouden | kledingstomer | De 10 beste kledingstomers van 2026 | 👕
+[ ] beste-zwembad | klussen | opzetzwembad | De 10 beste opzetzwembaden van 2026 | 🏊
+[ ] beste-traagschuimmatras | slapen | traagschuim matras | De 10 beste traagschuimmatrassen van 2026 | 🛏️
+[ ] beste-ontpluizer | huishouden | ontpluizer | De 10 beste ontpluizers van 2026 | 🧶
+[ ] beste-jacuzzi | klussen | opblaasbare jacuzzi | De 10 beste opblaasbare jacuzzi's van 2026 | 🛁
+[ ] beste-pocketveringmatras | slapen | pocketvering matras | De 10 beste pocketveringmatrassen van 2026 | 🛏️
+[ ] beste-e-reader-met-kleurenscherm | elektronica | kobo e-reader | De 10 beste Kobo e-readers van 2026 | 📖
+[ ] beste-airfryer-xxl | keuken | airfryer xxl | De 10 beste XXL-airfryers van 2026 | 🍟
+[ ] beste-dweilsysteem | huishouden | vloerwisser | De 10 beste vloerwissers van 2026 | 🧽
+[ ] beste-gasbarbecue | klussen | gasbarbecue | De 10 beste gasbarbecues van 2026 | 🔥
+[ ] beste-kindle | elektronica | kindle | De 10 beste Kindles van 2026 | 📖
+[ ] beste-airfryer-oven | keuken | airfryer oven | De 10 beste airfryer-ovens van 2026 | 🍟
+[ ] beste-elektrische-dweil | huishouden | elektrische dweil | De 10 beste elektrische dweilen van 2026 | 🧽
+[ ] beste-kamado | klussen | kamado | De 10 beste kamado's van 2026 | 🔥
+[ ] beste-dubbele-airfryer | keuken | dubbele airfryer | De 10 beste dubbele airfryers van 2026 | 🍟
+[ ] beste-pizzaoven | klussen | pizzaoven | De 10 beste pizzaovens van 2026 | 🍕
+[ ] beste-zomerdekbed | slapen | zomerdekbed | De 10 beste zomerdekbedden van 2026 | 🛏️
+[ ] beste-elektrische-step | auto | elektrische step | De 10 beste elektrische steps van 2026 | 🛴
+[ ] beste-bouwlamp | klussen | bouwlamp led | De 10 beste bouwlampen van 2026 | 💡
+[ ] beste-airfryer-met-kijkvenster | keuken | airfryer met kijkvenster | De 10 beste airfryers met kijkvenster van 2026 | 🍟
+[ ] beste-handstofzuiger | huishouden | handstofzuiger | De 10 beste handstofzuigers van 2026 | 🧹
+[ ] beste-eettafel | wonen | eettafel | De 10 beste eettafels van 2026 | 🍽️
+[ ] beste-vuurschaal | klussen | vuurschaal | De 10 beste vuurschalen van 2026 | 🔥
+[ ] beste-fatbike | auto | fatbike | De 10 beste fatbikes van 2026 | 🚲
+[ ] beste-accuschroefmachine | klussen | accuschroefmachine | De 10 beste accuschroefmachines van 2026 | 🔧
+[ ] beste-kinderwagen-3-in-1 | kind | kinderwagen 3 in 1 | De 10 beste 3-in-1 kinderwagens van 2026 | 👶
+[ ] beste-friteuse | keuken | friteuse | De 10 beste friteuses van 2026 | 🍟
+[ ] beste-accu-grasmaaier | klussen | accu grasmaaier | De 10 beste accu-grasmaaiers van 2026 | 🌱
+[ ] beste-bakfiets | auto | bakfiets | De 10 beste bakfietsen van 2026 | 🚲
+[ ] beste-klopboormachine | klussen | klopboormachine | De 10 beste klopboormachines van 2026 | 🔨
+[ ] beste-buggy | kind | buggy | De 10 beste buggy's van 2026 | 👶
+[ ] beste-kettingzaag | klussen | kettingzaag | De 10 beste kettingzagen van 2026 | 🪚
+[ ] beste-racefiets | auto | racefiets | De 10 beste racefietsen van 2026 | 🚴
+[ ] beste-boorhamer | klussen | boorhamer | De 10 beste boorhamers van 2026 | 🔨
+[ ] beste-wandelwagen | kind | wandelwagen | De 10 beste wandelwagens van 2026 | 👶
+[ ] beste-multicooker | keuken | multicooker | De 10 beste multicookers van 2026 | 🍲
+[ ] beste-grasmaaier-onder-200-euro | klussen | grasmaaier goedkoop | De 10 beste grasmaaiers onder 200 euro van 2026 | 🌱
+[ ] beste-mountainbike | auto | mountainbike | De 10 beste mountainbikes van 2026 | 🚵
+[ ] beste-slagschroevendraaier | klussen | slagschroevendraaier | De 10 beste slagschroevendraaiers van 2026 | 🔧
+[ ] beste-duowagen | kind | duo kinderwagen | De 10 beste duowagens van 2026 | 👶
+[ ] beste-snelkookpan | keuken | snelkookpan | De 10 beste snelkookpannen van 2026 | 🍲
+[ ] beste-ramenrobot | huishouden | ramen robot | De 10 beste ramenrobots van 2026 | 🪟
+[ ] beste-verticuteermachine | klussen | verticuteermachine | De 10 beste verticuteermachines van 2026 | 🌱
+[ ] beste-kinderfiets | auto | kinderfiets | De 10 beste kinderfietsen van 2026 | 🚲
+[ ] beste-decoupeerzaag | klussen | decoupeerzaag | De 10 beste decoupeerzagen van 2026 | 🪚
+[ ] beste-kookmachine | keuken | kookmachine | De 10 beste kookmachines van 2026 | 🍲
+[ ] beste-grastrimmer | klussen | grastrimmer | De 10 beste grastrimmers van 2026 | 🌿
+[ ] beste-fietsslot | auto | fietsslot | De 10 beste fietssloten van 2026 | 🔒
+[ ] beste-cirkelzaag | klussen | cirkelzaag | De 10 beste cirkelzagen van 2026 | 🪚
+[ ] beste-autostoel-isofix | kind | isofix autostoel | De 10 beste isofix-autostoelen van 2026 | 🚗
+[ ] beste-ultrasoon-reiniger | huishouden | ultrasoon reiniger | De 10 beste ultrasoon reinigers van 2026 | 💎
+[ ] beste-tuinslang | klussen | tuinslang | De 10 beste tuinslangen van 2026 | 💧
+[ ] beste-afkortzaag | klussen | afkortzaag | De 10 beste afkortzagen van 2026 | 🪚
+[ ] beste-babyautostoel | kind | maxi cosi | De 10 beste babyautostoelen van 2026 | 🚗
+[ ] beste-koekenpan | keuken | koekenpan | De 10 beste koekenpannen van 2026 | 🍳
+[ ] beste-droogmolen | huishouden | droogmolen | De 10 beste droogmolens van 2026 | 🧺
+[ ] beste-tuinhuis | klussen | tuinhuis | De 10 beste tuinhuizen van 2026 | 🏡
+[ ] beste-torenventilator | wonen | torenventilator | De 10 beste torenventilatoren van 2026 | 💨
+[ ] beste-oordoppen-slapen | slapen | oordoppen slapen | De 10 beste slaapoordoppen van 2026 | 😴
+[ ] beste-fietscomputer | auto | fietscomputer | De 10 beste fietscomputers van 2026 | 🚴
+[ ] beste-haakse-slijper | klussen | haakse slijper | De 10 beste haakse slijpers van 2026 | ⚙️
+[ ] beste-babybox | kind | babybox | De 10 beste boxen van 2026 | 👶
+[ ] beste-fotoprinter | foto | fotoprinter | De 10 beste fotoprinters van 2026 | 🖨️
+[ ] beste-streaming-microfoon | audio | usb microfoon | De 10 beste USB-microfoons van 2026 | 🎙️
+[ ] beste-wokpan | keuken | wokpan | De 10 beste wokpannen van 2026 | 🥘
+[ ] beste-kas | klussen | tuinkas | De 10 beste tuinkassen van 2026 | 🌱
+[ ] beste-plafondventilator | wonen | plafondventilator | De 10 beste plafondventilatoren van 2026 | 💨
+[ ] beste-white-noise-machine | slapen | white noise machine | De 10 beste white noise machines van 2026 | 🔊
+[ ] beste-fietshelm | auto | fietshelm | De 10 beste fietshelmen van 2026 | ⛑️
+[ ] beste-spiegelreflexcamera | foto | spiegelreflexcamera | De 10 beste spiegelreflexcamera's van 2026 | 📷
+[ ] beste-noise-cancelling-koptelefoon | audio | noise cancelling koptelefoon | De 10 beste noise cancelling koptelefoons van 2026 | 🎧
+[ ] beste-braadpan | keuken | gietijzeren braadpan | De 10 beste braadpannen van 2026 | 🍲
+[ ] beste-trapladder | huishouden | trapladder | De 10 beste trapladders van 2026 | 🪜
+[ ] beste-skateboard | sport | skateboard | De 10 beste skateboards van 2026 | 🛹
+[ ] beste-haardroger-met-diffuser | verzorging | fohn met diffuser | De 10 beste föhns met diffuser van 2026 | 💨
+[ ] beste-hottub | klussen | hottub | De 10 beste hottubs van 2026 | 🛁
+[ ] beste-statiefventilator | wonen | statiefventilator | De 10 beste statiefventilatoren van 2026 | 💨
+[ ] beste-anti-snurk | slapen | anti snurk | De 10 beste antisnurkproducten van 2026 | 😴
+[ ] beste-fietstas | auto | fietstas | De 10 beste fietstassen van 2026 | 👜
+[ ] beste-multitool-oscillerend | klussen | multitool oscillerend | De 10 beste oscillerende multitools van 2026 | 🔧
+[ ] beste-co-sleeper | kind | co sleeper | De 10 beste co-sleepers van 2026 | 🛏️
+[ ] beste-systeemcamera | foto | systeemcamera | De 10 beste systeemcamera's van 2026 | 📷
+[ ] beste-oordopjes-sport | audio | sport oordopjes draadloos | De 10 beste sportoordopjes van 2026 | 🎧
+[ ] beste-messenset | keuken | messenset | De 10 beste messensets van 2026 | 🔪
+[ ] beste-huishoudtrap | huishouden | huishoudtrap | De 10 beste huishoudtrappen van 2026 | 🪜
+[ ] beste-inline-skates | sport | inline skates | De 10 beste inline skates van 2026 | ⛸️
+[ ] beste-voetmassage-apparaat | gezondheid | voetmassage apparaat | De 10 beste voetmassage-apparaten van 2026 | 🦶
+[ ] beste-aircooler | wonen | aircooler | De 10 beste aircoolers van 2026 | ❄️
+[ ] beste-zijslaapkussen | slapen | zijslaapkussen | De 10 beste zijslaapkussens van 2026 | 😴
+[ ] beste-heggenschaar-accu | klussen | accu heggenschaar | De 10 beste accu-heggenscharen van 2026 | ✂️
+[ ] beste-reciprozaag | klussen | reciprozaag | De 10 beste reciprozagen van 2026 | 🪚
+[ ] beste-wieg | kind | wieg | De 10 beste wiegen van 2026 | 🛏️
+[ ] beste-compactcamera | foto | compactcamera | De 10 beste compactcamera's van 2026 | 📷
+[ ] beste-airpods | audio | airpods | De 10 beste AirPods van 2026 | 🎧
+[ ] beste-koksmes | keuken | koksmes | De 10 beste koksmessen van 2026 | 🔪
+[ ] beste-waterontharder | huishouden | waterontharder | De 10 beste waterontharders van 2026 | 💧
+
+# ChatGPT-spoor ochtend 27 dec 2026: seizoenswissel, slapen maat+bedrag
+[x] beste-matras-200x200-onder-600-euro | slapen | matras 200x200 | De 10 beste matrassen 200x200 onder 600 euro van 2026 | 🛏️ (google_wacht)
+[x] beste-boxspring-200x200-onder-1000-euro | slapen | boxspring 200x200 | De 10 beste boxsprings 200x200 onder 1000 euro van 2026 | 🛏️ (google_wacht)
+[x] beste-dekbed-200x200-onder-100-euro | slapen | dekbed 200x200 | De 10 beste dekbedden 200x200 onder 100 euro van 2026 | 🛌 (google_wacht)
+[x] beste-topper-160x200-onder-200-euro | slapen | topper 160x200 | De 10 beste toppers 160x200 onder 200 euro van 2026 | 🛏️ (google_wacht)

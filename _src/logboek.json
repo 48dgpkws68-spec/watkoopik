@@ -193,7 +193,7 @@
  },
  "beste-tv-65-inch": {
   "start": "2026-10-16",
-  "n": 10,
+  "n": 9,
   "events": [
    {
     "d": "2026-10-24",
@@ -379,15 +379,15 @@
     "paar": true,
     "waarom": "niet meer leverbaar bij bol",
     "bron": "data"
+   },
+   {
+    "d": "2026-12-27",
+    "t": "weg",
+    "uit": "LG G6 OLED65G64LW"
    }
   ],
-  "_tot": "8414dbc58713a0af0c8b593c86fac0124a082be2",
+  "_tot": "fc835199a51156a41f8f425bda13706b405c8dfe",
   "_ps": [
-   {
-    "brand": "LG",
-    "name": "G6 OLED65G64LW",
-    "ean": "8806096686072"
-   },
    {
     "brand": "Samsung",
     "name": "QE65S95H",
@@ -615,7 +615,7 @@
  },
  "beste-tv-onder-500-euro": {
   "start": "2026-10-20",
-  "n": 9,
+  "n": 7,
   "events": [
    {
     "d": "2026-10-24",
@@ -838,20 +838,20 @@
     "paar": true,
     "waarom": "niet meer leverbaar bij bol",
     "bron": "data"
+   },
+   {
+    "d": "2026-12-27",
+    "t": "weg",
+    "uit": "CHiQ U55QST"
+   },
+   {
+    "d": "2026-12-27",
+    "t": "weg",
+    "uit": "CHiQ M55QN9G"
    }
   ],
-  "_tot": "8414dbc58713a0af0c8b593c86fac0124a082be2",
+  "_tot": "fc835199a51156a41f8f425bda13706b405c8dfe",
   "_ps": [
-   {
-    "brand": "CHiQ",
-    "name": "U55QST",
-    "ean": "8592344206115"
-   },
-   {
-    "brand": "CHiQ",
-    "name": "M55QN9G",
-    "ean": "8592344205507"
-   },
    {
     "brand": "Samsung",
     "name": "UE55U7090H",
@@ -1047,7 +1047,7 @@
  },
  "beste-tv-ambilight": {
   "start": "2026-11-05",
-  "n": 10,
+  "n": 9,
   "events": [
    {
     "d": "2026-11-09",
@@ -1124,24 +1124,24 @@
     "paar": true,
     "waarom": "niet meer leverbaar bij bol",
     "bron": "data"
+   },
+   {
+    "d": "2026-12-27",
+    "t": "weg",
+    "uit": "Philips 55OLED761"
    }
   ],
-  "_tot": "8414dbc58713a0af0c8b593c86fac0124a082be2",
+  "_tot": "fc835199a51156a41f8f425bda13706b405c8dfe",
   "_ps": [
    {
     "brand": "Philips",
-    "name": "55OLED761",
-    "ean": "8718863052037"
+    "name": "55OLED911",
+    "ean": "8718863052075"
    },
    {
     "brand": "Philips",
     "name": "55PQS8601/12",
     "ean": "8718863052761"
-   },
-   {
-    "brand": "Philips",
-    "name": "55OLED911",
-    "ean": "8718863052075"
    },
    {
     "brand": "Philips",
