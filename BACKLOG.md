@@ -888,3 +888,9 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-boxspring-200x200-onder-1000-euro | slapen | boxspring 200x200 | De 10 beste boxsprings 200x200 onder 1000 euro van 2026 | 🛏️ (google_wacht)
 [x] beste-dekbed-200x200-onder-100-euro | slapen | dekbed 200x200 | De 10 beste dekbedden 200x200 onder 100 euro van 2026 | 🛌 (google_wacht)
 [x] beste-topper-160x200-onder-200-euro | slapen | topper 160x200 | De 10 beste toppers 160x200 onder 200 euro van 2026 | 🛏️ (google_wacht)
+
+# ChatGPT-spoor ochtend 27 dec 2026: goede voornemens en slapen, bedrag in titel
+[x] beste-spinningfiets-onder-200-euro | sport | spinningfiets | De 10 beste spinningfietsen onder 200 euro van 2026 | 🚴 (google_wacht)
+[x] beste-sporthorloge-onder-150-euro | sport | sporthorloge | De 10 beste sporthorloges onder 150 euro van 2026 | ⌚ (google_wacht)
+[x] beste-hometrainer-onder-100-euro | sport | hometrainer | De 10 beste hometrainers onder 100 euro van 2026 | 🚲 (google_wacht)
+[x] beste-dekbed-1-persoons-onder-50-euro | slapen | dekbed 1 persoons | De 10 beste 1-persoons dekbedden onder 50 euro van 2026 | 🛏️ (google_wacht)
