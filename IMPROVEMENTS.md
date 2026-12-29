@@ -915,3 +915,11 @@ Elke avond kiest de verbeterronde 1 tot 3 verbeteringen op basis van Umami, Sear
 - Social: niet gecontroleerd deze ronde.
 - Idee voor later: Ayla Royal nr. 1 ook wisselen in boxspring-200x200, -onder-500, -140x200-onder-500, -90x200-onder-400, -200x200-onder-1000; Reviewclaims 89 nalopen (claim_check).
 - Voor Nick: niets.
+
+## 2026-12-29 (avond, verbeterronde)
+- Signalen: Umami en Search Console niet opgehaald (lokaal gewerkt, geen browser); bol-cijfers: niet automatisch beschikbaar.
+- Signalen: voorraad --nu 21:12; in voorrangsgidsen nr. 1 kapot in tv-43-inch, gaming-tv-onder-500, tv-55-onder-600, tv-55-onder-750 (Hisense E7S PRO) en laptop-onder-800 (HP 255R 512 GB). Build OK (630 gidsen), linkcontrole OK, Prijsgrens 61, Reviewclaims 95.
+- Gedaan: tv-43-inch + gaming-tv-onder-500: Hisense 43E79S PRO (zelfde model, 444) op 1; laptop-onder-800: HP 255R G10 Ryzen 7 1 TB (769) op 1; tv-55-onder-600: CHiQ M55QN9G naar 1, Sharp 55JP7265E prijs-kwaliteit; tv-55-onder-750: Xiaomi S Pro Mini LED naar 1. Verdict, FAQ, wissels mee; kies_prijs --fix 18. Verwacht: werkende koopknop op 1 in januari-uitverkoop.
+- Social: niet gecontroleerd deze ronde.
+- Idee voor later: nr. 2/3 kapot in hometrainer (Turner), crosstrainer-onder-400 (Fox 6.5), mini-led-tv, dekbed-200x220; Prijsgrens 61 en Reviewclaims 95 nalopen.
+- Voor Nick: niets.
