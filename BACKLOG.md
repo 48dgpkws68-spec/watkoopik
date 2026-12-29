@@ -900,3 +900,9 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-kettlebell-onder-50-euro | sport | kettlebell | Beste kettlebell onder 50 euro 2026 | 🏋️ (google_wacht)
 [x] beste-topper-90x200-onder-100-euro | slapen | topper 90x200 | Beste topper 90x200 onder 100 euro 2026 | 🛏️ (google_wacht)
 [x] beste-matras-80x200-onder-200-euro | slapen | matras 80x200 | Beste matras 80x200 onder 200 euro 2026 | 🛏️ (google_wacht)
+
+# ChatGPT-spoor 29 dec 2026: goede voornemens + winter, bedrag in titel (seizoenswissel)
+[x] beste-fitnessbank-onder-300-euro | sport | fitnessbank | De 10 beste fitnessbanken onder 300 euro van 2026 | 🏋️ (google_wacht)
+[x] beste-yogamat-onder-30-euro | sport | yogamat | De 10 beste yogamatten onder 30 euro van 2026 | 🧘 (google_wacht)
+[x] beste-crosstrainer-onder-1000-euro | sport | crosstrainer | De 10 beste crosstrainers onder 1000 euro van 2026 | 🏃 (google_wacht)
+[x] beste-elektrische-deken-onder-100-euro | slapen | elektrische deken | De 10 beste elektrische dekens onder 100 euro van 2026 | 🔥 (google_wacht)
