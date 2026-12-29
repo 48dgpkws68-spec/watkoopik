@@ -2353,8 +2353,17 @@
  "beste-boxspring": {
   "start": "2026-10-21",
   "n": 10,
-  "events": [],
-  "_tot": "def3c88f2615993bbf80945eff7d1f542e8a9abc",
+  "events": [
+   {
+    "d": "2026-12-29",
+    "t": "vervangen",
+    "uit": "Ayla Matrassen Ayla Royal 160x200 compleet",
+    "in": "Beddenbriljant Boxspring Bravo 160x200 Zwart Bonellvering",
+    "plek": 2,
+    "paar": true
+   }
+  ],
+  "_tot": "0881d01921e6b44d55aec36f46f37f3ab2cf6af9",
   "_ps": [
    {
     "brand": "Anno 1588",
@@ -2362,9 +2371,9 @@
     "ean": "8719992840205"
    },
    {
-    "brand": "Ayla Matrassen",
-    "name": "Ayla Royal 160x200 compleet",
-    "ean": "8721352386209"
+    "brand": "Beddenbriljant",
+    "name": "Boxspring Bravo 160x200 Zwart Bonellvering",
+    "ean": "7434015353388"
    },
    {
     "brand": "Anno 1588",
