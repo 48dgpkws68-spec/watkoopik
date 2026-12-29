@@ -61,19 +61,20 @@
       "ph": {
         "2026-12-25": 299.0,
         "2026-12-26": 299.0,
-        "2026-12-27": 299.0
+        "2026-12-27": 299.0,
+        "2026-12-29": 299.0
       },
       "low_price": 299.0,
       "ph_ean": "8806095108827",
-      "levering": "Uiterlijk 30 december in huis",
-      "levering_check": "2026-12-27",
+      "levering": "Uiterlijk 31 december in huis",
+      "levering_check": "2026-12-29",
       "rating": 4.4,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29"
     },
     {
       "brand": "Dyson",
       "name": "V8 Cyclone",
-      "price": 299.0,
+      "price": 399.0,
       "score": 9.1,
       "label": "Beste premium",
       "reviews": "bol-score 4,3 van 5",
@@ -103,19 +104,22 @@
       "ph": {
         "2026-12-25": 299.0,
         "2026-12-26": 299.0,
-        "2026-12-27": 299.0
+        "2026-12-27": 299.0,
+        "2026-12-29": 399.0
       },
       "low_price": 299.0,
       "ph_ean": "5025155136195",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-27",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-29",
       "rating": 4.3,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29",
+      "prev_price": 299.0,
+      "prev_date": "2026-12-27"
     },
     {
       "brand": "Bosch",
       "name": "Unlimited 7 BBS711W",
-      "price": 230.0,
+      "price": 239.0,
       "score": 9.0,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,4 van 5",
@@ -145,21 +149,22 @@
       "ph": {
         "2026-12-25": 235.0,
         "2026-12-26": 230.0,
-        "2026-12-27": 230.0
+        "2026-12-27": 230.0,
+        "2026-12-29": 239.0
       },
       "low_price": 230.0,
       "ph_ean": "4242005306657",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27",
+      "levering_check": "2026-12-29",
       "rating": 4.4,
-      "synced": "2026-12-27",
-      "prev_price": 235.0,
-      "prev_date": "2026-12-25"
+      "synced": "2026-12-29",
+      "prev_price": 230.0,
+      "prev_date": "2026-12-27"
     },
     {
       "brand": "Philips",
       "name": "PowerUp 50",
-      "price": 289.99,
+      "price": 288.0,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -189,16 +194,17 @@
       "ph": {
         "2026-12-25": 274.0,
         "2026-12-26": 274.0,
-        "2026-12-27": 289.99
+        "2026-12-27": 289.99,
+        "2026-12-29": 288.0
       },
       "low_price": 274.0,
       "ph_ean": "8720389081026",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27",
+      "levering_check": "2026-12-29",
       "rating": 4.3,
-      "synced": "2026-12-27",
-      "prev_price": 274.0,
-      "prev_date": "2026-12-26"
+      "synced": "2026-12-29",
+      "prev_price": 289.99,
+      "prev_date": "2026-12-27"
     },
     {
       "brand": "Tineco",
@@ -233,13 +239,14 @@
       "ph": {
         "2026-12-25": 259.0,
         "2026-12-26": 259.0,
-        "2026-12-27": 259.0
+        "2026-12-27": 259.0,
+        "2026-12-29": 259.0
       },
       "low_price": 259.0,
       "ph_ean": "6932485006809",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-27",
-      "synced": "2026-12-27"
+      "levering": "Op voorraad. Voor 16:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-29",
+      "synced": "2026-12-29"
     },
     {
       "brand": "Samsung",
@@ -278,9 +285,9 @@
       "low_price": 230.0,
       "ph_ean": "8806095112220",
       "levering": "",
-      "levering_check": "2026-12-27",
+      "levering_check": "2026-12-29",
       "rating": 4.7,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29"
     },
     {
       "brand": "Rowenta",
@@ -315,14 +322,15 @@
       "ph": {
         "2026-12-25": 259.95,
         "2026-12-26": 259.95,
-        "2026-12-27": 259.95
+        "2026-12-27": 259.95,
+        "2026-12-29": 259.95
       },
       "low_price": 259.95,
       "ph_ean": "3221616004573",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27",
+      "levering_check": "2026-12-29",
       "rating": 3.9,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29"
     },
     {
       "brand": "Dyson",
@@ -357,19 +365,20 @@
       "ph": {
         "2026-12-25": 219.0,
         "2026-12-26": 219.0,
-        "2026-12-27": 219.0
+        "2026-12-27": 219.0,
+        "2026-12-29": 219.0
       },
       "low_price": 219.0,
       "ph_ean": "5025155141151",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27",
+      "levering_check": "2026-12-29",
       "rating": 4.3,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29"
     },
     {
       "brand": "Tineco",
       "name": "Pure One Station 5",
-      "price": 303.79,
+      "price": 309.87,
       "score": 8.4,
       "label": null,
       "reviews": "",
@@ -399,15 +408,16 @@
       "ph": {
         "2026-12-25": 274.72,
         "2026-12-26": 303.79,
-        "2026-12-27": 303.79
+        "2026-12-27": 303.79,
+        "2026-12-29": 309.87
       },
       "low_price": 274.72,
       "ph_ean": "6974950109639",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27",
-      "synced": "2026-12-27",
-      "prev_price": 274.72,
-      "prev_date": "2026-12-25"
+      "levering_check": "2026-12-29",
+      "synced": "2026-12-29",
+      "prev_price": 303.79,
+      "prev_date": "2026-12-27"
     },
     {
       "brand": "Rowenta",
@@ -442,14 +452,15 @@
       "ph": {
         "2026-12-25": 249.99,
         "2026-12-26": 249.99,
-        "2026-12-27": 249.99
+        "2026-12-27": 249.99,
+        "2026-12-29": 249.99
       },
       "low_price": 249.99,
       "ph_ean": "3221616182028",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27",
+      "levering_check": "2026-12-29",
       "rating": 4.0,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29"
     }
   ],
   "guide": [

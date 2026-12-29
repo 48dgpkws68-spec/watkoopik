@@ -50,7 +50,7 @@
       "rating": 5.0,
       "ph_ean": "0753759313715",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27",
+      "levering_check": "2026-12-29",
       "bol_title": "Garmin Forerunner 265 - Sporthorloge met GPS - Geschikt voor hardlopen - 46 mm – Zwart",
       "url": "https://www.bol.com/nl/nl/p/garmin-forerunner-265-sporthorloge-zwart/9300000147904112/",
       "image": "https://media.s-bol.com/y3xQKq8nzvBg/VmXxrOM/550x728.jpg",
@@ -60,10 +60,11 @@
         "2026-12-24": 310.0,
         "2026-12-25": 310.0,
         "2026-12-26": 310.0,
-        "2026-12-27": 337.95
+        "2026-12-27": 337.95,
+        "2026-12-29": 337.95
       },
       "low_price": 310.0,
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 310.0,
       "prev_date": "2026-12-26"
     },
@@ -125,11 +126,11 @@
         "2026-12-27": 719.0
       },
       "low_price": 719.0,
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 768.62,
       "prev_date": "2026-12-23",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, donderdag in huis",
-      "levering_check": "2026-12-27"
+      "levering": "",
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "COROS",
@@ -161,10 +162,8 @@
       "bol_title": "COROS Sporthorloge - Pace 4 - Silicone - Black - 43mm",
       "url": "https://www.bol.com/nl/nl/p/coros-sporthorloge-pace-4-silicone-black/9300000250504564/",
       "image": "https://media.s-bol.com/6QMOqGPkwJ89/3lDyxxx/550x733.jpg",
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "ph": {
-        "2026-10-28": 269.0,
-        "2026-10-29": 269.0,
         "2026-10-30": 269.0,
         "2026-10-31": 269.0,
         "2026-11-01": 269.0,
@@ -221,13 +220,14 @@
         "2026-12-24": 269.0,
         "2026-12-25": 269.0,
         "2026-12-26": 269.0,
-        "2026-12-27": 269.0
+        "2026-12-27": 269.0,
+        "2026-12-29": 269.0
       },
       "low_price": 269.0,
       "ph_ean": "0810005785013",
       "rating": 5.0,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, donderdag in huis",
-      "levering_check": "2026-12-27"
+      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Garmin",
@@ -292,14 +292,15 @@
         "2026-12-24": 173.5,
         "2026-12-25": 173.5,
         "2026-12-26": 173.5,
-        "2026-12-27": 179.95
+        "2026-12-27": 179.95,
+        "2026-12-29": 179.95
       },
       "low_price": 173.5,
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 173.5,
       "prev_date": "2026-12-26",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27"
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Garmin",
@@ -331,10 +332,8 @@
       "bol_title": "Garmin Venu 4 - Multisport smartwach - 41 mm - AMOLED - Slate Grijs/Zwart",
       "url": "https://www.bol.com/nl/nl/p/garmin-venu-4-multisport-smartwach-41-mm-amoled-slate-grijs-zwart/9300000240775275/",
       "image": "https://media.s-bol.com/7ZyBRP2yo8oO/Bg9JnRo/522x840.jpg",
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "ph": {
-        "2026-10-28": 429.99,
-        "2026-10-29": 429.99,
         "2026-10-30": 429.95,
         "2026-10-31": 429.0,
         "2026-11-01": 429.0,
@@ -391,7 +390,8 @@
         "2026-12-24": 379.0,
         "2026-12-25": 379.0,
         "2026-12-26": 379.0,
-        "2026-12-27": 379.0
+        "2026-12-27": 379.0,
+        "2026-12-29": 379.0
       },
       "low_price": 379.0,
       "prev_price": 380.35,
@@ -399,12 +399,12 @@
       "ph_ean": "0753759342869",
       "rating": 4.7,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27"
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Polar",
       "name": "Vantage M3",
-      "price": 315.95,
+      "price": 316.0,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 4,2 van 5",
@@ -431,10 +431,8 @@
       "bol_title": "Polar Vantage M3 Multisport Smartwatch - Greige/goud - S en M/L",
       "url": "https://www.bol.com/nl/nl/p/polar-vantage-m3-multisport-smartwatch-greige-goud-s-en-m-l/9300000189591659/",
       "image": "https://media.s-bol.com/Nogq4OM9mM6K/DkW7Y8A/550x791.jpg",
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "ph": {
-        "2026-10-28": 315.95,
-        "2026-10-29": 315.95,
         "2026-10-30": 315.95,
         "2026-10-31": 315.95,
         "2026-11-01": 315.95,
@@ -491,20 +489,21 @@
         "2026-12-24": 279.0,
         "2026-12-25": 279.0,
         "2026-12-26": 279.0,
-        "2026-12-27": 315.95
+        "2026-12-27": 315.95,
+        "2026-12-29": 316.0
       },
       "low_price": 279.0,
-      "prev_price": 279.0,
-      "prev_date": "2026-12-26",
+      "prev_price": 315.95,
+      "prev_date": "2026-12-27",
       "ph_ean": "0725882066752",
       "rating": 4.2,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27"
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Garmin",
       "name": "Vivoactive 5",
-      "price": 169.99,
+      "price": 179.99,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -531,10 +530,8 @@
       "bol_title": "Garmin Vivoactive 5 - Sporthorloge - AMOLED-Scherm - Zwart",
       "url": "https://www.bol.com/nl/nl/p/garmin-vivoactive-5-music-smartwatch-sporthorloge-amoled-scherm-11-dagen-batterij-sportapps-30-meditatie-garmin-pay-slaapcoaching-zwart/9300000160618623/",
       "image": "https://media.s-bol.com/D2ngRN8zRpjB/Y1A270/550x745.jpg",
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "ph": {
-        "2026-10-28": 203.95,
-        "2026-10-29": 203.95,
         "2026-10-30": 203.95,
         "2026-10-31": 203.95,
         "2026-11-01": 203.95,
@@ -591,15 +588,16 @@
         "2026-12-24": 169.0,
         "2026-12-25": 169.99,
         "2026-12-26": 169.99,
-        "2026-12-27": 169.99
+        "2026-12-27": 169.99,
+        "2026-12-29": 179.99
       },
       "low_price": 169.0,
-      "prev_price": 169.0,
-      "prev_date": "2026-12-24",
+      "prev_price": 169.99,
+      "prev_date": "2026-12-27",
       "ph_ean": "0753759324902",
       "rating": 4.5,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27"
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Polar",
@@ -679,16 +677,17 @@
         "2026-12-24": 169.0,
         "2026-12-25": 169.0,
         "2026-12-26": 169.0,
-        "2026-12-27": 169.0
+        "2026-12-27": 169.0,
+        "2026-12-29": 169.0
       },
       "low_price": 155.9,
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 161.99,
       "prev_date": "2026-12-22",
       "ph_ean": "0725882060453",
       "rating": 4.1,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27"
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Garmin",
@@ -720,10 +719,8 @@
       "bol_title": "Garmin Forerunner 55 - Sporthorloge met GPS Tracker - Geschikt voor Hardlopen - 42mm - Zwart",
       "url": "https://www.bol.com/nl/nl/p/garmin-forerunner-55-hardloophorloge-sporthorloge-met-gps-tracker-geschikt-voor-hardlopen-train-met-garmin-coach-zwart/9300000033849261/",
       "image": "https://media.s-bol.com/xjQwOBXvg7pl/6mxB6l/550x679.jpg",
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "ph": {
-        "2026-10-28": 158.0,
-        "2026-10-29": 158.0,
         "2026-10-30": 158.0,
         "2026-10-31": 158.0,
         "2026-11-01": 159.99,
@@ -780,7 +777,8 @@
         "2026-12-24": 134.0,
         "2026-12-25": 134.0,
         "2026-12-26": 134.0,
-        "2026-12-27": 137.95
+        "2026-12-27": 137.95,
+        "2026-12-29": 137.95
       },
       "low_price": 134.0,
       "prev_price": 134.0,
@@ -788,12 +786,12 @@
       "ph_ean": "0753759279639",
       "rating": 4.6,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27"
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Polar",
       "name": "Ignite 3",
-      "price": 174.3,
+      "price": 177.9,
       "score": 8.0,
       "label": null,
       "reviews": "bol-score 4,2 van 5",
@@ -828,16 +826,17 @@
         "2026-12-24": 169.0,
         "2026-12-25": 174.59,
         "2026-12-26": 174.59,
-        "2026-12-27": 174.3
+        "2026-12-27": 174.3,
+        "2026-12-29": 177.9
       },
       "low_price": 168.83,
       "ph_ean": "0725882062488",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27",
+      "levering_check": "2026-12-29",
       "rating": 4.2,
-      "synced": "2026-12-27",
-      "prev_price": 174.59,
-      "prev_date": "2026-12-26"
+      "synced": "2026-12-29",
+      "prev_price": 174.3,
+      "prev_date": "2026-12-27"
     }
   ],
   "guide": [

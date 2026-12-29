@@ -84,7 +84,7 @@
     {
       "brand": "Xiaomi",
       "name": "G20 Lite",
-      "price": 84.99,
+      "price": 95.69,
       "score": 8.9,
       "label": "Beste keuze",
       "reviews": "bol-score 4,0 van 5",
@@ -122,14 +122,17 @@
         "2026-12-24": 84.99,
         "2026-12-25": 84.99,
         "2026-12-26": 84.99,
-        "2026-12-27": 84.99
+        "2026-12-27": 84.99,
+        "2026-12-29": 95.69
       },
       "low_price": 84.99,
       "ph_ean": "6941812771921",
-      "levering": "Uiterlijk 4 januari in huis",
-      "levering_check": "2026-12-27",
+      "levering": "Uiterlijk 8 januari in huis",
+      "levering_check": "2026-12-29",
       "rating": 4.0,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29",
+      "prev_price": 84.99,
+      "prev_date": "2026-12-27"
     },
     {
       "brand": "Rowenta",
@@ -172,14 +175,15 @@
         "2026-12-24": 99.99,
         "2026-12-25": 99.99,
         "2026-12-26": 94.99,
-        "2026-12-27": 94.99
+        "2026-12-27": 94.99,
+        "2026-12-29": 94.99
       },
       "low_price": 94.99,
       "ph_ean": "3221614001819",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27",
+      "levering_check": "2026-12-29",
       "rating": 4.0,
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 99.99,
       "prev_date": "2026-12-25"
     },
@@ -224,19 +228,20 @@
         "2026-12-24": 74.99,
         "2026-12-25": 74.99,
         "2026-12-26": 74.99,
-        "2026-12-27": 74.99
+        "2026-12-27": 74.99,
+        "2026-12-29": 74.99
       },
       "low_price": 74.99,
       "ph_ean": "6955543381489",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27",
+      "levering_check": "2026-12-29",
       "rating": 4.7,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29"
     },
     {
       "brand": "Princess",
       "name": "Dynamic Storm",
-      "price": 99.99,
+      "price": 99.62,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -274,21 +279,22 @@
         "2026-12-24": 89.99,
         "2026-12-25": 99.99,
         "2026-12-26": 99.99,
-        "2026-12-27": 99.99
+        "2026-12-27": 99.99,
+        "2026-12-29": 99.62
       },
       "low_price": 89.99,
       "ph_ean": "8712836981461",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27",
+      "levering_check": "2026-12-29",
       "rating": 4.3,
-      "synced": "2026-12-27",
-      "prev_price": 89.99,
-      "prev_date": "2026-12-24"
+      "synced": "2026-12-29",
+      "prev_price": 99.99,
+      "prev_date": "2026-12-27"
     },
     {
       "brand": "Black+Decker",
       "name": "BXVMS600E",
-      "price": 62.8,
+      "price": 62.5,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -326,16 +332,17 @@
         "2026-12-24": 53.47,
         "2026-12-25": 53.47,
         "2026-12-26": 53.47,
-        "2026-12-27": 62.8
+        "2026-12-27": 62.8,
+        "2026-12-29": 62.5
       },
       "low_price": 52.99,
       "ph_ean": "8432406480032",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27",
+      "levering_check": "2026-12-29",
       "rating": 4.6,
-      "synced": "2026-12-27",
-      "prev_price": 53.47,
-      "prev_date": "2026-12-26"
+      "synced": "2026-12-29",
+      "prev_price": 62.8,
+      "prev_date": "2026-12-27"
     },
     {
       "brand": "VACTechPro",
@@ -378,14 +385,15 @@
         "2026-12-24": 64.99,
         "2026-12-25": 64.99,
         "2026-12-26": 64.99,
-        "2026-12-27": 64.99
+        "2026-12-27": 64.99,
+        "2026-12-29": 64.99
       },
       "low_price": 64.99,
       "ph_ean": "6955543367810",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27",
+      "levering_check": "2026-12-29",
       "rating": 4.6,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29"
     },
     {
       "brand": "Princess",
@@ -428,19 +436,20 @@
         "2026-12-24": 89.99,
         "2026-12-25": 89.99,
         "2026-12-26": 89.99,
-        "2026-12-27": 89.99
+        "2026-12-27": 89.99,
+        "2026-12-29": 89.99
       },
       "low_price": 89.99,
       "ph_ean": "8712836981485",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27",
+      "levering_check": "2026-12-29",
       "rating": 4.3,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29"
     },
     {
       "brand": "BISSELL",
       "name": "Featherweight Pro 2024N",
-      "price": 51.47,
+      "price": 51.99,
       "score": 8.0,
       "label": null,
       "reviews": "bol-score 4,2 van 5",
@@ -478,21 +487,22 @@
         "2026-12-24": 51.99,
         "2026-12-25": 51.99,
         "2026-12-26": 51.99,
-        "2026-12-27": 51.47
+        "2026-12-27": 51.47,
+        "2026-12-29": 51.99
       },
       "low_price": 51.47,
       "ph_ean": "0011120236033",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27",
+      "levering_check": "2026-12-29",
       "rating": 4.2,
-      "synced": "2026-12-27",
-      "prev_price": 51.99,
-      "prev_date": "2026-12-26"
+      "synced": "2026-12-29",
+      "prev_price": 51.47,
+      "prev_date": "2026-12-27"
     },
     {
       "brand": "Bestron",
       "name": "AVC850 draadloze steelstofzuiger",
-      "price": 76.18,
+      "price": 72.37,
       "score": 7.9,
       "label": null,
       "reviews": "bol-score 3,7 van 5",
@@ -530,21 +540,22 @@
         "2026-12-24": 80.19,
         "2026-12-25": 76.18,
         "2026-12-26": 76.18,
-        "2026-12-27": 76.18
+        "2026-12-27": 76.18,
+        "2026-12-29": 72.37
       },
-      "low_price": 76.18,
+      "low_price": 72.37,
       "ph_ean": "8712184053650",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27",
+      "levering_check": "2026-12-29",
       "rating": 3.7,
-      "synced": "2026-12-27",
-      "prev_price": 80.19,
-      "prev_date": "2026-12-24"
+      "synced": "2026-12-29",
+      "prev_price": 76.18,
+      "prev_date": "2026-12-27"
     },
     {
       "brand": "Tristar",
       "name": "SZ-2350 steelstofzuiger 2-in-1",
-      "price": 38.01,
+      "price": 38.09,
       "score": 7.8,
       "label": null,
       "reviews": "bol-score 4,0 van 5",
@@ -582,16 +593,17 @@
         "2026-12-24": 38.03,
         "2026-12-25": 38.01,
         "2026-12-26": 38.01,
-        "2026-12-27": 38.01
+        "2026-12-27": 38.01,
+        "2026-12-29": 38.09
       },
       "low_price": 37.34,
       "ph_ean": "8712836988118",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-27",
+      "levering": "Op voorraad. Voor 16:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-29",
       "rating": 4.0,
-      "synced": "2026-12-27",
-      "prev_price": 38.03,
-      "prev_date": "2026-12-24"
+      "synced": "2026-12-29",
+      "prev_price": 38.01,
+      "prev_date": "2026-12-27"
     }
   ]
 }

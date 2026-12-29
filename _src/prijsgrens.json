@@ -506,6 +506,18 @@
    "reden": "boven grens"
   },
   {
+   "slug": "beste-smartwatch-onder-150-euro",
+   "grens": 150,
+   "plek": 9,
+   "product": "Samsung Galaxy Watch4 40 mm",
+   "prijs": 160.0,
+   "ean": "8806092521926",
+   "laagste_30d": 139.0,
+   "dagen_boven": 1,
+   "dagen_gemeten": 5,
+   "reden": "boven grens"
+  },
+  {
    "slug": "beste-smartwatch-onder-50-euro",
    "grens": 50,
    "plek": 3,
@@ -513,8 +525,8 @@
    "prijs": 59.95,
    "ean": "8719992953813",
    "laagste_30d": 49.95,
-   "dagen_boven": 1,
-   "dagen_gemeten": 15,
+   "dagen_boven": 2,
+   "dagen_gemeten": 16,
    "reden": "boven grens"
   },
   {
@@ -525,8 +537,20 @@
    "prijs": 59.95,
    "ean": "8721082920667",
    "laagste_30d": 49.95,
-   "dagen_boven": 3,
-   "dagen_gemeten": 15,
+   "dagen_boven": 4,
+   "dagen_gemeten": 16,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-sporthorloge-onder-300-euro",
+   "grens": 300,
+   "plek": 2,
+   "product": "Garmin Instinct 3 AMOLED 45 mm",
+   "prijs": 307.0,
+   "ean": "0753759339487",
+   "laagste_30d": 279.95,
+   "dagen_boven": 1,
+   "dagen_gemeten": 6,
    "reden": "boven grens"
   },
   {
@@ -534,11 +558,23 @@
    "grens": 300,
    "plek": 3,
    "product": "Polar Vantage M3",
-   "prijs": 307.0,
+   "prijs": 318.0,
    "ean": "0725882066745",
    "laagste_30d": 279.0,
+   "dagen_boven": 2,
+   "dagen_gemeten": 6,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-steelstofzuiger-onder-300-euro",
+   "grens": 300,
+   "plek": 2,
+   "product": "Dyson V8 Cyclone",
+   "prijs": 399.0,
+   "ean": "5025155136195",
+   "laagste_30d": 299.0,
    "dagen_boven": 1,
-   "dagen_gemeten": 5,
+   "dagen_gemeten": 4,
    "reden": "boven grens"
   },
   {
@@ -546,11 +582,11 @@
    "grens": 300,
    "plek": 9,
    "product": "Tineco Pure One Station 5",
-   "prijs": 303.79,
+   "prijs": 309.87,
    "ean": "6974950109639",
    "laagste_30d": 274.72,
-   "dagen_boven": 2,
-   "dagen_gemeten": 3,
+   "dagen_boven": 3,
+   "dagen_gemeten": 4,
    "reden": "boven grens"
   },
   {
