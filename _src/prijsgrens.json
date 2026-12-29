@@ -609,20 +609,32 @@
    "prijs": 229.0,
    "ean": "8806095917429",
    "laagste_30d": 189.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 31,
+   "dagen_boven": 2,
+   "dagen_gemeten": 32,
    "reden": "boven grens"
   },
   {
-   "slug": "beste-tv-50-inch-onder-350-euro",
-   "grens": 350,
-   "plek": 5,
-   "product": "CHiQ U50QST",
-   "prijs": 369.0,
-   "ean": "8592344206108",
-   "laagste_30d": 329.0,
+   "slug": "beste-tv-43-inch-onder-400-euro",
+   "grens": 400,
+   "plek": 6,
+   "product": "Philips Ambilight 43PUS8001/12",
+   "prijs": 449.0,
+   "ean": "8718863051702",
+   "laagste_30d": 379.0,
    "dagen_boven": 1,
-   "dagen_gemeten": 16,
+   "dagen_gemeten": 12,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-tv-55-inch-onder-400-euro",
+   "grens": 400,
+   "plek": 4,
+   "product": "CHiQ U55QST",
+   "prijs": 429.0,
+   "ean": "8592344206115",
+   "laagste_30d": 399.0,
+   "dagen_boven": 1,
+   "dagen_gemeten": 8,
    "reden": "boven grens"
   },
   {
@@ -630,11 +642,11 @@
    "grens": 600,
    "plek": 1,
    "product": "Hisense 65E7S",
-   "prijs": 698.0,
+   "prijs": 603.0,
    "ean": "6942351431710",
    "laagste_30d": 549.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 7,
+   "dagen_boven": 2,
+   "dagen_gemeten": 8,
    "reden": "boven grens"
   },
   {
@@ -645,8 +657,20 @@
    "prijs": 659.0,
    "ean": "8718863051733",
    "laagste_30d": 549.0,
-   "dagen_boven": 10,
-   "dagen_gemeten": 33,
+   "dagen_boven": 11,
+   "dagen_gemeten": 34,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-tv-65-inch-onder-700-euro",
+   "grens": 700,
+   "plek": 2,
+   "product": "Hisense 65E8S",
+   "prijs": 868.69,
+   "ean": "6942351434773",
+   "laagste_30d": 699.0,
+   "dagen_boven": 1,
+   "dagen_gemeten": 12,
    "reden": "boven grens"
   },
   {
@@ -654,11 +678,11 @@
    "grens": 1500,
    "plek": 4,
    "product": "LG C5 OLED65C54LA",
-   "prijs": 1549.0,
+   "prijs": 1506.0,
    "ean": "8806096362426",
    "laagste_30d": 1342.0,
-   "dagen_boven": 5,
-   "dagen_gemeten": 11,
+   "dagen_boven": 6,
+   "dagen_gemeten": 12,
    "reden": "boven grens"
   },
   {
@@ -669,8 +693,20 @@
    "prijs": 229.0,
    "ean": "8806095917429",
    "laagste_30d": 189.0,
+   "dagen_boven": 2,
+   "dagen_gemeten": 48,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-tv-onder-750-euro",
+   "grens": 750,
+   "plek": 4,
+   "product": "Hisense 65E8S",
+   "prijs": 868.69,
+   "ean": "6942351434773",
+   "laagste_30d": 699.0,
    "dagen_boven": 1,
-   "dagen_gemeten": 47,
+   "dagen_gemeten": 12,
    "reden": "boven grens"
   },
   {
@@ -678,11 +714,11 @@
    "grens": 50,
    "plek": 10,
    "product": "Nedis SmartLife Video Deurbel Full HD 1080p",
-   "prijs": 52.43,
+   "prijs": 53.35,
    "ean": "5412810470006",
    "laagste_30d": 44.99,
-   "dagen_boven": 5,
-   "dagen_gemeten": 13,
+   "dagen_boven": 6,
+   "dagen_gemeten": 14,
    "reden": "boven grens"
   },
   {

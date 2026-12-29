@@ -553,7 +553,7 @@ Formaat: slug | cat | query | titel | emoji
 [ ] beste-afvalscheidingsbak | huishouden | afvalscheiding prullenbak | De 10 beste afvalscheidingsbakken van 2026 | ♻️
 [-] beste-toetsenbord | computer | toetsenbord | De 10 beste toetsenborden van 2026 | ⌨️ (25 dec 2026: goedkoop klein spul: laagste opbrengst per klik)
 [x] beste-smartwatch-onder-100-euro | telefoon | smartwatch goedkoop | De 10 beste smartwatches onder 100 euro van 2026 | ⌚
-[ ] beste-universele-afstandsbediening | elektronica | universele afstandsbediening | De 10 beste universele afstandsbedieningen van 2026 | 🎛️
+[x] beste-universele-afstandsbediening | elektronica | universele afstandsbediening | De 10 beste universele afstandsbedieningen van 2026 | 🎛️
 [ ] beste-senseo | keuken | senseo | De 10 beste Senseo-apparaten van 2026 | ☕
 [ ] beste-wasmand | huishouden | wasmand | De 10 beste wasmanden van 2026 | 🧺
 [ ] beste-loungeset | klussen | loungeset | De 10 beste loungesets van 2026 | 🌿
@@ -789,7 +789,7 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-kledingstomer | huishouden | kledingstomer | De 10 beste kledingstomers van 2026 | 👕
 [ ] beste-zwembad | klussen | opzetzwembad | De 10 beste opzetzwembaden van 2026 | 🏊
 [ ] beste-traagschuimmatras | slapen | traagschuim matras | De 10 beste traagschuimmatrassen van 2026 | 🛏️
-[ ] beste-ontpluizer | huishouden | ontpluizer | De 10 beste ontpluizers van 2026 | 🧶
+[x] beste-ontpluizer | huishouden | ontpluizer | De 10 beste ontpluizers van 2026 | 🧶
 [ ] beste-jacuzzi | klussen | opblaasbare jacuzzi | De 10 beste opblaasbare jacuzzi's van 2026 | 🛁
 [ ] beste-pocketveringmatras | slapen | pocketvering matras | De 10 beste pocketveringmatrassen van 2026 | 🛏️
 [ ] beste-e-reader-met-kleurenscherm | elektronica | kobo e-reader | De 10 beste Kobo e-readers van 2026 | 📖
@@ -804,7 +804,7 @@ Formaat: slug | cat | query | titel | emoji
 [ ] beste-pizzaoven | klussen | pizzaoven | De 10 beste pizzaovens van 2026 | 🍕
 [ ] beste-zomerdekbed | slapen | zomerdekbed | De 10 beste zomerdekbedden van 2026 | 🛏️
 [ ] beste-elektrische-step | auto | elektrische step | De 10 beste elektrische steps van 2026 | 🛴
-[ ] beste-bouwlamp | klussen | bouwlamp led | De 10 beste bouwlampen van 2026 | 💡
+[x] beste-bouwlamp | klussen | bouwlamp led | De 10 beste bouwlampen van 2026 | 💡
 [ ] beste-airfryer-met-kijkvenster | keuken | airfryer met kijkvenster | De 10 beste airfryers met kijkvenster van 2026 | 🍟
 [ ] beste-handstofzuiger | huishouden | handstofzuiger | De 10 beste handstofzuigers van 2026 | 🧹
 [ ] beste-eettafel | wonen | eettafel | De 10 beste eettafels van 2026 | 🍽️
@@ -812,7 +812,7 @@ Formaat: slug | cat | query | titel | emoji
 [ ] beste-fatbike | auto | fatbike | De 10 beste fatbikes van 2026 | 🚲
 [ ] beste-accuschroefmachine | klussen | accuschroefmachine | De 10 beste accuschroefmachines van 2026 | 🔧
 [ ] beste-kinderwagen-3-in-1 | kind | kinderwagen 3 in 1 | De 10 beste 3-in-1 kinderwagens van 2026 | 👶
-[ ] beste-friteuse | keuken | friteuse | De 10 beste friteuses van 2026 | 🍟
+[x] beste-friteuse | keuken | friteuse | De 10 beste friteuses van 2026 | 🍟
 [ ] beste-accu-grasmaaier | klussen | accu grasmaaier | De 10 beste accu-grasmaaiers van 2026 | 🌱
 [ ] beste-bakfiets | auto | bakfiets | De 10 beste bakfietsen van 2026 | 🚲
 [ ] beste-klopboormachine | klussen | klopboormachine | De 10 beste klopboormachines van 2026 | 🔨

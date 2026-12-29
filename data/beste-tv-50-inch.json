@@ -54,7 +54,6 @@
       "url": "https://www.bol.com/nl/nl/p/hisense-50e8s-smarttv-50-inch-4k-hi-qled-miniled-2026-1300-nits-native-144hz-game-mode-built-in-subwoofer-hi-view-ai-engine-hi-qled-colour-dolby-vision-atmos/9300000269685096/",
       "image": "https://media.s-bol.com/R3OlnJKAnVRz/mqR1Xxn/550x350.jpg",
       "ph": {
-        "2026-10-29": 599.0,
         "2026-10-30": 599.0,
         "2026-10-31": 599.0,
         "2026-11-01": 599.0,
@@ -111,21 +110,22 @@
         "2026-12-24": 529.0,
         "2026-12-25": 529.0,
         "2026-12-26": 529.0,
-        "2026-12-27": 599.0
+        "2026-12-27": 599.0,
+        "2026-12-29": 599.0
       },
       "low_price": 499.0,
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 529.0,
       "prev_date": "2026-12-26",
       "ph_ean": "6942351434391",
       "rating": 4.4,
       "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-27"
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Hisense",
       "name": "50E7S PRO",
-      "price": 549.0,
+      "price": 599.0,
       "score": 9.0,
       "label": null,
       "reviews": "bol-score 4,8 van 5",
@@ -155,7 +155,6 @@
       "url": "https://www.bol.com/nl/nl/p/hisense-50e7s-pro-smarttv-50-inch-4k-hi-qled-2026-native-144hz-game-mode-hi-qled-colour-built-in-subwoofer-ai-picture-ai-smooth-motion-amd-freesync-premium-dolby-vision-atmos/9300000268019787/",
       "image": "https://media.s-bol.com/R3nMzR4OkQQ0/QkAz6z9/550x369.jpg",
       "ph": {
-        "2026-10-29": 564.0,
         "2026-10-30": 564.0,
         "2026-10-31": 564.0,
         "2026-11-01": 564.0,
@@ -212,21 +211,22 @@
         "2026-12-24": 529.0,
         "2026-12-25": 529.0,
         "2026-12-26": 529.0,
-        "2026-12-27": 549.0
+        "2026-12-27": 549.0,
+        "2026-12-29": 599.0
       },
       "low_price": 479.0,
-      "synced": "2026-12-27",
-      "prev_price": 529.0,
-      "prev_date": "2026-12-26",
+      "synced": "2026-12-29",
+      "prev_price": 549.0,
+      "prev_date": "2026-12-27",
       "ph_ean": "6942351432977",
       "rating": 4.8,
       "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-27"
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Philips",
       "name": "Ambilight 50PQS8601/12",
-      "price": 592.1,
+      "price": 591.98,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -286,15 +286,16 @@
         "2026-12-24": 592.1,
         "2026-12-25": 592.1,
         "2026-12-26": 592.1,
-        "2026-12-27": 592.1
+        "2026-12-27": 592.1,
+        "2026-12-29": 591.98
       },
       "low_price": 539.0,
       "ph_ean": "8718863052754",
-      "synced": "2026-12-27",
-      "prev_price": 591.98,
-      "prev_date": "2026-12-23",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-27"
+      "synced": "2026-12-29",
+      "prev_price": 592.1,
+      "prev_date": "2026-12-27",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Samsung",
@@ -370,12 +371,12 @@
       },
       "low_price": 565.0,
       "ph_ean": "8806099124434",
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 599.0,
       "prev_date": "2026-12-26",
       "rating": 4.7,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-27"
+      "levering": "",
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "LG",
@@ -411,19 +412,20 @@
       "ph": {
         "2026-12-25": 499.0,
         "2026-12-26": 499.0,
-        "2026-12-27": 499.0
+        "2026-12-27": 499.0,
+        "2026-12-29": 499.0
       },
       "low_price": 499.0,
       "ph_ean": "8806096383827",
       "rating": 4.0,
-      "synced": "2026-12-27",
-      "levering": "Uiterlijk 30 december in huis",
-      "levering_check": "2026-12-27"
+      "synced": "2026-12-29",
+      "levering": "Uiterlijk 31 december in huis",
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Hisense",
       "name": "50E7S",
-      "price": 389.99,
+      "price": 385.99,
       "score": 8.5,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,5 van 5",
@@ -507,16 +509,17 @@
         "2026-12-24": 399.91,
         "2026-12-25": 399.91,
         "2026-12-26": 389.99,
-        "2026-12-27": 389.99
+        "2026-12-27": 389.99,
+        "2026-12-29": 385.99
       },
       "low_price": 330.0,
-      "synced": "2026-12-27",
-      "prev_price": 399.91,
-      "prev_date": "2026-12-25",
+      "synced": "2026-12-29",
+      "prev_price": 389.99,
+      "prev_date": "2026-12-27",
       "ph_ean": "6942351431161",
       "rating": 4.5,
       "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-27"
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Sony",
@@ -589,16 +592,17 @@
         "2026-12-24": 549.0,
         "2026-12-25": 549.0,
         "2026-12-26": 549.0,
-        "2026-12-27": 549.0
+        "2026-12-27": 549.0,
+        "2026-12-29": 549.0
       },
       "low_price": 549.0,
       "ph_ean": "4548736180055",
       "rating": 4.5,
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 590.5,
       "prev_date": "2026-12-06",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27"
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Sharp",
@@ -660,14 +664,14 @@
       "low_price": 399.0,
       "ph_ean": "5905683274401",
       "rating": 5.0,
-      "synced": "2026-12-27",
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-27"
+      "synced": "2026-12-29",
+      "levering": "",
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "CHiQ",
       "name": "U50QST",
-      "price": 369.0,
+      "price": 349.0,
       "score": 8.1,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -727,20 +731,21 @@
         "2026-12-24": 329.0,
         "2026-12-25": 329.0,
         "2026-12-26": 329.0,
-        "2026-12-27": 369.0
+        "2026-12-27": 369.0,
+        "2026-12-29": 349.0
       },
       "low_price": 329.0,
       "ph_ean": "8592344206108",
-      "synced": "2026-12-27",
-      "prev_price": 329.0,
-      "prev_date": "2026-12-26",
+      "synced": "2026-12-29",
+      "prev_price": 369.0,
+      "prev_date": "2026-12-27",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27"
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Philips",
       "name": "50PQS7801/12",
-      "price": 439.0,
+      "price": 409.0,
       "score": 8.0,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -800,15 +805,16 @@
         "2026-12-24": 439.0,
         "2026-12-25": 439.0,
         "2026-12-26": 439.0,
-        "2026-12-27": 439.0
+        "2026-12-27": 439.0,
+        "2026-12-29": 409.0
       },
       "low_price": 349.0,
       "ph_ean": "8718863051665",
-      "synced": "2026-12-27",
-      "prev_price": 429.0,
-      "prev_date": "2026-12-18",
-      "levering": "Uiterlijk 30 december in huis",
-      "levering_check": "2026-12-27"
+      "synced": "2026-12-29",
+      "prev_price": 439.0,
+      "prev_date": "2026-12-27",
+      "levering": "Uiterlijk 31 december in huis",
+      "levering_check": "2026-12-29"
     }
   ],
   "guide": [

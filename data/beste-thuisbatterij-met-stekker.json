@@ -27,7 +27,7 @@
     {
       "brand": "Marstek",
       "name": "Venus E 3.0 5,12 kWh",
-      "price": 1169.0,
+      "price": 1199.0,
       "score": 9.3,
       "label": "Beste keuze",
       "reviews": "bol-score 4,7 van 5",
@@ -58,19 +58,22 @@
       "ph": {
         "2026-12-25": 1169.0,
         "2026-12-26": 1169.0,
-        "2026-12-27": 1169.0
+        "2026-12-27": 1169.0,
+        "2026-12-29": 1199.0
       },
       "low_price": 1169.0,
       "ph_ean": "6156526013056",
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-27",
+      "levering": "Uiterlijk 4 januari in huis",
+      "levering_check": "2026-12-29",
       "rating": 4.7,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29",
+      "prev_price": 1169.0,
+      "prev_date": "2026-12-27"
     },
     {
       "brand": "Anker",
       "name": "SOLIX Solarbank Max AC 7 kWh",
-      "price": 1859.0,
+      "price": 1836.0,
       "score": 9.1,
       "label": "Beste premium",
       "reviews": "bol-score 5,0 van 5",
@@ -97,20 +100,21 @@
       "ean": "0194644319809",
       "bol_title": "Anker - Solarbank Max AC - 7 kWh - Thuisbatterij met Stekker - Plug & Play",
       "url": "https://www.bol.com/nl/nl/p/anker-solarbank-max-ac-7-kwh-thuisbatterij-met-stekker-plug-play/9300000303176570/",
-      "image": "https://media.s-bol.com/YgJxyK78QDLM/OMo4yDB/550x424.jpg",
+      "image": "https://media.s-bol.com/3MKl46my0Dlx/BrqpJqk/550x550.jpg",
       "ph": {
         "2026-12-25": 1857.45,
         "2026-12-26": 1857.45,
-        "2026-12-27": 1859.0
+        "2026-12-27": 1859.0,
+        "2026-12-29": 1836.0
       },
-      "low_price": 1857.45,
+      "low_price": 1836.0,
       "ph_ean": "0194644319809",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-27",
+      "levering": "Uiterlijk 31 december in huis",
+      "levering_check": "2026-12-29",
       "rating": 5.0,
-      "synced": "2026-12-27",
-      "prev_price": 1857.45,
-      "prev_date": "2026-12-26"
+      "synced": "2026-12-29",
+      "prev_price": 1859.0,
+      "prev_date": "2026-12-27"
     },
     {
       "brand": "Zendure",
@@ -146,13 +150,14 @@
       "ph": {
         "2026-12-25": 819.0,
         "2026-12-26": 819.0,
-        "2026-12-27": 819.0
+        "2026-12-27": 819.0,
+        "2026-12-29": 819.0
       },
       "low_price": 819.0,
       "ph_ean": "8721139182741",
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-27",
-      "synced": "2026-12-27"
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2026-12-29",
+      "synced": "2026-12-29"
     },
     {
       "brand": "EcoFlow",
@@ -188,13 +193,14 @@
       "ph": {
         "2026-12-25": 1379.0,
         "2026-12-26": 1379.0,
-        "2026-12-27": 1379.0
+        "2026-12-27": 1379.0,
+        "2026-12-29": 1379.0
       },
       "low_price": 1379.0,
       "ph_ean": "8721139182680",
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-27",
-      "synced": "2026-12-27"
+      "levering": "Uiterlijk 2 januari in huis",
+      "levering_check": "2026-12-29",
+      "synced": "2026-12-29"
     },
     {
       "brand": "Hoymiles",
@@ -224,25 +230,26 @@
       "ideal": "Wie al Hoymiles-omvormers op het dak heeft en kiest voor één merk.",
       "text": "Hoymiles is vooral bekend van micro-omvormers die op duizenden Nederlandse daken liggen. De HiBattery 4020 AC is hun stekkerbatterij met 4,02 kWh opslag. Met de meegeleverde P1-meter stuurt hij zijn ontlading op je actuele verbruik. De behuizing heeft IP66, dus een plek in de schuur, onder een afdak of tegen een buitenmuur is mogelijk.\n\nDe batterij is uit te breiden tot 16 kWh, wat hem geschikt maakt om klein te beginnen en later mee te groeien. Heb je al Hoymiles-omvormers, dan zie je opwek en opslag in hetzelfde S-Miles-account. Dat geeft rust bij storingen, omdat je met één leverancier te maken hebt. De prijs per kWh ligt hoger dan bij Marstek en de app biedt minder opties voor dynamische tarieven dan die van Zendure of EcoFlow. Voor wie degelijkheid en één merk belangrijker vindt dan de laagste prijs, is dit een nuchtere keuze.",
       "ean": "6975514335402",
-      "bol_title": "Hoymiles HiBattery 4020 AC incl. P1-meter – Plug-in Thuisbatterij 4,02 kWh – Uitbreidbaar tot 16 kWh – Stekkerbatterij voor elke omvormer",
+      "bol_title": "Hoymiles 4020 AC Thuisbatterij 4,02 kWh - Plug and Play met P1 Meter - Stekkerbatterij Thuisaccu voor Zonnepanelen - Uitbreidbaar tot 16 kWh",
       "url": "https://www.bol.com/nl/nl/p/hoymiles-hb-4020-ac-plug-in-thuisbatterij-incl-p1-meter/9300000415283193/",
       "image": "https://media.s-bol.com/OADpMMPqzLPQ/ywYg5vE/550x549.jpg",
       "ph": {
         "2026-12-25": 1224.0,
         "2026-12-26": 1224.0,
-        "2026-12-27": 1224.0
+        "2026-12-27": 1224.0,
+        "2026-12-29": 1224.0
       },
       "low_price": 1224.0,
       "ph_ean": "6975514335402",
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-27",
+      "levering": "Uiterlijk 4 januari in huis",
+      "levering_check": "2026-12-29",
       "rating": 5.0,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29"
     },
     {
       "brand": "Marstek",
       "name": "Venus E Mini 2,0 kWh met P1-meter",
-      "price": 580.0,
+      "price": 620.0,
       "score": 8.7,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 5,0 van 5",
@@ -273,14 +280,17 @@
       "ph": {
         "2026-12-25": 580.0,
         "2026-12-26": 580.0,
-        "2026-12-27": 580.0
+        "2026-12-27": 580.0,
+        "2026-12-29": 620.0
       },
       "low_price": 580.0,
       "ph_ean": "8720892730589",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, donderdag in huis",
-      "levering_check": "2026-12-27",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-29",
       "rating": 5.0,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29",
+      "prev_price": 580.0,
+      "prev_date": "2026-12-27"
     },
     {
       "brand": "Conow",
@@ -315,14 +325,15 @@
       "ph": {
         "2026-12-25": 699.0,
         "2026-12-26": 699.0,
-        "2026-12-27": 699.0
+        "2026-12-27": 699.0,
+        "2026-12-29": 699.0
       },
       "low_price": 699.0,
       "ph_ean": "6979962320010",
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-27",
+      "levering": "Uiterlijk 2 januari in huis",
+      "levering_check": "2026-12-29",
       "rating": 5.0,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29"
     },
     {
       "brand": "Zendure",
@@ -357,13 +368,14 @@
       "ph": {
         "2026-12-25": 699.0,
         "2026-12-26": 699.0,
-        "2026-12-27": 699.0
+        "2026-12-27": 699.0,
+        "2026-12-29": 699.0
       },
       "low_price": 699.0,
       "ph_ean": "8721139182734",
-      "levering": "Uiterlijk 8 januari in huis",
-      "levering_check": "2026-12-27",
-      "synced": "2026-12-27"
+      "levering": "Uiterlijk 9 januari in huis",
+      "levering_check": "2026-12-29",
+      "synced": "2026-12-29"
     },
     {
       "brand": "TSUN",
@@ -402,10 +414,10 @@
       },
       "low_price": 1099.0,
       "ph_ean": "6976384101906",
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-27",
+      "levering": "",
+      "levering_check": "2026-12-29",
       "rating": 5.0,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29"
     },
     {
       "brand": "Conow",
@@ -440,14 +452,15 @@
       "ph": {
         "2026-12-25": 1399.0,
         "2026-12-26": 1399.0,
-        "2026-12-27": 1399.0
+        "2026-12-27": 1399.0,
+        "2026-12-29": 1399.0
       },
       "low_price": 1399.0,
       "ph_ean": "6979962320089",
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-27",
+      "levering": "Uiterlijk 2 januari in huis",
+      "levering_check": "2026-12-29",
       "rating": 5.0,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29"
     }
   ],
   "guide": [

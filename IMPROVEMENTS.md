@@ -907,3 +907,11 @@ Elke avond kiest de verbeterronde 1 tot 3 verbeteringen op basis van Umami, Sear
 - Social: niet gecontroleerd deze ronde.
 - Idee voor later: Prijsgrens 40 nalopen; nr. 2/3 niet leverbaar in dekbed-200x220 (Fabiola), laptop-onder-1000, smartwatch/sporthorloge-onder-200, tv-65-onder-700, qled-tv-65.
 - Voor Nick: niets.
+
+## 2026-12-29 (nacht 02:33, verbeterronde)
+- Signalen: Umami en Search Console niet opgehaald (lokaal gewerkt, geen browser); bol-cijfers: niet automatisch beschikbaar.
+- Signalen: voorraad --nu 4701 EAN's, 263 niet leverbaar; buiten kerst nr. 1 kapot in halterset (BowFlex 552 en 1090i) en 7 boxspringgidsen (Ayla Royal). Build OK (618 gidsen), linkcontrole OK, Reviewclaims 89 (was 9).
+- Gedaan: beste-halterset: AJ-Sports 24 kg naar 1, AJ-Sports 40 kg naar 2, PH Fitness 3, BowFlex achteraan; verdict + FAQ mee. beste-boxspring-90x200: Nessa Furkan naar 1, Ayla achteraan; verdict + FAQ mee. Verwacht: werkende koopknop op plek 1 in goede-voornemens- en slaapgidsen.
+- Social: niet gecontroleerd deze ronde.
+- Idee voor later: Ayla Royal nr. 1 ook wisselen in boxspring-200x200, -onder-500, -140x200-onder-500, -90x200-onder-400, -200x200-onder-1000; Reviewclaims 89 nalopen (claim_check).
+- Voor Nick: niets.
