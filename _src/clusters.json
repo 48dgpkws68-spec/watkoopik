@@ -508,5 +508,13 @@
   "cat": "sport",
   "main": "beste-yogamat",
   "match": "^yogamat(-.*)?$"
+ },
+ {
+  "key": "trilplaat",
+  "enkel": "trilplaat",
+  "meervoud": "trilplaten",
+  "cat": "sport",
+  "main": "beste-trilplaat",
+  "match": "^trilplaat.*$"
  }
 ]

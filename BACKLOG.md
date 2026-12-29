@@ -906,3 +906,9 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-yogamat-onder-30-euro | sport | yogamat | De 10 beste yogamatten onder 30 euro van 2026 | 🧘 (google_wacht)
 [x] beste-crosstrainer-onder-1000-euro | sport | crosstrainer | De 10 beste crosstrainers onder 1000 euro van 2026 | 🏃 (google_wacht)
 [x] beste-elektrische-deken-onder-100-euro | slapen | elektrische deken | De 10 beste elektrische dekens onder 100 euro van 2026 | 🔥 (google_wacht)
+
+# ChatGPT-spoor middag 29 dec 2026: goede voornemens en slapen met bedrag in de titel
+[x] beste-roeitrainer-onder-1000-euro | sport | roeitrainer | De 10 beste roeitrainers onder 1000 euro van 2026 | 🚣 (google_wacht)
+[x] beste-spinningfiets-onder-1000-euro | sport | spinningfiets | De 10 beste spinningfietsen onder 1000 euro van 2026 | 🚴 (google_wacht)
+[x] beste-hoofdkussen-onder-30-euro | slapen | hoofdkussen | De 10 beste hoofdkussens onder 30 euro van 2026 | 😴 (google_wacht)
+[x] beste-trilplaat-onder-200-euro | sport | trilplaat | De 10 beste trilplaten onder 200 euro van 2026 | 🏋️ (google_wacht)
