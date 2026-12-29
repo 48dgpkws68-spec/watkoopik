@@ -5,7 +5,7 @@
   "meervoud": "tv's",
   "cat": "elektronica",
   "main": "beste-televisie",
-  "match": "^(televisie|(oled|qled|mini-led|gaming)-tv(-.+)?|tv-(?!meubel).+)$",
+  "match": "^(televisie|(oled|qled|mini-led|gaming)-tv(-.+)?|tv-(?!meubel|beugel).+)$",
   "intro": "Een tv koop je voor jaren, dus het formaat en de schermtechniek moeten kloppen. Wij vergelijken tv's in losse gidsen per formaat, per techniek en per budget. Weet je al hoeveel inch je wilt, kies dan de gids voor dat formaat. Twijfel je tussen OLED, QLED en Mini LED, dan zie je hieronder per techniek de beste keuze. Alle prijzen controleren we elke dag bij bol."
  },
  {
@@ -480,7 +480,7 @@
   "meervoud": "haltersets en fitnessbanken",
   "cat": "sport",
   "main": "beste-halterset",
-  "match": "^((verstelbare-)?halterset.*|fitnessbank|krachtstation|pull-up-station)$",
+  "match": "^((verstelbare-)?halterset.*|kettlebell.*|fitnessbank|krachtstation|pull-up-station)$",
   "welk": false,
   "intro": "Thuis krachttraining doen begint met gewichten die bij je passen. Een vaste set is goedkoop en meteen klaar voor gebruik. Met verstelbare halters wissel je van gewicht zonder een heel rek vol schijven. Een fitnessbank geeft steun bij drukken en roeien, zodat je meer oefeningen veilig kunt doen. Kijk vooraf hoeveel vloerruimte je hebt en hoeveel kilo je over een jaar wilt tillen. Hieronder staan al onze gidsen naast elkaar."
  },

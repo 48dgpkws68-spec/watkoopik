@@ -78,11 +78,11 @@
       "low_price": 132.05,
       "ph_ean": "8717591888970",
       "rating": 5.0,
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 159.0,
       "prev_date": "2026-12-10",
       "levering": "",
-      "levering_check": "2026-12-27"
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Triumph Tree",
@@ -132,14 +132,15 @@
         "2026-12-24": 66.95,
         "2026-12-25": 66.95,
         "2026-12-26": 66.95,
-        "2026-12-27": 66.95
+        "2026-12-27": 66.95,
+        "2026-12-29": 66.95
       },
       "low_price": 66.95,
       "ph_ean": "8718861510638",
       "rating": 3.8,
-      "synced": "2026-12-27",
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-27",
+      "synced": "2026-12-29",
+      "levering": "Uiterlijk 2 januari in huis",
+      "levering_check": "2026-12-29",
       "prev_price": 67.95,
       "prev_date": "2026-12-21"
     },
@@ -186,9 +187,9 @@
       "low_price": 144.99,
       "ph_ean": "8720362940777",
       "levering": "",
-      "levering_check": "2026-12-27",
+      "levering_check": "2026-12-29",
       "rating": 4.8,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29"
     },
     {
       "brand": "Royal Christmas",
@@ -228,9 +229,9 @@
       "low_price": 189.05,
       "ph_ean": "8717591890157",
       "levering": "",
-      "levering_check": "2026-12-27",
+      "levering_check": "2026-12-29",
       "rating": 5.0,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29"
     },
     {
       "brand": "Everlands",
@@ -238,7 +239,7 @@
       "price": 134.95,
       "score": 8.7,
       "label": null,
-      "reviews": "bol-score 5,0 van 5",
+      "reviews": "bol-score 4,3 van 5",
       "oneliner": "Besneeuwde Grandis Fir met 400 lampjes al in de takken.",
       "specs": {
         "Hoogte": "180 cm",
@@ -275,14 +276,15 @@
         "2026-12-24": 134.95,
         "2026-12-25": 134.95,
         "2026-12-26": 134.95,
-        "2026-12-27": 134.95
+        "2026-12-27": 134.95,
+        "2026-12-29": 134.95
       },
       "low_price": 132.49,
       "ph_ean": "8720093398519",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
-      "levering_check": "2026-12-27",
-      "rating": 5.0,
-      "synced": "2026-12-27",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, donderdag in huis",
+      "levering_check": "2026-12-29",
+      "rating": 4.3,
+      "synced": "2026-12-29",
       "prev_price": 132.49,
       "prev_date": "2026-12-22"
     },
@@ -368,24 +370,25 @@
         "2026-12-24": 89.0,
         "2026-12-25": 89.0,
         "2026-12-26": 89.0,
-        "2026-12-27": 89.0
+        "2026-12-27": 89.0,
+        "2026-12-29": 89.0
       },
       "low_price": 79.99,
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 79.99,
       "prev_date": "2026-12-08",
       "ph_ean": "8717931854375",
       "rating": 4.5,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
-      "levering_check": "2026-12-27"
+      "levering": "Op voorraad. Voor 15:00 uur besteld, donderdag in huis",
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Black Box Trees",
       "name": "Charlton smal 215 cm frosted",
-      "price": 57.26,
+      "price": 57.7,
       "score": 8.5,
       "label": null,
-      "reviews": "bol-score 4,5 van 5",
+      "reviews": "bol-score 4,6 van 5",
       "oneliner": "Goedkope, slanke pilaarboom met berijpte takken.",
       "specs": {
         "Hoogte": "215 cm",
@@ -421,16 +424,17 @@
         "2026-12-24": 46.98,
         "2026-12-25": 46.98,
         "2026-12-26": 46.98,
-        "2026-12-27": 57.26
+        "2026-12-27": 57.26,
+        "2026-12-29": 57.7
       },
       "low_price": 46.98,
       "ph_ean": "8720967840328",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-27",
-      "rating": 4.5,
-      "synced": "2026-12-27",
-      "prev_price": 46.98,
-      "prev_date": "2026-12-26"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-29",
+      "rating": 4.6,
+      "synced": "2026-12-29",
+      "prev_price": 57.26,
+      "prev_date": "2026-12-27"
     },
     {
       "brand": "Triumph Tree",
@@ -477,16 +481,16 @@
       "low_price": 119.99,
       "ph_ean": "8712799685239",
       "levering": "",
-      "levering_check": "2026-12-27",
+      "levering_check": "2026-12-29",
       "rating": 5.0,
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 174.49,
       "prev_date": "2026-12-24"
     },
     {
       "brand": "Everlands",
       "name": "Pencil Pine besneeuwd 240 cm",
-      "price": 69.99,
+      "price": 63.96,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 4,9 van 5",
@@ -564,16 +568,17 @@
         "2026-12-24": 65.97,
         "2026-12-25": 69.99,
         "2026-12-26": 67.31,
-        "2026-12-27": 69.99
+        "2026-12-27": 69.99,
+        "2026-12-29": 63.96
       },
       "low_price": 50.99,
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "ph_ean": "8718533661408",
       "rating": 4.9,
-      "prev_price": 67.31,
-      "prev_date": "2026-12-26",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-27"
+      "prev_price": 69.99,
+      "prev_date": "2026-12-27",
+      "levering": "Uiterlijk 11 januari in huis",
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Triumph Tree",
@@ -623,16 +628,17 @@
         "2026-12-24": 128.99,
         "2026-12-25": 128.99,
         "2026-12-26": 128.99,
-        "2026-12-27": 128.99
+        "2026-12-27": 128.99,
+        "2026-12-29": 128.99
       },
       "low_price": 82.95,
       "ph_ean": "8712799685918",
       "rating": 4.3,
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 206.1,
       "prev_date": "2026-12-22",
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-27"
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2026-12-29"
     }
   ],
   "guide": [

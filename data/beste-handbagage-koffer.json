@@ -62,14 +62,15 @@
         "2026-12-24": 39.95,
         "2026-12-25": 39.95,
         "2026-12-26": 39.95,
-        "2026-12-27": 39.95
+        "2026-12-27": 39.95,
+        "2026-12-29": 39.95
       },
       "low_price": 39.95,
       "ph_ean": "8717253521269",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27",
+      "levering_check": "2026-12-29",
       "rating": 4.4,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29"
     },
     {
       "brand": "Decent",
@@ -110,14 +111,15 @@
         "2026-12-24": 64.95,
         "2026-12-25": 64.95,
         "2026-12-26": 64.95,
-        "2026-12-27": 64.95
+        "2026-12-27": 64.95,
+        "2026-12-29": 64.95
       },
       "low_price": 64.95,
       "ph_ean": "8717524850784",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-27",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-29",
       "rating": 4.3,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29"
     },
     {
       "brand": "Princess Traveller",
@@ -158,14 +160,15 @@
         "2026-12-24": 37.07,
         "2026-12-25": 37.07,
         "2026-12-26": 37.07,
-        "2026-12-27": 44.99
+        "2026-12-27": 44.99,
+        "2026-12-29": 44.99
       },
       "low_price": 37.07,
       "ph_ean": "8718448031761",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27",
+      "levering_check": "2026-12-29",
       "rating": 4.4,
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 37.07,
       "prev_date": "2026-12-26"
     },
@@ -208,14 +211,15 @@
         "2026-12-24": 49.95,
         "2026-12-25": 49.95,
         "2026-12-26": 49.95,
-        "2026-12-27": 49.95
+        "2026-12-27": 49.95,
+        "2026-12-29": 49.95
       },
       "low_price": 49.95,
       "ph_ean": "8717253521894",
       "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-27",
+      "levering_check": "2026-12-29",
       "rating": 4.8,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29"
     },
     {
       "brand": "Samsonite",
@@ -256,14 +260,15 @@
         "2026-12-24": 395.0,
         "2026-12-25": 395.0,
         "2026-12-26": 395.0,
-        "2026-12-27": 395.0
+        "2026-12-27": 395.0,
+        "2026-12-29": 395.0
       },
       "low_price": 395.0,
       "ph_ean": "5400520082893",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
-      "levering_check": "2026-12-27",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-29",
       "rating": 5.0,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29"
     },
     {
       "brand": "Samsonite",
@@ -308,14 +313,14 @@
       "low_price": 118.3,
       "ph_ean": "5400520208682",
       "levering": "",
-      "levering_check": "2026-12-27",
+      "levering_check": "2026-12-29",
       "rating": 5.0,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29"
     },
     {
       "brand": "Eastpak",
       "name": "Tranverz XXS",
-      "price": 48.75,
+      "price": 71.68,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -351,19 +356,22 @@
         "2026-12-24": 48.75,
         "2026-12-25": 48.75,
         "2026-12-26": 48.75,
-        "2026-12-27": 48.75
+        "2026-12-27": 48.75,
+        "2026-12-29": 71.68
       },
       "low_price": 48.75,
       "ph_ean": "0196248503769",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27",
+      "levering_check": "2026-12-29",
       "rating": 4.7,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29",
+      "prev_price": 48.75,
+      "prev_date": "2026-12-27"
     },
     {
       "brand": "American Tourister",
       "name": "Flashline Spinner 55/35",
-      "price": 88.32,
+      "price": 89.63,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -399,21 +407,22 @@
         "2026-12-24": 65.4,
         "2026-12-25": 65.4,
         "2026-12-26": 65.4,
-        "2026-12-27": 88.32
+        "2026-12-27": 88.32,
+        "2026-12-29": 89.63
       },
       "low_price": 65.4,
       "ph_ean": "5400520301413",
       "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-27",
+      "levering_check": "2026-12-29",
       "rating": 4.3,
-      "synced": "2026-12-27",
-      "prev_price": 65.4,
-      "prev_date": "2026-12-26"
+      "synced": "2026-12-29",
+      "prev_price": 88.32,
+      "prev_date": "2026-12-27"
     },
     {
       "brand": "Delsey",
       "name": "Air Armour 55 cm uitbreidbaar",
-      "price": 114.35,
+      "price": 105.9,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -449,16 +458,17 @@
         "2026-12-24": 90.02,
         "2026-12-25": 90.02,
         "2026-12-26": 90.02,
-        "2026-12-27": 114.35
+        "2026-12-27": 114.35,
+        "2026-12-29": 105.9
       },
       "low_price": 90.02,
       "ph_ean": "3219110690453",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27",
+      "levering_check": "2026-12-29",
       "rating": 5.0,
-      "synced": "2026-12-27",
-      "prev_price": 90.02,
-      "prev_date": "2026-12-26"
+      "synced": "2026-12-29",
+      "prev_price": 114.35,
+      "prev_date": "2026-12-27"
     },
     {
       "brand": "TRVLMORE",
@@ -499,14 +509,15 @@
         "2026-12-24": 33.99,
         "2026-12-25": 33.99,
         "2026-12-26": 33.99,
-        "2026-12-27": 33.99
+        "2026-12-27": 33.99,
+        "2026-12-29": 33.99
       },
       "low_price": 33.99,
       "ph_ean": "8718001001880",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27",
+      "levering_check": "2026-12-29",
       "rating": 4.3,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29"
     }
   ],
   "guide": [

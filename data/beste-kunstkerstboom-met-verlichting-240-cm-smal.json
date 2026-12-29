@@ -77,13 +77,14 @@
         "2026-12-24": 249.0,
         "2026-12-25": 249.0,
         "2026-12-26": 249.0,
-        "2026-12-27": 249.0
+        "2026-12-27": 249.0,
+        "2026-12-29": 249.0
       },
       "low_price": 249.0,
       "ph_ean": "8721632740554",
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-27",
-      "synced": "2026-12-27"
+      "levering": "Uiterlijk 4 januari in huis",
+      "levering_check": "2026-12-29",
+      "synced": "2026-12-29"
     },
     {
       "brand": "vidaXL",
@@ -131,13 +132,14 @@
         "2026-12-24": 86.99,
         "2026-12-25": 86.99,
         "2026-12-26": 86.99,
-        "2026-12-27": 86.99
+        "2026-12-27": 86.99,
+        "2026-12-29": 86.99
       },
       "low_price": 86.99,
       "ph_ean": "8721567801344",
-      "levering": "Uiterlijk 4 januari in huis",
-      "levering_check": "2026-12-27",
-      "synced": "2026-12-27"
+      "levering": "Uiterlijk 5 januari in huis",
+      "levering_check": "2026-12-29",
+      "synced": "2026-12-29"
     },
     {
       "brand": "XMS-Trees",
@@ -185,13 +187,14 @@
         "2026-12-24": 278.0,
         "2026-12-25": 275.0,
         "2026-12-26": 275.0,
-        "2026-12-27": 275.0
+        "2026-12-27": 275.0,
+        "2026-12-29": 275.0
       },
       "low_price": 275.0,
       "ph_ean": "8721325475114",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
-      "levering_check": "2026-12-27",
-      "synced": "2026-12-27",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-29",
+      "synced": "2026-12-29",
       "prev_price": 278.0,
       "prev_date": "2026-12-24"
     },
@@ -241,19 +244,20 @@
         "2026-12-24": 289.0,
         "2026-12-25": 289.0,
         "2026-12-26": 289.0,
-        "2026-12-27": 289.0
+        "2026-12-27": 289.0,
+        "2026-12-29": 289.0
       },
       "low_price": 289.0,
       "ph_ean": "8721632740608",
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-27",
-      "synced": "2026-12-27"
+      "levering": "Uiterlijk 4 januari in huis",
+      "levering_check": "2026-12-29",
+      "synced": "2026-12-29"
     },
     {
       "brand": "vidaXL",
       "name": "Kunstmatige slanke kerstboom 240 cm 300 LED PVC",
       "ean": "8721288982841",
-      "price": 128.99,
+      "price": 126.99,
       "score": 8.4,
       "label": null,
       "reviews": "",
@@ -295,13 +299,16 @@
         "2026-12-24": 128.99,
         "2026-12-25": 128.99,
         "2026-12-26": 128.99,
-        "2026-12-27": 128.99
+        "2026-12-27": 128.99,
+        "2026-12-29": 126.99
       },
-      "low_price": 128.99,
+      "low_price": 126.99,
       "ph_ean": "8721288982841",
-      "levering": "Uiterlijk 4 januari in huis",
-      "levering_check": "2026-12-27",
-      "synced": "2026-12-27"
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2026-12-29",
+      "synced": "2026-12-29",
+      "prev_price": 128.99,
+      "prev_date": "2026-12-27"
     },
     {
       "brand": "vidaXL",
@@ -348,14 +355,15 @@
         "2026-12-24": 151.99,
         "2026-12-25": 151.99,
         "2026-12-26": 151.99,
-        "2026-12-27": 151.99
+        "2026-12-27": 151.99,
+        "2026-12-29": 151.99
       },
       "low_price": 151.99,
       "ph_ean": "8721288990891",
-      "levering": "Uiterlijk 4 januari in huis",
-      "levering_check": "2026-12-27",
+      "levering": "Uiterlijk 5 januari in huis",
+      "levering_check": "2026-12-29",
       "rating": 2.0,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29"
     },
     {
       "brand": "vidaXL",
@@ -402,13 +410,14 @@
         "2026-12-24": 93.99,
         "2026-12-25": 93.99,
         "2026-12-26": 93.99,
-        "2026-12-27": 93.99
+        "2026-12-27": 93.99,
+        "2026-12-29": 93.99
       },
       "low_price": 93.99,
       "ph_ean": "8721567801740",
-      "levering": "Uiterlijk 4 januari in huis",
-      "levering_check": "2026-12-27",
-      "synced": "2026-12-27"
+      "levering": "Uiterlijk 5 januari in huis",
+      "levering_check": "2026-12-29",
+      "synced": "2026-12-29"
     },
     {
       "brand": "Kerstboom",
@@ -454,8 +463,8 @@
       "low_price": 140.99,
       "ph_ean": "6415880305284",
       "levering": "",
-      "levering_check": "2026-12-27",
-      "synced": "2026-12-27",
+      "levering_check": "2026-12-29",
+      "synced": "2026-12-29",
       "prev_price": 140.99,
       "prev_date": "2026-12-14"
     },
@@ -503,8 +512,8 @@
       "low_price": 134.99,
       "ph_ean": "6415880305543",
       "levering": "",
-      "levering_check": "2026-12-27",
-      "synced": "2026-12-27"
+      "levering_check": "2026-12-29",
+      "synced": "2026-12-29"
     },
     {
       "brand": "Āurvena",
@@ -551,13 +560,14 @@
         "2026-12-24": 109.95,
         "2026-12-25": 109.95,
         "2026-12-26": 109.95,
-        "2026-12-27": 109.95
+        "2026-12-27": 109.95,
+        "2026-12-29": 109.95
       },
       "low_price": 109.95,
       "ph_ean": "6153256648619",
       "levering": "1 - 2 weken",
-      "levering_check": "2026-12-27",
-      "synced": "2026-12-27"
+      "levering_check": "2026-12-29",
+      "synced": "2026-12-29"
     }
   ],
   "guide": [

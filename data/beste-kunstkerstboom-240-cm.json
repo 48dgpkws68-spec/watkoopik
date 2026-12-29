@@ -100,11 +100,11 @@
       "low_price": 213.77,
       "ph_ean": "8720093253733",
       "rating": 5.0,
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 213.77,
       "prev_date": "2026-12-24",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-27"
+      "levering": "",
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Everlands",
@@ -175,11 +175,11 @@
       "low_price": 119.0,
       "ph_ean": "8718532241533",
       "rating": 4.6,
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 125.0,
       "prev_date": "2026-12-22",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-27"
+      "levering": "",
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Everlands",
@@ -229,11 +229,11 @@
       },
       "low_price": 390.9,
       "rating": 5.0,
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 398.9,
       "prev_date": "2026-12-16",
       "levering": "",
-      "levering_check": "2026-12-27"
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Everlands",
@@ -281,9 +281,9 @@
       },
       "low_price": 145.95,
       "ph_ean": "8720725254350",
-      "levering": "Uiterlijk 8 januari in huis",
-      "levering_check": "2026-12-27",
-      "synced": "2026-12-27",
+      "levering": "",
+      "levering_check": "2026-12-29",
+      "synced": "2026-12-29",
       "prev_price": 154.9,
       "prev_date": "2026-12-22"
     },
@@ -351,13 +351,14 @@
         "2026-12-24": 379.0,
         "2026-12-25": 379.0,
         "2026-12-26": 379.0,
-        "2026-12-27": 379.0
+        "2026-12-27": 379.0,
+        "2026-12-29": 379.0
       },
       "low_price": 379.0,
       "ph_ean": "8721632740301",
-      "synced": "2026-12-27",
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-27"
+      "synced": "2026-12-29",
+      "levering": "Uiterlijk 4 januari in huis",
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "KJ Kunstkerstbomen",
@@ -423,18 +424,19 @@
         "2026-12-24": 249.0,
         "2026-12-25": 249.0,
         "2026-12-26": 249.0,
-        "2026-12-27": 249.0
+        "2026-12-27": 249.0,
+        "2026-12-29": 249.0
       },
       "low_price": 249.0,
       "ph_ean": "8721632740554",
-      "synced": "2026-12-27",
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-27"
+      "synced": "2026-12-29",
+      "levering": "Uiterlijk 4 januari in huis",
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Royal Christmas",
       "name": "Washington 240 cm",
-      "price": 211.0,
+      "price": 212.0,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -474,16 +476,17 @@
         "2026-12-24": 214.0,
         "2026-12-25": 211.0,
         "2026-12-26": 211.0,
-        "2026-12-27": 211.0
+        "2026-12-27": 211.0,
+        "2026-12-29": 212.0
       },
       "low_price": 211.0,
       "ph_ean": "8717931854399",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
-      "levering_check": "2026-12-27",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-29",
       "rating": 5.0,
-      "synced": "2026-12-27",
-      "prev_price": 214.0,
-      "prev_date": "2026-12-24"
+      "synced": "2026-12-29",
+      "prev_price": 211.0,
+      "prev_date": "2026-12-27"
     },
     {
       "brand": "Aufun",
@@ -535,13 +538,14 @@
         "2026-12-24": 105.99,
         "2026-12-25": 105.99,
         "2026-12-26": 105.99,
-        "2026-12-27": 105.99
+        "2026-12-27": 105.99,
+        "2026-12-29": 105.99
       },
       "low_price": 100.69,
       "rating": 4.8,
-      "synced": "2026-12-27",
-      "levering": "Uiterlijk 4 januari in huis",
-      "levering_check": "2026-12-27",
+      "synced": "2026-12-29",
+      "levering": "Uiterlijk 5 januari in huis",
+      "levering_check": "2026-12-29",
       "prev_price": 100.69,
       "prev_date": "2026-12-16"
     },
@@ -609,16 +613,17 @@
         "2026-12-24": 49.95,
         "2026-12-25": 49.95,
         "2026-12-26": 49.95,
-        "2026-12-27": 49.95
+        "2026-12-27": 49.95,
+        "2026-12-29": 49.95
       },
       "low_price": 49.95,
       "ph_ean": "8720726337977",
       "rating": 4.2,
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 54.95,
       "prev_date": "2026-12-21",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-27"
+      "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Everlands",
@@ -684,16 +689,17 @@
         "2026-12-24": 40.39,
         "2026-12-25": 40.39,
         "2026-12-26": 40.39,
-        "2026-12-27": 40.99
+        "2026-12-27": 40.99,
+        "2026-12-29": 40.99
       },
       "low_price": 39.89,
       "ph_ean": "8718533070859",
       "rating": 4.6,
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 40.39,
       "prev_date": "2026-12-26",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-27"
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-29"
     }
   ],
   "guide": [

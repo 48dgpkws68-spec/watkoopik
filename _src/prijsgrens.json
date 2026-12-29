@@ -1,5 +1,5 @@
 {
- "datum": "2026-12-28",
+ "datum": "2026-12-29",
  "overtreders": [
   {
    "slug": "beste-airfryer-onder-150-euro",
@@ -9,8 +9,20 @@
    "prijs": 210.0,
    "ean": "0810123671519",
    "laagste_30d": 147.97,
-   "dagen_boven": 6,
-   "dagen_gemeten": 8,
+   "dagen_boven": 7,
+   "dagen_gemeten": 9,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-airfryer-onder-150-euro",
+   "grens": 150,
+   "plek": 6,
+   "product": "Ninja CRISPi 4-in-1 Glazen Airfryer (vernieuwd model)",
+   "prijs": 179.99,
+   "ean": "0622356424059",
+   "laagste_30d": 118.0,
+   "dagen_boven": 1,
+   "dagen_gemeten": 9,
    "reden": "boven grens"
   },
   {
@@ -21,8 +33,8 @@
    "prijs": 59.99,
    "ean": "8712836998773",
    "laagste_30d": 44.99,
-   "dagen_boven": 2,
-   "dagen_gemeten": 18,
+   "dagen_boven": 3,
+   "dagen_gemeten": 19,
    "reden": "boven grens"
   },
   {
@@ -30,11 +42,11 @@
    "grens": 50,
    "plek": 2,
    "product": "Tristar FR-9418 Airfryer XXL 8L",
-   "prijs": 54.99,
+   "prijs": 53.01,
    "ean": "8711387998416",
    "laagste_30d": 43.99,
-   "dagen_boven": 3,
-   "dagen_gemeten": 18,
+   "dagen_boven": 4,
+   "dagen_gemeten": 19,
    "reden": "boven grens"
   },
   {
@@ -45,8 +57,8 @@
    "prijs": 51.99,
    "ean": "8720195254195",
    "laagste_30d": 49.99,
-   "dagen_boven": 3,
-   "dagen_gemeten": 18,
+   "dagen_boven": 4,
+   "dagen_gemeten": 19,
    "reden": "boven grens"
   },
   {
@@ -57,20 +69,32 @@
    "prijs": 54.99,
    "ean": "8713016099549",
    "laagste_30d": 42.99,
-   "dagen_boven": 3,
-   "dagen_gemeten": 18,
+   "dagen_boven": 4,
+   "dagen_gemeten": 19,
    "reden": "boven grens"
   },
   {
-   "slug": "beste-cadeau-voor-haar-onder-50-euro",
+   "slug": "beste-blender-onder-50-euro",
    "grens": 50,
-   "plek": 2,
-   "product": "LEGO Botanicals Roze boeket 10342",
-   "prijs": 53.95,
-   "ean": "5702017812540",
-   "laagste_30d": 35.99,
-   "dagen_boven": 7,
-   "dagen_gemeten": 59,
+   "plek": 3,
+   "product": "Olvy Kitchen Blender 1,5L glas met to-go beker",
+   "prijs": 59.99,
+   "ean": "8721008788838",
+   "laagste_30d": 39.99,
+   "dagen_boven": 1,
+   "dagen_gemeten": 15,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-cadeau-voor-haar-onder-100-euro",
+   "grens": 100,
+   "plek": 6,
+   "product": "Samsung Galaxy Buds3 FE",
+   "prijs": 100.99,
+   "ean": "8806097621041",
+   "laagste_30d": 84.0,
+   "dagen_boven": 1,
+   "dagen_gemeten": 57,
    "reden": "boven grens"
   },
   {
@@ -81,8 +105,20 @@
    "prijs": 52.0,
    "ean": "1200130029974",
    "laagste_30d": 48.99,
-   "dagen_boven": 4,
-   "dagen_gemeten": 6,
+   "dagen_boven": 5,
+   "dagen_gemeten": 7,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-crosstrainer-onder-300-euro",
+   "grens": 300,
+   "plek": 7,
+   "product": "Sportstech CX608",
+   "prijs": 334.95,
+   "ean": "4250795245209",
+   "laagste_30d": 289.95,
+   "dagen_boven": 1,
+   "dagen_gemeten": 8,
    "reden": "boven grens"
   },
   {
@@ -93,8 +129,8 @@
    "prijs": 179.0,
    "ean": "8720986801768",
    "laagste_30d": 97.49,
-   "dagen_boven": 1,
-   "dagen_gemeten": 3,
+   "dagen_boven": 2,
+   "dagen_gemeten": 4,
    "reden": "boven grens"
   },
   {
@@ -105,8 +141,8 @@
    "prijs": 199.0,
    "ean": "8720986801775",
    "laagste_30d": 125.75,
-   "dagen_boven": 1,
-   "dagen_gemeten": 4,
+   "dagen_boven": 2,
+   "dagen_gemeten": 5,
    "reden": "boven grens"
   },
   {
@@ -117,20 +153,56 @@
    "prijs": 199.0,
    "ean": "8720986801775",
    "laagste_30d": 125.75,
+   "dagen_boven": 2,
+   "dagen_gemeten": 6,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-elektrische-deken-onder-50-euro",
+   "grens": 50,
+   "plek": 2,
+   "product": "Beurer HD 65 warmtedeken 180 x 130 cm",
+   "prijs": 51.99,
+   "ean": "4211125400569",
+   "laagste_30d": 34.99,
    "dagen_boven": 1,
-   "dagen_gemeten": 5,
+   "dagen_gemeten": 11,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-hometrainer-onder-100-euro",
+   "grens": 100,
+   "plek": 3,
+   "product": "Infinity Goods Hometrainer Pro Plus",
+   "prijs": 109.95,
+   "ean": "8721022433264",
+   "laagste_30d": 99.95,
+   "dagen_boven": 1,
+   "dagen_gemeten": 2,
    "reden": "boven grens"
   },
   {
    "slug": "beste-kerstcadeau-onder-25-euro",
    "grens": 25,
-   "plek": 3,
-   "product": "Jumbo Jan van Haasteren Kerstmis puzzel 1000 stukjes",
-   "prijs": 25.0,
-   "ean": "8710126130070",
-   "laagste_30d": 16.09,
+   "plek": 10,
+   "product": "Happy Socks Classic Mix Giftbox 3-pack maat 36-40",
+   "prijs": 28.0,
+   "ean": "7333102254013",
+   "laagste_30d": 22.95,
    "dagen_boven": 1,
-   "dagen_gemeten": 49,
+   "dagen_gemeten": 17,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-koptelefoon-onder-100-euro",
+   "grens": 100,
+   "plek": 2,
+   "product": "JBL Live 770NC",
+   "prijs": 105.0,
+   "ean": "1200130004582",
+   "laagste_30d": 74.99,
+   "dagen_boven": 1,
+   "dagen_gemeten": 58,
    "reden": "boven grens"
   },
   {
@@ -138,11 +210,35 @@
    "grens": 100,
    "plek": 5,
    "product": "JBL Tune 770NC",
-   "prijs": 108.0,
+   "prijs": 116.0,
    "ean": "6925281974526",
    "laagste_30d": 69.99,
+   "dagen_boven": 2,
+   "dagen_gemeten": 58,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-kunstkerstboom-150-cm-onder-100-euro",
+   "grens": 100,
+   "plek": 4,
+   "product": "Black Box Trees Brampton Slim 155 x 102 cm",
+   "prijs": 102.6,
+   "ean": "8718861279764",
+   "laagste_30d": 79.0,
    "dagen_boven": 1,
-   "dagen_gemeten": 59,
+   "dagen_gemeten": 12,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-kunstkerstboom-210-cm-onder-100-euro",
+   "grens": 100,
+   "plek": 1,
+   "product": "Everlands Allison Pine 210 cm",
+   "prijs": 109.95,
+   "ean": "8718532572071",
+   "laagste_30d": 84.99,
+   "dagen_boven": 1,
+   "dagen_gemeten": 27,
    "reden": "boven grens"
   },
   {
@@ -158,6 +254,18 @@
    "reden": "boven grens"
   },
   {
+   "slug": "beste-kunstkerstboom-met-verlichting-210-cm-onder-150-euro",
+   "grens": 150,
+   "plek": 9,
+   "product": "Everlands Imperial Pine 210 cm met 380 LED en sneeuw",
+   "prijs": 239.99,
+   "ean": "8719152783113",
+   "laagste_30d": 128.25,
+   "dagen_boven": 1,
+   "dagen_gemeten": 23,
+   "reden": "boven grens"
+  },
+  {
    "slug": "beste-kunstkerstboom-met-verlichting-210-cm-onder-200-euro",
    "grens": 200,
    "plek": 5,
@@ -165,20 +273,20 @@
    "prijs": 249.99,
    "ean": "8720725373037",
    "laagste_30d": 179.99,
-   "dagen_boven": 3,
-   "dagen_gemeten": 10,
+   "dagen_boven": 4,
+   "dagen_gemeten": 11,
    "reden": "boven grens"
   },
   {
-   "slug": "beste-laptop-onder-1000-euro",
-   "grens": 1000,
+   "slug": "beste-laptop-onder-500-euro",
+   "grens": 500,
    "plek": 1,
-   "product": "Lenovo IdeaPad Slim 5 16AKP10 Ryzen AI 5 330 16 GB 512 GB",
-   "prijs": 1049.0,
-   "ean": "0199275385353",
-   "laagste_30d": 799.0,
+   "product": "Acer Aspire AL15-47P-R2LK Ryzen 3 8 GB 512 GB",
+   "prijs": 504.99,
+   "ean": "4711721090244",
+   "laagste_30d": 449.0,
    "dagen_boven": 1,
-   "dagen_gemeten": 14,
+   "dagen_gemeten": 16,
    "reden": "boven grens"
   },
   {
@@ -189,8 +297,8 @@
    "prijs": 749.0,
    "ean": "4711636695435",
    "laagste_30d": 499.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 14,
+   "dagen_boven": 2,
+   "dagen_gemeten": 15,
    "reden": "boven grens"
   },
   {
@@ -198,11 +306,23 @@
    "grens": 750,
    "plek": 2,
    "product": "Acer Aspire AL16-53P-503B Core Ultra 5 16 GB 512 GB",
-   "prijs": 780.0,
+   "prijs": 799.0,
    "ean": "4711474976987",
    "laagste_30d": 659.0,
+   "dagen_boven": 2,
+   "dagen_gemeten": 17,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-laptop-onder-750-euro",
+   "grens": 750,
+   "plek": 4,
+   "product": "ASUS Vivobook S16 S5608QA Snapdragon X 16 GB 256 GB",
+   "prijs": 899.0,
+   "ean": "4711636651943",
+   "laagste_30d": 699.0,
    "dagen_boven": 1,
-   "dagen_gemeten": 16,
+   "dagen_gemeten": 12,
    "reden": "boven grens"
   },
   {
@@ -210,11 +330,35 @@
    "grens": 400,
    "plek": 3,
    "product": "Tunturi Cardio Fit T25",
-   "prijs": 406.0,
+   "prijs": 406.98,
    "ean": "8717842034347",
    "laagste_30d": 399.0,
-   "dagen_boven": 2,
-   "dagen_gemeten": 4,
+   "dagen_boven": 3,
+   "dagen_gemeten": 5,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-loopband-onder-400-euro",
+   "grens": 400,
+   "plek": 4,
+   "product": "Fithlon Apex Auto Incline Loopband",
+   "prijs": 799.0,
+   "ean": "8720726388498",
+   "laagste_30d": 299.0,
+   "dagen_boven": 1,
+   "dagen_gemeten": 5,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-loopband-onder-500-euro",
+   "grens": 500,
+   "plek": 8,
+   "product": "Fithlon Apex Auto Incline Loopband",
+   "prijs": 799.0,
+   "ean": "8720726388498",
+   "laagste_30d": 299.0,
+   "dagen_boven": 1,
+   "dagen_gemeten": 8,
    "reden": "boven grens"
   },
   {
@@ -225,8 +369,8 @@
    "prijs": 59.99,
    "ean": "8720828027301",
    "laagste_30d": 44.99,
-   "dagen_boven": 1,
-   "dagen_gemeten": 3,
+   "dagen_boven": 2,
+   "dagen_gemeten": 4,
    "reden": "boven grens"
   },
   {
@@ -237,8 +381,8 @@
    "prijs": 119.99,
    "ean": "5060596026346",
    "laagste_30d": 94.99,
-   "dagen_boven": 7,
-   "dagen_gemeten": 9,
+   "dagen_boven": 8,
+   "dagen_gemeten": 10,
    "reden": "boven grens"
   },
   {
@@ -249,8 +393,8 @@
    "prijs": 243.0,
    "ean": "6936905901934",
    "laagste_30d": 159.99,
-   "dagen_boven": 3,
-   "dagen_gemeten": 7,
+   "dagen_boven": 4,
+   "dagen_gemeten": 8,
    "reden": "boven grens"
   },
   {
@@ -261,8 +405,8 @@
    "prijs": 579.0,
    "ean": "6979181920657",
    "laagste_30d": 429.0,
-   "dagen_boven": 2,
-   "dagen_gemeten": 32,
+   "dagen_boven": 3,
+   "dagen_gemeten": 33,
    "reden": "boven grens"
   },
   {
@@ -273,8 +417,8 @@
    "prijs": 249.95,
    "ean": "4260563037424",
    "laagste_30d": 189.95,
-   "dagen_boven": 2,
-   "dagen_gemeten": 4,
+   "dagen_boven": 3,
+   "dagen_gemeten": 5,
    "reden": "boven grens"
   },
   {
@@ -282,11 +426,23 @@
    "grens": 300,
    "plek": 1,
    "product": "Xiaomi Redmi Note 17 Pro 5G 6/256GB",
-   "prijs": 312.99,
+   "prijs": 319.99,
    "ean": "6939093009383",
    "laagste_30d": 259.0,
-   "dagen_boven": 2,
-   "dagen_gemeten": 27,
+   "dagen_boven": 3,
+   "dagen_gemeten": 28,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-smartphone-met-goede-camera-onder-300-euro",
+   "grens": 300,
+   "plek": 3,
+   "product": "Motorola moto g86 5G 8/256GB",
+   "prijs": 309.0,
+   "ean": "0840023294891",
+   "laagste_30d": 289.9,
+   "dagen_boven": 1,
+   "dagen_gemeten": 33,
    "reden": "boven grens"
   },
   {
@@ -297,8 +453,8 @@
    "prijs": 359.24,
    "ean": "6936520891986",
    "laagste_30d": 262.28,
-   "dagen_boven": 4,
-   "dagen_gemeten": 38,
+   "dagen_boven": 5,
+   "dagen_gemeten": 39,
    "reden": "boven grens"
   },
   {
@@ -306,11 +462,23 @@
    "grens": 300,
    "plek": 1,
    "product": "Xiaomi Redmi Note 17 Pro 5G 6/256GB",
-   "prijs": 312.99,
+   "prijs": 319.99,
    "ean": "6939093009383",
    "laagste_30d": 259.0,
-   "dagen_boven": 2,
-   "dagen_gemeten": 31,
+   "dagen_boven": 3,
+   "dagen_gemeten": 32,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-smartphone-onder-300-euro",
+   "grens": 300,
+   "plek": 2,
+   "product": "Motorola moto g86 5G 8/256GB",
+   "prijs": 309.0,
+   "ean": "0840023294891",
+   "laagste_30d": 289.9,
+   "dagen_boven": 1,
+   "dagen_gemeten": 33,
    "reden": "boven grens"
   },
   {
@@ -321,8 +489,8 @@
    "prijs": 359.24,
    "ean": "6936520891986",
    "laagste_30d": 262.28,
-   "dagen_boven": 4,
-   "dagen_gemeten": 38,
+   "dagen_boven": 5,
+   "dagen_gemeten": 39,
    "reden": "boven grens"
   },
   {
@@ -330,11 +498,11 @@
    "grens": 500,
    "plek": 2,
    "product": "OnePlus Nord 6 5G 8/256GB",
-   "prijs": 505.0,
+   "prijs": 509.0,
    "ean": "6921815631422",
    "laagste_30d": 453.0,
-   "dagen_boven": 3,
-   "dagen_gemeten": 29,
+   "dagen_boven": 4,
+   "dagen_gemeten": 30,
    "reden": "boven grens"
   },
   {

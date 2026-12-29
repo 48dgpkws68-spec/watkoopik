@@ -44,7 +44,7 @@
     {
       "brand": "Philips",
       "name": "Lumea IPL 9900 Series BRI951/00",
-      "price": 447.0,
+      "price": 434.99,
       "score": 9.4,
       "label": "Beste keuze",
       "reviews": "bol-score 4,5 van 5",
@@ -74,19 +74,22 @@
       "image": "https://media.s-bol.com/NzYKmP9lzyrN/vQ4P6ym/550x508.jpg",
       "ph": {
         "2026-12-26": 447.0,
-        "2026-12-27": 447.0
+        "2026-12-27": 447.0,
+        "2026-12-29": 434.99
       },
-      "low_price": 447.0,
+      "low_price": 434.99,
       "ph_ean": "8720689038133",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27",
+      "levering_check": "2026-12-29",
       "rating": 4.5,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29",
+      "prev_price": 447.0,
+      "prev_date": "2026-12-27"
     },
     {
       "brand": "Braun",
       "name": "Silk·expert Pro 5 PL5221",
-      "price": 342.99,
+      "price": 347.99,
       "score": 9.2,
       "label": null,
       "reviews": "bol-score 4,4 van 5",
@@ -116,19 +119,22 @@
       "image": "https://media.s-bol.com/7PE5RND18kZA/pZDnBlV/550x541.jpg",
       "ph": {
         "2026-12-26": 342.99,
-        "2026-12-27": 342.99
+        "2026-12-27": 342.99,
+        "2026-12-29": 347.99
       },
       "low_price": 342.99,
       "ph_ean": "8700216937818",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-27",
+      "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-29",
       "rating": 4.4,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29",
+      "prev_price": 342.99,
+      "prev_date": "2026-12-27"
     },
     {
       "brand": "Braun",
       "name": "Smart IPL Skin i·expert PL7432",
-      "price": 471.99,
+      "price": 435.99,
       "score": 9.1,
       "label": "Beste premium",
       "reviews": "bol-score 4,5 van 5",
@@ -159,14 +165,17 @@
       "image": "https://media.s-bol.com/xKpD4R7XgKK9/46r24r2/550x545.jpg",
       "ph": {
         "2026-12-26": 471.99,
-        "2026-12-27": 471.99
+        "2026-12-27": 471.99,
+        "2026-12-29": 435.99
       },
-      "low_price": 471.99,
+      "low_price": 435.99,
       "ph_ean": "8700216938235",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27",
+      "levering": "Uiterlijk 4 januari in huis",
+      "levering_check": "2026-12-29",
       "rating": 4.5,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29",
+      "prev_price": 471.99,
+      "prev_date": "2026-12-27"
     },
     {
       "brand": "Philips",
@@ -201,14 +210,15 @@
       "image": "https://media.s-bol.com/xJ2ypBz4zQ6B/w04QPJz/550x550.jpg",
       "ph": {
         "2026-12-26": 355.0,
-        "2026-12-27": 355.0
+        "2026-12-27": 355.0,
+        "2026-12-29": 355.0
       },
       "low_price": 355.0,
       "ph_ean": "8720689015578",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27",
+      "levering_check": "2026-12-29",
       "rating": 4.3,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29"
     },
     {
       "brand": "Philips",
@@ -243,21 +253,22 @@
       "image": "https://media.s-bol.com/mv5wjRDvNLqO/57rqVy8/550x565.jpg",
       "ph": {
         "2026-12-26": 284.5,
-        "2026-12-27": 292.0
+        "2026-12-27": 292.0,
+        "2026-12-29": 292.0
       },
       "low_price": 284.5,
       "ph_ean": "8710103882619",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27",
+      "levering_check": "2026-12-29",
       "rating": 4.2,
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 284.5,
       "prev_date": "2026-12-26"
     },
     {
       "brand": "Braun",
       "name": "Silk·expert Pro 3 PL3230",
-      "price": 296.99,
+      "price": 298.99,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -287,14 +298,17 @@
       "image": "https://media.s-bol.com/7ZJNXQ2pvyAG/P1WE2yW/550x557.jpg",
       "ph": {
         "2026-12-26": 296.99,
-        "2026-12-27": 296.99
+        "2026-12-27": 296.99,
+        "2026-12-29": 298.99
       },
       "low_price": 296.99,
       "ph_ean": "7500435238298",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27",
+      "levering_check": "2026-12-29",
       "rating": 4.6,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29",
+      "prev_price": 296.99,
+      "prev_date": "2026-12-27"
     },
     {
       "brand": "Laesera",
@@ -329,14 +343,15 @@
       "image": "https://media.s-bol.com/NzWgzNxxD5KK/BrWAQmQ/550x550.jpg",
       "ph": {
         "2026-12-26": 199.95,
-        "2026-12-27": 199.95
+        "2026-12-27": 199.95,
+        "2026-12-29": 199.95
       },
       "low_price": 199.95,
       "ph_ean": "8720892723505",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27",
+      "levering_check": "2026-12-29",
       "rating": 4.7,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29"
     },
     {
       "brand": "Ulike",
@@ -375,9 +390,9 @@
       },
       "low_price": 219.0,
       "ph_ean": "6974667823132",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27",
-      "synced": "2026-12-27"
+      "levering": "",
+      "levering_check": "2026-12-29",
+      "synced": "2026-12-29"
     },
     {
       "brand": "Ulike",
@@ -411,19 +426,20 @@
       "image": "https://media.s-bol.com/qyXLy6WEqg6y/vQA1AWg/550x550.jpg",
       "ph": {
         "2026-12-26": 499.99,
-        "2026-12-27": 499.99
+        "2026-12-27": 499.99,
+        "2026-12-29": 499.99
       },
       "low_price": 499.99,
       "ph_ean": "6974667829400",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27",
+      "levering_check": "2026-12-29",
       "rating": 5.0,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29"
     },
     {
       "brand": "Philips",
       "name": "Lumea Advanced BRI920/00",
-      "price": 249.99,
+      "price": 229.0,
       "score": 7.9,
       "label": null,
       "reviews": "bol-score 3,8 van 5",
@@ -452,14 +468,17 @@
       "image": "https://media.s-bol.com/8y9085wWYyml/wp5nkw8/550x491.jpg",
       "ph": {
         "2026-12-26": 249.99,
-        "2026-12-27": 249.99
+        "2026-12-27": 249.99,
+        "2026-12-29": 229.0
       },
-      "low_price": 249.99,
+      "low_price": 229.0,
       "ph_ean": "8710103884897",
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27",
+      "levering": "Uiterlijk 5 januari in huis",
+      "levering_check": "2026-12-29",
       "rating": 3.8,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29",
+      "prev_price": 249.99,
+      "prev_date": "2026-12-27"
     }
   ],
   "guide": [

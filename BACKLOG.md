@@ -305,7 +305,7 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-boxspring-onder-500-euro | slapen | boxspring onder 500 euro | De 10 beste boxsprings onder 500 euro van 2026 | 🛏️
 [x] beste-kerstverlichting-binnen | wonen | kerstverlichting binnen | De 10 beste kerstlampjes voor binnen van 2026 | 💡
 [x] beste-kunstkerstboom-met-verlichting-210-cm | wonen | kunstkerstboom met verlichting 210 cm | De 10 beste kunstkerstbomen met verlichting van 210 cm van 2026 | 🎄
-[ ] beste-tv-beugel | elektronica | tv muurbeugel | De 10 beste tv-muurbeugels van 2026 | 🔩
+[x] beste-tv-beugel | elektronica | tv muurbeugel | De 10 beste tv-muurbeugels van 2026 | 🔩
 [x] beste-dekbed-240x220 | slapen | dekbed 240x220 | De 10 beste dekbedden van 240x220 van 2026 | 🛏️ (google_wacht)
 [x] beste-qled-tv-50-inch | elektronica | qled tv 50 inch | De 10 beste QLED-tv's van 50 inch van 2026 | 📺 (google_wacht)
 [x] beste-kunstkerstboom-210-cm-onder-100-euro | wonen | kunstkerstboom 210 cm | De 10 beste kunstkerstbomen van 210 cm onder 100 euro van 2026 | 🎄 (google_wacht)
@@ -782,11 +782,11 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-spinningfiets-onder-500-euro | sport | spinningfiets | De 10 beste spinningfietsen onder 500 euro van 2026 | 🚴 (google_wacht)
 
 # Uit master 27 dec 2026
-[ ] beste-melkopschuimer | keuken | melkopschuimer | De 10 beste melkopschuimers van 2026 | 🥛
+[x] beste-melkopschuimer | keuken | melkopschuimer | De 10 beste melkopschuimers van 2026 | 🥛
 [ ] beste-parasol | klussen | zweefparasol | De 10 beste parasols van 2026 | ⛱️
 [ ] beste-kussen-nekklachten | slapen | kussen nekklachten | De 10 beste kussens tegen nekklachten van 2026 | 😴
-[ ] beste-koffiemolen | keuken | koffiemolen | De 10 beste koffiemolens van 2026 | ☕
-[ ] beste-kledingstomer | huishouden | kledingstomer | De 10 beste kledingstomers van 2026 | 👕
+[x] beste-koffiemolen | keuken | koffiemolen | De 10 beste koffiemolens van 2026 | ☕
+[x] beste-kledingstomer | huishouden | kledingstomer | De 10 beste kledingstomers van 2026 | 👕
 [ ] beste-zwembad | klussen | opzetzwembad | De 10 beste opzetzwembaden van 2026 | 🏊
 [ ] beste-traagschuimmatras | slapen | traagschuim matras | De 10 beste traagschuimmatrassen van 2026 | 🛏️
 [ ] beste-ontpluizer | huishouden | ontpluizer | De 10 beste ontpluizers van 2026 | 🧶
@@ -894,3 +894,9 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-sporthorloge-onder-150-euro | sport | sporthorloge | De 10 beste sporthorloges onder 150 euro van 2026 | ⌚ (google_wacht)
 [x] beste-hometrainer-onder-100-euro | sport | hometrainer | De 10 beste hometrainers onder 100 euro van 2026 | 🚲 (google_wacht)
 [x] beste-dekbed-1-persoons-onder-50-euro | slapen | dekbed 1 persoons | De 10 beste 1-persoons dekbedden onder 50 euro van 2026 | 🛏️ (google_wacht)
+
+# ChatGPT-spoor middagrun 28 dec 2026 (gedraaid 29 dec 02:09): goede voornemens en slapen met bedrag
+[x] beste-halterset-onder-50-euro | sport | halterset | Beste halterset onder 50 euro 2026 | 🏋️ (google_wacht)
+[x] beste-kettlebell-onder-50-euro | sport | kettlebell | Beste kettlebell onder 50 euro 2026 | 🏋️ (google_wacht)
+[x] beste-topper-90x200-onder-100-euro | slapen | topper 90x200 | Beste topper 90x200 onder 100 euro 2026 | 🛏️ (google_wacht)
+[x] beste-matras-80x200-onder-200-euro | slapen | matras 80x200 | Beste matras 80x200 onder 200 euro 2026 | 🛏️ (google_wacht)

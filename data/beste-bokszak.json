@@ -66,14 +66,15 @@
         "2026-12-24": 119.99,
         "2026-12-25": 119.99,
         "2026-12-26": 119.99,
-        "2026-12-27": 119.99
+        "2026-12-27": 119.99,
+        "2026-12-29": 119.99
       },
       "low_price": 119.99,
       "ph_ean": "8721225881664",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-27",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-29",
       "rating": 4.5,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29"
     },
     {
       "brand": "Hanumat",
@@ -118,14 +119,15 @@
         "2026-12-24": 84.99,
         "2026-12-25": 84.99,
         "2026-12-26": 84.99,
-        "2026-12-27": 84.99
+        "2026-12-27": 84.99,
+        "2026-12-29": 84.99
       },
       "low_price": 84.99,
       "ph_ean": "8717953222541",
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-27",
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2026-12-29",
       "rating": 4.7,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29"
     },
     {
       "brand": "Century",
@@ -170,13 +172,14 @@
         "2026-12-24": 644.16,
         "2026-12-25": 644.16,
         "2026-12-26": 644.16,
-        "2026-12-27": 644.16
+        "2026-12-27": 644.16,
+        "2026-12-29": 644.16
       },
       "low_price": 644.16,
       "ph_ean": "4251790300283",
-      "levering": "Uiterlijk 8 januari in huis",
-      "levering_check": "2026-12-27",
-      "synced": "2026-12-27"
+      "levering": "Uiterlijk 11 januari in huis",
+      "levering_check": "2026-12-29",
+      "synced": "2026-12-29"
     },
     {
       "brand": "AJ-Sports",
@@ -221,14 +224,15 @@
         "2026-12-24": 129.99,
         "2026-12-25": 129.99,
         "2026-12-26": 129.99,
-        "2026-12-27": 129.99
+        "2026-12-27": 129.99,
+        "2026-12-29": 129.99
       },
       "low_price": 124.99,
       "ph_ean": "8721225881633",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-27",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-29",
       "rating": 4.5,
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 124.99,
       "prev_date": "2026-12-20"
     },
@@ -275,14 +279,15 @@
         "2026-12-24": 138.32,
         "2026-12-25": 153.69,
         "2026-12-26": 153.69,
-        "2026-12-27": 153.69
+        "2026-12-27": 153.69,
+        "2026-12-29": 153.69
       },
       "low_price": 138.32,
       "ph_ean": "8719425181875",
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-27",
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2026-12-29",
       "rating": 5.0,
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 138.32,
       "prev_date": "2026-12-24"
     },
@@ -329,14 +334,15 @@
         "2026-12-24": 187.99,
         "2026-12-25": 187.99,
         "2026-12-26": 187.99,
-        "2026-12-27": 187.99
+        "2026-12-27": 187.99,
+        "2026-12-29": 187.99
       },
       "low_price": 187.99,
       "ph_ean": "5902308230828",
-      "levering": "Uiterlijk 7 januari in huis",
-      "levering_check": "2026-12-27",
+      "levering": "Uiterlijk 8 januari in huis",
+      "levering_check": "2026-12-29",
       "rating": 5.0,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29"
     },
     {
       "brand": "DBX Bushido",
@@ -381,13 +387,14 @@
         "2026-12-24": 109.99,
         "2026-12-25": 109.99,
         "2026-12-26": 109.99,
-        "2026-12-27": 109.99
+        "2026-12-27": 109.99,
+        "2026-12-29": 109.99
       },
       "low_price": 109.99,
       "ph_ean": "5904639190253",
-      "levering": "Uiterlijk 4 januari in huis",
-      "levering_check": "2026-12-27",
-      "synced": "2026-12-27"
+      "levering": "Uiterlijk 5 januari in huis",
+      "levering_check": "2026-12-29",
+      "synced": "2026-12-29"
     },
     {
       "brand": "VirtuFit",
@@ -395,7 +402,7 @@
       "price": 99.95,
       "score": 8.4,
       "label": null,
-      "reviews": "bol-score 4,6 van 5",
+      "reviews": "bol-score 4,8 van 5",
       "oneliner": "Startset met zak van 100 cm en een paar bokshandschoenen.",
       "specs": {
         "Type": "Hangend",
@@ -432,14 +439,15 @@
         "2026-12-24": 99.95,
         "2026-12-25": 99.95,
         "2026-12-26": 99.95,
-        "2026-12-27": 99.95
+        "2026-12-27": 99.95,
+        "2026-12-29": 99.95
       },
       "low_price": 99.95,
       "ph_ean": "8718591681622",
-      "levering": "Uiterlijk 30 december in huis",
-      "levering_check": "2026-12-27",
-      "rating": 4.6,
-      "synced": "2026-12-27"
+      "levering": "Op voorraad. Voor 16:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-29",
+      "rating": 4.8,
+      "synced": "2026-12-29"
     },
     {
       "brand": "Tunturi",
@@ -484,13 +492,14 @@
         "2026-12-24": 105.49,
         "2026-12-25": 105.49,
         "2026-12-26": 105.49,
-        "2026-12-27": 105.49
+        "2026-12-27": 105.49,
+        "2026-12-29": 105.49
       },
       "low_price": 70.56,
       "ph_ean": "8717842033500",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27",
-      "synced": "2026-12-27",
+      "levering_check": "2026-12-29",
+      "synced": "2026-12-29",
       "prev_price": 70.56,
       "prev_date": "2026-12-16"
     },
@@ -537,13 +546,14 @@
         "2026-12-24": 274.95,
         "2026-12-25": 274.95,
         "2026-12-26": 274.95,
-        "2026-12-27": 274.95
+        "2026-12-27": 274.95,
+        "2026-12-29": 274.95
       },
       "low_price": 274.95,
       "ph_ean": "8721644007973",
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-27",
-      "synced": "2026-12-27"
+      "levering": "Uiterlijk 4 januari in huis",
+      "levering_check": "2026-12-29",
+      "synced": "2026-12-29"
     }
   ],
   "guide": [

@@ -22,7 +22,7 @@
     {
       "brand": "SteelSeries",
       "name": "Arctis Nova 7 Gen 2",
-      "price": 149.0,
+      "price": 155.0,
       "score": 9.3,
       "label": "Beste keuze",
       "reviews": "bol-score 4,4 van 5",
@@ -54,14 +54,17 @@
         "2026-12-24": 149.0,
         "2026-12-25": 149.0,
         "2026-12-26": 149.0,
-        "2026-12-27": 149.0
+        "2026-12-27": 149.0,
+        "2026-12-29": 155.0
       },
       "low_price": 149.0,
       "ph_ean": "5707119065610",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27",
+      "levering_check": "2026-12-29",
       "rating": 4.4,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29",
+      "prev_price": 149.0,
+      "prev_date": "2026-12-27"
     },
     {
       "brand": "HyperX",
@@ -124,23 +127,24 @@
         "2026-12-24": 81.95,
         "2026-12-25": 81.95,
         "2026-12-26": 79.9,
-        "2026-12-27": 79.9
+        "2026-12-27": 79.9,
+        "2026-12-29": 79.9
       },
       "low_price": 66.0,
       "ph_ean": "0197029008237",
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 81.95,
       "prev_date": "2026-12-25",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27"
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "SteelSeries",
       "name": "Arctis Nova Pro Omni",
-      "price": 319.0,
+      "price": 260.0,
       "score": 9.2,
       "label": "Beste premium",
-      "reviews": "bol-score 4,9 van 5",
+      "reviews": "bol-score 4,7 van 5",
       "oneliner": "Topheadset met ruisonderdrukking en wisselbare accu's.",
       "specs": {
         "Verbinding": "2.4 GHz + Bluetooth",
@@ -163,7 +167,7 @@
       "text": "De SteelSeries Arctis Nova Pro Omni is de duurste headset in deze vergelijking, maar ook de meest complete. Het basisstation op je bureau heeft twee USB-aansluitingen, zodat je bijvoorbeeld je pc en PlayStation of Xbox tegelijk aansluit en met één druk op de knop wisselt. Op het station zit een display met draaiknop voor volume, equalizer en ruisonderdrukking.\n\nHet slimste onderdeel blijft het accusysteem. Je krijgt twee accu's: één zit in de headset, de andere laadt in het station. Is de accu leeg, dan wissel je hem in een paar seconden. De actieve ruisonderdrukking dempt het geluid van een ventilator of huisgenoten goed. Het geluid is gedetailleerd en via de equalizer naar smaak in te stellen. Kopers op bol geven hem gemiddeld 4,9 sterren. Je betaalt bijna het dubbele van onze winnaar, dus kies hem alleen als je de extra's echt gebruikt.",
       "ean": "5707119064903",
       "ph_ean": "5707119064903",
-      "rating": 4.9,
+      "rating": 4.7,
       "bol_title": "SteelSeries - Arctis Nova Pro Omni - Hi-Res Wireless Certified Gaming Headset - PC, PlayStation, Xbox & Switch - Midnight Blue",
       "url": "https://www.bol.com/nl/nl/p/steelseries-arctis-nova-pro-omni-hi-res-wireless-certified-gaming-headset-midnight-blue/9300000261548939/",
       "image": "https://media.s-bol.com/B4n64JMP3PwN/MwDQE9O/550x648.jpg",
@@ -207,14 +211,15 @@
         "2026-12-24": 319.0,
         "2026-12-25": 319.0,
         "2026-12-26": 319.0,
-        "2026-12-27": 319.0
+        "2026-12-27": 319.0,
+        "2026-12-29": 260.0
       },
-      "low_price": 309.99,
-      "synced": "2026-12-27",
-      "prev_price": 328.33,
-      "prev_date": "2026-12-16",
+      "low_price": 260.0,
+      "synced": "2026-12-29",
+      "prev_price": 319.0,
+      "prev_date": "2026-12-27",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27"
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Logitech G",
@@ -286,15 +291,16 @@
         "2026-12-24": 181.98,
         "2026-12-25": 181.88,
         "2026-12-26": 183.98,
-        "2026-12-27": 182.99
+        "2026-12-27": 182.99,
+        "2026-12-29": 182.99
       },
       "low_price": 148.47,
       "ph_ean": "5099206109070",
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 183.98,
       "prev_date": "2026-12-26",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27"
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Sony",
@@ -327,10 +333,8 @@
       "bol_title": "Sony INZONE H9 II – Draadloze Gaming Headset - Noise Cancelling - PS4/5 & PC - Zwart",
       "url": "https://www.bol.com/nl/nl/p/sony-inzone-h9-ii-draadloze-gaming-headset-noise-cancelling-zwart/9300000238364057/",
       "image": "https://media.s-bol.com/go2oLWOANvwG/P1r8oXz/550x560.jpg",
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "ph": {
-        "2026-10-28": 224.9,
-        "2026-10-29": 224.9,
         "2026-10-30": 224.9,
         "2026-10-31": 224.9,
         "2026-11-01": 224.9,
@@ -387,20 +391,21 @@
         "2026-12-24": 186.0,
         "2026-12-25": 186.0,
         "2026-12-26": 186.0,
-        "2026-12-27": 186.0
+        "2026-12-27": 186.0,
+        "2026-12-29": 186.0
       },
       "low_price": 169.0,
       "prev_price": 169.0,
       "prev_date": "2026-12-16",
       "ph_ean": "4548736170964",
       "rating": 4.5,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-27"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Razer",
       "name": "BlackShark V2 Pro (2023)",
-      "price": 125.0,
+      "price": 149.0,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 4,0 van 5",
@@ -467,16 +472,17 @@
         "2026-12-24": 125.0,
         "2026-12-25": 125.0,
         "2026-12-26": 125.0,
-        "2026-12-27": 125.0
+        "2026-12-27": 125.0,
+        "2026-12-29": 149.0
       },
       "low_price": 123.0,
       "ph_ean": "8887910060131",
-      "synced": "2026-12-27",
-      "prev_price": 124.0,
-      "prev_date": "2026-12-18",
+      "synced": "2026-12-29",
+      "prev_price": 125.0,
+      "prev_date": "2026-12-27",
       "rating": 4.0,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27"
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "HyperX",
@@ -509,10 +515,8 @@
       "bol_title": "HyperX Cloud Alpha Draadloze Gaming Headset - Zwart/Rood",
       "url": "https://www.bol.com/nl/nl/p/hyperx-cloud-alpha-draadloze-gaming-headset-zwart-rood/9300000089627596/",
       "image": "https://media.s-bol.com/qkPPAgNXkNMR/P1Mrr1y/550x536.jpg",
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "ph": {
-        "2026-10-28": 129.0,
-        "2026-10-29": 129.0,
         "2026-10-30": 129.0,
         "2026-10-31": 129.0,
         "2026-11-01": 129.0,
@@ -569,15 +573,16 @@
         "2026-12-24": 129.0,
         "2026-12-25": 129.0,
         "2026-12-26": 129.0,
-        "2026-12-27": 129.0
+        "2026-12-27": 129.0,
+        "2026-12-29": 129.0
       },
       "low_price": 109.0,
       "prev_price": 109.0,
       "prev_date": "2026-10-21",
       "ph_ean": "0196188046036",
       "rating": 4.5,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-27"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Corsair",
@@ -660,16 +665,17 @@
         "2026-12-24": 194.0,
         "2026-12-25": 194.0,
         "2026-12-26": 194.0,
-        "2026-12-27": 194.0
+        "2026-12-27": 194.0,
+        "2026-12-29": 194.0
       },
       "low_price": 159.0,
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "ph_ean": "0840006605836",
       "prev_price": 189.0,
       "prev_date": "2026-12-13",
       "rating": 4.1,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27"
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Turtle Beach",
@@ -706,18 +712,19 @@
       "ph": {
         "2026-12-25": 100.0,
         "2026-12-26": 100.0,
-        "2026-12-27": 100.0
+        "2026-12-27": 100.0,
+        "2026-12-29": 100.0
       },
       "low_price": 100.0,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27",
+      "levering_check": "2026-12-29",
       "rating": 4.3,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29"
     },
     {
       "brand": "Razer",
       "name": "BlackShark V2 X",
-      "price": 52.7,
+      "price": 59.0,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 4,1 van 5",
@@ -745,10 +752,8 @@
       "bol_title": "Razer Blackshark V2 X - Gaming Headset - 7.1 Surround - Voor PC/PS4/Xbox One/Nintendo Switch - Zwart",
       "url": "https://www.bol.com/nl/nl/p/razer-blackshark-v2-x-gaming-headset-geschikt-voor-pc-consoles-zwart/9300000003894968/",
       "image": "https://media.s-bol.com/xrRKrxWGAk93/lOXB7gg/550x696.jpg",
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "ph": {
-        "2026-10-28": 43.59,
-        "2026-10-29": 44.99,
         "2026-10-30": 44.99,
         "2026-10-31": 44.99,
         "2026-11-01": 44.99,
@@ -805,15 +810,16 @@
         "2026-12-24": 47.95,
         "2026-12-25": 47.95,
         "2026-12-26": 52.7,
-        "2026-12-27": 52.7
+        "2026-12-27": 52.7,
+        "2026-12-29": 59.0
       },
       "low_price": 40.99,
-      "prev_price": 47.95,
-      "prev_date": "2026-12-25",
+      "prev_price": 52.7,
+      "prev_date": "2026-12-27",
       "ph_ean": "8886419378396",
       "rating": 4.1,
-      "levering": "Uiterlijk 30 december in huis",
-      "levering_check": "2026-12-27"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-29"
     }
   ],
   "guide": [

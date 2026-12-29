@@ -80,11 +80,11 @@
       "low_price": 33.0,
       "ph_ean": "8720967840205",
       "rating": 5.0,
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 35.63,
       "prev_date": "2026-12-14",
       "levering": "",
-      "levering_check": "2026-12-27"
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Treb",
@@ -136,19 +136,20 @@
         "2026-12-24": 25.5,
         "2026-12-25": 25.5,
         "2026-12-26": 25.5,
-        "2026-12-27": 25.5
+        "2026-12-27": 25.5,
+        "2026-12-29": 25.5
       },
       "low_price": 25.5,
       "ph_ean": "8718533070828",
       "rating": 4.8,
-      "synced": "2026-12-27",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
-      "levering_check": "2026-12-27"
+      "synced": "2026-12-29",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, donderdag in huis",
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "HOOMstyle",
       "name": "Excellent Slim 150 cm",
-      "price": 100.0,
+      "price": 125.0,
       "score": 8.8,
       "label": "Beste premium",
       "reviews": "bol-score 4,1 van 5",
@@ -192,16 +193,18 @@
         "2026-12-23": 100.0,
         "2026-12-24": 100.0,
         "2026-12-25": 100.0,
-        "2026-12-26": 100.0
+        "2026-12-26": 100.0,
+        "2026-12-27": 100.0,
+        "2026-12-29": 125.0
       },
       "low_price": 100.0,
       "ph_ean": "8720955640930",
       "rating": 4.1,
-      "synced": "2026-12-27",
-      "levering": "",
-      "levering_check": "2026-12-27",
-      "prev_price": 125.0,
-      "prev_date": "2026-12-16"
+      "synced": "2026-12-29",
+      "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-29",
+      "prev_price": 100.0,
+      "prev_date": "2026-12-27"
     },
     {
       "brand": "Triumph Tree",
@@ -252,11 +255,11 @@
       "low_price": 107.95,
       "ph_ean": "8712799685215",
       "rating": 4.5,
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 107.99,
       "prev_date": "2026-12-12",
       "levering": "",
-      "levering_check": "2026-12-27"
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Black Box Trees",
@@ -304,14 +307,15 @@
         "2026-12-24": 32.95,
         "2026-12-25": 32.95,
         "2026-12-26": 32.95,
-        "2026-12-27": 32.95
+        "2026-12-27": 32.95,
+        "2026-12-29": 32.95
       },
       "low_price": 32.95,
       "ph_ean": "8720983042850",
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-27",
+      "levering": "Uiterlijk 2 januari in huis",
+      "levering_check": "2026-12-29",
       "rating": 4.4,
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 34.95,
       "prev_date": "2026-12-23"
     },
@@ -364,13 +368,14 @@
         "2026-12-24": 64.99,
         "2026-12-25": 64.99,
         "2026-12-26": 64.99,
-        "2026-12-27": 64.99
+        "2026-12-27": 64.99,
+        "2026-12-29": 64.99
       },
       "low_price": 64.99,
       "ph_ean": "8721458035360",
-      "synced": "2026-12-27",
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-27"
+      "synced": "2026-12-29",
+      "levering": "Uiterlijk 31 december in huis",
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Everlands",
@@ -421,24 +426,25 @@
         "2026-12-24": 35.0,
         "2026-12-25": 35.0,
         "2026-12-26": 35.0,
-        "2026-12-27": 35.99
+        "2026-12-27": 35.99,
+        "2026-12-29": 35.99
       },
       "low_price": 35.0,
       "ph_ean": "8718533661361",
       "rating": 4.6,
-      "synced": "2026-12-27",
-      "levering": "Uiterlijk 30 december in huis",
-      "levering_check": "2026-12-27",
+      "synced": "2026-12-29",
+      "levering": "Uiterlijk 31 december in huis",
+      "levering_check": "2026-12-29",
       "prev_price": 35.0,
       "prev_date": "2026-12-26"
     },
     {
       "brand": "Black Box Trees",
       "name": "Charlton smal met sneeuw 155 cm",
-      "price": 36.09,
+      "price": 38.59,
       "score": 8.3,
       "label": null,
-      "reviews": "bol-score 4,5 van 5",
+      "reviews": "bol-score 4,6 van 5",
       "oneliner": "De smalle Charlton van 48 cm met een laag kunstsneeuw.",
       "specs": {
         "Hoogte": "155 cm",
@@ -481,16 +487,17 @@
         "2026-12-24": 33.39,
         "2026-12-25": 33.39,
         "2026-12-26": 33.39,
-        "2026-12-27": 36.09
+        "2026-12-27": 36.09,
+        "2026-12-29": 38.59
       },
       "low_price": 33.39,
       "ph_ean": "8720967840304",
-      "rating": 4.5,
-      "synced": "2026-12-27",
-      "prev_price": 33.39,
-      "prev_date": "2026-12-26",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-27"
+      "rating": 4.6,
+      "synced": "2026-12-29",
+      "prev_price": 36.09,
+      "prev_date": "2026-12-27",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "COSTWAY",
@@ -498,7 +505,7 @@
       "price": 59.99,
       "score": 8.0,
       "label": null,
-      "reviews": "bol-score 3,5 van 5",
+      "reviews": "bol-score 3,6 van 5",
       "oneliner": "Potloodboom met 309 takpunten en 100 warm witte lampjes.",
       "specs": {
         "Hoogte": "150 cm",
@@ -541,14 +548,15 @@
         "2026-12-24": 58.49,
         "2026-12-25": 58.49,
         "2026-12-26": 58.49,
-        "2026-12-27": 59.99
+        "2026-12-27": 59.99,
+        "2026-12-29": 59.99
       },
       "low_price": 58.49,
       "ph_ean": "0602226142344",
-      "rating": 3.5,
-      "synced": "2026-12-27",
-      "levering": "Uiterlijk 7 januari in huis",
-      "levering_check": "2026-12-27",
+      "rating": 3.6,
+      "synced": "2026-12-29",
+      "levering": "Uiterlijk 8 januari in huis",
+      "levering_check": "2026-12-29",
       "prev_price": 58.49,
       "prev_date": "2026-12-26"
     },
@@ -598,9 +606,9 @@
       },
       "low_price": 82.99,
       "ph_ean": "5906599647679",
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "levering": "",
-      "levering_check": "2026-12-27"
+      "levering_check": "2026-12-29"
     }
   ],
   "guide": [

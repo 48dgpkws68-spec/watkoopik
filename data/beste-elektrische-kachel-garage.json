@@ -62,14 +62,15 @@
         "2026-12-24": 54.95,
         "2026-12-25": 54.95,
         "2026-12-26": 54.95,
-        "2026-12-27": 54.95
+        "2026-12-27": 54.95,
+        "2026-12-29": 54.95
       },
       "low_price": 54.95,
       "ph_ean": "8717479099566",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-27",
+      "levering": "Op voorraad. Voor 20:30 uur besteld, morgen in huis",
+      "levering_check": "2026-12-29",
       "rating": 4.7,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29"
     },
     {
       "brand": "Emerio",
@@ -110,14 +111,15 @@
         "2026-12-24": 49.99,
         "2026-12-25": 49.99,
         "2026-12-26": 49.99,
-        "2026-12-27": 49.99
+        "2026-12-27": 49.99,
+        "2026-12-29": 49.99
       },
       "low_price": 49.99,
       "ph_ean": "7333282020958",
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-27",
+      "levering": "Uiterlijk 4 januari in huis",
+      "levering_check": "2026-12-29",
       "rating": 4.2,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29"
     },
     {
       "brand": "Rowi",
@@ -158,19 +160,20 @@
         "2026-12-24": 39.95,
         "2026-12-25": 39.95,
         "2026-12-26": 39.95,
-        "2026-12-27": 39.95
+        "2026-12-27": 39.95,
+        "2026-12-29": 39.95
       },
       "low_price": 39.95,
       "ph_ean": "4015671980663",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-27",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-29",
       "rating": 5.0,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29"
     },
     {
       "brand": "Eurom",
       "name": "EK2K Round werkplaatskachel 2000 W",
-      "price": 34.1,
+      "price": 34.4,
       "score": 8.8,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,5 van 5",
@@ -206,21 +209,22 @@
         "2026-12-24": 32.8,
         "2026-12-25": 34.5,
         "2026-12-26": 34.1,
-        "2026-12-27": 34.1
+        "2026-12-27": 34.1,
+        "2026-12-29": 34.4
       },
       "low_price": 32.8,
       "ph_ean": "8713415340143",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-27",
+      "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-29",
       "rating": 4.5,
-      "synced": "2026-12-27",
-      "prev_price": 34.5,
-      "prev_date": "2026-12-25"
+      "synced": "2026-12-29",
+      "prev_price": 34.1,
+      "prev_date": "2026-12-27"
     },
     {
       "brand": "VONROC",
       "name": "Straalkachel 3000 W keramisch",
-      "price": 44.95,
+      "price": 41.95,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -256,14 +260,17 @@
         "2026-12-24": 44.95,
         "2026-12-25": 44.95,
         "2026-12-26": 44.95,
-        "2026-12-27": 44.95
+        "2026-12-27": 44.95,
+        "2026-12-29": 41.95
       },
-      "low_price": 44.95,
+      "low_price": 41.95,
       "ph_ean": "8717479098200",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-27",
+      "levering": "Op voorraad. Voor 20:30 uur besteld, morgen in huis",
+      "levering_check": "2026-12-29",
       "rating": 4.5,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29",
+      "prev_price": 44.95,
+      "prev_date": "2026-12-27"
     },
     {
       "brand": "Emerio",
@@ -305,14 +312,15 @@
         "2026-12-24": 179.0,
         "2026-12-25": 179.0,
         "2026-12-26": 179.0,
-        "2026-12-27": 179.0
+        "2026-12-27": 179.0,
+        "2026-12-29": 179.0
       },
       "low_price": 179.0,
       "ph_ean": "7333282020972",
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-27",
+      "levering": "Uiterlijk 4 januari in huis",
+      "levering_check": "2026-12-29",
       "rating": 4.2,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29"
     },
     {
       "brand": "HOME It",
@@ -357,9 +365,9 @@
       },
       "low_price": 109.99,
       "ph_ean": "5708614580745",
-      "levering": "1 - 2 weken",
-      "levering_check": "2026-12-27",
-      "synced": "2026-12-27"
+      "levering": "",
+      "levering_check": "2026-12-29",
+      "synced": "2026-12-29"
     },
     {
       "brand": "Remko",
@@ -399,18 +407,19 @@
         "2026-12-24": 170.0,
         "2026-12-25": 170.0,
         "2026-12-26": 170.0,
-        "2026-12-27": 170.0
+        "2026-12-27": 170.0,
+        "2026-12-29": 170.0
       },
       "low_price": 170.0,
       "ph_ean": "4026415072735",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-27",
-      "synced": "2026-12-27"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-29",
+      "synced": "2026-12-29"
     },
     {
       "brand": "Perel",
       "name": "Elektrische ventilatorkachel 3300 W IP24",
-      "price": 69.99,
+      "price": 75.0,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 3,5 van 5",
@@ -446,14 +455,17 @@
         "2026-12-24": 69.99,
         "2026-12-25": 69.99,
         "2026-12-26": 69.99,
-        "2026-12-27": 69.99
+        "2026-12-27": 69.99,
+        "2026-12-29": 75.0
       },
       "low_price": 69.99,
       "ph_ean": "5410329763626",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
-      "levering_check": "2026-12-27",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-29",
       "rating": 3.5,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29",
+      "prev_price": 69.99,
+      "prev_date": "2026-12-27"
     },
     {
       "brand": "YATO",
@@ -493,13 +505,14 @@
         "2026-12-24": 49.99,
         "2026-12-25": 49.99,
         "2026-12-26": 49.99,
-        "2026-12-27": 49.99
+        "2026-12-27": 49.99,
+        "2026-12-29": 49.99
       },
       "low_price": 49.99,
       "ph_ean": "5906083109898",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-27",
-      "synced": "2026-12-27"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-29",
+      "synced": "2026-12-29"
     }
   ],
   "guide": [

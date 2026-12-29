@@ -67,13 +67,14 @@
         "2026-12-24": 50.65,
         "2026-12-25": 50.65,
         "2026-12-26": 50.65,
-        "2026-12-27": 45.95
+        "2026-12-27": 45.95,
+        "2026-12-29": 45.95
       },
       "low_price": 45.95,
       "ph_ean": "8720983084713",
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-27",
-      "synced": "2026-12-27",
+      "levering": "Uiterlijk 2 januari in huis",
+      "levering_check": "2026-12-29",
+      "synced": "2026-12-29",
       "rating": 4.3,
       "prev_price": 50.65,
       "prev_date": "2026-12-26"
@@ -123,13 +124,14 @@
         "2026-12-24": 157.95,
         "2026-12-25": 160.95,
         "2026-12-26": 160.95,
-        "2026-12-27": 160.95
+        "2026-12-27": 160.95,
+        "2026-12-29": 160.95
       },
       "low_price": 157.95,
       "ph_ean": "8721325475091",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
-      "levering_check": "2026-12-27",
-      "synced": "2026-12-27",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-29",
+      "synced": "2026-12-29",
       "prev_price": 157.95,
       "prev_date": "2026-12-24"
     },
@@ -183,12 +185,13 @@
         "2026-12-24": 34.95,
         "2026-12-25": 34.95,
         "2026-12-26": 34.95,
-        "2026-12-27": 34.95
+        "2026-12-27": 34.95,
+        "2026-12-29": 34.95
       },
       "low_price": 34.95,
-      "synced": "2026-12-27",
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-27",
+      "synced": "2026-12-29",
+      "levering": "Uiterlijk 2 januari in huis",
+      "levering_check": "2026-12-29",
       "prev_price": 35.95,
       "prev_date": "2026-12-21"
     },
@@ -236,9 +239,9 @@
       },
       "low_price": 37.99,
       "ph_ean": "8720648410178",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-27",
-      "synced": "2026-12-27",
+      "levering": "",
+      "levering_check": "2026-12-29",
+      "synced": "2026-12-29",
       "rating": 4.6,
       "prev_price": 37.99,
       "prev_date": "2026-12-26"
@@ -306,12 +309,12 @@
       },
       "low_price": 49.94,
       "ph_ean": "8720194550601",
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 79.54,
       "prev_date": "2026-12-23",
       "rating": 3.5,
       "levering": "",
-      "levering_check": "2026-12-27"
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Treb",
@@ -357,13 +360,14 @@
         "2026-12-24": 39.99,
         "2026-12-25": 39.99,
         "2026-12-26": 39.99,
-        "2026-12-27": 39.99
+        "2026-12-27": 39.99,
+        "2026-12-29": 39.99
       },
       "low_price": 39.99,
       "ph_ean": "8718533070835",
-      "levering": "Uiterlijk 30 december in huis",
-      "levering_check": "2026-12-27",
-      "synced": "2026-12-27",
+      "levering": "Uiterlijk 31 december in huis",
+      "levering_check": "2026-12-29",
+      "synced": "2026-12-29",
       "rating": 4.6
     },
     {
@@ -372,7 +376,7 @@
       "price": 69.99,
       "score": 8.3,
       "label": null,
-      "reviews": "bol-score 3,5 van 5",
+      "reviews": "bol-score 3,6 van 5",
       "oneliner": "Besneeuwde potloodboom van 60 cm breed met 250 warmwitte LED.",
       "specs": {
         "Hoogte": "180 cm",
@@ -430,24 +434,25 @@
         "2026-12-24": 69.99,
         "2026-12-25": 69.99,
         "2026-12-26": 69.99,
-        "2026-12-27": 69.99
+        "2026-12-27": 69.99,
+        "2026-12-29": 69.99
       },
       "low_price": 69.99,
       "ph_ean": "0602226069931",
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 79.99,
       "prev_date": "2026-11-30",
-      "rating": 3.5,
-      "levering": "Uiterlijk 7 januari in huis",
-      "levering_check": "2026-12-27"
+      "rating": 3.6,
+      "levering": "Uiterlijk 8 januari in huis",
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Black Box Trees",
       "name": "Charlton smal 155 cm met sneeuw",
-      "price": 36.09,
+      "price": 38.59,
       "score": 8.0,
       "label": null,
-      "reviews": "bol-score 4,5 van 5",
+      "reviews": "bol-score 4,6 van 5",
       "oneliner": "Besneeuwde pilaarboom van 155 cm en maar 48 cm breed.",
       "specs": {
         "Hoogte": "155 cm",
@@ -491,15 +496,16 @@
         "2026-12-24": 33.39,
         "2026-12-25": 33.39,
         "2026-12-26": 33.39,
-        "2026-12-27": 36.09
+        "2026-12-27": 36.09,
+        "2026-12-29": 38.59
       },
       "low_price": 33.39,
-      "rating": 4.5,
-      "synced": "2026-12-27",
-      "prev_price": 33.39,
-      "prev_date": "2026-12-26",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-27"
+      "rating": 4.6,
+      "synced": "2026-12-29",
+      "prev_price": 36.09,
+      "prev_date": "2026-12-27",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Kerstkroon",
@@ -543,10 +549,10 @@
         "2026-12-15": 49.95
       },
       "low_price": 49.95,
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "rating": 4.0,
       "levering": "",
-      "levering_check": "2026-12-27"
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Costway",
@@ -554,7 +560,7 @@
       "price": 53.99,
       "score": 7.7,
       "label": null,
-      "reviews": "bol-score 3,5 van 5",
+      "reviews": "bol-score 3,6 van 5",
       "oneliner": "De smalste boom in deze lijst: 45 cm breed met 130 led.",
       "specs": {
         "Hoogte": "150 cm",
@@ -597,13 +603,14 @@
         "2026-12-24": 51.29,
         "2026-12-25": 51.29,
         "2026-12-26": 51.29,
-        "2026-12-27": 53.99
+        "2026-12-27": 53.99,
+        "2026-12-29": 53.99
       },
       "low_price": 51.29,
-      "rating": 3.5,
-      "synced": "2026-12-27",
-      "levering": "Uiterlijk 7 januari in huis",
-      "levering_check": "2026-12-27",
+      "rating": 3.6,
+      "synced": "2026-12-29",
+      "levering": "Uiterlijk 8 januari in huis",
+      "levering_check": "2026-12-29",
       "prev_price": 51.29,
       "prev_date": "2026-12-26"
     }

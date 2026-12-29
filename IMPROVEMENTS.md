@@ -898,3 +898,12 @@ Elke avond kiest de verbeterronde 1 tot 3 verbeteringen op basis van Umami, Sear
 - Gedaan: nr. 1 niet meer leverbaar (voorraad --nu 04:51) in 11 gidsen, leverbare nr. uit de eigen lijst omhoog geschoven, verdict, FAQ, kies-teksten en nummers mee aangepast, wissels + changelog bijgewerkt: tv-onder-500 (CHiQ U55QST en M55QN9G -> Samsung UE55U7090H 449), tv-65-inch (LG G6 -> Samsung QE65S95H 1999), oled-tv-65-inch (LG G6 -> LG C5 1549), tv-75-inch-onder-1000 (Hisense 75E7S -> Samsung UE75M74H 823), tv-ambilight (55OLED761 -> 55OLED911 1749), mini-led-tv (TCL 55Q7D Pro -> Hisense 55E8S 629), qled-tv-50-inch (Hisense 50U7SE -> 50E7S 389,99), smartwatch-onder-150 (Huawei GT 5 -> Garmin Forerunner 55 137,95), koptelefoon-onder-100 (Space One -> Sony WH-CH720N 71,09), lego-technic (Skyline 42210 -> Ferrari SF-24 149,99), samsung-smartphone (S26 Ultra -> S26 789).
 - Idee voor later: zelfde wissel voor fohn (Dyson), gourmetstel (BOSKA + Bourgini), roeitrainer (Concept2), nat-droog-vloerreiniger (Roborock F25 XT); lijsten aanvullen tot 10 met leverbare kandidaten.
 - Voor Nick: niets.
+
+## 2026-12-28 (avondronde, gestart 00:24)
+- Signalen: Umami en Search Console niet opgehaald (lokaal gewerkt); bol-cijfers: niet automatisch beschikbaar.
+- Signalen: voorraad --nu 4631 EAN's, 242 niet leverbaar; Prijsgrens 40 (was 25, gestegen na feestdagen), Reviewclaims 9. Build OK (610 gidsen), linkcontrole OK.
+- Gedaan: laptop-voor-studenten nr. 1 MacBook Air M2 niet leverbaar: Lenovo IdeaPad Slim 3 (679) naar 1, M5 naar 2; verdict, FAQ, M5-tekst en wissels mee. Verwacht: werkende koopknop in januari-uitverkoop.
+- Gedaan: 3 reviewscores gelijkgezet (roeitrainer-inklapbaar, smartphone, stepper), kies_prijs --fix 18 haakjesprijzen.
+- Social: niet gecontroleerd deze ronde.
+- Idee voor later: Prijsgrens 40 nalopen; nr. 2/3 niet leverbaar in dekbed-200x220 (Fabiola), laptop-onder-1000, smartwatch/sporthorloge-onder-200, tv-65-onder-700, qled-tv-65.
+- Voor Nick: niets.

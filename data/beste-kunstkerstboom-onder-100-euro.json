@@ -93,16 +93,17 @@
         "2026-12-24": 89.0,
         "2026-12-25": 89.0,
         "2026-12-26": 89.0,
-        "2026-12-27": 89.0
+        "2026-12-27": 89.0,
+        "2026-12-29": 89.0
       },
       "low_price": 79.99,
       "ph_ean": "8717931854375",
       "rating": 4.5,
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 79.99,
       "prev_date": "2026-12-08",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
-      "levering_check": "2026-12-27"
+      "levering": "Op voorraad. Voor 15:00 uur besteld, donderdag in huis",
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Black Box Trees",
@@ -154,12 +155,13 @@
         "2026-12-24": 34.95,
         "2026-12-25": 34.95,
         "2026-12-26": 34.95,
-        "2026-12-27": 34.95
+        "2026-12-27": 34.95,
+        "2026-12-29": 34.95
       },
       "low_price": 34.95,
-      "synced": "2026-12-27",
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-27",
+      "synced": "2026-12-29",
+      "levering": "Uiterlijk 2 januari in huis",
+      "levering_check": "2026-12-29",
       "prev_price": 35.95,
       "prev_date": "2026-12-21"
     },
@@ -233,16 +235,17 @@
         "2026-12-24": 66.95,
         "2026-12-25": 66.95,
         "2026-12-26": 66.95,
-        "2026-12-27": 66.95
+        "2026-12-27": 66.95,
+        "2026-12-29": 66.95
       },
       "low_price": 51.44,
       "ph_ean": "8718861510638",
       "rating": 3.8,
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 67.95,
       "prev_date": "2026-12-21",
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-27"
+      "levering": "Uiterlijk 2 januari in huis",
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Everlands",
@@ -282,9 +285,9 @@
       "low_price": 89.99,
       "ph_ean": "8718532241519",
       "levering": "",
-      "levering_check": "2026-12-27",
+      "levering_check": "2026-12-29",
       "rating": 4.6,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29"
     },
     {
       "brand": "Springos",
@@ -354,16 +357,17 @@
         "2026-12-24": 29.95,
         "2026-12-25": 29.95,
         "2026-12-26": 29.95,
-        "2026-12-27": 29.95
+        "2026-12-27": 29.95,
+        "2026-12-29": 29.95
       },
       "low_price": 29.95,
       "ph_ean": "5907719441733",
       "rating": 4.6,
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 38.95,
       "prev_date": "2026-12-08",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-27"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Nordlandia",
@@ -435,21 +439,22 @@
         "2026-12-24": 94.95,
         "2026-12-25": 94.95,
         "2026-12-26": 94.95,
-        "2026-12-27": 94.95
+        "2026-12-27": 94.95,
+        "2026-12-29": 94.95
       },
       "low_price": 79.95,
       "ph_ean": "8721022431031",
       "rating": 4.2,
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 89.95,
       "prev_date": "2026-12-09",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-27"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Black Box Trees",
       "name": "Charlton 185 cm met LED",
-      "price": 49.99,
+      "price": 47.99,
       "score": 7.9,
       "label": null,
       "reviews": "bol-score 4,0 van 5",
@@ -516,21 +521,22 @@
         "2026-12-24": 52.99,
         "2026-12-25": 52.99,
         "2026-12-26": 52.99,
-        "2026-12-27": 49.99
+        "2026-12-27": 49.99,
+        "2026-12-29": 47.99
       },
-      "low_price": 49.99,
+      "low_price": 47.99,
       "ph_ean": "8718861279399",
       "rating": 4.0,
-      "synced": "2026-12-27",
-      "prev_price": 52.99,
-      "prev_date": "2026-12-26",
+      "synced": "2026-12-29",
+      "prev_price": 49.99,
+      "prev_date": "2026-12-27",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27"
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Everlands",
       "name": "Killington 180 cm",
-      "price": 68.0,
+      "price": 70.8,
       "oneliner": "Middenbrede boom van 93 cm met 861 takjes van een bekend merk.",
       "pros": [
         "93 cm breed, past in de meeste kamers",
@@ -572,16 +578,17 @@
         "2026-12-24": 71.27,
         "2026-12-25": 49.99,
         "2026-12-26": 49.99,
-        "2026-12-27": 68.0
+        "2026-12-27": 68.0,
+        "2026-12-29": 70.8
       },
       "low_price": 49.99,
       "ph_ean": "8720194653227",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-27",
+      "levering": "Uiterlijk 2 januari in huis",
+      "levering_check": "2026-12-29",
       "rating": 5.0,
-      "synced": "2026-12-27",
-      "prev_price": 49.99,
-      "prev_date": "2026-12-26",
+      "synced": "2026-12-29",
+      "prev_price": 68.0,
+      "prev_date": "2026-12-27",
       "label": null
     },
     {
@@ -628,14 +635,15 @@
         "2026-12-24": 34.95,
         "2026-12-25": 34.95,
         "2026-12-26": 34.95,
-        "2026-12-27": 42.95
+        "2026-12-27": 42.95,
+        "2026-12-29": 42.95
       },
       "low_price": 34.95,
       "ph_ean": "8721022431024",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-27",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-29",
       "rating": 4.2,
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 34.95,
       "prev_date": "2026-12-26",
       "label": null
@@ -684,14 +692,15 @@
         "2026-12-24": 37.95,
         "2026-12-25": 37.95,
         "2026-12-26": 37.95,
-        "2026-12-27": 37.95
+        "2026-12-27": 37.95,
+        "2026-12-29": 37.95
       },
       "low_price": 29.99,
       "ph_ean": "8718861279351",
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-27",
+      "levering": "Uiterlijk 2 januari in huis",
+      "levering_check": "2026-12-29",
       "rating": 4.1,
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 39.95,
       "prev_date": "2026-12-23",
       "label": null

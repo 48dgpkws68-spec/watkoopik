@@ -61,14 +61,15 @@
         "2026-12-24": 899.0,
         "2026-12-25": 899.0,
         "2026-12-26": 899.0,
-        "2026-12-27": 899.0
+        "2026-12-27": 899.0,
+        "2026-12-29": 899.0
       },
       "low_price": 899.0,
       "ph_ean": "8719689982454",
-      "levering": "Uiterlijk 30 december in huis",
-      "levering_check": "2026-12-27",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-29",
       "rating": 4.5,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29"
     },
     {
       "brand": "Tunturi",
@@ -112,10 +113,10 @@
       },
       "low_price": 999.0,
       "ph_ean": "8717842031223",
-      "levering": "Uiterlijk 30 december in huis",
-      "levering_check": "2026-12-27",
+      "levering": "",
+      "levering_check": "2026-12-29",
       "rating": 3.5,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29"
     },
     {
       "brand": "Flow Fitness",
@@ -155,13 +156,14 @@
         "2026-12-24": 1999.0,
         "2026-12-25": 1999.0,
         "2026-12-26": 1999.0,
-        "2026-12-27": 1999.0
+        "2026-12-27": 1999.0,
+        "2026-12-29": 1999.0
       },
       "low_price": 1999.0,
       "ph_ean": "8721531101005",
-      "levering": "Uiterlijk 30 december in huis",
-      "levering_check": "2026-12-27",
-      "synced": "2026-12-27"
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-29",
+      "synced": "2026-12-29"
     },
     {
       "brand": "Tunturi",
@@ -201,14 +203,15 @@
         "2026-12-24": 899.0,
         "2026-12-25": 899.0,
         "2026-12-26": 899.0,
-        "2026-12-27": 929.0
+        "2026-12-27": 929.0,
+        "2026-12-29": 929.0
       },
       "low_price": 899.0,
       "ph_ean": "8717842029886",
       "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-27",
+      "levering_check": "2026-12-29",
       "rating": 3.5,
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 899.0,
       "prev_date": "2026-12-26"
     },
@@ -250,21 +253,22 @@
         "2026-12-24": 599.0,
         "2026-12-25": 599.0,
         "2026-12-26": 599.0,
-        "2026-12-27": 599.0
+        "2026-12-27": 599.0,
+        "2026-12-29": 599.0
       },
       "low_price": 599.0,
       "ph_ean": "8718627090466",
-      "levering": "Uiterlijk 30 december in huis",
-      "levering_check": "2026-12-27",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-29",
       "rating": 4.4,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29"
     },
     {
       "brand": "Fithlon",
       "name": "Apex Auto Incline Loopband",
       "ean": "8720726388498",
-      "price": 299.0,
-      "reviews": "bol-score 4,9 van 5",
+      "price": 799.0,
+      "reviews": "bol-score 4,8 van 5",
       "pros": [
         "Elektrische helling tot 15 procent",
         "Belastbaar tot 150 kg",
@@ -296,14 +300,17 @@
         "2026-12-24": 299.0,
         "2026-12-25": 299.0,
         "2026-12-26": 299.0,
-        "2026-12-27": 299.0
+        "2026-12-27": 299.0,
+        "2026-12-29": 799.0
       },
       "low_price": 299.0,
       "ph_ean": "8720726388498",
       "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-27",
-      "rating": 4.9,
-      "synced": "2026-12-27"
+      "levering_check": "2026-12-29",
+      "rating": 4.8,
+      "synced": "2026-12-29",
+      "prev_price": 299.0,
+      "prev_date": "2026-12-27"
     },
     {
       "brand": "Moov",
@@ -343,14 +350,15 @@
         "2026-12-24": 379.0,
         "2026-12-25": 379.0,
         "2026-12-26": 379.0,
-        "2026-12-27": 379.0
+        "2026-12-27": 379.0,
+        "2026-12-29": 379.0
       },
       "low_price": 379.0,
       "ph_ean": "8720892912718",
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-27",
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2026-12-29",
       "rating": 4.6,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29"
     },
     {
       "brand": "Tunturi",
@@ -390,14 +398,15 @@
         "2026-12-24": 999.0,
         "2026-12-25": 999.0,
         "2026-12-26": 999.0,
-        "2026-12-27": 999.0
+        "2026-12-27": 999.0,
+        "2026-12-29": 999.0
       },
       "low_price": 999.0,
       "ph_ean": "8717842032435",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-27",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-29",
       "rating": 3.5,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29"
     },
     {
       "brand": "CITYSPORTS",
@@ -437,14 +446,15 @@
         "2026-12-24": 141.0,
         "2026-12-25": 141.0,
         "2026-12-26": 141.0,
-        "2026-12-27": 141.0
+        "2026-12-27": 141.0,
+        "2026-12-29": 141.0
       },
       "low_price": 141.0,
       "ph_ean": "8711551919391",
-      "levering": "Uiterlijk 7 januari in huis",
-      "levering_check": "2026-12-27",
+      "levering": "Uiterlijk 8 januari in huis",
+      "levering_check": "2026-12-29",
       "rating": 4.4,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29"
     },
     {
       "brand": "PULSE360",
@@ -484,14 +494,15 @@
         "2026-12-24": 169.99,
         "2026-12-25": 169.99,
         "2026-12-26": 169.99,
-        "2026-12-27": 169.99
+        "2026-12-27": 169.99,
+        "2026-12-29": 169.99
       },
       "low_price": 169.99,
       "ph_ean": "6979215870668",
-      "levering": "Uiterlijk 7 januari in huis",
-      "levering_check": "2026-12-27",
+      "levering": "Uiterlijk 8 januari in huis",
+      "levering_check": "2026-12-29",
       "rating": 4.6,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29"
     }
   ],
   "guide": [

@@ -27,7 +27,7 @@
       "price": 39.99,
       "score": 9.3,
       "label": "Beste keuze",
-      "reviews": "bol-score 4,8 van 5",
+      "reviews": "bol-score 4,7 van 5",
       "oneliner": "Loopwagen en speelpaneel in één, precies op tijd voor de eerste stapjes.",
       "specs": {
         "Leeftijd fabrikant": "9 tot 36 maanden",
@@ -94,21 +94,22 @@
         "2026-12-24": 39.99,
         "2026-12-25": 39.99,
         "2026-12-26": 39.99,
-        "2026-12-27": 39.99
+        "2026-12-27": 39.99,
+        "2026-12-29": 39.99
       },
       "low_price": 31.99,
       "ph_ean": "3417765056239",
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 39.78,
       "prev_date": "2026-12-19",
-      "rating": 4.8,
+      "rating": 4.7,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27"
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Fisher-Price",
       "name": "Kleurenringpiramide",
-      "price": 11.06,
+      "price": 11.05,
       "score": 8.9,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,9 van 5",
@@ -177,21 +178,22 @@
         "2026-12-24": 11.11,
         "2026-12-25": 11.06,
         "2026-12-26": 11.06,
-        "2026-12-27": 11.06
+        "2026-12-27": 11.06,
+        "2026-12-29": 11.05
       },
-      "low_price": 11.06,
+      "low_price": 11.05,
       "ph_ean": "0887961902242",
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "rating": 4.9,
       "prev_price": 11.11,
       "prev_date": "2026-12-24",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27"
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "BIG",
       "name": "Bobby Car Classic rood",
-      "price": 39.59,
+      "price": 39.49,
       "score": 9.1,
       "label": null,
       "reviews": "bol-score 4,9 van 5",
@@ -261,16 +263,17 @@
         "2026-12-24": 39.59,
         "2026-12-25": 39.59,
         "2026-12-26": 39.59,
-        "2026-12-27": 39.59
+        "2026-12-27": 39.59,
+        "2026-12-29": 39.49
       },
       "low_price": 35.58,
       "ph_ean": "4004943013031",
-      "synced": "2026-12-27",
-      "prev_price": 39.49,
-      "prev_date": "2026-12-23",
+      "synced": "2026-12-29",
+      "prev_price": 39.59,
+      "prev_date": "2026-12-27",
       "rating": 4.9,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27"
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "BERG",
@@ -345,16 +348,17 @@
         "2026-12-24": 109.0,
         "2026-12-25": 109.0,
         "2026-12-26": 109.0,
-        "2026-12-27": 109.0
+        "2026-12-27": 109.0,
+        "2026-12-29": 109.0
       },
       "low_price": 59.0,
       "ph_ean": "8715839065404",
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 69.0,
       "prev_date": "2026-12-21",
       "rating": 4.9,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-27"
+      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Small Foot",
@@ -389,14 +393,15 @@
       "ph": {
         "2026-12-25": 23.69,
         "2026-12-26": 23.69,
-        "2026-12-27": 23.69
+        "2026-12-27": 23.69,
+        "2026-12-29": 23.69
       },
       "low_price": 23.69,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27",
+      "levering_check": "2026-12-29",
       "rating": 5.0,
       "reviews": "bol-score 5,0 van 5",
-      "synced": "2026-12-27"
+      "synced": "2026-12-29"
     },
     {
       "brand": "VTech",
@@ -471,16 +476,17 @@
         "2026-12-24": 39.99,
         "2026-12-25": 39.99,
         "2026-12-26": 35.49,
-        "2026-12-27": 39.99
+        "2026-12-27": 39.99,
+        "2026-12-29": 39.99
       },
       "low_price": 30.49,
       "ph_ean": "3417761834237",
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 35.49,
       "prev_date": "2026-12-26",
       "rating": 4.8,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27"
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "SmartMax",
@@ -555,16 +561,17 @@
         "2026-12-24": 18.74,
         "2026-12-25": 18.74,
         "2026-12-26": 18.74,
-        "2026-12-27": 18.74
+        "2026-12-27": 18.74,
+        "2026-12-29": 18.74
       },
       "low_price": 18.74,
       "ph_ean": "5414301249856",
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 18.99,
       "prev_date": "2026-11-14",
       "rating": 4.8,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27"
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "VTech",
@@ -639,21 +646,22 @@
         "2026-12-24": 47.99,
         "2026-12-25": 47.99,
         "2026-12-26": 42.19,
-        "2026-12-27": 47.99
+        "2026-12-27": 47.99,
+        "2026-12-29": 47.99
       },
       "low_price": 41.49,
       "ph_ean": "3417765127625",
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 42.19,
       "prev_date": "2026-12-26",
       "rating": 5.0,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27"
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "VTech",
       "name": "Baby Knuffel & Speel Octopus",
-      "price": 33.3,
+      "price": 34.3,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -694,16 +702,17 @@
         "2026-12-24": 23.99,
         "2026-12-25": 31.3,
         "2026-12-26": 33.3,
-        "2026-12-27": 33.3
+        "2026-12-27": 33.3,
+        "2026-12-29": 34.3
       },
       "low_price": 21.59,
       "ph_ean": "3417765779237",
       "rating": 4.7,
-      "synced": "2026-12-27",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-27",
-      "prev_price": 31.3,
-      "prev_date": "2026-12-25"
+      "synced": "2026-12-29",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-29",
+      "prev_price": 33.3,
+      "prev_date": "2026-12-27"
     },
     {
       "brand": "Eichhorn",
@@ -775,16 +784,18 @@
         "2026-12-21": 21.24,
         "2026-12-22": 31.07,
         "2026-12-23": 31.07,
-        "2026-12-24": 31.07
+        "2026-12-24": 31.07,
+        "2026-12-27": 31.07,
+        "2026-12-29": 31.07
       },
       "low_price": 19.98,
       "ph_ean": "4003046020984",
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 21.24,
       "prev_date": "2026-12-21",
       "rating": 4.5,
-      "levering": "",
-      "levering_check": "2026-12-27"
+      "levering": "Uiterlijk 5 januari in huis",
+      "levering_check": "2026-12-29"
     }
   ],
   "guide": [

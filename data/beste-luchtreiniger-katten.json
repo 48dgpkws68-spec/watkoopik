@@ -94,19 +94,20 @@
         "2026-12-24": 319.0,
         "2026-12-25": 319.0,
         "2026-12-26": 319.0,
-        "2026-12-27": 319.0
+        "2026-12-27": 319.0,
+        "2026-12-29": 319.0
       },
       "low_price": 239.0,
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 275.0,
       "prev_date": "2026-12-21",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27"
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Coway",
       "name": "Airmega 350",
-      "price": 299.99,
+      "price": 349.99,
       "score": 9.1,
       "label": "Beste premium",
       "reviews": "bol-score 4,6 van 5",
@@ -137,8 +138,6 @@
       "url": "https://www.bol.com/nl/nl/p/coway-luchtreiniger-airmega-350-met-hepa-filter-air-purifier-cadr-713-m-u-voor-grote-ruimtes-pm10-sensor-energiebesparende-modus-wit/9300000257313007/",
       "image": "https://media.s-bol.com/RxPJDj629yKz/pQzJ9Lp/550x814.jpg",
       "ph": {
-        "2026-10-28": 349.99,
-        "2026-10-29": 349.99,
         "2026-10-30": 349.99,
         "2026-10-31": 349.99,
         "2026-11-01": 349.99,
@@ -195,21 +194,22 @@
         "2026-12-24": 299.99,
         "2026-12-25": 299.99,
         "2026-12-26": 299.99,
-        "2026-12-27": 299.99
+        "2026-12-27": 299.99,
+        "2026-12-29": 349.99
       },
       "low_price": 229.99,
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "ph_ean": "8809825509505",
       "rating": 4.6,
-      "prev_price": 349.99,
-      "prev_date": "2026-12-23",
-      "levering": "Uiterlijk 30 december in huis",
-      "levering_check": "2026-12-27"
+      "prev_price": 299.99,
+      "prev_date": "2026-12-27",
+      "levering": "Uiterlijk 31 december in huis",
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Duux",
       "name": "Bright 2",
-      "price": 149.0,
+      "price": 154.0,
       "score": 8.7,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,5 van 5",
@@ -274,20 +274,21 @@
         "2026-12-24": 154.0,
         "2026-12-25": 149.99,
         "2026-12-26": 149.99,
-        "2026-12-27": 149.0
+        "2026-12-27": 149.0,
+        "2026-12-29": 154.0
       },
       "low_price": 132.99,
       "ph_ean": "8716164992243",
-      "synced": "2026-12-27",
-      "prev_price": 149.99,
-      "prev_date": "2026-12-26",
+      "synced": "2026-12-29",
+      "prev_price": 149.0,
+      "prev_date": "2026-12-27",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27"
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Coway",
       "name": "Mighty AP-1512HH",
-      "price": 189.99,
+      "price": 239.99,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -317,8 +318,6 @@
       "url": "https://www.bol.com/nl/nl/p/coway-ap-1512hh-mighty-luchtreiniger-met-greenhepa-technologie-zwart/9300000076362850/",
       "image": "https://media.s-bol.com/B7D3E4gKyENW/wJN8Pw/550x665.jpg",
       "ph": {
-        "2026-10-28": 239.99,
-        "2026-10-29": 239.99,
         "2026-10-30": 239.99,
         "2026-10-31": 189.99,
         "2026-11-01": 189.99,
@@ -375,16 +374,17 @@
         "2026-12-24": 189.99,
         "2026-12-25": 189.99,
         "2026-12-26": 189.99,
-        "2026-12-27": 189.99
+        "2026-12-27": 189.99,
+        "2026-12-29": 239.99
       },
       "low_price": 159.99,
-      "synced": "2026-12-27",
-      "prev_price": 239.99,
-      "prev_date": "2026-12-23",
+      "synced": "2026-12-29",
+      "prev_price": 189.99,
+      "prev_date": "2026-12-27",
       "ph_ean": "8809239758704",
       "rating": 4.7,
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27"
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Xiaomi",
@@ -419,8 +419,6 @@
       "url": "https://www.bol.com/nl/nl/p/xiaomi-smart-air-purifier-4-pro-luchtreiniger/9300000072830557/",
       "image": "https://media.s-bol.com/BWVqEDQE5BAQ/RoO1LRE/345x840.jpg",
       "ph": {
-        "2026-10-28": 249.99,
-        "2026-10-29": 249.99,
         "2026-10-30": 249.99,
         "2026-10-31": 249.99,
         "2026-11-01": 249.99,
@@ -477,16 +475,17 @@
         "2026-12-24": 236.0,
         "2026-12-25": 237.0,
         "2026-12-26": 237.0,
-        "2026-12-27": 237.0
+        "2026-12-27": 237.0,
+        "2026-12-29": 237.0
       },
       "low_price": 219.0,
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 236.0,
       "prev_date": "2026-12-24",
       "ph_ean": "6934177743665",
       "rating": 4.5,
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27"
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Shark",
@@ -521,8 +520,6 @@
       "url": "https://www.bol.com/nl/nl/p/shark-neverchange5-luchtreiniger-ruimtes-tot-60-m-5-jarig-hepa-nanoseal-filter-met-geurfilter-hp150eu/9300000175623300/",
       "image": "https://media.s-bol.com/N6M3m54kD5y8/ER6D1QK/507x840.jpg",
       "ph": {
-        "2026-10-28": 182.5,
-        "2026-10-29": 182.5,
         "2026-10-30": 182.5,
         "2026-10-31": 182.5,
         "2026-11-01": 180.68,
@@ -579,16 +576,17 @@
         "2026-12-24": 179.0,
         "2026-12-25": 179.0,
         "2026-12-26": 179.0,
-        "2026-12-27": 179.0
+        "2026-12-27": 179.0,
+        "2026-12-29": 179.0
       },
       "low_price": 179.0,
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 182.5,
       "prev_date": "2026-12-03",
       "ph_ean": "0622356281096",
       "rating": 4.5,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27"
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Levoit",
@@ -666,21 +664,22 @@
         "2026-12-24": 259.0,
         "2026-12-25": 259.0,
         "2026-12-26": 259.0,
-        "2026-12-27": 259.0
+        "2026-12-27": 259.0,
+        "2026-12-29": 259.0
       },
       "low_price": 259.0,
       "ph_ean": "0810043373685",
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "rating": 4.3,
       "prev_price": 269.0,
       "prev_date": "2026-12-18",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, donderdag in huis",
-      "levering_check": "2026-12-27"
+      "levering": "Op voorraad. Voor 15:00 uur besteld, donderdag in huis",
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Philips",
       "name": "PureProtect Mini 900 Series AC0921/14",
-      "price": 115.81,
+      "price": 134.99,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -710,8 +709,6 @@
       "url": "https://www.bol.com/nl/nl/p/philips-pureprotect-mini-900-serie-luchtzuiveraar-ac0921-14/9300000186181889/",
       "image": "https://media.s-bol.com/NqvN0nkJDBPL/xvE01mJ/476x840.jpg",
       "ph": {
-        "2026-10-28": 120.0,
-        "2026-10-29": 120.0,
         "2026-10-30": 120.0,
         "2026-10-31": 120.0,
         "2026-11-01": 120.0,
@@ -768,21 +765,22 @@
         "2026-12-24": 127.49,
         "2026-12-25": 127.49,
         "2026-12-26": 115.81,
-        "2026-12-27": 115.81
+        "2026-12-27": 115.81,
+        "2026-12-29": 134.99
       },
       "low_price": 99.99,
-      "synced": "2026-12-27",
-      "prev_price": 127.49,
-      "prev_date": "2026-12-25",
+      "synced": "2026-12-29",
+      "prev_price": 115.81,
+      "prev_date": "2026-12-27",
       "ph_ean": "8720389039416",
       "rating": 4.3,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27"
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Coway",
       "name": "Airmega 100",
-      "price": 99.99,
+      "price": 124.99,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -812,8 +810,6 @@
       "url": "https://www.bol.com/nl/nl/p/coway-airmega-100-ap-0823e-energie-efficient-hepa-luchtreiniger-voor-kleine-ruimte-lange-levensduur-filter-stille-slaap-modus-nachtlamp-pm2-5-luchtkwaliteitssensor-voor-allergie-stof-pollen-cadr-244m-u/9300000181362626/",
       "image": "https://media.s-bol.com/75p02o1m6951/pQzJ9oN/550x808.jpg",
       "ph": {
-        "2026-10-28": 124.99,
-        "2026-10-29": 124.99,
         "2026-10-30": 124.99,
         "2026-10-31": 124.99,
         "2026-11-01": 124.99,
@@ -870,16 +866,17 @@
         "2026-12-24": 99.99,
         "2026-12-25": 99.99,
         "2026-12-26": 99.99,
-        "2026-12-27": 99.99
+        "2026-12-27": 99.99,
+        "2026-12-29": 124.99
       },
       "low_price": 83.99,
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "ph_ean": "8809825508829",
       "rating": 4.6,
-      "prev_price": 124.99,
-      "prev_date": "2026-12-23",
-      "levering": "Uiterlijk 30 december in huis",
-      "levering_check": "2026-12-27"
+      "prev_price": 99.99,
+      "prev_date": "2026-12-27",
+      "levering": "Uiterlijk 31 december in huis",
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Levoit",
@@ -913,8 +910,6 @@
       "url": "https://www.bol.com/nl/nl/p/levoit-core-200s-smart-true-hepa-air-purifier-luchtreiniger/9300000052333150/",
       "image": "https://media.s-bol.com/N4J9DWr4nv78/79AypQA/523x840.jpg",
       "ph": {
-        "2026-10-28": 109.99,
-        "2026-10-29": 109.99,
         "2026-10-30": 110.99,
         "2026-10-31": 110.99,
         "2026-11-01": 107.49,
@@ -971,16 +966,17 @@
         "2026-12-24": 107.49,
         "2026-12-25": 107.49,
         "2026-12-26": 107.49,
-        "2026-12-27": 107.49
+        "2026-12-27": 107.49,
+        "2026-12-29": 107.49
       },
       "low_price": 107.0,
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 107.0,
       "prev_date": "2026-12-13",
       "ph_ean": "0810043372190",
       "rating": 5.0,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
-      "levering_check": "2026-12-27"
+      "levering": "Uiterlijk 4 januari in huis",
+      "levering_check": "2026-12-29"
     }
   ],
   "guide": [

@@ -87,16 +87,17 @@
         "2026-12-24": 23.7,
         "2026-12-25": 23.7,
         "2026-12-26": 23.7,
-        "2026-12-27": 29.95
+        "2026-12-27": 29.95,
+        "2026-12-29": 29.95
       },
       "low_price": 23.7,
       "ph_ean": "8720986036931",
       "rating": 4.5,
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 23.7,
       "prev_date": "2026-12-26",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27"
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Giftmas",
@@ -154,16 +155,17 @@
         "2026-12-24": 15.95,
         "2026-12-25": 15.95,
         "2026-12-26": 15.95,
-        "2026-12-27": 29.95
+        "2026-12-27": 29.95,
+        "2026-12-29": 29.95
       },
       "low_price": 14.95,
       "ph_ean": "8720986032940",
       "rating": 4.5,
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 15.95,
       "prev_date": "2026-12-26",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27"
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Nordlandia",
@@ -221,16 +223,17 @@
         "2026-12-24": 29.95,
         "2026-12-25": 29.95,
         "2026-12-26": 29.95,
-        "2026-12-27": 29.95
+        "2026-12-27": 29.95,
+        "2026-12-29": 29.95
       },
       "low_price": 27.95,
       "ph_ean": "8721022433066",
       "rating": 4.4,
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 34.95,
       "prev_date": "2026-12-22",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-27"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Lighto",
@@ -288,14 +291,15 @@
         "2026-12-24": 19.95,
         "2026-12-25": 19.95,
         "2026-12-26": 19.95,
-        "2026-12-27": 19.95
+        "2026-12-27": 19.95,
+        "2026-12-29": 19.95
       },
       "low_price": 19.95,
       "ph_ean": "8721649100358",
       "rating": 4.0,
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27",
+      "levering_check": "2026-12-29",
       "prev_price": 24.95,
       "prev_date": "2026-12-16"
     },
@@ -331,14 +335,16 @@
       "url": "https://www.bol.com/nl/nl/p/kerstkroon-kerstverlichting-1500-led-30-meter-cluster-warm-wit-8-lichtfuncties-en-timer-ip44-clusterverlichting-voor-buiten-en-binnen/9300000434472137/",
       "image": "https://media.s-bol.com/gmzqnO8vJWnr/Z8non4w/550x550.jpg",
       "ph": {
-        "2026-12-16": 49.95
+        "2026-12-16": 49.95,
+        "2026-12-27": 49.95,
+        "2026-12-29": 49.95
       },
       "low_price": 49.95,
       "ph_ean": "8721516338518",
-      "levering": "",
-      "levering_check": "2026-12-27",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-29",
       "rating": 5.0,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29"
     },
     {
       "brand": "Lumineo",
@@ -397,16 +403,17 @@
         "2026-12-24": 14.31,
         "2026-12-25": 14.31,
         "2026-12-26": 14.31,
-        "2026-12-27": 14.31
+        "2026-12-27": 14.31,
+        "2026-12-29": 14.31
       },
       "low_price": 10.95,
       "ph_ean": "8718532500913",
       "rating": 4.7,
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 15.93,
       "prev_date": "2026-12-22",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-27"
+      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Nedis",
@@ -464,14 +471,15 @@
         "2026-12-24": 11.5,
         "2026-12-25": 11.5,
         "2026-12-26": 11.5,
-        "2026-12-27": 11.5
+        "2026-12-27": 11.5,
+        "2026-12-29": 11.5
       },
       "low_price": 11.5,
       "ph_ean": "8719202259124",
       "rating": 4.2,
-      "synced": "2026-12-27",
-      "levering": "Uiterlijk 30 december in huis",
-      "levering_check": "2026-12-27",
+      "synced": "2026-12-29",
+      "levering": "Uiterlijk 31 december in huis",
+      "levering_check": "2026-12-29",
       "prev_price": 11.68,
       "prev_date": "2026-12-23"
     },
@@ -531,16 +539,17 @@
         "2026-12-24": 27.95,
         "2026-12-25": 27.95,
         "2026-12-26": 27.95,
-        "2026-12-27": 27.95
+        "2026-12-27": 27.95,
+        "2026-12-29": 27.95
       },
       "low_price": 22.95,
       "ph_ean": "5907719465173",
       "rating": 4.2,
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 22.95,
       "prev_date": "2026-12-07",
-      "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Giftmas",
@@ -598,16 +607,17 @@
         "2026-12-24": 14.95,
         "2026-12-25": 14.95,
         "2026-12-26": 14.95,
-        "2026-12-27": 19.95
+        "2026-12-27": 19.95,
+        "2026-12-29": 19.95
       },
       "low_price": 9.95,
       "ph_ean": "8720986032957",
       "rating": 4.1,
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 14.95,
       "prev_date": "2026-12-26",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27"
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "Merkloos",
@@ -665,16 +675,17 @@
         "2026-12-24": 16.95,
         "2026-12-25": 16.95,
         "2026-12-26": 16.95,
-        "2026-12-27": 16.95
+        "2026-12-27": 16.95,
+        "2026-12-29": 16.95
       },
       "low_price": 11.95,
       "ph_ean": "8720261031842",
       "rating": 4.2,
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 14.41,
       "prev_date": "2026-12-22",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27"
+      "levering_check": "2026-12-29"
     }
   ],
   "guide": [

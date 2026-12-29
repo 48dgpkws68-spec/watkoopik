@@ -97,13 +97,14 @@
         "2026-12-24": 999.0,
         "2026-12-25": 999.0,
         "2026-12-26": 999.0,
-        "2026-12-27": 999.0
+        "2026-12-27": 999.0,
+        "2026-12-29": 999.0
       },
       "low_price": 999.0,
       "ph_ean": "8806096361924",
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-27"
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "LG",
@@ -170,15 +171,16 @@
         "2026-12-24": 788.0,
         "2026-12-25": 769.0,
         "2026-12-26": 799.0,
-        "2026-12-27": 799.0
+        "2026-12-27": 799.0,
+        "2026-12-29": 799.0
       },
       "low_price": 769.0,
       "ph_ean": "8806096353936",
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 769.0,
       "prev_date": "2026-12-25",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-27"
+      "levering": "Op voorraad. Voor 13:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "LG",
@@ -229,21 +231,22 @@
         "2026-12-24": 937.24,
         "2026-12-25": 937.24,
         "2026-12-26": 937.24,
-        "2026-12-27": 937.24
+        "2026-12-27": 937.24,
+        "2026-12-29": 937.24
       },
       "low_price": 937.24,
       "ph_ean": "8806096732168",
       "rating": 4.8,
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-27",
+      "levering_check": "2026-12-29",
       "prev_price": 964.99,
       "prev_date": "2026-12-13"
     },
     {
       "brand": "Samsung",
       "name": "QE55S83H 55 inch",
-      "price": 999.0,
+      "price": 959.0,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -281,14 +284,17 @@
         "2026-12-24": 999.0,
         "2026-12-25": 999.0,
         "2026-12-26": 999.0,
-        "2026-12-27": 999.0
+        "2026-12-27": 999.0,
+        "2026-12-29": 959.0
       },
-      "low_price": 999.0,
+      "low_price": 959.0,
       "ph_ean": "8806097979609",
-      "levering": "Uiterlijk 30 december in huis",
-      "levering_check": "2026-12-27",
+      "levering": "Uiterlijk 31 december in huis",
+      "levering_check": "2026-12-29",
       "rating": 5.0,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29",
+      "prev_price": 999.0,
+      "prev_date": "2026-12-27"
     },
     {
       "brand": "Philips",
@@ -342,9 +348,9 @@
       },
       "low_price": 999.0,
       "ph_ean": "8718863052037",
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "levering": "",
-      "levering_check": "2026-12-27"
+      "levering_check": "2026-12-29"
     },
     {
       "score": 8.6,
@@ -373,9 +379,9 @@
       "image": "https://media.s-bol.com/3x8627kryOgn/wpR2RxX/550x353.jpg",
       "rating": 4.4,
       "ph_ean": "8806096042540",
-      "synced": "2026-12-27",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-27",
+      "synced": "2026-12-29",
+      "levering": "Uiterlijk 8 januari in huis",
+      "levering_check": "2026-12-29",
       "specs": {
         "Formaat": "55 inch",
         "Paneel": "OLED",
@@ -389,7 +395,8 @@
         "2026-12-24": 899.0,
         "2026-12-25": 899.0,
         "2026-12-26": 899.0,
-        "2026-12-27": 899.0
+        "2026-12-27": 899.0,
+        "2026-12-29": 899.0
       },
       "low_price": 899.0
     },
@@ -459,15 +466,16 @@
         "2026-12-24": 899.0,
         "2026-12-25": 899.0,
         "2026-12-26": 899.0,
-        "2026-12-27": 899.0
+        "2026-12-27": 899.0,
+        "2026-12-29": 899.0
       },
       "low_price": 899.0,
       "ph_ean": "8806096367445",
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 936.11,
       "prev_date": "2026-12-10",
-      "levering": "Uiterlijk 30 december in huis",
-      "levering_check": "2026-12-27"
+      "levering": "Uiterlijk 31 december in huis",
+      "levering_check": "2026-12-29"
     },
     {
       "brand": "LG",
@@ -506,8 +514,8 @@
       "low_price": 759.0,
       "ph_ean": "8806096768075",
       "levering": "",
-      "levering_check": "2026-12-27",
-      "synced": "2026-12-27"
+      "levering_check": "2026-12-29",
+      "synced": "2026-12-29"
     }
   ],
   "guide": [

@@ -34,7 +34,7 @@
     {
       "brand": "Philips",
       "name": "3000 series HR2041/41",
-      "price": 38.0,
+      "price": 39.59,
       "score": 9.1,
       "label": "Beste keuze",
       "reviews": "bol-score 4,4 van 5",
@@ -76,16 +76,17 @@
         "2026-12-24": 43.99,
         "2026-12-25": 38.0,
         "2026-12-26": 38.0,
-        "2026-12-27": 38.0
+        "2026-12-27": 38.0,
+        "2026-12-29": 39.59
       },
       "low_price": 38.0,
       "ph_ean": "8720389001390",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27",
+      "levering_check": "2026-12-29",
       "rating": 4.4,
-      "synced": "2026-12-27",
-      "prev_price": 43.99,
-      "prev_date": "2026-12-24"
+      "synced": "2026-12-29",
+      "prev_price": 38.0,
+      "prev_date": "2026-12-27"
     },
     {
       "brand": "KitchenMonster",
@@ -131,19 +132,20 @@
         "2026-12-24": 39.95,
         "2026-12-25": 39.95,
         "2026-12-26": 39.95,
-        "2026-12-27": 39.95
+        "2026-12-27": 39.95,
+        "2026-12-29": 39.95
       },
       "low_price": 39.95,
       "ph_ean": "8720828011515",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-27",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-29",
       "rating": 4.5,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29"
     },
     {
       "brand": "Olvy Kitchen",
       "name": "Blender 1,5L glas met to-go beker",
-      "price": 49.99,
+      "price": 59.99,
       "score": 8.8,
       "label": "Beste premium",
       "reviews": "bol-score 4,4 van 5",
@@ -184,16 +186,17 @@
         "2026-12-24": 42.99,
         "2026-12-25": 42.99,
         "2026-12-26": 42.99,
-        "2026-12-27": 49.99
+        "2026-12-27": 49.99,
+        "2026-12-29": 59.99
       },
       "low_price": 39.99,
       "ph_ean": "8721008788838",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27",
+      "levering_check": "2026-12-29",
       "rating": 4.4,
-      "synced": "2026-12-27",
-      "prev_price": 42.99,
-      "prev_date": "2026-12-26"
+      "synced": "2026-12-29",
+      "prev_price": 49.99,
+      "prev_date": "2026-12-27"
     },
     {
       "brand": "Golermo",
@@ -228,18 +231,19 @@
       "image": "https://media.s-bol.com/qyVrLZ6G30xk/gpo4A4j/550x550.jpg",
       "ph": {
         "2026-12-26": 28.99,
-        "2026-12-27": 28.99
+        "2026-12-27": 28.99,
+        "2026-12-29": 28.99
       },
       "low_price": 28.99,
       "ph_ean": "5401269004368",
-      "levering": "Op voorraad. Voor 19:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27",
-      "synced": "2026-12-27"
+      "levering": "Op voorraad. Voor 19:30 uur besteld, morgen in huis",
+      "levering_check": "2026-12-29",
+      "synced": "2026-12-29"
     },
     {
       "brand": "Magic Bullet",
       "name": "Original",
-      "price": 45.69,
+      "price": 49.95,
       "score": 8.4,
       "label": "Beste personal blender",
       "reviews": "bol-score 4,2 van 5",
@@ -280,16 +284,17 @@
         "2026-12-24": 46.95,
         "2026-12-25": 49.95,
         "2026-12-26": 45.69,
-        "2026-12-27": 45.69
+        "2026-12-27": 45.69,
+        "2026-12-29": 49.95
       },
       "low_price": 45.69,
       "ph_ean": "8720663020581",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27",
+      "levering_check": "2026-12-29",
       "rating": 4.2,
-      "synced": "2026-12-27",
-      "prev_price": 49.95,
-      "prev_date": "2026-12-25"
+      "synced": "2026-12-29",
+      "prev_price": 45.69,
+      "prev_date": "2026-12-27"
     },
     {
       "brand": "Tefal",
@@ -335,14 +340,15 @@
         "2026-12-24": 39.99,
         "2026-12-25": 34.95,
         "2026-12-26": 34.95,
-        "2026-12-27": 34.95
+        "2026-12-27": 34.95,
+        "2026-12-29": 34.95
       },
       "low_price": 34.95,
       "ph_ean": "3016661178146",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27",
+      "levering_check": "2026-12-29",
       "rating": 4.8,
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 39.99,
       "prev_date": "2026-12-24"
     },
@@ -390,14 +396,15 @@
         "2026-12-24": 32.99,
         "2026-12-25": 33.0,
         "2026-12-26": 35.99,
-        "2026-12-27": 36.99
+        "2026-12-27": 36.99,
+        "2026-12-29": 36.99
       },
       "low_price": 31.99,
       "ph_ean": "8713016104397",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27",
+      "levering_check": "2026-12-29",
       "rating": 3.9,
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 35.99,
       "prev_date": "2026-12-26"
     },
@@ -445,14 +452,15 @@
         "2026-12-24": 29.99,
         "2026-12-25": 33.99,
         "2026-12-26": 33.99,
-        "2026-12-27": 33.99
+        "2026-12-27": 33.99,
+        "2026-12-29": 33.99
       },
       "low_price": 29.99,
       "ph_ean": "8711658520414",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27",
+      "levering_check": "2026-12-29",
       "rating": 3.9,
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 29.99,
       "prev_date": "2026-12-24"
     },
@@ -500,14 +508,15 @@
         "2026-12-24": 30.0,
         "2026-12-25": 30.0,
         "2026-12-26": 30.0,
-        "2026-12-27": 30.0
+        "2026-12-27": 30.0,
+        "2026-12-29": 30.0
       },
       "low_price": 29.99,
       "ph_ean": "8720389063350",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27",
+      "levering_check": "2026-12-29",
       "rating": 4.3,
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 32.99,
       "prev_date": "2026-12-15"
     },
@@ -555,14 +564,15 @@
         "2026-12-24": 22.99,
         "2026-12-25": 24.95,
         "2026-12-26": 24.95,
-        "2026-12-27": 24.95
+        "2026-12-27": 24.95,
+        "2026-12-29": 24.95
       },
       "low_price": 22.99,
       "ph_ean": "8712876501568",
-      "levering": "Uiterlijk 30 december in huis",
-      "levering_check": "2026-12-27",
+      "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-29",
       "rating": 3.8,
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 22.99,
       "prev_date": "2026-12-24"
     }

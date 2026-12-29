@@ -61,21 +61,22 @@
         "2026-12-24": 189.99,
         "2026-12-25": 189.99,
         "2026-12-26": 189.99,
-        "2026-12-27": 349.99
+        "2026-12-27": 349.99,
+        "2026-12-29": 349.99
       },
       "low_price": 189.99,
       "ph_ean": "6936905902337",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27",
+      "levering_check": "2026-12-29",
       "rating": 4.4,
-      "synced": "2026-12-27",
+      "synced": "2026-12-29",
       "prev_price": 189.99,
       "prev_date": "2026-12-26"
     },
     {
       "brand": "Xiaomi",
       "name": "Robot Vacuum H40",
-      "price": 184.0,
+      "price": 189.0,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -111,14 +112,17 @@
         "2026-12-24": 184.0,
         "2026-12-25": 184.0,
         "2026-12-26": 184.0,
-        "2026-12-27": 184.0
+        "2026-12-27": 184.0,
+        "2026-12-29": 189.0
       },
       "low_price": 184.0,
       "ph_ean": "6932554432416",
-      "levering": "Uiterlijk 30 december in huis",
-      "levering_check": "2026-12-27",
+      "levering": "Uiterlijk 31 december in huis",
+      "levering_check": "2026-12-29",
       "rating": 4.5,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29",
+      "prev_price": 184.0,
+      "prev_date": "2026-12-27"
     },
     {
       "brand": "TP-Link",
@@ -159,19 +163,20 @@
         "2026-12-24": 133.0,
         "2026-12-25": 133.0,
         "2026-12-26": 133.0,
-        "2026-12-27": 133.0
+        "2026-12-27": 133.0,
+        "2026-12-29": 133.0
       },
       "low_price": 133.0,
       "ph_ean": "8885020625165",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27",
+      "levering_check": "2026-12-29",
       "rating": 4.2,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29"
     },
     {
       "brand": "eufy",
       "name": "Auto-Empty C10",
-      "price": 179.0,
+      "price": 269.0,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -206,14 +211,17 @@
         "2026-12-24": 179.0,
         "2026-12-25": 179.0,
         "2026-12-26": 179.0,
-        "2026-12-27": 179.0
+        "2026-12-27": 179.0,
+        "2026-12-29": 269.0
       },
       "low_price": 179.0,
       "ph_ean": "0194644290504",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-29",
       "rating": 4.3,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29",
+      "prev_price": 179.0,
+      "prev_date": "2026-12-27"
     },
     {
       "brand": "Dreame",
@@ -254,14 +262,15 @@
         "2026-12-24": 199.0,
         "2026-12-25": 199.0,
         "2026-12-26": 199.0,
-        "2026-12-27": 199.0
+        "2026-12-27": 199.0,
+        "2026-12-29": 199.0
       },
       "low_price": 199.0,
       "ph_ean": "6977328068606",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27",
+      "levering_check": "2026-12-29",
       "rating": 4.4,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29"
     },
     {
       "brand": "TP-Link",
@@ -301,14 +310,15 @@
         "2026-12-24": 199.0,
         "2026-12-25": 199.0,
         "2026-12-26": 199.0,
-        "2026-12-27": 199.0
+        "2026-12-27": 199.0,
+        "2026-12-29": 199.0
       },
       "low_price": 199.0,
       "ph_ean": "8885020625196",
-      "levering": "Uiterlijk 30 december in huis",
-      "levering_check": "2026-12-27",
+      "levering": "Uiterlijk 31 december in huis",
+      "levering_check": "2026-12-29",
       "rating": 4.2,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29"
     },
     {
       "brand": "Xiaomi",
@@ -316,7 +326,7 @@
       "price": 139.99,
       "score": 8.4,
       "label": null,
-      "reviews": "",
+      "reviews": "bol-score 5,0 van 5",
       "ean": "6941812701867",
       "oneliner": "Laserkaart en dweilen voor net boven de 130 euro.",
       "specs": {
@@ -348,15 +358,17 @@
         "2026-12-24": 139.99,
         "2026-12-25": 139.99,
         "2026-12-26": 139.99,
-        "2026-12-27": 139.99
+        "2026-12-27": 139.99,
+        "2026-12-29": 139.99
       },
       "low_price": 129.99,
       "ph_ean": "6941812701867",
-      "levering": "Uiterlijk 4 januari in huis",
-      "levering_check": "2026-12-27",
-      "synced": "2026-12-27",
+      "levering": "Uiterlijk 5 januari in huis",
+      "levering_check": "2026-12-29",
+      "synced": "2026-12-29",
       "prev_price": 129.99,
-      "prev_date": "2026-12-20"
+      "prev_date": "2026-12-20",
+      "rating": 5.0
     },
     {
       "brand": "Lefant",
@@ -396,13 +408,14 @@
         "2026-12-24": 108.5,
         "2026-12-25": 108.5,
         "2026-12-26": 108.5,
-        "2026-12-27": 108.5
+        "2026-12-27": 108.5,
+        "2026-12-29": 108.5
       },
       "low_price": 108.5,
       "ph_ean": "0740111630979",
-      "levering": "Uiterlijk 4 januari in huis",
-      "levering_check": "2026-12-27",
-      "synced": "2026-12-27"
+      "levering": "Uiterlijk 5 januari in huis",
+      "levering_check": "2026-12-29",
+      "synced": "2026-12-29"
     },
     {
       "brand": "Xiaomi",
@@ -442,14 +455,15 @@
         "2026-12-24": 94.99,
         "2026-12-25": 94.99,
         "2026-12-26": 94.99,
-        "2026-12-27": 94.99
+        "2026-12-27": 94.99,
+        "2026-12-29": 94.99
       },
       "low_price": 94.99,
       "ph_ean": "6941812774960",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-27",
+      "levering_check": "2026-12-29",
       "rating": 3.8,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29"
     },
     {
       "brand": "Xiaomi",
@@ -489,14 +503,15 @@
         "2026-12-24": 99.0,
         "2026-12-25": 99.0,
         "2026-12-26": 99.0,
-        "2026-12-27": 99.0
+        "2026-12-27": 99.0,
+        "2026-12-29": 99.0
       },
       "low_price": 99.0,
       "ph_ean": "6934177717161",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
-      "levering_check": "2026-12-27",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-29",
       "rating": 3.8,
-      "synced": "2026-12-27"
+      "synced": "2026-12-29"
     }
   ],
   "guide": [
