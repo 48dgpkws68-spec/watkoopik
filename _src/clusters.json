@@ -516,5 +516,21 @@
   "cat": "sport",
   "main": "beste-trilplaat",
   "match": "^trilplaat.*$"
+ },
+ {
+  "key": "bokszak",
+  "enkel": "bokszak",
+  "meervoud": "bokszakken",
+  "cat": "sport",
+  "main": "beste-bokszak",
+  "match": "^bokszak(-.*)?$"
+ },
+ {
+  "key": "stepper",
+  "enkel": "stepper",
+  "meervoud": "steppers",
+  "cat": "sport",
+  "main": "beste-stepper",
+  "match": "^stepper(-.*)?$"
  }
 ]

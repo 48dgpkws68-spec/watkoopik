@@ -923,3 +923,9 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-sporthorloge-onder-500-euro | sport | sporthorloge | De 10 beste sporthorloges onder 500 euro van 2026 | ⌚ (google_wacht)
 [x] beste-dekbed-140x220-onder-100-euro | slapen | dekbed 140x220 | De 10 beste dekbedden 140x220 onder 100 euro van 2026 | 🛏️ (google_wacht)
 [x] beste-slimme-weegschaal-onder-100-euro | gezondheid | slimme weegschaal | De 10 beste slimme weegschalen onder 100 euro van 2026 | ⚖️ (google_wacht)
+
+# ChatGPT-spoor middag 30 dec 2026: goede voornemens en slapen met bedrag
+[x] beste-matras-onder-400-euro | slapen | matras onder 400 euro | De 10 beste matrassen onder 400 euro van 2026 | 🛏️ (google_wacht)
+[x] beste-trilplaat-onder-100-euro | sport | trilplaat onder 100 euro | De 10 beste trilplaten onder 100 euro van 2026 | 🏋️ (google_wacht)
+[x] beste-bokszak-onder-100-euro | sport | bokszak onder 100 euro | De 10 beste bokszakken onder 100 euro van 2026 | 🥊 (google_wacht)
+[x] beste-stepper-onder-100-euro | sport | stepper onder 100 euro | De 10 beste steppers onder 100 euro van 2026 | 🏃 (google_wacht)
