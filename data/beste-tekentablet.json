@@ -16,19 +16,66 @@
   ],
   "ico": "✏️",
   "color": "#3a4a8a",
-  "updated": "2026-12-22",
+  "updated": "2026-12-31",
   "published": "2026-12-22",
   "google_wacht": true,
   "reviews_total": "",
   "intro": "Begin je met digitaal tekenen of fotobewerking op een laptop, dan is een klein tekentablet zonder scherm van ongeveer 15 centimeter breed genoeg, voor 40 tot 60 euro. Werk je op een monitor van 24 inch of groter, kies dan een middelgroot tablet van rond de 25 centimeter breed voor 80 tot 150 euro. Wil je direct op het beeld tekenen, dan begint een tekentablet met scherm bij ongeveer 200 euro. Kindertekenbordjes met LCD zijn iets anders en horen niet in deze lijst. Wij vergeleken de modellen die nu bij bol te koop zijn.",
-  "verdict": "De Wacom Intuos S is de beste keuze voor wie begint: betrouwbare drivers, een pen zonder batterij en vier sneltoetsen voor 60,29 euro. Wil je zo weinig mogelijk uitgeven, neem dan de XPPen Deco 640 van 39,99 euro. Werk je op een grote monitor, dan is de Huion Inspiroy Dial Q620M met draaiknop en Bluetooth een sterke keuze. Wil je op het scherm tekenen, kies dan de Huion Kamvas 13 (Gen 3) of voor het bekende merk de Wacom One 12.",
+  "verdict": "De Huion Inspiroy Dial Q620M is de beste keuze: een groot werkvlak voor een monitor van 24 inch of meer, acht sneltoetsen met draaiknop en zowel USB-C als Bluetooth, voor 108 euro. Wil je zo weinig mogelijk uitgeven, neem dan de XPPen Deco 640 van 39,99 euro. Werk je op een laptop en zoek je iets kleiners, dan is de Huion HS610 van 81 euro een sterke keuze. Wil je op het scherm tekenen, kies dan de Huion Kamvas 13 (Gen 3) of voor het bekende merk de Wacom One 12.",
   "products": [
+    {
+      "brand": "Huion",
+      "name": "Inspiroy Dial Q620M",
+      "price": 108.0,
+      "score": 9.2,
+      "label": "Beste keuze",
+      "reviews": "bol-score 5,0 van 5",
+      "ean": "6930444801403",
+      "oneliner": "Middelgroot draadloos tablet met draaiknop en acht sneltoetsen.",
+      "specs": {
+        "Type": "Zonder scherm",
+        "Werkvlak": "254 x 159 mm",
+        "Drukniveaus": "8.192",
+        "Verbinding": "USB-C en Bluetooth",
+        "Sneltoetsen": "8 plus draaiknop"
+      },
+      "pros": [
+        "Groot werkvlak voor een monitor van 24 inch of groter",
+        "Draaiknop voor zoomen, penseelgrootte of scrollen",
+        "Bluetooth en kabel, je kiest zelf",
+        "Pen zonder batterij"
+      ],
+      "cons": [
+        "Ingebouwde accu voor Bluetooth slijt op den duur",
+        "Driver van Huion minder verfijnd dan die van Wacom"
+      ],
+      "ideal": "Wie op een grote monitor werkt en een draadloos tablet met veel sneltoetsen zoekt.",
+      "text": "De Huion Inspiroy Dial Q620M heeft een werkvlak van ongeveer 254 bij 159 millimeter, tien bij ruim zes inch. Dat is een goede maat voor een monitor van 24 tot 27 inch. Met een klein tablet op een groot scherm teken je met kleine, schokkerige bewegingen. Met dit formaat beweeg je je hand meer zoals op papier. Aan de zijkant zitten acht sneltoetsen en een draaiknop. Met die knop zoom je in, verander je de penseelgrootte of draai je het canvas.\n\nJe sluit hem aan met een USB-C-kabel of gebruikt hem draadloos via Bluetooth. Draadloos werkt hij op een ingebouwde accu, de pen zelf heeft geen batterij nodig. De pen kent 8.192 drukniveaus en herkent kanteling, wat handig is bij schaduw met een potloodpenseel. Het tablet werkt met Windows, macOS en een deel van de Android-apparaten. De driver van Huion doet zijn werk, maar is wat minder verfijnd dan die van Wacom. Voor 108 euro krijg je veel tablet voor je geld. Laad hem af en toe op, ook als je vooral met kabel werkt.",
+      "bol_title": "Huion Inspiroy Dial Q620M",
+      "url": "https://www.bol.com/nl/nl/p/huion-inspiroy-dial-q620m/9300000001230612/",
+      "image": "https://media.s-bol.com/gZ5gAZyDJYBk/550x409.jpg",
+      "ph": {
+        "2026-12-22": 108.0,
+        "2026-12-23": 108.0,
+        "2026-12-24": 108.0,
+        "2026-12-25": 108.0,
+        "2026-12-26": 108.0,
+        "2026-12-27": 108.0,
+        "2026-12-29": 108.0,
+        "2026-12-30": 108.0
+      },
+      "low_price": 108.0,
+      "ph_ean": "6930444801403",
+      "levering": "Uiterlijk 2 januari in huis",
+      "levering_check": "2026-12-30",
+      "rating": 5.0,
+      "synced": "2026-12-30"
+    },
     {
       "brand": "Wacom",
       "name": "Intuos S zwart",
       "price": 60.09,
-      "score": 9.2,
-      "label": "Beste keuze",
+      "score": 9.1,
       "reviews": "bol-score 4,0 van 5",
       "ean": "4949268621335",
       "oneliner": "Klein, betrouwbaar tekentablet van het bekendste merk, ideaal om mee te beginnen.",
@@ -73,54 +120,6 @@
       "synced": "2026-12-30",
       "prev_price": 60.19,
       "prev_date": "2026-12-25"
-    },
-    {
-      "brand": "Huion",
-      "name": "Inspiroy Dial Q620M",
-      "price": 108.0,
-      "score": 9.1,
-      "label": null,
-      "reviews": "bol-score 5,0 van 5",
-      "ean": "6930444801403",
-      "oneliner": "Middelgroot draadloos tablet met draaiknop en acht sneltoetsen.",
-      "specs": {
-        "Type": "Zonder scherm",
-        "Werkvlak": "254 x 159 mm",
-        "Drukniveaus": "8.192",
-        "Verbinding": "USB-C en Bluetooth",
-        "Sneltoetsen": "8 plus draaiknop"
-      },
-      "pros": [
-        "Groot werkvlak voor een monitor van 24 inch of groter",
-        "Draaiknop voor zoomen, penseelgrootte of scrollen",
-        "Bluetooth en kabel, je kiest zelf",
-        "Pen zonder batterij"
-      ],
-      "cons": [
-        "Ingebouwde accu voor Bluetooth slijt op den duur",
-        "Driver van Huion minder verfijnd dan die van Wacom"
-      ],
-      "ideal": "Wie op een grote monitor werkt en een draadloos tablet met veel sneltoetsen zoekt.",
-      "text": "De Huion Inspiroy Dial Q620M heeft een werkvlak van ongeveer 254 bij 159 millimeter, tien bij ruim zes inch. Dat is een goede maat voor een monitor van 24 tot 27 inch. Met een klein tablet op een groot scherm teken je met kleine, schokkerige bewegingen. Met dit formaat beweeg je je hand meer zoals op papier. Aan de zijkant zitten acht sneltoetsen en een draaiknop. Met die knop zoom je in, verander je de penseelgrootte of draai je het canvas.\n\nJe sluit hem aan met een USB-C-kabel of gebruikt hem draadloos via Bluetooth. Draadloos werkt hij op een ingebouwde accu, de pen zelf heeft geen batterij nodig. De pen kent 8.192 drukniveaus en herkent kanteling, wat handig is bij schaduw met een potloodpenseel. Het tablet werkt met Windows, macOS en een deel van de Android-apparaten. De driver van Huion doet zijn werk, maar is wat minder verfijnd dan die van Wacom. Voor 108 euro krijg je veel tablet voor je geld. Laad hem af en toe op, ook als je vooral met kabel werkt.",
-      "bol_title": "Huion Inspiroy Dial Q620M",
-      "url": "https://www.bol.com/nl/nl/p/huion-inspiroy-dial-q620m/9300000001230612/",
-      "image": "https://media.s-bol.com/gZ5gAZyDJYBk/550x409.jpg",
-      "ph": {
-        "2026-12-22": 108.0,
-        "2026-12-23": 108.0,
-        "2026-12-24": 108.0,
-        "2026-12-25": 108.0,
-        "2026-12-26": 108.0,
-        "2026-12-27": 108.0,
-        "2026-12-29": 108.0,
-        "2026-12-30": 108.0
-      },
-      "low_price": 108.0,
-      "ph_ean": "6930444801403",
-      "levering": "Uiterlijk 2 januari in huis",
-      "levering_check": "2026-12-30",
-      "rating": 5.0,
-      "synced": "2026-12-30"
     },
     {
       "brand": "XPPen",
@@ -533,11 +532,11 @@
   "faq": [
     {
       "q": "Wat is het beste tekentablet van 2026?",
-      "a": "In onze vergelijking is de Wacom Intuos S de beste keuze voor de meeste mensen. Hij is klein, betrouwbaar en heeft goede drivers voor Windows, macOS en Chromebook. Hij kost 60,29 euro. Wil je zo weinig mogelijk uitgeven, neem dan de XPPen Deco 640 van 39,99 euro. Werk je op een grote monitor, dan is de Huion Inspiroy Dial Q620M met draaiknop en Bluetooth voor 108 euro een sterke keuze. Wil je direct op het scherm tekenen, kies dan de Huion Kamvas 13 (Gen 3) voor 249 euro of de Wacom One 12. Wij hebben de tablets niet zelf gebruikt, maar vergeleken specificaties, prijzen en ervaringen van kopers bij bol."
+      "a": "In onze vergelijking is de Huion Inspiroy Dial Q620M de beste keuze voor de meeste mensen. Hij heeft een groot werkvlak, een draaiknop, acht sneltoetsen en werkt met kabel of via Bluetooth. Hij kost 108 euro. Wil je zo weinig mogelijk uitgeven, neem dan de XPPen Deco 640 van 39,99 euro. De Wacom Intuos S is met zijn betrouwbare drivers een goede kleine keuze, maar bol levert hem nu niet. Wil je direct op het scherm tekenen, kies dan de Huion Kamvas 13 (Gen 3) voor 249 euro of de Wacom One 12. Wij hebben de tablets niet zelf gebruikt, maar vergeleken specificaties, prijzen en ervaringen van kopers bij bol."
     },
     {
       "q": "Welk tekentablet is goed voor beginners?",
-      "a": "Voor beginners is een klein tablet zonder scherm meestal de beste start. Het kost weinig, is makkelijk in te stellen en je ontdekt zonder grote uitgave of digitaal tekenen bij je past. De Wacom Intuos S van 60,29 euro en de XPPen Deco 640 van 39,99 euro zijn daar goed voor. Werk je op een monitor van 24 inch of groter, neem dan een middelgroot tablet zoals de Huion HS610 van 81 euro. Reken op een paar dagen tot een paar weken gewenning, omdat je naar het scherm kijkt terwijl je op het bureau tekent. Begin met een gratis programma als Krita, zodat je niet meteen voor software betaalt. Volg een paar gratis lessen of oefeningen, bijvoorbeeld lijnen en cirkels trekken, om aan de pen te wennen."
+      "a": "Voor beginners is een klein tablet zonder scherm meestal de beste start. Het kost weinig, is makkelijk in te stellen en je ontdekt zonder grote uitgave of digitaal tekenen bij je past. De XPPen Deco 640 van 39,99 euro is daar goed voor. Werk je op een monitor van 24 inch of groter, neem dan een middelgroot tablet zoals de Huion HS610 van 81 euro. Reken op een paar dagen tot een paar weken gewenning, omdat je naar het scherm kijkt terwijl je op het bureau tekent. Begin met een gratis programma als Krita, zodat je niet meteen voor software betaalt. Volg een paar gratis lessen of oefeningen, bijvoorbeeld lijnen en cirkels trekken, om aan de pen te wennen."
     },
     {
       "q": "Werkt een tekentablet met een iPad of telefoon?",

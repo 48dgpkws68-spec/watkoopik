@@ -935,3 +935,17 @@ Elke avond kiest de verbeterronde 1 tot 3 verbeteringen op basis van Umami, Sear
 - Gedaan: luchtontvochtiger-onder-100 (Dynter -> Trotec TTP 10 E), matras-zijslaper (Emma Hybrid AirGrid -> Sleepy Original), roeitrainer (Concept2 RowErg -> VirtuFit Ultimate Pro 2i); oude nr. 1 achteraan (blijft in de lijst, dus geen wissel-regel), verdict en FAQ 1 mee, prijs-kwaliteit en premium ongewijzigd. kies_prijs --fix. Build OK, linkcontrole OK.
 - Idee voor later: Concept2 terug naar 1 zodra bol hem weer levert; 27 gidsen met kapotte plek 2-3.
 - Voor Nick: niets.
+
+## 2026-12-30 (verbeterronde)
+- Signalen: Umami en Search Console niet opgehaald (lokaal gewerkt, geen browser); bol-cijfers: niet automatisch beschikbaar.
+- Signalen: voorraad --nu 4897 EAN's, 282 niet leverbaar; in voorrangsgidsen alleen laptop-onder-800 nog met kapotte nr. 1 (HP 255R G10 1 TB). Build OK (642 gidsen), linkcontrole OK.
+- Gedaan: laptop-onder-800: Lenovo IdeaPad Slim 3 15AMN8 (709) naar 1, HP achteraan (blijft in lijst, geen wissel-regel); verdict, FAQ 1+2 (MSI 699, Acer 695) en gidstekst mee. Verwacht: werkende koopknop in januari-uitverkoop.
+- Social: niet gecontroleerd deze ronde.
+- Idee voor later: plek 2/3 kapot in crosstrainer-onder-400 (Fox 6.5), loopband-ouderen, mini-led-tv, dekbed-onder-150 (Fabiola), sporthorloge-onder-300, smartwatch-onder-200.
+- Voor Nick: niets.
+
+## 2026-12-31 (voorraad plek 1)
+- Signalen: voorraadmeting 30 dec 21:12, live nagemeten via bol API: 5 gidsen met onleverbare nr. 1.
+- Gedaan: leverbaar model uit de eigen lijst naar 1, oude nr. 1 op de vrijgekomen plek (geen verschuiving, nr.-verwijzingen blijven kloppen); verdict, FAQ 1, labels en nr.-teksten mee: airfryer-onder-150 (Ninja Dual Zone XXL -> Philips NA352/04, 119), gaming-pc (Scan Stage 4 -> AZZA Prime 7800X3D, 2.319; Scan nu nr. 3), oordopjes-slapen (Ozlo Sleepbuds 2 -> Ozlo Sleepbuds, 249; geen premiumlabel meer), opklapbed (MatrasDirect Vouwbed -> Vito 90x200, 399; MatrasDirect nr. 4), tekentablet (Wacom Intuos S -> Huion Inspiroy Dial Q620M, 108).
+- Idee voor later: oude nr. 1 terug zodra bol hem weer levert; gaming-pc nr. 3 en nr. 4 (Scan Stage 4/5) beide niet leverbaar; AZZA 7800X3D heeft nog geen bol-score.
+- Voor Nick: niets.
