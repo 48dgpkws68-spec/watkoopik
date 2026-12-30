@@ -106,16 +106,17 @@
         "2026-12-25": 68.99,
         "2026-12-26": 73.95,
         "2026-12-27": 85.0,
-        "2026-12-29": 85.0
+        "2026-12-29": 85.0,
+        "2026-12-30": 85.0
       },
       "low_price": 55.09,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 73.95,
       "prev_date": "2026-12-26",
       "ph_ean": "5702018054826",
       "rating": 4.9,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Ravensburger",
@@ -202,21 +203,22 @@
         "2026-12-25": 32.99,
         "2026-12-26": 32.99,
         "2026-12-27": 32.99,
-        "2026-12-29": 32.99
+        "2026-12-29": 32.99,
+        "2026-12-30": 32.99
       },
       "low_price": 32.99,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "ph_ean": "4005556275977",
       "prev_price": 36.59,
       "prev_date": "2026-12-23",
       "rating": 4.6,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Nintendo",
       "name": "Switch 2 spelcomputer zwart",
-      "price": 477.95,
+      "price": 476.95,
       "score": 9.0,
       "label": "Beste premium",
       "reviews": "bol-score 5,0 van 5",
@@ -281,15 +283,16 @@
         "2026-12-25": 489.0,
         "2026-12-26": 489.0,
         "2026-12-27": 489.0,
-        "2026-12-29": 477.95
+        "2026-12-29": 477.95,
+        "2026-12-30": 476.95
       },
       "low_price": 469.0,
       "ph_ean": "0045496337414",
-      "synced": "2026-12-29",
-      "prev_price": 489.0,
-      "prev_date": "2026-12-27",
+      "synced": "2026-12-30",
+      "prev_price": 477.95,
+      "prev_date": "2026-12-29",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Fujifilm",
@@ -361,20 +364,21 @@
         "2026-12-25": 83.0,
         "2026-12-26": 83.0,
         "2026-12-27": 86.0,
-        "2026-12-29": 89.99
+        "2026-12-29": 89.99,
+        "2026-12-30": 89.99
       },
       "low_price": 83.0,
       "ph_ean": "4547410564884",
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 86.0,
       "prev_date": "2026-12-27",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "LEGO",
       "name": "DUPLO Interactieve avonturentrein 10427",
-      "price": 53.89,
+      "price": 54.98,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 4,9 van 5",
@@ -456,16 +460,17 @@
         "2026-12-25": 53.89,
         "2026-12-26": 53.89,
         "2026-12-27": 53.89,
-        "2026-12-29": 53.89
+        "2026-12-29": 53.89,
+        "2026-12-30": 54.98
       },
       "low_price": 46.99,
-      "synced": "2026-12-29",
-      "prev_price": 56.1,
-      "prev_date": "2026-12-19",
+      "synced": "2026-12-30",
+      "prev_price": 53.89,
+      "prev_date": "2026-12-29",
       "ph_ean": "5702017583822",
       "rating": 4.9,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "LEGO",
@@ -552,21 +557,22 @@
         "2026-12-25": 47.14,
         "2026-12-26": 47.14,
         "2026-12-27": 47.14,
-        "2026-12-29": 47.14
+        "2026-12-29": 47.14,
+        "2026-12-30": 47.14
       },
       "low_price": 43.99,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 53.99,
       "prev_date": "2026-12-18",
       "ph_ean": "5702017815206",
       "rating": 4.8,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "LEGO",
       "name": "Harry Potter Het Monsterlijke Monsterboek 76449",
-      "price": 63.99,
+      "price": 99.95,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,9 van 5",
@@ -642,16 +648,18 @@
         "2026-12-21": 59.99,
         "2026-12-22": 65.0,
         "2026-12-24": 65.0,
-        "2026-12-25": 63.99
+        "2026-12-25": 63.99,
+        "2026-12-29": 63.99,
+        "2026-12-30": 99.95
       },
       "low_price": 38.99,
-      "synced": "2026-12-29",
-      "prev_price": 65.0,
-      "prev_date": "2026-12-24",
+      "synced": "2026-12-30",
+      "prev_price": 63.99,
+      "prev_date": "2026-12-29",
       "ph_ean": "5702017812878",
       "rating": 4.9,
-      "levering": "",
-      "levering_check": "2026-12-29"
+      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "VTech",
@@ -738,21 +746,22 @@
         "2026-12-25": 40.84,
         "2026-12-26": 42.99,
         "2026-12-27": 42.99,
-        "2026-12-29": 42.99
+        "2026-12-29": 42.99,
+        "2026-12-30": 42.99
       },
       "low_price": 33.99,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "ph_ean": "3417761938232",
       "rating": 4.4,
       "prev_price": 40.84,
       "prev_date": "2026-12-25",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Hot Wheels",
       "name": "City Mega Garage",
-      "price": 95.99,
+      "price": 89.99,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -812,16 +821,17 @@
         "2026-12-25": 89.99,
         "2026-12-26": 89.99,
         "2026-12-27": 89.99,
-        "2026-12-29": 95.99
+        "2026-12-29": 95.99,
+        "2026-12-30": 89.99
       },
       "low_price": 89.99,
       "ph_ean": "0194735002474",
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "rating": 4.7,
-      "prev_price": 89.99,
-      "prev_date": "2026-12-27",
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-29"
+      "prev_price": 95.99,
+      "prev_date": "2026-12-29",
+      "levering": "7 dagen",
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "PLAYMOBIL",
@@ -870,14 +880,15 @@
         "2026-12-25": 79.99,
         "2026-12-26": 79.99,
         "2026-12-27": 79.99,
-        "2026-12-29": 79.99
+        "2026-12-29": 79.99,
+        "2026-12-30": 79.99
       },
       "low_price": 79.99,
       "ph_ean": "4008789709004",
       "rating": 4.8,
-      "synced": "2026-12-29",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-29"
+      "synced": "2026-12-30",
+      "levering": "6 dagen",
+      "levering_check": "2026-12-30"
     }
   ],
   "guide": [

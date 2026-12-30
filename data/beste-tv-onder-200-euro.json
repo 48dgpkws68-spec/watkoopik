@@ -102,16 +102,17 @@
         "2026-12-25": 179.0,
         "2026-12-26": 179.0,
         "2026-12-27": 179.0,
-        "2026-12-29": 189.0
+        "2026-12-29": 189.0,
+        "2026-12-30": 189.0
       },
       "low_price": 159.0,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "ph_ean": "6941948705524",
       "rating": 4.3,
       "prev_price": 179.0,
       "prev_date": "2026-12-27",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "CHiQ",
@@ -193,16 +194,17 @@
         "2026-12-25": 174.56,
         "2026-12-26": 174.56,
         "2026-12-27": 174.56,
-        "2026-12-29": 174.56
+        "2026-12-29": 174.56,
+        "2026-12-30": 174.56
       },
       "low_price": 159.99,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 199.99,
       "prev_date": "2026-12-20",
       "ph_ean": "8592344206016",
       "rating": 4.6,
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Samsung",
@@ -284,16 +286,17 @@
         "2026-12-25": 189.0,
         "2026-12-26": 189.0,
         "2026-12-27": 229.0,
-        "2026-12-29": 229.0
+        "2026-12-29": 229.0,
+        "2026-12-30": 229.0
       },
       "low_price": 189.0,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "ph_ean": "8806095917429",
       "rating": 4.4,
       "prev_price": 189.0,
       "prev_date": "2026-12-26",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "MEDION",
@@ -349,14 +352,15 @@
         "2026-12-25": 179.95,
         "2026-12-26": 179.95,
         "2026-12-27": 179.95,
-        "2026-12-29": 179.95
+        "2026-12-29": 179.95,
+        "2026-12-30": 179.95
       },
       "low_price": 179.95,
       "ph_ean": "4061275253689",
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "rating": 4.5,
-      "levering": "Uiterlijk 6 januari in huis",
-      "levering_check": "2026-12-29"
+      "levering": "Uiterlijk 7 januari in huis",
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Xiaomi",
@@ -408,21 +412,22 @@
         "2026-12-25": 149.0,
         "2026-12-26": 149.0,
         "2026-12-27": 149.0,
-        "2026-12-29": 149.0
+        "2026-12-29": 149.0,
+        "2026-12-30": 149.0
       },
       "low_price": 137.99,
       "ph_ean": "6941948706934",
       "rating": 5.0,
-      "synced": "2026-12-29",
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-29",
+      "synced": "2026-12-30",
+      "levering": "Uiterlijk 5 januari in huis",
+      "levering_check": "2026-12-30",
       "prev_price": 137.99,
       "prev_date": "2026-12-19"
     },
     {
       "brand": "Koorui",
       "name": "K40Q1F-T8",
-      "price": 199.99,
+      "price": 194.0,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 3,7 van 5",
@@ -499,16 +504,17 @@
         "2026-12-25": 199.99,
         "2026-12-26": 199.99,
         "2026-12-27": 199.99,
-        "2026-12-29": 199.99
+        "2026-12-29": 199.99,
+        "2026-12-30": 194.0
       },
       "low_price": 194.0,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "ph_ean": "6940017328770",
       "rating": 3.7,
-      "prev_price": 194.0,
-      "prev_date": "2026-11-29",
+      "prev_price": 199.99,
+      "prev_date": "2026-12-29",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "NIKKEI",
@@ -569,14 +575,15 @@
         "2026-12-25": 149.0,
         "2026-12-26": 149.0,
         "2026-12-27": 149.0,
-        "2026-12-29": 149.0
+        "2026-12-29": 149.0,
+        "2026-12-30": 149.0
       },
       "low_price": 149.0,
       "ph_ean": "8712837880930",
       "rating": 4.7,
-      "synced": "2026-12-29",
-      "levering": "Op voorraad. Voor 16:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-29"
+      "synced": "2026-12-30",
+      "levering": "6 dagen",
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Horizon",
@@ -607,7 +614,7 @@
       "ideal": "Wie een klein, goedkoop tweede scherm wil voor keuken, camper of studentenkamer.",
       "text": "De Horizon Diamant 24HL4330H/C kost 149 euro en is daarmee een van de goedkoopste smart-tv's in deze vergelijking. Horizon is een Roemeens merk dat in Oost-Europa veel verkocht wordt. Je krijgt een 24 inch scherm met HD-resolutie, een zeer smalle rand en een verbruik van 18 watt. Volgens de productpagina geeft de fabrikant 5 jaar garantie, lang voor dit bedrag.\n\nHet smart-tv-systeem is VIDAA, dat je ook bij Hisense vindt. Het start snel op en heeft Netflix, YouTube en Prime Video. Volgens bol ontbreken NPO Start, Ziggo GO, KPN en Viaplay, dus check vooraf of jouw diensten erop staan of gebruik een streamingstick. Het is een buitenlands model, wat bij de zenderinstallatie wat extra stappen kan vragen. De luidsprekers zijn met 6 watt zwak. Kopers geven gemiddeld 4,2 sterren en noemen vooral de prijs en het compacte formaat.",
       "ean": "5949088597482",
-      "bol_title": "Horizon Diamant 24HL4330H/C Smart TV 24 Inch – VIDAA – HD Ready – Zeer Smal Design – 2024",
+      "bol_title": "Horizon Diamant 24HL4330H/C Smart TV 24 inch (61 cm) – HD Ready LED – Vidaa – Wifi – Smal Design – Zwart",
       "url": "https://www.bol.com/nl/nl/p/horizon-smart-tv-24-inch-led-diamant-serie-hd-wifi-netflix/9300000194719096/",
       "image": "https://media.s-bol.com/r37mypG94QE6/wjG2ZoR/550x374.jpg",
       "ph": {
@@ -658,16 +665,17 @@
         "2026-12-25": 149.0,
         "2026-12-26": 149.0,
         "2026-12-27": 149.0,
-        "2026-12-29": 159.0
+        "2026-12-29": 159.0,
+        "2026-12-30": 159.0
       },
       "low_price": 135.55,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "ph_ean": "5949088597482",
       "rating": 4.2,
       "prev_price": 149.0,
       "prev_date": "2026-12-27",
       "levering": "Op voorraad. Voor 16:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Philips",
@@ -749,16 +757,17 @@
         "2026-12-25": 169.0,
         "2026-12-26": 169.0,
         "2026-12-27": 169.0,
-        "2026-12-29": 169.0
+        "2026-12-29": 169.0,
+        "2026-12-30": 169.0
       },
       "low_price": 157.26,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "ph_ean": "8718863051535",
       "prev_price": 181.0,
       "prev_date": "2026-12-22",
       "rating": 4.1,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Polaroid",
@@ -795,7 +804,7 @@
       "low_price": 189.99,
       "ph_ean": "3584179098176",
       "rating": 4.8,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "ph": {
         "2026-12-03": 189.99,
         "2026-12-04": 189.99,
@@ -821,10 +830,11 @@
         "2026-12-25": 189.99,
         "2026-12-26": 189.99,
         "2026-12-27": 189.99,
-        "2026-12-29": 189.99
+        "2026-12-29": 189.99,
+        "2026-12-30": 189.99
       },
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30"
     }
   ],
   "guide": [

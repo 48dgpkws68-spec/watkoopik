@@ -22,7 +22,7 @@
     {
       "brand": "SodaStream",
       "name": "Duo wit",
-      "price": 126.16,
+      "price": 126.01,
       "score": 9.2,
       "label": "Beste keuze",
       "reviews": "bol-score 4,5 van 5",
@@ -53,16 +53,17 @@
       "ph": {
         "2026-12-26": 125.8,
         "2026-12-27": 125.8,
-        "2026-12-29": 126.16
+        "2026-12-29": 126.16,
+        "2026-12-30": 126.01
       },
       "low_price": 125.8,
       "ph_ean": "8719128118345",
-      "levering": "Uiterlijk 6 januari in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Uiterlijk 7 januari in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.5,
-      "synced": "2026-12-29",
-      "prev_price": 125.8,
-      "prev_date": "2026-12-27"
+      "synced": "2026-12-30",
+      "prev_price": 126.16,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "SodaStream",
@@ -95,9 +96,8 @@
       "bol_title": "Sodastream Bruiswatermachine Terra Zwart",
       "url": "https://www.bol.com/nl/nl/p/sodastream-terra-zwart-incl-quick-connect-koolzuurcilinder/9300000054509889/",
       "image": "https://media.s-bol.com/R5j3Pp1Xogzz/rRVPp0p/285x840.jpg",
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "ph": {
-        "2026-10-30": 69.96,
         "2026-10-31": 69.96,
         "2026-11-01": 69.96,
         "2026-11-02": 69.96,
@@ -154,7 +154,8 @@
         "2026-12-25": 60.84,
         "2026-12-26": 60.84,
         "2026-12-27": 60.84,
-        "2026-12-29": 59.37
+        "2026-12-29": 59.37,
+        "2026-12-30": 59.37
       },
       "low_price": 59.37,
       "prev_price": 60.84,
@@ -162,7 +163,7 @@
       "ph_ean": "7290113763784",
       "rating": 4.5,
       "levering": "Op voorraad. Voor 20:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Aarke",
@@ -196,9 +197,8 @@
       "bol_title": "AARKE Carbonator 3 Starter Kit Staal incl. PET Fles 1L en CO2 Cilinder - Bruiswatermaker - Sodamaker",
       "url": "https://www.bol.com/nl/nl/p/aarke-carbonator-3-starter-kit-staal-incl-pet-fles-1l-en-co2-cilinder-bruiswatermaker-sodamaker/9300000271051498/",
       "image": "https://media.s-bol.com/Jo45jgAGgg9o/6RX08Ll/550x557.jpg",
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "ph": {
-        "2026-10-30": 251.0,
         "2026-10-31": 251.0,
         "2026-11-01": 251.0,
         "2026-11-02": 251.0,
@@ -255,18 +255,19 @@
         "2026-12-25": 251.0,
         "2026-12-26": 251.0,
         "2026-12-27": 251.0,
-        "2026-12-29": 251.0
+        "2026-12-29": 251.0,
+        "2026-12-30": 251.0
       },
       "low_price": 251.0,
       "ph_ean": "8720615729159",
       "rating": 5.0,
-      "levering": "Op voorraad. Voor 15:00 uur besteld, donderdag in huis",
-      "levering_check": "2026-12-29"
+      "levering": "6 dagen",
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "SodaStream",
       "name": "Art zwart",
-      "price": 94.99,
+      "price": 94.12,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -299,15 +300,16 @@
         "2026-12-25": 91.69,
         "2026-12-26": 91.69,
         "2026-12-27": 91.69,
-        "2026-12-29": 94.99
+        "2026-12-29": 94.99,
+        "2026-12-30": 94.12
       },
       "low_price": 91.69,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Uiterlijk 7 januari in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.7,
-      "synced": "2026-12-29",
-      "prev_price": 91.69,
-      "prev_date": "2026-12-27"
+      "synced": "2026-12-30",
+      "prev_price": 94.99,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "Mysoda",
@@ -340,9 +342,8 @@
       "bol_title": "Mysoda Woody Black bruiswatermaker – behuizing van biocomposiet op houtbasis – incl. CO2-cilinder en 1 liter fles – zonder stroom",
       "url": "https://www.bol.com/nl/nl/p/mysoda-woody-black-bruiswatertoestel-gemaakt-van-ecologisch-biocomposiet-incl-co2-cilinder-fles/9300000016733756/",
       "image": "https://media.s-bol.com/70pGQ4Xm0K6B/731j9Yw/550x467.jpg",
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "ph": {
-        "2026-10-30": 78.95,
         "2026-10-31": 78.95,
         "2026-11-01": 79.99,
         "2026-11-02": 79.99,
@@ -399,7 +400,8 @@
         "2026-12-25": 79.0,
         "2026-12-26": 79.0,
         "2026-12-27": 79.0,
-        "2026-12-29": 79.0
+        "2026-12-29": 79.0,
+        "2026-12-30": 79.0
       },
       "low_price": 62.36,
       "prev_price": 74.99,
@@ -407,7 +409,7 @@
       "ph_ean": "6430052009357",
       "rating": 4.5,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "WMF",
@@ -442,7 +444,6 @@
       "url": "https://www.bol.com/nl/nl/p/wmf-element-one-bruiswater-machine-roestvrij-staal-06-0811-6040/9300000238721686/",
       "image": "https://media.s-bol.com/rD9Onoxpp7xk/vgDrDwM/250x200.jpg",
       "ph": {
-        "2026-10-30": 104.99,
         "2026-10-31": 104.99,
         "2026-11-01": 104.99,
         "2026-11-02": 104.99,
@@ -499,16 +500,17 @@
         "2026-12-25": 151.0,
         "2026-12-26": 151.0,
         "2026-12-27": 151.0,
-        "2026-12-29": 151.0
+        "2026-12-29": 151.0,
+        "2026-12-30": 151.0
       },
       "low_price": 99.74,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 136.63,
       "prev_date": "2026-12-22",
       "ph_ean": "4000530758835",
       "rating": 4.5,
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Philips",
@@ -542,7 +544,6 @@
       "url": "https://www.bol.com/nl/nl/p/philips-4897099301479-carbonator-kunststof-zwart/9300000141691980/",
       "image": "https://media.s-bol.com/qnxJjwj9g7xr/gJZOM1D/485x840.jpg",
       "ph": {
-        "2026-10-30": 66.65,
         "2026-10-31": 66.65,
         "2026-11-01": 66.65,
         "2026-11-02": 66.65,
@@ -599,20 +600,21 @@
         "2026-12-25": 71.0,
         "2026-12-26": 71.0,
         "2026-12-27": 71.0,
-        "2026-12-29": 70.0
+        "2026-12-29": 70.0,
+        "2026-12-30": 70.0
       },
       "low_price": 65.3,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 71.0,
       "prev_date": "2026-12-27",
       "ph_ean": "4897099301479",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "SodaStream",
       "name": "Gaia",
-      "price": 69.99,
+      "price": 64.99,
       "score": 8.1,
       "label": null,
       "reviews": "bol-score 4,4 van 5",
@@ -682,16 +684,17 @@
         "2026-12-25": 77.5,
         "2026-12-26": 77.5,
         "2026-12-27": 77.5,
-        "2026-12-29": 69.99
+        "2026-12-29": 69.99,
+        "2026-12-30": 64.99
       },
       "low_price": 59.99,
       "ph_ean": "7290116742366",
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "rating": 4.4,
-      "levering": "Uiterlijk 11 januari in huis",
-      "levering_check": "2026-12-29",
-      "prev_price": 77.5,
-      "prev_date": "2026-12-27"
+      "levering": "Uiterlijk 12 januari in huis",
+      "levering_check": "2026-12-30",
+      "prev_price": 69.99,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "CREATE",
@@ -766,21 +769,22 @@
         "2026-12-25": 39.95,
         "2026-12-26": 39.95,
         "2026-12-27": 39.95,
-        "2026-12-29": 39.95
+        "2026-12-29": 39.95,
+        "2026-12-30": 39.95
       },
       "low_price": 39.95,
       "ph_ean": "8435572634551",
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "rating": 5.0,
       "prev_price": 49.95,
       "prev_date": "2026-12-15",
-      "levering": "Uiterlijk 8 januari in huis",
-      "levering_check": "2026-12-29"
+      "levering": "1 - 2 weken",
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "JAP Appliances",
       "name": "XStream",
-      "price": 39.49,
+      "price": 39.25,
       "score": 7.9,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -845,15 +849,16 @@
         "2026-12-25": 39.49,
         "2026-12-26": 39.49,
         "2026-12-27": 39.49,
-        "2026-12-29": 39.49
+        "2026-12-29": 39.49,
+        "2026-12-30": 39.25
       },
       "low_price": 39.25,
       "ph_ean": "8720929477982",
-      "synced": "2026-12-29",
-      "prev_price": 39.25,
-      "prev_date": "2026-12-23",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "synced": "2026-12-30",
+      "prev_price": 39.49,
+      "prev_date": "2026-12-29",
+      "levering": "Op voorraad. Voor 20:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-30"
     }
   ],
   "guide": [

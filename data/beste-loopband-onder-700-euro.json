@@ -67,14 +67,15 @@
         "2026-12-25": 649.0,
         "2026-12-26": 649.0,
         "2026-12-27": 649.0,
-        "2026-12-29": 649.0
+        "2026-12-29": 649.0,
+        "2026-12-30": 649.0
       },
       "low_price": 649.0,
       "ph_ean": "8719128728865",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Uiterlijk 2 januari in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.5,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Focus Fitness",
@@ -112,19 +113,20 @@
         "2026-12-25": 599.0,
         "2026-12-26": 599.0,
         "2026-12-27": 599.0,
-        "2026-12-29": 599.0
+        "2026-12-29": 599.0,
+        "2026-12-30": 599.0
       },
       "low_price": 599.0,
       "ph_ean": "8718627090466",
       "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.4,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "FitFirst",
       "name": "Sprinter Pro",
-      "price": 647.0,
+      "price": 577.0,
       "score": 8.9,
       "label": "Beste premium",
       "reviews": "bol-score 4,5 van 5",
@@ -157,19 +159,22 @@
         "2026-12-25": 647.0,
         "2026-12-26": 647.0,
         "2026-12-27": 647.0,
-        "2026-12-29": 647.0
+        "2026-12-29": 647.0,
+        "2026-12-30": 577.0
       },
-      "low_price": 647.0,
+      "low_price": 577.0,
       "ph_ean": "8721082449717",
-      "levering": "Uiterlijk 4 januari in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Uiterlijk 5 januari in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.5,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30",
+      "prev_price": 647.0,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "VirtuFit",
       "name": "TR90i",
-      "price": 549.0,
+      "price": 529.0,
       "score": 8.8,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,5 van 5",
@@ -202,19 +207,22 @@
         "2026-12-25": 549.0,
         "2026-12-26": 549.0,
         "2026-12-27": 549.0,
-        "2026-12-29": 549.0
+        "2026-12-29": 549.0,
+        "2026-12-30": 529.0
       },
-      "low_price": 549.0,
+      "low_price": 529.0,
       "ph_ean": "8719325758603",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Uiterlijk 2 januari in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.5,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30",
+      "prev_price": 549.0,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "Tunturi",
       "name": "Cardio Fit T40",
-      "price": 549.0,
+      "price": 489.0,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -247,14 +255,17 @@
         "2026-12-25": 549.0,
         "2026-12-26": 549.0,
         "2026-12-27": 549.0,
-        "2026-12-29": 549.0
+        "2026-12-29": 549.0,
+        "2026-12-30": 489.0
       },
-      "low_price": 549.0,
+      "low_price": 489.0,
       "ph_ean": "8717842031810",
       "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.3,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30",
+      "prev_price": 549.0,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "Senz Sports",
@@ -292,14 +303,15 @@
         "2026-12-25": 499.0,
         "2026-12-26": 499.0,
         "2026-12-27": 499.0,
-        "2026-12-29": 499.0
+        "2026-12-29": 499.0,
+        "2026-12-30": 499.0
       },
       "low_price": 499.0,
       "ph_ean": "8718627096802",
       "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.8,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Focus Fitness",
@@ -337,19 +349,20 @@
         "2026-12-25": 499.0,
         "2026-12-26": 499.0,
         "2026-12-27": 499.0,
-        "2026-12-29": 499.0
+        "2026-12-29": 499.0,
+        "2026-12-30": 499.0
       },
       "low_price": 499.0,
       "ph_ean": "8718627097557",
       "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.4,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "CITYSPORTS",
       "name": "NB2 AI",
-      "price": 499.0,
+      "price": 486.0,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 4,4 van 5",
@@ -382,14 +395,17 @@
         "2026-12-25": 499.0,
         "2026-12-26": 499.0,
         "2026-12-27": 499.0,
-        "2026-12-29": 499.0
+        "2026-12-29": 499.0,
+        "2026-12-30": 486.0
       },
-      "low_price": 499.0,
+      "low_price": 486.0,
       "ph_ean": "8711551919445",
-      "levering": "Uiterlijk 8 januari in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Uiterlijk 11 januari in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.4,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30",
+      "prev_price": 499.0,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "VirtuFit",
@@ -427,19 +443,20 @@
         "2026-12-25": 549.0,
         "2026-12-26": 549.0,
         "2026-12-27": 549.0,
-        "2026-12-29": 549.0
+        "2026-12-29": 549.0,
+        "2026-12-30": 549.0
       },
       "low_price": 549.0,
       "ph_ean": "8719325755817",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Uiterlijk 2 januari in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.2,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "VirtuFit",
       "name": "Run Fit Foldable",
-      "price": 499.0,
+      "price": 479.0,
       "score": 8.0,
       "label": null,
       "reviews": "bol-score 4,2 van 5",
@@ -472,14 +489,17 @@
         "2026-12-25": 499.0,
         "2026-12-26": 499.0,
         "2026-12-27": 499.0,
-        "2026-12-29": 499.0
+        "2026-12-29": 499.0,
+        "2026-12-30": 479.0
       },
-      "low_price": 499.0,
+      "low_price": 479.0,
       "ph_ean": "8719325758276",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Uiterlijk 2 januari in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.2,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30",
+      "prev_price": 499.0,
+      "prev_date": "2026-12-29"
     }
   ],
   "guide": [

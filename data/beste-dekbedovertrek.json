@@ -66,14 +66,15 @@
         "2026-12-25": 79.95,
         "2026-12-26": 79.95,
         "2026-12-27": 79.95,
-        "2026-12-29": 79.95
+        "2026-12-29": 79.95,
+        "2026-12-30": 79.95
       },
       "low_price": 49.96,
       "ph_ean": "8721138904382",
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.4,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 49.96,
       "prev_date": "2026-12-23"
     },
@@ -120,14 +121,15 @@
         "2026-12-25": 39.95,
         "2026-12-26": 68.89,
         "2026-12-27": 56.94,
-        "2026-12-29": 56.94
+        "2026-12-29": 56.94,
+        "2026-12-30": 56.94
       },
       "low_price": 39.95,
       "ph_ean": "8717285205373",
       "levering": "1 - 2 weken",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 5.0,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 68.89,
       "prev_date": "2026-12-26"
     },
@@ -175,15 +177,15 @@
       },
       "low_price": 109.0,
       "ph_ean": "8721516970008",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering": "",
+      "levering_check": "2026-12-30",
       "rating": 5.0,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Cinderella",
       "name": "Weekend wit",
-      "price": 65.0,
+      "price": 62.7,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 4,2 van 5",
@@ -223,21 +225,22 @@
         "2026-12-25": 62.55,
         "2026-12-26": 62.3,
         "2026-12-27": 62.95,
-        "2026-12-29": 65.0
+        "2026-12-29": 65.0,
+        "2026-12-30": 62.7
       },
       "low_price": 53.75,
       "ph_ean": "8719002104426",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.2,
-      "synced": "2026-12-29",
-      "prev_price": 62.95,
-      "prev_date": "2026-12-27"
+      "synced": "2026-12-30",
+      "prev_price": 65.0,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "Ten Cate",
       "name": "Premium linnen en katoensatijn",
-      "price": 109.95,
+      "price": 79.99,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -277,14 +280,17 @@
         "2026-12-25": 109.95,
         "2026-12-26": 109.95,
         "2026-12-27": 109.95,
-        "2026-12-29": 109.95
+        "2026-12-29": 109.95,
+        "2026-12-30": 79.99
       },
-      "low_price": 109.95,
+      "low_price": 79.99,
       "ph_ean": "8710124160109",
-      "levering": "Uiterlijk 11 januari in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Uiterlijk 7 januari in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.7,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30",
+      "prev_price": 109.95,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "LitaLente",
@@ -329,19 +335,20 @@
         "2026-12-25": 74.95,
         "2026-12-26": 74.95,
         "2026-12-27": 74.95,
-        "2026-12-29": 74.95
+        "2026-12-29": 74.95,
+        "2026-12-30": 74.95
       },
       "low_price": 74.95,
       "ph_ean": "8720279171462",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.5,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Terschellinger",
       "name": "Flanel zandbeige gestreept",
-      "price": 69.95,
+      "price": 39.95,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,8 van 5",
@@ -381,16 +388,17 @@
         "2026-12-25": 69.95,
         "2026-12-26": 69.95,
         "2026-12-27": 69.95,
-        "2026-12-29": 69.95
+        "2026-12-29": 69.95,
+        "2026-12-30": 39.95
       },
-      "low_price": 49.0,
+      "low_price": 39.95,
       "ph_ean": "8721184353073",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.8,
-      "synced": "2026-12-29",
-      "prev_price": 49.0,
-      "prev_date": "2026-12-16"
+      "synced": "2026-12-30",
+      "prev_price": 69.95,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "Eleganzzz",
@@ -436,14 +444,15 @@
         "2026-12-25": 49.95,
         "2026-12-26": 49.95,
         "2026-12-27": 49.95,
-        "2026-12-29": 49.95
+        "2026-12-29": 49.95,
+        "2026-12-30": 49.95
       },
       "low_price": 49.95,
       "ph_ean": "8719727181795",
       "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.1,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Sleeptime",
@@ -489,14 +498,15 @@
         "2026-12-25": 28.95,
         "2026-12-26": 28.95,
         "2026-12-27": 28.95,
-        "2026-12-29": 28.95
+        "2026-12-29": 28.95,
+        "2026-12-30": 28.95
       },
       "low_price": 28.95,
       "ph_ean": "8720578055746",
       "levering": "7 dagen",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.4,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Komfortec",
@@ -542,14 +552,15 @@
         "2026-12-25": 17.99,
         "2026-12-26": 17.99,
         "2026-12-27": 17.99,
-        "2026-12-29": 17.99
+        "2026-12-29": 17.99,
+        "2026-12-30": 17.99
       },
       "low_price": 17.99,
       "ph_ean": "4255684908616",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, donderdag in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.1,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     }
   ],
   "guide": [

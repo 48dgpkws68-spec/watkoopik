@@ -33,7 +33,7 @@
     {
       "brand": "Leifheit",
       "name": "CleanTenso Power",
-      "price": 74.99,
+      "price": 64.99,
       "score": 9.0,
       "label": "Beste keuze",
       "reviews": "bol-score 4,6 van 5",
@@ -94,15 +94,16 @@
         "2026-12-25": 64.99,
         "2026-12-26": 64.99,
         "2026-12-27": 74.99,
-        "2026-12-29": 74.99
+        "2026-12-29": 74.99,
+        "2026-12-30": 64.99
       },
       "low_price": 63.0,
       "ph_ean": "4006501119407",
-      "synced": "2026-12-29",
-      "prev_price": 64.99,
-      "prev_date": "2026-12-26",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "synced": "2026-12-30",
+      "prev_price": 74.99,
+      "prev_date": "2026-12-29",
+      "levering": "Uiterlijk 8 januari in huis",
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Kymo",
@@ -168,15 +169,16 @@
         "2026-12-25": 99.95,
         "2026-12-26": 77.0,
         "2026-12-27": 77.0,
-        "2026-12-29": 77.0
+        "2026-12-29": 77.0,
+        "2026-12-30": 77.0
       },
       "low_price": 74.95,
       "ph_ean": "8720892148391",
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 99.95,
       "prev_date": "2026-12-25",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Techweise",
@@ -241,20 +243,21 @@
         "2026-12-25": 89.95,
         "2026-12-26": 89.95,
         "2026-12-27": 89.95,
-        "2026-12-29": 89.95
+        "2026-12-29": 89.95,
+        "2026-12-30": 89.95
       },
       "low_price": 79.95,
       "ph_ean": "8721008952079",
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 139.95,
       "prev_date": "2026-12-01",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Vileda",
       "name": "Steam Plus",
-      "price": 68.92,
+      "price": 80.0,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -315,20 +318,21 @@
         "2026-12-25": 69.99,
         "2026-12-26": 68.92,
         "2026-12-27": 74.95,
-        "2026-12-29": 68.92
+        "2026-12-29": 68.92,
+        "2026-12-30": 80.0
       },
       "low_price": 66.99,
       "ph_ean": "4023103229716",
-      "synced": "2026-12-29",
-      "prev_price": 74.95,
-      "prev_date": "2026-12-27",
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-29"
+      "synced": "2026-12-30",
+      "prev_price": 68.92,
+      "prev_date": "2026-12-29",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Kymo",
       "name": "Stoomreiniger Pro",
-      "price": 79.95,
+      "price": 89.95,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,8 van 5",
@@ -387,15 +391,17 @@
         "2026-12-24": 79.95,
         "2026-12-25": 79.95,
         "2026-12-26": 79.95,
-        "2026-12-27": 79.95
+        "2026-12-27": 79.95,
+        "2026-12-29": 79.95,
+        "2026-12-30": 89.95
       },
       "low_price": 79.95,
       "ph_ean": "8721161662082",
-      "synced": "2026-12-29",
-      "prev_price": 89.95,
-      "prev_date": "2026-11-27",
-      "levering": "",
-      "levering_check": "2026-12-29"
+      "synced": "2026-12-30",
+      "prev_price": 79.95,
+      "prev_date": "2026-12-29",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Vileda",
@@ -441,14 +447,15 @@
         "2026-12-25": 85.0,
         "2026-12-26": 85.0,
         "2026-12-27": 85.0,
-        "2026-12-29": 85.0
+        "2026-12-29": 85.0,
+        "2026-12-30": 85.0
       },
       "low_price": 85.0,
       "ph_ean": "4023103229761",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, donderdag in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.5,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Kymo",
@@ -514,15 +521,16 @@
         "2026-12-25": 54.95,
         "2026-12-26": 54.95,
         "2026-12-27": 54.95,
-        "2026-12-29": 54.95
+        "2026-12-29": 54.95,
+        "2026-12-30": 54.95
       },
       "low_price": 49.95,
       "ph_ean": "8720892148353",
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 59.95,
       "prev_date": "2026-12-05",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Dirt Devil",
@@ -573,14 +581,15 @@
         "2026-12-25": 29.99,
         "2026-12-26": 29.99,
         "2026-12-27": 29.99,
-        "2026-12-29": 29.99
+        "2026-12-29": 29.99,
+        "2026-12-30": 29.99
       },
       "low_price": 29.0,
       "ph_ean": "8711252475905",
       "rating": 4.2,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "prev_price": 29.0,
       "prev_date": "2026-12-13"
     },
@@ -648,15 +657,16 @@
         "2026-12-25": 44.56,
         "2026-12-26": 44.56,
         "2026-12-27": 44.56,
-        "2026-12-29": 51.99
+        "2026-12-29": 51.99,
+        "2026-12-30": 51.99
       },
       "low_price": 40.21,
       "ph_ean": "8003705124431",
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 44.56,
       "prev_date": "2026-12-27",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Kärcher",
@@ -721,15 +731,16 @@
         "2026-12-25": 94.0,
         "2026-12-26": 94.0,
         "2026-12-27": 94.0,
-        "2026-12-29": 105.0
+        "2026-12-29": 105.0,
+        "2026-12-30": 105.0
       },
       "low_price": 89.99,
       "ph_ean": "4054278975733",
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 94.0,
       "prev_date": "2026-12-27",
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-29"
+      "levering": "Uiterlijk 2 januari in huis",
+      "levering_check": "2026-12-30"
     }
   ],
   "guide": [

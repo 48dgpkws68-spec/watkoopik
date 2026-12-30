@@ -62,14 +62,15 @@
         "2026-12-25": 437.0,
         "2026-12-26": 437.0,
         "2026-12-27": 437.0,
-        "2026-12-29": 437.0
+        "2026-12-29": 437.0,
+        "2026-12-30": 437.0
       },
       "low_price": 437.0,
       "ph_ean": "5025155131992",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.5,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Dyson",
@@ -105,19 +106,20 @@
         "2026-12-25": 879.0,
         "2026-12-26": 879.0,
         "2026-12-27": 879.0,
-        "2026-12-29": 879.0
+        "2026-12-29": 879.0,
+        "2026-12-30": 879.0
       },
       "low_price": 879.0,
       "ph_ean": "5025155136218",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.7,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Dyson",
       "name": "Cyclone V10 Submarine",
-      "price": 299.0,
+      "price": 319.0,
       "score": 9.0,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,5 van 5",
@@ -148,19 +150,22 @@
         "2026-12-25": 299.0,
         "2026-12-26": 299.0,
         "2026-12-27": 299.0,
-        "2026-12-29": 299.0
+        "2026-12-29": 299.0,
+        "2026-12-30": 319.0
       },
       "low_price": 299.0,
       "ph_ean": "5025155137697",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.5,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30",
+      "prev_price": 299.0,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "Bosch",
       "name": "Unlimited 7 ProHygienic Aqua",
-      "price": 404.0,
+      "price": 349.0,
       "score": 9.0,
       "label": null,
       "reviews": "bol-score 4,4 van 5",
@@ -190,16 +195,17 @@
       "ph": {
         "2026-12-25": 319.0,
         "2026-12-27": 319.0,
-        "2026-12-29": 404.0
+        "2026-12-29": 404.0,
+        "2026-12-30": 349.0
       },
       "low_price": 319.0,
       "ph_ean": "4242005349319",
-      "levering": "Uiterlijk 9 januari in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.4,
-      "synced": "2026-12-29",
-      "prev_price": 319.0,
-      "prev_date": "2026-12-27"
+      "synced": "2026-12-30",
+      "prev_price": 404.0,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "Rowenta",
@@ -235,14 +241,15 @@
         "2026-12-25": 434.0,
         "2026-12-26": 434.0,
         "2026-12-27": 434.0,
-        "2026-12-29": 434.0
+        "2026-12-29": 434.0,
+        "2026-12-30": 434.0
       },
       "low_price": 434.0,
       "ph_ean": "3221616111646",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.9,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Philips",
@@ -278,22 +285,23 @@
         "2026-12-25": 269.0,
         "2026-12-26": 269.0,
         "2026-12-27": 269.0,
-        "2026-12-29": 269.0
+        "2026-12-29": 269.0,
+        "2026-12-30": 269.0
       },
       "low_price": 269.0,
       "ph_ean": "8720389022463",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.2,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Dreame",
       "name": "G10 Pro",
-      "price": 178.0,
+      "price": 199.0,
       "score": 8.4,
       "label": null,
-      "reviews": "bol-score 4,5 van 5",
+      "reviews": "bol-score 4,6 van 5",
       "oneliner": "Nat-droogzuiger met grote watertank onder 200 euro.",
       "specs": {
         "Zuigkracht": "16.000 Pa",
@@ -320,14 +328,18 @@
       "ph": {
         "2026-12-25": 178.0,
         "2026-12-26": 178.0,
-        "2026-12-27": 178.0
+        "2026-12-27": 178.0,
+        "2026-12-29": 178.0,
+        "2026-12-30": 199.0
       },
       "low_price": 178.0,
       "ph_ean": "6977328069108",
-      "levering": "",
-      "levering_check": "2026-12-29",
-      "rating": 4.5,
-      "synced": "2026-12-29"
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-30",
+      "rating": 4.6,
+      "synced": "2026-12-30",
+      "prev_price": 178.0,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "Philips",
@@ -363,19 +375,20 @@
         "2026-12-25": 195.0,
         "2026-12-26": 195.0,
         "2026-12-27": 195.0,
-        "2026-12-29": 195.0
+        "2026-12-29": 195.0,
+        "2026-12-30": 195.0
       },
       "low_price": 195.0,
       "ph_ean": "8720389029868",
       "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 3.7,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Samako",
       "name": "Aqualis S1",
-      "price": 279.0,
+      "price": 249.0,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 4,8 van 5",
@@ -406,14 +419,17 @@
         "2026-12-25": 279.0,
         "2026-12-26": 279.0,
         "2026-12-27": 279.0,
-        "2026-12-29": 279.0
+        "2026-12-29": 279.0,
+        "2026-12-30": 249.0
       },
-      "low_price": 279.0,
+      "low_price": 249.0,
       "ph_ean": "8720865025667",
-      "levering": "Uiterlijk 4 januari in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Uiterlijk 5 januari in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.8,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30",
+      "prev_price": 279.0,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "Kymo",
@@ -449,14 +465,15 @@
         "2026-12-25": 219.0,
         "2026-12-26": 219.0,
         "2026-12-27": 219.0,
-        "2026-12-29": 219.0
+        "2026-12-29": 219.0,
+        "2026-12-30": 219.0
       },
       "low_price": 219.0,
       "ph_ean": "8721161662204",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.0,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     }
   ],
   "guide": [

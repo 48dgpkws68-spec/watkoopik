@@ -25,7 +25,7 @@
       "price": 392.1,
       "score": 9.4,
       "label": "Beste keuze",
-      "reviews": "bol-score 4,9 van 5",
+      "reviews": "bol-score 4,8 van 5",
       "oneliner": "Compleetste smartwatch voor iPhone, nu met 24 uur accuduur.",
       "specs": {
         "Scherm": "AMOLED, altijd aan",
@@ -51,9 +51,8 @@
       "bol_title": "Apple Watch 11 - Wifi - 46mm - Space Grey Aluminium Case with Black Sport Band - M/L",
       "url": "https://www.bol.com/nl/nl/p/apple-watch-11-wifi-46mm-space-grey-aluminium-case-with-black-sport-band-m-l/9300000240172011/",
       "image": "https://media.s-bol.com/qB64w7JzpnJ7/DRWqMgn/516x840.jpg",
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "ph": {
-        "2026-10-30": 399.99,
         "2026-10-31": 399.99,
         "2026-11-01": 399.99,
         "2026-11-02": 399.99,
@@ -110,15 +109,16 @@
         "2026-12-25": 399.99,
         "2026-12-26": 399.99,
         "2026-12-27": 392.1,
-        "2026-12-29": 392.1
+        "2026-12-29": 392.1,
+        "2026-12-30": 392.1
       },
       "low_price": 377.0,
       "prev_price": 399.99,
       "prev_date": "2026-12-26",
       "ph_ean": "0195950631982",
-      "rating": 4.9,
+      "rating": 4.8,
       "levering": "Op voorraad. Voor 16:30 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Amazfit",
@@ -160,19 +160,20 @@
         "2026-12-25": 149.95,
         "2026-12-26": 149.95,
         "2026-12-27": 149.95,
-        "2026-12-29": 149.95
+        "2026-12-29": 149.95,
+        "2026-12-30": 149.95
       },
       "low_price": 149.95,
       "ph_ean": "6972596109815",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.8,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Garmin",
       "name": "fenix 8 Pro 47 mm",
-      "price": 719.0,
+      "price": 779.0,
       "score": 9.2,
       "label": "Beste premium",
       "reviews": "bol-score 4,6 van 5",
@@ -224,19 +225,21 @@
         "2026-12-24": 719.0,
         "2026-12-25": 719.0,
         "2026-12-26": 719.0,
-        "2026-12-27": 719.0
+        "2026-12-27": 719.0,
+        "2026-12-29": 719.0,
+        "2026-12-30": 779.0
       },
       "low_price": 719.0,
-      "synced": "2026-12-29",
-      "prev_price": 768.62,
-      "prev_date": "2026-12-23",
-      "levering": "",
-      "levering_check": "2026-12-29"
+      "synced": "2026-12-30",
+      "prev_price": 719.0,
+      "prev_date": "2026-12-29",
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Samsung",
       "name": "Galaxy Watch8 44 mm",
-      "price": 238.95,
+      "price": 225.0,
       "score": 9.0,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -264,10 +267,9 @@
       "ean": "8806097802686",
       "url": "https://www.bol.com/nl/nl/p/samsung-galaxy-watch8-smartwatch-44mm-graphite-1-jaar-extra-garantie/9300000234703945/",
       "image": "https://media.s-bol.com/n4V1LyMAOvAY/k5oMBNE/550x735.jpg",
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "bol_title": "Samsung Galaxy Watch8 - Smartwatch - 44mm - Graphite + 1 jaar extra garantie",
       "ph": {
-        "2026-10-30": 249.0,
         "2026-10-31": 249.0,
         "2026-11-01": 249.0,
         "2026-11-02": 215.0,
@@ -324,20 +326,21 @@
         "2026-12-25": 225.0,
         "2026-12-26": 225.0,
         "2026-12-27": 238.95,
-        "2026-12-29": 238.95
+        "2026-12-29": 238.95,
+        "2026-12-30": 225.0
       },
       "low_price": 199.95,
-      "prev_price": 225.0,
-      "prev_date": "2026-12-26",
+      "prev_price": 238.95,
+      "prev_date": "2026-12-29",
       "ph_ean": "8806097802686",
       "rating": 4.3,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Google",
       "name": "Pixel Watch 4 45 mm",
-      "price": 449.0,
+      "price": 421.0,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 4,9 van 5",
@@ -365,10 +368,9 @@
       "ean": "0840353931473",
       "url": "https://www.bol.com/nl/nl/p/google-pixel-watch-4-smartwatch-45mm-wifi-black-obsidian/9300000237956303/",
       "image": "https://media.s-bol.com/RG2o8pgPVNzK/58180jX/539x840.jpg",
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "bol_title": "Google Pixel Watch 4 - Smartwatch - 45mm - WiFi -Black/Obsidian",
       "ph": {
-        "2026-10-30": 417.0,
         "2026-10-31": 417.0,
         "2026-11-01": 417.0,
         "2026-11-02": 417.0,
@@ -425,20 +427,21 @@
         "2026-12-25": 417.0,
         "2026-12-26": 417.0,
         "2026-12-27": 417.0,
-        "2026-12-29": 449.0
+        "2026-12-29": 449.0,
+        "2026-12-30": 421.0
       },
       "low_price": 379.99,
       "ph_ean": "0840353931473",
       "rating": 4.9,
-      "prev_price": 417.0,
-      "prev_date": "2026-12-27",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "prev_price": 449.0,
+      "prev_date": "2026-12-29",
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Garmin",
       "name": "Venu 3",
-      "price": 313.99,
+      "price": 312.99,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -466,10 +469,9 @@
       "ean": "0753759314743",
       "url": "https://www.bol.com/nl/nl/p/garmin-venu-3-smartwatch-sporthorloge-amoled-scherm-14-dagen-batterij-spraakassistent-muziek-garmin-pay-slaapcoaching-zwart/9300000157268943/",
       "image": "https://media.s-bol.com/rvpNxE1nBW5W/kA2ygv/550x825.jpg",
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "bol_title": "Garmin Venu 3 - Smartwatch - Sporthorloge - 45 mm - AMOLED-Scherm - Zwart",
       "ph": {
-        "2026-10-30": 359.0,
         "2026-10-31": 340.99,
         "2026-11-01": 330.99,
         "2026-11-02": 339.0,
@@ -526,20 +528,21 @@
         "2026-12-25": 305.99,
         "2026-12-26": 311.99,
         "2026-12-27": 320.99,
-        "2026-12-29": 313.99
+        "2026-12-29": 313.99,
+        "2026-12-30": 312.99
       },
       "low_price": 279.0,
-      "prev_price": 320.99,
-      "prev_date": "2026-12-27",
+      "prev_price": 313.99,
+      "prev_date": "2026-12-29",
       "ph_ean": "0753759314743",
       "rating": 4.6,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Garmin",
       "name": "Forerunner 265 46 mm",
-      "price": 337.95,
+      "price": 329.0,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -567,8 +570,8 @@
       "ean": "0753759313715",
       "rating": 5.0,
       "ph_ean": "0753759313715",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-30",
       "bol_title": "Garmin Forerunner 265 - Sporthorloge met GPS - Geschikt voor hardlopen - 46 mm – Zwart",
       "url": "https://www.bol.com/nl/nl/p/garmin-forerunner-265-sporthorloge-zwart/9300000147904112/",
       "image": "https://media.s-bol.com/y3xQKq8nzvBg/VmXxrOM/550x728.jpg",
@@ -579,17 +582,18 @@
         "2026-12-25": 310.0,
         "2026-12-26": 310.0,
         "2026-12-27": 337.95,
-        "2026-12-29": 337.95
+        "2026-12-29": 337.95,
+        "2026-12-30": 329.0
       },
       "low_price": 310.0,
-      "synced": "2026-12-29",
-      "prev_price": 310.0,
-      "prev_date": "2026-12-26"
+      "synced": "2026-12-30",
+      "prev_price": 337.95,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "Apple",
       "name": "Watch SE 3",
-      "price": 274.99,
+      "price": 289.0,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -618,9 +622,8 @@
       "bol_title": "Apple Watch SE 3 - Smartwatch - 44mm - Wifi - Midnight - M/L",
       "url": "https://www.bol.com/nl/nl/p/apple-watch-se-3-wifi-44mm-midnight-aluminium-case-with-midnight-sport-band-m-l/9300000240171951/",
       "image": "https://media.s-bol.com/mx8xlYZAZooO/nZ6gO24/481x840.jpg",
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "ph": {
-        "2026-10-30": 268.0,
         "2026-10-31": 268.0,
         "2026-11-01": 268.0,
         "2026-11-02": 268.0,
@@ -677,15 +680,16 @@
         "2026-12-25": 263.24,
         "2026-12-26": 263.24,
         "2026-12-27": 272.0,
-        "2026-12-29": 274.99
+        "2026-12-29": 274.99,
+        "2026-12-30": 289.0
       },
       "low_price": 225.0,
-      "prev_price": 272.0,
-      "prev_date": "2026-12-27",
+      "prev_price": 274.99,
+      "prev_date": "2026-12-29",
       "ph_ean": "0195950646153",
       "rating": 4.7,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-29"
+      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Huawei",
@@ -719,9 +723,8 @@
       "bol_title": "Huawei WATCH GT 6 46mm Zwart | 21-Daagse Batterijduur - Nauwkeurige GPS- en Hartslagmeting - Innovatieve Pro-niveau Fietstracking – Analyse van Emotioneel Welzijn - Compatibel met iOS & Android",
       "url": "https://www.bol.com/nl/nl/p/huawei-watch-gt-6-46mm-black-21-day-battery-life-accurate-gps-heart-rate-tracking-innovative-pro-level-cycling-tracking-emotional-well-being-analysis-compatible-with-ios-android/9300000237081768/",
       "image": "https://media.s-bol.com/NwX502qj0kYN/Y6qEnBp/515x840.jpg",
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "ph": {
-        "2026-10-30": 179.55,
         "2026-10-31": 179.55,
         "2026-11-01": 179.55,
         "2026-11-02": 189.0,
@@ -778,15 +781,16 @@
         "2026-12-25": 186.95,
         "2026-12-26": 186.95,
         "2026-12-27": 186.95,
-        "2026-12-29": 186.95
+        "2026-12-29": 186.95,
+        "2026-12-30": 186.95
       },
       "low_price": 169.0,
       "prev_price": 187.95,
       "prev_date": "2026-12-11",
       "ph_ean": "6942103168154",
       "rating": 4.8,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Xiaomi",
@@ -819,10 +823,9 @@
       "ean": "6932554430580",
       "url": "https://www.bol.com/nl/nl/p/xiaomi-watch-s4-smartwatch-41mm-fluororubber-strap-zwart/9300000239464177/",
       "image": "https://media.s-bol.com/qNpPZVmn0rq0/xnlXrMl/550x481.jpg",
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "bol_title": "Xiaomi Watch S4 41 mm - 1,32-inch AMOLED - Gezondheidsmonitoring - 8 dagen batterij - Zwart",
       "ph": {
-        "2026-10-30": 140.45,
         "2026-10-31": 140.45,
         "2026-11-01": 140.45,
         "2026-11-02": 140.45,
@@ -879,15 +882,16 @@
         "2026-12-25": 119.0,
         "2026-12-26": 119.0,
         "2026-12-27": 131.0,
-        "2026-12-29": 149.99
+        "2026-12-29": 149.99,
+        "2026-12-30": 149.99
       },
       "low_price": 119.0,
       "prev_price": 131.0,
       "prev_date": "2026-12-27",
       "ph_ean": "6932554430580",
       "rating": 4.2,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-30"
     }
   ],
   "guide": [

@@ -26,7 +26,7 @@
     {
       "brand": "Philips",
       "name": "GC026/00 Oplaadbare Pluizenverwijderaar",
-      "price": 19.99,
+      "price": 22.29,
       "score": 9.3,
       "label": "Beste keuze",
       "reviews": "bol-score 4,4 van 5",
@@ -54,19 +54,22 @@
       "url": "https://www.bol.com/nl/nl/p/philips-ontpiller-gc026-00-pluizentondeuse/9200000107410071/",
       "image": "https://media.s-bol.com/YgMlpLYLVRRn/lxQDEQJ/457x840.jpg",
       "ph": {
-        "2026-12-29": 19.99
+        "2026-12-29": 19.99,
+        "2026-12-30": 22.29
       },
       "low_price": 19.99,
       "ph_ean": "8710103658283",
-      "levering": "Uiterlijk 4 januari in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Uiterlijk 7 januari in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.4,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30",
+      "prev_price": 19.99,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "Auronic",
       "name": "Pluizenverwijderaar Pro",
-      "price": 19.99,
+      "price": 19.49,
       "score": 9.0,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,7 van 5",
@@ -94,14 +97,17 @@
       "url": "https://www.bol.com/nl/nl/p/auronic-lint-remover-pro-black/9300000184508991/",
       "image": "https://media.s-bol.com/7x1owwr3EVLr/5yMqDYR/550x566.jpg",
       "ph": {
-        "2026-12-29": 19.99
+        "2026-12-29": 19.99,
+        "2026-12-30": 19.49
       },
-      "low_price": 19.99,
+      "low_price": 19.49,
       "ph_ean": "8721055563730",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.7,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30",
+      "prev_price": 19.99,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "Steamery",
@@ -134,14 +140,15 @@
       "url": "https://www.bol.com/nl/nl/p/steamery-stockholm-pilo-icon-fabric-shaver-kleding-ontluizen-zwart/9300000432902704/",
       "image": "https://media.s-bol.com/mvxpRj1pqK5R/K82VxOn/550x616.jpg",
       "ph": {
-        "2026-12-29": 50.95
+        "2026-12-29": 50.95,
+        "2026-12-30": 50.95
       },
       "low_price": 50.95,
       "ph_ean": "7350141354887",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-29",
+      "levering": "6 dagen",
+      "levering_check": "2026-12-30",
       "rating": 5.0,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Xiaomi",
@@ -174,13 +181,14 @@
       "url": "https://www.bol.com/nl/nl/p/xiaomi-mijia-2-pluizenverwijderaar-zilver-one-size-eu-plug-220v/9300000269158952/",
       "image": "https://media.s-bol.com/L4lN6nry1PWp/D1P1NYy/497x840.jpg",
       "ph": {
-        "2026-12-29": 28.1
+        "2026-12-29": 28.1,
+        "2026-12-30": 28.1
       },
       "low_price": 28.1,
       "ph_ean": "6932554480080",
-      "levering": "Uiterlijk 9 januari in huis",
-      "levering_check": "2026-12-29",
-      "synced": "2026-12-29"
+      "levering": "Uiterlijk 12 januari in huis",
+      "levering_check": "2026-12-30",
+      "synced": "2026-12-30"
     },
     {
       "brand": "Steamery",
@@ -213,21 +221,22 @@
       "url": "https://www.bol.com/nl/nl/p/steamery-stockholm-pilo-core-fabric-shaver-kleding-ontluizen-zwart/9300000441426639/",
       "image": "https://media.s-bol.com/7PPAMmOM8myy/MZARygG/550x416.jpg",
       "ph": {
-        "2026-12-29": 40.0
+        "2026-12-29": 40.0,
+        "2026-12-30": 40.0
       },
       "low_price": 40.0,
       "ph_ean": "7350141355037",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-29",
-      "synced": "2026-12-29"
+      "levering": "6 dagen",
+      "levering_check": "2026-12-30",
+      "synced": "2026-12-30"
     },
     {
       "brand": "MostEssential",
       "name": "Premium Pluizenverwijderaar FL777",
-      "price": 42.99,
+      "price": 37.99,
       "score": 8.7,
       "label": null,
-      "reviews": "bol-score 4,6 van 5",
+      "reviews": "bol-score 4,7 van 5",
       "ean": "8720726622097",
       "oneliner": "Krachtig apparaat met veiligheidsuitschakeling en drie snelheden.",
       "specs": {
@@ -252,14 +261,17 @@
       "url": "https://www.bol.com/nl/nl/p/mostessential-premium-elektrische-pluizenverwijderaar-pluizentondeuse-ontpluizer-kledingontpluizer-kledingroller-kledingborstel-pluizendief-lint-remover-duurzaam-draadloos-voor-kleding-meubilair-2023-model/9300000142892856/",
       "image": "https://media.s-bol.com/mvpJDrD8n3JA/Y7xqMwK/550x553.jpg",
       "ph": {
-        "2026-12-29": 42.99
+        "2026-12-29": 42.99,
+        "2026-12-30": 37.99
       },
-      "low_price": 42.99,
+      "low_price": 37.99,
       "ph_ean": "8720726622097",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
-      "rating": 4.6,
-      "synced": "2026-12-29"
+      "levering_check": "2026-12-30",
+      "rating": 4.7,
+      "synced": "2026-12-30",
+      "prev_price": 42.99,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "SAVEDA",
@@ -292,14 +304,15 @@
       "url": "https://www.bol.com/nl/nl/p/saveda-pluizenverwijderaar-ontpiller-pluizentondeuse-elektrische-ontpluizer-voor-kleding-en-meubilair-usb-c-oplaadbaar-pluisjes-verwijderaar/9300000257613411/",
       "image": "https://media.s-bol.com/75J2ZY21pWq1/KZmQ62M/550x552.jpg",
       "ph": {
-        "2026-12-29": 29.99
+        "2026-12-29": 29.99,
+        "2026-12-30": 29.99
       },
       "low_price": 29.99,
       "ph_ean": "8720726233347",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.5,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Philips",
@@ -331,14 +344,15 @@
       "url": "https://www.bol.com/nl/nl/p/philips-ontpiller-gc026-80-kledingontpluizer/9200000105505503/",
       "image": "https://media.s-bol.com/J8L0XJ8RymWP/550x466.jpg",
       "ph": {
-        "2026-12-29": 14.99
+        "2026-12-29": 14.99,
+        "2026-12-30": 14.99
       },
       "low_price": 14.99,
       "ph_ean": "8710103901143",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.4,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Beepro",
@@ -371,19 +385,20 @@
       "url": "https://www.bol.com/nl/nl/p/beepro-elektrische-pluizenverwijderaar-ontpluizer-draadloos-en-oplaadbaar-zwart/9300000035507235/",
       "image": "https://media.s-bol.com/q9nL2p3KNJrR/X190Vg/550x554.jpg",
       "ph": {
-        "2026-12-29": 29.95
+        "2026-12-29": 29.95,
+        "2026-12-30": 29.95
       },
       "low_price": 29.95,
       "ph_ean": "8719326668376",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.6,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Auronic",
       "name": "Elektrische Pluizenverwijderaar",
-      "price": 19.99,
+      "price": 18.99,
       "score": 7.9,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -410,14 +425,17 @@
       "url": "https://www.bol.com/nl/nl/p/auronic-elektrische-pluizenverwijderaar-draadloos-2-extra-opzetstukken-zwart/9200000129095808/",
       "image": "https://media.s-bol.com/JkpPmQvgqBjl/2kDMkKM/550x550.jpg",
       "ph": {
-        "2026-12-29": 19.99
+        "2026-12-29": 19.99,
+        "2026-12-30": 18.99
       },
-      "low_price": 19.99,
+      "low_price": 18.99,
       "ph_ean": "8720195255147",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.5,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30",
+      "prev_price": 19.99,
+      "prev_date": "2026-12-29"
     }
   ],
   "guide": [

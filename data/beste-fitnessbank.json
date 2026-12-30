@@ -26,7 +26,7 @@
     {
       "brand": "FITAGE",
       "name": "Verstelbare fitnessbank",
-      "price": 99.95,
+      "price": 75.0,
       "score": 9.3,
       "label": "Beste keuze",
       "reviews": "bol-score 4,3 van 5",
@@ -67,14 +67,17 @@
         "2026-12-25": 99.95,
         "2026-12-26": 99.95,
         "2026-12-27": 99.95,
-        "2026-12-29": 99.95
+        "2026-12-29": 99.95,
+        "2026-12-30": 75.0
       },
-      "low_price": 99.95,
+      "low_price": 75.0,
       "ph_ean": "8719992433117",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.3,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30",
+      "prev_price": 99.95,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "Mytrox",
@@ -120,14 +123,15 @@
         "2026-12-25": 69.99,
         "2026-12-26": 69.99,
         "2026-12-27": 69.99,
-        "2026-12-29": 69.99
+        "2026-12-29": 69.99,
+        "2026-12-30": 69.99
       },
       "low_price": 67.99,
       "ph_ean": "8721161436034",
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Uiterlijk 4 januari in huis",
+      "levering_check": "2026-12-30",
       "rating": 5.0,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 67.99,
       "prev_date": "2026-12-23"
     },
@@ -176,14 +180,15 @@
         "2026-12-25": 349.99,
         "2026-12-26": 349.99,
         "2026-12-27": 349.99,
-        "2026-12-29": 349.99
+        "2026-12-29": 349.99,
+        "2026-12-30": 349.99
       },
       "low_price": 349.99,
       "ph_ean": "4260200840141",
-      "levering": "Uiterlijk 4 januari in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Uiterlijk 5 januari in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.8,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Hop-Sport",
@@ -229,14 +234,15 @@
         "2026-12-25": 154.0,
         "2026-12-26": 154.0,
         "2026-12-27": 154.0,
-        "2026-12-29": 154.0
+        "2026-12-29": 154.0,
+        "2026-12-30": 154.0
       },
       "low_price": 154.0,
       "ph_ean": "5902308230613",
-      "levering": "Uiterlijk 8 januari in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Uiterlijk 11 januari in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.5,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Tunturi",
@@ -282,14 +288,15 @@
         "2026-12-25": 129.99,
         "2026-12-26": 129.99,
         "2026-12-27": 129.99,
-        "2026-12-29": 129.99
+        "2026-12-29": 129.99,
+        "2026-12-30": 129.99
       },
       "low_price": 129.99,
       "ph_ean": "8717842027912",
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Uiterlijk 4 januari in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.9,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "VirtuFit",
@@ -335,14 +342,15 @@
         "2026-12-25": 177.0,
         "2026-12-26": 177.0,
         "2026-12-27": 177.0,
-        "2026-12-29": 177.0
+        "2026-12-29": 177.0,
+        "2026-12-30": 177.0
       },
       "low_price": 177.0,
       "ph_ean": "8719689982430",
-      "levering": "Op voorraad. Voor 16:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Uiterlijk 2 januari in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.2,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "PH Fitness",
@@ -389,14 +397,15 @@
         "2026-12-25": 244.99,
         "2026-12-26": 244.99,
         "2026-12-27": 244.99,
-        "2026-12-29": 244.99
+        "2026-12-29": 244.99,
+        "2026-12-30": 244.99
       },
       "low_price": 244.99,
       "ph_ean": "8721246002123",
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Uiterlijk 4 januari in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.4,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "ZEUZ",
@@ -443,14 +452,15 @@
         "2026-12-25": 139.95,
         "2026-12-26": 139.95,
         "2026-12-27": 139.95,
-        "2026-12-29": 139.95
+        "2026-12-29": 139.95,
+        "2026-12-30": 139.95
       },
       "low_price": 139.95,
       "ph_ean": "8720094550985",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Uiterlijk 4 januari in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.6,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "ZIPRO",
@@ -497,19 +507,20 @@
         "2026-12-25": 128.99,
         "2026-12-26": 128.99,
         "2026-12-27": 128.99,
-        "2026-12-29": 128.99
+        "2026-12-29": 128.99,
+        "2026-12-30": 128.99
       },
       "low_price": 128.99,
       "ph_ean": "5902659842879",
-      "levering": "Uiterlijk 6 januari in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Uiterlijk 7 januari in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.2,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "LifeGoods",
       "name": "Verstelbare fitnessbank",
-      "price": 59.99,
+      "price": 58.49,
       "score": 8.1,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -550,14 +561,17 @@
         "2026-12-25": 59.99,
         "2026-12-26": 59.99,
         "2026-12-27": 59.99,
-        "2026-12-29": 59.99
+        "2026-12-29": 59.99,
+        "2026-12-30": 58.49
       },
-      "low_price": 59.99,
+      "low_price": 58.49,
       "ph_ean": "8720195257295",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Uiterlijk 9 januari in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.5,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30",
+      "prev_price": 59.99,
+      "prev_date": "2026-12-29"
     }
   ],
   "guide": [

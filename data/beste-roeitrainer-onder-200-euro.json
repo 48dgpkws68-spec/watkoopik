@@ -31,7 +31,7 @@
     {
       "brand": "Sportfloww",
       "name": "Roeitrainer met App",
-      "price": 174.95,
+      "price": 165.95,
       "score": 9.1,
       "label": "Beste keuze",
       "reviews": "bol-score 4,7 van 5",
@@ -64,14 +64,17 @@
         "2026-12-25": 174.95,
         "2026-12-26": 174.95,
         "2026-12-27": 174.95,
-        "2026-12-29": 174.95
+        "2026-12-29": 174.95,
+        "2026-12-30": 165.95
       },
-      "low_price": 174.95,
+      "low_price": 165.95,
       "ph_ean": "8721325623584",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.7,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30",
+      "prev_price": 174.95,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "YEE GOO",
@@ -109,14 +112,15 @@
         "2026-12-25": 139.99,
         "2026-12-26": 139.99,
         "2026-12-27": 139.99,
-        "2026-12-29": 139.99
+        "2026-12-29": 139.99,
+        "2026-12-30": 139.99
       },
       "low_price": 139.99,
       "ph_ean": "6978788000052",
-      "levering": "Uiterlijk 8 januari in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Uiterlijk 11 januari in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.8,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Focus Fitness",
@@ -154,14 +158,15 @@
         "2026-12-25": 199.0,
         "2026-12-26": 199.0,
         "2026-12-27": 199.0,
-        "2026-12-29": 199.0
+        "2026-12-29": 199.0,
+        "2026-12-30": 199.0
       },
       "low_price": 199.0,
       "ph_ean": "8718627098479",
       "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.3,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Mytrox",
@@ -199,14 +204,15 @@
         "2026-12-25": 164.99,
         "2026-12-26": 164.99,
         "2026-12-27": 164.99,
-        "2026-12-29": 164.99
+        "2026-12-29": 164.99,
+        "2026-12-30": 164.99
       },
       "low_price": 164.99,
       "ph_ean": "8721161436119",
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Uiterlijk 4 januari in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.7,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "SportTronic",
@@ -243,14 +249,15 @@
         "2026-12-25": 189.95,
         "2026-12-26": 249.95,
         "2026-12-27": 249.95,
-        "2026-12-29": 249.95
+        "2026-12-29": 249.95,
+        "2026-12-30": 249.95
       },
       "low_price": 189.95,
       "ph_ean": "4260563037424",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 5.0,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 189.95,
       "prev_date": "2026-12-25"
     },
@@ -289,19 +296,20 @@
         "2026-12-25": 179.95,
         "2026-12-26": 179.95,
         "2026-12-27": 179.95,
-        "2026-12-29": 179.95
+        "2026-12-29": 179.95,
+        "2026-12-30": 179.95
       },
       "low_price": 179.95,
       "ph_ean": "8721022433585",
       "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 5.0,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Tunturi",
       "name": "Cardio Fit R20",
-      "price": 159.0,
+      "price": 136.0,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,1 van 5",
@@ -334,14 +342,17 @@
         "2026-12-25": 159.0,
         "2026-12-26": 159.0,
         "2026-12-27": 159.0,
-        "2026-12-29": 159.0
+        "2026-12-29": 159.0,
+        "2026-12-30": 136.0
       },
-      "low_price": 159.0,
+      "low_price": 136.0,
       "ph_ean": "8717842029534",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.1,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30",
+      "prev_price": 159.0,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "Flowsense",
@@ -378,14 +389,15 @@
         "2026-12-25": 154.0,
         "2026-12-26": 154.0,
         "2026-12-27": 154.0,
-        "2026-12-29": 154.0
+        "2026-12-29": 154.0,
+        "2026-12-30": 154.0
       },
       "low_price": 154.0,
       "ph_ean": "8721249393518",
       "levering": "Op voorraad. Voor 13:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.6,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "FitFirst",
@@ -422,19 +434,20 @@
         "2026-12-25": 127.0,
         "2026-12-26": 127.0,
         "2026-12-27": 127.0,
-        "2026-12-29": 127.0
+        "2026-12-29": 127.0,
+        "2026-12-30": 127.0
       },
       "low_price": 127.0,
       "ph_ean": "8721082449359",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.1,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Luxari",
       "name": "Roeitrainer 12 Niveaus",
-      "price": 84.95,
+      "price": 80.7,
       "score": 8.0,
       "label": null,
       "reviews": "bol-score 4,4 van 5",
@@ -466,14 +479,17 @@
         "2026-12-25": 84.95,
         "2026-12-26": 84.95,
         "2026-12-27": 84.95,
-        "2026-12-29": 84.95
+        "2026-12-29": 84.95,
+        "2026-12-30": 80.7
       },
-      "low_price": 84.95,
+      "low_price": 80.7,
       "ph_ean": "8720648581298",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.4,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30",
+      "prev_price": 84.95,
+      "prev_date": "2026-12-29"
     }
   ],
   "guide": [

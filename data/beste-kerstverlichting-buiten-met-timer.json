@@ -62,9 +62,9 @@
       },
       "low_price": 49.95,
       "ph_ean": "8721516338518",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-29",
-      "synced": "2026-12-29",
+      "levering": "",
+      "levering_check": "2026-12-30",
+      "synced": "2026-12-30",
       "rating": 5.0
     },
     {
@@ -121,16 +121,17 @@
         "2026-12-25": 43.87,
         "2026-12-26": 43.87,
         "2026-12-27": 44.99,
-        "2026-12-29": 44.99
+        "2026-12-29": 44.99,
+        "2026-12-30": 44.99
       },
       "low_price": 43.87,
       "ph_ean": "5060619672291",
       "rating": 4.4,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 43.87,
       "prev_date": "2026-12-26",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Kerstkroon",
@@ -185,9 +186,9 @@
       "low_price": 49.95,
       "ph_ean": "8721516338716",
       "rating": 5.0,
-      "synced": "2026-12-29",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-29"
+      "synced": "2026-12-30",
+      "levering": "",
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Meisterhome",
@@ -243,14 +244,15 @@
         "2026-12-25": 94.95,
         "2026-12-26": 94.95,
         "2026-12-27": 94.95,
-        "2026-12-29": 94.95
+        "2026-12-29": 94.95,
+        "2026-12-30": 94.95
       },
       "low_price": 94.95,
       "ph_ean": "5060457757747",
       "rating": 4.0,
-      "synced": "2026-12-29",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "synced": "2026-12-30",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-30",
       "prev_price": 99.95,
       "prev_date": "2026-12-15"
     },
@@ -308,15 +310,16 @@
         "2026-12-25": 43.59,
         "2026-12-26": 43.59,
         "2026-12-27": 43.59,
-        "2026-12-29": 43.59
+        "2026-12-29": 43.59,
+        "2026-12-30": 43.59
       },
       "low_price": 42.5,
       "ph_ean": "9324622995089",
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 42.5,
       "prev_date": "2026-12-20",
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-29"
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Aurae",
@@ -372,16 +375,17 @@
         "2026-12-25": 44.99,
         "2026-12-26": 44.99,
         "2026-12-27": 44.99,
-        "2026-12-29": 44.99
+        "2026-12-29": 44.99,
+        "2026-12-30": 44.99
       },
       "low_price": 29.99,
       "ph_ean": "8721325859136",
       "rating": 4.6,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 49.99,
       "prev_date": "2026-12-23",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Meisterhome",
@@ -437,14 +441,15 @@
         "2026-12-25": 29.99,
         "2026-12-26": 29.99,
         "2026-12-27": 29.99,
-        "2026-12-29": 29.99
+        "2026-12-29": 29.99,
+        "2026-12-30": 29.99
       },
       "low_price": 29.99,
       "ph_ean": "5060619672277",
       "rating": 4.4,
-      "synced": "2026-12-29",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "synced": "2026-12-30",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Giftmas",
@@ -500,16 +505,17 @@
         "2026-12-25": 15.95,
         "2026-12-26": 15.95,
         "2026-12-27": 29.95,
-        "2026-12-29": 29.95
+        "2026-12-29": 29.95,
+        "2026-12-30": 29.95
       },
       "low_price": 14.95,
       "ph_ean": "8720986032940",
       "rating": 4.5,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 15.95,
       "prev_date": "2026-12-26",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Levano",
@@ -554,9 +560,9 @@
       },
       "low_price": 19.99,
       "ph_ean": "4745092970706",
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "levering": "",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "prev_price": 19.99,
       "prev_date": "2026-12-16"
     },
@@ -614,13 +620,14 @@
         "2026-12-25": 32.95,
         "2026-12-26": 32.95,
         "2026-12-27": 32.95,
-        "2026-12-29": 32.95
+        "2026-12-29": 32.95,
+        "2026-12-30": 32.95
       },
       "low_price": 32.95,
       "ph_ean": "7318302372804",
-      "synced": "2026-12-29",
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-29"
+      "synced": "2026-12-30",
+      "levering": "Uiterlijk 4 januari in huis",
+      "levering_check": "2026-12-30"
     }
   ],
   "guide": [

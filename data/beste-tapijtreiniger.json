@@ -63,19 +63,20 @@
         "2026-12-25": 219.95,
         "2026-12-26": 219.95,
         "2026-12-27": 219.95,
-        "2026-12-29": 219.95
+        "2026-12-29": 219.95,
+        "2026-12-30": 219.95
       },
       "low_price": 219.95,
       "ph_ean": "4066529161567",
-      "levering": "Uiterlijk 4 januari in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Uiterlijk 5 januari in huis",
+      "levering_check": "2026-12-30",
       "rating": 5.0,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "BISSELL",
       "name": "ProHeat 2x Revolution",
-      "price": 199.99,
+      "price": 219.0,
       "score": 9.1,
       "label": null,
       "reviews": "bol-score 4,0 van 5",
@@ -108,14 +109,17 @@
         "2026-12-25": 199.99,
         "2026-12-26": 199.99,
         "2026-12-27": 199.99,
-        "2026-12-29": 199.99
+        "2026-12-29": 199.99,
+        "2026-12-30": 219.0
       },
       "low_price": 199.99,
       "ph_ean": "0011120231977",
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.0,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30",
+      "prev_price": 199.99,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "Kärcher",
@@ -152,14 +156,15 @@
         "2026-12-25": 505.0,
         "2026-12-26": 464.88,
         "2026-12-27": 516.49,
-        "2026-12-29": 516.49
+        "2026-12-29": 516.49,
+        "2026-12-30": 516.49
       },
       "low_price": 464.88,
       "ph_ean": "4054278882529",
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2026-12-30",
       "rating": 5.0,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 464.88,
       "prev_date": "2026-12-26"
     },
@@ -198,14 +203,15 @@
         "2026-12-25": 149.99,
         "2026-12-26": 149.99,
         "2026-12-27": 149.99,
-        "2026-12-29": 139.0
+        "2026-12-29": 139.0,
+        "2026-12-30": 139.0
       },
       "low_price": 139.0,
       "ph_ean": "0011120238679",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.3,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 149.99,
       "prev_date": "2026-12-27"
     },
@@ -244,14 +250,15 @@
         "2026-12-25": 259.99,
         "2026-12-26": 259.99,
         "2026-12-27": 259.99,
-        "2026-12-29": 259.99
+        "2026-12-29": 259.99,
+        "2026-12-30": 259.99
       },
       "low_price": 259.99,
       "ph_ean": "0011120272130",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.5,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Kärcher",
@@ -259,7 +266,7 @@
       "price": 279.0,
       "score": 8.7,
       "label": null,
-      "reviews": "bol-score 4,0 van 5",
+      "reviews": "bol-score 3,0 van 5",
       "oneliner": "Grotere broer van de SE 4 met meer hulpstukken en opbergruimte.",
       "specs": {
         "Type": "Sproei-extractie",
@@ -292,14 +299,14 @@
       "low_price": 279.0,
       "ph_ean": "4066529034557",
       "levering": "",
-      "levering_check": "2026-12-29",
-      "rating": 4.0,
-      "synced": "2026-12-29"
+      "levering_check": "2026-12-30",
+      "rating": 3.0,
+      "synced": "2026-12-30"
     },
     {
       "brand": "BISSELL",
       "name": "SpotClean Plus",
-      "price": 119.99,
+      "price": 109.0,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -330,14 +337,17 @@
         "2026-12-25": 119.99,
         "2026-12-26": 119.99,
         "2026-12-27": 119.99,
-        "2026-12-29": 119.99
+        "2026-12-29": 119.99,
+        "2026-12-30": 109.0
       },
-      "low_price": 119.99,
+      "low_price": 109.0,
       "ph_ean": "0011120272307",
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.3,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30",
+      "prev_price": 119.99,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "BISSELL",
@@ -373,21 +383,22 @@
         "2026-12-25": 123.95,
         "2026-12-26": 119.99,
         "2026-12-27": 125.99,
-        "2026-12-29": 125.99
+        "2026-12-29": 125.99,
+        "2026-12-30": 125.99
       },
       "low_price": 119.99,
       "ph_ean": "0011120162240",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.1,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 119.99,
       "prev_date": "2026-12-26"
     },
     {
       "brand": "BISSELL",
       "name": "SpotClean Mini",
-      "price": 89.99,
+      "price": 79.0,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -418,14 +429,17 @@
         "2026-12-25": 89.99,
         "2026-12-26": 89.99,
         "2026-12-27": 89.99,
-        "2026-12-29": 89.99
+        "2026-12-29": 89.99,
+        "2026-12-30": 79.0
       },
-      "low_price": 89.99,
+      "low_price": 79.0,
       "ph_ean": "0011120279238",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.3,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30",
+      "prev_price": 89.99,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "BOLLIT",
@@ -461,14 +475,15 @@
         "2026-12-25": 67.99,
         "2026-12-26": 67.99,
         "2026-12-27": 67.99,
-        "2026-12-29": 67.99
+        "2026-12-29": 67.99,
+        "2026-12-30": 67.99
       },
       "low_price": 67.99,
       "ph_ean": "8721161011439",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.5,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     }
   ],
   "guide": [

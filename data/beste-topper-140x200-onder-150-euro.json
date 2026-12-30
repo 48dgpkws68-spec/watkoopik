@@ -66,13 +66,14 @@
         "2026-12-25": 99.95,
         "2026-12-26": 99.95,
         "2026-12-27": 99.95,
-        "2026-12-29": 99.95
+        "2026-12-29": 99.95,
+        "2026-12-30": 99.95
       },
       "low_price": 99.95,
       "ph_ean": "8720105624483",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
-      "synced": "2026-12-29"
+      "levering_check": "2026-12-30",
+      "synced": "2026-12-30"
     },
     {
       "brand": "Ada Sleep",
@@ -110,13 +111,14 @@
         "2026-12-25": 89.0,
         "2026-12-26": 89.0,
         "2026-12-27": 89.0,
-        "2026-12-29": 89.0
+        "2026-12-29": 89.0,
+        "2026-12-30": 89.0
       },
       "low_price": 89.0,
       "ph_ean": "8720634902908",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
-      "synced": "2026-12-29"
+      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-30",
+      "synced": "2026-12-30"
     },
     {
       "brand": "Kikishop",
@@ -155,18 +157,19 @@
         "2026-12-25": 126.95,
         "2026-12-26": 126.95,
         "2026-12-27": 126.95,
-        "2026-12-29": 126.95
+        "2026-12-29": 126.95,
+        "2026-12-30": 126.95
       },
       "low_price": 126.95,
       "ph_ean": "9505685697510",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
-      "synced": "2026-12-29"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-30",
+      "synced": "2026-12-30"
     },
     {
       "brand": "Ella",
       "name": "Soft Topper 5 cm Traagschuim 140x200",
-      "price": 99.99,
+      "price": 89.99,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -199,13 +202,16 @@
         "2026-12-25": 99.99,
         "2026-12-26": 99.99,
         "2026-12-27": 99.99,
-        "2026-12-29": 99.99
+        "2026-12-29": 99.99,
+        "2026-12-30": 89.99
       },
-      "low_price": 99.99,
+      "low_price": 89.99,
       "ph_ean": "8720618853868",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
-      "synced": "2026-12-29"
+      "levering_check": "2026-12-30",
+      "synced": "2026-12-30",
+      "prev_price": 99.99,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "Cocoon Dreams",
@@ -243,18 +249,19 @@
         "2026-12-25": 99.0,
         "2026-12-26": 99.0,
         "2026-12-27": 99.0,
-        "2026-12-29": 99.0
+        "2026-12-29": 99.0,
+        "2026-12-30": 99.0
       },
       "low_price": 99.0,
       "ph_ean": "8721161719878",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
-      "synced": "2026-12-29"
+      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-30",
+      "synced": "2026-12-30"
     },
     {
       "brand": "ROYGBIV",
       "name": "Traagschuim Topper 7 cm (5 cm Gel + 2 cm Steun) 140x200",
-      "price": 93.59,
+      "price": 91.25,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -287,13 +294,16 @@
         "2026-12-25": 93.59,
         "2026-12-26": 93.59,
         "2026-12-27": 93.59,
-        "2026-12-29": 93.59
+        "2026-12-29": 93.59,
+        "2026-12-30": 91.25
       },
-      "low_price": 93.59,
+      "low_price": 91.25,
       "ph_ean": "6975506813819",
-      "levering": "Uiterlijk 8 januari in huis",
-      "levering_check": "2026-12-29",
-      "synced": "2026-12-29"
+      "levering": "Uiterlijk 11 januari in huis",
+      "levering_check": "2026-12-30",
+      "synced": "2026-12-30",
+      "prev_price": 93.59,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "Ada Sleep",
@@ -331,20 +341,21 @@
         "2026-12-25": 99.0,
         "2026-12-26": 99.0,
         "2026-12-27": 99.0,
-        "2026-12-29": 119.0
+        "2026-12-29": 119.0,
+        "2026-12-30": 119.0
       },
       "low_price": 99.0,
       "ph_ean": "8720634909358",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
-      "synced": "2026-12-29",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-30",
+      "synced": "2026-12-30",
       "prev_price": 99.0,
       "prev_date": "2026-12-27"
     },
     {
       "brand": "CozySense",
       "name": "Topper 7,5 cm Verkoelend Gel Traagschuim 140x200",
-      "price": 89.0,
+      "price": 85.99,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -377,18 +388,21 @@
         "2026-12-25": 89.0,
         "2026-12-26": 89.0,
         "2026-12-27": 89.0,
-        "2026-12-29": 89.0
+        "2026-12-29": 89.0,
+        "2026-12-30": 85.99
       },
-      "low_price": 89.0,
+      "low_price": 85.99,
       "ph_ean": "8720387894260",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
-      "synced": "2026-12-29"
+      "levering": "Uiterlijk 9 januari in huis",
+      "levering_check": "2026-12-30",
+      "synced": "2026-12-30",
+      "prev_price": 89.0,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "Maan matras",
       "name": "Topper 8 cm HR Koudschuim 140x200",
-      "price": 99.0,
+      "price": 89.0,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,2 van 5",
@@ -421,18 +435,21 @@
         "2026-12-25": 99.0,
         "2026-12-26": 99.0,
         "2026-12-27": 99.0,
-        "2026-12-29": 99.0
+        "2026-12-29": 99.0,
+        "2026-12-30": 89.0
       },
-      "low_price": 99.0,
+      "low_price": 89.0,
       "ph_ean": "8721082562027",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-29",
-      "synced": "2026-12-29"
+      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-30",
+      "synced": "2026-12-30",
+      "prev_price": 99.0,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "Best Life",
       "name": "Topper Nebo 6 cm Tencel 140x200",
-      "price": 59.99,
+      "price": 53.99,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -465,13 +482,16 @@
         "2026-12-25": 59.99,
         "2026-12-26": 59.99,
         "2026-12-27": 59.99,
-        "2026-12-29": 59.99
+        "2026-12-29": 59.99,
+        "2026-12-30": 53.99
       },
-      "low_price": 59.99,
+      "low_price": 53.99,
       "ph_ean": "8720938061240",
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-29",
-      "synced": "2026-12-29"
+      "levering": "Uiterlijk 2 januari in huis",
+      "levering_check": "2026-12-30",
+      "synced": "2026-12-30",
+      "prev_price": 59.99,
+      "prev_date": "2026-12-29"
     }
   ],
   "guide": [

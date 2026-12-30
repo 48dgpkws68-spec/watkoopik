@@ -78,9 +78,9 @@
       "low_price": 29.99,
       "ph_ean": "6154432633689",
       "rating": 4.6,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "levering": "",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "prev_price": 29.99,
       "prev_date": "2026-12-21"
     },
@@ -133,9 +133,9 @@
       "low_price": 24.99,
       "ph_ean": "8720964108209",
       "rating": 4.6,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "levering": "",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "XEMM",
@@ -189,21 +189,22 @@
         "2026-12-25": 36.99,
         "2026-12-26": 36.99,
         "2026-12-27": 36.99,
-        "2026-12-29": 36.99
+        "2026-12-29": 36.99,
+        "2026-12-30": 36.99
       },
       "low_price": 32.99,
       "ph_ean": "8721697600077",
       "rating": 4.6,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "levering": "Op voorraad. Voor 20:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "prev_price": 34.99,
       "prev_date": "2026-12-21"
     },
     {
       "brand": "Merkloos",
       "name": "Extra Sterke Kerstboom Opbergtas tot 240 cm",
-      "price": 31.95,
+      "price": 31.99,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -251,16 +252,17 @@
         "2026-12-25": 29.99,
         "2026-12-26": 29.99,
         "2026-12-27": 29.99,
-        "2026-12-29": 31.95
+        "2026-12-29": 31.95,
+        "2026-12-30": 31.99
       },
       "low_price": 29.99,
       "ph_ean": "8720387377428",
       "rating": 4.6,
-      "synced": "2026-12-29",
-      "prev_price": 29.99,
-      "prev_date": "2026-12-27",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "synced": "2026-12-30",
+      "prev_price": 31.95,
+      "prev_date": "2026-12-29",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Posity",
@@ -303,9 +305,9 @@
       "low_price": 25.0,
       "ph_ean": "8720865914503",
       "levering": "",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.2,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Everlands",
@@ -350,14 +352,15 @@
         "2026-12-25": 26.75,
         "2026-12-26": 26.75,
         "2026-12-27": 26.75,
-        "2026-12-29": 26.75
+        "2026-12-29": 26.75,
+        "2026-12-30": 26.75
       },
       "low_price": 26.75,
       "ph_ean": "8719538118737",
       "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 5.0,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Premfy",
@@ -410,16 +413,17 @@
         "2026-12-25": 23.99,
         "2026-12-26": 23.99,
         "2026-12-27": 23.99,
-        "2026-12-29": 28.99
+        "2026-12-29": 28.99,
+        "2026-12-30": 28.99
       },
       "low_price": 21.99,
       "ph_ean": "8720387377053",
       "rating": 3.8,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 23.99,
       "prev_date": "2026-12-27",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-29"
+      "levering": "Op voorraad. Voor 17:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Merkloos",
@@ -472,14 +476,15 @@
         "2026-12-25": 21.99,
         "2026-12-26": 21.99,
         "2026-12-27": 21.99,
-        "2026-12-29": 21.99
+        "2026-12-29": 21.99,
+        "2026-12-30": 21.99
       },
       "low_price": 20.99,
       "ph_ean": "9318528040813",
       "rating": 4.0,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "levering": "1 - 2 weken",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "prev_price": 20.99,
       "prev_date": "2026-12-14"
     },
@@ -534,16 +539,17 @@
         "2026-12-25": 28.99,
         "2026-12-26": 28.99,
         "2026-12-27": 28.99,
-        "2026-12-29": 28.99
+        "2026-12-29": 28.99,
+        "2026-12-30": 28.99
       },
       "low_price": 28.83,
       "ph_ean": "9318528040837",
       "rating": 4.0,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 28.83,
       "prev_date": "2026-12-09",
       "levering": "1 - 2 weken",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Merkloos",
@@ -592,9 +598,9 @@
       "low_price": 19.95,
       "ph_ean": "8720289867928",
       "rating": 4.1,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "levering": "",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "prev_price": 19.95,
       "prev_date": "2026-12-14"
     }

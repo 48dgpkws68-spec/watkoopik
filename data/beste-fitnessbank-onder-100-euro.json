@@ -35,7 +35,7 @@
     {
       "brand": "FITAGE",
       "name": "Verstelbare fitnessbank",
-      "price": 99.95,
+      "price": 75.0,
       "score": 9.3,
       "label": "Beste keuze",
       "reviews": "bol-score 4,3 van 5",
@@ -69,14 +69,17 @@
         "2026-12-25": 99.95,
         "2026-12-26": 99.95,
         "2026-12-27": 99.95,
-        "2026-12-29": 99.95
+        "2026-12-29": 99.95,
+        "2026-12-30": 75.0
       },
-      "low_price": 99.95,
+      "low_price": 75.0,
       "ph_ean": "8719992433117",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.3,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30",
+      "prev_price": 99.95,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "Mytrox",
@@ -115,21 +118,22 @@
         "2026-12-25": 69.99,
         "2026-12-26": 69.99,
         "2026-12-27": 69.99,
-        "2026-12-29": 69.99
+        "2026-12-29": 69.99,
+        "2026-12-30": 69.99
       },
       "low_price": 67.99,
       "ph_ean": "8721161436034",
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Uiterlijk 4 januari in huis",
+      "levering_check": "2026-12-30",
       "rating": 5.0,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 67.99,
       "prev_date": "2026-12-23"
     },
     {
       "brand": "VirtuFit",
       "name": "Fitnessbank FB100",
-      "price": 98.95,
+      "price": 93.95,
       "score": 9.0,
       "label": "Beste premium",
       "reviews": "bol-score 4,2 van 5",
@@ -162,19 +166,22 @@
         "2026-12-25": 98.95,
         "2026-12-26": 98.95,
         "2026-12-27": 98.95,
-        "2026-12-29": 98.95
+        "2026-12-29": 98.95,
+        "2026-12-30": 93.95
       },
-      "low_price": 98.95,
+      "low_price": 93.95,
       "ph_ean": "8720828510407",
-      "levering": "Op voorraad. Voor 16:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Uiterlijk 2 januari in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.2,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30",
+      "prev_price": 98.95,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "Brixy Fitness",
       "name": "Halterbank",
-      "price": 64.95,
+      "price": 59.95,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -208,14 +215,17 @@
         "2026-12-25": 64.95,
         "2026-12-26": 64.95,
         "2026-12-27": 64.95,
-        "2026-12-29": 64.95
+        "2026-12-29": 64.95,
+        "2026-12-30": 59.95
       },
-      "low_price": 64.95,
+      "low_price": 59.95,
       "ph_ean": "8721022431888",
       "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.7,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30",
+      "prev_price": 64.95,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "ZIPRO",
@@ -253,14 +263,15 @@
         "2026-12-25": 78.99,
         "2026-12-26": 78.99,
         "2026-12-27": 78.99,
-        "2026-12-29": 78.99
+        "2026-12-29": 78.99,
+        "2026-12-30": 78.99
       },
       "low_price": 78.99,
       "ph_ean": "5902659842817",
-      "levering": "Uiterlijk 6 januari in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Uiterlijk 7 januari in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.2,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "AJ-Sports",
@@ -298,14 +309,15 @@
         "2026-12-25": 64.99,
         "2026-12-26": 64.99,
         "2026-12-27": 64.99,
-        "2026-12-29": 64.99
+        "2026-12-29": 64.99,
+        "2026-12-30": 64.99
       },
       "low_price": 64.99,
       "ph_ean": "8721225880452",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.6,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "SafeTech",
@@ -343,21 +355,22 @@
         "2026-12-25": 55.0,
         "2026-12-26": 55.0,
         "2026-12-27": 55.0,
-        "2026-12-29": 52.25
+        "2026-12-29": 52.25,
+        "2026-12-30": 52.25
       },
       "low_price": 52.25,
       "ph_ean": "5419980265876",
-      "levering": "Uiterlijk 4 januari in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Uiterlijk 5 januari in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.3,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 55.0,
       "prev_date": "2026-12-27"
     },
     {
       "brand": "Tunturi",
       "name": "AB20 Buikspierbank",
-      "price": 86.99,
+      "price": 79.0,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,2 van 5",
@@ -390,19 +403,22 @@
         "2026-12-25": 86.99,
         "2026-12-26": 86.99,
         "2026-12-27": 86.99,
-        "2026-12-29": 86.99
+        "2026-12-29": 86.99,
+        "2026-12-30": 79.0
       },
-      "low_price": 86.99,
+      "low_price": 79.0,
       "ph_ean": "8717842027851",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.2,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30",
+      "prev_price": 86.99,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "LifeGoods",
       "name": "Verstelbare fitnessbank",
-      "price": 59.99,
+      "price": 58.49,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -435,14 +451,17 @@
         "2026-12-25": 59.99,
         "2026-12-26": 59.99,
         "2026-12-27": 59.99,
-        "2026-12-29": 59.99
+        "2026-12-29": 59.99,
+        "2026-12-30": 58.49
       },
-      "low_price": 59.99,
+      "low_price": 58.49,
       "ph_ean": "8720195257295",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Uiterlijk 9 januari in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.5,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30",
+      "prev_price": 59.99,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "Trex Sport",
@@ -480,14 +499,15 @@
         "2026-12-25": 64.49,
         "2026-12-26": 64.49,
         "2026-12-27": 64.49,
-        "2026-12-29": 64.49
+        "2026-12-29": 64.49,
+        "2026-12-30": 64.49
       },
       "low_price": 64.49,
       "ph_ean": "5902308231009",
-      "levering": "Uiterlijk 8 januari in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Uiterlijk 11 januari in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.5,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     }
   ],
   "guide": [

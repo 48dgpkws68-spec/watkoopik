@@ -142,15 +142,16 @@
         "2026-12-23": 88.0,
         "2026-12-24": 88.0,
         "2026-12-27": 88.0,
-        "2026-12-29": 109.95
+        "2026-12-29": 109.95,
+        "2026-12-30": 109.95
       },
       "low_price": 84.99,
       "ph_ean": "8718532572071",
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 88.0,
       "prev_date": "2026-12-27",
       "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 5.0
     },
     {
@@ -212,9 +213,9 @@
       "low_price": 99.0,
       "ph_ean": "8718861355482",
       "rating": 5.0,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "levering": "",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Black Box Trees",
@@ -278,11 +279,11 @@
       "low_price": 45.99,
       "ph_ean": "8718861279368",
       "rating": 4.1,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 74.95,
       "prev_date": "2026-12-27",
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering": "",
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "COSTWAY",
@@ -335,13 +336,14 @@
         "2026-12-25": 70.46,
         "2026-12-26": 70.46,
         "2026-12-27": 79.99,
-        "2026-12-29": 79.99
+        "2026-12-29": 79.99,
+        "2026-12-30": 79.99
       },
       "low_price": 70.46,
       "rating": 3.6,
-      "synced": "2026-12-29",
-      "levering": "Uiterlijk 8 januari in huis",
-      "levering_check": "2026-12-29",
+      "synced": "2026-12-30",
+      "levering": "Uiterlijk 11 januari in huis",
+      "levering_check": "2026-12-30",
       "prev_price": 70.46,
       "prev_date": "2026-12-26"
     },
@@ -410,16 +412,16 @@
       "low_price": 67.95,
       "ph_ean": "8718861510645",
       "rating": 3.8,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 70.95,
       "prev_date": "2026-12-26",
       "levering": "",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Black Box Trees",
       "name": "Charlton 215 x 127 cm met LED",
-      "price": 64.99,
+      "price": 59.99,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,0 van 5",
@@ -476,16 +478,17 @@
         "2026-12-25": 66.99,
         "2026-12-26": 66.99,
         "2026-12-27": 64.99,
-        "2026-12-29": 64.99
+        "2026-12-29": 64.99,
+        "2026-12-30": 59.99
       },
-      "low_price": 64.99,
+      "low_price": 59.99,
       "ph_ean": "8718861279405",
       "rating": 4.0,
-      "synced": "2026-12-29",
-      "prev_price": 66.99,
-      "prev_date": "2026-12-26",
+      "synced": "2026-12-30",
+      "prev_price": 64.99,
+      "prev_date": "2026-12-29",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Nordlandia",
@@ -544,16 +547,17 @@
         "2026-12-25": 39.95,
         "2026-12-26": 39.95,
         "2026-12-27": 63.95,
-        "2026-12-29": 63.95
+        "2026-12-29": 63.95,
+        "2026-12-30": 63.95
       },
       "low_price": 39.95,
       "ph_ean": "8720726337960",
       "rating": 4.2,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 39.95,
       "prev_date": "2026-12-26",
       "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Everlands",
@@ -599,16 +603,16 @@
       "low_price": 69.99,
       "ph_ean": "8720194550793",
       "levering": "",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 5.0,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 98.35,
       "prev_date": "2026-12-24"
     },
     {
       "brand": "Black Box Trees",
       "name": "Charlton smal 215 x 56 cm frosted",
-      "price": 57.7,
+      "price": 56.82,
       "score": 8.0,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -649,16 +653,17 @@
         "2026-12-25": 46.98,
         "2026-12-26": 46.98,
         "2026-12-27": 57.26,
-        "2026-12-29": 57.7
+        "2026-12-29": 57.7,
+        "2026-12-30": 56.82
       },
       "low_price": 46.98,
       "ph_ean": "8720967840328",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.6,
-      "synced": "2026-12-29",
-      "prev_price": 57.26,
-      "prev_date": "2026-12-27"
+      "synced": "2026-12-30",
+      "prev_price": 57.7,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "Everlands",
@@ -721,11 +726,11 @@
       "low_price": 49.99,
       "ph_ean": "8718533661392",
       "rating": 4.6,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 58.93,
       "prev_date": "2026-12-23",
       "levering": "",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30"
     }
   ],
   "wissels": [

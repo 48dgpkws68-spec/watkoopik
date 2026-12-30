@@ -26,7 +26,7 @@
     {
       "brand": "Inventum",
       "name": "SC601B",
-      "price": 83.53,
+      "price": 81.99,
       "score": 9.2,
       "label": "Beste keuze",
       "reviews": "bol-score 5,0 van 5",
@@ -67,16 +67,17 @@
         "2026-12-25": 75.0,
         "2026-12-26": 75.0,
         "2026-12-27": 83.53,
-        "2026-12-29": 83.53
+        "2026-12-29": 83.53,
+        "2026-12-30": 81.99
       },
       "low_price": 66.0,
       "ph_ean": "8712876105315",
-      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-30",
       "rating": 5.0,
-      "synced": "2026-12-29",
-      "prev_price": 75.0,
-      "prev_date": "2026-12-26"
+      "synced": "2026-12-30",
+      "prev_price": 83.53,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "Olvy",
@@ -122,21 +123,22 @@
         "2026-12-25": 52.99,
         "2026-12-26": 52.99,
         "2026-12-27": 52.99,
-        "2026-12-29": 52.99
+        "2026-12-29": 52.99,
+        "2026-12-30": 52.99
       },
       "low_price": 49.99,
       "ph_ean": "8721008788715",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.7,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 49.99,
       "prev_date": "2026-12-20"
     },
     {
       "brand": "Crock-Pot",
       "name": "CR052 4,7 liter met klapdeksel",
-      "price": 79.0,
+      "price": 81.7,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 4,4 van 5",
@@ -171,18 +173,21 @@
         "2026-12-25": 79.0,
         "2026-12-26": 79.0,
         "2026-12-27": 79.0,
-        "2026-12-29": 79.0
+        "2026-12-29": 79.0,
+        "2026-12-30": 81.7
       },
       "low_price": 79.0,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.4,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30",
+      "prev_price": 79.0,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "GreenPan",
       "name": "Elite Slowcooker 6 liter",
-      "price": 178.99,
+      "price": 172.99,
       "score": 8.7,
       "label": "Beste premium",
       "reviews": "bol-score 5,0 van 5",
@@ -223,16 +228,17 @@
         "2026-12-25": 173.99,
         "2026-12-26": 181.99,
         "2026-12-27": 182.0,
-        "2026-12-29": 178.99
+        "2026-12-29": 178.99,
+        "2026-12-30": 172.99
       },
       "low_price": 161.99,
       "ph_ean": "4895156692751",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-30",
       "rating": 5.0,
-      "synced": "2026-12-29",
-      "prev_price": 182.0,
-      "prev_date": "2026-12-27"
+      "synced": "2026-12-30",
+      "prev_price": 178.99,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "Russell Hobbs",
@@ -277,17 +283,17 @@
       },
       "low_price": 49.99,
       "ph_ean": "5038061184440",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering": "",
+      "levering_check": "2026-12-30",
       "rating": 4.9,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 49.99,
       "prev_date": "2026-12-27"
     },
     {
       "brand": "Fritel",
       "name": "SC 2090",
-      "price": 57.0,
+      "price": 56.95,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -328,16 +334,17 @@
         "2026-12-25": 55.99,
         "2026-12-26": 55.99,
         "2026-12-27": 55.99,
-        "2026-12-29": 57.0
+        "2026-12-29": 57.0,
+        "2026-12-30": 56.95
       },
       "low_price": 55.99,
       "ph_ean": "5410585421131",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.7,
-      "synced": "2026-12-29",
-      "prev_price": 55.99,
-      "prev_date": "2026-12-27"
+      "synced": "2026-12-30",
+      "prev_price": 57.0,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "Russell Hobbs",
@@ -383,21 +390,22 @@
         "2026-12-25": 71.49,
         "2026-12-26": 71.49,
         "2026-12-27": 71.49,
-        "2026-12-29": 79.1
+        "2026-12-29": 79.1,
+        "2026-12-30": 79.1
       },
       "low_price": 69.7,
       "ph_ean": "5038061101331",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, donderdag in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.6,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 71.49,
       "prev_date": "2026-12-27"
     },
     {
       "brand": "Instant Pot",
       "name": "Duo 5,7 liter",
-      "price": 109.99,
+      "price": 108.99,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -438,21 +446,22 @@
         "2026-12-25": 109.99,
         "2026-12-26": 109.99,
         "2026-12-27": 109.99,
-        "2026-12-29": 109.99
+        "2026-12-29": 109.99,
+        "2026-12-30": 108.99
       },
-      "low_price": 109.99,
+      "low_price": 108.99,
       "ph_ean": "0810028585836",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.6,
-      "synced": "2026-12-29",
-      "prev_price": 121.0,
-      "prev_date": "2026-12-24"
+      "synced": "2026-12-30",
+      "prev_price": 109.99,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "Crock-Pot",
       "name": "CSC063X 7,5 liter",
-      "price": 85.49,
+      "price": 95.99,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -493,21 +502,22 @@
         "2026-12-25": 85.49,
         "2026-12-26": 85.49,
         "2026-12-27": 85.49,
-        "2026-12-29": 85.49
+        "2026-12-29": 85.49,
+        "2026-12-30": 95.99
       },
       "low_price": 79.87,
       "ph_ean": "5060569671467",
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.3,
-      "synced": "2026-12-29",
-      "prev_price": 84.99,
-      "prev_date": "2026-12-23"
+      "synced": "2026-12-30",
+      "prev_price": 85.49,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "Tristar",
       "name": "VS-3920",
-      "price": 34.99,
+      "price": 45.99,
       "score": 8.0,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -548,16 +558,17 @@
         "2026-12-25": 49.99,
         "2026-12-26": 49.99,
         "2026-12-27": 49.99,
-        "2026-12-29": 34.99
+        "2026-12-29": 34.99,
+        "2026-12-30": 45.99
       },
       "low_price": 34.99,
       "ph_ean": "8713016090607",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.5,
-      "synced": "2026-12-29",
-      "prev_price": 49.99,
-      "prev_date": "2026-12-27"
+      "synced": "2026-12-30",
+      "prev_price": 34.99,
+      "prev_date": "2026-12-29"
     }
   ],
   "guide": [

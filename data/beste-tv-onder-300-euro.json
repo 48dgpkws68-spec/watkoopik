@@ -91,14 +91,15 @@
         "2026-12-25": 297.0,
         "2026-12-26": 297.0,
         "2026-12-27": 297.0,
-        "2026-12-29": 297.0
+        "2026-12-29": 297.0,
+        "2026-12-30": 297.0
       },
       "low_price": 297.0,
       "ph_ean": "6942351430102",
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "rating": 5.0,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "CHiQ",
@@ -135,7 +136,7 @@
       "low_price": 239.99,
       "ph_ean": "8592344206047",
       "rating": 4.3,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "ph": {
         "2026-12-03": 249.99,
         "2026-12-04": 249.99,
@@ -161,12 +162,13 @@
         "2026-12-25": 239.99,
         "2026-12-26": 239.99,
         "2026-12-27": 249.99,
-        "2026-12-29": 249.99
+        "2026-12-29": 249.99,
+        "2026-12-30": 249.99
       },
       "prev_price": 239.99,
       "prev_date": "2026-12-26",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "CHiQ",
@@ -234,15 +236,16 @@
         "2026-12-25": 269.0,
         "2026-12-26": 269.0,
         "2026-12-27": 269.0,
-        "2026-12-29": 269.0
+        "2026-12-29": 269.0,
+        "2026-12-30": 269.0
       },
       "low_price": 249.0,
       "ph_ean": "8592344205651",
       "rating": 4.7,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "label": null,
       "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "prev_price": 249.0,
       "prev_date": "2026-12-21"
     },
@@ -288,14 +291,15 @@
         "2026-12-25": 279.95,
         "2026-12-26": 279.95,
         "2026-12-27": 279.95,
-        "2026-12-29": 279.95
+        "2026-12-29": 279.95,
+        "2026-12-30": 279.95
       },
       "low_price": 279.95,
       "ph_ean": "4061275250879",
-      "levering": "Uiterlijk 6 januari in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Uiterlijk 7 januari in huis",
+      "levering_check": "2026-12-30",
       "rating": 5.0,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "LG",
@@ -386,13 +390,13 @@
         "2026-12-27": 228.9
       },
       "low_price": 221.3,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 298.0,
       "prev_date": "2026-12-25",
       "ph_ean": "8806091636959",
       "rating": 4.6,
       "levering": "",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Xiaomi",
@@ -481,21 +485,22 @@
         "2026-12-25": 179.0,
         "2026-12-26": 179.0,
         "2026-12-27": 179.0,
-        "2026-12-29": 189.0
+        "2026-12-29": 189.0,
+        "2026-12-30": 189.0
       },
       "low_price": 159.0,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "ph_ean": "6941948705524",
       "rating": 4.3,
       "prev_price": 179.0,
       "prev_date": "2026-12-27",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Philips",
       "name": "32PFS6050/12",
-      "price": 201.72,
+      "price": 206.46,
       "reviews": "bol-score 4,2 van 5",
       "oneliner": "Full HD Philips uit 2026 met Titan OS voor een scherpe prijs.",
       "pros": [
@@ -571,16 +576,17 @@
         "2026-12-25": 216.42,
         "2026-12-26": 216.42,
         "2026-12-27": 229.0,
-        "2026-12-29": 201.72
+        "2026-12-29": 201.72,
+        "2026-12-30": 206.46
       },
       "low_price": 187.0,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "ph_ean": "8718863051542",
       "rating": 4.2,
-      "prev_price": 229.0,
-      "prev_date": "2026-12-27",
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-29"
+      "prev_price": 201.72,
+      "prev_date": "2026-12-29",
+      "levering": "Uiterlijk 2 januari in huis",
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "CHiQ",
@@ -669,16 +675,17 @@
         "2026-12-25": 219.99,
         "2026-12-26": 219.99,
         "2026-12-27": 239.99,
-        "2026-12-29": 239.99
+        "2026-12-29": 239.99,
+        "2026-12-30": 239.99
       },
       "low_price": 209.99,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 219.99,
       "prev_date": "2026-12-26",
       "ph_ean": "8592344206023",
       "rating": 4.6,
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Samsung",
@@ -766,16 +773,17 @@
         "2026-12-25": 189.0,
         "2026-12-26": 189.0,
         "2026-12-27": 229.0,
-        "2026-12-29": 229.0
+        "2026-12-29": 229.0,
+        "2026-12-30": 229.0
       },
       "low_price": 189.0,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "ph_ean": "8806095917429",
       "rating": 4.4,
       "prev_price": 189.0,
       "prev_date": "2026-12-26",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Philips",
@@ -863,16 +871,17 @@
         "2026-12-25": 265.0,
         "2026-12-26": 265.0,
         "2026-12-27": 265.0,
-        "2026-12-29": 265.0
+        "2026-12-29": 265.0,
+        "2026-12-30": 265.0
       },
       "low_price": 249.0,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "ph_ean": "8718863051580",
       "rating": 4.5,
       "prev_price": 264.7,
       "prev_date": "2026-12-15",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30"
     }
   ],
   "guide": [

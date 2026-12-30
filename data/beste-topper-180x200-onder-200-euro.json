@@ -34,7 +34,7 @@
     {
       "brand": "Ella",
       "name": "Topper 7 cm Gel-traagschuim 180x200",
-      "price": 169.99,
+      "price": 139.99,
       "score": 9.4,
       "label": "Beste keuze",
       "reviews": "bol-score 4,6 van 5",
@@ -65,14 +65,17 @@
       "ph": {
         "2026-12-26": 169.99,
         "2026-12-27": 169.99,
-        "2026-12-29": 169.99
+        "2026-12-29": 169.99,
+        "2026-12-30": 139.99
       },
-      "low_price": 169.99,
+      "low_price": 139.99,
       "ph_ean": "8720618853363",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.6,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30",
+      "prev_price": 169.99,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "Sleeptime",
@@ -108,14 +111,15 @@
       "ph": {
         "2026-12-26": 129.95,
         "2026-12-27": 129.95,
-        "2026-12-29": 129.95
+        "2026-12-29": 129.95,
+        "2026-12-30": 129.95
       },
       "low_price": 129.95,
       "ph_ean": "8720105624506",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.6,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Ada Sleep",
@@ -151,14 +155,15 @@
       "ph": {
         "2026-12-26": 139.0,
         "2026-12-27": 139.0,
-        "2026-12-29": 139.0
+        "2026-12-29": 139.0,
+        "2026-12-30": 139.0
       },
       "low_price": 139.0,
       "ph_ean": "8720634902052",
-      "levering": "Uiterlijk 11 januari in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Uiterlijk 12 januari in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.9,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "BestRest Bedden",
@@ -195,14 +200,15 @@
       "ph": {
         "2026-12-26": 179.0,
         "2026-12-27": 179.0,
-        "2026-12-29": 179.0
+        "2026-12-29": 179.0,
+        "2026-12-30": 179.0
       },
       "low_price": 179.0,
       "ph_ean": "8720604509663",
-      "levering": "Uiterlijk 6 januari in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Uiterlijk 7 januari in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.7,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Cocoon Dreams",
@@ -238,19 +244,20 @@
       "ph": {
         "2026-12-26": 114.0,
         "2026-12-27": 114.0,
-        "2026-12-29": 114.0
+        "2026-12-29": 114.0,
+        "2026-12-30": 114.0
       },
       "low_price": 114.0,
       "ph_ean": "8721161719366",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.6,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Best Life",
       "name": "Traagschuim Topper Tencel 8 cm 180x200",
-      "price": 144.99,
+      "price": 129.99,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,4 van 5",
@@ -280,19 +287,22 @@
       "ph": {
         "2026-12-26": 144.99,
         "2026-12-27": 144.99,
-        "2026-12-29": 144.99
+        "2026-12-29": 144.99,
+        "2026-12-30": 129.99
       },
-      "low_price": 144.99,
+      "low_price": 129.99,
       "ph_ean": "8720938061226",
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Uiterlijk 2 januari in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.4,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30",
+      "prev_price": 144.99,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "Maan matras",
       "name": "Topper HR Koudschuim 8 cm 180x200",
-      "price": 109.95,
+      "price": 97.0,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,2 van 5",
@@ -323,19 +333,22 @@
       "ph": {
         "2026-12-26": 109.95,
         "2026-12-27": 109.95,
-        "2026-12-29": 109.95
+        "2026-12-29": 109.95,
+        "2026-12-30": 97.0
       },
-      "low_price": 109.95,
+      "low_price": 97.0,
       "ph_ean": "8721082562041",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.2,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30",
+      "prev_price": 109.95,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "Ella",
       "name": "Soft Topper 5 cm Traagschuim 180x200",
-      "price": 119.99,
+      "price": 89.99,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -365,19 +378,22 @@
       "ph": {
         "2026-12-26": 119.99,
         "2026-12-27": 119.99,
-        "2026-12-29": 119.99
+        "2026-12-29": 119.99,
+        "2026-12-30": 89.99
       },
-      "low_price": 119.99,
+      "low_price": 89.99,
       "ph_ean": "8720618853882",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.6,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30",
+      "prev_price": 119.99,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "ROYGBIV",
       "name": "Traagschuim Topper 5 cm Gel + 2 cm Steun 180x200",
-      "price": 104.39,
+      "price": 101.78,
       "score": 8.0,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -407,19 +423,22 @@
       "ph": {
         "2026-12-26": 104.39,
         "2026-12-27": 104.39,
-        "2026-12-29": 104.39
+        "2026-12-29": 104.39,
+        "2026-12-30": 101.78
       },
-      "low_price": 104.39,
+      "low_price": 101.78,
       "ph_ean": "6975506813833",
-      "levering": "Uiterlijk 8 januari in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Uiterlijk 11 januari in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.7,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30",
+      "prev_price": 104.39,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "CozySense",
       "name": "Verkoelende Topper 7,5 cm Gel-traagschuim 180x200",
-      "price": 119.0,
+      "price": 106.99,
       "score": 7.9,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -449,14 +468,17 @@
       "ph": {
         "2026-12-26": 119.0,
         "2026-12-27": 119.0,
-        "2026-12-29": 119.0
+        "2026-12-29": 119.0,
+        "2026-12-30": 106.99
       },
-      "low_price": 119.0,
+      "low_price": 106.99,
       "ph_ean": "8720387894284",
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Uiterlijk 9 januari in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.3,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30",
+      "prev_price": 119.0,
+      "prev_date": "2026-12-29"
     }
   ],
   "guide": [

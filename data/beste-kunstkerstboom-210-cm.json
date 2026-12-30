@@ -129,7 +129,7 @@
     {
       "brand": "Triumph Tree",
       "name": "Slim Forest Frosted 215 x 117 cm",
-      "price": 119.99,
+      "price": 169.0,
       "score": 9.2,
       "label": "Beste keuze",
       "reviews": "bol-score 5,0 van 5",
@@ -170,16 +170,18 @@
         "2026-12-21": 174.49,
         "2026-12-22": 174.49,
         "2026-12-24": 174.49,
-        "2026-12-25": 119.99
+        "2026-12-25": 119.99,
+        "2026-12-29": 119.99,
+        "2026-12-30": 169.0
       },
       "low_price": 119.99,
       "ph_ean": "8712799685239",
-      "levering": "",
-      "levering_check": "2026-12-29",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-30",
       "rating": 5.0,
-      "synced": "2026-12-29",
-      "prev_price": 174.49,
-      "prev_date": "2026-12-24"
+      "synced": "2026-12-30",
+      "prev_price": 119.99,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "HOOMstyle",
@@ -236,16 +238,17 @@
         "2026-12-25": 132.5,
         "2026-12-26": 132.5,
         "2026-12-27": 189.0,
-        "2026-12-29": 189.0
+        "2026-12-29": 189.0,
+        "2026-12-30": 189.0
       },
       "low_price": 132.5,
       "ph_ean": "8720955640954",
       "rating": 4.1,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 132.5,
       "prev_date": "2026-12-26",
       "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Black Box Trees",
@@ -290,9 +293,9 @@
       "low_price": 144.99,
       "ph_ean": "8720362940777",
       "levering": "",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.8,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Triumph Tree",
@@ -368,11 +371,11 @@
       },
       "low_price": 67.95,
       "ph_ean": "8718861510645",
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 70.95,
       "prev_date": "2026-12-26",
       "levering": "",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Everlands",
@@ -420,13 +423,14 @@
         "2026-12-25": 179.99,
         "2026-12-26": 179.99,
         "2026-12-27": 179.99,
-        "2026-12-29": 169.0
+        "2026-12-29": 169.0,
+        "2026-12-30": 169.0
       },
       "low_price": 139.99,
       "ph_ean": "8720093398526",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, donderdag in huis",
-      "levering_check": "2026-12-29",
-      "synced": "2026-12-29",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-30",
+      "synced": "2026-12-30",
       "rating": 4.3,
       "prev_price": 179.99,
       "prev_date": "2026-12-27"
@@ -486,14 +490,15 @@
         "2026-12-25": 107.95,
         "2026-12-26": 107.95,
         "2026-12-27": 107.95,
-        "2026-12-29": 107.95
+        "2026-12-29": 107.95,
+        "2026-12-30": 107.95
       },
       "low_price": 107.95,
       "ph_ean": "8721569480424",
       "rating": 4.2,
-      "synced": "2026-12-29",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "synced": "2026-12-30",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Ozocozy",
@@ -543,14 +548,15 @@
         "2026-12-25": 79.99,
         "2026-12-26": 119.99,
         "2026-12-27": 129.99,
-        "2026-12-29": 129.99
+        "2026-12-29": 129.99,
+        "2026-12-30": 129.99
       },
       "low_price": 79.99,
       "ph_ean": "8721008069210",
       "rating": 4.5,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "prev_price": 119.99,
       "prev_date": "2026-12-26"
     },
@@ -607,9 +613,9 @@
       "low_price": 159.99,
       "ph_ean": "4251897590655",
       "rating": 4.0,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "levering": "",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "prev_price": 159.99,
       "prev_date": "2026-12-18"
     },
@@ -684,15 +690,16 @@
         "2026-12-25": 99.0,
         "2026-12-26": 99.0,
         "2026-12-27": 99.0,
-        "2026-12-29": 99.0
+        "2026-12-29": 99.0,
+        "2026-12-30": 99.0
       },
       "low_price": 99.0,
       "ph_ean": "8717931854382",
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 119.0,
       "prev_date": "2026-12-16",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, donderdag in huis",
-      "levering_check": "2026-12-29"
+      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Everlands",
@@ -765,11 +772,11 @@
       },
       "low_price": 43.99,
       "ph_ean": "8718533661392",
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 58.93,
       "prev_date": "2026-12-23",
       "levering": "",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30"
     }
   ],
   "wissels": [

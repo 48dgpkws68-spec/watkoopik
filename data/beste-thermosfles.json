@@ -58,14 +58,15 @@
         "2026-12-25": 69.99,
         "2026-12-26": 69.99,
         "2026-12-27": 62.99,
-        "2026-12-29": 62.99
+        "2026-12-29": 62.99,
+        "2026-12-30": 62.99
       },
       "low_price": 62.99,
       "ph_ean": "1210001949720",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.6,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 69.99,
       "prev_date": "2026-12-26"
     },
@@ -104,14 +105,15 @@
         "2026-12-25": 63.95,
         "2026-12-26": 63.95,
         "2026-12-27": 63.95,
-        "2026-12-29": 63.95
+        "2026-12-29": 63.95,
+        "2026-12-30": 63.95
       },
       "low_price": 63.95,
       "ph_ean": "5010576058492",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.7,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Zojirushi",
@@ -148,13 +150,14 @@
         "2026-12-25": 57.49,
         "2026-12-26": 57.49,
         "2026-12-27": 57.49,
-        "2026-12-29": 57.49
+        "2026-12-29": 57.49,
+        "2026-12-30": 57.49
       },
       "low_price": 57.49,
       "ph_ean": "4974305223791",
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-29",
-      "synced": "2026-12-29"
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2026-12-30",
+      "synced": "2026-12-30"
     },
     {
       "brand": "Klean Kanteen",
@@ -191,19 +194,20 @@
         "2026-12-25": 57.95,
         "2026-12-26": 57.95,
         "2026-12-27": 57.95,
-        "2026-12-29": 57.95
+        "2026-12-29": 57.95,
+        "2026-12-30": 57.95
       },
       "low_price": 57.95,
       "ph_ean": "0763332070706",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-29",
+      "levering": "6 dagen",
+      "levering_check": "2026-12-30",
       "rating": 4.7,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Thermos",
       "name": "Light & Compact thermosfles 750 ml",
-      "price": 42.3,
+      "price": 40.5,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -235,21 +239,22 @@
         "2026-12-25": 42.95,
         "2026-12-26": 42.95,
         "2026-12-27": 42.95,
-        "2026-12-29": 42.3
+        "2026-12-29": 42.3,
+        "2026-12-30": 40.5
       },
-      "low_price": 42.3,
+      "low_price": 40.5,
       "ph_ean": "5010576915665",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-30",
       "rating": 5.0,
-      "synced": "2026-12-29",
-      "prev_price": 42.95,
-      "prev_date": "2026-12-27"
+      "synced": "2026-12-30",
+      "prev_price": 42.3,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "Zojirushi",
       "name": "Elephant pompthermos 1,9 liter",
-      "price": 91.95,
+      "price": 95.45,
       "score": 8.8,
       "label": "Beste premium",
       "reviews": "bol-score 5,0 van 5",
@@ -281,19 +286,22 @@
         "2026-12-25": 91.95,
         "2026-12-26": 91.95,
         "2026-12-27": 91.95,
-        "2026-12-29": 91.95
+        "2026-12-29": 91.95,
+        "2026-12-30": 95.45
       },
       "low_price": 91.95,
       "ph_ean": "4974305702159",
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Op voorraad. Voor 13:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-30",
       "rating": 5.0,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30",
+      "prev_price": 91.95,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "Mepal",
       "name": "Thermofles Ellipse 900 ml",
-      "price": 27.44,
+      "price": 26.07,
       "score": 8.6,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,1 van 5",
@@ -325,16 +333,17 @@
         "2026-12-25": 29.19,
         "2026-12-26": 29.39,
         "2026-12-27": 29.39,
-        "2026-12-29": 27.44
+        "2026-12-29": 27.44,
+        "2026-12-30": 26.07
       },
-      "low_price": 27.44,
+      "low_price": 26.07,
       "ph_ean": "8720294048411",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.1,
-      "synced": "2026-12-29",
-      "prev_price": 29.39,
-      "prev_date": "2026-12-27"
+      "synced": "2026-12-30",
+      "prev_price": 27.44,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "Alfi",
@@ -371,14 +380,15 @@
         "2026-12-25": 53.97,
         "2026-12-26": 53.99,
         "2026-12-27": 53.99,
-        "2026-12-29": 53.97
+        "2026-12-29": 53.97,
+        "2026-12-30": 53.97
       },
       "low_price": 53.97,
       "ph_ean": "4002458517600",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.6,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 53.99,
       "prev_date": "2026-12-27"
     },
@@ -417,13 +427,14 @@
         "2026-12-25": 43.95,
         "2026-12-26": 43.95,
         "2026-12-27": 43.95,
-        "2026-12-29": 43.95
+        "2026-12-29": 43.95,
+        "2026-12-30": 43.95
       },
       "low_price": 43.95,
       "ph_ean": "4026862090269",
-      "levering": "Op voorraad. Voor 16:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-29",
-      "synced": "2026-12-29"
+      "levering": "6 dagen",
+      "levering_check": "2026-12-30",
+      "synced": "2026-12-30"
     },
     {
       "brand": "Leifheit",
@@ -460,14 +471,15 @@
         "2026-12-25": 15.99,
         "2026-12-26": 15.99,
         "2026-12-27": 15.99,
-        "2026-12-29": 15.99
+        "2026-12-29": 15.99,
+        "2026-12-30": 15.99
       },
       "low_price": 15.99,
       "ph_ean": "4006501283382",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 3.9,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     }
   ],
   "guide": [

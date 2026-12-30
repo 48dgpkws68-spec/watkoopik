@@ -25,7 +25,7 @@
     {
       "brand": "VirtuFit",
       "name": "TR90i inklapbare loopband",
-      "price": 549.0,
+      "price": 529.0,
       "score": 9.2,
       "label": "Beste keuze",
       "reviews": "bol-score 4,5 van 5",
@@ -58,13 +58,16 @@
         "2026-12-25": 549.0,
         "2026-12-26": 549.0,
         "2026-12-27": 549.0,
-        "2026-12-29": 549.0
+        "2026-12-29": 549.0,
+        "2026-12-30": 529.0
       },
-      "low_price": 549.0,
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "low_price": 529.0,
+      "levering": "Uiterlijk 2 januari in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.5,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30",
+      "prev_price": 549.0,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "Dreaver",
@@ -109,9 +112,9 @@
       "low_price": 399.0,
       "ph_ean": "8720726230452",
       "levering": "",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.6,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "VirtuFit",
@@ -152,19 +155,20 @@
         "2026-12-25": 299.0,
         "2026-12-26": 299.0,
         "2026-12-27": 299.0,
-        "2026-12-29": 299.0
+        "2026-12-29": 299.0,
+        "2026-12-30": 299.0
       },
       "low_price": 299.0,
       "ph_ean": "8719743573567",
       "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.5,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Tunturi",
       "name": "Cardio Fit T35 loopband",
-      "price": 457.98,
+      "price": 429.0,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -200,16 +204,17 @@
         "2026-12-25": 457.0,
         "2026-12-26": 457.0,
         "2026-12-27": 457.0,
-        "2026-12-29": 457.98
+        "2026-12-29": 457.98,
+        "2026-12-30": 429.0
       },
-      "low_price": 457.0,
+      "low_price": 429.0,
       "ph_ean": "8717842031803",
       "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.3,
-      "synced": "2026-12-29",
-      "prev_price": 457.0,
-      "prev_date": "2026-12-27"
+      "synced": "2026-12-30",
+      "prev_price": 457.98,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "VirtuFit",
@@ -250,14 +255,15 @@
         "2026-12-25": 649.0,
         "2026-12-26": 649.0,
         "2026-12-27": 649.0,
-        "2026-12-29": 649.0
+        "2026-12-29": 649.0,
+        "2026-12-30": 649.0
       },
       "low_price": 649.0,
       "ph_ean": "8719128728865",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Uiterlijk 2 januari in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.5,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Flow Fitness",
@@ -298,14 +304,15 @@
         "2026-12-25": 859.0,
         "2026-12-26": 859.0,
         "2026-12-27": 859.0,
-        "2026-12-29": 859.0
+        "2026-12-29": 859.0,
+        "2026-12-30": 859.0
       },
       "low_price": 859.0,
       "ph_ean": "8718591681929",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Uiterlijk 2 januari in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.5,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Focus Fitness",
@@ -346,14 +353,15 @@
         "2026-12-25": 1149.0,
         "2026-12-26": 1149.0,
         "2026-12-27": 1149.0,
-        "2026-12-29": 1149.0
+        "2026-12-29": 1149.0,
+        "2026-12-30": 1149.0
       },
       "low_price": 1149.0,
       "ph_ean": "8718627090534",
       "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.4,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Focus Fitness",
@@ -394,14 +402,15 @@
         "2026-12-25": 399.0,
         "2026-12-26": 399.0,
         "2026-12-27": 399.0,
-        "2026-12-29": 399.0
+        "2026-12-29": 399.0,
+        "2026-12-30": 399.0
       },
       "low_price": 399.0,
       "ph_ean": "8718627093016",
       "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.4,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Senz Sports",
@@ -442,14 +451,15 @@
         "2026-12-25": 299.0,
         "2026-12-26": 299.0,
         "2026-12-27": 299.0,
-        "2026-12-29": 299.0
+        "2026-12-29": 299.0,
+        "2026-12-30": 299.0
       },
       "low_price": 299.0,
       "ph_ean": "8718627096116",
       "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.8,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Focus Fitness",
@@ -490,14 +500,15 @@
         "2026-12-25": 329.0,
         "2026-12-26": 329.0,
         "2026-12-27": 329.0,
-        "2026-12-29": 329.0
+        "2026-12-29": 329.0,
+        "2026-12-30": 329.0
       },
       "low_price": 329.0,
       "ph_ean": "8718627094679",
       "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.4,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     }
   ],
   "guide": [

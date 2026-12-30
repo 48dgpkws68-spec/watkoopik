@@ -25,7 +25,7 @@
     {
       "brand": "FITAGE",
       "name": "Hometrainer 32 niveaus",
-      "price": 274.99,
+      "price": 259.0,
       "score": 9.2,
       "label": "Beste keuze",
       "reviews": "bol-score 4,7 van 5",
@@ -78,19 +78,22 @@
         "2026-12-25": 274.99,
         "2026-12-26": 274.99,
         "2026-12-27": 274.99,
-        "2026-12-29": 274.99
+        "2026-12-29": 274.99,
+        "2026-12-30": 259.0
       },
-      "low_price": 274.99,
+      "low_price": 259.0,
       "ph_ean": "8719992433957",
       "rating": 4.7,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30",
+      "prev_price": 274.99,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "Thryve",
       "name": "Hometrainer Pro",
-      "price": 199.95,
+      "price": 189.95,
       "score": 8.9,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,8 van 5",
@@ -143,14 +146,17 @@
         "2026-12-25": 199.95,
         "2026-12-26": 199.95,
         "2026-12-27": 199.95,
-        "2026-12-29": 199.95
+        "2026-12-29": 199.95,
+        "2026-12-30": 189.95
       },
-      "low_price": 199.95,
+      "low_price": 189.95,
       "ph_ean": "8720598012965",
       "rating": 4.8,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30",
+      "prev_price": 199.95,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "FitBike",
@@ -208,21 +214,22 @@
         "2026-12-25": 279.0,
         "2026-12-26": 279.0,
         "2026-12-27": 279.0,
-        "2026-12-29": 279.0
+        "2026-12-29": 279.0,
+        "2026-12-30": 279.0
       },
       "low_price": 279.0,
       "ph_ean": "8718627092217",
       "rating": 4.4,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 299.0,
       "prev_date": "2026-12-08",
       "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "FitFirst",
       "name": "Rider 3",
-      "price": 197.0,
+      "price": 177.0,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -267,19 +274,22 @@
         "2026-12-25": 197.0,
         "2026-12-26": 197.0,
         "2026-12-27": 197.0,
-        "2026-12-29": 197.0
+        "2026-12-29": 197.0,
+        "2026-12-30": 177.0
       },
-      "low_price": 197.0,
+      "low_price": 177.0,
       "ph_ean": "8720892210654",
       "rating": 4.3,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "levering": "7 dagen",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30",
+      "prev_price": 197.0,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "Tunturi",
       "name": "FitCycle 40i",
-      "price": 239.99,
+      "price": 219.0,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,0 van 5",
@@ -332,19 +342,22 @@
         "2026-12-25": 239.99,
         "2026-12-26": 239.99,
         "2026-12-27": 239.99,
-        "2026-12-29": 239.99
+        "2026-12-29": 239.99,
+        "2026-12-30": 219.0
       },
-      "low_price": 239.99,
+      "low_price": 219.0,
       "ph_ean": "8717842030868",
       "rating": 4.0,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30",
+      "prev_price": 239.99,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "Tunturi",
       "name": "Cardio Fit E35",
-      "price": 239.99,
+      "price": 209.0,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,1 van 5",
@@ -397,14 +410,17 @@
         "2026-12-25": 239.99,
         "2026-12-26": 239.99,
         "2026-12-27": 239.99,
-        "2026-12-29": 239.99
+        "2026-12-29": 239.99,
+        "2026-12-30": 209.0
       },
-      "low_price": 239.99,
+      "low_price": 209.0,
       "ph_ean": "8717842029008",
       "rating": 4.1,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30",
+      "prev_price": 239.99,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "ZIPRO",
@@ -462,21 +478,22 @@
         "2026-12-25": 218.99,
         "2026-12-26": 218.99,
         "2026-12-27": 218.99,
-        "2026-12-29": 218.99
+        "2026-12-29": 218.99,
+        "2026-12-30": 218.99
       },
       "low_price": 218.99,
       "ph_ean": "5902659843708",
       "rating": 4.3,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 254.99,
       "prev_date": "2026-12-08",
-      "levering": "Uiterlijk 6 januari in huis",
-      "levering_check": "2026-12-29"
+      "levering": "Uiterlijk 7 januari in huis",
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "VirtuFit",
       "name": "HTR150",
-      "price": 199.0,
+      "price": 189.0,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 4,4 van 5",
@@ -529,14 +546,17 @@
         "2026-12-25": 199.0,
         "2026-12-26": 199.0,
         "2026-12-27": 199.0,
-        "2026-12-29": 199.0
+        "2026-12-29": 199.0,
+        "2026-12-30": 189.0
       },
-      "low_price": 199.0,
+      "low_price": 189.0,
       "ph_ean": "8721531100480",
       "rating": 4.4,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30",
+      "prev_price": 199.0,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "FitBike",
@@ -594,14 +614,15 @@
         "2026-12-25": 249.0,
         "2026-12-26": 249.0,
         "2026-12-27": 249.0,
-        "2026-12-29": 249.0
+        "2026-12-29": 249.0,
+        "2026-12-30": 249.0
       },
       "low_price": 249.0,
       "ph_ean": "8718627096833",
       "rating": 4.4,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "VirtuFit",
@@ -659,16 +680,17 @@
         "2026-12-25": 149.0,
         "2026-12-26": 149.0,
         "2026-12-27": 149.0,
-        "2026-12-29": 149.0
+        "2026-12-29": 149.0,
+        "2026-12-30": 149.0
       },
       "low_price": 149.0,
       "ph_ean": "8719743573161",
       "rating": 4.4,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 150.0,
       "prev_date": "2026-12-18",
       "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30"
     }
   ],
   "guide": [

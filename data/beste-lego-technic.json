@@ -58,20 +58,21 @@
         "2026-12-25": 149.99,
         "2026-12-26": 149.99,
         "2026-12-27": 149.99,
-        "2026-12-29": 149.99
+        "2026-12-29": 149.99,
+        "2026-12-30": 149.99
       },
       "low_price": 149.99,
       "ph_ean": "5702017816302",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.9,
       "reviews": "bol-score 4,9 van 5",
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "LEGO",
       "name": "Technic Ferrari Daytona SP3 42143",
-      "price": 449.99,
+      "price": 445.0,
       "score": 9.1,
       "label": "Beste premium",
       "reviews": "bol-score 4,7 van 5",
@@ -150,16 +151,17 @@
         "2026-12-25": 459.5,
         "2026-12-26": 469.0,
         "2026-12-27": 469.0,
-        "2026-12-29": 449.99
+        "2026-12-29": 449.99,
+        "2026-12-30": 445.0
       },
       "low_price": 410.0,
-      "synced": "2026-12-29",
-      "prev_price": 469.0,
-      "prev_date": "2026-12-27",
+      "synced": "2026-12-30",
+      "prev_price": 449.99,
+      "prev_date": "2026-12-29",
       "ph_ean": "5702017159041",
       "rating": 4.7,
-      "levering": "Op voorraad. Voor 17:00 uur besteld, donderdag in huis",
-      "levering_check": "2026-12-29"
+      "levering": "6 dagen",
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "LEGO",
@@ -241,21 +243,22 @@
         "2026-12-25": 309.99,
         "2026-12-26": 309.99,
         "2026-12-27": 309.99,
-        "2026-12-29": 309.99
+        "2026-12-29": 309.99,
+        "2026-12-30": 309.99
       },
       "low_price": 249.99,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "ph_ean": "5702017595672",
       "rating": 4.9,
       "prev_price": 299.99,
       "prev_date": "2026-12-07",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "LEGO",
       "name": "Technic Ford GT 2022 42154",
-      "price": 99.99,
+      "price": 121.95,
       "score": 8.9,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,8 van 5",
@@ -333,16 +336,17 @@
         "2026-12-25": 99.99,
         "2026-12-26": 99.99,
         "2026-12-27": 110.0,
-        "2026-12-29": 99.99
+        "2026-12-29": 99.99,
+        "2026-12-30": 121.95
       },
       "low_price": 69.99,
-      "synced": "2026-12-29",
-      "prev_price": 110.0,
-      "prev_date": "2026-12-27",
+      "synced": "2026-12-30",
+      "prev_price": 99.99,
+      "prev_date": "2026-12-29",
       "ph_ean": "5702017424965",
       "rating": 4.8,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering": "Op voorraad. Voor 16:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-30"
     },
     {
       "score": 8.8,
@@ -381,15 +385,16 @@
         "2026-12-25": 67.99,
         "2026-12-26": 67.99,
         "2026-12-27": 67.99,
-        "2026-12-29": 67.99
+        "2026-12-29": 67.99,
+        "2026-12-30": 67.99
       },
       "low_price": 67.99,
       "ph_ean": "5702017584133",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.9,
       "reviews": "bol-score 4,9 van 5",
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "LEGO",
@@ -439,21 +444,22 @@
         "2026-12-25": 49.99,
         "2026-12-26": 48.99,
         "2026-12-27": 48.99,
-        "2026-12-29": 49.99
+        "2026-12-29": 49.99,
+        "2026-12-30": 49.99
       },
       "low_price": 44.64,
       "ph_ean": "5702018067680",
       "rating": 4.9,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "prev_price": 48.99,
       "prev_date": "2026-12-27"
     },
     {
       "brand": "LEGO",
       "name": "Technic Koenigsegg Jesko Absolut witte hypercar 42184",
-      "price": 74.99,
+      "price": 79.99,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,9 van 5",
@@ -526,15 +532,16 @@
         "2026-12-25": 74.99,
         "2026-12-26": 74.99,
         "2026-12-27": 74.99,
-        "2026-12-29": 74.99
+        "2026-12-29": 74.99,
+        "2026-12-30": 79.99
       },
       "low_price": 58.99,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "rating": 4.9,
-      "prev_price": 75.65,
-      "prev_date": "2026-12-24",
+      "prev_price": 74.99,
+      "prev_date": "2026-12-29",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "LEGO",
@@ -617,16 +624,17 @@
         "2026-12-25": 46.49,
         "2026-12-26": 46.49,
         "2026-12-27": 46.49,
-        "2026-12-29": 44.99
+        "2026-12-29": 44.99,
+        "2026-12-30": 44.99
       },
       "low_price": 40.98,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 46.49,
       "prev_date": "2026-12-27",
       "ph_ean": "5702017583525",
       "rating": 4.9,
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-29"
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "LEGO",
@@ -709,16 +717,17 @@
         "2026-12-25": 37.69,
         "2026-12-26": 37.69,
         "2026-12-27": 37.69,
-        "2026-12-29": 37.69
+        "2026-12-29": 37.69,
+        "2026-12-30": 37.69
       },
       "low_price": 37.69,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 40.26,
       "prev_date": "2026-12-19",
       "ph_ean": "5702017583518",
       "rating": 4.7,
       "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30"
     }
   ],
   "guide": [

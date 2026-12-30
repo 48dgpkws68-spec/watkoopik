@@ -30,7 +30,7 @@
     {
       "brand": "Garmin",
       "name": "Forerunner 55",
-      "price": 137.95,
+      "price": 134.5,
       "score": 8.9,
       "label": "Beste keuze",
       "reviews": "bol-score 4,6 van 5",
@@ -63,16 +63,17 @@
         "2026-12-25": 134.0,
         "2026-12-26": 134.0,
         "2026-12-27": 137.95,
-        "2026-12-29": 137.95
+        "2026-12-29": 137.95,
+        "2026-12-30": 134.5
       },
       "low_price": 134.0,
       "ph_ean": "0753759279639",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.6,
-      "synced": "2026-12-29",
-      "prev_price": 134.0,
-      "prev_date": "2026-12-26"
+      "synced": "2026-12-30",
+      "prev_price": 137.95,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "OnePlus",
@@ -110,14 +111,15 @@
         "2026-12-25": 128.0,
         "2026-12-26": 116.81,
         "2026-12-27": 116.81,
-        "2026-12-29": 135.0
+        "2026-12-29": 135.0,
+        "2026-12-30": 135.0
       },
       "low_price": 116.81,
       "ph_ean": "6921815625766",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.7,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 116.81,
       "prev_date": "2026-12-27"
     },
@@ -157,14 +159,15 @@
         "2026-12-25": 103.41,
         "2026-12-26": 103.41,
         "2026-12-27": 103.41,
-        "2026-12-29": 103.41
+        "2026-12-29": 103.41,
+        "2026-12-30": 103.41
       },
       "low_price": 103.41,
       "ph_ean": "6941812707432",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.2,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Huawei",
@@ -202,19 +205,20 @@
         "2026-12-25": 122.95,
         "2026-12-26": 122.95,
         "2026-12-27": 122.95,
-        "2026-12-29": 122.95
+        "2026-12-29": 122.95,
+        "2026-12-30": 122.95
       },
       "low_price": 122.95,
       "ph_ean": "6942103155024",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.5,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Amazfit",
       "name": "Cheetah Round Speedster",
-      "price": 95.0,
+      "price": 89.0,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -247,14 +251,17 @@
         "2026-12-25": 95.0,
         "2026-12-26": 95.0,
         "2026-12-27": 95.0,
-        "2026-12-29": 95.0
+        "2026-12-29": 95.0,
+        "2026-12-30": 89.0
       },
-      "low_price": 95.0,
+      "low_price": 89.0,
       "ph_ean": "6972596106708",
-      "levering": "Op voorraad. Voor 17:00 uur besteld, donderdag in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.7,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30",
+      "prev_price": 95.0,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "Amazfit",
@@ -296,14 +303,14 @@
       "low_price": 78.95,
       "ph_ean": "6970100377842",
       "levering": "",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.8,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "REDMI",
       "name": "Watch 6",
-      "price": 99.99,
+      "price": 109.99,
       "score": 8.2,
       "reviews": "bol-score 4,1 van 5",
       "oneliner": "Groot vierkant scherm en tot 24 dagen accu voor onder 90 euro.",
@@ -335,16 +342,17 @@
         "2026-12-25": 87.95,
         "2026-12-26": 99.99,
         "2026-12-27": 99.99,
-        "2026-12-29": 99.99
+        "2026-12-29": 99.99,
+        "2026-12-30": 109.99
       },
       "low_price": 87.95,
       "ph_ean": "6932554452667",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.1,
-      "synced": "2026-12-29",
-      "prev_price": 87.95,
-      "prev_date": "2026-12-25"
+      "synced": "2026-12-30",
+      "prev_price": 99.99,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "Honor",
@@ -382,21 +390,22 @@
         "2026-12-25": 139.0,
         "2026-12-26": 139.0,
         "2026-12-27": 145.0,
-        "2026-12-29": 145.0
+        "2026-12-29": 145.0,
+        "2026-12-30": 145.0
       },
       "low_price": 139.0,
       "ph_ean": "6942785105249",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.2,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 139.0,
       "prev_date": "2026-12-26"
     },
     {
       "brand": "Samsung",
       "name": "Galaxy Watch4 40 mm",
-      "price": 160.0,
+      "price": 164.34,
       "score": 7.9,
       "label": null,
       "reviews": "bol-score 4,1 van 5",
@@ -430,16 +439,17 @@
         "2026-12-25": 139.0,
         "2026-12-26": 139.0,
         "2026-12-27": 139.0,
-        "2026-12-29": 160.0
+        "2026-12-29": 160.0,
+        "2026-12-30": 164.34
       },
       "low_price": 139.0,
       "ph_ean": "8806092521926",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Op voorraad. Voor 19:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.1,
-      "synced": "2026-12-29",
-      "prev_price": 139.0,
-      "prev_date": "2026-12-27"
+      "synced": "2026-12-30",
+      "prev_price": 160.0,
+      "prev_date": "2026-12-29"
     }
   ],
   "guide": [

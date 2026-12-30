@@ -64,14 +64,15 @@
         "2026-12-25": 49.0,
         "2026-12-26": 49.0,
         "2026-12-27": 49.0,
-        "2026-12-29": 49.0
+        "2026-12-29": 49.0,
+        "2026-12-30": 49.0
       },
       "low_price": 49.0,
       "ph_ean": "0865374000243",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.6,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Strex",
@@ -114,14 +115,15 @@
         "2026-12-25": 12.71,
         "2026-12-26": 12.71,
         "2026-12-27": 14.95,
-        "2026-12-29": 14.95
+        "2026-12-29": 14.95,
+        "2026-12-30": 14.95
       },
       "low_price": 12.71,
       "ph_ean": "8720254661407",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.6,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 12.71,
       "prev_date": "2026-12-26"
     },
@@ -166,14 +168,15 @@
         "2026-12-25": 109.0,
         "2026-12-26": 109.0,
         "2026-12-27": 109.0,
-        "2026-12-29": 109.0
+        "2026-12-29": 109.0,
+        "2026-12-30": 109.0
       },
       "low_price": 109.0,
       "ph_ean": "0860001976397",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.6,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Loop",
@@ -216,21 +219,22 @@
         "2026-12-25": 44.95,
         "2026-12-26": 49.95,
         "2026-12-27": 49.95,
-        "2026-12-29": 49.95
+        "2026-12-29": 49.95,
+        "2026-12-30": 49.95
       },
       "low_price": 44.95,
       "ph_ean": "5407009943263",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.6,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 44.95,
       "prev_date": "2026-12-25"
     },
     {
       "brand": "Somnifiq",
       "name": "Slaapmasker Luxe 3D",
-      "price": 16.95,
+      "price": 19.95,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -268,16 +272,17 @@
         "2026-12-25": 13.6,
         "2026-12-26": 13.6,
         "2026-12-27": 19.95,
-        "2026-12-29": 16.95
+        "2026-12-29": 16.95,
+        "2026-12-30": 19.95
       },
       "low_price": 13.6,
       "ph_ean": "8720589715073",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.6,
-      "synced": "2026-12-29",
-      "prev_price": 19.95,
-      "prev_date": "2026-12-27"
+      "synced": "2026-12-30",
+      "prev_price": 16.95,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "TravelHawk",
@@ -320,19 +325,20 @@
         "2026-12-25": 13.95,
         "2026-12-26": 13.95,
         "2026-12-27": 13.95,
-        "2026-12-29": 13.95
+        "2026-12-29": 13.95,
+        "2026-12-30": 13.95
       },
       "low_price": 13.95,
       "ph_ean": "8720634572521",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.9,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Nince",
       "name": "3D Slaapmasker",
-      "price": 7.95,
+      "price": 9.99,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -370,14 +376,17 @@
         "2026-12-25": 7.95,
         "2026-12-26": 7.95,
         "2026-12-27": 7.95,
-        "2026-12-29": 7.95
+        "2026-12-29": 7.95,
+        "2026-12-30": 9.99
       },
       "low_price": 7.95,
       "ph_ean": "8720254532660",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.6,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30",
+      "prev_price": 7.95,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "MR.PANACHE",
@@ -420,14 +429,15 @@
         "2026-12-25": 10.99,
         "2026-12-26": 10.99,
         "2026-12-27": 10.99,
-        "2026-12-29": 10.99
+        "2026-12-29": 10.99,
+        "2026-12-30": 10.99
       },
       "low_price": 10.99,
       "ph_ean": "8721008216348",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.6,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "SleepCore",
@@ -470,14 +480,15 @@
         "2026-12-25": 36.95,
         "2026-12-26": 36.95,
         "2026-12-27": 36.95,
-        "2026-12-29": 36.95
+        "2026-12-29": 36.95,
+        "2026-12-30": 36.95
       },
       "low_price": 36.95,
       "ph_ean": "8721008088723",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.6,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Somnifiq",
@@ -520,14 +531,15 @@
         "2026-12-25": 34.95,
         "2026-12-26": 34.95,
         "2026-12-27": 34.95,
-        "2026-12-29": 34.95
+        "2026-12-29": 34.95,
+        "2026-12-30": 34.95
       },
       "low_price": 34.95,
       "ph_ean": "8720589715493",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.6,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     }
   ],
   "guide": [

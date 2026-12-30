@@ -58,14 +58,15 @@
       "url": "https://www.bol.com/nl/nl/p/nespresso-aeroccino-3-melkopschuimer-elektrische-melkopschuimer-zwart-max-120ml/9300000019149457/",
       "image": "https://media.s-bol.com/Z7yYB5XvRM4w/MZ7Py4P/550x777.jpg",
       "ph": {
-        "2026-12-29": 79.0
+        "2026-12-29": 79.0,
+        "2026-12-30": 79.0
       },
       "low_price": 79.0,
       "ph_ean": "7630030390005",
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Uiterlijk 2 januari in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.2,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Philips Senseo",
@@ -103,15 +104,15 @@
       },
       "low_price": 59.99,
       "ph_ean": "8720389007606",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering": "",
+      "levering_check": "2026-12-30",
       "rating": 4.4,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Severin",
       "name": "SM 3585 Spuma 500 inductie melkopschuimer",
-      "price": 97.65,
+      "price": 91.86,
       "score": 9.0,
       "label": "Beste premium",
       "reviews": "bol-score 4,3 van 5",
@@ -138,21 +139,24 @@
       "ean": "4008146033209",
       "bol_title": "Severin SM 3585 Spuma 500 - Melkopschuimer met inductietechniek - Vaatwasserbestendige roestvrijstalen kan - 500ml - 3 programma's",
       "url": "https://www.bol.com/nl/nl/p/severin-sm3585-elektrische-melkopschuimer-500-ml-rvs-zwart/9200000124030472/",
-      "image": "https://media.s-bol.com/AEB7Po2qvPQ1/o2JoJMK/550x709.jpg",
+      "image": "https://media.s-bol.com/REyR3V4Az4v0/Y734290/550x550.jpg",
       "ph": {
-        "2026-12-29": 97.65
+        "2026-12-29": 97.65,
+        "2026-12-30": 91.86
       },
-      "low_price": 97.65,
+      "low_price": 91.86,
       "ph_ean": "4008146033209",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.3,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30",
+      "prev_price": 97.65,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "Inventum",
       "name": "MK350 elektrische melkopschuimer",
-      "price": 35.37,
+      "price": 27.99,
       "score": 8.7,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,1 van 5",
@@ -181,19 +185,22 @@
       "url": "https://www.bol.com/nl/nl/p/inventum-mk350-elektrische-melkopschuimer-rvs-zwart/9200000018282705/",
       "image": "https://media.s-bol.com/3NQ9prPBlA9A/lOWKAMM/550x545.jpg",
       "ph": {
-        "2026-12-29": 35.37
+        "2026-12-29": 35.37,
+        "2026-12-30": 27.99
       },
-      "low_price": 35.37,
+      "low_price": 27.99,
       "ph_ean": "8712876104073",
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.1,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30",
+      "prev_price": 35.37,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "Severin",
       "name": "SM 3589 Spuma Lite inductie melkopschuimer",
-      "price": 76.0,
+      "price": 75.95,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -222,14 +229,17 @@
       "url": "https://www.bol.com/nl/nl/p/severin-sm-3589-melkopschuimer-inductietechnologie-220-ml-tot-400-ml-melk/9300000171341426/",
       "image": "https://media.s-bol.com/Kv2gkNOVlR9Y/AjoxNj/550x765.jpg",
       "ph": {
-        "2026-12-29": 76.0
+        "2026-12-29": 76.0,
+        "2026-12-30": 75.95
       },
-      "low_price": 76.0,
+      "low_price": 75.95,
       "ph_ean": "4008146043758",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.3,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30",
+      "prev_price": 76.0,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "Nespresso",
@@ -237,7 +247,7 @@
       "price": 89.0,
       "score": 8.4,
       "label": null,
-      "reviews": "bol-score 3,6 van 5",
+      "reviews": "bol-score 3,7 van 5",
       "oneliner": "Vier standen en een kan die wel in de vaatwasser mag.",
       "specs": {
         "Type": "Elektrisch, losse kan",
@@ -263,14 +273,15 @@
       "url": "https://www.bol.com/nl/nl/p/nespresso-melkopschuimer-aeroccino-4/9300000229413818/",
       "image": "https://media.s-bol.com/8QAVNNLR2YXj/mq7l36G/550x750.jpg",
       "ph": {
-        "2026-12-29": 89.0
+        "2026-12-29": 89.0,
+        "2026-12-30": 89.0
       },
       "low_price": 89.0,
       "ph_ean": "7630311566440",
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-29",
-      "rating": 3.6,
-      "synced": "2026-12-29"
+      "levering": "Uiterlijk 2 januari in huis",
+      "levering_check": "2026-12-30",
+      "rating": 3.7,
+      "synced": "2026-12-30"
     },
     {
       "brand": "Bialetti",
@@ -303,19 +314,20 @@
       "url": "https://www.bol.com/nl/nl/p/bialetti-mkf02-automatische-melkopschuimer-wit/9200000127116566/",
       "image": "https://media.s-bol.com/vV3ARpNWqxqg/p8vg44V/550x726.jpg",
       "ph": {
-        "2026-12-29": 52.99
+        "2026-12-29": 52.99,
+        "2026-12-30": 52.99
       },
       "low_price": 52.99,
       "ph_ean": "8006363027250",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.0,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Bialetti",
       "name": "Tuttocrema 160 ml handmatige melkopschuimer",
-      "price": 32.8,
+      "price": 31.24,
       "score": 8.1,
       "label": null,
       "reviews": "bol-score 4,0 van 5",
@@ -344,14 +356,17 @@
       "url": "https://www.bol.com/nl/nl/p/bialetti-tuttocrema-melkopschuimer-160-ml/9200000104569329/",
       "image": "https://media.s-bol.com/5YDYwozXXY8A/BNJNB0J/550x810.jpg",
       "ph": {
-        "2026-12-29": 32.8
+        "2026-12-29": 32.8,
+        "2026-12-30": 31.24
       },
-      "low_price": 32.8,
+      "low_price": 31.24,
       "ph_ean": "8002617001991",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.0,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30",
+      "prev_price": 32.8,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "Tomado",
@@ -384,19 +399,20 @@
       "url": "https://www.bol.com/nl/nl/p/tomado-tmf2501s-elektrische-melkopschuimer-4-standen-warm-en-koud-opschuimen-pfas-vrij-cappuccino-maken-rvs/9300000304081111/",
       "image": "https://media.s-bol.com/mJgMYY3lG4OR/q78KGX3/550x575.jpg",
       "ph": {
-        "2026-12-29": 19.99
+        "2026-12-29": 19.99,
+        "2026-12-30": 19.99
       },
       "low_price": 19.99,
       "ph_ean": "8712876502695",
       "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 3.9,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Severin",
       "name": "SM 3590 handmatige melkopschuimer op batterijen",
-      "price": 12.95,
+      "price": 12.99,
       "score": 7.9,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -424,14 +440,17 @@
       "url": "https://www.bol.com/nl/nl/p/severin-sm-3590-melkopschuimer-zwart/9200000009674844/",
       "image": "https://media.s-bol.com/2Mp64GR4gm9j/KOqMxPn/250x200.jpg",
       "ph": {
-        "2026-12-29": 12.95
+        "2026-12-29": 12.95,
+        "2026-12-30": 12.99
       },
       "low_price": 12.95,
       "ph_ean": "4008146003783",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.3,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30",
+      "prev_price": 12.95,
+      "prev_date": "2026-12-29"
     }
   ],
   "guide": [

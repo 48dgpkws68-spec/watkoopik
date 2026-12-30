@@ -26,7 +26,7 @@
     {
       "brand": "OnePillow",
       "name": "Hoofdkussen Verkoelend met 2 Hoezen",
-      "price": 78.95,
+      "price": 56.2,
       "score": 9.2,
       "label": "Beste keuze",
       "reviews": "bol-score 4,7 van 5",
@@ -68,14 +68,17 @@
         "2026-12-25": 78.95,
         "2026-12-26": 78.95,
         "2026-12-27": 78.96,
-        "2026-12-29": 78.95
+        "2026-12-29": 78.95,
+        "2026-12-30": 56.2
       },
-      "low_price": 78.95,
+      "low_price": 56.2,
       "ph_ean": "8720892346209",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.7,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30",
+      "prev_price": 78.95,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "TEMPUR",
@@ -123,19 +126,20 @@
         "2026-12-25": 189.0,
         "2026-12-26": 189.0,
         "2026-12-27": 189.0,
-        "2026-12-29": 189.0
+        "2026-12-29": 189.0,
+        "2026-12-30": 189.0
       },
       "low_price": 189.0,
       "ph_ean": "5705940926636",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.6,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "CozySense",
       "name": "PolarGel Hoofdkussen met Coolgel Pad",
-      "price": 34.99,
+      "price": 28.99,
       "score": 8.9,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,4 van 5",
@@ -177,16 +181,17 @@
         "2026-12-25": 34.99,
         "2026-12-26": 34.99,
         "2026-12-27": 34.99,
-        "2026-12-29": 34.99
+        "2026-12-29": 34.99,
+        "2026-12-30": 28.99
       },
-      "low_price": 30.99,
+      "low_price": 28.99,
       "ph_ean": "8721082089760",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.4,
-      "synced": "2026-12-29",
-      "prev_price": 30.99,
-      "prev_date": "2026-12-22"
+      "synced": "2026-12-30",
+      "prev_price": 34.99,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "Rustige Nacht",
@@ -232,14 +237,15 @@
         "2026-12-25": 39.95,
         "2026-12-26": 39.95,
         "2026-12-27": 39.95,
-        "2026-12-29": 39.95
+        "2026-12-29": 39.95,
+        "2026-12-30": 39.95
       },
       "low_price": 39.95,
       "ph_ean": "8720892793416",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.6,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "BestPillow",
@@ -285,14 +291,15 @@
         "2026-12-25": 69.9,
         "2026-12-26": 69.9,
         "2026-12-27": 69.9,
-        "2026-12-29": 69.9
+        "2026-12-29": 69.9,
+        "2026-12-30": 69.9
       },
       "low_price": 69.9,
       "ph_ean": "8720844091188",
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Uiterlijk 4 januari in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.6,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Comfeur",
@@ -338,14 +345,15 @@
         "2026-12-25": 34.95,
         "2026-12-26": 34.95,
         "2026-12-27": 34.95,
-        "2026-12-29": 34.95
+        "2026-12-29": 34.95,
+        "2026-12-30": 34.95
       },
       "low_price": 34.95,
       "ph_ean": "8721161762799",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Op voorraad. Voor 16:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.9,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 37.95,
       "prev_date": "2026-12-16"
     },
@@ -376,7 +384,7 @@
       "ideal": "Warme slapers die vooral zweten en een natuurlijk kussen willen.",
       "text": "Wol klinkt warm, maar voor een slaper die zweet is het een van de beste materialen. Wolvezels nemen veel vocht op en geven het later weer af aan de lucht, zonder dat het kussen klam aanvoelt. Juist dat klamme gevoel maakt warme nachten onaangenaam. Dit kussen van Texels is gevuld met wolbolletjes van Texelse schapen in een katoenen tijk.\n\nDe bolletjes blijven luchtig en je kunt de hoeveelheid aanpassen. Een wollen kussen voelt steviger en minder vormend dan traagschuim; je hoofd zakt er niet in weg. Dat is precies waarom het koeler blijft. Kopers waarderen de natuurlijke vulling en het droge slaapgevoel. Was hem niet heet: lucht hem liever regelmatig buiten. Kies dit kussen als zweten je grootste probleem is en je liever geen schuim gebruikt. Met een prijs rond de 80 euro zit hij in het middensegment.",
       "ean": "0602299714134",
-      "bol_title": "Texels Classic DeLuxe wollen hoofdkussen 50 x 70 cm - Wolbolletjes",
+      "bol_title": "Savanne Texels Classic DeLuxe Wollen Hoofdkussen - 50 x 70 cm - Wolbolletjes - Navulbaar Wol Kussen",
       "url": "https://www.bol.com/nl/nl/p/texels-classic-wollen-onderdeken/9200000101398740/",
       "image": "https://media.s-bol.com/vEZjPXGq25Or/Pjyjn0A/550x324.jpg",
       "ph": {
@@ -393,14 +401,15 @@
         "2026-12-25": 79.95,
         "2026-12-26": 79.95,
         "2026-12-27": 79.95,
-        "2026-12-29": 79.95
+        "2026-12-29": 79.95,
+        "2026-12-30": 79.95
       },
       "low_price": 79.95,
       "ph_ean": "0602299714134",
-      "levering": "Uiterlijk 4 januari in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Uiterlijk 5 januari in huis",
+      "levering_check": "2026-12-30",
       "rating": 5.0,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Emma",
@@ -446,19 +455,20 @@
         "2026-12-25": 59.99,
         "2026-12-26": 59.99,
         "2026-12-27": 59.99,
-        "2026-12-29": 59.99
+        "2026-12-29": 59.99,
+        "2026-12-30": 59.99
       },
       "low_price": 59.99,
       "ph_ean": "4251822515784",
-      "levering": "Uiterlijk 4 januari in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Uiterlijk 5 januari in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.0,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Slaapspeciaal",
       "name": "Traagschuim Hoofdkussen 50x70",
-      "price": 49.99,
+      "price": 44.99,
       "score": 8.0,
       "label": null,
       "reviews": "bol-score 4,2 van 5",
@@ -499,14 +509,17 @@
         "2026-12-25": 49.99,
         "2026-12-26": 49.99,
         "2026-12-27": 49.99,
-        "2026-12-29": 49.99
+        "2026-12-29": 49.99,
+        "2026-12-30": 44.99
       },
-      "low_price": 49.99,
+      "low_price": 44.99,
       "ph_ean": "8720986803052",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.2,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30",
+      "prev_price": 49.99,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "Sleeptime",
@@ -552,14 +565,15 @@
         "2026-12-25": 22.95,
         "2026-12-26": 22.95,
         "2026-12-27": 22.95,
-        "2026-12-29": 22.95
+        "2026-12-29": 22.95,
+        "2026-12-30": 22.95
       },
       "low_price": 20.08,
       "ph_ean": "8720578087419",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.4,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 20.08,
       "prev_date": "2026-12-20"
     }

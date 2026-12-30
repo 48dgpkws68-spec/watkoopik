@@ -148,14 +148,15 @@
         "2026-12-25": 139.95,
         "2026-12-26": 139.95,
         "2026-12-27": 139.95,
-        "2026-12-29": 139.95
+        "2026-12-29": 139.95,
+        "2026-12-30": 139.95
       },
       "low_price": 139.95,
       "ph_ean": "7434043527577",
       "rating": 5.0,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "levering": "1 - 2 weken",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Silently",
@@ -222,14 +223,15 @@
         "2026-12-25": 189.0,
         "2026-12-26": 189.0,
         "2026-12-27": 189.0,
-        "2026-12-29": 189.0
+        "2026-12-29": 189.0,
+        "2026-12-30": 189.0
       },
       "low_price": 189.0,
       "ph_ean": "7434043297296",
       "rating": 4.8,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "levering": "1 - 2 weken",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "sleepling",
@@ -290,11 +292,11 @@
       },
       "low_price": 134.86,
       "ph_ean": "4251342703890",
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 134.86,
       "prev_date": "2026-12-10",
-      "levering": "Uiterlijk 8 januari in huis",
-      "levering_check": "2026-12-29"
+      "levering": "",
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "iSleep",
@@ -360,19 +362,20 @@
         "2026-12-25": 179.0,
         "2026-12-26": 179.0,
         "2026-12-27": 179.0,
-        "2026-12-29": 179.0
+        "2026-12-29": 179.0,
+        "2026-12-30": 179.0
       },
       "low_price": 179.0,
       "ph_ean": "8721067000476",
       "rating": 4.5,
-      "synced": "2026-12-29",
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-29"
+      "synced": "2026-12-30",
+      "levering": "Uiterlijk 4 januari in huis",
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Eleganzzz",
       "name": "All Year Donzen Dekbed 90% Eendendons 140x200",
-      "price": 159.0,
+      "price": 139.0,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -425,14 +428,17 @@
         "2026-12-25": 159.0,
         "2026-12-26": 159.0,
         "2026-12-27": 159.0,
-        "2026-12-29": 159.0
+        "2026-12-29": 159.0,
+        "2026-12-30": 139.0
       },
-      "low_price": 159.0,
+      "low_price": 139.0,
       "ph_ean": "8719727208300",
       "rating": 5.0,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30",
+      "prev_price": 159.0,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "Nordic Paradise",
@@ -499,21 +505,22 @@
         "2026-12-25": 185.0,
         "2026-12-26": 185.0,
         "2026-12-27": 185.0,
-        "2026-12-29": 185.0
+        "2026-12-29": 185.0,
+        "2026-12-30": 185.0
       },
       "low_price": 166.5,
       "ph_ean": "3800235190999",
       "rating": 4.4,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 166.5,
       "prev_date": "2026-11-30",
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-29"
+      "levering": "Uiterlijk 2 januari in huis",
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Apollo",
       "name": "Luxe 4-Seizoenen Donzen Dekbed 70% Eendendons 140x200",
-      "price": 179.0,
+      "price": 125.0,
       "score": 8.1,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -567,16 +574,17 @@
         "2026-12-25": 179.0,
         "2026-12-26": 179.0,
         "2026-12-27": 179.0,
-        "2026-12-29": 179.0
+        "2026-12-29": 179.0,
+        "2026-12-30": 125.0
       },
-      "low_price": 145.0,
+      "low_price": 125.0,
       "ph_ean": "8720618169006",
       "rating": 4.3,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
-      "prev_price": 145.0,
-      "prev_date": "2026-12-13"
+      "levering_check": "2026-12-30",
+      "prev_price": 179.0,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "Polydaun",
@@ -631,13 +639,14 @@
         "2026-12-25": 199.95,
         "2026-12-26": 199.95,
         "2026-12-27": 199.95,
-        "2026-12-29": 199.95
+        "2026-12-29": 199.95,
+        "2026-12-30": 199.95
       },
       "low_price": 199.95,
       "ph_ean": "8714736513322",
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Nordic Paradise",
@@ -695,14 +704,15 @@
         "2026-12-25": 145.0,
         "2026-12-26": 145.0,
         "2026-12-27": 145.0,
-        "2026-12-29": 145.0
+        "2026-12-29": 145.0,
+        "2026-12-30": 145.0
       },
       "low_price": 145.0,
       "ph_ean": "3800235191118",
       "rating": 4.9,
-      "synced": "2026-12-29",
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-29"
+      "synced": "2026-12-30",
+      "levering": "Uiterlijk 2 januari in huis",
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Homescapes",
@@ -762,9 +772,9 @@
       },
       "low_price": 156.99,
       "ph_ean": "5055967478367",
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "levering": "",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30"
     }
   ],
   "wissels": [

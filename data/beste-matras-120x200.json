@@ -92,21 +92,22 @@
         "2026-12-25": 360.52,
         "2026-12-26": 360.52,
         "2026-12-27": 360.52,
-        "2026-12-29": 360.52
+        "2026-12-29": 360.52,
+        "2026-12-30": 360.52
       },
       "low_price": 360.52,
       "ph_ean": "4251822526773",
       "rating": 4.1,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 379.5,
       "prev_date": "2026-12-05",
-      "levering": "Op voorraad. Voor 17:00 uur besteld, donderdag in huis",
-      "levering_check": "2026-12-29"
+      "levering": "Op voorraad. Voor 17:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Maan matras",
       "name": "Pocketvering Hybrid 120x200 25 cm",
-      "price": 199.95,
+      "price": 179.95,
       "score": 9.0,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,5 van 5",
@@ -160,14 +161,17 @@
         "2026-12-25": 199.95,
         "2026-12-26": 199.95,
         "2026-12-27": 199.95,
-        "2026-12-29": 199.95
+        "2026-12-29": 199.95,
+        "2026-12-30": 179.95
       },
-      "low_price": 199.95,
+      "low_price": 179.95,
       "ph_ean": "6097421695636",
       "rating": 4.5,
-      "synced": "2026-12-29",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-29"
+      "synced": "2026-12-30",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-30",
+      "prev_price": 199.95,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "TEMPUR",
@@ -227,13 +231,14 @@
         "2026-12-25": 2499.0,
         "2026-12-26": 2499.0,
         "2026-12-27": 2499.0,
-        "2026-12-29": 2499.0
+        "2026-12-29": 2499.0,
+        "2026-12-30": 2499.0
       },
       "low_price": 2499.0,
       "ph_ean": "5714714136058",
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "levering": "1 - 2 weken",
-      "levering_check": "2026-12-29"
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Akkon",
@@ -291,16 +296,17 @@
         "2026-12-25": 218.0,
         "2026-12-26": 218.0,
         "2026-12-27": 218.0,
-        "2026-12-29": 218.0
+        "2026-12-29": 218.0,
+        "2026-12-30": 218.0
       },
       "low_price": 199.9,
       "ph_ean": "8720682558966",
       "rating": 4.6,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 199.9,
       "prev_date": "2026-12-04",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29"
+      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "BSS Bedding",
@@ -359,19 +365,20 @@
         "2026-12-25": 380.0,
         "2026-12-26": 380.0,
         "2026-12-27": 380.0,
-        "2026-12-29": 380.0
+        "2026-12-29": 380.0,
+        "2026-12-30": 380.0
       },
       "low_price": 380.0,
       "ph_ean": "5407012530641",
       "rating": 4.9,
-      "synced": "2026-12-29",
-      "levering": "Uiterlijk 4 januari in huis",
-      "levering_check": "2026-12-29"
+      "synced": "2026-12-30",
+      "levering": "Uiterlijk 5 januari in huis",
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Maan matras",
       "name": "HR Koudschuim Matras 120x200 20 cm",
-      "price": 149.0,
+      "price": 129.95,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,4 van 5",
@@ -424,16 +431,17 @@
         "2026-12-25": 149.0,
         "2026-12-26": 149.0,
         "2026-12-27": 149.0,
-        "2026-12-29": 149.0
+        "2026-12-29": 149.0,
+        "2026-12-30": 129.95
       },
-      "low_price": 139.0,
+      "low_price": 129.95,
       "ph_ean": "8721082562928",
       "rating": 4.4,
-      "synced": "2026-12-29",
-      "prev_price": 139.0,
-      "prev_date": "2026-12-03",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-29"
+      "synced": "2026-12-30",
+      "prev_price": 149.0,
+      "prev_date": "2026-12-29",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Ada Sleep",
@@ -470,13 +478,14 @@
         "2026-12-25": 139.0,
         "2026-12-26": 139.0,
         "2026-12-27": 139.0,
-        "2026-12-29": 139.0
+        "2026-12-29": 139.0,
+        "2026-12-30": 139.0
       },
       "low_price": 139.0,
       "ph_ean": "8720634909419",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
-      "synced": "2026-12-29"
+      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-30",
+      "synced": "2026-12-30"
     },
     {
       "brand": "Cocoon Dreams",
@@ -534,19 +543,20 @@
         "2026-12-25": 159.0,
         "2026-12-26": 159.0,
         "2026-12-27": 159.0,
-        "2026-12-29": 159.0
+        "2026-12-29": 159.0,
+        "2026-12-30": 159.0
       },
       "low_price": 159.0,
       "ph_ean": "8721264682192",
       "rating": 4.6,
-      "synced": "2026-12-29",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-29"
+      "synced": "2026-12-30",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-30"
     },
     {
       "brand": "Best Life",
       "name": "Matras 120x200 Traagschuim en Koudschuim 18 cm",
-      "price": 134.99,
+      "price": 120.99,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -599,14 +609,17 @@
         "2026-12-25": 134.99,
         "2026-12-26": 134.99,
         "2026-12-27": 134.99,
-        "2026-12-29": 134.99
+        "2026-12-29": 134.99,
+        "2026-12-30": 120.99
       },
-      "low_price": 134.99,
+      "low_price": 120.99,
       "ph_ean": "8720938061349",
       "rating": 4.5,
-      "synced": "2026-12-29",
-      "levering": "Uiterlijk 31 december in huis",
-      "levering_check": "2026-12-29"
+      "synced": "2026-12-30",
+      "levering": "Uiterlijk 2 januari in huis",
+      "levering_check": "2026-12-30",
+      "prev_price": 134.99,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "Droomidee",
@@ -664,16 +677,17 @@
         "2026-12-25": 141.95,
         "2026-12-26": 141.95,
         "2026-12-27": 141.95,
-        "2026-12-29": 141.95
+        "2026-12-29": 141.95,
+        "2026-12-30": 141.95
       },
       "low_price": 139.95,
       "ph_ean": "8720589909083",
       "rating": 5.0,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 152.0,
       "prev_date": "2026-12-20",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, donderdag in huis",
-      "levering_check": "2026-12-29"
+      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-30"
     }
   ],
   "guide": [
