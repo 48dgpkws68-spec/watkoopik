@@ -923,3 +923,9 @@ Elke avond kiest de verbeterronde 1 tot 3 verbeteringen op basis van Umami, Sear
 - Social: niet gecontroleerd deze ronde.
 - Idee voor later: nr. 2/3 kapot in hometrainer (Turner), crosstrainer-onder-400 (Fox 6.5), mini-led-tv, dekbed-200x220; Prijsgrens 61 en Reviewclaims 95 nalopen.
 - Voor Nick: niets.
+
+## 2026-12-30 (nacht, voorraad plek 1)
+- Signalen: voorraad gemeten 00:50 (niet opnieuw geforceerd); nr. 1 niet leverbaar bij bol in fohn, dashcam, daglichtlamp, handmixer, hoekbank, hoofdkussen-kinderen, kettlebell-onder-50-euro en cadeau-5-jarige.
+- Gedaan: leverbaar model uit de eigen lijst naar 1, oude nr. 1 achteraan; verdict, FAQ, labels en wissels mee: fohn (Dyson Supersonic Nural -> Philips 7000 BHD720, prijs-kwaliteit nu Remington D5220), dashcam (VIOFO A229 Pro -> 70mai A800SE Set, prijs-kwaliteit nu 70mai A510), daglichtlamp (Beurer TL 45 -> Beurer TL 85), handmixer (Braun MultiMix 5 -> Bosch ErgoMixx MFQ37470), hoekbank (WOOOD Thomas -> Beliani Oslo, prijs-kwaliteit nu Lisomme Jelle), hoofdkussen-kinderen (Ella -> CozySense), kettlebell-onder-50 (VirtuFit 16 kg -> AJ-Sports 14 kg), cadeau-5-jarige (LEGO Classic 10698 -> VTech KidiZoom Duo FX). kies_prijs --fix 6. Build OK, linkcontrole OK.
+- Idee voor later: kettlebell-onder-50 prijs-kwaliteit Avento 12 kg ook niet leverbaar (verdict en FAQ 3 noemen hem nog); handmixer Tefal HT650E niet leverbaar; plek 1 kapot in kerstgidsen (kunstkerstbomen, kerstverlichting) pas na seizoen bekijken.
+- Voor Nick: niets.

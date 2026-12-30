@@ -13,60 +13,17 @@
     "reisföhn"
   ],
   "ico": "💨",
-  "updated": "2026-12-25",
+  "updated": "2026-12-30",
   "reviews_total": "9.800",
   "intro": "Een föhn gebruik je bijna elke dag, dus een paar minuten tijdwinst en minder haarschade tellen flink op. Wij vergeleken haardrogers op droogtijd, gewicht, geluid, warmteregeling en de score bij bol. Van een betaalbare Remington tot de Dyson Supersonic: dit zijn de tien beste föhns die je in 2026 in Nederland kunt kopen, met voor elk model duidelijk voor wie hij wel en niet geschikt is.",
-  "verdict": "De Dyson Supersonic Nural blijft de beste föhn: hij droogt razendsnel, meet de afstand tot je hoofd en past de temperatuur aan zodat je haar niet oververhit raakt. Wil je het meeste voor je geld, dan is de Philips 7000 Series BHD720 de beste prijs-kwaliteit met zijn slimme temperatuursensor en 2300 watt. Voor een klein budget doet de Remington Pro-Air Turbo verrassend veel voor zijn prijs.",
+  "verdict": "De Philips 7000 Series BHD720 is nu de beste föhn: een slimme temperatuursensor, 2300 watt en een ionische functie voor rond 93 euro. Voor een klein budget is de Remington Pro-Air Turbo de beste prijs-kwaliteit. Wil je het mooiste resultaat met minder warmte, dan is de ghd Helios de premium keuze. De Dyson Supersonic Nural is op dit moment niet leverbaar bij bol.",
   "products": [
-    {
-      "brand": "Dyson",
-      "name": "Supersonic Nural Straight+Wavy Plum/Copper",
-      "price": 369.0,
-      "score": 9.4,
-      "label": "Beste keuze",
-      "reviews": "bol-score 4,6 van 5",
-      "oneliner": "Snelste droogtijd en sensoren die je hoofdhuid beschermen.",
-      "specs": {
-        "Vermogen": "1600 W (digitale motor)",
-        "Gewicht": "660 g",
-        "Ionisch": "Ja",
-        "Standen": "4 warmte, 3 snelheid",
-        "Opzetstukken": "5"
-      },
-      "pros": [
-        "Sensor meet afstand tot je hoofd en verlaagt de temperatuur automatisch",
-        "Droogt lang haar in vijf tot zeven minuten",
-        "Opzetstukken onthouden je laatste instelling",
-        "Motor zit in het handvat, dus goede balans"
-      ],
-      "cons": [
-        "Fors geprijsd",
-        "Kort snoer van 2,6 meter",
-        "Prijs verschilt per kleur: de rood-gouden versie kost 499 euro"
-      ],
-      "ideal": "Wie dagelijks föhnt, veel haar heeft en bereid is te betalen voor snelheid en bescherming van de hoofdhuid.",
-      "text": "De Dyson Supersonic is sinds 2016 de föhn waar alle andere aan worden afgemeten en de Nural-versie uit 2024 maakt hem nog slimmer. Een sensor meet hoe dicht de föhn bij je hoofd is en draait de temperatuur terug zodra je dichterbij komt. Zo blijft je hoofdhuid koel en je haar glanzend. De digitale motor van 110.000 toeren per minuut blaast 13 liter lucht per seconde, waardoor lang haar in vijf tot zeven minuten droog is.\n\nDe vijf magnetische opzetstukken onthouden elk je laatste stand. Bij bol is de uitvoering Straight+Wavy in Plum/Copper leverbaar voor 369 euro, met onder meer een diffuser en een opzetstuk tegen pluis. Gebruikers prijzen vooral het lage gewicht in de hand en het ontbreken van het hoge gierende geluid dat gewone föhns maken. De prijs blijft het grootste bezwaar en het snoer is met 2,6 meter aan de korte kant. Maar wie elke dag föhnt, wint per week een half uur terug en dat merk je.",
-      "ean": "5025155129258",
-      "search": "Dyson Supersonic Nural Straight Wavy Plum Copper",
-      "bol_title": "Dyson Supersonic Nural Straight + Wavy hair dryer - Multistyler - Haardroger - Föhn - Plum/Copper",
-      "url": "https://www.bol.com/nl/nl/p/dyson-supersonic-nural-straight-wavy-hair-dryer/9300000383476930/",
-      "image": "https://media.s-bol.com/V3WyzxGBDV61/lR8MYPl/550x710.jpg",
-      "ph_ean": "5025155129258",
-      "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-29",
-      "rating": 4.6,
-      "ph": {
-        "2026-12-29": 369.0
-      },
-      "low_price": 369.0,
-      "synced": "2026-12-29"
-    },
     {
       "brand": "Philips",
       "name": "7000 Series BHD720",
       "price": 82.8,
       "score": 9.0,
-      "label": "Beste prijs-kwaliteit",
+      "label": "Beste keuze",
       "reviews": "bol-score 4,2 van 5",
       "oneliner": "Slimme temperatuursensor en 2300 watt voor minder dan 80 euro.",
       "specs": {
@@ -268,7 +225,7 @@
       "name": "Pro-Air Turbo D5220",
       "price": 30.99,
       "score": 8.3,
-      "label": null,
+      "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,5 van 5",
       "oneliner": "Krachtige 2400 watt föhn voor een budgetprijs.",
       "specs": {
@@ -853,6 +810,49 @@
       "rating": 4.0,
       "reviews": "bol-score 4,0 van 5",
       "synced": "2026-12-29"
+    },
+    {
+      "brand": "Dyson",
+      "name": "Supersonic Nural Straight+Wavy Plum/Copper",
+      "price": 369.0,
+      "score": 9.4,
+      "label": null,
+      "reviews": "bol-score 4,6 van 5",
+      "oneliner": "Snelste droogtijd en sensoren die je hoofdhuid beschermen.",
+      "specs": {
+        "Vermogen": "1600 W (digitale motor)",
+        "Gewicht": "660 g",
+        "Ionisch": "Ja",
+        "Standen": "4 warmte, 3 snelheid",
+        "Opzetstukken": "5"
+      },
+      "pros": [
+        "Sensor meet afstand tot je hoofd en verlaagt de temperatuur automatisch",
+        "Droogt lang haar in vijf tot zeven minuten",
+        "Opzetstukken onthouden je laatste instelling",
+        "Motor zit in het handvat, dus goede balans"
+      ],
+      "cons": [
+        "Fors geprijsd",
+        "Kort snoer van 2,6 meter",
+        "Prijs verschilt per kleur: de rood-gouden versie kost 499 euro"
+      ],
+      "ideal": "Wie dagelijks föhnt, veel haar heeft en bereid is te betalen voor snelheid en bescherming van de hoofdhuid.",
+      "text": "De Dyson Supersonic is sinds 2016 de föhn waar alle andere aan worden afgemeten en de Nural-versie uit 2024 maakt hem nog slimmer. Een sensor meet hoe dicht de föhn bij je hoofd is en draait de temperatuur terug zodra je dichterbij komt. Zo blijft je hoofdhuid koel en je haar glanzend. De digitale motor van 110.000 toeren per minuut blaast 13 liter lucht per seconde, waardoor lang haar in vijf tot zeven minuten droog is.\n\nDe vijf magnetische opzetstukken onthouden elk je laatste stand. Bij bol is de uitvoering Straight+Wavy in Plum/Copper leverbaar voor 369 euro, met onder meer een diffuser en een opzetstuk tegen pluis. Gebruikers prijzen vooral het lage gewicht in de hand en het ontbreken van het hoge gierende geluid dat gewone föhns maken. De prijs blijft het grootste bezwaar en het snoer is met 2,6 meter aan de korte kant. Maar wie elke dag föhnt, wint per week een half uur terug en dat merk je.",
+      "ean": "5025155129258",
+      "search": "Dyson Supersonic Nural Straight Wavy Plum Copper",
+      "bol_title": "Dyson Supersonic Nural Straight + Wavy hair dryer - Multistyler - Haardroger - Föhn - Plum/Copper",
+      "url": "https://www.bol.com/nl/nl/p/dyson-supersonic-nural-straight-wavy-hair-dryer/9300000383476930/",
+      "image": "https://media.s-bol.com/V3WyzxGBDV61/lR8MYPl/550x710.jpg",
+      "ph_ean": "5025155129258",
+      "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
+      "levering_check": "2026-12-29",
+      "rating": 4.6,
+      "ph": {
+        "2026-12-29": 369.0
+      },
+      "low_price": 369.0,
+      "synced": "2026-12-29"
     }
   ],
   "guide": [
@@ -884,7 +884,7 @@
   "faq": [
     {
       "q": "Wat is de beste föhn van 2026?",
-      "a": "Op basis van onze vergelijking is de Dyson Supersonic Nural de beste föhn van 2026 door zijn snelheid, lage gewicht en sensoren die de hoofdhuid beschermen. Zoek je de beste prijs-kwaliteit, kijk dan naar de Philips 7000 Series BHD720."
+      "a": "Op basis van onze vergelijking is de Philips 7000 Series BHD720 nu de beste föhn van 2026, dankzij zijn temperatuursensor, 2300 watt en een eerlijke prijs. De Dyson Supersonic Nural is sneller en lichter maar op dit moment niet leverbaar bij bol. Voor een klein budget is de Remington Pro-Air Turbo de beste prijs-kwaliteit."
     },
     {
       "q": "Hoeveel watt moet een goede föhn hebben?",
@@ -938,6 +938,12 @@
       "uit": "Dyson Supersonic Nural Straight+Wavy Plum/Copper",
       "in": "Dyson Supersonic Nural Straight+Wavy Ceramic Pink/Rose Gold",
       "waarom": "niet meer leverbaar bij bol"
+    },
+    {
+      "d": "2026-12-30",
+      "uit": "Dyson Supersonic Nural Straight+Wavy Plum/Copper",
+      "in": "Philips 7000 Series BHD720",
+      "waarom": "plek 1 niet leverbaar bij bol, leverbaar model naar 1"
     }
   ]
 }
