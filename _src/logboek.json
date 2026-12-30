@@ -1183,14 +1183,16 @@
  "beste-hoekbank": {
   "start": "2026-10-21",
   "n": 10,
-  "events": [],
-  "_tot": "def3c88f2615993bbf80945eff7d1f542e8a9abc",
-  "_ps": [
+  "events": [
    {
-    "brand": "WOOOD",
-    "name": "Thomas hoekbank ribstof",
-    "ean": "8714713068876"
-   },
+    "d": "2026-12-30",
+    "t": "nr1",
+    "van": "WOOOD Thomas hoekbank ribstof",
+    "naar": "Beliani Oslo hoekbank fluweel"
+   }
+  ],
+  "_tot": "180ea1ddeb8f7bbd1d7cd65b560c05867abf8498",
+  "_ps": [
    {
     "brand": "Beliani",
     "name": "Oslo hoekbank fluweel",
@@ -1235,6 +1237,11 @@
     "brand": "House Nordic",
     "name": "Firenze 2-zits hoekbank",
     "ean": "5713917026517"
+   },
+   {
+    "brand": "WOOOD",
+    "name": "Thomas hoekbank ribstof",
+    "ean": "8714713068876"
    }
   ]
  },

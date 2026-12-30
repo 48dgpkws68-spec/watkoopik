@@ -331,7 +331,7 @@ Formaat: slug | cat | query | titel | emoji
 [-] beste-gezelschapsspel | speelgoed | gezelschapsspel volwassenen | De 10 beste gezelschapsspellen van 2026 | 🎲 (25 dec 2026: speelgoed: weinig bezoek en geen opbrengst in acht weken)
 
 # weekrapport 8 nov 2026: tv-accessoires, prullenbak, budget-smartphone en boxspring scoren (bol-orders + Umami-kliks); luchtreiniger-zoekvraag uit Search Console
-[ ] beste-prullenbak | huishouden | prullenbak | De 10 beste prullenbakken van 2026 | 🗑️
+[x] beste-prullenbak | huishouden | prullenbak | De 10 beste prullenbakken van 2026 | 🗑️
 [x] beste-tv-onder-200-euro | elektronica | tv onder 200 euro | De 10 beste tv's onder 200 euro van 2026 | 📺
 [x] beste-smartphone-onder-200-euro | telefoon | smartphone onder 200 euro | De 10 beste smartphones onder 200 euro van 2026 | 📱
 
@@ -545,12 +545,12 @@ Formaat: slug | cat | query | titel | emoji
 [ ] beste-smartwatch-heren | telefoon | smartwatch heren | De 10 beste herensmartwatches van 2026 | ⌚
 [ ] beste-mini-beamer | elektronica | mini beamer | De 10 beste mini-beamers van 2026 | 📽️
 [ ] beste-volautomatische-koffiemachine | keuken | volautomatische koffiemachine | De 10 beste volautomatische koffiemachines van 2026 | ☕
-[ ] beste-sensor-prullenbak | huishouden | sensor prullenbak | De 10 beste sensorprullenbakken van 2026 | 🗑️
+[-] beste-sensor-prullenbak | huishouden | sensor prullenbak | De 10 beste sensorprullenbakken van 2026 | 🗑️ (30 dec: dubbel met beste-prullenbak)
 [-] beste-mesh-wifi | computer | mesh wifi | De 10 beste mesh wifi-systemen van 2026 | 📡 (25 dec 2026: computers en toebehoren: geen opbrengst in acht weken)
 [ ] beste-apple-watch | telefoon | apple watch | De 10 beste Apple Watches van 2026 | ⌚
 [ ] beste-projectiescherm | elektronica | projectiescherm | De 10 beste projectieschermen van 2026 | 🎬
 [ ] beste-koffiecupmachine | keuken | nespresso machine | De 10 beste cupmachines van 2026 | ☕
-[ ] beste-afvalscheidingsbak | huishouden | afvalscheiding prullenbak | De 10 beste afvalscheidingsbakken van 2026 | ♻️
+[-] beste-afvalscheidingsbak | huishouden | afvalscheiding prullenbak | De 10 beste afvalscheidingsbakken van 2026 | ♻️ (30 dec: dubbel met beste-prullenbak)
 [-] beste-toetsenbord | computer | toetsenbord | De 10 beste toetsenborden van 2026 | ⌨️ (25 dec 2026: goedkoop klein spul: laagste opbrengst per klik)
 [x] beste-smartwatch-onder-100-euro | telefoon | smartwatch goedkoop | De 10 beste smartwatches onder 100 euro van 2026 | ⌚
 [x] beste-universele-afstandsbediening | elektronica | universele afstandsbediening | De 10 beste universele afstandsbedieningen van 2026 | 🎛️
@@ -830,7 +830,7 @@ Formaat: slug | cat | query | titel | emoji
 [ ] beste-ramenrobot | huishouden | ramen robot | De 10 beste ramenrobots van 2026 | 🪟
 [ ] beste-verticuteermachine | klussen | verticuteermachine | De 10 beste verticuteermachines van 2026 | 🌱
 [ ] beste-kinderfiets | auto | kinderfiets | De 10 beste kinderfietsen van 2026 | 🚲
-[ ] beste-decoupeerzaag | klussen | decoupeerzaag | De 10 beste decoupeerzagen van 2026 | 🪚
+[x] beste-decoupeerzaag | klussen | decoupeerzaag | De 10 beste decoupeerzagen van 2026 | 🪚
 [ ] beste-kookmachine | keuken | kookmachine | De 10 beste kookmachines van 2026 | 🍲
 [ ] beste-grastrimmer | klussen | grastrimmer | De 10 beste grastrimmers van 2026 | 🌿
 [ ] beste-fietsslot | auto | fietsslot | De 10 beste fietssloten van 2026 | 🔒
@@ -912,3 +912,8 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-spinningfiets-onder-1000-euro | sport | spinningfiets | De 10 beste spinningfietsen onder 1000 euro van 2026 | 🚴 (google_wacht)
 [x] beste-hoofdkussen-onder-30-euro | slapen | hoofdkussen | De 10 beste hoofdkussens onder 30 euro van 2026 | 😴 (google_wacht)
 [x] beste-trilplaat-onder-200-euro | sport | trilplaat | De 10 beste trilplaten onder 200 euro van 2026 | 🏋️ (google_wacht)
+
+# ChatGPT-spoor nachtrun 30 dec 2026: nieuwe productsoorten (huishouden, sport, gereedschap, kantoor)
+[x] beste-fitnessbal | sport | fitnessbal | De 10 beste fitnessballen van 2026 | 🏐 (google_wacht)
+[x] beste-decoupeerzaag | klussen | decoupeerzaag | De 10 beste decoupeerzagen van 2026 | 🪚 (google_wacht)
+[x] beste-papierversnipperaar | wonen | papierversnipperaar | De 10 beste papierversnipperaars van 2026 | 📄 (google_wacht)

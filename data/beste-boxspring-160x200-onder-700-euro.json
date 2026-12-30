@@ -66,14 +66,15 @@
         "2026-12-25": 519.0,
         "2026-12-26": 519.0,
         "2026-12-27": 519.0,
-        "2026-12-29": 519.0
+        "2026-12-29": 519.0,
+        "2026-12-30": 519.0
       },
       "low_price": 519.0,
       "ph_ean": "8438478213233",
-      "levering": "Uiterlijk 6 januari in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Uiterlijk 7 januari in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.9,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Nessa",
@@ -120,14 +121,15 @@
         "2026-12-25": 499.0,
         "2026-12-26": 499.0,
         "2026-12-27": 499.0,
-        "2026-12-29": 499.0
+        "2026-12-29": 499.0,
+        "2026-12-30": 499.0
       },
       "low_price": 499.0,
       "ph_ean": "8721321759041",
-      "levering": "Uiterlijk 6 januari in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Uiterlijk 7 januari in huis",
+      "levering_check": "2026-12-30",
       "rating": 5.0,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Meuba Home",
@@ -173,14 +175,15 @@
         "2026-12-25": 640.0,
         "2026-12-26": 640.0,
         "2026-12-27": 640.0,
-        "2026-12-29": 640.0
+        "2026-12-29": 640.0,
+        "2026-12-30": 640.0
       },
       "low_price": 608.0,
       "ph_ean": "5407010605150",
-      "levering": "Uiterlijk 6 januari in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Uiterlijk 7 januari in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.7,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 608.0,
       "prev_date": "2026-12-20"
     },
@@ -233,14 +236,14 @@
       "low_price": 549.0,
       "ph_ean": "8721352384762",
       "levering": "",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.7,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Golden Matrassen Zeeland",
       "name": "Boxspring SleepEase 160x200 Compleet Grijs",
-      "price": 549.0,
+      "price": 474.05,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -281,14 +284,17 @@
         "2026-12-25": 549.0,
         "2026-12-26": 549.0,
         "2026-12-27": 549.0,
-        "2026-12-29": 549.0
+        "2026-12-29": 549.0,
+        "2026-12-30": 474.05
       },
-      "low_price": 549.0,
+      "low_price": 474.05,
       "ph_ean": "8721352380504",
       "levering": "1 - 2 weken",
-      "levering_check": "2026-12-29",
+      "levering_check": "2026-12-30",
       "rating": 4.5,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30",
+      "prev_price": 549.0,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "Meuba Home",
@@ -334,14 +340,15 @@
         "2026-12-25": 640.0,
         "2026-12-26": 640.0,
         "2026-12-27": 640.0,
-        "2026-12-29": 640.0
+        "2026-12-29": 640.0,
+        "2026-12-30": 640.0
       },
       "low_price": 608.0,
       "ph_ean": "5407010605020",
-      "levering": "Uiterlijk 6 januari in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Uiterlijk 7 januari in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.6,
-      "synced": "2026-12-29",
+      "synced": "2026-12-30",
       "prev_price": 608.0,
       "prev_date": "2026-12-20"
     },
@@ -389,19 +396,20 @@
         "2026-12-25": 449.0,
         "2026-12-26": 449.0,
         "2026-12-27": 449.0,
-        "2026-12-29": 449.0
+        "2026-12-29": 449.0,
+        "2026-12-30": 449.0
       },
       "low_price": 449.0,
       "ph_ean": "8438478269834",
-      "levering": "Uiterlijk 6 januari in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Uiterlijk 7 januari in huis",
+      "levering_check": "2026-12-30",
       "rating": 5.0,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "Zetels en Bedden",
       "name": "Boxspring met opbergruimte Erolla 160x200 Grijs",
-      "price": 599.0,
+      "price": 569.05,
       "score": 8.4,
       "label": null,
       "reviews": "",
@@ -442,13 +450,16 @@
         "2026-12-25": 599.0,
         "2026-12-26": 599.0,
         "2026-12-27": 599.0,
-        "2026-12-29": 599.0
+        "2026-12-29": 599.0,
+        "2026-12-30": 569.05
       },
-      "low_price": 599.0,
+      "low_price": 569.05,
       "ph_ean": "6096107046021",
       "levering": "1 - 2 weken",
-      "levering_check": "2026-12-29",
-      "synced": "2026-12-29"
+      "levering_check": "2026-12-30",
+      "synced": "2026-12-30",
+      "prev_price": 599.0,
+      "prev_date": "2026-12-29"
     },
     {
       "brand": "Beddenbriljant",
@@ -494,14 +505,15 @@
         "2026-12-25": 529.0,
         "2026-12-26": 529.0,
         "2026-12-27": 529.0,
-        "2026-12-29": 529.0
+        "2026-12-29": 529.0,
+        "2026-12-30": 529.0
       },
       "low_price": 529.0,
       "ph_ean": "7434015354323",
-      "levering": "Uiterlijk 11 januari in huis",
-      "levering_check": "2026-12-29",
+      "levering": "Uiterlijk 12 januari in huis",
+      "levering_check": "2026-12-30",
       "rating": 4.1,
-      "synced": "2026-12-29"
+      "synced": "2026-12-30"
     },
     {
       "brand": "vidaXL",
@@ -547,13 +559,14 @@
         "2026-12-25": 534.2,
         "2026-12-26": 534.2,
         "2026-12-27": 534.2,
-        "2026-12-29": 534.2
+        "2026-12-29": 534.2,
+        "2026-12-30": 534.2
       },
       "low_price": 534.2,
       "ph_ean": "8720287403708",
-      "levering": "Uiterlijk 6 januari in huis",
-      "levering_check": "2026-12-29",
-      "synced": "2026-12-29"
+      "levering": "Uiterlijk 7 januari in huis",
+      "levering_check": "2026-12-30",
+      "synced": "2026-12-30"
     }
   ],
   "guide": [
