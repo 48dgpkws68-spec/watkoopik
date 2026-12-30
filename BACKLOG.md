@@ -917,3 +917,9 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-fitnessbal | sport | fitnessbal | De 10 beste fitnessballen van 2026 | 🏐 (google_wacht)
 [x] beste-decoupeerzaag | klussen | decoupeerzaag | De 10 beste decoupeerzagen van 2026 | 🪚 (google_wacht)
 [x] beste-papierversnipperaar | wonen | papierversnipperaar | De 10 beste papierversnipperaars van 2026 | 📄 (google_wacht)
+
+# ChatGPT-spoor ochtend 30 dec 2026: goede voornemens + slapen, bedrag in titel
+[x] beste-hometrainer-onder-1000-euro | sport | hometrainer | De 10 beste hometrainers onder 1000 euro van 2026 | 🚴 (google_wacht)
+[x] beste-sporthorloge-onder-500-euro | sport | sporthorloge | De 10 beste sporthorloges onder 500 euro van 2026 | ⌚ (google_wacht)
+[x] beste-dekbed-140x220-onder-100-euro | slapen | dekbed 140x220 | De 10 beste dekbedden 140x220 onder 100 euro van 2026 | 🛏️ (google_wacht)
+[x] beste-slimme-weegschaal-onder-100-euro | gezondheid | slimme weegschaal | De 10 beste slimme weegschalen onder 100 euro van 2026 | ⚖️ (google_wacht)
