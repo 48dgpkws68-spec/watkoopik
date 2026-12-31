@@ -16,10 +16,10 @@
   ],
   "ico": "📺",
   "color": "#1b3fb3",
-  "updated": "2026-12-24",
+  "updated": "2026-12-31",
   "reviews_total": "650",
   "intro": "Een 85 inch tv is het grootste formaat dat nog in een gewone woonkamer past. Het scherm meet 216 cm diagonaal, weegt al snel 40 kg en vraagt minstens 2,7 meter kijkafstand. Op dit formaat zie je elke zwakke plek van een paneel, dus contrast en beeldverwerking tellen zwaar. Wij vergeleken tv's van 85 en 86 inch die nu bij bol te koop zijn op paneeltype, beeldfrequentie, HDR, prijs per inch en reviews van kopers. Dit zijn de tien beste.",
-  "verdict": "De Hisense 85E7S PRO is de beste 85 inch tv voor de meeste huiskamers: Hi-QLED, native 144 Hz, Dolby Vision en HDR10+ voor rond de 1.300 euro. De Samsung UE85M71H is de beste prijs-kwaliteit met Mini LED voor ongeveer 1.200 euro. Wil je het sterkste contrast en maakt de prijs minder uit, dan is de TCL 85X11K met 14.400 dimzones de premium keuze. Met een krap budget kies je de LG 85NU850B6LA of de TCL 85T69C.",
+  "verdict": "De Hisense 85E7S PRO is de beste 85 inch tv voor de meeste huiskamers: Hi-QLED, native 144 Hz, Dolby Vision en HDR10+ voor rond de 1.300 euro. De Samsung UE85M71H is de beste prijs-kwaliteit met Mini LED voor ongeveer 1.200 euro. Wil je meer contrast en 144 Hz met Google TV, dan is de TCL 85Q7D Pro de premium keuze. De TCL 85X11K met 14.400 dimzones levert bol nu niet. Met een krap budget kies je de LG 85NU850B6LA of de TCL 85T69C.",
   "products": [
     {
       "brand": "Hisense",
@@ -167,10 +167,59 @@
     },
     {
       "brand": "TCL",
-      "name": "85X11K",
-      "price": 2737.0,
+      "name": "85Q7D Pro",
+      "price": 2299.0,
       "score": 9.0,
       "label": "Beste premium",
+      "reviews": "bol-score 3,7 van 5",
+      "oneliner": "SQD-Mini LED met 144 Hz, Google TV en beide HDR-formaten.",
+      "specs": {
+        "Paneel": "SQD-Mini LED, HVA 2.0 Pro",
+        "Beeldfrequentie": "144 Hz",
+        "Piekhelderheid": "tot 2.000 nits",
+        "HDR": "Dolby Vision, HDR10+, HLG",
+        "Smart-tv": "Google TV",
+        "Bouwjaar": "2026"
+      },
+      "pros": [
+        "Mini LED en native 144 Hz in één tv",
+        "Tot 2.000 nits voor fel HDR-beeld",
+        "Dolby Vision en HDR10+",
+        "Onkyo 2.1-geluid met aparte subwoofer"
+      ],
+      "cons": [
+        "Flink duurder dan de Hisense bovenaan",
+        "Minder dimzones dan de TCL 85X11K"
+      ],
+      "ideal": "Wie Mini LED, 144 Hz en Google TV in één tv van 85 inch wil.",
+      "text": "De TCL 85Q7D Pro combineert wat je bij de twee hoogste tv's in deze lijst moet kiezen. De Hisense op nummer 1 heeft 144 Hz maar geen Mini LED, de Samsung op nummer 2 heeft Mini LED maar stopt bij 120 Hz. De TCL heeft allebei. Het is de instap in de Super Quantum Dot Mini LED-lijn van TCL uit 2026. Kleine leds dimmen per zone achter een laag quantum dots, met een piekhelderheid tot 2.000 nits. Dat geeft feller HDR-beeld en dieper zwart dan een gewone led-tv. Hij heeft wel minder dimzones dan de dure TCL 85X11K.\n\nDolby Vision, HDR10+ en HLG worden alle drie ondersteund. Daarmee heeft hij een streepje voor op de Samsung, die geen Dolby Vision kent. Het paneel draait op 144 Hz met VRR voor consoles en een pc. Het geluid komt van Onkyo: een 2.1-systeem met een aparte subwoofer en Dolby Atmos. Google TV heeft alle grote apps en spraakbediening. Op bol geven de eerste kopers hem 5 van 5. Voor deze combinatie van Mini LED en 144 Hz betaal je wel een stuk meer dan voor de Hisense.",
+      "ean": "5901292531751",
+      "bol_title": "TCL 85Q7D Pro - 85 inch - 4K SQD-MiniLED - 2026 - Smart TV",
+      "url": "https://www.bol.com/nl/nl/p/tcl-85q7d-pro-85-inch-4k-qd-miniled-2026-smart-tv/9300000273452858/",
+      "image": "https://media.s-bol.com/3LlzR445GlxR/vQqYOR0/550x330.jpg",
+      "ph": {
+        "2026-12-25": 1799.0,
+        "2026-12-26": 1799.0,
+        "2026-12-27": 1799.0,
+        "2026-12-29": 2299.0,
+        "2026-12-30": 2299.0,
+        "2026-12-31": 2299.0
+      },
+      "low_price": 1799.0,
+      "ph_ean": "5901292531751",
+      "levering": "Op voorraad. Nu besteld, maandag 4 januari in huis",
+      "levering_check": "2026-12-31",
+      "rating": 3.7,
+      "synced": "2026-12-31",
+      "prev_price": 1799.0,
+      "prev_date": "2026-12-27"
+    },
+    {
+      "brand": "TCL",
+      "name": "85X11K",
+      "price": 2737.0,
+      "score": 8.9,
+      "label": null,
       "reviews": "",
       "oneliner": "QD-Mini LED-topmodel met 14.400 dimzones op 85 inch.",
       "specs": {
@@ -218,55 +267,6 @@
       "synced": "2026-12-31",
       "prev_price": 2738.0,
       "prev_date": "2026-12-20"
-    },
-    {
-      "brand": "TCL",
-      "name": "85Q7D Pro",
-      "price": 2299.0,
-      "score": 8.9,
-      "label": null,
-      "reviews": "bol-score 3,7 van 5",
-      "oneliner": "SQD-Mini LED met 144 Hz, Google TV en beide HDR-formaten.",
-      "specs": {
-        "Paneel": "SQD-Mini LED, HVA 2.0 Pro",
-        "Beeldfrequentie": "144 Hz",
-        "Piekhelderheid": "tot 2.000 nits",
-        "HDR": "Dolby Vision, HDR10+, HLG",
-        "Smart-tv": "Google TV",
-        "Bouwjaar": "2026"
-      },
-      "pros": [
-        "Mini LED en native 144 Hz in één tv",
-        "Tot 2.000 nits voor fel HDR-beeld",
-        "Dolby Vision en HDR10+",
-        "Onkyo 2.1-geluid met aparte subwoofer"
-      ],
-      "cons": [
-        "Flink duurder dan de Hisense bovenaan",
-        "Minder dimzones dan de TCL 85X11K"
-      ],
-      "ideal": "Wie Mini LED, 144 Hz en Google TV in één tv van 85 inch wil.",
-      "text": "De TCL 85Q7D Pro combineert wat je bij de twee hoogste tv's in deze lijst moet kiezen. De Hisense op nummer 1 heeft 144 Hz maar geen Mini LED, de Samsung op nummer 2 heeft Mini LED maar stopt bij 120 Hz. De TCL heeft allebei. Het is de instap in de Super Quantum Dot Mini LED-lijn van TCL uit 2026. Kleine leds dimmen per zone achter een laag quantum dots, met een piekhelderheid tot 2.000 nits. Dat geeft feller HDR-beeld en dieper zwart dan een gewone led-tv. Hij heeft wel minder dimzones dan de dure TCL 85X11K.\n\nDolby Vision, HDR10+ en HLG worden alle drie ondersteund. Daarmee heeft hij een streepje voor op de Samsung, die geen Dolby Vision kent. Het paneel draait op 144 Hz met VRR voor consoles en een pc. Het geluid komt van Onkyo: een 2.1-systeem met een aparte subwoofer en Dolby Atmos. Google TV heeft alle grote apps en spraakbediening. Op bol geven de eerste kopers hem 5 van 5. Voor deze combinatie van Mini LED en 144 Hz betaal je wel een stuk meer dan voor de Hisense.",
-      "ean": "5901292531751",
-      "bol_title": "TCL 85Q7D Pro - 85 inch - 4K SQD-MiniLED - 2026 - Smart TV",
-      "url": "https://www.bol.com/nl/nl/p/tcl-85q7d-pro-85-inch-4k-qd-miniled-2026-smart-tv/9300000273452858/",
-      "image": "https://media.s-bol.com/3LlzR445GlxR/vQqYOR0/550x330.jpg",
-      "ph": {
-        "2026-12-25": 1799.0,
-        "2026-12-26": 1799.0,
-        "2026-12-27": 1799.0,
-        "2026-12-29": 2299.0,
-        "2026-12-30": 2299.0,
-        "2026-12-31": 2299.0
-      },
-      "low_price": 1799.0,
-      "ph_ean": "5901292531751",
-      "levering": "Op voorraad. Nu besteld, maandag 4 januari in huis",
-      "levering_check": "2026-12-31",
-      "rating": 3.7,
-      "synced": "2026-12-31",
-      "prev_price": 1799.0,
-      "prev_date": "2026-12-27"
     },
     {
       "brand": "Sony",
