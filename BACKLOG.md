@@ -935,3 +935,9 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-hartslagmeter-borstband | sport | hartslagmeter borstband | De 10 beste hartslagmeters met borstband van 2026 | ❤️ (google_wacht)
 [x] beste-vogelvoederhuisje | wonen | vogelvoederhuisje | De 10 beste vogelvoederhuisjes van 2026 | 🐦 (google_wacht)
 [x] beste-labelprinter | computer | labelprinter | De 10 beste labelprinters van 2026 | 🏷️ (google_wacht)
+
+# ChatGPT-spoor 31 dec 2026: goede voornemens en slapen met bedrag in de titel
+[x] beste-smartwatch-onder-300-euro | telefoon | smartwatch | Beste smartwatch onder 300 euro 2026 | ⌚ (google_wacht)
+[x] beste-boxspring-120x200-onder-600-euro | slapen | boxspring 120x200 | Beste boxspring 120x200 onder 600 euro 2026 | 🛏️ (google_wacht)
+[x] beste-elektrisch-verstelbare-lattenbodem-onder-500-euro | slapen | elektrisch verstelbare lattenbodem | Beste elektrisch verstelbare lattenbodem onder 500 euro 2026 | 🛏️ (google_wacht)
+[x] beste-pull-up-station-onder-200-euro | sport | pull up station | Beste pull-up station onder 200 euro 2026 | 💪 (google_wacht)
