@@ -949,3 +949,9 @@ Elke avond kiest de verbeterronde 1 tot 3 verbeteringen op basis van Umami, Sear
 - Gedaan: leverbaar model uit de eigen lijst naar 1, oude nr. 1 op de vrijgekomen plek (geen verschuiving, nr.-verwijzingen blijven kloppen); verdict, FAQ 1, labels en nr.-teksten mee: airfryer-onder-150 (Ninja Dual Zone XXL -> Philips NA352/04, 119), gaming-pc (Scan Stage 4 -> AZZA Prime 7800X3D, 2.319; Scan nu nr. 3), oordopjes-slapen (Ozlo Sleepbuds 2 -> Ozlo Sleepbuds, 249; geen premiumlabel meer), opklapbed (MatrasDirect Vouwbed -> Vito 90x200, 399; MatrasDirect nr. 4), tekentablet (Wacom Intuos S -> Huion Inspiroy Dial Q620M, 108).
 - Idee voor later: oude nr. 1 terug zodra bol hem weer levert; gaming-pc nr. 3 en nr. 4 (Scan Stage 4/5) beide niet leverbaar; AZZA 7800X3D heeft nog geen bol-score.
 - Voor Nick: niets.
+
+## 2026-12-31 (voorraad plek 2-3)
+- Signalen: voorraadmeting 31 dec 00:48: 70 gidsen met onleverbaar product op plek 1 tot 3.
+- Gedaan: leverbaar model uit de eigen lijst naar de kapotte plek, oude model op de vrijgekomen plek (score en label horen bij de plek, nr.-verwijzingen mee omgenummerd); verdict en FAQ mee: mini-led-tv (2 Hisense 75U7Q, 3 Hisense 55U7S PRO), crosstrainer-onder-400 (2 Sportstech CX608), crosstrainer-onder-300 (2 VirtuFit CTR1.2i), nintendo-switch (2 Switch 2 Pokémon Legends Z-A), smartwatch-onder-200 (2 Garmin Vivoactive 5), gaming-pc (3 Fractal North, 4 MSI Pano), sporthorloge-onder-300 (2 Amazfit T-Rex 3, 3 Huawei GT 5 Pro i.p.v. Polar boven de grens), loopband-ouderen (2 Tunturi T35), dekbed-onder-150 (3 Homescapes 260x220), tv-onder-400 (2 CHiQ U50QST).
+- Idee voor later: kerstboomgidsen, crosstrainer-onder-400 nr. 4 (Trex), airfryer-onder-150 en tekentablet nr. 2 (oude nr. 1) nog onleverbaar.
+- Voor Nick: niets.
