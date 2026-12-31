@@ -29,7 +29,7 @@
     {
       "brand": "Triumph Tree",
       "name": "Forest Frosted 185 cm",
-      "price": 129.95,
+      "price": 118.99,
       "score": 9.2,
       "label": "Beste keuze",
       "reviews": "bol-score 4,8 van 5",
@@ -89,16 +89,18 @@
         "2026-12-24": 134.95,
         "2026-12-25": 129.95,
         "2026-12-26": 129.95,
-        "2026-12-27": 129.95
+        "2026-12-27": 129.95,
+        "2026-12-30": 129.95,
+        "2026-12-31": 118.99
       },
-      "low_price": 129.95,
+      "low_price": 118.99,
       "ph_ean": "0756770520339",
       "rating": 4.8,
-      "synced": "2026-12-30",
-      "prev_price": 134.95,
-      "prev_date": "2026-12-24",
-      "levering": "",
-      "levering_check": "2026-12-30"
+      "synced": "2026-12-31",
+      "prev_price": 129.95,
+      "prev_date": "2026-12-30",
+      "levering": "Uiterlijk 8 januari in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Everlands",
@@ -165,16 +167,17 @@
         "2026-12-26": 179.99,
         "2026-12-27": 179.99,
         "2026-12-29": 169.0,
-        "2026-12-30": 169.0
+        "2026-12-30": 169.0,
+        "2026-12-31": 169.0
       },
       "low_price": 139.99,
       "ph_ean": "8720093398526",
       "rating": 4.3,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 179.99,
       "prev_date": "2026-12-27",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Voor 15:00 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Black Box Trees",
@@ -221,14 +224,15 @@
         "2026-12-26": 249.95,
         "2026-12-27": 249.95,
         "2026-12-29": 249.95,
-        "2026-12-30": 249.95
+        "2026-12-30": 249.95,
+        "2026-12-31": 249.95
       },
       "low_price": 249.95,
       "ph_ean": "8718861808650",
-      "levering": "Uiterlijk 4 januari in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Uiterlijk 5 januari in huis",
+      "levering_check": "2026-12-31",
       "rating": 5.0,
-      "synced": "2026-12-30"
+      "synced": "2026-12-31"
     },
     {
       "brand": "Meisterhome",
@@ -295,16 +299,17 @@
         "2026-12-26": 38.99,
         "2026-12-27": 39.99,
         "2026-12-29": 39.99,
-        "2026-12-30": 39.99
+        "2026-12-30": 39.99,
+        "2026-12-31": 39.99
       },
       "low_price": 38.99,
       "ph_ean": "5061001243266",
       "rating": 4.4,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 38.99,
       "prev_date": "2026-12-26",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Premfy",
@@ -371,16 +376,17 @@
         "2026-12-26": 149.99,
         "2026-12-27": 149.99,
         "2026-12-29": 149.99,
-        "2026-12-30": 149.99
+        "2026-12-30": 149.99,
+        "2026-12-31": 149.99
       },
       "low_price": 149.99,
       "ph_ean": "8720387377145",
       "rating": 4.6,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 169.99,
       "prev_date": "2026-12-03",
-      "levering": "Op voorraad. Voor 17:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-30"
+      "levering": "6 dagen",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Black Box Trees",
@@ -426,21 +432,22 @@
         "2026-12-26": 39.95,
         "2026-12-27": 39.95,
         "2026-12-29": 39.95,
-        "2026-12-30": 36.0
+        "2026-12-30": 36.0,
+        "2026-12-31": 36.0
       },
       "low_price": 36.0,
       "ph_ean": "8720983042812",
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.4,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 39.95,
       "prev_date": "2026-12-29"
     },
     {
       "brand": "Black Box Trees",
       "name": "Harma Slim 185 cm",
-      "price": 45.95,
+      "price": 44.8,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -502,16 +509,17 @@
         "2026-12-26": 50.65,
         "2026-12-27": 45.95,
         "2026-12-29": 45.95,
-        "2026-12-30": 45.95
+        "2026-12-30": 45.95,
+        "2026-12-31": 44.8
       },
-      "low_price": 45.95,
+      "low_price": 44.8,
       "ph_ean": "8720983084713",
       "rating": 4.3,
-      "synced": "2026-12-30",
-      "prev_price": 50.65,
-      "prev_date": "2026-12-26",
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-30"
+      "synced": "2026-12-31",
+      "prev_price": 45.95,
+      "prev_date": "2026-12-30",
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "KJ Kunstkerstbomen",
@@ -578,13 +586,14 @@
         "2026-12-26": 179.0,
         "2026-12-27": 179.0,
         "2026-12-29": 179.0,
-        "2026-12-30": 179.0
+        "2026-12-30": 179.0,
+        "2026-12-31": 179.0
       },
       "low_price": 139.0,
       "ph_ean": "8721632740141",
-      "synced": "2026-12-30",
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-30",
+      "synced": "2026-12-31",
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2026-12-31",
       "rating": 5.0,
       "prev_price": 139.0,
       "prev_date": "2026-12-19"
@@ -654,16 +663,17 @@
         "2026-12-26": 69.77,
         "2026-12-27": 74.99,
         "2026-12-29": 74.99,
-        "2026-12-30": 74.99
+        "2026-12-30": 74.99,
+        "2026-12-31": 74.99
       },
       "low_price": 65.77,
       "ph_ean": "0672669048770",
       "rating": 5.0,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 69.77,
       "prev_date": "2026-12-26",
-      "levering": "Uiterlijk 11 januari in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Uiterlijk 12 januari in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Everlands",
@@ -730,14 +740,15 @@
         "2026-12-26": 41.79,
         "2026-12-27": 43.99,
         "2026-12-29": 43.99,
-        "2026-12-30": 43.99
+        "2026-12-30": 43.99,
+        "2026-12-31": 43.99
       },
       "low_price": 41.79,
       "ph_ean": "8718533661385",
       "rating": 4.6,
-      "synced": "2026-12-30",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
+      "synced": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-31",
       "prev_price": 41.79,
       "prev_date": "2026-12-26"
     }

@@ -107,13 +107,13 @@
         "2026-12-25": 43.96
       },
       "low_price": 34.1,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 43.55,
       "prev_date": "2026-12-24",
       "ph_ean": "8719134201727",
       "rating": 5.0,
       "levering": "",
-      "levering_check": "2026-12-30"
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "999 Games",
@@ -202,16 +202,17 @@
         "2026-12-26": 39.78,
         "2026-12-27": 33.74,
         "2026-12-29": 38.24,
-        "2026-12-30": 38.24
+        "2026-12-30": 38.24,
+        "2026-12-31": 38.24
       },
       "low_price": 28.49,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "ph_ean": "8717249196235",
       "prev_price": 33.74,
       "prev_date": "2026-12-27",
       "rating": 4.7,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "LEGO",
@@ -300,16 +301,17 @@
         "2026-12-26": 35.99,
         "2026-12-27": 49.99,
         "2026-12-29": 49.99,
-        "2026-12-30": 49.99
+        "2026-12-30": 49.99,
+        "2026-12-31": 49.99
       },
       "low_price": 35.99,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "ph_ean": "5702017747682",
       "prev_price": 35.99,
       "prev_date": "2026-12-26",
       "rating": 4.9,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Sony",
@@ -356,13 +358,14 @@
         "2026-12-26": 35.0,
         "2026-12-27": 35.0,
         "2026-12-29": 35.0,
-        "2026-12-30": 35.0
+        "2026-12-30": 35.0,
+        "2026-12-31": 35.0
       },
       "low_price": 35.0,
       "ph_ean": "4548736146129",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
-      "synced": "2026-12-30",
+      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31",
+      "synced": "2026-12-31",
       "rating": 4.2
     },
     {
@@ -452,16 +455,17 @@
         "2026-12-26": 34.9,
         "2026-12-27": 34.9,
         "2026-12-29": 34.9,
-        "2026-12-30": 34.9
+        "2026-12-30": 34.9,
+        "2026-12-31": 34.9
       },
       "low_price": 26.89,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 32.22,
       "prev_date": "2026-12-18",
       "ph_ean": "5038581129372",
       "rating": 4.5,
-      "levering": "Op voorraad. Voor 16:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Uiterlijk 5 januari in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Beurer",
@@ -550,21 +554,22 @@
         "2026-12-26": 41.99,
         "2026-12-27": 41.99,
         "2026-12-29": 41.99,
-        "2026-12-30": 41.99
+        "2026-12-30": 41.99,
+        "2026-12-31": 41.99
       },
       "low_price": 38.8,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 44.99,
       "prev_date": "2026-12-24",
       "ph_ean": "4211125275013",
       "rating": 4.5,
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Philips",
       "name": "OneBlade 360 Face QP2724/23",
-      "price": 33.3,
+      "price": 33.65,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -648,16 +653,17 @@
         "2026-12-26": 33.95,
         "2026-12-27": 32.95,
         "2026-12-29": 35.95,
-        "2026-12-30": 33.3
+        "2026-12-30": 33.3,
+        "2026-12-31": 33.65
       },
       "low_price": 30.99,
-      "synced": "2026-12-30",
-      "prev_price": 35.95,
-      "prev_date": "2026-12-29",
+      "synced": "2026-12-31",
+      "prev_price": 33.3,
+      "prev_date": "2026-12-30",
       "ph_ean": "8720689029094",
       "rating": 4.7,
       "levering": "7 dagen",
-      "levering_check": "2026-12-30"
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Tristar",
@@ -746,16 +752,17 @@
         "2026-12-26": 37.99,
         "2026-12-27": 37.99,
         "2026-12-29": 37.99,
-        "2026-12-30": 30.99
+        "2026-12-30": 30.99,
+        "2026-12-31": 30.99
       },
       "low_price": 26.99,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 37.99,
       "prev_date": "2026-12-29",
       "ph_ean": "8712836973251",
       "rating": 4.0,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Jan van Haasteren",
@@ -844,16 +851,17 @@
         "2026-12-26": 21.84,
         "2026-12-27": 25.0,
         "2026-12-29": 18.99,
-        "2026-12-30": 18.99
+        "2026-12-30": 18.99,
+        "2026-12-31": 18.99
       },
       "low_price": 15.95,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 25.0,
       "prev_date": "2026-12-27",
       "ph_ean": "8710126130070",
       "rating": 4.8,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Bialetti",
@@ -942,16 +950,17 @@
         "2026-12-26": 30.95,
         "2026-12-27": 30.95,
         "2026-12-29": 30.95,
-        "2026-12-30": 28.69
+        "2026-12-30": 28.69,
+        "2026-12-31": 28.69
       },
       "low_price": 28.63,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 30.95,
       "prev_date": "2026-12-29",
       "ph_ean": "8006363011631",
       "rating": 4.4,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-31"
     }
   ],
   "guide": [

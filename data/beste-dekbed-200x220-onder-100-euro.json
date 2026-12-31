@@ -28,7 +28,7 @@
     {
       "brand": "Snoozing",
       "name": "Swiss Dreams 4-Seizoenen Dekbed 200x220",
-      "price": 89.95,
+      "price": 75.0,
       "score": 9.1,
       "label": "Beste keuze",
       "reviews": "bol-score 4,8 van 5",
@@ -60,14 +60,17 @@
         "2026-12-26": 89.95,
         "2026-12-27": 89.95,
         "2026-12-29": 89.95,
-        "2026-12-30": 89.95
+        "2026-12-30": 89.95,
+        "2026-12-31": 75.0
       },
-      "low_price": 89.95,
+      "low_price": 75.0,
       "ph_ean": "8718801105436",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.8,
-      "synced": "2026-12-30"
+      "synced": "2026-12-31",
+      "prev_price": 89.95,
+      "prev_date": "2026-12-30"
     },
     {
       "brand": "Sleeptime",
@@ -104,14 +107,15 @@
         "2026-12-26": 59.45,
         "2026-12-27": 59.45,
         "2026-12-29": 59.45,
-        "2026-12-30": 59.45
+        "2026-12-30": 59.45,
+        "2026-12-31": 59.45
       },
       "low_price": 59.45,
       "ph_ean": "8717703802238",
-      "levering": "Uiterlijk 12 januari in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Uiterlijk 13 januari in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.5,
-      "synced": "2026-12-30"
+      "synced": "2026-12-31"
     },
     {
       "brand": "Slaapspeciaal",
@@ -149,14 +153,15 @@
         "2026-12-26": 97.49,
         "2026-12-27": 179.0,
         "2026-12-29": 179.0,
-        "2026-12-30": 94.99
+        "2026-12-30": 94.99,
+        "2026-12-31": 94.99
       },
       "low_price": 94.99,
       "ph_ean": "8720986801768",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.6,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 179.0,
       "prev_date": "2026-12-29"
     },
@@ -195,19 +200,20 @@
         "2026-12-26": 94.95,
         "2026-12-27": 94.95,
         "2026-12-29": 94.95,
-        "2026-12-30": 94.95
+        "2026-12-30": 94.95,
+        "2026-12-31": 94.95
       },
       "low_price": 94.95,
       "ph_ean": "8721067000827",
-      "levering": "Uiterlijk 4 januari in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Uiterlijk 5 januari in huis",
+      "levering_check": "2026-12-31",
       "rating": 5.0,
-      "synced": "2026-12-30"
+      "synced": "2026-12-31"
     },
     {
       "brand": "Snoozing",
       "name": "Salzburg Synthetisch Dekbed 200x220",
-      "price": 79.95,
+      "price": 65.0,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -239,14 +245,17 @@
         "2026-12-26": 79.95,
         "2026-12-27": 79.95,
         "2026-12-29": 79.95,
-        "2026-12-30": 79.95
+        "2026-12-30": 79.95,
+        "2026-12-31": 65.0
       },
-      "low_price": 79.95,
+      "low_price": 65.0,
       "ph_ean": "8718801100288",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.6,
-      "synced": "2026-12-30"
+      "synced": "2026-12-31",
+      "prev_price": 79.95,
+      "prev_date": "2026-12-30"
     },
     {
       "brand": "Texel",
@@ -283,14 +292,15 @@
         "2026-12-26": 75.95,
         "2026-12-27": 75.95,
         "2026-12-29": 75.95,
-        "2026-12-30": 75.95
+        "2026-12-30": 75.95,
+        "2026-12-31": 75.95
       },
       "low_price": 75.95,
       "ph_ean": "8438476400819",
-      "levering": "Op voorraad. Voor 17:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.6,
-      "synced": "2026-12-30"
+      "synced": "2026-12-31"
     },
     {
       "brand": "Slaap Vaak",
@@ -327,14 +337,15 @@
         "2026-12-26": 72.72,
         "2026-12-27": 72.72,
         "2026-12-29": 72.72,
-        "2026-12-30": 72.72
+        "2026-12-30": 72.72,
+        "2026-12-31": 72.72
       },
       "low_price": 72.72,
       "ph_ean": "7434043473430",
-      "levering": "Uiterlijk 4 januari in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Uiterlijk 5 januari in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.6,
-      "synced": "2026-12-30"
+      "synced": "2026-12-31"
     },
     {
       "brand": "Slaapspeciaal",
@@ -371,21 +382,22 @@
         "2026-12-26": 54.95,
         "2026-12-27": 54.95,
         "2026-12-29": 54.95,
-        "2026-12-30": 49.46
+        "2026-12-30": 49.46,
+        "2026-12-31": 49.46
       },
       "low_price": 49.46,
       "ph_ean": "8719425800882",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.7,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 54.95,
       "prev_date": "2026-12-29"
     },
     {
       "brand": "Sleep Comfy",
       "name": "Thermo Balance 4-Seizoenen Dekbed 200x220",
-      "price": 44.96,
+      "price": 43.84,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -417,14 +429,17 @@
         "2026-12-26": 44.96,
         "2026-12-27": 44.96,
         "2026-12-29": 44.96,
-        "2026-12-30": 44.96
+        "2026-12-30": 44.96,
+        "2026-12-31": 43.84
       },
-      "low_price": 44.96,
+      "low_price": 43.84,
       "ph_ean": "8720813990184",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-30",
+      "levering": "6 dagen",
+      "levering_check": "2026-12-31",
       "rating": 4.5,
-      "synced": "2026-12-30"
+      "synced": "2026-12-31",
+      "prev_price": 44.96,
+      "prev_date": "2026-12-30"
     },
     {
       "brand": "Princess",
@@ -462,14 +477,15 @@
         "2026-12-26": 34.95,
         "2026-12-27": 34.95,
         "2026-12-29": 34.95,
-        "2026-12-30": 34.95
+        "2026-12-30": 34.95,
+        "2026-12-31": 34.95
       },
       "low_price": 34.95,
       "ph_ean": "8721122462317",
-      "levering": "Op voorraad. Voor 17:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.7,
-      "synced": "2026-12-30"
+      "synced": "2026-12-31"
     }
   ],
   "guide": [

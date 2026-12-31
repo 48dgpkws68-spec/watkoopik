@@ -95,15 +95,16 @@
         "2026-12-26": 39.95,
         "2026-12-27": 39.95,
         "2026-12-29": 39.95,
-        "2026-12-30": 39.95
+        "2026-12-30": 39.95,
+        "2026-12-31": 39.95
       },
       "low_price": 39.95,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "rating": 4.7,
       "prev_price": 44.95,
       "prev_date": "2026-12-02",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Komfortec",
@@ -111,7 +112,7 @@
       "price": 21.99,
       "score": 9.1,
       "label": "Beste prijs-kwaliteit",
-      "reviews": "bol-score 4,6 van 5",
+      "reviews": "bol-score 4,7 van 5",
       "oneliner": "Zachte fleece plaid met kasjmiergevoel en uitstekende beoordelingen.",
       "specs": {
         "Materiaal": "Microfleece",
@@ -137,14 +138,15 @@
       "url": "https://www.bol.com/nl/nl/p/komfortec-fleece-deken-met-kasjmier-gevoel-plaid-150x200-cm-super-zacht-grijs/9300000161641969/",
       "image": "https://media.s-bol.com/J31nPE70yXWJ/K8AmwqG/550x550.jpg",
       "ph": {
-        "2026-12-30": 21.99
+        "2026-12-30": 21.99,
+        "2026-12-31": 21.99
       },
       "low_price": 21.99,
       "ph_ean": "4255684900269",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-30",
-      "rating": 4.6,
-      "synced": "2026-12-30"
+      "levering": "Op voorraad. Voor 15:00 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-31",
+      "rating": 4.7,
+      "synced": "2026-12-31"
     },
     {
       "brand": "Van Buren",
@@ -177,7 +179,6 @@
       "url": "https://www.bol.com/nl/nl/p/van-buren-alpaca-wollen-plaid-licht-groen-deken-van-alpaca-wol-200x150cm/9300000185047512/",
       "image": "https://media.s-bol.com/6EKQ0vvQvVRV/58OAvBZ/550x699.jpg",
       "ph": {
-        "2026-10-31": 129.95,
         "2026-11-01": 129.95,
         "2026-11-02": 129.95,
         "2026-11-03": 129.95,
@@ -234,16 +235,17 @@
         "2026-12-26": 129.95,
         "2026-12-27": 129.95,
         "2026-12-29": 129.95,
-        "2026-12-30": 129.95
+        "2026-12-30": 129.95,
+        "2026-12-31": 129.95
       },
       "low_price": 128.0,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 128.0,
       "prev_date": "2026-11-19",
       "ph_ean": "8720981900114",
       "rating": 4.8,
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Tiseco",
@@ -336,13 +338,13 @@
         "2026-12-30": 69.95
       },
       "low_price": 64.7,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "ph_ean": "5413255189973",
       "prev_price": 64.7,
       "prev_date": "2026-12-06",
       "rating": 5.0,
-      "levering": "Uiterlijk 4 januari in huis",
-      "levering_check": "2026-12-30"
+      "levering": "",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Nice Dreams",
@@ -383,14 +385,15 @@
         "2026-12-26": 29.99,
         "2026-12-27": 34.95,
         "2026-12-29": 34.95,
-        "2026-12-30": 29.24
+        "2026-12-30": 29.24,
+        "2026-12-31": 29.24
       },
       "low_price": 29.24,
       "ph_ean": "8719425809595",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.7,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 34.95,
       "prev_date": "2026-12-29"
     },
@@ -479,14 +482,15 @@
         "2026-12-26": 68.95,
         "2026-12-27": 68.95,
         "2026-12-29": 68.95,
-        "2026-12-30": 68.95
+        "2026-12-30": 68.95,
+        "2026-12-31": 68.95
       },
       "low_price": 68.95,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "ph_ean": "8720849141291",
       "rating": 4.8,
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2026-12-31",
       "prev_price": 71.0,
       "prev_date": "2026-12-18"
     },
@@ -520,7 +524,6 @@
       "url": "https://www.bol.com/nl/nl/p/senza-recycled-cotton-plaid-visgraat-zwart/9300000139583869/",
       "image": "https://media.s-bol.com/xy5j59Yovzzq/q9rlr7/550x554.jpg",
       "ph": {
-        "2026-10-31": 19.99,
         "2026-11-01": 19.99,
         "2026-11-02": 19.99,
         "2026-11-03": 19.99,
@@ -577,14 +580,15 @@
         "2026-12-26": 19.99,
         "2026-12-27": 19.99,
         "2026-12-29": 19.99,
-        "2026-12-30": 19.99
+        "2026-12-30": 19.99,
+        "2026-12-31": 19.99
       },
       "low_price": 19.99,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "ph_ean": "8720574003376",
       "rating": 4.9,
-      "levering": "Uiterlijk 7 januari in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Uiterlijk 8 januari in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Lantara",
@@ -648,13 +652,14 @@
         "2026-12-26": 65.0,
         "2026-12-27": 65.0,
         "2026-12-29": 65.0,
-        "2026-12-30": 65.0
+        "2026-12-30": 65.0,
+        "2026-12-31": 65.0
       },
       "low_price": 65.0,
       "ph_ean": "8719075703045",
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "levering": "6 dagen",
-      "levering_check": "2026-12-30"
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "HOOMstyle",
@@ -686,7 +691,6 @@
       "url": "https://www.bol.com/nl/nl/p/hoomstyle-lotus-plaid-superzacht-fleece-deken-teddy-dubbeldik-130-x-170-cm-taupe-warm-grijs/9300000129450983/",
       "image": "https://media.s-bol.com/JM2pxVP0E95J/YE95zEW/550x357.jpg",
       "ph": {
-        "2026-10-31": 22.8,
         "2026-11-01": 22.8,
         "2026-11-02": 27.5,
         "2026-11-03": 27.5,
@@ -743,16 +747,17 @@
         "2026-12-26": 22.85,
         "2026-12-27": 27.5,
         "2026-12-29": 27.5,
-        "2026-12-30": 22.9
+        "2026-12-30": 22.9,
+        "2026-12-31": 22.9
       },
       "low_price": 22.8,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 27.5,
       "prev_date": "2026-12-29",
       "ph_ean": "8719743079595",
       "rating": 4.9,
-      "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Voor 12:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Dutch Decor",
@@ -819,14 +824,15 @@
         "2026-12-26": 16.99,
         "2026-12-27": 19.99,
         "2026-12-29": 19.99,
-        "2026-12-30": 19.99
+        "2026-12-30": 19.99,
+        "2026-12-31": 19.99
       },
       "low_price": 16.99,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 16.99,
       "prev_date": "2026-12-26",
       "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-30"
+      "levering_check": "2026-12-31"
     }
   ],
   "guide": [

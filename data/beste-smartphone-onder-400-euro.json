@@ -59,13 +59,14 @@
       "image": "https://media.s-bol.com/mp891oLVZlkr/zpJmpqm/392x840.jpg",
       "ph": {
         "2026-12-29": 399.0,
-        "2026-12-30": 399.0
+        "2026-12-30": 399.0,
+        "2026-12-31": 399.0
       },
       "low_price": 399.0,
       "ph_ean": "0840353922327",
-      "levering": "Op voorraad. Voor 17:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-30",
-      "synced": "2026-12-30"
+      "levering": "Op voorraad. Voor 17:00 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-31",
+      "synced": "2026-12-31"
     },
     {
       "brand": "Samsung",
@@ -108,13 +109,14 @@
         "2026-12-26": 329.0,
         "2026-12-27": 329.0,
         "2026-12-29": 320.78,
-        "2026-12-30": 389.95
+        "2026-12-30": 389.95,
+        "2026-12-31": 389.95
       },
       "low_price": 320.78,
-      "levering": "Uiterlijk 12 januari in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Uiterlijk 13 januari in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.5,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 329.0,
       "prev_date": "2026-12-27",
       "url": "https://www.bol.com/nl/nl/p/samsung-galaxy-a36-17-cm-dual-sim-android-15-5g-usb-type-c-8-gb-256-gb-5000-mah-lavendel/9300000226905319/",
@@ -185,21 +187,22 @@
         "2026-12-26": 379.0,
         "2026-12-27": 379.0,
         "2026-12-29": 379.0,
-        "2026-12-30": 379.0
+        "2026-12-30": 379.0,
+        "2026-12-31": 379.0
       },
       "low_price": 349.0,
       "ph_ean": "0840493621722",
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 369.0,
       "prev_date": "2026-12-19",
-      "levering": "Op voorraad. Voor 21:30 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 16:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31",
       "label": "Beste premium"
     },
     {
       "brand": "Nothing",
       "name": "Phone (3a) Lite 8/256GB zwart",
-      "price": 289.0,
+      "price": 299.0,
       "score": 8.7,
       "label": null,
       "oneliner": "AMOLED-scherm, 256 GB en Nothing OS voor 289 euro.",
@@ -235,13 +238,16 @@
         "2026-12-26": 289.0,
         "2026-12-27": 289.0,
         "2026-12-29": 289.0,
-        "2026-12-30": 289.0
+        "2026-12-30": 289.0,
+        "2026-12-31": 299.0
       },
       "low_price": 289.0,
       "ph_ean": "6974434227040",
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
-      "synced": "2026-12-30"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31",
+      "synced": "2026-12-31",
+      "prev_price": 289.0,
+      "prev_date": "2026-12-30"
     },
     {
       "brand": "Motorola",
@@ -285,14 +291,15 @@
         "2026-12-26": 319.99,
         "2026-12-27": 319.99,
         "2026-12-29": 331.82,
-        "2026-12-30": 331.82
+        "2026-12-30": 331.82,
+        "2026-12-31": 331.82
       },
       "low_price": 289.0,
       "ph_ean": "0840023295881",
-      "levering": "Uiterlijk 7 januari in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Uiterlijk 8 januari in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.4,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 319.99,
       "prev_date": "2026-12-27"
     },
@@ -340,9 +347,9 @@
       "low_price": 379.0,
       "ph_ean": "6939093016350",
       "levering": "",
-      "levering_check": "2026-12-30",
+      "levering_check": "2026-12-31",
       "rating": 5.0,
-      "synced": "2026-12-30"
+      "synced": "2026-12-31"
     },
     {
       "brand": "Samsung",
@@ -410,15 +417,16 @@
         "2026-12-26": 334.98,
         "2026-12-27": 331.49,
         "2026-12-29": 349.99,
-        "2026-12-30": 378.99
+        "2026-12-30": 378.99,
+        "2026-12-31": 378.99
       },
       "low_price": 331.49,
       "ph_ean": "8806095982885",
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 349.99,
       "prev_date": "2026-12-29",
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "OnePlus",
@@ -486,20 +494,21 @@
         "2026-12-26": 389.0,
         "2026-12-27": 389.0,
         "2026-12-29": 389.0,
-        "2026-12-30": 369.0
+        "2026-12-30": 369.0,
+        "2026-12-31": 369.0
       },
       "low_price": 369.0,
       "ph_ean": "6921815631972",
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 389.0,
       "prev_date": "2026-12-29",
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Xiaomi",
       "name": "Redmi Note 17 Pro Max 5G 8/256GB",
-      "price": 345.0,
+      "price": 355.0,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -561,16 +570,17 @@
         "2026-12-26": 340.0,
         "2026-12-27": 340.0,
         "2026-12-29": 345.0,
-        "2026-12-30": 345.0
+        "2026-12-30": 345.0,
+        "2026-12-31": 355.0
       },
       "low_price": 312.0,
       "ph_ean": "6939093012178",
-      "synced": "2026-12-30",
-      "prev_price": 340.0,
-      "prev_date": "2026-12-27",
+      "synced": "2026-12-31",
+      "prev_price": 345.0,
+      "prev_date": "2026-12-30",
       "rating": 5.0,
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "POCO",
@@ -617,9 +627,9 @@
       "low_price": 339.0,
       "ph_ean": "6932554481018",
       "levering": "",
-      "levering_check": "2026-12-30",
+      "levering_check": "2026-12-31",
       "rating": 4.9,
-      "synced": "2026-12-30"
+      "synced": "2026-12-31"
     }
   ],
   "guide": [

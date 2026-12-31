@@ -91,14 +91,15 @@
         "2026-12-26": 209.0,
         "2026-12-27": 209.0,
         "2026-12-29": 209.0,
-        "2026-12-30": 159.0
+        "2026-12-30": 159.0,
+        "2026-12-31": 159.0
       },
       "low_price": 159.0,
       "ph_ean": "8720256479413",
       "rating": 4.7,
-      "synced": "2026-12-30",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
+      "synced": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31",
       "prev_price": 209.0,
       "prev_date": "2026-12-29"
     },
@@ -134,14 +135,15 @@
       "url": "https://www.bol.com/nl/nl/p/ducky-dons-capella-4-seizoenen-dekbed-200x220/9200000040050291/",
       "image": "https://media.s-bol.com/7W0vOLZ4mg4B/JqjDZBo/550x314.jpg",
       "ph": {
-        "2026-12-30": 175.0
+        "2026-12-30": 175.0,
+        "2026-12-31": 175.0
       },
       "low_price": 175.0,
       "ph_ean": "8718719724736",
-      "levering": "Op voorraad. Voor 19:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 19:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.5,
-      "synced": "2026-12-30"
+      "synced": "2026-12-31"
     },
     {
       "brand": "Ducky Dons",
@@ -196,21 +198,22 @@
         "2026-12-26": 255.95,
         "2026-12-27": 255.95,
         "2026-12-29": 255.95,
-        "2026-12-30": 255.95
+        "2026-12-30": 255.95,
+        "2026-12-31": 255.95
       },
       "low_price": 255.95,
       "ph_ean": "8718719723142",
       "rating": 4.8,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 279.0,
       "prev_date": "2026-12-08",
-      "levering": "Uiterlijk 12 januari in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Uiterlijk 13 januari in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Castella",
       "name": "Sirius 4-Seizoenen Dekbed 90% Eendendons 200x220",
-      "price": 289.0,
+      "price": 274.55,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -261,16 +264,17 @@
         "2026-12-26": 289.0,
         "2026-12-27": 289.0,
         "2026-12-29": 289.0,
-        "2026-12-30": 289.0
+        "2026-12-30": 289.0,
+        "2026-12-31": 274.55
       },
-      "low_price": 279.0,
+      "low_price": 274.55,
       "ph_ean": "8720701885332",
       "rating": 4.7,
-      "synced": "2026-12-30",
-      "prev_price": 299.0,
-      "prev_date": "2026-12-19",
-      "levering": "Op voorraad. Voor 17:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-30"
+      "synced": "2026-12-31",
+      "prev_price": 289.0,
+      "prev_date": "2026-12-30",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Slaapspeciaal",
@@ -328,16 +332,17 @@
         "2026-12-26": 97.49,
         "2026-12-27": 179.0,
         "2026-12-29": 179.0,
-        "2026-12-30": 94.99
+        "2026-12-30": 94.99,
+        "2026-12-31": 94.99
       },
       "low_price": 94.99,
       "ph_ean": "8720986801768",
       "rating": 4.6,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 179.0,
       "prev_date": "2026-12-29",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Swedish Sky",
@@ -395,14 +400,15 @@
         "2026-12-26": 129.0,
         "2026-12-27": 129.0,
         "2026-12-29": 129.0,
-        "2026-12-30": 99.95
+        "2026-12-30": 99.95,
+        "2026-12-31": 99.95
       },
       "low_price": 99.95,
       "ph_ean": "6017420621696",
       "rating": 4.7,
-      "synced": "2026-12-30",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
+      "synced": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31",
       "prev_price": 129.0,
       "prev_date": "2026-12-29"
     },
@@ -462,14 +468,15 @@
         "2026-12-26": 139.0,
         "2026-12-27": 139.0,
         "2026-12-29": 139.0,
-        "2026-12-30": 109.0
+        "2026-12-30": 109.0,
+        "2026-12-31": 109.0
       },
       "low_price": 109.0,
       "ph_ean": "8720256479499",
       "rating": 4.7,
-      "synced": "2026-12-30",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
+      "synced": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31",
       "prev_price": 139.0,
       "prev_date": "2026-12-29"
     },
@@ -529,16 +536,17 @@
         "2026-12-26": 54.95,
         "2026-12-27": 54.95,
         "2026-12-29": 54.95,
-        "2026-12-30": 49.46
+        "2026-12-30": 49.46,
+        "2026-12-31": 49.46
       },
       "low_price": 48.22,
       "ph_ean": "8719425800882",
       "rating": 4.7,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 54.95,
       "prev_date": "2026-12-29",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Ultra Soft",
@@ -567,7 +575,7 @@
       "ideal": "Wie een 4-seizoenen dekbed van 200x220 zoekt voor zo weinig mogelijk geld.",
       "text": "Het Ultra Soft Princessdekbed is een synthetisch 4-seizoenen dekbed met twee delen. Voor 59,95 euro is het een van de goedkoopste manieren om een dekbed van 200x220 te krijgen dat je per seizoen kunt aanpassen. Het zomerdeel is dun, het winterdeel dikker. Samen gebruik je ze in de koudste maanden. De tijk is van zachte microvezel, wat prettig aanvoelt maar minder ademt dan katoen.\n\nHet dekbed is wasbaar en anti-allergisch, dus ook geschikt voor een logeerbed of een slaapkamer van een tiener. Kopers bij bol zijn tevreden over de zachtheid en de prijs. Het belangrijkste minpunt is de levensduur. Goedkope synthetische vulling verliest na een paar jaar wassen een deel van zijn volume. Reken op drie tot vier jaar intensief gebruik. Wil je langer met je dekbed doen, kijk dan naar de Swedish Sky met holle vezel of naar een wollen dekbed.",
       "ean": "7434016622612",
-      "bol_title": "Ultra Soft 4-seizoenen Princessdekbed -Tweepersoons-XL-200x220 cm- Anti Allergie-Wasbaar -Wit",
+      "bol_title": "Ultra Soft 4-seizoenen Princessdekbed - TweepersoonsXL -200x220 cm - Anti Allergie - Wasbaar - Wit",
       "url": "https://www.bol.com/nl/nl/p/ultra-soft-4-seizoenen-princessdekbed-tweepersoons-xl-200x220-cm-anti-allergie-wasbaar-wit/9200000082747643/",
       "image": "https://media.s-bol.com/7vkpELWwm5Q/550x364.jpg",
       "ph": {
@@ -596,14 +604,15 @@
         "2026-12-26": 59.95,
         "2026-12-27": 59.95,
         "2026-12-29": 59.95,
-        "2026-12-30": 59.95
+        "2026-12-30": 59.95,
+        "2026-12-31": 59.95
       },
       "low_price": 59.95,
       "ph_ean": "7434016622612",
       "rating": 4.5,
-      "synced": "2026-12-30",
-      "levering": "Op voorraad. Voor 17:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-30"
+      "synced": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Sleeptime",
@@ -661,14 +670,15 @@
         "2026-12-26": 59.45,
         "2026-12-27": 59.45,
         "2026-12-29": 59.45,
-        "2026-12-30": 59.45
+        "2026-12-30": 59.45,
+        "2026-12-31": 59.45
       },
       "low_price": 53.95,
       "ph_ean": "8717703802238",
       "rating": 4.5,
-      "synced": "2026-12-30",
-      "levering": "Uiterlijk 12 januari in huis",
-      "levering_check": "2026-12-30",
+      "synced": "2026-12-31",
+      "levering": "Uiterlijk 13 januari in huis",
+      "levering_check": "2026-12-31",
       "prev_price": 53.95,
       "prev_date": "2026-12-24"
     }

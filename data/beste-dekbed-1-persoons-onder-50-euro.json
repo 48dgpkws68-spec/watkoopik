@@ -64,14 +64,15 @@
       "ph": {
         "2026-12-27": 46.99,
         "2026-12-29": 49.95,
-        "2026-12-30": 44.99
+        "2026-12-30": 44.99,
+        "2026-12-31": 44.99
       },
       "low_price": 44.99,
       "ph_ean": "8718734728399",
-      "levering": "Uiterlijk 7 januari in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Uiterlijk 8 januari in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.6,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 49.95,
       "prev_date": "2026-12-29"
     },
@@ -108,14 +109,15 @@
       "ph": {
         "2026-12-27": 49.0,
         "2026-12-29": 49.0,
-        "2026-12-30": 37.95
+        "2026-12-30": 37.95,
+        "2026-12-31": 37.95
       },
       "low_price": 37.95,
       "ph_ean": "8720618169907",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.7,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 49.0,
       "prev_date": "2026-12-29"
     },
@@ -153,14 +155,15 @@
       "ph": {
         "2026-12-27": 29.99,
         "2026-12-29": 29.99,
-        "2026-12-30": 29.99
+        "2026-12-30": 29.99,
+        "2026-12-31": 29.99
       },
       "low_price": 29.99,
       "ph_ean": "8721339407606",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.8,
-      "synced": "2026-12-30"
+      "synced": "2026-12-31"
     },
     {
       "brand": "Slaapspeciaal",
@@ -195,14 +198,15 @@
       "ph": {
         "2026-12-27": 34.95,
         "2026-12-29": 34.95,
-        "2026-12-30": 29.99
+        "2026-12-30": 29.99,
+        "2026-12-31": 29.99
       },
       "low_price": 29.99,
       "ph_ean": "8719425800172",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.7,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 34.95,
       "prev_date": "2026-12-29"
     },
@@ -239,19 +243,20 @@
       "ph": {
         "2026-12-27": 49.95,
         "2026-12-29": 49.95,
-        "2026-12-30": 49.95
+        "2026-12-30": 49.95,
+        "2026-12-31": 49.95
       },
       "low_price": 49.95,
       "ph_ean": "4740377347075",
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2026-12-31",
       "rating": 5.0,
-      "synced": "2026-12-30"
+      "synced": "2026-12-31"
     },
     {
       "brand": "Sleep Comfy",
       "name": "Thermo Balance 4 Seizoenen 140x200",
-      "price": 29.71,
+      "price": 28.97,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -281,14 +286,17 @@
       "ph": {
         "2026-12-27": 29.71,
         "2026-12-29": 29.71,
-        "2026-12-30": 29.71
+        "2026-12-30": 29.71,
+        "2026-12-31": 28.97
       },
-      "low_price": 29.71,
+      "low_price": 28.97,
       "ph_ean": "8720813990153",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-30",
+      "levering": "6 dagen",
+      "levering_check": "2026-12-31",
       "rating": 4.5,
-      "synced": "2026-12-30"
+      "synced": "2026-12-31",
+      "prev_price": 29.71,
+      "prev_date": "2026-12-30"
     },
     {
       "brand": "Slaapspeciaal",
@@ -323,14 +331,15 @@
       "ph": {
         "2026-12-27": 29.95,
         "2026-12-29": 29.95,
-        "2026-12-30": 26.21
+        "2026-12-30": 26.21,
+        "2026-12-31": 26.21
       },
       "low_price": 26.21,
       "ph_ean": "8719425804897",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.6,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 29.95,
       "prev_date": "2026-12-29"
     },
@@ -367,14 +376,15 @@
       "ph": {
         "2026-12-27": 24.95,
         "2026-12-29": 24.95,
-        "2026-12-30": 24.95
+        "2026-12-30": 24.95,
+        "2026-12-31": 24.95
       },
       "low_price": 24.95,
       "ph_ean": "8720618705006",
-      "levering": "Op voorraad. Voor 17:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.7,
-      "synced": "2026-12-30"
+      "synced": "2026-12-31"
     },
     {
       "brand": "Eleganzzz",
@@ -410,14 +420,15 @@
       "ph": {
         "2026-12-27": 19.95,
         "2026-12-29": 19.95,
-        "2026-12-30": 17.95
+        "2026-12-30": 17.95,
+        "2026-12-31": 17.95
       },
       "low_price": 17.95,
       "ph_ean": "8719727236914",
-      "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 12:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.8,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 19.95,
       "prev_date": "2026-12-29"
     },
@@ -448,20 +459,21 @@
       "ideal": "Wie een 4-seizoenendekbed wil met duidelijke warmteklassen per deel.",
       "text": "Het Ultra Soft 4-seizoenen Princessdekbed werkt met een 3-in-1 systeem: twee losse delen die je met stevige drukknopen aan elkaar maakt. Het zomerdeel heeft warmteklasse 4, wat betekent dat het licht en luchtig is voor warme nachten. Het dikkere deel gebruik je in het voorjaar en najaar en samen vormen ze een warm winterdekbed. Voor 38,95 euro krijg je een anti-allergisch en wasbaar 1-persoons dekbed van 140x200 cm.\n\nWarmteklassen lopen meestal van 1 tot 5, waarbij 1 het warmst is en 5 het lichtst. Dat de fabrikant het per deel aangeeft, helpt bij het kiezen. Toch staat dit dekbed op de laatste plek. De reden is de prijs: HUSH Living en Sleep Comfy leveren hetzelfde systeem met twee delen voor ongeveer 9 euro minder. Ten Cate biedt voor 8 euro meer een bekend merk dat op 60 graden kan. Zie je het Princessdekbed in de aanbieding rond 30 euro, dan wordt het een goede koop. Kijk bij het eerste wassen op het label voor de juiste temperatuur.",
       "ean": "7434016621684",
-      "bol_title": "Ultra Soft 4-seizoenen Princessdekbed -Eenpersoons-140x200 cm- Anti Allergie-Wasbaar -Wit",
+      "bol_title": "Ultra Soft 4-seizoenen Princessdekbed - Eenpersoons -140x200 cm - Anti Allergie - Wasbaar - Wit",
       "url": "https://www.bol.com/nl/nl/p/ultra-soft-4-seizoenen-princessdekbed-eenpersoons-140x200-cm-anti-allergie-wasbaar-wit/9200000082747667/",
       "image": "https://media.s-bol.com/7lBBM4ZjVOy/550x364.jpg",
       "ph": {
         "2026-12-27": 38.95,
         "2026-12-29": 38.95,
-        "2026-12-30": 38.95
+        "2026-12-30": 38.95,
+        "2026-12-31": 38.95
       },
       "low_price": 38.95,
       "ph_ean": "7434016621684",
-      "levering": "Op voorraad. Voor 17:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.5,
-      "synced": "2026-12-30"
+      "synced": "2026-12-31"
     }
   ],
   "guide": [

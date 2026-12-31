@@ -79,14 +79,15 @@
         "2026-12-26": 53.49,
         "2026-12-27": 53.49,
         "2026-12-29": 53.49,
-        "2026-12-30": 51.99
+        "2026-12-30": 51.99,
+        "2026-12-31": 51.99
       },
       "low_price": 51.99,
       "ph_ean": "8720828027936",
       "rating": 3.3,
-      "synced": "2026-12-30",
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
+      "synced": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31",
       "prev_price": 53.49,
       "prev_date": "2026-12-29"
     },
@@ -146,14 +147,15 @@
         "2026-12-26": 87.69,
         "2026-12-27": 87.69,
         "2026-12-29": 89.99,
-        "2026-12-30": 89.99
+        "2026-12-30": 89.99,
+        "2026-12-31": 89.99
       },
       "low_price": 87.69,
       "ph_ean": "0788856597720",
       "rating": 4.9,
-      "synced": "2026-12-30",
-      "levering": "Uiterlijk 6 januari in huis",
-      "levering_check": "2026-12-30",
+      "synced": "2026-12-31",
+      "levering": "Uiterlijk 7 januari in huis",
+      "levering_check": "2026-12-31",
       "prev_price": 87.69,
       "prev_date": "2026-12-27"
     },
@@ -211,14 +213,15 @@
         "2026-12-26": 59.95,
         "2026-12-27": 59.95,
         "2026-12-29": 59.95,
-        "2026-12-30": 59.95
+        "2026-12-30": 59.95,
+        "2026-12-31": 59.95
       },
       "low_price": 59.95,
       "ph_ean": "8720892460134",
       "rating": 4.4,
-      "synced": "2026-12-30",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-30"
+      "synced": "2026-12-31",
+      "levering": "6 dagen",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Trotec",
@@ -274,19 +277,20 @@
         "2026-12-26": 79.99,
         "2026-12-27": 79.99,
         "2026-12-29": 79.99,
-        "2026-12-30": 79.99
+        "2026-12-30": 79.99,
+        "2026-12-31": 79.99
       },
       "low_price": 79.99,
       "ph_ean": "4052138016862",
       "rating": 3.0,
-      "synced": "2026-12-30",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-30"
+      "synced": "2026-12-31",
+      "levering": "Uiterlijk 5 januari in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "AtmosPure",
       "name": "AirDry Compact",
-      "price": 42.99,
+      "price": 44.99,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -337,16 +341,17 @@
         "2026-12-26": 44.99,
         "2026-12-27": 44.99,
         "2026-12-29": 49.99,
-        "2026-12-30": 42.99
+        "2026-12-30": 42.99,
+        "2026-12-31": 44.99
       },
       "low_price": 42.99,
       "ph_ean": "8720892262851",
       "rating": 4.3,
-      "synced": "2026-12-30",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
-      "prev_price": 49.99,
-      "prev_date": "2026-12-29"
+      "synced": "2026-12-31",
+      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31",
+      "prev_price": 42.99,
+      "prev_date": "2026-12-30"
     },
     {
       "brand": "Pollux",
@@ -382,19 +387,20 @@
         "2026-12-26": 44.99,
         "2026-12-27": 44.99,
         "2026-12-29": 44.99,
-        "2026-12-30": 44.99
+        "2026-12-30": 44.99,
+        "2026-12-31": 44.99
       },
       "low_price": 44.99,
       "ph_ean": "8721249760372",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-31",
       "rating": 5.0,
-      "synced": "2026-12-30"
+      "synced": "2026-12-31"
     },
     {
       "brand": "Auronic",
       "name": "Luchtontvochtiger 450 ml",
-      "price": 41.49,
+      "price": 39.99,
       "score": 7.9,
       "label": null,
       "reviews": "bol-score 4,1 van 5",
@@ -445,16 +451,17 @@
         "2026-12-26": 44.99,
         "2026-12-27": 44.99,
         "2026-12-29": 44.99,
-        "2026-12-30": 41.49
+        "2026-12-30": 41.49,
+        "2026-12-31": 39.99
       },
       "low_price": 37.99,
       "ph_ean": "8720195254737",
       "rating": 4.1,
-      "synced": "2026-12-30",
-      "prev_price": 44.99,
-      "prev_date": "2026-12-29",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30"
+      "synced": "2026-12-31",
+      "prev_price": 41.49,
+      "prev_date": "2026-12-30",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Trotec",
@@ -511,19 +518,20 @@
         "2026-12-26": 34.99,
         "2026-12-27": 34.99,
         "2026-12-29": 34.99,
-        "2026-12-30": 34.99
+        "2026-12-30": 34.99,
+        "2026-12-31": 34.99
       },
       "low_price": 34.99,
       "ph_ean": "4052138016954",
       "rating": 3.7,
-      "synced": "2026-12-30",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-30"
+      "synced": "2026-12-31",
+      "levering": "Uiterlijk 5 januari in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Laavir",
       "name": "2-in-1 Ontvochtiger en Luchtreiniger",
-      "price": 34.95,
+      "price": 29.95,
       "score": 7.8,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -574,16 +582,17 @@
         "2026-12-26": 49.95,
         "2026-12-27": 49.95,
         "2026-12-29": 34.95,
-        "2026-12-30": 34.95
+        "2026-12-30": 34.95,
+        "2026-12-31": 29.95
       },
-      "low_price": 34.95,
+      "low_price": 29.95,
       "ph_ean": "8721154100584",
       "rating": 4.3,
-      "synced": "2026-12-30",
-      "prev_price": 49.95,
-      "prev_date": "2026-12-27",
-      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30"
+      "synced": "2026-12-31",
+      "prev_price": 34.95,
+      "prev_date": "2026-12-30",
+      "levering": "Op voorraad. Voor 17:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Dynter",
@@ -644,11 +653,11 @@
       "low_price": 82.95,
       "ph_ean": "8721325892157",
       "rating": 4.6,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 82.95,
       "prev_date": "2026-12-27",
       "levering": "",
-      "levering_check": "2026-12-30"
+      "levering_check": "2026-12-31"
     }
   ],
   "guide": [

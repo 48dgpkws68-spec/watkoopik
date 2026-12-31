@@ -34,7 +34,7 @@
     {
       "brand": "Samsung",
       "name": "QE75QN82H",
-      "price": 1399.0,
+      "price": 1299.0,
       "score": 9.2,
       "label": "Beste keuze",
       "reviews": "bol-score 4,9 van 5",
@@ -105,20 +105,21 @@
         "2026-12-26": 1299.0,
         "2026-12-27": 1377.0,
         "2026-12-29": 1399.0,
-        "2026-12-30": 1399.0
+        "2026-12-30": 1399.0,
+        "2026-12-31": 1299.0
       },
       "low_price": 1229.0,
       "ph_ean": "8806099129620",
-      "synced": "2026-12-30",
-      "prev_price": 1377.0,
-      "prev_date": "2026-12-27",
-      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-30"
+      "synced": "2026-12-31",
+      "prev_price": 1399.0,
+      "prev_date": "2026-12-30",
+      "levering": "Op voorraad. Nu besteld, maandag 4 januari in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "TCL",
       "name": "75Q6C",
-      "price": 1123.0,
+      "price": 1125.0,
       "score": 9.0,
       "label": null,
       "reviews": "bol-score 4,8 van 5",
@@ -172,16 +173,17 @@
         "2026-12-26": 1064.0,
         "2026-12-27": 1098.0,
         "2026-12-29": 1122.0,
-        "2026-12-30": 1123.0
+        "2026-12-30": 1123.0,
+        "2026-12-31": 1125.0
       },
       "low_price": 1064.0,
       "ph_ean": "5901292526658",
       "rating": 4.8,
-      "synced": "2026-12-30",
-      "prev_price": 1122.0,
-      "prev_date": "2026-12-29",
-      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-30"
+      "synced": "2026-12-31",
+      "prev_price": 1123.0,
+      "prev_date": "2026-12-30",
+      "levering": "Op voorraad. Nu besteld, maandag 4 januari in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "LG",
@@ -248,18 +250,19 @@
         "2026-12-26": 999.0,
         "2026-12-27": 999.0,
         "2026-12-29": 999.0,
-        "2026-12-30": 999.0
+        "2026-12-30": 999.0,
+        "2026-12-31": 999.0
       },
       "low_price": 999.0,
       "ph_ean": "8806096361924",
-      "synced": "2026-12-30",
-      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-30"
+      "synced": "2026-12-31",
+      "levering": "Op voorraad. Nu besteld, maandag 4 januari in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "LG",
       "name": "C5 OLED65C54LA",
-      "price": 1506.0,
+      "price": 1399.0,
       "score": 9.1,
       "label": "Beste premium",
       "reviews": "bol-score 4,9 van 5",
@@ -302,16 +305,17 @@
         "2026-12-26": 1647.0,
         "2026-12-27": 1549.0,
         "2026-12-29": 1506.0,
-        "2026-12-30": 1506.0
+        "2026-12-30": 1506.0,
+        "2026-12-31": 1399.0
       },
       "low_price": 1342.0,
       "ph_ean": "8806096362426",
       "rating": 4.9,
-      "synced": "2026-12-30",
-      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-30",
-      "prev_price": 1549.0,
-      "prev_date": "2026-12-27"
+      "synced": "2026-12-31",
+      "levering": "Op voorraad. Nu besteld, maandag 4 januari in huis",
+      "levering_check": "2026-12-31",
+      "prev_price": 1506.0,
+      "prev_date": "2026-12-30"
     },
     {
       "brand": "Samsung",
@@ -359,21 +363,22 @@
         "2026-12-26": 999.0,
         "2026-12-27": 999.0,
         "2026-12-29": 959.0,
-        "2026-12-30": 959.0
+        "2026-12-30": 959.0,
+        "2026-12-31": 959.0
       },
       "low_price": 959.0,
       "ph_ean": "8806097979609",
       "rating": 5.0,
-      "synced": "2026-12-30",
-      "levering": "Uiterlijk 2 januari in huis",
-      "levering_check": "2026-12-30",
+      "synced": "2026-12-31",
+      "levering": "Uiterlijk 5 januari in huis",
+      "levering_check": "2026-12-31",
       "prev_price": 999.0,
       "prev_date": "2026-12-27"
     },
     {
       "brand": "Philips",
       "name": "Ambilight 65OLED801/12",
-      "price": 1506.93,
+      "price": 1478.97,
       "score": 8.9,
       "label": null,
       "reviews": "",
@@ -416,15 +421,16 @@
         "2026-12-26": 1399.0,
         "2026-12-27": 1499.0,
         "2026-12-29": 1463.34,
-        "2026-12-30": 1506.93
+        "2026-12-30": 1506.93,
+        "2026-12-31": 1478.97
       },
       "low_price": 1399.0,
       "ph_ean": "8718863056189",
-      "synced": "2026-12-30",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
-      "prev_price": 1463.34,
-      "prev_date": "2026-12-29"
+      "synced": "2026-12-31",
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2026-12-31",
+      "prev_price": 1506.93,
+      "prev_date": "2026-12-30"
     },
     {
       "brand": "Philips",
@@ -478,9 +484,9 @@
       },
       "low_price": 999.0,
       "ph_ean": "8718863052037",
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "levering": "",
-      "levering_check": "2026-12-30"
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Xiaomi",
@@ -541,9 +547,9 @@
       },
       "low_price": 1298.0,
       "ph_ean": "6941948709317",
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "levering": "",
-      "levering_check": "2026-12-30"
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Hisense",
@@ -619,18 +625,19 @@
         "2026-12-26": 1338.0,
         "2026-12-27": 1338.0,
         "2026-12-29": 1338.0,
-        "2026-12-30": 1338.0
+        "2026-12-30": 1338.0,
+        "2026-12-31": 1338.0
       },
       "low_price": 1338.0,
       "ph_ean": "6942351416250",
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "levering": "1 - 2 weken",
-      "levering_check": "2026-12-30"
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Samsung",
       "name": "65R86H",
-      "price": 1079.0,
+      "price": 1099.0,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -677,16 +684,17 @@
         "2026-12-26": 1099.0,
         "2026-12-27": 1099.0,
         "2026-12-29": 1099.0,
-        "2026-12-30": 1079.0
+        "2026-12-30": 1079.0,
+        "2026-12-31": 1099.0
       },
       "low_price": 1079.0,
       "ph_ean": "8806099136130",
       "rating": 5.0,
-      "synced": "2026-12-30",
-      "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
-      "prev_price": 1099.0,
-      "prev_date": "2026-12-29"
+      "synced": "2026-12-31",
+      "levering": "Op voorraad. Voor 12:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-31",
+      "prev_price": 1079.0,
+      "prev_date": "2026-12-30"
     }
   ],
   "guide": [

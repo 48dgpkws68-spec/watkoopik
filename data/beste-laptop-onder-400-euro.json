@@ -73,14 +73,15 @@
         "2026-12-26": 379.99,
         "2026-12-27": 379.99,
         "2026-12-29": 379.99,
-        "2026-12-30": 379.99
+        "2026-12-30": 379.99,
+        "2026-12-31": 379.99
       },
       "low_price": 359.0,
       "ph_ean": "4061275251494",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-31",
       "rating": 5.0,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 359.0,
       "prev_date": "2026-12-19"
     },
@@ -131,20 +132,21 @@
         "2026-12-26": 293.38,
         "2026-12-27": 293.38,
         "2026-12-29": 293.38,
-        "2026-12-30": 293.38
+        "2026-12-30": 293.38,
+        "2026-12-31": 293.38
       },
       "low_price": 293.38,
       "ph_ean": "8721001994120",
-      "levering": "Uiterlijk 2 januari in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Uiterlijk 5 januari in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.3,
-      "synced": "2026-12-30"
+      "synced": "2026-12-31"
     },
     {
       "brand": "Lenovo",
       "name": "IdeaPad 3 Chromebook 15IJL6 82N4003YMH",
       "ean": "0197532314580",
-      "price": 349.0,
+      "price": 299.0,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,2 van 5",
@@ -186,16 +188,17 @@
         "2026-12-26": 299.0,
         "2026-12-27": 349.0,
         "2026-12-29": 349.0,
-        "2026-12-30": 349.0
+        "2026-12-30": 349.0,
+        "2026-12-31": 299.0
       },
       "low_price": 299.0,
       "ph_ean": "0197532314580",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.2,
-      "synced": "2026-12-30",
-      "prev_price": 299.0,
-      "prev_date": "2026-12-26"
+      "synced": "2026-12-31",
+      "prev_price": 349.0,
+      "prev_date": "2026-12-30"
     },
     {
       "brand": "Acer",
@@ -241,14 +244,14 @@
       "low_price": 299.0,
       "ph_ean": "4711721316689",
       "levering": "",
-      "levering_check": "2026-12-30",
-      "synced": "2026-12-30"
+      "levering_check": "2026-12-31",
+      "synced": "2026-12-31"
     },
     {
       "brand": "Lenovo",
       "name": "Chromebook 14M8911 Kompanio 540",
       "ean": "0828132171074",
-      "price": 298.0,
+      "price": 289.0,
       "score": 8.4,
       "label": "Beste premium",
       "reviews": "bol-score 4,3 van 5",
@@ -290,16 +293,17 @@
         "2026-12-26": 279.95,
         "2026-12-27": 298.0,
         "2026-12-29": 298.0,
-        "2026-12-30": 298.0
+        "2026-12-30": 298.0,
+        "2026-12-31": 289.0
       },
       "low_price": 279.95,
       "ph_ean": "0828132171074",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.3,
-      "synced": "2026-12-30",
-      "prev_price": 279.95,
-      "prev_date": "2026-12-26"
+      "synced": "2026-12-31",
+      "prev_price": 298.0,
+      "prev_date": "2026-12-30"
     },
     {
       "brand": "MEDION",
@@ -347,19 +351,20 @@
         "2026-12-26": 359.0,
         "2026-12-27": 359.0,
         "2026-12-29": 359.0,
-        "2026-12-30": 359.0
+        "2026-12-30": 359.0,
+        "2026-12-31": 359.0
       },
       "low_price": 359.0,
       "ph_ean": "4061275253252",
-      "levering": "Op voorraad. Voor 22:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
-      "synced": "2026-12-30"
+      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31",
+      "synced": "2026-12-31"
     },
     {
       "brand": "Acer",
       "name": "Chromebook 314 CBOA314-1H-C6NG",
       "ean": "4711474977601",
-      "price": 329.0,
+      "price": 229.0,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -401,14 +406,17 @@
         "2026-12-26": 329.0,
         "2026-12-27": 329.0,
         "2026-12-29": 329.0,
-        "2026-12-30": 329.0
+        "2026-12-30": 329.0,
+        "2026-12-31": 229.0
       },
-      "low_price": 329.0,
+      "low_price": 229.0,
       "ph_ean": "4711474977601",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.6,
-      "synced": "2026-12-30"
+      "synced": "2026-12-31",
+      "prev_price": 329.0,
+      "prev_date": "2026-12-30"
     },
     {
       "brand": "Blackview",
@@ -417,7 +425,7 @@
       "price": 340.99,
       "score": 8.1,
       "label": null,
-      "reviews": "",
+      "reviews": "bol-score 3,0 van 5",
       "oneliner": "Windows-laptop met 256 GB SSD voor rond 331 euro.",
       "specs": {
         "Processor": "Intel Pentium Silver N6000",
@@ -456,15 +464,17 @@
         "2026-12-26": 330.99,
         "2026-12-27": 330.99,
         "2026-12-29": 330.99,
-        "2026-12-30": 340.99
+        "2026-12-30": 340.99,
+        "2026-12-31": 340.99
       },
       "low_price": 330.99,
       "ph_ean": "0810228351217",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
-      "synced": "2026-12-30",
+      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31",
+      "synced": "2026-12-31",
       "prev_price": 330.99,
-      "prev_date": "2026-12-29"
+      "prev_date": "2026-12-29",
+      "rating": 3.0
     },
     {
       "brand": "Lenovo",
@@ -512,14 +522,15 @@
         "2026-12-26": 339.0,
         "2026-12-27": 339.0,
         "2026-12-29": 339.0,
-        "2026-12-30": 339.0
+        "2026-12-30": 339.0,
+        "2026-12-31": 339.0
       },
       "low_price": 339.0,
       "ph_ean": "0198154398231",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.3,
-      "synced": "2026-12-30"
+      "synced": "2026-12-31"
     },
     {
       "brand": "ASUS",
@@ -567,13 +578,14 @@
         "2026-12-26": 329.0,
         "2026-12-27": 369.0,
         "2026-12-29": 369.0,
-        "2026-12-30": 369.0
+        "2026-12-30": 369.0,
+        "2026-12-31": 369.0
       },
       "low_price": 329.0,
       "ph_ean": "4711636468473",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
-      "synced": "2026-12-30",
+      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31",
+      "synced": "2026-12-31",
       "prev_price": 329.0,
       "prev_date": "2026-12-26"
     }

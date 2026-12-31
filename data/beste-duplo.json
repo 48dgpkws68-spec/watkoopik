@@ -89,16 +89,17 @@
         "2026-12-26": 53.89,
         "2026-12-27": 53.89,
         "2026-12-29": 53.89,
-        "2026-12-30": 54.98
+        "2026-12-30": 54.98,
+        "2026-12-31": 54.98
       },
       "low_price": 46.99,
       "ph_ean": "5702017583822",
       "rating": 4.9,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 53.89,
       "prev_date": "2026-12-29",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "LEGO",
@@ -168,16 +169,17 @@
         "2026-12-26": 35.59,
         "2026-12-27": 35.59,
         "2026-12-29": 33.59,
-        "2026-12-30": 33.59
+        "2026-12-30": 33.59,
+        "2026-12-31": 33.59
       },
       "low_price": 33.59,
       "ph_ean": "5702016617757",
       "rating": 4.9,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 35.59,
       "prev_date": "2026-12-27",
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "LEGO",
@@ -245,15 +247,16 @@
         "2026-12-26": 37.6,
         "2026-12-27": 38.2,
         "2026-12-29": 34.95,
-        "2026-12-30": 34.95
+        "2026-12-30": 34.95,
+        "2026-12-31": 34.95
       },
       "low_price": 28.5,
       "ph_ean": "5702017567457",
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 38.2,
       "prev_date": "2026-12-27",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "LEGO",
@@ -322,21 +325,23 @@
         "2026-12-25": 98.99,
         "2026-12-26": 114.95,
         "2026-12-27": 114.95,
-        "2026-12-29": 114.95
+        "2026-12-29": 114.95,
+        "2026-12-30": 114.95,
+        "2026-12-31": 114.95
       },
       "low_price": 98.99,
       "ph_ean": "5702017417714",
       "rating": 4.9,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 98.99,
       "prev_date": "2026-12-25",
-      "levering": "",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "LEGO",
       "name": "DUPLO Classic Kleurrijke creatieve doos (10479)",
-      "price": 19.99,
+      "price": 15.99,
       "score": 9.0,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,9 van 5",
@@ -401,16 +406,17 @@
         "2026-12-26": 14.99,
         "2026-12-27": 14.99,
         "2026-12-29": 15.99,
-        "2026-12-30": 19.99
+        "2026-12-30": 19.99,
+        "2026-12-31": 15.99
       },
       "low_price": 14.99,
       "ph_ean": "5702018056578",
       "rating": 4.9,
-      "synced": "2026-12-30",
-      "prev_price": 15.99,
-      "prev_date": "2026-12-29",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30"
+      "synced": "2026-12-31",
+      "prev_price": 19.99,
+      "prev_date": "2026-12-30",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "LEGO",
@@ -480,21 +486,22 @@
         "2026-12-26": 44.99,
         "2026-12-27": 44.99,
         "2026-12-29": 44.99,
-        "2026-12-30": 44.99
+        "2026-12-30": 44.99,
+        "2026-12-31": 44.99
       },
       "low_price": 38.24,
       "ph_ean": "5702018056479",
       "rating": 5.0,
-      "synced": "2026-12-30",
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
+      "synced": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31",
       "prev_price": 42.37,
       "prev_date": "2026-12-21"
     },
     {
       "brand": "LEGO",
       "name": "DUPLO 3-in-1 Bouwvoertuigen (10475)",
-      "price": 20.0,
+      "price": 21.0,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -555,16 +562,17 @@
         "2026-12-26": 17.99,
         "2026-12-27": 17.99,
         "2026-12-29": 19.0,
-        "2026-12-30": 20.0
+        "2026-12-30": 20.0,
+        "2026-12-31": 21.0
       },
       "low_price": 17.64,
       "ph_ean": "5702018032022",
       "rating": 5.0,
-      "synced": "2026-12-30",
-      "prev_price": 19.0,
-      "prev_date": "2026-12-29",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30"
+      "synced": "2026-12-31",
+      "prev_price": 20.0,
+      "prev_date": "2026-12-30",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "LEGO",
@@ -634,16 +642,17 @@
         "2026-12-26": 14.99,
         "2026-12-27": 14.99,
         "2026-12-29": 14.99,
-        "2026-12-30": 14.99
+        "2026-12-30": 14.99,
+        "2026-12-31": 14.99
       },
       "low_price": 14.99,
       "ph_ean": "5702016911114",
       "rating": 4.8,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 16.0,
       "prev_date": "2026-12-15",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "LEGO",
@@ -693,14 +702,15 @@
         "2026-12-26": 15.99,
         "2026-12-27": 15.99,
         "2026-12-29": 18.0,
-        "2026-12-30": 18.0
+        "2026-12-30": 18.0,
+        "2026-12-31": 18.0
       },
       "low_price": 15.99,
       "ph_ean": "5702017816005",
       "rating": 4.9,
-      "synced": "2026-12-30",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
+      "synced": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31",
       "prev_price": 15.99,
       "prev_date": "2026-12-27"
     },
@@ -766,15 +776,16 @@
         "2026-12-26": 68.0,
         "2026-12-27": 69.36,
         "2026-12-29": 72.99,
-        "2026-12-30": 72.99
+        "2026-12-30": 72.99,
+        "2026-12-31": 72.99
       },
       "low_price": 58.0,
       "ph_ean": "5702018056554",
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 69.36,
       "prev_date": "2026-12-27",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31"
     }
   ],
   "verdict": "De DUPLO Interactieve avonturentrein (10427) is de beste DUPLO-set voor de meeste peuters vanaf 2 jaar: een trein die zelf rijdt en reageert op actiestenen, met 14 railelementen voor ongeveer 56 euro. De Kleurrijke creatieve doos (10479) is de beste prijs-kwaliteit met 80 stenen voor rond de 16 euro, al vanaf anderhalf jaar. Wil je groot uitpakken voor een kleuter vanaf 3 jaar, kies dan de 3in1 Boomhut (10993) met 126 stenen.",

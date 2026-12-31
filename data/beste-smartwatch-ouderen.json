@@ -107,13 +107,14 @@
         "2026-12-26": 324.99,
         "2026-12-27": 324.99,
         "2026-12-29": 324.99,
-        "2026-12-30": 324.99
+        "2026-12-30": 324.99,
+        "2026-12-31": 324.99
       },
       "low_price": 324.99,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "ph_ean": "0195950646801",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-30"
+      "levering": "6 dagen",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "mijnSOS",
@@ -143,12 +144,11 @@
       "ideal": "Ouderen die geen smartphone gebruiken maar wel één druk op de knop van hulp willen zijn.",
       "text": "Het mijnSOS alarmhorloge is gemaakt voor één doel: snel hulp kunnen inschakelen. In het horloge stop je een simkaart met 4G. Druk je op de SOS-knop, dan belt hij achter elkaar de contacten die de familie in de app heeft ingesteld, tot er iemand opneemt. Bij een vermoedelijke val doet het horloge hetzelfde. Via de app ziet de familie ook de GPS-locatie, handig bij ouderen die weleens verdwalen.\n\nEr is geen abonnement bij de aanbieder, je betaalt alleen de simkaart. Er is ook geen professionele meldkamer: de oproep gaat naar mensen die je zelf kiest. Zorg dus dat die contacten bereikbaar zijn. De accu gaat enkele dagen mee, veel langer dan een gewone smartwatch. Het horloge heeft ook een hartslagmeter, al is dat geen medisch apparaat. Kopers op bol zijn positief over de eenvoud en de klantenservice. Valdetectie blijft een hulpmiddel en kan soms een val missen of onterecht afgaan.",
       "ean": "8720865589480",
-      "bol_title": "mijnSOS® Alarm Horloge Ouderen - 4G Alarmknop voor Senioren - Valdetectie & GPS Tracker - 4G zonder Abonnement - SOS Noodknop Personenalarmering - Persoonsalarm / Persoonlijk Alarm met Hartslagmeter - Zwart",
+      "bol_title": "mijnSOS® Alarmhorloge Ouderen - 4G Alarmknop voor Senioren - Valdetectie GPS Tracker - zonder Abonnement - Personenalarmering - Persoonsalarm - Zwart",
       "url": "https://www.bol.com/nl/nl/p/alarm-horloge-plus-zwart/9300000193734142/",
       "image": "https://media.s-bol.com/x3m3Byj701v9/WnYoAzv/550x586.jpg",
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "ph": {
-        "2026-10-31": 179.0,
         "2026-11-01": 179.0,
         "2026-11-02": 179.0,
         "2026-11-03": 179.0,
@@ -205,18 +205,19 @@
         "2026-12-26": 179.0,
         "2026-12-27": 179.0,
         "2026-12-29": 179.0,
-        "2026-12-30": 179.0
+        "2026-12-30": 179.0,
+        "2026-12-31": 179.0
       },
       "low_price": 179.0,
       "ph_ean": "8720865589480",
       "rating": 5.0,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Apple",
       "name": "Watch Series 11 GPS + Cellular 46 mm spacegrijs S/M",
-      "price": 521.5,
+      "price": 515.99,
       "score": 9.1,
       "label": "Beste premium",
       "reviews": "bol-score 5,0 van 5",
@@ -253,16 +254,17 @@
         "2026-12-26": 429.0,
         "2026-12-27": 429.0,
         "2026-12-29": 521.5,
-        "2026-12-30": 521.5
+        "2026-12-30": 521.5,
+        "2026-12-31": 515.99
       },
       "low_price": 429.0,
       "ph_ean": "0195950630800",
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2026-12-31",
       "rating": 5.0,
-      "synced": "2026-12-30",
-      "prev_price": 429.0,
-      "prev_date": "2026-12-27"
+      "synced": "2026-12-31",
+      "prev_price": 521.5,
+      "prev_date": "2026-12-30"
     },
     {
       "brand": "Samsung",
@@ -305,14 +307,15 @@
         "2026-12-26": 479.0,
         "2026-12-27": 479.0,
         "2026-12-29": 479.0,
-        "2026-12-30": 479.0
+        "2026-12-30": 479.0,
+        "2026-12-31": 479.0
       },
       "low_price": 479.0,
       "ph_ean": "8806097802785",
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.5,
-      "synced": "2026-12-30"
+      "synced": "2026-12-31"
     },
     {
       "brand": "Samsung",
@@ -345,9 +348,8 @@
       "bol_title": "Samsung Galaxy Watch8 - smartwatch - 40 mm - LTE - Graphite",
       "url": "https://www.bol.com/nl/nl/p/smartwatch-samsung-galaxy-watch-8-grey-1-34-40-mm/9300000235867203/",
       "image": "https://media.s-bol.com/go2lm3XnJ3Bk/xG9wr7z/503x840.jpg",
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "ph": {
-        "2026-10-31": 237.95,
         "2026-11-01": 237.95,
         "2026-11-02": 237.95,
         "2026-11-03": 237.95,
@@ -404,7 +406,8 @@
         "2026-12-26": 253.89,
         "2026-12-27": 253.89,
         "2026-12-29": 274.0,
-        "2026-12-30": 219.0
+        "2026-12-30": 219.0,
+        "2026-12-31": 219.0
       },
       "low_price": 218.0,
       "prev_price": 274.0,
@@ -412,7 +415,7 @@
       "ph_ean": "8806097481201",
       "rating": 4.3,
       "levering": "6 dagen",
-      "levering_check": "2026-12-30"
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Google",
@@ -445,9 +448,8 @@
       "bol_title": "Google Pixel Watch 3 41MM LTE",
       "url": "https://www.bol.com/nl/nl/p/google-pixel-watch-3-41mm-lte/9300000190333302/",
       "image": "https://media.s-bol.com/mm4zL0wrgKz9/o2Wv8wK/550x606.jpg",
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "ph": {
-        "2026-10-31": 262.0,
         "2026-11-01": 262.0,
         "2026-11-02": 262.0,
         "2026-11-03": 262.0,
@@ -504,7 +506,8 @@
         "2026-12-26": 299.0,
         "2026-12-27": 299.0,
         "2026-12-29": 299.0,
-        "2026-12-30": 299.0
+        "2026-12-30": 299.0,
+        "2026-12-31": 299.0
       },
       "low_price": 189.95,
       "prev_price": 189.95,
@@ -512,7 +515,7 @@
       "ph_ean": "0840353907867",
       "rating": 5.0,
       "levering": "6 dagen",
-      "levering_check": "2026-12-30"
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "PersonalClick",
@@ -583,20 +586,21 @@
         "2026-12-26": 196.0,
         "2026-12-27": 196.0,
         "2026-12-29": 196.0,
-        "2026-12-30": 196.0
+        "2026-12-30": 196.0,
+        "2026-12-31": 196.0
       },
       "low_price": 196.0,
       "ph_ean": "8721249863097",
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 219.0,
       "prev_date": "2026-12-10",
-      "levering": "Op voorraad. Voor 17:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Voor 17:00 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "WatchToCare",
       "name": "Classic GPS Alarmhorloge",
-      "price": 159.95,
+      "price": 169.95,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 4,1 van 5",
@@ -623,9 +627,8 @@
       "bol_title": "WatchToCare Classic II – 4G GPS-alarmhorloge voor senioren – SOS, valdetectie en wifi – zwart met bruin leren band",
       "url": "https://www.bol.com/nl/nl/p/watchtocare-wtc-45-smartwatch-gps-horloge-ouderen-alarm-horloge-sos-horloge-valdetectie-alzheimer-dementie-patienten-alarmknop-videobellen-noodknop-lebara-sim-met-euro-5-tegoed-geen-abonnement-of-contract-horlogeband-bruin-leer/9300000077250094/",
       "image": "https://media.s-bol.com/YO59LKWnJyxM/57ZlD5X/550x550.jpg",
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "ph": {
-        "2026-10-31": 169.95,
         "2026-11-01": 169.95,
         "2026-11-02": 169.95,
         "2026-11-03": 169.95,
@@ -682,20 +685,21 @@
         "2026-12-26": 159.95,
         "2026-12-27": 159.95,
         "2026-12-29": 159.95,
-        "2026-12-30": 159.95
+        "2026-12-30": 159.95,
+        "2026-12-31": 169.95
       },
       "low_price": 159.95,
       "ph_ean": "8719326843766",
       "rating": 4.1,
       "levering": "7 dagen",
-      "levering_check": "2026-12-30",
-      "prev_price": 169.95,
-      "prev_date": "2026-12-22"
+      "levering_check": "2026-12-31",
+      "prev_price": 159.95,
+      "prev_date": "2026-12-30"
     },
     {
       "brand": "WatchToCare",
       "name": "Halo GPS Alarmhorloge",
-      "price": 187.95,
+      "price": 197.95,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -780,16 +784,17 @@
         "2026-12-26": 187.95,
         "2026-12-27": 187.95,
         "2026-12-29": 187.95,
-        "2026-12-30": 187.95
+        "2026-12-30": 187.95,
+        "2026-12-31": 197.95
       },
       "low_price": 187.95,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "ph_ean": "8720938312304",
       "rating": 5.0,
-      "prev_price": 197.95,
-      "prev_date": "2026-12-22",
+      "prev_price": 187.95,
+      "prev_date": "2026-12-30",
       "levering": "7 dagen",
-      "levering_check": "2026-12-30"
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Samsung",
@@ -821,7 +826,7 @@
       "bol_title": "Samsung Galaxy Watch7 - smartwatch - 44mm - Zilverkleurig",
       "url": "https://www.bol.com/nl/nl/p/samsung-galaxy-watch7-smartwatch-44mm-silver/9300000182012298/",
       "image": "https://media.s-bol.com/qkmxjjMqQyQy/KrA395Y/532x840.jpg",
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "ph_ean": "8806095660707",
       "ph": {
         "2026-11-17": 216.73,
@@ -865,14 +870,15 @@
         "2026-12-26": 228.99,
         "2026-12-27": 228.99,
         "2026-12-29": 228.99,
-        "2026-12-30": 228.99
+        "2026-12-30": 228.99,
+        "2026-12-31": 228.99
       },
       "low_price": 190.0,
       "rating": 4.3,
       "prev_price": 203.78,
       "prev_date": "2026-12-24",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-30"
+      "levering": "6 dagen",
+      "levering_check": "2026-12-31"
     }
   ],
   "guide": [

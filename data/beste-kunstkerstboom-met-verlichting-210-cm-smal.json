@@ -77,13 +77,14 @@
         "2026-12-26": 79.99,
         "2026-12-27": 89.9,
         "2026-12-29": 74.99,
-        "2026-12-30": 74.99
+        "2026-12-30": 74.99,
+        "2026-12-31": 74.99
       },
       "low_price": 74.99,
       "ph_ean": "8720955365109",
-      "levering": "Op voorraad. Voor 17:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-30",
-      "synced": "2026-12-30",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-31",
+      "synced": "2026-12-31",
       "rating": 4.4,
       "prev_price": 89.9,
       "prev_date": "2026-12-27"
@@ -130,9 +131,9 @@
       },
       "low_price": 219.0,
       "ph_ean": "8721632740547",
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "levering": "",
-      "levering_check": "2026-12-30"
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Black Box Trees",
@@ -180,13 +181,14 @@
         "2026-12-26": 70.67,
         "2026-12-27": 70.67,
         "2026-12-29": 68.69,
-        "2026-12-30": 62.8
+        "2026-12-30": 62.8,
+        "2026-12-31": 62.8
       },
       "low_price": 62.8,
       "ph_ean": "8720967840274",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-30",
-      "synced": "2026-12-30",
+      "levering": "6 dagen",
+      "levering_check": "2026-12-31",
+      "synced": "2026-12-31",
       "rating": 4.5,
       "prev_price": 68.69,
       "prev_date": "2026-12-29"
@@ -239,21 +241,22 @@
         "2026-12-26": 53.99,
         "2026-12-27": 53.99,
         "2026-12-29": 53.99,
-        "2026-12-30": 53.99
+        "2026-12-30": 53.99,
+        "2026-12-31": 53.99
       },
       "low_price": 52.99,
       "ph_ean": "8720286498446",
       "rating": 3.6,
-      "synced": "2026-12-30",
-      "levering": "Uiterlijk 6 januari in huis",
-      "levering_check": "2026-12-30",
+      "synced": "2026-12-31",
+      "levering": "Uiterlijk 7 januari in huis",
+      "levering_check": "2026-12-31",
       "prev_price": 52.99,
       "prev_date": "2026-12-21"
     },
     {
       "brand": "HOOMstyle",
       "name": "Excellent Slim Led 210 cm",
-      "price": 239.0,
+      "price": 155.0,
       "score": 8.7,
       "label": null,
       "oneliner": "Volle boom van 210 cm en 121 cm breed met 300 ingebouwde leds.",
@@ -296,16 +299,17 @@
         "2026-12-26": 155.0,
         "2026-12-27": 239.0,
         "2026-12-29": 239.0,
-        "2026-12-30": 239.0
+        "2026-12-30": 239.0,
+        "2026-12-31": 155.0
       },
       "low_price": 155.0,
       "ph_ean": "8720955641609",
-      "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
-      "synced": "2026-12-30",
+      "levering": "Op voorraad. Voor 12:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31",
+      "synced": "2026-12-31",
       "rating": 5.0,
-      "prev_price": 155.0,
-      "prev_date": "2026-12-26"
+      "prev_price": 239.0,
+      "prev_date": "2026-12-30"
     },
     {
       "brand": "COSTWAY",
@@ -355,14 +359,15 @@
         "2026-12-26": 70.46,
         "2026-12-27": 79.99,
         "2026-12-29": 79.99,
-        "2026-12-30": 79.99
+        "2026-12-30": 79.99,
+        "2026-12-31": 79.99
       },
       "low_price": 70.46,
       "ph_ean": "0602226110053",
       "rating": 3.6,
-      "synced": "2026-12-30",
-      "levering": "Uiterlijk 11 januari in huis",
-      "levering_check": "2026-12-30",
+      "synced": "2026-12-31",
+      "levering": "Uiterlijk 12 januari in huis",
+      "levering_check": "2026-12-31",
       "prev_price": 70.46,
       "prev_date": "2026-12-26"
     },
@@ -414,14 +419,15 @@
         "2026-12-26": 75.99,
         "2026-12-27": 75.99,
         "2026-12-29": 75.99,
-        "2026-12-30": 75.99
+        "2026-12-30": 75.99,
+        "2026-12-31": 75.99
       },
       "low_price": 75.99,
       "ph_ean": "0602226066282",
       "rating": 4.0,
-      "synced": "2026-12-30",
-      "levering": "Uiterlijk 11 januari in huis",
-      "levering_check": "2026-12-30",
+      "synced": "2026-12-31",
+      "levering": "Uiterlijk 7 januari in huis",
+      "levering_check": "2026-12-31",
       "prev_price": 76.87,
       "prev_date": "2026-12-16"
     },
@@ -473,13 +479,14 @@
         "2026-12-26": 86.99,
         "2026-12-27": 86.99,
         "2026-12-29": 86.99,
-        "2026-12-30": 86.99
+        "2026-12-30": 86.99,
+        "2026-12-31": 86.99
       },
       "low_price": 80.99,
       "ph_ean": "8721567801337",
-      "synced": "2026-12-30",
-      "levering": "Uiterlijk 6 januari in huis",
-      "levering_check": "2026-12-30",
+      "synced": "2026-12-31",
+      "levering": "Uiterlijk 7 januari in huis",
+      "levering_check": "2026-12-31",
       "prev_price": 83.86,
       "prev_date": "2026-12-13"
     },
@@ -531,13 +538,14 @@
         "2026-12-26": 106.0,
         "2026-12-27": 106.0,
         "2026-12-29": 106.0,
-        "2026-12-30": 106.0
+        "2026-12-30": 106.0,
+        "2026-12-31": 106.0
       },
       "low_price": 104.8,
       "ph_ean": "6903015375740",
-      "synced": "2026-12-30",
-      "levering": "Uiterlijk 12 januari in huis",
-      "levering_check": "2026-12-30",
+      "synced": "2026-12-31",
+      "levering": "Uiterlijk 13 januari in huis",
+      "levering_check": "2026-12-31",
       "prev_price": 104.8,
       "prev_date": "2026-12-21"
     },
@@ -588,13 +596,14 @@
         "2026-12-26": 129.99,
         "2026-12-27": 129.99,
         "2026-12-29": 129.99,
-        "2026-12-30": 129.99
+        "2026-12-30": 129.99,
+        "2026-12-31": 129.99
       },
       "low_price": 129.99,
       "ph_ean": "3773474542495",
-      "synced": "2026-12-30",
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-30"
+      "synced": "2026-12-31",
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2026-12-31"
     }
   ],
   "guide": [

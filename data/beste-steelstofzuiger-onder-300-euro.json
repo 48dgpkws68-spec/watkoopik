@@ -63,14 +63,15 @@
         "2026-12-26": 299.0,
         "2026-12-27": 299.0,
         "2026-12-29": 299.0,
-        "2026-12-30": 299.0
+        "2026-12-30": 299.0,
+        "2026-12-31": 299.0
       },
       "low_price": 299.0,
       "ph_ean": "8806095108827",
-      "levering": "Uiterlijk 4 januari in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Uiterlijk 5 januari in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.4,
-      "synced": "2026-12-30"
+      "synced": "2026-12-31"
     },
     {
       "brand": "Dyson",
@@ -107,14 +108,15 @@
         "2026-12-26": 299.0,
         "2026-12-27": 299.0,
         "2026-12-29": 399.0,
-        "2026-12-30": 399.0
+        "2026-12-30": 399.0,
+        "2026-12-31": 399.0
       },
       "low_price": 299.0,
       "ph_ean": "5025155136195",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.3,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 299.0,
       "prev_date": "2026-12-27"
     },
@@ -153,21 +155,22 @@
         "2026-12-26": 230.0,
         "2026-12-27": 230.0,
         "2026-12-29": 239.0,
-        "2026-12-30": 219.0
+        "2026-12-30": 219.0,
+        "2026-12-31": 219.0
       },
       "low_price": 219.0,
       "ph_ean": "4242005306657",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.4,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 239.0,
       "prev_date": "2026-12-29"
     },
     {
       "brand": "Philips",
       "name": "PowerUp 50",
-      "price": 289.99,
+      "price": 288.0,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -199,21 +202,22 @@
         "2026-12-26": 274.0,
         "2026-12-27": 289.99,
         "2026-12-29": 288.0,
-        "2026-12-30": 289.99
+        "2026-12-30": 289.99,
+        "2026-12-31": 288.0
       },
       "low_price": 274.0,
       "ph_ean": "8720389081026",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.3,
-      "synced": "2026-12-30",
-      "prev_price": 288.0,
-      "prev_date": "2026-12-29"
+      "synced": "2026-12-31",
+      "prev_price": 289.99,
+      "prev_date": "2026-12-30"
     },
     {
       "brand": "Tineco",
       "name": "Pure One S50 Pro",
-      "price": 259.0,
+      "price": 252.53,
       "score": 8.7,
       "label": null,
       "reviews": "",
@@ -245,13 +249,16 @@
         "2026-12-26": 259.0,
         "2026-12-27": 259.0,
         "2026-12-29": 259.0,
-        "2026-12-30": 259.0
+        "2026-12-30": 259.0,
+        "2026-12-31": 252.53
       },
-      "low_price": 259.0,
+      "low_price": 252.53,
       "ph_ean": "6932485006809",
-      "levering": "Op voorraad. Voor 16:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
-      "synced": "2026-12-30"
+      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31",
+      "synced": "2026-12-31",
+      "prev_price": 259.0,
+      "prev_date": "2026-12-30"
     },
     {
       "brand": "Samsung",
@@ -290,9 +297,9 @@
       "low_price": 230.0,
       "ph_ean": "8806095112220",
       "levering": "",
-      "levering_check": "2026-12-30",
+      "levering_check": "2026-12-31",
       "rating": 4.7,
-      "synced": "2026-12-30"
+      "synced": "2026-12-31"
     },
     {
       "brand": "Rowenta",
@@ -329,14 +336,15 @@
         "2026-12-26": 259.95,
         "2026-12-27": 259.95,
         "2026-12-29": 259.95,
-        "2026-12-30": 259.95
+        "2026-12-30": 259.95,
+        "2026-12-31": 259.95
       },
       "low_price": 259.95,
       "ph_ean": "3221616004573",
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31",
       "rating": 3.9,
-      "synced": "2026-12-30"
+      "synced": "2026-12-31"
     },
     {
       "brand": "Dyson",
@@ -373,14 +381,15 @@
         "2026-12-26": 219.0,
         "2026-12-27": 219.0,
         "2026-12-29": 219.0,
-        "2026-12-30": 219.0
+        "2026-12-30": 219.0,
+        "2026-12-31": 219.0
       },
       "low_price": 219.0,
       "ph_ean": "5025155141151",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.3,
-      "synced": "2026-12-30"
+      "synced": "2026-12-31"
     },
     {
       "brand": "Tineco",
@@ -417,13 +426,14 @@
         "2026-12-26": 303.79,
         "2026-12-27": 303.79,
         "2026-12-29": 309.87,
-        "2026-12-30": 289.0
+        "2026-12-30": 289.0,
+        "2026-12-31": 289.0
       },
       "low_price": 274.72,
       "ph_ean": "6974950109639",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
-      "synced": "2026-12-30",
+      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31",
+      "synced": "2026-12-31",
       "prev_price": 309.87,
       "prev_date": "2026-12-29"
     },
@@ -466,10 +476,10 @@
       },
       "low_price": 169.0,
       "ph_ean": "3221616182028",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
+      "levering": "",
+      "levering_check": "2026-12-31",
       "rating": 4.0,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 249.99,
       "prev_date": "2026-12-29"
     }

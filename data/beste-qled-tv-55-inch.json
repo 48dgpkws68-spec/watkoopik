@@ -149,16 +149,17 @@
         "2026-12-26": 579.0,
         "2026-12-27": 629.0,
         "2026-12-29": 629.0,
-        "2026-12-30": 629.0
+        "2026-12-30": 629.0,
+        "2026-12-31": 629.0
       },
       "low_price": 549.0,
       "ph_ean": "6942351434582",
       "rating": 4.4,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 579.0,
       "prev_date": "2026-12-26",
-      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Nu besteld, maandag 4 januari in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "CHiQ",
@@ -225,16 +226,17 @@
         "2026-12-26": 429.0,
         "2026-12-27": 429.0,
         "2026-12-29": 469.0,
-        "2026-12-30": 469.0
+        "2026-12-30": 469.0,
+        "2026-12-31": 469.0
       },
       "low_price": 409.0,
       "ph_ean": "8592344205507",
       "rating": 4.8,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 429.0,
       "prev_date": "2026-12-27",
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Samsung",
@@ -300,20 +302,21 @@
         "2026-12-26": 795.0,
         "2026-12-27": 795.0,
         "2026-12-29": 795.0,
-        "2026-12-30": 795.0
+        "2026-12-30": 795.0,
+        "2026-12-31": 795.0
       },
       "low_price": 769.0,
       "ph_ean": "8806099129590",
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 790.0,
       "prev_date": "2026-12-20",
-      "levering": "Op voorraad. Voor 13:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Voor 13:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "TCL",
       "name": "55Q6C",
-      "price": 649.0,
+      "price": 639.0,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,8 van 5",
@@ -359,16 +362,17 @@
         "2026-12-26": 639.0,
         "2026-12-27": 644.0,
         "2026-12-29": 649.0,
-        "2026-12-30": 649.0
+        "2026-12-30": 649.0,
+        "2026-12-31": 639.0
       },
       "low_price": 639.0,
       "ph_ean": "5901292526672",
       "rating": 4.8,
-      "synced": "2026-12-30",
-      "prev_price": 644.0,
-      "prev_date": "2026-12-27",
-      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-30"
+      "synced": "2026-12-31",
+      "prev_price": 649.0,
+      "prev_date": "2026-12-30",
+      "levering": "Op voorraad. Nu besteld, maandag 4 januari in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Philips",
@@ -435,16 +439,17 @@
         "2026-12-26": 609.0,
         "2026-12-27": 609.0,
         "2026-12-29": 609.0,
-        "2026-12-30": 599.0
+        "2026-12-30": 599.0,
+        "2026-12-31": 599.0
       },
       "low_price": 559.0,
       "ph_ean": "8718863052761",
       "rating": 5.0,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 609.0,
       "prev_date": "2026-12-29",
-      "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Voor 12:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Hisense",
@@ -510,16 +515,18 @@
         "2026-12-25": 569.0,
         "2026-12-26": 569.0,
         "2026-12-27": 599.0,
-        "2026-12-29": 599.0
+        "2026-12-29": 599.0,
+        "2026-12-30": 599.0,
+        "2026-12-31": 599.0
       },
       "low_price": 499.0,
       "ph_ean": "6942351432779",
       "rating": 4.8,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 569.0,
       "prev_date": "2026-12-26",
-      "levering": "",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Nu besteld, maandag 4 januari in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Sharp",
@@ -586,13 +593,14 @@
         "2026-12-26": 449.0,
         "2026-12-27": 449.0,
         "2026-12-29": 449.0,
-        "2026-12-30": 449.0
+        "2026-12-30": 449.0,
+        "2026-12-31": 449.0
       },
       "low_price": 449.0,
       "ph_ean": "5905683272896",
-      "synced": "2026-12-30",
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-30"
+      "synced": "2026-12-31",
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Philips",
@@ -644,14 +652,15 @@
         "2026-12-26": 499.0,
         "2026-12-27": 485.0,
         "2026-12-29": 485.0,
-        "2026-12-30": 485.0
+        "2026-12-30": 485.0,
+        "2026-12-31": 485.0
       },
       "low_price": 485.0,
       "ph_ean": "8718863051757",
       "rating": 5.0,
-      "synced": "2026-12-30",
-      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-30",
+      "synced": "2026-12-31",
+      "levering": "Op voorraad. Nu besteld, maandag 4 januari in huis",
+      "levering_check": "2026-12-31",
       "prev_price": 499.0,
       "prev_date": "2026-12-26"
     },
@@ -720,14 +729,15 @@
         "2026-12-26": 437.95,
         "2026-12-27": 437.95,
         "2026-12-29": 449.0,
-        "2026-12-30": 449.0
+        "2026-12-30": 449.0,
+        "2026-12-31": 449.0
       },
       "low_price": 437.95,
       "ph_ean": "6941948705722",
       "rating": 4.3,
-      "synced": "2026-12-30",
-      "levering": "Uiterlijk 7 januari in huis",
-      "levering_check": "2026-12-30",
+      "synced": "2026-12-31",
+      "levering": "Uiterlijk 8 januari in huis",
+      "levering_check": "2026-12-31",
       "prev_price": 437.95,
       "prev_date": "2026-12-27"
     }

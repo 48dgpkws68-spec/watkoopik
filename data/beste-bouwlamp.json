@@ -55,14 +55,15 @@
       "image": "https://media.s-bol.com/3pO99j0PP2kn/6PPmXR/375x840.jpg",
       "ph": {
         "2026-12-29": 76.0,
-        "2026-12-30": 76.0
+        "2026-12-30": 76.0,
+        "2026-12-31": 76.0
       },
       "low_price": 76.0,
       "ph_ean": "4007123684830",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31",
       "rating": 5.0,
-      "synced": "2026-12-30"
+      "synced": "2026-12-31"
     },
     {
       "brand": "Brennenstuhl",
@@ -96,14 +97,15 @@
       "image": "https://media.s-bol.com/NKE4gRNOJAoz/E6OVVN/546x840.jpg",
       "ph": {
         "2026-12-29": 197.23,
-        "2026-12-30": 207.0
+        "2026-12-30": 207.0,
+        "2026-12-31": 207.0
       },
       "low_price": 197.23,
       "ph_ean": "4007123681365",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31",
       "rating": 5.0,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 197.23,
       "prev_date": "2026-12-29"
     },
@@ -139,19 +141,20 @@
       "image": "https://media.s-bol.com/gNngjk1NDMY3/pGGKO6/550x551.jpg",
       "ph": {
         "2026-12-29": 132.0,
-        "2026-12-30": 132.0
+        "2026-12-30": 132.0,
+        "2026-12-31": 132.0
       },
       "low_price": 132.0,
       "ph_ean": "4007123676620",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31",
       "rating": 5.0,
-      "synced": "2026-12-30"
+      "synced": "2026-12-31"
     },
     {
       "brand": "Makita",
       "name": "DEADML805 Accu LED Bouwlamp 18V / 230V",
-      "price": 109.07,
+      "price": 112.5,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -179,21 +182,22 @@
       "image": "https://media.s-bol.com/nr5vq7JLWJq5/550x644.jpg",
       "ph": {
         "2026-12-29": 108.55,
-        "2026-12-30": 109.07
+        "2026-12-30": 109.07,
+        "2026-12-31": 112.5
       },
       "low_price": 108.55,
       "ph_ean": "0088381699303",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.7,
-      "synced": "2026-12-30",
-      "prev_price": 108.55,
-      "prev_date": "2026-12-29"
+      "synced": "2026-12-31",
+      "prev_price": 109.07,
+      "prev_date": "2026-12-30"
     },
     {
       "brand": "Bosch",
       "name": "Professional GLI 18V-1200 C accu bouwlamp",
-      "price": 75.09,
+      "price": 75.0,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -222,16 +226,17 @@
       "image": "https://media.s-bol.com/JGBAR2R0N5P/550x665.jpg",
       "ph": {
         "2026-12-29": 76.56,
-        "2026-12-30": 75.09
+        "2026-12-30": 75.09,
+        "2026-12-31": 75.0
       },
-      "low_price": 75.09,
+      "low_price": 75.0,
       "ph_ean": "3165140901239",
-      "levering": "Uiterlijk 6 januari in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Uiterlijk 7 januari in huis",
+      "levering_check": "2026-12-31",
       "rating": 5.0,
-      "synced": "2026-12-30",
-      "prev_price": 76.56,
-      "prev_date": "2026-12-29"
+      "synced": "2026-12-31",
+      "prev_price": 75.09,
+      "prev_date": "2026-12-30"
     },
     {
       "brand": "Ledvion",
@@ -239,7 +244,7 @@
       "price": 49.95,
       "score": 8.6,
       "label": "Beste prijs-kwaliteit",
-      "reviews": "bol-score 4,9 van 5",
+      "reviews": "bol-score 4,7 van 5",
       "ean": "8720707001941",
       "oneliner": "Zeer veel licht voor weinig geld, maar met een korte kabel.",
       "specs": {
@@ -265,14 +270,15 @@
       "image": "https://media.s-bol.com/4v1mBn6xX26J/m0oq9O/550x541.jpg",
       "ph": {
         "2026-12-29": 49.95,
-        "2026-12-30": 49.95
+        "2026-12-30": 49.95,
+        "2026-12-31": 49.95
       },
       "low_price": 49.95,
       "ph_ean": "8720707001941",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-30",
-      "rating": 4.9,
-      "synced": "2026-12-30"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-31",
+      "rating": 4.7,
+      "synced": "2026-12-31"
     },
     {
       "brand": "Einhell",
@@ -306,14 +312,15 @@
       "image": "https://media.s-bol.com/8yJGPkpv1962/QWR6x6l/550x715.jpg",
       "ph": {
         "2026-12-29": 61.0,
-        "2026-12-30": 61.0
+        "2026-12-30": 61.0,
+        "2026-12-31": 61.0
       },
       "low_price": 61.0,
       "ph_ean": "4006825637908",
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31",
       "rating": 5.0,
-      "synced": "2026-12-30"
+      "synced": "2026-12-31"
     },
     {
       "brand": "DeWalt",
@@ -350,10 +357,10 @@
       },
       "low_price": 116.0,
       "ph_ean": "5035048715048",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
+      "levering": "",
+      "levering_check": "2026-12-31",
       "rating": 5.0,
-      "synced": "2026-12-30"
+      "synced": "2026-12-31"
     },
     {
       "brand": "Smartwares",
@@ -386,14 +393,15 @@
       "image": "https://media.s-bol.com/KK8p076qKl8/349x840.jpg",
       "ph": {
         "2026-12-29": 27.99,
-        "2026-12-30": 27.99
+        "2026-12-30": 27.99,
+        "2026-12-31": 27.99
       },
       "low_price": 27.99,
       "ph_ean": "8711387507526",
-      "levering": "Op voorraad. Voor 17:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.6,
-      "synced": "2026-12-30"
+      "synced": "2026-12-31"
     },
     {
       "brand": "Aigostar",
@@ -426,14 +434,15 @@
       "image": "https://media.s-bol.com/mnjQLR19QvYE/wpylrQr/550x521.jpg",
       "ph": {
         "2026-12-29": 25.99,
-        "2026-12-30": 25.99
+        "2026-12-30": 25.99,
+        "2026-12-31": 25.99
       },
       "low_price": 25.99,
       "ph_ean": "8433325208776",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.5,
-      "synced": "2026-12-30"
+      "synced": "2026-12-31"
     }
   ],
   "guide": [

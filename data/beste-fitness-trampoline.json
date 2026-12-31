@@ -68,14 +68,15 @@
         "2026-12-26": 115.0,
         "2026-12-27": 115.0,
         "2026-12-29": 115.0,
-        "2026-12-30": 115.0
+        "2026-12-30": 115.0,
+        "2026-12-31": 115.0
       },
       "low_price": 115.0,
       "ph_ean": "8719425453576",
-      "levering": "Op voorraad. Voor 17:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 12:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.8,
-      "synced": "2026-12-30"
+      "synced": "2026-12-31"
     },
     {
       "brand": "VirtuFit",
@@ -122,14 +123,15 @@
         "2026-12-26": 64.95,
         "2026-12-27": 64.95,
         "2026-12-29": 64.95,
-        "2026-12-30": 64.95
+        "2026-12-30": 64.95,
+        "2026-12-31": 64.95
       },
       "low_price": 64.95,
       "ph_ean": "8718591684838",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Uiterlijk 5 januari in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.2,
-      "synced": "2026-12-30"
+      "synced": "2026-12-31"
     },
     {
       "brand": "bellicon",
@@ -176,13 +178,14 @@
         "2026-12-26": 592.6,
         "2026-12-27": 592.6,
         "2026-12-29": 592.6,
-        "2026-12-30": 592.6
+        "2026-12-30": 592.6,
+        "2026-12-31": 592.6
       },
       "low_price": 592.6,
       "ph_ean": "7640173391227",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
-      "synced": "2026-12-30"
+      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31",
+      "synced": "2026-12-31"
     },
     {
       "brand": "Zero Gravity",
@@ -229,13 +232,14 @@
         "2026-12-26": 169.0,
         "2026-12-27": 169.0,
         "2026-12-29": 169.0,
-        "2026-12-30": 169.0
+        "2026-12-30": 169.0,
+        "2026-12-31": 169.0
       },
       "low_price": 169.0,
       "ph_ean": "4262414361559",
-      "levering": "Uiterlijk 6 januari in huis",
-      "levering_check": "2026-12-30",
-      "synced": "2026-12-30"
+      "levering": "Uiterlijk 7 januari in huis",
+      "levering_check": "2026-12-31",
+      "synced": "2026-12-31"
     },
     {
       "brand": "DH FitLife",
@@ -282,14 +286,15 @@
         "2026-12-26": 76.0,
         "2026-12-27": 76.0,
         "2026-12-29": 76.0,
-        "2026-12-30": 76.0
+        "2026-12-30": 76.0,
+        "2026-12-31": 76.0
       },
       "low_price": 68.0,
       "ph_ean": "4260740861606",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Uiterlijk 5 januari in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.7,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 68.0,
       "prev_date": "2026-12-20"
     },
@@ -338,19 +343,20 @@
         "2026-12-26": 48.95,
         "2026-12-27": 48.95,
         "2026-12-29": 48.95,
-        "2026-12-30": 48.95
+        "2026-12-30": 48.95,
+        "2026-12-31": 48.95
       },
       "low_price": 48.95,
       "ph_ean": "8719325758375",
-      "levering": "Uiterlijk 2 januari in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Uiterlijk 5 januari in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.2,
-      "synced": "2026-12-30"
+      "synced": "2026-12-31"
     },
     {
       "brand": "Zonovi",
       "name": "Fitness Trampoline 106 cm",
-      "price": 89.99,
+      "price": 84.99,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -392,14 +398,17 @@
         "2026-12-26": 89.99,
         "2026-12-27": 89.99,
         "2026-12-29": 89.99,
-        "2026-12-30": 89.99
+        "2026-12-30": 89.99,
+        "2026-12-31": 84.99
       },
-      "low_price": 89.99,
+      "low_price": 84.99,
       "ph_ean": "8720299496422",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.5,
-      "synced": "2026-12-30"
+      "synced": "2026-12-31",
+      "prev_price": 89.99,
+      "prev_date": "2026-12-30"
     },
     {
       "brand": "Magic Circle",
@@ -446,13 +455,14 @@
         "2026-12-26": 269.0,
         "2026-12-27": 269.0,
         "2026-12-29": 269.0,
-        "2026-12-30": 269.0
+        "2026-12-30": 269.0,
+        "2026-12-31": 269.0
       },
       "low_price": 269.0,
       "ph_ean": "7423437637633",
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-30",
-      "synced": "2026-12-30"
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2026-12-31",
+      "synced": "2026-12-31"
     },
     {
       "brand": "BCAN",
@@ -502,10 +512,10 @@
       },
       "low_price": 119.99,
       "ph_ean": "0850083352172",
-      "levering": "1 - 2 weken",
-      "levering_check": "2026-12-30",
+      "levering": "",
+      "levering_check": "2026-12-31",
       "rating": 4.0,
-      "synced": "2026-12-30"
+      "synced": "2026-12-31"
     },
     {
       "brand": "Tunturi",
@@ -552,14 +562,15 @@
         "2026-12-26": 87.99,
         "2026-12-27": 87.99,
         "2026-12-29": 87.99,
-        "2026-12-30": 88.0
+        "2026-12-30": 88.0,
+        "2026-12-31": 88.0
       },
       "low_price": 87.99,
       "ph_ean": "8717842022405",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.1,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 87.99,
       "prev_date": "2026-12-29"
     }

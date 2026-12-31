@@ -62,13 +62,14 @@
       "ph": {
         "2026-12-27": 99.0,
         "2026-12-29": 99.0,
-        "2026-12-30": 99.0
+        "2026-12-30": 99.0,
+        "2026-12-31": 99.0
       },
       "low_price": 99.0,
       "ph_ean": "8718627098677",
-      "levering": "Uiterlijk 4 januari in huis",
-      "levering_check": "2026-12-30",
-      "synced": "2026-12-30"
+      "levering": "Uiterlijk 5 januari in huis",
+      "levering_check": "2026-12-31",
+      "synced": "2026-12-31"
     },
     {
       "brand": "YEE GOO",
@@ -105,13 +106,14 @@
       "ph": {
         "2026-12-27": 89.99,
         "2026-12-29": 89.99,
-        "2026-12-30": 89.99
+        "2026-12-30": 89.99,
+        "2026-12-31": 89.99
       },
       "low_price": 89.99,
       "ph_ean": "6978788003688",
-      "levering": "Uiterlijk 11 januari in huis",
-      "levering_check": "2026-12-30",
-      "synced": "2026-12-30"
+      "levering": "Uiterlijk 12 januari in huis",
+      "levering_check": "2026-12-31",
+      "synced": "2026-12-31"
     },
     {
       "brand": "Infinity Goods",
@@ -148,20 +150,21 @@
       "ph": {
         "2026-12-27": 99.95,
         "2026-12-29": 109.95,
-        "2026-12-30": 109.95
+        "2026-12-30": 109.95,
+        "2026-12-31": 109.95
       },
       "low_price": 99.95,
       "ph_ean": "8721022433264",
-      "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
-      "synced": "2026-12-30",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-31",
+      "synced": "2026-12-31",
       "prev_price": 99.95,
       "prev_date": "2026-12-27"
     },
     {
       "brand": "Trex Sport",
       "name": "TX-380MB Rigon",
-      "price": 99.89,
+      "price": 119.89,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 3,7 van 5",
@@ -193,13 +196,16 @@
       "ph": {
         "2026-12-27": 99.89,
         "2026-12-29": 99.89,
-        "2026-12-30": 99.89
+        "2026-12-30": 99.89,
+        "2026-12-31": 119.89
       },
       "low_price": 99.89,
       "ph_ean": "5902308235809",
-      "levering": "Uiterlijk 11 januari in huis",
-      "levering_check": "2026-12-30",
-      "synced": "2026-12-30"
+      "levering": "Uiterlijk 13 januari in huis",
+      "levering_check": "2026-12-31",
+      "synced": "2026-12-31",
+      "prev_price": 99.89,
+      "prev_date": "2026-12-30"
     },
     {
       "brand": "ZIPRO",
@@ -236,13 +242,14 @@
       "ph": {
         "2026-12-27": 98.99,
         "2026-12-29": 98.99,
-        "2026-12-30": 98.99
+        "2026-12-30": 98.99,
+        "2026-12-31": 98.99
       },
       "low_price": 98.99,
       "ph_ean": "5901793678009",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
-      "synced": "2026-12-30"
+      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31",
+      "synced": "2026-12-31"
     },
     {
       "brand": "AJ-Sports",
@@ -279,13 +286,14 @@
       "ph": {
         "2026-12-27": 99.99,
         "2026-12-29": 99.99,
-        "2026-12-30": 99.99
+        "2026-12-30": 99.99,
+        "2026-12-31": 99.99
       },
       "low_price": 99.99,
       "ph_ean": "8721225880773",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-30",
-      "synced": "2026-12-30"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-31",
+      "synced": "2026-12-31"
     },
     {
       "brand": "Trex Sport",
@@ -322,13 +330,14 @@
       "ph": {
         "2026-12-27": 99.89,
         "2026-12-29": 99.89,
-        "2026-12-30": 99.89
+        "2026-12-30": 99.89,
+        "2026-12-31": 99.89
       },
       "low_price": 99.89,
       "ph_ean": "5902308238268",
-      "levering": "Uiterlijk 11 januari in huis",
-      "levering_check": "2026-12-30",
-      "synced": "2026-12-30"
+      "levering": "Uiterlijk 13 januari in huis",
+      "levering_check": "2026-12-31",
+      "synced": "2026-12-31"
     },
     {
       "brand": "Trex Sport",
@@ -365,13 +374,14 @@
       "ph": {
         "2026-12-27": 68.0,
         "2026-12-29": 68.0,
-        "2026-12-30": 69.89
+        "2026-12-30": 69.89,
+        "2026-12-31": 69.89
       },
       "low_price": 68.0,
       "ph_ean": "5902308235076",
-      "levering": "Uiterlijk 11 januari in huis",
-      "levering_check": "2026-12-30",
-      "synced": "2026-12-30",
+      "levering": "Uiterlijk 13 januari in huis",
+      "levering_check": "2026-12-31",
+      "synced": "2026-12-31",
       "prev_price": 68.0,
       "prev_date": "2026-12-29"
     },
@@ -410,13 +420,14 @@
       "ph": {
         "2026-12-27": 79.89,
         "2026-12-29": 79.89,
-        "2026-12-30": 79.89
+        "2026-12-30": 79.89,
+        "2026-12-31": 79.89
       },
       "low_price": 79.89,
       "ph_ean": "5902308232464",
-      "levering": "Uiterlijk 11 januari in huis",
-      "levering_check": "2026-12-30",
-      "synced": "2026-12-30"
+      "levering": "Uiterlijk 13 januari in huis",
+      "levering_check": "2026-12-31",
+      "synced": "2026-12-31"
     },
     {
       "brand": "Hop-Sport",
@@ -453,13 +464,14 @@
       "ph": {
         "2026-12-27": 62.0,
         "2026-12-29": 62.0,
-        "2026-12-30": 62.0
+        "2026-12-30": 62.0,
+        "2026-12-31": 62.0
       },
       "low_price": 62.0,
       "ph_ean": "5902308219892",
-      "levering": "Uiterlijk 11 januari in huis",
-      "levering_check": "2026-12-30",
-      "synced": "2026-12-30"
+      "levering": "Uiterlijk 12 januari in huis",
+      "levering_check": "2026-12-31",
+      "synced": "2026-12-31"
     }
   ],
   "guide": [

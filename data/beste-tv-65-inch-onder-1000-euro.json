@@ -101,16 +101,17 @@
         "2026-12-26": 819.0,
         "2026-12-27": 819.0,
         "2026-12-29": 849.0,
-        "2026-12-30": 849.0
+        "2026-12-30": 849.0,
+        "2026-12-31": 849.0
       },
       "low_price": 789.0,
       "ph_ean": "8806099134341",
       "rating": 4.5,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 819.0,
       "prev_date": "2026-12-27",
-      "levering": "Op voorraad. Voor 14:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Voor 14:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Philips",
@@ -190,16 +191,17 @@
         "2026-12-26": 629.0,
         "2026-12-27": 689.0,
         "2026-12-29": 719.34,
-        "2026-12-30": 689.0
+        "2026-12-30": 689.0,
+        "2026-12-31": 689.0
       },
       "low_price": 612.03,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "ph_ean": "8718863051764",
       "prev_price": 719.34,
       "prev_date": "2026-12-29",
       "rating": 5.0,
-      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Nu besteld, maandag 4 januari in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "LG",
@@ -207,7 +209,7 @@
       "price": 799.0,
       "score": 8.7,
       "label": null,
-      "reviews": "bol-score 4,0 van 5",
+      "reviews": "bol-score 4,1 van 5",
       "oneliner": "LG QNED evo met Dolby Vision, 144 Hz VRR en webOS.",
       "specs": {
         "Paneel": "QNED evo, Precision Dimming Pro",
@@ -270,14 +272,15 @@
         "2026-12-26": 799.0,
         "2026-12-27": 799.0,
         "2026-12-29": 799.0,
-        "2026-12-30": 799.0
+        "2026-12-30": 799.0,
+        "2026-12-31": 799.0
       },
       "low_price": 799.0,
       "ph_ean": "8806096365472",
-      "rating": 4.0,
-      "synced": "2026-12-30",
-      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-30"
+      "rating": 4.1,
+      "synced": "2026-12-31",
+      "levering": "Op voorraad. Nu besteld, maandag 4 januari in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Xiaomi",
@@ -346,13 +349,15 @@
         "2026-12-24": 747.95,
         "2026-12-25": 747.95,
         "2026-12-26": 747.95,
-        "2026-12-27": 747.95
+        "2026-12-27": 747.95,
+        "2026-12-30": 747.95,
+        "2026-12-31": 747.95
       },
       "low_price": 698.99,
       "ph_ean": "6941948709294",
-      "synced": "2026-12-30",
-      "levering": "",
-      "levering_check": "2026-12-30",
+      "synced": "2026-12-31",
+      "levering": "Op voorraad. Nu besteld, maandag 4 januari in huis",
+      "levering_check": "2026-12-31",
       "prev_price": 698.99,
       "prev_date": "2026-12-14"
     },
@@ -402,14 +407,15 @@
         "2026-12-26": 699.0,
         "2026-12-27": 699.0,
         "2026-12-29": 868.69,
-        "2026-12-30": 799.0
+        "2026-12-30": 799.0,
+        "2026-12-31": 799.0
       },
       "low_price": 699.0,
       "ph_ean": "6942351434773",
       "rating": 4.4,
-      "synced": "2026-12-30",
-      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-30",
+      "synced": "2026-12-31",
+      "levering": "Op voorraad. Nu besteld, maandag 4 januari in huis",
+      "levering_check": "2026-12-31",
       "prev_price": 868.69,
       "prev_date": "2026-12-29"
     },
@@ -477,16 +483,17 @@
         "2026-12-26": 629.0,
         "2026-12-27": 629.0,
         "2026-12-29": 629.0,
-        "2026-12-30": 629.0
+        "2026-12-30": 629.0,
+        "2026-12-31": 629.0
       },
       "low_price": 584.03,
       "ph_ean": "8592344205514",
       "rating": 4.8,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 649.0,
       "prev_date": "2026-12-16",
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Philips",
@@ -554,16 +561,17 @@
         "2026-12-26": 599.0,
         "2026-12-27": 659.0,
         "2026-12-29": 659.0,
-        "2026-12-30": 599.0
+        "2026-12-30": 599.0,
+        "2026-12-31": 599.0
       },
       "low_price": 549.0,
       "ph_ean": "8718863051733",
       "rating": 5.0,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 659.0,
       "prev_date": "2026-12-29",
-      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Nu besteld, maandag 4 januari in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Samsung",
@@ -630,20 +638,21 @@
         "2026-12-26": 799.0,
         "2026-12-27": 799.0,
         "2026-12-29": 799.0,
-        "2026-12-30": 799.0
+        "2026-12-30": 799.0,
+        "2026-12-31": 799.0
       },
       "low_price": 699.0,
       "ph_ean": "8806099134600",
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 749.0,
       "prev_date": "2026-12-20",
-      "levering": "Op voorraad. Voor 14:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Voor 14:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Hisense",
       "name": "65E7S",
-      "price": 569.0,
+      "price": 548.0,
       "score": 8.1,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -683,16 +692,17 @@
         "2026-12-26": 549.0,
         "2026-12-27": 698.0,
         "2026-12-29": 603.0,
-        "2026-12-30": 569.0
+        "2026-12-30": 569.0,
+        "2026-12-31": 548.0
       },
-      "low_price": 549.0,
+      "low_price": 548.0,
       "ph_ean": "6942351431710",
-      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Nu besteld, maandag 4 januari in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.5,
-      "synced": "2026-12-30",
-      "prev_price": 603.0,
-      "prev_date": "2026-12-29"
+      "synced": "2026-12-31",
+      "prev_price": 569.0,
+      "prev_date": "2026-12-30"
     },
     {
       "brand": "TCL",
@@ -765,14 +775,15 @@
         "2026-12-26": 509.0,
         "2026-12-27": 509.0,
         "2026-12-29": 509.0,
-        "2026-12-30": 509.0
+        "2026-12-30": 509.0,
+        "2026-12-31": 509.0
       },
       "low_price": 509.0,
       "ph_ean": "5901292526986",
       "rating": 4.5,
-      "synced": "2026-12-30",
-      "levering": "Uiterlijk 4 januari in huis",
-      "levering_check": "2026-12-30"
+      "synced": "2026-12-31",
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2026-12-31"
     }
   ],
   "guide": [

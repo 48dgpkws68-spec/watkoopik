@@ -147,19 +147,20 @@
         "2026-12-26": 749.0,
         "2026-12-27": 749.0,
         "2026-12-29": 749.0,
-        "2026-12-30": 749.0
+        "2026-12-30": 749.0,
+        "2026-12-31": 749.0
       },
       "low_price": 749.0,
       "ph_ean": "6941948705043",
       "rating": 4.3,
-      "synced": "2026-12-30",
-      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-30"
+      "synced": "2026-12-31",
+      "levering": "Op voorraad. Nu besteld, maandag 4 januari in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "LG",
       "name": "75NU850B6LA",
-      "price": 710.7,
+      "price": 669.0,
       "score": 8.8,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 3,0 van 5",
@@ -221,21 +222,22 @@
         "2026-12-26": 679.0,
         "2026-12-27": 701.75,
         "2026-12-29": 689.0,
-        "2026-12-30": 710.7
+        "2026-12-30": 710.7,
+        "2026-12-31": 669.0
       },
       "low_price": 619.0,
       "ph_ean": "8806096703243",
-      "synced": "2026-12-30",
-      "prev_price": 689.0,
-      "prev_date": "2026-12-29",
+      "synced": "2026-12-31",
+      "prev_price": 710.7,
+      "prev_date": "2026-12-30",
       "rating": 3.0,
-      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-30"
+      "levering": "Uiterlijk 5 januari in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "LG",
       "name": "75NU900B6LA",
-      "price": 739.0,
+      "price": 689.0,
       "score": 8.5,
       "label": "Beste premium",
       "reviews": "",
@@ -297,15 +299,16 @@
         "2026-12-26": 739.0,
         "2026-12-27": 739.0,
         "2026-12-29": 739.0,
-        "2026-12-30": 739.0
+        "2026-12-30": 739.0,
+        "2026-12-31": 689.0
       },
       "low_price": 669.0,
       "ph_ean": "8806096716168",
-      "synced": "2026-12-30",
-      "prev_price": 749.0,
-      "prev_date": "2026-12-02",
-      "levering": "Uiterlijk 2 januari in huis",
-      "levering_check": "2026-12-30"
+      "synced": "2026-12-31",
+      "prev_price": 739.0,
+      "prev_date": "2026-12-30",
+      "levering": "Uiterlijk 5 januari in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Koorui",
@@ -362,14 +365,15 @@
         "2026-12-26": 629.0,
         "2026-12-27": 629.0,
         "2026-12-29": 629.0,
-        "2026-12-30": 629.0
+        "2026-12-30": 629.0,
+        "2026-12-31": 629.0
       },
       "low_price": 629.0,
       "ph_ean": "6940017328824",
       "rating": 3.7,
-      "synced": "2026-12-30",
-      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-30"
+      "synced": "2026-12-31",
+      "levering": "Op voorraad. Nu besteld, maandag 4 januari in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Xiaomi",
@@ -425,14 +429,15 @@
         "2026-12-26": 749.0,
         "2026-12-27": 749.0,
         "2026-12-29": 749.0,
-        "2026-12-30": 749.0
+        "2026-12-30": 749.0,
+        "2026-12-31": 749.0
       },
       "low_price": 749.0,
       "ph_ean": "6941948702417",
       "rating": 3.4,
-      "synced": "2026-12-30",
-      "levering": "Uiterlijk 7 januari in huis",
-      "levering_check": "2026-12-30"
+      "synced": "2026-12-31",
+      "levering": "Uiterlijk 8 januari in huis",
+      "levering_check": "2026-12-31"
     }
   ],
   "wissels": [

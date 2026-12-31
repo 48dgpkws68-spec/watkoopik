@@ -78,11 +78,11 @@
       "low_price": 132.05,
       "ph_ean": "8717591888970",
       "rating": 5.0,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 159.0,
       "prev_date": "2026-12-10",
       "levering": "",
-      "levering_check": "2026-12-30"
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Triumph Tree",
@@ -138,9 +138,9 @@
       "low_price": 66.95,
       "ph_ean": "8718861510638",
       "rating": 3.8,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "levering": "",
-      "levering_check": "2026-12-30",
+      "levering_check": "2026-12-31",
       "prev_price": 67.95,
       "prev_date": "2026-12-21"
     },
@@ -187,9 +187,9 @@
       "low_price": 144.99,
       "ph_ean": "8720362940777",
       "levering": "",
-      "levering_check": "2026-12-30",
+      "levering_check": "2026-12-31",
       "rating": 4.8,
-      "synced": "2026-12-30"
+      "synced": "2026-12-31"
     },
     {
       "brand": "Royal Christmas",
@@ -229,9 +229,9 @@
       "low_price": 189.05,
       "ph_ean": "8717591890157",
       "levering": "",
-      "levering_check": "2026-12-30",
+      "levering_check": "2026-12-31",
       "rating": 5.0,
-      "synced": "2026-12-30"
+      "synced": "2026-12-31"
     },
     {
       "brand": "Everlands",
@@ -278,14 +278,15 @@
         "2026-12-26": 134.95,
         "2026-12-27": 134.95,
         "2026-12-29": 134.95,
-        "2026-12-30": 134.95
+        "2026-12-30": 134.95,
+        "2026-12-31": 134.95
       },
       "low_price": 132.49,
       "ph_ean": "8720093398519",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.3,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 132.49,
       "prev_date": "2026-12-22"
     },
@@ -373,21 +374,22 @@
         "2026-12-26": 89.0,
         "2026-12-27": 89.0,
         "2026-12-29": 89.0,
-        "2026-12-30": 89.0
+        "2026-12-30": 89.0,
+        "2026-12-31": 89.0
       },
       "low_price": 79.99,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 79.99,
       "prev_date": "2026-12-08",
       "ph_ean": "8717931854375",
       "rating": 4.5,
-      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Voor 15:00 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Black Box Trees",
       "name": "Charlton smal 215 cm frosted",
-      "price": 56.82,
+      "price": 57.8,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -428,16 +430,17 @@
         "2026-12-26": 46.98,
         "2026-12-27": 57.26,
         "2026-12-29": 57.7,
-        "2026-12-30": 56.82
+        "2026-12-30": 56.82,
+        "2026-12-31": 57.8
       },
       "low_price": 46.98,
       "ph_ean": "8720967840328",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
+      "levering": "6 dagen",
+      "levering_check": "2026-12-31",
       "rating": 4.6,
-      "synced": "2026-12-30",
-      "prev_price": 57.7,
-      "prev_date": "2026-12-29"
+      "synced": "2026-12-31",
+      "prev_price": 56.82,
+      "prev_date": "2026-12-30"
     },
     {
       "brand": "Triumph Tree",
@@ -485,10 +488,10 @@
       },
       "low_price": 119.99,
       "ph_ean": "8712799685239",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
+      "levering": "",
+      "levering_check": "2026-12-31",
       "rating": 5.0,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 119.99,
       "prev_date": "2026-12-29"
     },
@@ -575,16 +578,17 @@
         "2026-12-26": 67.31,
         "2026-12-27": 69.99,
         "2026-12-29": 63.96,
-        "2026-12-30": 69.99
+        "2026-12-30": 69.99,
+        "2026-12-31": 69.99
       },
       "low_price": 50.99,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "ph_ean": "8718533661408",
       "rating": 4.9,
       "prev_price": 63.96,
       "prev_date": "2026-12-29",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Voor 23:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Triumph Tree",
@@ -636,16 +640,17 @@
         "2026-12-26": 128.99,
         "2026-12-27": 128.99,
         "2026-12-29": 128.99,
-        "2026-12-30": 135.99
+        "2026-12-30": 135.99,
+        "2026-12-31": 135.99
       },
       "low_price": 82.95,
       "ph_ean": "8712799685918",
       "rating": 4.3,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 128.99,
       "prev_date": "2026-12-29",
-      "levering": "Uiterlijk 7 januari in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Uiterlijk 8 januari in huis",
+      "levering_check": "2026-12-31"
     }
   ],
   "guide": [

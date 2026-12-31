@@ -81,7 +81,7 @@
     {
       "brand": "Excellent Trees",
       "name": "LED Stavanger 120 cm met 160 LED",
-      "price": 74.93,
+      "price": 89.0,
       "score": 9.1,
       "label": "Beste keuze",
       "reviews": "bol-score 4,3 van 5",
@@ -134,16 +134,18 @@
         "2026-12-23": 74.93,
         "2026-12-24": 74.93,
         "2026-12-25": 74.93,
-        "2026-12-26": 74.93
+        "2026-12-26": 74.93,
+        "2026-12-30": 74.93,
+        "2026-12-31": 89.0
       },
       "low_price": 74.93,
       "ph_ean": "8719323084254",
       "rating": 4.3,
-      "synced": "2026-12-30",
-      "prev_price": 79.5,
-      "prev_date": "2026-12-12",
-      "levering": "",
-      "levering_check": "2026-12-30"
+      "synced": "2026-12-31",
+      "prev_price": 74.93,
+      "prev_date": "2026-12-30",
+      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Black Box Trees",
@@ -204,16 +206,17 @@
         "2026-12-26": 33.99,
         "2026-12-27": 32.99,
         "2026-12-29": 30.99,
-        "2026-12-30": 30.99
+        "2026-12-30": 30.99,
+        "2026-12-31": 30.99
       },
       "low_price": 30.99,
       "ph_ean": "8718861279375",
       "rating": 4.0,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 32.99,
       "prev_date": "2026-12-27",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Black Box Trees",
@@ -259,9 +262,9 @@
       },
       "low_price": 59.95,
       "rating": 4.3,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "levering": "",
-      "levering_check": "2026-12-30"
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Costway",
@@ -322,15 +325,16 @@
         "2026-12-26": 65.04,
         "2026-12-27": 67.99,
         "2026-12-29": 67.99,
-        "2026-12-30": 67.99
+        "2026-12-30": 67.99,
+        "2026-12-31": 67.99
       },
       "low_price": 65.04,
       "ph_ean": "0602226108883",
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 65.04,
       "prev_date": "2026-12-26",
-      "levering": "Uiterlijk 11 januari in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Uiterlijk 12 januari in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Black Box Trees",
@@ -391,16 +395,17 @@
         "2026-12-26": 29.99,
         "2026-12-27": 29.24,
         "2026-12-29": 28.99,
-        "2026-12-30": 28.99
+        "2026-12-30": 28.99,
+        "2026-12-31": 28.99
       },
       "low_price": 28.99,
       "ph_ean": "8720983307294",
       "rating": 4.2,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 29.24,
       "prev_date": "2026-12-27",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Everlands",
@@ -451,13 +456,14 @@
         "2026-12-26": 86.95,
         "2026-12-27": 86.95,
         "2026-12-29": 68.95,
-        "2026-12-30": 68.95
+        "2026-12-30": 68.95,
+        "2026-12-31": 68.95
       },
       "low_price": 68.95,
       "ph_ean": "8720194597736",
-      "synced": "2026-12-30",
-      "levering": "Uiterlijk 12 januari in huis",
-      "levering_check": "2026-12-30",
+      "synced": "2026-12-31",
+      "levering": "Uiterlijk 13 januari in huis",
+      "levering_check": "2026-12-31",
       "prev_price": 86.95,
       "prev_date": "2026-12-27"
     },
@@ -520,14 +526,15 @@
         "2026-12-26": 79.99,
         "2026-12-27": 79.99,
         "2026-12-29": 79.99,
-        "2026-12-30": 79.99
+        "2026-12-30": 79.99,
+        "2026-12-31": 79.99
       },
       "low_price": 79.99,
       "ph_ean": "8720387612352",
       "rating": 5.0,
-      "synced": "2026-12-30",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30"
+      "synced": "2026-12-31",
+      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Black Box Trees",
@@ -580,9 +587,9 @@
       },
       "low_price": 44.99,
       "rating": 3.7,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "levering": "",
-      "levering_check": "2026-12-30",
+      "levering_check": "2026-12-31",
       "prev_price": 64.0,
       "prev_date": "2026-12-23"
     },
@@ -645,21 +652,22 @@
         "2026-12-26": 34.28,
         "2026-12-27": 33.99,
         "2026-12-29": 33.99,
-        "2026-12-30": 33.99
+        "2026-12-30": 33.99,
+        "2026-12-31": 33.99
       },
       "low_price": 32.79,
       "ph_ean": "8720845472481",
       "rating": 4.7,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 34.28,
       "prev_date": "2026-12-26",
-      "levering": "Uiterlijk 6 januari in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Uiterlijk 7 januari in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Aufun",
       "name": "Kunstkerstboom 120 cm met 120 LED",
-      "price": 33.99,
+      "price": 30.23,
       "score": 7.8,
       "label": null,
       "reviews": "bol-score 4,0 van 5",
@@ -715,16 +723,17 @@
         "2026-12-26": 31.0,
         "2026-12-27": 33.99,
         "2026-12-29": 33.99,
-        "2026-12-30": 33.99
+        "2026-12-30": 33.99,
+        "2026-12-31": 30.23
       },
-      "low_price": 31.0,
+      "low_price": 30.23,
       "ph_ean": "0795964257002",
       "rating": 4.0,
-      "synced": "2026-12-30",
-      "prev_price": 31.0,
-      "prev_date": "2026-12-26",
-      "levering": "Uiterlijk 6 januari in huis",
-      "levering_check": "2026-12-30"
+      "synced": "2026-12-31",
+      "prev_price": 33.99,
+      "prev_date": "2026-12-30",
+      "levering": "Uiterlijk 7 januari in huis",
+      "levering_check": "2026-12-31"
     }
   ],
   "wissels": [

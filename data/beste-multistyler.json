@@ -30,7 +30,7 @@
     {
       "brand": "Shark",
       "name": "FlexStyle 3-in-1 multistyler en föhn HD426SLEU",
-      "price": 174.0,
+      "price": 192.0,
       "score": 9.3,
       "label": "Beste keuze",
       "reviews": "bol-score 4,6 van 5",
@@ -61,16 +61,17 @@
       "ph": {
         "2026-12-27": 145.0,
         "2026-12-29": 199.99,
-        "2026-12-30": 174.0
+        "2026-12-30": 174.0,
+        "2026-12-31": 192.0
       },
       "low_price": 145.0,
       "ph_ean": "0622356306638",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.6,
-      "synced": "2026-12-30",
-      "prev_price": 199.99,
-      "prev_date": "2026-12-29"
+      "synced": "2026-12-31",
+      "prev_price": 174.0,
+      "prev_date": "2026-12-30"
     },
     {
       "brand": "Revamp",
@@ -106,14 +107,15 @@
       "ph": {
         "2026-12-27": 99.99,
         "2026-12-29": 99.99,
-        "2026-12-30": 99.99
+        "2026-12-30": 99.99,
+        "2026-12-31": 99.99
       },
       "low_price": 99.99,
       "ph_ean": "5010777154054",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.4,
-      "synced": "2026-12-30"
+      "synced": "2026-12-31"
     },
     {
       "brand": "Dyson",
@@ -149,14 +151,15 @@
       "ph": {
         "2026-12-27": 499.0,
         "2026-12-29": 499.0,
-        "2026-12-30": 534.0
+        "2026-12-30": 534.0,
+        "2026-12-31": 534.0
       },
       "low_price": 499.0,
       "ph_ean": "5025155129791",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.8,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 499.0,
       "prev_date": "2026-12-29"
     },
@@ -194,14 +197,15 @@
       "ph": {
         "2026-12-27": 259.99,
         "2026-12-29": 259.99,
-        "2026-12-30": 174.5
+        "2026-12-30": 174.5,
+        "2026-12-31": 174.5
       },
       "low_price": 174.5,
       "ph_ean": "0622356360074",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.6,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 259.99,
       "prev_date": "2026-12-29"
     },
@@ -239,14 +243,15 @@
       "ph": {
         "2026-12-27": 449.0,
         "2026-12-29": 449.0,
-        "2026-12-30": 449.0
+        "2026-12-30": 449.0,
+        "2026-12-31": 449.0
       },
       "low_price": 449.0,
       "ph_ean": "5025155140635",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.3,
-      "synced": "2026-12-30"
+      "synced": "2026-12-31"
     },
     {
       "brand": "Dryze",
@@ -282,19 +287,20 @@
       "ph": {
         "2026-12-27": 159.95,
         "2026-12-29": 159.95,
-        "2026-12-30": 159.95
+        "2026-12-30": 159.95,
+        "2026-12-31": 159.95
       },
       "low_price": 159.95,
       "ph_ean": "8721082817004",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 23:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.8,
-      "synced": "2026-12-30"
+      "synced": "2026-12-31"
     },
     {
       "brand": "BaByliss",
       "name": "Hydro Fusion 4-in-1 föhnborstel AS774E",
-      "price": 55.5,
+      "price": 61.1,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -325,16 +331,17 @@
       "ph": {
         "2026-12-27": 60.06,
         "2026-12-29": 63.96,
-        "2026-12-30": 55.5
+        "2026-12-30": 55.5,
+        "2026-12-31": 61.1
       },
       "low_price": 55.5,
       "ph_ean": "3030050179880",
-      "levering": "Uiterlijk 12 januari in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.6,
-      "synced": "2026-12-30",
-      "prev_price": 63.96,
-      "prev_date": "2026-12-29"
+      "synced": "2026-12-31",
+      "prev_price": 55.5,
+      "prev_date": "2026-12-30"
     },
     {
       "brand": "Carmen",
@@ -370,21 +377,22 @@
       "ph": {
         "2026-12-27": 98.99,
         "2026-12-29": 99.95,
-        "2026-12-30": 96.99
+        "2026-12-30": 96.99,
+        "2026-12-31": 96.99
       },
       "low_price": 96.99,
       "ph_ean": "8712876440300",
-      "levering": "Op voorraad. Voor 16:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 16:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.5,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 99.95,
       "prev_date": "2026-12-29"
     },
     {
       "brand": "Philips",
       "name": "7000 Series Air Styler BHA710/00",
-      "price": 59.99,
+      "price": 54.99,
       "score": 8.1,
       "label": null,
       "reviews": "bol-score 4,2 van 5",
@@ -415,16 +423,17 @@
       "ph": {
         "2026-12-27": 63.99,
         "2026-12-29": 65.51,
-        "2026-12-30": 59.99
+        "2026-12-30": 59.99,
+        "2026-12-31": 54.99
       },
-      "low_price": 59.99,
+      "low_price": 54.99,
       "ph_ean": "8720689003872",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.2,
-      "synced": "2026-12-30",
-      "prev_price": 65.51,
-      "prev_date": "2026-12-29"
+      "synced": "2026-12-31",
+      "prev_price": 59.99,
+      "prev_date": "2026-12-30"
     },
     {
       "brand": "ENZO",
@@ -460,14 +469,15 @@
       "ph": {
         "2026-12-27": 47.45,
         "2026-12-29": 54.0,
-        "2026-12-30": 54.0
+        "2026-12-30": 54.0,
+        "2026-12-31": 54.0
       },
       "low_price": 47.45,
       "ph_ean": "8721325477415",
       "levering": "6 dagen",
-      "levering_check": "2026-12-30",
+      "levering_check": "2026-12-31",
       "rating": 4.7,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 47.45,
       "prev_date": "2026-12-27"
     }

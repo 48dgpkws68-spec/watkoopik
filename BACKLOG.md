@@ -929,3 +929,9 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-trilplaat-onder-100-euro | sport | trilplaat onder 100 euro | De 10 beste trilplaten onder 100 euro van 2026 | 🏋️ (google_wacht)
 [x] beste-bokszak-onder-100-euro | sport | bokszak onder 100 euro | De 10 beste bokszakken onder 100 euro van 2026 | 🥊 (google_wacht)
 [x] beste-stepper-onder-100-euro | sport | stepper onder 100 euro | De 10 beste steppers onder 100 euro van 2026 | 🏃 (google_wacht)
+
+# ChatGPT-spoor nachtrun 31 dec 2026: vier nieuwe productsoorten (keuken, sport, tuin/dier, kantoor)
+[x] beste-sous-vide-stick | keuken | sous vide stick | De 10 beste sous-vide-sticks van 2026 | 🥩 (google_wacht)
+[x] beste-hartslagmeter-borstband | sport | hartslagmeter borstband | De 10 beste hartslagmeters met borstband van 2026 | ❤️ (google_wacht)
+[x] beste-vogelvoederhuisje | wonen | vogelvoederhuisje | De 10 beste vogelvoederhuisjes van 2026 | 🐦 (google_wacht)
+[x] beste-labelprinter | computer | labelprinter | De 10 beste labelprinters van 2026 | 🏷️ (google_wacht)

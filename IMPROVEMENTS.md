@@ -955,3 +955,9 @@ Elke avond kiest de verbeterronde 1 tot 3 verbeteringen op basis van Umami, Sear
 - Gedaan: leverbaar model uit de eigen lijst naar de kapotte plek, oude model op de vrijgekomen plek (score en label horen bij de plek, nr.-verwijzingen mee omgenummerd); verdict en FAQ mee: mini-led-tv (2 Hisense 75U7Q, 3 Hisense 55U7S PRO), crosstrainer-onder-400 (2 Sportstech CX608), crosstrainer-onder-300 (2 VirtuFit CTR1.2i), nintendo-switch (2 Switch 2 Pokémon Legends Z-A), smartwatch-onder-200 (2 Garmin Vivoactive 5), gaming-pc (3 Fractal North, 4 MSI Pano), sporthorloge-onder-300 (2 Amazfit T-Rex 3, 3 Huawei GT 5 Pro i.p.v. Polar boven de grens), loopband-ouderen (2 Tunturi T35), dekbed-onder-150 (3 Homescapes 260x220), tv-onder-400 (2 CHiQ U50QST).
 - Idee voor later: kerstboomgidsen, crosstrainer-onder-400 nr. 4 (Trex), airfryer-onder-150 en tekentablet nr. 2 (oude nr. 1) nog onleverbaar.
 - Voor Nick: niets.
+
+## 2026-12-31 (nacht 02:35, voorraad plek 1)
+- Signalen: voorraadmeting 31 dec 00:48: buiten seizoensgidsen 2 gidsen met onleverbare nr. 1, 26 met kapotte plek 2-3.
+- Gedaan: elektrische-tandenborstel (Sonicare 9900 Prestige -> DiamondClean 9000 HX9911, oude nr. 1 op plek 8), crosstrainer-onder-200 (Trex TX-400CT Dash -> VirtuFit CTR100, Trex op 3); score en label bij de plek, verdict en FAQ 1 mee. Live 200.
+- Idee voor later: 26 plekken 2-3 (o.a. airfryer-150, tekentablet, oordopjes-slapen, tv-75/85, warmtepompdroger, luchtreiniger-huisstofmijt).
+- Voor Nick: niets.

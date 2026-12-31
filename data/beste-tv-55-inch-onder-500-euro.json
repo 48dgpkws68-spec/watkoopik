@@ -64,7 +64,7 @@
       "low_price": 449.0,
       "ph_ean": "8806099133863",
       "rating": 4.7,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "ph": {
         "2026-12-03": 449.0,
         "2026-12-04": 449.0,
@@ -91,11 +91,12 @@
         "2026-12-26": 449.0,
         "2026-12-27": 449.0,
         "2026-12-29": 449.0,
-        "2026-12-30": 449.0
+        "2026-12-30": 449.0,
+        "2026-12-31": 449.0
       },
       "label": "Beste keuze",
-      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Nu besteld, maandag 4 januari in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "CHiQ",
@@ -165,17 +166,18 @@
         "2026-12-26": 429.0,
         "2026-12-27": 429.0,
         "2026-12-29": 469.0,
-        "2026-12-30": 469.0
+        "2026-12-30": 469.0,
+        "2026-12-31": 469.0
       },
       "low_price": 409.0,
       "ph_ean": "8592344205507",
       "rating": 4.8,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 429.0,
       "prev_date": "2026-12-27",
       "label": "Beste premium",
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Philips",
@@ -222,14 +224,15 @@
         "2026-12-26": 499.0,
         "2026-12-27": 485.0,
         "2026-12-29": 485.0,
-        "2026-12-30": 485.0
+        "2026-12-30": 485.0,
+        "2026-12-31": 485.0
       },
       "low_price": 485.0,
       "ph_ean": "8718863051757",
-      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Nu besteld, maandag 4 januari in huis",
+      "levering_check": "2026-12-31",
       "rating": 5.0,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 499.0,
       "prev_date": "2026-12-26"
     },
@@ -301,14 +304,15 @@
         "2026-12-26": 437.95,
         "2026-12-27": 437.95,
         "2026-12-29": 449.0,
-        "2026-12-30": 449.0
+        "2026-12-30": 449.0,
+        "2026-12-31": 449.0
       },
       "low_price": 437.95,
       "ph_ean": "6941948705722",
       "rating": 4.3,
-      "synced": "2026-12-30",
-      "levering": "Uiterlijk 7 januari in huis",
-      "levering_check": "2026-12-30",
+      "synced": "2026-12-31",
+      "levering": "Uiterlijk 8 januari in huis",
+      "levering_check": "2026-12-31",
       "prev_price": 437.95,
       "prev_date": "2026-12-27"
     },
@@ -380,16 +384,17 @@
         "2026-12-26": 399.0,
         "2026-12-27": 399.0,
         "2026-12-29": 429.0,
-        "2026-12-30": 429.0
+        "2026-12-30": 429.0,
+        "2026-12-31": 429.0
       },
       "low_price": 399.0,
       "ph_ean": "8592344206115",
       "rating": 4.3,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 399.0,
       "prev_date": "2026-12-27",
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "LG",
@@ -436,19 +441,20 @@
         "2026-12-26": 439.0,
         "2026-12-27": 439.0,
         "2026-12-29": 439.0,
-        "2026-12-30": 439.0
+        "2026-12-30": 439.0,
+        "2026-12-31": 439.0
       },
       "low_price": 439.0,
       "ph_ean": "8806096340295",
-      "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 12:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.4,
-      "synced": "2026-12-30"
+      "synced": "2026-12-31"
     },
     {
       "brand": "Horizon",
       "name": "55HL7590U/D",
-      "price": 409.0,
+      "price": 393.0,
       "score": 8.2,
       "reviews": "bol-score 5,0 van 5",
       "oneliner": "55 inch 4K met Google TV en vier HDMI-poorten.",
@@ -475,10 +481,10 @@
       "bol_title": "Horizon 55HL7590U/D Google TV 55 inch (140 cm) – 4K Ultra HD LED – Smart TV – Google Assistant – Google Cast",
       "url": "https://www.bol.com/nl/nl/p/horizon-smart-tv-55-inch-4k-ultra-hd-led-xt-line-google-tv-wifi-voice-assistant-frameless-slim-design/9300000197763224/",
       "image": "https://media.s-bol.com/gjy2Axp0Djo9/v2BRp9g/550x362.jpg",
-      "low_price": 409.0,
+      "low_price": 393.0,
       "ph_ean": "5949494026316",
       "rating": 5.0,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "ph": {
         "2026-12-03": 409.0,
         "2026-12-04": 409.0,
@@ -505,10 +511,13 @@
         "2026-12-26": 409.0,
         "2026-12-27": 409.0,
         "2026-12-29": 409.0,
-        "2026-12-30": 409.0
+        "2026-12-30": 409.0,
+        "2026-12-31": 393.0
       },
-      "levering": "Op voorraad. Voor 22:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Voor 22:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31",
+      "prev_price": 409.0,
+      "prev_date": "2026-12-30"
     },
     {
       "brand": "Sharp",
@@ -574,13 +583,14 @@
         "2026-12-26": 449.0,
         "2026-12-27": 449.0,
         "2026-12-29": 449.0,
-        "2026-12-30": 449.0
+        "2026-12-30": 449.0,
+        "2026-12-31": 449.0
       },
       "low_price": 449.0,
       "ph_ean": "5905683272896",
-      "synced": "2026-12-30",
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-30"
+      "synced": "2026-12-31",
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Hyundai",
@@ -615,7 +625,7 @@
       "low_price": 379.99,
       "ph_ean": "3700638501906",
       "rating": 4.7,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "ph": {
         "2026-12-03": 379.99,
         "2026-12-04": 379.99,
@@ -642,10 +652,11 @@
         "2026-12-26": 379.99,
         "2026-12-27": 379.99,
         "2026-12-29": 379.99,
-        "2026-12-30": 379.99
+        "2026-12-30": 379.99,
+        "2026-12-31": 379.99
       },
-      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Nu besteld, maandag 4 januari in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "TuTu",
@@ -680,7 +691,7 @@
       "low_price": 289.0,
       "ph_ean": "6940017325496",
       "rating": 4.0,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "ph": {
         "2026-12-03": 319.99,
         "2026-12-04": 319.99,
@@ -707,7 +718,7 @@
       },
       "label": "Beste prijs-kwaliteit",
       "levering": "",
-      "levering_check": "2026-12-30",
+      "levering_check": "2026-12-31",
       "prev_price": 289.0,
       "prev_date": "2026-12-19"
     }

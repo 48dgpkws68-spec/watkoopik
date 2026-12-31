@@ -132,17 +132,17 @@
       },
       "low_price": 119.99,
       "ph_ean": "8712799685239",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
+      "levering": "",
+      "levering_check": "2026-12-31",
       "rating": 5.0,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 119.99,
       "prev_date": "2026-12-29"
     },
     {
       "brand": "HOOMstyle",
       "name": "Excellent Slim 210 cm",
-      "price": 189.0,
+      "price": 132.5,
       "score": 9.0,
       "label": "Beste premium",
       "oneliner": "Boom van 121 cm breed met PE/PVC-takken, zonder verlichting.",
@@ -184,16 +184,17 @@
         "2026-12-26": 132.5,
         "2026-12-27": 189.0,
         "2026-12-29": 189.0,
-        "2026-12-30": 189.0
+        "2026-12-30": 189.0,
+        "2026-12-31": 132.5
       },
       "low_price": 132.5,
       "ph_ean": "8720955640954",
-      "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
-      "synced": "2026-12-30",
+      "levering": "Op voorraad. Voor 12:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31",
+      "synced": "2026-12-31",
       "rating": 4.1,
-      "prev_price": 132.5,
-      "prev_date": "2026-12-26"
+      "prev_price": 189.0,
+      "prev_date": "2026-12-30"
     },
     {
       "brand": "Everlands",
@@ -242,13 +243,14 @@
         "2026-12-26": 179.99,
         "2026-12-27": 179.99,
         "2026-12-29": 169.0,
-        "2026-12-30": 169.0
+        "2026-12-30": 169.0,
+        "2026-12-31": 169.0
       },
       "low_price": 139.99,
       "ph_ean": "8720093398526",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-30",
-      "synced": "2026-12-30",
+      "levering": "Op voorraad. Voor 15:00 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-31",
+      "synced": "2026-12-31",
       "rating": 4.3,
       "prev_price": 179.99,
       "prev_date": "2026-12-27"
@@ -256,7 +258,7 @@
     {
       "brand": "Excellent Trees",
       "name": "LED Stavanger 180 cm met 350 LED",
-      "price": 179.0,
+      "price": 189.0,
       "score": 8.9,
       "label": null,
       "oneliner": "Volle boom met 350 dimbare led, app-bediening en 3 jaar garantie.",
@@ -296,14 +298,18 @@
         "2026-12-23": 179.0,
         "2026-12-24": 179.0,
         "2026-12-25": 179.0,
-        "2026-12-26": 179.0
+        "2026-12-26": 179.0,
+        "2026-12-30": 179.0,
+        "2026-12-31": 189.0
       },
       "low_price": 179.0,
       "ph_ean": "8719323084391",
-      "levering": "",
-      "levering_check": "2026-12-30",
-      "synced": "2026-12-30",
-      "rating": 4.3
+      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31",
+      "synced": "2026-12-31",
+      "rating": 4.3,
+      "prev_price": 179.0,
+      "prev_date": "2026-12-30"
     },
     {
       "brand": "Maison Noelle",
@@ -351,13 +357,14 @@
         "2026-12-26": 107.95,
         "2026-12-27": 107.95,
         "2026-12-29": 107.95,
-        "2026-12-30": 107.95
+        "2026-12-30": 107.95,
+        "2026-12-31": 107.95
       },
       "low_price": 107.95,
       "ph_ean": "8721569480424",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-30",
-      "synced": "2026-12-30",
+      "levering_check": "2026-12-31",
+      "synced": "2026-12-31",
       "rating": 4.2
     },
     {
@@ -424,11 +431,11 @@
       },
       "low_price": 119.0,
       "ph_ean": "8718532241533",
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 125.0,
       "prev_date": "2026-12-22",
       "levering": "",
-      "levering_check": "2026-12-30"
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Black Box Trees",
@@ -473,9 +480,9 @@
       "low_price": 144.99,
       "ph_ean": "8720362940777",
       "levering": "",
-      "levering_check": "2026-12-30",
+      "levering_check": "2026-12-31",
       "rating": 4.8,
-      "synced": "2026-12-30"
+      "synced": "2026-12-31"
     },
     {
       "brand": "Royal Christmas",
@@ -538,15 +545,16 @@
         "2026-12-26": 99.0,
         "2026-12-27": 99.0,
         "2026-12-29": 99.0,
-        "2026-12-30": 99.0
+        "2026-12-30": 99.0,
+        "2026-12-31": 99.0
       },
       "low_price": 99.0,
       "ph_ean": "8717931854382",
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 119.0,
       "prev_date": "2026-12-16",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Voor 15:00 uur besteld, dinsdag in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Triumph Tree",
@@ -622,11 +630,11 @@
       },
       "low_price": 67.95,
       "ph_ean": "8718861510645",
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 70.95,
       "prev_date": "2026-12-26",
       "levering": "",
-      "levering_check": "2026-12-30"
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Black Box Trees",
@@ -685,16 +693,17 @@
         "2026-12-26": 75.95,
         "2026-12-27": 75.95,
         "2026-12-29": 75.95,
-        "2026-12-30": 73.0
+        "2026-12-30": 73.0,
+        "2026-12-31": 73.0
       },
       "low_price": 73.0,
       "ph_ean": "8720362914112",
       "rating": 4.0,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 75.95,
       "prev_date": "2026-12-29",
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2026-12-31"
     }
   ],
   "wissels": [

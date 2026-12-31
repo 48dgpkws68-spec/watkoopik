@@ -51,7 +51,6 @@
       "url": "https://www.bol.com/nl/nl/p/bosch-wng24405nl-serie-6-was-droogcombinatie/9300000165049511/",
       "image": "https://media.s-bol.com/DAQXo5YY6O9n/kG6kDr/550x766.jpg",
       "ph": {
-        "2026-10-31": 999.0,
         "2026-11-01": 999.0,
         "2026-11-02": 999.0,
         "2026-11-03": 999.0,
@@ -108,13 +107,14 @@
         "2026-12-26": 999.0,
         "2026-12-27": 999.0,
         "2026-12-29": 999.0,
-        "2026-12-30": 999.0
+        "2026-12-30": 999.0,
+        "2026-12-31": 999.0
       },
       "low_price": 999.0,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "ph_ean": "4242005376902",
-      "levering": "Uiterlijk 12 januari in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Uiterlijk 13 januari in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Samsung",
@@ -146,9 +146,8 @@
       "bol_title": "Samsung WD90DG5B15BH 5000-serie -Was-droogcombinatie - EcoBubble™ - 9/6 kg",
       "url": "https://www.bol.com/nl/nl/p/samsung-wd90dg5b15bh-5000-serie-was-droogcombinatie-ecobubble-9-6-kg/9300000183388881/",
       "image": "https://media.s-bol.com/6AZkvX7o8xP7/AD9pk43/550x770.jpg",
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "ph": {
-        "2026-10-31": 690.0,
         "2026-11-01": 690.0,
         "2026-11-02": 690.0,
         "2026-11-03": 690.0,
@@ -205,13 +204,14 @@
         "2026-12-26": 690.0,
         "2026-12-27": 690.0,
         "2026-12-29": 690.0,
-        "2026-12-30": 690.0
+        "2026-12-30": 690.0,
+        "2026-12-31": 690.0
       },
       "low_price": 690.0,
       "ph_ean": "8806095589473",
       "rating": 5.0,
-      "levering": "Op voorraad. Voor 23:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Voor 23:00 uur besteld, maandag in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Siemens",
@@ -274,14 +274,15 @@
         "2026-12-26": 1184.0,
         "2026-12-27": 1184.0,
         "2026-12-29": 1184.0,
-        "2026-12-30": 1184.0
+        "2026-12-30": 1184.0,
+        "2026-12-31": 1184.0
       },
       "low_price": 979.0,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 979.0,
       "prev_date": "2026-12-11",
-      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Nu besteld, maandag 4 januari in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "AEG",
@@ -313,9 +314,8 @@
       "bol_title": "AEG LWR75Q164 7000 ProSteam® - Was-droogcombinatie - Autodose - Condensatie - 10 kg - NL/FR",
       "url": "https://www.bol.com/nl/nl/p/aeg-lwr75q164-7000-prosteam-was-droogcombinatie-autodose-condensatie-10-kg/9300000134929312/",
       "image": "https://media.s-bol.com/Bj6XrAm09j3J/mBlYLr/550x771.jpg",
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "ph": {
-        "2026-10-31": 1165.0,
         "2026-11-01": 1165.0,
         "2026-11-02": 1165.0,
         "2026-11-03": 1165.0,
@@ -372,14 +372,15 @@
         "2026-12-26": 983.12,
         "2026-12-27": 983.12,
         "2026-12-29": 983.13,
-        "2026-12-30": 983.14
+        "2026-12-30": 983.14,
+        "2026-12-31": 983.14
       },
       "low_price": 949.0,
       "prev_price": 983.06,
       "prev_date": "2026-12-14",
       "ph_ean": "7332543984220",
-      "levering": "Uiterlijk 2 januari in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Uiterlijk 5 januari in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "LG",
@@ -387,7 +388,7 @@
       "price": 629.0,
       "score": 8.8,
       "label": null,
-      "reviews": "",
+      "reviews": "bol-score 5,0 van 5",
       "oneliner": "LG met direct aangedreven motor en stoom voor een scherpe prijs.",
       "specs": {
         "Wassen": "9 kg",
@@ -465,15 +466,17 @@
         "2026-12-26": 630.0,
         "2026-12-27": 630.0,
         "2026-12-29": 629.0,
-        "2026-12-30": 629.0
+        "2026-12-30": 629.0,
+        "2026-12-31": 629.0
       },
       "low_price": 613.0,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 630.0,
       "prev_date": "2026-12-27",
       "ph_ean": "8806096142653",
-      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Nu besteld, maandag 4 januari in huis",
+      "levering_check": "2026-12-31",
+      "rating": 5.0
     },
     {
       "brand": "Samsung",
@@ -505,7 +508,7 @@
       "bol_title": "Samsung AI Wash was-droogcombinatie 6000-serie WD90DG6B85BK",
       "url": "https://www.bol.com/nl/nl/p/samsung-ai-wash-was-droogcombinatie-6000-serie-wd90dg6b85bk/9300000183388882/",
       "image": "https://media.s-bol.com/N64NBZ6mOlmK/0RXKNPy/550x756.jpg",
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "ph": {
         "2026-10-31": 749.0,
         "2026-11-01": 749.0,
@@ -569,8 +572,8 @@
       "low_price": 749.0,
       "ph_ean": "8806095589589",
       "rating": 4.5,
-      "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
+      "levering": "",
+      "levering_check": "2026-12-31",
       "prev_price": 749.0,
       "prev_date": "2026-12-22"
     },
@@ -604,9 +607,8 @@
       "bol_title": "Bosch WNA13400NL - Serie 4 - Was-droogcombinatie Extra Stil - Wassen en drogen in 1 keer - 8KG/5KG - SpeedPerfect, tot 65% sneller wassen - Met stoom",
       "url": "https://www.bol.com/nl/nl/p/bosch-wna13400nl-serie-4-was-droogcombinatie/9300000020550028/",
       "image": "https://media.s-bol.com/7Ok9lQBkN4GG/k85KMKX/550x769.jpg",
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "ph": {
-        "2026-10-31": 749.0,
         "2026-11-01": 749.0,
         "2026-11-02": 749.0,
         "2026-11-03": 749.0,
@@ -663,20 +665,21 @@
         "2026-12-26": 749.0,
         "2026-12-27": 749.0,
         "2026-12-29": 749.0,
-        "2026-12-30": 749.0
+        "2026-12-30": 749.0,
+        "2026-12-31": 749.0
       },
       "low_price": 749.0,
       "ph_ean": "4242005250110",
       "rating": 4.5,
       "prev_price": 839.0,
       "prev_date": "2026-12-18",
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Beko",
       "name": "B5DT510446W AutoDose",
-      "price": 557.99,
+      "price": 529.0,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,0 van 5",
@@ -704,9 +707,8 @@
       "bol_title": "Beko B5DT510446W - AutoDose - RecycledTub™ - Was-droogcombinatie",
       "url": "https://www.bol.com/nl/nl/p/beko-b3dt58447w-recycledtub-was-droogcombinatie/9300000119917781/",
       "image": "https://media.s-bol.com/3p6nQ0Xr5xY9/5OLk4A/550x825.jpg",
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "ph": {
-        "2026-10-31": 543.99,
         "2026-11-01": 543.99,
         "2026-11-02": 557.99,
         "2026-11-03": 557.99,
@@ -763,20 +765,21 @@
         "2026-12-26": 529.0,
         "2026-12-27": 529.0,
         "2026-12-29": 561.99,
-        "2026-12-30": 557.99
+        "2026-12-30": 557.99,
+        "2026-12-31": 529.0
       },
       "low_price": 529.0,
-      "prev_price": 561.99,
-      "prev_date": "2026-12-29",
+      "prev_price": 557.99,
+      "prev_date": "2026-12-30",
       "ph_ean": "8690842533372",
       "rating": 4.0,
-      "levering": "Op voorraad. Voor 14:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Candy",
       "name": "BWR 495BL8-S",
-      "price": 431.0,
+      "price": 430.0,
       "score": 8.2,
       "label": null,
       "reviews": "",
@@ -840,15 +843,16 @@
         "2026-12-26": 399.0,
         "2026-12-27": 399.0,
         "2026-12-29": 417.0,
-        "2026-12-30": 431.0
+        "2026-12-30": 431.0,
+        "2026-12-31": 430.0
       },
       "low_price": 399.0,
       "ph_ean": "8059019105093",
-      "synced": "2026-12-30",
-      "prev_price": 417.0,
-      "prev_date": "2026-12-29",
-      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-30"
+      "synced": "2026-12-31",
+      "prev_price": 431.0,
+      "prev_date": "2026-12-30",
+      "levering": "Op voorraad. Nu besteld, maandag 4 januari in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Hisense",
@@ -880,7 +884,7 @@
       "bol_title": "Hisense WD3S9043BB3 - Was-droogcombinatie - Energieklasse A (-30%) - 9 kg wassen / 6 kg drogen - 1400 toeren - Connectlife WiFi - Stoomfunctie - LED display - Inverter motor - Zwart",
       "url": "https://www.bol.com/nl/nl/p/hisense-wd3s9043bb3-was-droogcombinatie-energieklasse-a-9-kg-wassen-6-kg-drogen-1400-toeren-connectlife-wifi-stoomfunctie-led-display-inverter-motor-zwart/9300000225484170/",
       "image": "https://media.s-bol.com/OjQmz088qWBR/4xrPLGx/550x774.jpg",
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "ph_ean": "6901101830982",
       "rating": 3.6,
       "ph": {
@@ -915,13 +919,14 @@
         "2026-12-26": 549.0,
         "2026-12-27": 549.0,
         "2026-12-29": 586.0,
-        "2026-12-30": 549.0
+        "2026-12-30": 549.0,
+        "2026-12-31": 549.0
       },
       "low_price": 519.0,
       "prev_price": 586.0,
       "prev_date": "2026-12-29",
-      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Nu besteld, maandag 4 januari in huis",
+      "levering_check": "2026-12-31"
     }
   ],
   "guide": [

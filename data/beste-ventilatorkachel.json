@@ -106,16 +106,17 @@
         "2026-12-26": 55.0,
         "2026-12-27": 55.0,
         "2026-12-29": 57.0,
-        "2026-12-30": 57.0
+        "2026-12-30": 57.0,
+        "2026-12-31": 57.0
       },
       "low_price": 43.99,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 55.0,
       "prev_date": "2026-12-27",
       "ph_ean": "3121040089613",
       "rating": 4.6,
-      "levering": "Op voorraad. Voor 16:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Uiterlijk 5 januari in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "VONROC",
@@ -197,21 +198,22 @@
         "2026-12-26": 36.95,
         "2026-12-27": 36.95,
         "2026-12-29": 36.95,
-        "2026-12-30": 26.95
+        "2026-12-30": 26.95,
+        "2026-12-31": 26.95
       },
       "low_price": 26.95,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "ph_ean": "8717479083374",
       "prev_price": 36.95,
       "prev_date": "2026-12-29",
       "rating": 4.5,
-      "levering": "Op voorraad. Voor 20:30 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Voor 12:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Rowenta",
       "name": "Intense Comfort SO2360",
-      "price": 61.55,
+      "price": 61.56,
       "score": 9.1,
       "label": "Beste premium",
       "reviews": "",
@@ -282,15 +284,16 @@
         "2026-12-26": 61.73,
         "2026-12-27": 66.19,
         "2026-12-29": 61.55,
-        "2026-12-30": 61.55
+        "2026-12-30": 61.55,
+        "2026-12-31": 61.56
       },
       "low_price": 61.55,
       "ph_ean": "3121040094617",
-      "synced": "2026-12-30",
-      "prev_price": 66.19,
-      "prev_date": "2026-12-27",
-      "levering": "Uiterlijk 2 januari in huis",
-      "levering_check": "2026-12-30"
+      "synced": "2026-12-31",
+      "prev_price": 61.55,
+      "prev_date": "2026-12-30",
+      "levering": "Uiterlijk 5 januari in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Dreo",
@@ -374,16 +377,17 @@
         "2026-12-26": 46.24,
         "2026-12-27": 46.24,
         "2026-12-29": 50.47,
-        "2026-12-30": 46.81
+        "2026-12-30": 46.81,
+        "2026-12-31": 46.81
       },
       "low_price": 44.84,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "ph_ean": "0810181280197",
       "prev_price": 50.47,
       "prev_date": "2026-12-29",
       "rating": 4.6,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Pro Breeze",
@@ -471,21 +475,22 @@
         "2026-12-26": 39.99,
         "2026-12-27": 39.99,
         "2026-12-29": 39.99,
-        "2026-12-30": 31.63
+        "2026-12-30": 31.63,
+        "2026-12-31": 31.63
       },
       "low_price": 31.63,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "ph_ean": "5060596023833",
       "prev_price": 39.99,
       "prev_date": "2026-12-29",
       "rating": 3.9,
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Eurom",
       "name": "VK2001",
-      "price": 30.12,
+      "price": 28.82,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -567,16 +572,17 @@
         "2026-12-26": 31.02,
         "2026-12-27": 31.02,
         "2026-12-29": 30.12,
-        "2026-12-30": 30.12
+        "2026-12-30": 30.12,
+        "2026-12-31": 28.82
       },
       "low_price": 28.12,
-      "synced": "2026-12-30",
-      "prev_price": 31.02,
-      "prev_date": "2026-12-27",
+      "synced": "2026-12-31",
+      "prev_price": 30.12,
+      "prev_date": "2026-12-30",
       "ph_ean": "8713415350234",
       "rating": 4.3,
-      "levering": "Op voorraad. Voor 12:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Voor 12:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "VONROC",
@@ -640,14 +646,15 @@
         "2026-12-26": 54.95,
         "2026-12-27": 54.95,
         "2026-12-29": 54.95,
-        "2026-12-30": 54.95
+        "2026-12-30": 54.95,
+        "2026-12-31": 54.95
       },
       "low_price": 54.95,
       "ph_ean": "8717479099566",
       "rating": 4.7,
-      "synced": "2026-12-30",
-      "levering": "Op voorraad. Voor 20:30 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30"
+      "synced": "2026-12-31",
+      "levering": "Op voorraad. Voor 12:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Trotec",
@@ -711,16 +718,17 @@
         "2026-12-26": 54.99,
         "2026-12-27": 54.99,
         "2026-12-29": 49.99,
-        "2026-12-30": 49.99
+        "2026-12-30": 49.99,
+        "2026-12-31": 49.99
       },
       "low_price": 49.49,
       "ph_ean": "4052138015858",
       "rating": 4.5,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 54.99,
       "prev_date": "2026-12-27",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Uiterlijk 5 januari in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Bestron",
@@ -807,14 +815,15 @@
         "2026-12-26": 20.99,
         "2026-12-27": 20.99,
         "2026-12-29": 19.99,
-        "2026-12-30": 19.99
+        "2026-12-30": 19.99,
+        "2026-12-31": 19.99
       },
       "low_price": 19.99,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "ph_ean": "8712184063901",
       "rating": 4.0,
-      "levering": "Op voorraad. Voor 17:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-31",
       "prev_price": 20.99,
       "prev_date": "2026-12-27"
     },
@@ -904,16 +913,17 @@
         "2026-12-26": 18.5,
         "2026-12-27": 18.5,
         "2026-12-29": 19.99,
-        "2026-12-30": 19.99
+        "2026-12-30": 19.99,
+        "2026-12-31": 19.99
       },
       "low_price": 18.5,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 18.5,
       "prev_date": "2026-12-27",
       "ph_ean": "8712836994980",
       "rating": 4.0,
-      "levering": "Op voorraad. Voor 17:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-31"
     }
   ],
   "guide": [

@@ -102,16 +102,17 @@
         "2026-12-26": 1299.0,
         "2026-12-27": 1499.0,
         "2026-12-29": 1499.0,
-        "2026-12-30": 1499.0
+        "2026-12-30": 1499.0,
+        "2026-12-31": 1499.0
       },
       "low_price": 1149.0,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "ph_ean": "6942351436074",
       "rating": 4.8,
       "prev_price": 1299.0,
       "prev_date": "2026-12-26",
-      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Nu besteld, maandag 4 januari in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Samsung",
@@ -152,14 +153,15 @@
         "2026-12-26": 1199.0,
         "2026-12-27": 1199.0,
         "2026-12-29": 999.0,
-        "2026-12-30": 999.0
+        "2026-12-30": 999.0,
+        "2026-12-31": 999.0
       },
       "low_price": 999.0,
       "ph_ean": "8806099585365",
-      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Nu besteld, maandag 4 januari in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.8,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 1199.0,
       "prev_date": "2026-12-27"
     },
@@ -212,8 +214,8 @@
       "low_price": 2737.0,
       "ph_ean": "5901292525255",
       "levering": "",
-      "levering_check": "2026-12-30",
-      "synced": "2026-12-30",
+      "levering_check": "2026-12-31",
+      "synced": "2026-12-31",
       "prev_price": 2738.0,
       "prev_date": "2026-12-20"
     },
@@ -254,14 +256,15 @@
         "2026-12-26": 1799.0,
         "2026-12-27": 1799.0,
         "2026-12-29": 2299.0,
-        "2026-12-30": 2299.0
+        "2026-12-30": 2299.0,
+        "2026-12-31": 2299.0
       },
       "low_price": 1799.0,
       "ph_ean": "5901292531751",
-      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Nu besteld, maandag 4 januari in huis",
+      "levering_check": "2026-12-31",
       "rating": 3.7,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 1799.0,
       "prev_date": "2026-12-27"
     },
@@ -347,16 +350,17 @@
         "2026-12-26": 1599.0,
         "2026-12-27": 1599.0,
         "2026-12-29": 1599.0,
-        "2026-12-30": 1459.0
+        "2026-12-30": 1459.0,
+        "2026-12-31": 1459.0
       },
       "low_price": 1299.0,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "ph_ean": "4548736172265",
       "rating": 4.5,
       "prev_price": 1599.0,
       "prev_date": "2026-12-29",
-      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Nu besteld, maandag 4 januari in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Sony",
@@ -423,20 +427,21 @@
         "2026-12-26": 1677.0,
         "2026-12-27": 1677.0,
         "2026-12-29": 1677.0,
-        "2026-12-30": 1677.0
+        "2026-12-30": 1677.0,
+        "2026-12-31": 1677.0
       },
       "low_price": 1677.0,
       "ph_ean": "4548736177888",
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 1679.0,
       "prev_date": "2026-12-11",
-      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-30"
+      "levering": "Op voorraad. Nu besteld, maandag 4 januari in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "LG",
       "name": "85NU850B6LA",
-      "price": 999.0,
+      "price": 969.0,
       "score": 8.4,
       "label": null,
       "reviews": "",
@@ -509,15 +514,16 @@
         "2026-12-26": 999.0,
         "2026-12-27": 999.0,
         "2026-12-29": 999.0,
-        "2026-12-30": 999.0
+        "2026-12-30": 999.0,
+        "2026-12-31": 969.0
       },
       "low_price": 876.0,
       "ph_ean": "8806096716274",
-      "synced": "2026-12-30",
-      "prev_price": 879.0,
-      "prev_date": "2026-12-03",
-      "levering": "Op voorraad. Voor 23:59 besteld, morgen in huis. Levering op afspraak",
-      "levering_check": "2026-12-30"
+      "synced": "2026-12-31",
+      "prev_price": 999.0,
+      "prev_date": "2026-12-30",
+      "levering": "Uiterlijk 5 januari in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "Hisense",
@@ -603,16 +609,17 @@
         "2026-12-26": 999.0,
         "2026-12-27": 1230.88,
         "2026-12-29": 1230.88,
-        "2026-12-30": 1230.88
+        "2026-12-30": 1230.88,
+        "2026-12-31": 1230.88
       },
       "low_price": 939.0,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "ph_ean": "6942351432076",
       "rating": 4.5,
       "prev_price": 999.0,
       "prev_date": "2026-12-26",
-      "levering": "Uiterlijk 11 januari in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Uiterlijk 12 januari in huis",
+      "levering_check": "2026-12-31"
     },
     {
       "brand": "TCL",
@@ -674,13 +681,14 @@
         "2026-12-26": 899.0,
         "2026-12-27": 899.0,
         "2026-12-29": 899.0,
-        "2026-12-30": 899.0
+        "2026-12-30": 899.0,
+        "2026-12-31": 899.0
       },
       "low_price": 899.0,
       "ph_ean": "5901292528607",
-      "synced": "2026-12-30",
-      "levering": "Uiterlijk 4 januari in huis",
-      "levering_check": "2026-12-30",
+      "synced": "2026-12-31",
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2026-12-31",
       "rating": 5.0
     },
     {
@@ -743,15 +751,16 @@
         "2026-12-26": 1099.0,
         "2026-12-27": 1099.0,
         "2026-12-29": 1099.0,
-        "2026-12-30": 1099.0
+        "2026-12-30": 1099.0,
+        "2026-12-31": 1099.0
       },
       "low_price": 1076.6,
       "ph_ean": "5905683275439",
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 1076.6,
       "prev_date": "2026-12-18",
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-30"
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2026-12-31"
     }
   ],
   "guide": [

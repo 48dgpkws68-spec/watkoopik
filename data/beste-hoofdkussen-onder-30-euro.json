@@ -67,14 +67,15 @@
       "image": "https://media.s-bol.com/mJQn6r3qNnyG/9QqRQ03/550x542.jpg",
       "ph": {
         "2026-12-29": 28.99,
-        "2026-12-30": 25.99
+        "2026-12-30": 25.99,
+        "2026-12-31": 25.99
       },
       "low_price": 25.99,
       "ph_ean": "8721325352910",
-      "levering": "Op voorraad. Voor 21:00 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.4,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 28.99,
       "prev_date": "2026-12-29"
     },
@@ -111,19 +112,20 @@
       "image": "https://media.s-bol.com/qvnq3Oq5507p/32GxJxM/550x440.jpg",
       "ph": {
         "2026-12-29": 15.95,
-        "2026-12-30": 15.95
+        "2026-12-30": 15.95,
+        "2026-12-31": 15.95
       },
       "low_price": 15.95,
       "ph_ean": "8720254296401",
-      "levering": "Op voorraad. Voor 17:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.5,
-      "synced": "2026-12-30"
+      "synced": "2026-12-31"
     },
     {
       "brand": "Sleep Comfy",
       "name": "Katoen Hoofdkussen Set van 2",
-      "price": 21.83,
+      "price": 24.95,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -153,14 +155,17 @@
       "image": "https://media.s-bol.com/YLOJ8NopyY1O/2RN86XK/550x508.jpg",
       "ph": {
         "2026-12-29": 21.83,
-        "2026-12-30": 21.83
+        "2026-12-30": 21.83,
+        "2026-12-31": 24.95
       },
       "low_price": 21.83,
       "ph_ean": "8720813991846",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-30",
+      "levering": "6 dagen",
+      "levering_check": "2026-12-31",
       "rating": 4.3,
-      "synced": "2026-12-30"
+      "synced": "2026-12-31",
+      "prev_price": 21.83,
+      "prev_date": "2026-12-30"
     },
     {
       "brand": "Basic",
@@ -195,19 +200,20 @@
       "image": "https://media.s-bol.com/mon59xOZk1AR/9QyjZZP/550x440.jpg",
       "ph": {
         "2026-12-29": 24.95,
-        "2026-12-30": 24.95
+        "2026-12-30": 24.95,
+        "2026-12-31": 24.95
       },
       "low_price": 24.95,
       "ph_ean": "8720254296395",
-      "levering": "Op voorraad. Voor 17:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.4,
-      "synced": "2026-12-30"
+      "synced": "2026-12-31"
     },
     {
       "brand": "Mexx",
       "name": "Excellent Hoofdkussen Soft Dons en Veren",
-      "price": 29.99,
+      "price": 59.99,
       "score": 8.7,
       "label": "Beste premium",
       "reviews": "bol-score 5,0 van 5",
@@ -238,14 +244,17 @@
       "image": "https://media.s-bol.com/qkZW141Q2jAG/319xoLp/550x245.jpg",
       "ph": {
         "2026-12-29": 29.99,
-        "2026-12-30": 29.99
+        "2026-12-30": 29.99,
+        "2026-12-31": 59.99
       },
       "low_price": 29.99,
       "ph_ean": "6097546548572",
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2026-12-31",
       "rating": 5.0,
-      "synced": "2026-12-30"
+      "synced": "2026-12-31",
+      "prev_price": 29.99,
+      "prev_date": "2026-12-30"
     },
     {
       "brand": "Slaapspeciaal",
@@ -280,14 +289,15 @@
       "image": "https://media.s-bol.com/m4wlmkolRZE0/2R7XVn1/550x545.jpg",
       "ph": {
         "2026-12-29": 29.95,
-        "2026-12-30": 29.2
+        "2026-12-30": 29.2,
+        "2026-12-31": 29.2
       },
       "low_price": 29.2,
       "ph_ean": "8720986801393",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.4,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 29.95,
       "prev_date": "2026-12-29"
     },
@@ -325,14 +335,15 @@
       "image": "https://media.s-bol.com/gl6KBJx43J16/Y78o5gn/550x550.jpg",
       "ph": {
         "2026-12-29": 27.16,
-        "2026-12-30": 14.99
+        "2026-12-30": 14.99,
+        "2026-12-31": 14.99
       },
       "low_price": 14.99,
       "ph_ean": "8721593251816",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2026-12-31",
       "rating": 5.0,
-      "synced": "2026-12-30",
+      "synced": "2026-12-31",
       "prev_price": 27.16,
       "prev_date": "2026-12-29"
     },
@@ -369,14 +380,15 @@
       "image": "https://media.s-bol.com/KZJW6zrjYKXG/550x432.jpg",
       "ph": {
         "2026-12-29": 24.95,
-        "2026-12-30": 24.95
+        "2026-12-30": 24.95,
+        "2026-12-31": 24.95
       },
       "low_price": 24.95,
       "ph_ean": "7434008591599",
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.4,
-      "synced": "2026-12-30"
+      "synced": "2026-12-31"
     },
     {
       "brand": "Ducky Dons",
@@ -412,19 +424,20 @@
       "image": "https://media.s-bol.com/wOVprD2PNlr/550x304.jpg",
       "ph": {
         "2026-12-29": 29.5,
-        "2026-12-30": 29.5
+        "2026-12-30": 29.5,
+        "2026-12-31": 29.5
       },
       "low_price": 29.5,
       "ph_ean": "8718719724354",
-      "levering": "Uiterlijk 4 januari in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Uiterlijk 5 januari in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.1,
-      "synced": "2026-12-30"
+      "synced": "2026-12-31"
     },
     {
       "brand": "Maqi Living",
       "name": "Dreamora Memory Foam Hoofdkussen",
-      "price": 28.99,
+      "price": 39.99,
       "score": 8.1,
       "label": null,
       "reviews": "bol-score 4,0 van 5",
@@ -455,14 +468,17 @@
       "image": "https://media.s-bol.com/gmNl6w38pEor/J8z8nw2/550x550.jpg",
       "ph": {
         "2026-12-29": 28.99,
-        "2026-12-30": 28.99
+        "2026-12-30": 28.99,
+        "2026-12-31": 39.99
       },
       "low_price": 28.99,
       "ph_ean": "8720598012392",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, morgen in huis",
-      "levering_check": "2026-12-30",
+      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
+      "levering_check": "2026-12-31",
       "rating": 4.0,
-      "synced": "2026-12-30"
+      "synced": "2026-12-31",
+      "prev_price": 28.99,
+      "prev_date": "2026-12-30"
     }
   ],
   "guide": [

@@ -140,34 +140,14 @@
   "zin": "len zodat de deken in de wasmachine mag. Kopers bij bol geven hem een score van 4,3 van 5 en noemen vooral de zachte fleece en de"
  },
  {
-  "gids": "beste-elektrische-deken-1-persoons",
-  "p": 9,
-  "naam": "TS 17 onderdeken 150 x 80 cm",
-  "veld": "text",
-  "soort": "score",
-  "claim": 4.2,
-  "bol": 4.4,
-  "zin": "e deken uitschakelt bij een storing of oververhitting. Kopers bij bol geven hem 4,2 van 5.\n\nDe besparing zit in twee punten. Er i"
- },
- {
-  "gids": "beste-elektrische-deken-1-persoons",
-  "p": 9,
-  "naam": "TS 17 onderdeken 150 x 80 cm",
-  "veld": "pros[2]",
-  "soort": "score",
-  "claim": 4.3,
-  "bol": 4.4,
-  "zin": "Bol-score van 4,3 van 5"
- },
- {
-  "gids": "beste-elektrische-deken",
-  "p": 4,
+  "gids": "beste-elektrische-deken-onder-100-euro",
+  "p": 6,
   "naam": "UB 33 onderdeken 150 x 80 cm",
   "veld": "text",
   "soort": "score",
-  "claim": 4.2,
-  "bol": 4.4,
-  "zin": "eeft 5 jaar garantie. Een aparte voetenzone heeft hij niet. De score bij bol is 4,2 van 5. Hij staat in deze lijst op de plaats v"
+  "claim": 4.4,
+  "bol": 4.3,
+  "zin": ", dat de temperatuur bewaakt en bij oververhitting uitschakelt. De bol-score is 4,4 van 5. Toch staat hij lager in deze lijst dan"
  },
  {
   "gids": "beste-elektrische-kachel-badkamer",
@@ -178,6 +158,26 @@
   "claim": 4.3,
   "bol": 4.4,
   "zin": " in, waarna hij zelf aan en uit schakelt. Kopers op bol geven hem gemiddeld een 4,3 van 5 en noemen vooral de prijs en de nette a"
+ },
+ {
+  "gids": "beste-elektrische-kachel-onder-100-euro",
+  "p": 3,
+  "naam": "Cozy olieradiator 2300 W 11 ribben",
+  "veld": "text",
+  "soort": "score",
+  "claim": 3.9,
+  "bol": 4.2,
+  "zin": "e 9,4 kilo zware radiator naar een andere kamer. Op bol heeft hij een score van 3,9 van 5."
+ },
+ {
+  "gids": "beste-elektrische-kachel",
+  "p": 3,
+  "naam": "Pangpang olieradiator 2300 W",
+  "veld": "text",
+  "soort": "score",
+  "claim": 4.6,
+  "bol": 4.7,
+  "zin": "orgen dat hij niet onnodig blijft branden.\n\nOp bol scoort de Pangpang gemiddeld 4,6 sterren. Kopers noemen hem stil, veilig en mooi"
  },
  {
   "gids": "beste-elektrische-openhaard-onder-300-euro",
@@ -200,6 +200,16 @@
   "zin": "Bol-score van 4,0 van 5, de laagste in deze lijst"
  },
  {
+  "gids": "beste-flanellen-dekbedovertrek",
+  "p": 8,
+  "naam": "Rib Flanel Dekbedovertrek Tweepersoons 200x220 Grijs",
+  "veld": "text",
+  "soort": "score",
+  "claim": 4.3,
+  "bol": 4.4,
+  "zin": "telsluiting, zodat je kussen er niet uit schuift. Op bol staat het op gemiddeld 4,3 van 5. Net als bij andere polyester fleece is"
+ },
+ {
   "gids": "beste-fleece-plaid",
   "p": 0,
   "naam": "Fleece Deken met kasjmier gevoel 240x220 cm",
@@ -218,6 +228,16 @@
   "claim": 4.6,
   "bol": 4.7,
   "zin": "Gemiddeld een 4,6 bij kopers op bol"
+ },
+ {
+  "gids": "beste-gaming-headset",
+  "p": 1,
+  "naam": "Cloud III",
+  "veld": "text",
+  "soort": "score",
+  "claim": 4.1,
+  "bol": 4.2,
+  "zin": "je en klinkt helder genoeg voor Discord of een teamgesprek. De score bij bol is 4,1 van 5. Bij bol is nu de uitvoering in zwart m"
  },
  {
   "gids": "beste-gaming-headset",
@@ -258,6 +278,36 @@
   "claim": 4.4,
   "bol": 4.3,
   "zin": "tikantelbeveiliging en een ODS-zuurstofbeveiliging zijn aanwezig. Kopers op bol geven hem gemiddeld een 4,4. Ze waarderen de flexibiliteit, maar vi"
+ },
+ {
+  "gids": "beste-infraroodpaneel",
+  "p": 9,
+  "naam": "PD-3850E infraroodpaneel 550 W 80 x 60 cm",
+  "veld": "text",
+  "soort": "score",
+  "claim": 3.4,
+  "bol": 3.5,
+  "zin": "ingsbeveiliging schakelt hem uit als het te heet wordt. Kopers op bol geven een 3,4 van 5. Reken met 550 watt op bijverwarming vo"
+ },
+ {
+  "gids": "beste-kerstboomverlichting",
+  "p": 4,
+  "naam": "Kerstverlichting Micro Cluster 1000 LED 20 m",
+  "veld": "text",
+  "soort": "score",
+  "claim": 4.3,
+  "bol": 4.4,
+  "zin": "e clusterverlichting, waardoor het effect zachter is.\n\nBij bol scoort het snoer 4,3 van 5. Kopers noemen de sfeervolle kleur en d"
+ },
+ {
+  "gids": "beste-kerstboomverlichting",
+  "p": 4,
+  "naam": "Kerstverlichting Micro Cluster 1000 LED 20 m",
+  "veld": "cons[0]",
+  "soort": "score",
+  "claim": 4.3,
+  "bol": 4.4,
+  "zin": "Bol-score 4,3 van 5"
  },
  {
   "gids": "beste-kerstcadeau-onder-25-euro",
@@ -850,6 +900,16 @@
   "zin": "omfort LUNA geeft voor ongeveer 150 euro minder een stoel met een bol-score van 5,0 van 5. De Aafinity staat daarom onderaan, al "
  },
  {
+  "gids": "beste-matrasbeschermer",
+  "p": 3,
+  "naam": "Topper molton 180x200",
+  "veld": "text",
+  "soort": "score",
+  "claim": 4.7,
+  "bol": 4.6,
+  "zin": "eeft een ander model nodig, want deze hoes heeft geen split. Bij bol scoort hij 4,7 van 5."
+ },
+ {
   "gids": "beste-multistyler",
   "p": 0,
   "naam": "FlexStyle 3-in-1 multistyler en föhn HD426SLEU",
@@ -880,6 +940,26 @@
   "zin": "ng werkt alleen samen met Apple-apparaten. Kopers op bol geven ze gemiddeld een 4,7 van 5. Heb je een iPhone en wil je één paar v"
  },
  {
+  "gids": "beste-plaid",
+  "p": 1,
+  "naam": "Fleece Deken met kasjmier gevoel 150x200 cm",
+  "veld": "text",
+  "soort": "score",
+  "claim": 4.6,
+  "bol": 4.7,
+  "zin": "ec fleece deken is een van de best beoordeelde plaids op bol, met gemiddeld een 4,6 van 5. Het geheim zit in de stof: een fijne m"
+ },
+ {
+  "gids": "beste-plaid",
+  "p": 1,
+  "naam": "Fleece Deken met kasjmier gevoel 150x200 cm",
+  "veld": "pros[0]",
+  "soort": "score",
+  "claim": 4.6,
+  "bol": 4.7,
+  "zin": "Gemiddeld een 4,6 bij kopers op bol"
+ },
+ {
   "gids": "beste-playstation-5",
   "p": 4,
   "naam": "PULSE draadloze gaming headset",
@@ -888,6 +968,26 @@
   "claim": 4.0,
   "bol": 4.3,
   "zin": " dan in onze gids met de beste gaming headsets. Bol-kopers geven deze PULSE een 4,0 van 5, lager dan de meeste andere Sony-produc"
+ },
+ {
+  "gids": "beste-playstation-5",
+  "p": 9,
+  "naam": "Access controller",
+  "veld": "text",
+  "soort": "score",
+  "claim": 3.8,
+  "bol": 4.0,
+  "zin": "ost hij ongeveer evenveel als een gewone DualSense. Kopers op bol geven hem een 3,8 van 5. Heb jij of iemand in je gezin moeite m"
+ },
+ {
+  "gids": "beste-robotstofzuiger-met-zelflegend-station-onder-500-euro",
+  "p": 8,
+  "naam": "QV 35S",
+  "veld": "text",
+  "soort": "score",
+  "claim": 4.7,
+  "bol": 4.6,
+  "zin": "tations, terwijl je het legen wel uit handen geeft. Kopers op bol geven hem een 4,7 van 5."
  },
  {
   "gids": "beste-robotstofzuiger-onder-300-euro",
@@ -1131,12 +1231,22 @@
  },
  {
   "gids": "beste-wake-up-light-onder-100-euro",
-  "p": 1,
-  "naam": "Wake Up Light Wekker met App en Bluetooth",
+  "p": 9,
+  "naam": "Wake-up Light met FM-radio",
   "veld": "text",
   "soort": "score",
-  "claim": 4.7,
-  "bol": 4.6,
-  "zin": "adio.\n\nMet Bluetooth gebruik je hem ook als kleine speaker. De score bij bol is 4,7 van 5, wat hoog is voor een model van rond de"
+  "claim": 4.0,
+  "bol": 3.7,
+  "zin": "ven uit.\n\nWhite noise, Bluetooth en een app heeft hij niet. De score bij bol is 4,0 van 5, de laagste in deze lijst. Igoods verme"
+ },
+ {
+  "gids": "beste-wake-up-light-onder-100-euro",
+  "p": 9,
+  "naam": "Wake-up Light met FM-radio",
+  "veld": "cons[0]",
+  "soort": "score",
+  "claim": 4.0,
+  "bol": 3.7,
+  "zin": "Bol-score 4,0 van 5 is de laagste in de lijst"
  }
 ]
