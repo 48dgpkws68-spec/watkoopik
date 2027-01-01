@@ -976,3 +976,11 @@ Elke avond kiest de verbeterronde 1 tot 3 verbeteringen op basis van Umami, Sear
 - Idee voor later: overige 50 producten boven de grens (plek 2+) vervangen; slaapbank-verdict noemt AMELIA en DONETO nog.
 - Voor Nick: niets.
 - Nameting 1 jan: alle 7 nieuwe modellen op de bovenste plekken leverbaar (voorraad --nu). Galaxy A27 (plek 2, smartphone-onder-300) staat in de voorraadmeting op 312,47, in bol_sync op 298,93; Redmi en g86 in de voorraadmeting onder 300, in bol_sync erboven. De twee bronnen geven voor dezelfde EAN een andere prijs (vermoedelijk goedkoopste aanbieder tegen de buy box); volgende ronde nakijken.
+
+## 2027-01-01 (verbeterronde avond)
+- Signalen: Umami en Search Console niet opgehaald (lokaal gewerkt, geen browser); bol-cijfers: niet automatisch beschikbaar.
+- Signalen: voorraad --nu 4990 EAN's, 320 niet leverbaar; build OK (654 gidsen), linkcontrole OK; prijsgrens 66 producten in 50 gidsen, smartphone-onder-400 nr. 1 Pixel 9a grijs sprong vandaag van 399 naar 599,95.
+- Gedaan: smartphone-onder-400 nr. 1 naar Pixel 9a paars (zelfde model, 349,90, geen wissel-regel); gidstekst en nadeel mee, kies_prijs --fix (33). Verwacht: januari-uitverkoopgids heeft weer een nr. 1 onder de grens.
+- Social: niet gecontroleerd deze ronde.
+- Idee voor later: smartphone-onder-500 nr. 2 OnePlus Nord 6 (519), laptop-onder-750 nr. 2 Acer AL16 (799), matras-onder-200 nr. 2 Lexzurn (209,99).
+- Voor Nick: niets.

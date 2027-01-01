@@ -61,13 +61,14 @@
         "2026-12-29": 2319.0,
         "2026-12-30": 2319.0,
         "2026-12-31": 2319.0,
-        "2027-01-01": 2319.0
+        "2027-01-01": 2319.0,
+        "2027-01-02": 2319.0
       },
       "low_price": 2315.0,
       "ph_ean": "8721447842030",
       "levering": "Uiterlijk 8 januari in huis",
-      "levering_check": "2027-01-01",
-      "synced": "2027-01-01",
+      "levering_check": "2027-01-02",
+      "synced": "2027-01-02",
       "prev_price": 2315.0,
       "prev_date": "2026-12-27"
     },
@@ -113,14 +114,15 @@
         "2026-12-29": 4239.0,
         "2026-12-30": 4239.0,
         "2026-12-31": 4239.0,
-        "2027-01-01": 4239.0
+        "2027-01-01": 4239.0,
+        "2027-01-02": 4239.0
       },
       "low_price": 3399.0,
       "ph_ean": "5055948963295",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01",
+      "levering_check": "2027-01-02",
       "rating": 4.9,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 3399.0,
       "prev_date": "2026-12-27"
     },
@@ -212,16 +214,17 @@
         "2026-12-29": 3195.0,
         "2026-12-30": 3249.0,
         "2026-12-31": 3249.0,
-        "2027-01-01": 3249.0
+        "2027-01-01": 3249.0,
+        "2027-01-02": 3249.0
       },
       "low_price": 2789.0,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 3195.0,
       "prev_date": "2026-12-29",
       "ph_ean": "8721447841620",
       "rating": 5.0,
       "levering": "Uiterlijk 8 januari in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "MSI",
@@ -254,9 +257,8 @@
       "bol_title": "MSI Pano Gaming PC - AMD Ryzen 7 9800X3D - Radeon RX 9070 XT - 32 GB RAM - 1 TB SSD - WiFi - BT",
       "url": "https://www.bol.com/nl/nl/p/msi-pano-gaming-pc-amd-ryzen-7-9800x3d-radeon-rx-9070-xt-32-gb-ram-1-tb-ssd-wifi-bt/9300000266928300/",
       "image": "https://media.s-bol.com/m3mp8Wn71kqn/4RmYDxV/550x590.jpg",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "ph": {
-        "2026-11-02": 2375.0,
         "2026-11-03": 2375.0,
         "2026-11-04": 2375.0,
         "2026-11-05": 2375.0,
@@ -313,14 +315,15 @@
         "2026-12-29": 2679.0,
         "2026-12-30": 2679.0,
         "2026-12-31": 2679.0,
-        "2027-01-01": 2679.0
+        "2027-01-01": 2679.0,
+        "2027-01-02": 2679.0
       },
       "low_price": 2325.0,
       "prev_price": 2649.0,
       "prev_date": "2026-12-27",
       "ph_ean": "8721447841965",
       "levering": "Uiterlijk 8 januari in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "AZZA",
@@ -353,9 +356,8 @@
       "bol_title": "AZZA Prime Gaming PC - AMD Ryzen 7 5700X - NVIDIA RTX 5070 - 32 GB RAM - 1 TB SSD - WiFi",
       "url": "https://www.bol.com/nl/nl/p/azza-prime-argb-gaming-pc-amd-ryzen-7-5700x-geforce-rtx-5070-12-gddr7-32-gb-ddr4-1-tb-ssd-nvme-windows-11-pro/9300000228944025/",
       "image": "https://media.s-bol.com/JBGDmWvMAxYy/8q5V6Lj/550x681.jpg",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "ph": {
-        "2026-11-02": 1719.0,
         "2026-11-03": 1719.0,
         "2026-11-04": 1719.0,
         "2026-11-05": 1719.0,
@@ -412,7 +414,8 @@
         "2026-12-29": 1825.0,
         "2026-12-30": 1825.0,
         "2026-12-31": 1825.0,
-        "2027-01-01": 1825.0
+        "2027-01-01": 1825.0,
+        "2027-01-02": 1825.0
       },
       "low_price": 1699.0,
       "prev_price": 1809.0,
@@ -420,7 +423,7 @@
       "ph_ean": "8721161189695",
       "rating": 5.0,
       "levering": "Uiterlijk 8 januari in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Scan",
@@ -475,9 +478,9 @@
       "low_price": 2299.0,
       "ph_ean": "5055948963264",
       "rating": 4.9,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "levering": "",
-      "levering_check": "2027-01-01",
+      "levering_check": "2027-01-02",
       "prev_price": 2299.0,
       "prev_date": "2026-12-27",
       "label": null
@@ -553,11 +556,11 @@
       },
       "low_price": 2499.0,
       "ph_ean": "5055948963271",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 2599.99,
       "prev_date": "2026-12-15",
       "levering": "",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Lenovo",
@@ -601,66 +604,58 @@
         "2026-12-29": 2299.0,
         "2026-12-30": 2299.0,
         "2026-12-31": 2299.0,
-        "2027-01-01": 2299.0
+        "2027-01-01": 2299.0,
+        "2027-01-02": 2299.0
       },
       "low_price": 1699.0,
       "ph_ean": "0199274389871",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01",
+      "levering_check": "2027-01-02",
       "rating": 5.0,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 1699.0,
       "prev_date": "2026-12-27"
     },
     {
-      "brand": "Lenovo",
-      "name": "LOQ Tower 26ADR10 91DF004AMH (Ryzen 7 8745HX, RTX 5060)",
-      "price": 1375.95,
-      "score": 8.4,
+      "brand": "MSI",
+      "name": "Pano Gaming PC (Ryzen 7 5700X, RTX 5060)",
+      "price": 1485.0,
+      "score": 8.3,
       "label": null,
-      "reviews": "",
-      "oneliner": "Compacte en zuinige instap-gaming pc van Lenovo.",
+      "reviews": "bol-score 5,0 van 5",
+      "ean": "8721447841897",
+      "oneliner": "1080p-gaming pc met 32 GB geheugen en waterkoeling.",
       "specs": {
-        "Processor": "AMD Ryzen 7 8745HX",
+        "Processor": "AMD Ryzen 7 5700X",
         "Videokaart": "RTX 5060 (8 GB)",
-        "Geheugen": "16 GB DDR5",
+        "Geheugen": "32 GB DDR4",
         "Opslag": "1 TB SSD",
         "Geschikt voor": "1080p op hoog"
       },
       "pros": [
-        "Kleine kast die makkelijk op of naast het bureau past",
-        "Zuinige processor, dus stil en koel",
-        "1 TB SSD en een vrij geheugenslot voor later",
-        "Lenovo-service en Vantage-software"
+        "Ruim 32 GB geheugen in twee modules",
+        "Waterkoeling houdt de processor koel en stil",
+        "Stevige voeding van 720 W, ruimte voor een zwaardere videokaart",
+        "Wifi en Windows 11 Pro"
       ],
       "cons": [
-        "Processor is een laptopchip, minder upgradebaar",
-        "16 GB werkgeheugen in één module, 8 GB videogeheugen beperkt 1440p"
+        "AM4-platform krijgt geen nieuwe processors meer",
+        "RTX 5060 is bedoeld voor 1080p, niet voor 1440p op hoog"
       ],
-      "ideal": "Wie een kleine, stille pc zoekt voor 1080p-gaming in de woonkamer of op een klein bureau.",
-      "text": "De Lenovo LOQ Tower is een compacte gaming pc die anders in elkaar zit dan de rest van deze lijst. De AMD Ryzen 7 8745HX is eigenlijk een processor uit gaming laptops, met acht kernen, een turbo tot 5,1 GHz en een laag stroomverbruik. Daardoor kan de kast klein blijven en blijft de pc koel en stil. Voor gamen is hij snel genoeg, zeker in combinatie met de RTX 5060, die in 1080p de beperkende factor is.\n\nIn 1080p op hoge instellingen speel je moderne games vloeiend en met DLSS 4 haal je in shooters en racegames hoge framerates. Deze uitvoering heeft 16 GB DDR5 in één module, een 1 TB SSD, wifi 6 en Windows 11 Home. Het tweede geheugenslot is vrij, dus uitbreiden naar 32 GB is eenvoudig. Het nadeel van de laptopprocessor is dat je hem later niet kunt vervangen en de kleine kast laat weinig ruimte voor een grotere videokaart. Voor een klein bureau of een plek naast de tv is dit een nette keuze.",
-      "ean": "0199275159718",
-      "bol_title": "Lenovo LOQ 26ADR10 - 91DF004AMH",
-      "url": "https://www.bol.com/nl/nl/p/lenovo-loq-26adr10-91df004amh/9300000286511069/",
-      "image": "https://media.s-bol.com/NqynOZopJKRN/1rD1w30/407x840.jpg",
+      "ideal": "Gamers met een 1080p-scherm die een complete pc willen die later nog een betere videokaart aankan.",
+      "text": "De MSI Pano Gaming PC met RTX 5060 is een kleinere broer van de Pano op nummer 4. Binnenin zit een AMD Ryzen 7 5700X met acht kernen en een turbo tot 4,6 GHz, gekoeld met een waterkoeler. Samen met de RTX 5060 met 8 GB speel je moderne games vloeiend in 1080p op hoge instellingen. Met DLSS 4 haal je in shooters en racegames hoge framerates.\n\nHet werkgeheugen is ruim: 32 GB DDR4 in twee modules van 16 GB, zodat de geheugenkanalen allebei gebruikt worden. Daarnaast krijg je een SSD van 1 TB, wifi en Windows 11 Pro. De voeding van 720 W is zwaarder dan nodig, wat handig is als je later een snellere videokaart wilt plaatsen. Let op: de 5700X draait op het oudere AM4-platform, een nieuwe processor erin zetten wordt dus lastig. Voor wie vooral een videokaart-upgrade in gedachten heeft, is dat geen probleem.",
+      "bol_title": "MSI Pano Gaming PC - AMD Ryzen 7 5700X - NVIDIA RTX 5060 - 32 GB RAM - 1 TB SSD - WiFi - Waterkoeling",
+      "url": "https://www.bol.com/nl/nl/p/msi-pano-argb-gaming-pc-amd-ryzen-7-5700x-nvidia-rtx-5060-32-gb-ddr4-1-tb-ssd-wifi-waterkoeling-windows-11-pro/9300000265075558/",
+      "image": "https://media.s-bol.com/BWmmwn156Pgn/8qprPN5/550x594.jpg",
       "ph": {
-        "2026-12-11": 1375.95,
-        "2026-12-12": 1375.95,
-        "2026-12-13": 1375.95,
-        "2026-12-14": 1375.95,
-        "2026-12-15": 1375.95,
-        "2026-12-16": 1375.95,
-        "2026-12-18": 1375.95,
-        "2026-12-19": 1375.95,
-        "2026-12-20": 1375.95,
-        "2026-12-21": 1375.95,
-        "2026-12-22": 1375.95
+        "2027-01-02": 1485.0
       },
-      "low_price": 1375.95,
-      "ph_ean": "0199275159718",
-      "synced": "2027-01-01",
-      "levering": "",
-      "levering_check": "2027-01-01"
+      "low_price": 1485.0,
+      "ph_ean": "8721447841897",
+      "levering": "Uiterlijk 8 januari in huis",
+      "levering_check": "2027-01-02",
+      "rating": 5.0,
+      "synced": "2027-01-02"
     },
     {
       "brand": "Scan",
@@ -742,16 +737,17 @@
         "2026-12-29": 1299.0,
         "2026-12-30": 1299.0,
         "2026-12-31": 1299.0,
-        "2027-01-01": 1299.0
+        "2027-01-01": 1299.0,
+        "2027-01-02": 1299.0
       },
       "low_price": 999.0,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "ph_ean": "5055948968580",
       "prev_price": 1049.0,
       "prev_date": "2026-12-27",
       "rating": 4.9,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     }
   ],
   "guide": [
@@ -803,7 +799,7 @@
     },
     {
       "q": "Kun je een gaming pc later upgraden?",
-      "a": "Bij de meeste pc's kun je werkgeheugen, opslag en de videokaart vervangen. Let wel op de voeding en de ruimte in de kast. Compacte merk-pc's zoals de Lenovo LOQ Tower zijn lastiger te upgraden. Een AM5-platform met Ryzen 7000 of 9000 krijgt nog nieuwe processors, AM4 niet meer."
+      "a": "Bij de meeste pc's kun je werkgeheugen, opslag en de videokaart vervangen. Let wel op de voeding en de ruimte in de kast. Een AM5-platform met Ryzen 7000 of 9000 krijgt nog nieuwe processors, AM4 niet meer."
     },
     {
       "q": "Hoeveel stroom verbruikt een gaming pc?",
@@ -819,7 +815,7 @@
     "keuzes": [
       {
         "h": "Op welke monitor speel je?",
-        "p": "Je scherm bepaalt welke videokaart je nodig hebt. Voor 1080p is een RTX 5060 genoeg, zoals in de nr. 10 Scan 3XS Vista (€ 1.299) of de nr. 9 Lenovo LOQ Tower (€ 1.376). Voor 1440p kies je een RTX 5070, zoals in de nr. 1 AZZA Prime met Ryzen 7 7800X3D (€ 2.319). Wil je 4K spelen, dan past de nr. 2 Scan 3XS Elite Stage 7 met RTX 5080 (€ 4.239)."
+        "p": "Je scherm bepaalt welke videokaart je nodig hebt. Voor 1080p is een RTX 5060 genoeg, zoals in de nr. 10 Scan 3XS Vista (€ 1.299) of de nr. 9 MSI Pano met RTX 5060 (€ 1.485). Voor 1440p kies je een RTX 5070, zoals in de nr. 1 AZZA Prime met Ryzen 7 7800X3D (€ 2.319). Wil je 4K spelen, dan past de nr. 2 Scan 3XS Elite Stage 7 met RTX 5080 (€ 4.239)."
       },
       {
         "h": "Hoeveel videogeheugen wil je?",
@@ -831,7 +827,7 @@
       },
       {
         "h": "Wat is je budget?",
-        "p": "Met € 1.000 tot € 1.700 speel je in 1080p, met de nr. 10 Scan, de nr. 9 Lenovo LOQ of de nr. 8 Lenovo Legion T5 met RTX 5060 Ti (€ 2.299). De goedkoopste RTX 5070 is de nr. 5 AZZA Prime (€ 1.825), al zijn de processor en het DDR4-geheugen een oudere generatie. Voor bijna € 500 meer krijg je met de nr. 1 AZZA Prime een nieuwer AM5-platform met DDR5 en een X3D-processor."
+        "p": "Met € 1.000 tot € 1.700 speel je in 1080p, met de nr. 10 Scan, de nr. 9 MSI Pano of de nr. 8 Lenovo Legion T5 met RTX 5060 Ti (€ 2.299). De goedkoopste RTX 5070 is de nr. 5 AZZA Prime (€ 1.825), al zijn de processor en het DDR4-geheugen een oudere generatie. Voor bijna € 500 meer krijg je met de nr. 1 AZZA Prime een nieuwer AM5-platform met DDR5 en een X3D-processor."
       }
     ],
     "wanneer": [
