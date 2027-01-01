@@ -101,16 +101,17 @@
         "2026-12-27": 791.0,
         "2026-12-29": 791.0,
         "2026-12-30": 790.99,
-        "2026-12-31": 785.45
+        "2026-12-31": 785.45,
+        "2027-01-01": 785.45
       },
       "low_price": 785.45,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "ph_ean": "9502524224760",
       "prev_price": 790.99,
       "prev_date": "2026-12-30",
       "rating": 5.0,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-31"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2027-01-01"
     },
     {
       "brand": "Potensic",
@@ -187,16 +188,17 @@
         "2026-12-27": 499.99,
         "2026-12-29": 500.0,
         "2026-12-30": 500.0,
-        "2026-12-31": 500.0
+        "2026-12-31": 500.0,
+        "2027-01-01": 500.0
       },
       "low_price": 424.99,
       "ph_ean": "6978392911188",
       "rating": 4.4,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 479.0,
       "prev_date": "2026-12-14",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01"
     },
     {
       "brand": "DJI",
@@ -278,16 +280,17 @@
         "2026-12-27": 1334.92,
         "2026-12-29": 1334.92,
         "2026-12-30": 1334.92,
-        "2026-12-31": 1334.92
+        "2026-12-31": 1334.92,
+        "2027-01-01": 1334.92
       },
       "low_price": 1333.42,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "ph_ean": "6941565989925",
       "prev_price": 1333.42,
       "prev_date": "2026-12-06",
       "rating": 4.7,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-31"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2027-01-01"
     },
     {
       "brand": "DJI",
@@ -368,21 +371,22 @@
         "2026-12-27": 799.99,
         "2026-12-29": 799.99,
         "2026-12-30": 799.99,
-        "2026-12-31": 799.99
+        "2026-12-31": 799.99,
+        "2027-01-01": 799.99
       },
       "low_price": 773.99,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "ph_ean": "6941565969101",
       "prev_price": 779.0,
       "prev_date": "2026-12-08",
       "rating": 4.7,
-      "levering": "Op voorraad. Voor 23:00 uur besteld, maandag in huis",
-      "levering_check": "2026-12-31"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2027-01-01"
     },
     {
       "brand": "DJI",
       "name": "Lito X1 met RC-N3",
-      "price": 416.81,
+      "price": 429.0,
       "ean": "6937224142749",
       "oneliner": "Lichte vouwdrone die rondom obstakels ziet, met controller.",
       "specs": {
@@ -408,9 +412,9 @@
       "reviews": "",
       "score": 8.9,
       "label": null,
-      "bol_title": "DJI - Lito X1 - Remote Controller",
+      "bol_title": "DJI Lito x1 Drohne mit RC-N3",
       "url": "https://www.bol.com/nl/nl/p/dji-lito-x1-remote-controller/9300000279074785/",
-      "image": "https://media.s-bol.com/gm40BJOx0yvr/837vnW2/550x480.jpg",
+      "image": "https://media.s-bol.com/gljWZvrXYnPZ/K8wk15R/550x320.jpg",
       "ph": {
         "2026-12-16": 429.0,
         "2026-12-18": 429.0,
@@ -425,15 +429,16 @@
         "2026-12-27": 429.0,
         "2026-12-29": 429.0,
         "2026-12-30": 416.81,
-        "2026-12-31": 416.81
+        "2026-12-31": 416.81,
+        "2027-01-01": 429.0
       },
       "low_price": 416.81,
       "ph_ean": "6937224142749",
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-31",
-      "synced": "2026-12-31",
-      "prev_price": 429.0,
-      "prev_date": "2026-12-29"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2027-01-01",
+      "synced": "2027-01-01",
+      "prev_price": 416.81,
+      "prev_date": "2026-12-31"
     },
     {
       "brand": "DJI",
@@ -466,7 +471,7 @@
       "ean": "6937224131767",
       "bol_title": "Dji Neo 2 Drone Voor Hoge Resolutiecamera's Met Vertraging",
       "url": "https://www.bol.com/nl/nl/p/dji-neo-2-drone-only/9300000247301745/",
-      "image": "https://media.s-bol.com/q1pwVVxqrrpR/vgBKQLm/550x473.jpg",
+      "image": "https://media.s-bol.com/pxvWZ9D718Lp/36M0QKM/550x472.jpg",
       "ph": {
         "2026-11-11": 249.0,
         "2026-11-12": 235.25,
@@ -515,16 +520,17 @@
         "2026-12-27": 252.0,
         "2026-12-29": 250.99,
         "2026-12-30": 252.0,
-        "2026-12-31": 252.0
+        "2026-12-31": 252.0,
+        "2027-01-01": 252.0
       },
       "low_price": 220.99,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "ph_ean": "6937224131767",
       "prev_price": 250.99,
       "prev_date": "2026-12-29",
       "rating": 5.0,
-      "levering": "Uiterlijk 6 januari in huis",
-      "levering_check": "2026-12-31"
+      "levering": "Uiterlijk 7 januari in huis",
+      "levering_check": "2027-01-01"
     },
     {
       "brand": "Potensic",
@@ -606,22 +612,23 @@
         "2026-12-27": 329.99,
         "2026-12-29": 329.99,
         "2026-12-30": 329.99,
-        "2026-12-31": 329.99
+        "2026-12-31": 329.99,
+        "2027-01-01": 329.99
       },
       "low_price": 299.99,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "ph_ean": "0850045729769",
       "rating": 4.4,
       "prev_price": 299.99,
       "prev_date": "2026-11-25",
-      "levering": "Uiterlijk 7 januari in huis",
-      "levering_check": "2026-12-31"
+      "levering": "Uiterlijk 8 januari in huis",
+      "levering_check": "2027-01-01"
     },
     {
       "score": 8.6,
       "brand": "DJI",
       "name": "Avata 360 met RC 2",
-      "price": 659.95,
+      "price": 649.0,
       "ean": "6937224137615",
       "oneliner": "Filmt alles rondom in 8K, je kiest je kader achteraf.",
       "specs": {
@@ -663,16 +670,17 @@
         "2026-12-27": 659.95,
         "2026-12-29": 659.95,
         "2026-12-30": 659.95,
-        "2026-12-31": 659.95
+        "2026-12-31": 659.95,
+        "2027-01-01": 649.0
       },
-      "low_price": 659.95,
+      "low_price": 649.0,
       "ph_ean": "6937224137615",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01",
       "rating": 5.0,
-      "synced": "2026-12-31",
-      "prev_price": 666.0,
-      "prev_date": "2026-12-26"
+      "synced": "2027-01-01",
+      "prev_price": 659.95,
+      "prev_date": "2026-12-31"
     },
     {
       "brand": "DJI",
@@ -717,14 +725,15 @@
         "2026-12-24": 294.99,
         "2026-12-25": 259.99,
         "2026-12-30": 259.99,
-        "2026-12-31": 259.99
+        "2026-12-31": 259.99,
+        "2027-01-01": 259.99
       },
       "low_price": 259.99,
       "ph_ean": "8720387395798",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-31",
+      "levering_check": "2027-01-01",
       "rating": 4.5,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 294.99,
       "prev_date": "2026-12-24"
     },
@@ -774,13 +783,14 @@
         "2026-12-27": 319.99,
         "2026-12-29": 319.99,
         "2026-12-30": 319.99,
-        "2026-12-31": 319.99
+        "2026-12-31": 319.99,
+        "2027-01-01": 319.99
       },
       "low_price": 319.99,
       "ph_ean": "6152515796764",
-      "levering": "Uiterlijk 7 januari in huis",
-      "levering_check": "2026-12-31",
-      "synced": "2026-12-31"
+      "levering": "Uiterlijk 8 januari in huis",
+      "levering_check": "2027-01-01",
+      "synced": "2027-01-01"
     }
   ],
   "guide": [

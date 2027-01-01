@@ -941,3 +941,9 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-boxspring-120x200-onder-600-euro | slapen | boxspring 120x200 | Beste boxspring 120x200 onder 600 euro 2026 | 🛏️ (google_wacht)
 [x] beste-elektrisch-verstelbare-lattenbodem-onder-500-euro | slapen | elektrisch verstelbare lattenbodem | Beste elektrisch verstelbare lattenbodem onder 500 euro 2026 | 🛏️ (google_wacht)
 [x] beste-pull-up-station-onder-200-euro | sport | pull up station | Beste pull-up station onder 200 euro 2026 | 💪 (google_wacht)
+
+# ChatGPT-spoor middag 1 jan 2027: voornemens, uitverkoop en slapen met bedrag
+[x] beste-topper-200x200-onder-250-euro | slapen | topper 200x200 | De 10 beste toppers 200x200 onder 250 euro van 2027 | 🛏️ (google_wacht)
+[x] beste-krachtstation-onder-500-euro | sport | krachtstation | De 10 beste krachtstations onder 500 euro van 2027 | 🏋️ (google_wacht)
+[x] beste-laptop-onder-700-euro | computer | laptop | De 10 beste laptops onder 700 euro van 2027 | 💻 (google_wacht, januari-uitverkoop)
+[x] beste-matras-140x200-onder-200-euro | slapen | matras 140x200 | De 10 beste matrassen 140x200 onder 200 euro van 2027 | 🛏️ (google_wacht)

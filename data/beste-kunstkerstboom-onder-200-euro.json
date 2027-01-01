@@ -133,9 +133,9 @@
       "low_price": 119.99,
       "ph_ean": "8712799685239",
       "levering": "",
-      "levering_check": "2026-12-31",
+      "levering_check": "2027-01-01",
       "rating": 5.0,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 119.99,
       "prev_date": "2026-12-29"
     },
@@ -185,13 +185,14 @@
         "2026-12-27": 189.0,
         "2026-12-29": 189.0,
         "2026-12-30": 189.0,
-        "2026-12-31": 132.5
+        "2026-12-31": 132.5,
+        "2027-01-01": 132.5
       },
       "low_price": 132.5,
       "ph_ean": "8720955640954",
-      "levering": "Op voorraad. Voor 12:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
-      "synced": "2026-12-31",
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2027-01-01",
+      "synced": "2027-01-01",
       "rating": 4.1,
       "prev_price": 189.0,
       "prev_date": "2026-12-30"
@@ -244,13 +245,14 @@
         "2026-12-27": 179.99,
         "2026-12-29": 169.0,
         "2026-12-30": 169.0,
-        "2026-12-31": 169.0
+        "2026-12-31": 169.0,
+        "2027-01-01": 169.0
       },
       "low_price": 139.99,
       "ph_ean": "8720093398526",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-31",
-      "synced": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2027-01-01",
+      "synced": "2027-01-01",
       "rating": 4.3,
       "prev_price": 179.99,
       "prev_date": "2026-12-27"
@@ -304,9 +306,9 @@
       },
       "low_price": 179.0,
       "ph_ean": "8719323084391",
-      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
-      "synced": "2026-12-31",
+      "levering": "",
+      "levering_check": "2027-01-01",
+      "synced": "2027-01-01",
       "rating": 4.3,
       "prev_price": 179.0,
       "prev_date": "2026-12-30"
@@ -358,13 +360,14 @@
         "2026-12-27": 107.95,
         "2026-12-29": 107.95,
         "2026-12-30": 107.95,
-        "2026-12-31": 107.95
+        "2026-12-31": 107.95,
+        "2027-01-01": 107.95
       },
       "low_price": 107.95,
       "ph_ean": "8721569480424",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-31",
-      "synced": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2027-01-01",
+      "synced": "2027-01-01",
       "rating": 4.2
     },
     {
@@ -431,11 +434,11 @@
       },
       "low_price": 119.0,
       "ph_ean": "8718532241533",
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 125.0,
       "prev_date": "2026-12-22",
       "levering": "",
-      "levering_check": "2026-12-31"
+      "levering_check": "2027-01-01"
     },
     {
       "brand": "Black Box Trees",
@@ -480,9 +483,9 @@
       "low_price": 144.99,
       "ph_ean": "8720362940777",
       "levering": "",
-      "levering_check": "2026-12-31",
+      "levering_check": "2027-01-01",
       "rating": 4.8,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01"
     },
     {
       "brand": "Royal Christmas",
@@ -546,15 +549,16 @@
         "2026-12-27": 99.0,
         "2026-12-29": 99.0,
         "2026-12-30": 99.0,
-        "2026-12-31": 99.0
+        "2026-12-31": 99.0,
+        "2027-01-01": 99.0
       },
       "low_price": 99.0,
       "ph_ean": "8717931854382",
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 119.0,
       "prev_date": "2026-12-16",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-31"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2027-01-01"
     },
     {
       "brand": "Triumph Tree",
@@ -630,11 +634,11 @@
       },
       "low_price": 67.95,
       "ph_ean": "8718861510645",
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 70.95,
       "prev_date": "2026-12-26",
       "levering": "",
-      "levering_check": "2026-12-31"
+      "levering_check": "2027-01-01"
     },
     {
       "brand": "Black Box Trees",
@@ -694,16 +698,17 @@
         "2026-12-27": 75.95,
         "2026-12-29": 75.95,
         "2026-12-30": 73.0,
-        "2026-12-31": 73.0
+        "2026-12-31": 73.0,
+        "2027-01-01": 73.0
       },
       "low_price": 73.0,
       "ph_ean": "8720362914112",
       "rating": 4.0,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 75.95,
       "prev_date": "2026-12-29",
-      "levering": "Uiterlijk 6 januari in huis",
-      "levering_check": "2026-12-31"
+      "levering": "Uiterlijk 7 januari in huis",
+      "levering_check": "2027-01-01"
     }
   ],
   "wissels": [

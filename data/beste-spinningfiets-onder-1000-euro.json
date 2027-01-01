@@ -61,14 +61,15 @@
       "ph": {
         "2026-12-29": 649.0,
         "2026-12-30": 649.0,
-        "2026-12-31": 649.0
+        "2026-12-31": 649.0,
+        "2027-01-01": 649.0
       },
       "low_price": 649.0,
       "ph_ean": "8719325757149",
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.1,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01"
     },
     {
       "brand": "Toorx",
@@ -103,14 +104,15 @@
       "ph": {
         "2026-12-29": 699.0,
         "2026-12-30": 699.0,
-        "2026-12-31": 681.53
+        "2026-12-31": 681.53,
+        "2027-01-01": 681.53
       },
       "low_price": 681.53,
       "ph_ean": "8029975999371",
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2027-01-01",
       "rating": 5.0,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 699.0,
       "prev_date": "2026-12-30"
     },
@@ -147,14 +149,15 @@
       "ph": {
         "2026-12-29": 989.11,
         "2026-12-30": 999.0,
-        "2026-12-31": 974.03
+        "2026-12-31": 974.03,
+        "2027-01-01": 974.03
       },
       "low_price": 974.03,
       "ph_ean": "8029975805979",
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2027-01-01",
       "rating": 5.0,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 999.0,
       "prev_date": "2026-12-30"
     },
@@ -192,14 +195,15 @@
       "ph": {
         "2026-12-29": 599.0,
         "2026-12-30": 599.0,
-        "2026-12-31": 599.0
+        "2026-12-31": 599.0,
+        "2027-01-01": 599.0
       },
       "low_price": 599.0,
       "ph_ean": "0708447912251",
-      "levering": "Uiterlijk 13 januari in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Uiterlijk 14 januari in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.0,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01"
     },
     {
       "brand": "Sportstech",
@@ -234,20 +238,21 @@
       "ph": {
         "2026-12-29": 484.95,
         "2026-12-30": 484.95,
-        "2026-12-31": 334.53
+        "2026-12-31": 334.53,
+        "2027-01-01": 334.53
       },
       "low_price": 334.53,
       "ph_ean": "4250795213611",
-      "levering": "Uiterlijk 12 januari in huis",
-      "levering_check": "2026-12-31",
-      "synced": "2026-12-31",
+      "levering": "Uiterlijk 13 januari in huis",
+      "levering_check": "2027-01-01",
+      "synced": "2027-01-01",
       "prev_price": 484.95,
       "prev_date": "2026-12-30"
     },
     {
       "brand": "Hop-Sport",
       "name": "HS-065IC Delta",
-      "price": 479.0,
+      "price": 629.99,
       "score": 8.6,
       "label": null,
       "reviews": "",
@@ -277,18 +282,21 @@
       "ph": {
         "2026-12-29": 479.0,
         "2026-12-30": 479.0,
-        "2026-12-31": 479.0
+        "2026-12-31": 479.0,
+        "2027-01-01": 629.99
       },
       "low_price": 479.0,
       "ph_ean": "5902308223189",
-      "levering": "Uiterlijk 12 januari in huis",
-      "levering_check": "2026-12-31",
-      "synced": "2026-12-31"
+      "levering": "Uiterlijk 13 januari in huis",
+      "levering_check": "2027-01-01",
+      "synced": "2027-01-01",
+      "prev_price": 479.0,
+      "prev_date": "2026-12-31"
     },
     {
       "brand": "FitBike",
       "name": "Race Magnetic Pro",
-      "price": 599.0,
+      "price": 579.0,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -318,14 +326,17 @@
       "ph": {
         "2026-12-29": 599.0,
         "2026-12-30": 599.0,
-        "2026-12-31": 599.0
+        "2026-12-31": 599.0,
+        "2027-01-01": 579.0
       },
-      "low_price": 599.0,
+      "low_price": 579.0,
       "ph_ean": "8718627099735",
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.3,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01",
+      "prev_price": 599.0,
+      "prev_date": "2026-12-31"
     },
     {
       "brand": "Kettler",
@@ -360,13 +371,14 @@
       "ph": {
         "2026-12-29": 799.0,
         "2026-12-30": 799.0,
-        "2026-12-31": 799.0
+        "2026-12-31": 799.0,
+        "2027-01-01": 799.0
       },
       "low_price": 799.0,
       "ph_ean": "7640119481784",
-      "levering": "Uiterlijk 13 januari in huis",
-      "levering_check": "2026-12-31",
-      "synced": "2026-12-31"
+      "levering": "Uiterlijk 14 januari in huis",
+      "levering_check": "2027-01-01",
+      "synced": "2027-01-01"
     },
     {
       "brand": "FitBike",
@@ -402,14 +414,15 @@
       "ph": {
         "2026-12-29": 599.0,
         "2026-12-30": 599.0,
-        "2026-12-31": 599.0
+        "2026-12-31": 599.0,
+        "2027-01-01": 599.0
       },
       "low_price": 599.0,
       "ph_ean": "8718627098899",
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.3,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01"
     },
     {
       "brand": "YESOUL",
@@ -445,14 +458,15 @@
       "ph": {
         "2026-12-29": 649.0,
         "2026-12-30": 649.0,
-        "2026-12-31": 649.0
+        "2026-12-31": 649.0,
+        "2027-01-01": 649.0
       },
       "low_price": 649.0,
       "ph_ean": "6971300262570",
-      "levering": "Uiterlijk 12 januari in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Uiterlijk 8 januari in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.7,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01"
     }
   ],
   "guide": [

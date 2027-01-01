@@ -68,21 +68,22 @@
         "2026-12-27": 89.99,
         "2026-12-29": 89.99,
         "2026-12-30": 89.99,
-        "2026-12-31": 89.99
+        "2026-12-31": 89.99,
+        "2027-01-01": 89.99
       },
       "low_price": 79.99,
       "ph_ean": "8713638060750",
-      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.6,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 84.99,
       "prev_date": "2026-12-22"
     },
     {
       "brand": "Princess",
       "name": "Dinner4All 4 personen",
-      "price": 89.0,
+      "price": 89.03,
       "score": 9.2,
       "label": null,
       "reviews": "bol-score 4,8 van 5",
@@ -125,16 +126,17 @@
         "2026-12-27": 89.0,
         "2026-12-29": 89.0,
         "2026-12-30": 86.0,
-        "2026-12-31": 89.0
+        "2026-12-31": 89.0,
+        "2027-01-01": 89.03
       },
       "low_price": 69.0,
       "ph_ean": "8713016072351",
-      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.8,
-      "synced": "2026-12-31",
-      "prev_price": 86.0,
-      "prev_date": "2026-12-30"
+      "synced": "2027-01-01",
+      "prev_price": 89.0,
+      "prev_date": "2026-12-31"
     },
     {
       "score": 9.1,
@@ -175,22 +177,23 @@
         "2026-12-27": 249.99,
         "2026-12-29": 249.99,
         "2026-12-30": 249.99,
-        "2026-12-31": 249.99
+        "2026-12-31": 249.99,
+        "2027-01-01": 249.99
       },
       "low_price": 239.99,
       "ph_ean": "8721154800941",
-      "levering": "Uiterlijk 4 januari in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.4,
       "reviews": "bol-score 4,4 van 5",
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 239.99,
       "prev_date": "2026-12-24"
     },
     {
       "brand": "Bourgini",
       "name": "Gourmette Raclette Pure 8 personen",
-      "price": 46.99,
+      "price": 59.99,
       "score": 9.0,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,6 van 5",
@@ -225,21 +228,23 @@
         "2026-12-19": 46.99,
         "2026-12-20": 46.99,
         "2026-12-21": 46.99,
-        "2026-12-22": 46.99
+        "2026-12-22": 46.99,
+        "2026-12-31": 46.99,
+        "2027-01-01": 59.99
       },
       "low_price": 46.99,
       "ph_ean": "8719979276591",
-      "levering": "",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.6,
-      "synced": "2026-12-31",
-      "prev_price": 49.99,
-      "prev_date": "2026-12-18"
+      "synced": "2027-01-01",
+      "prev_price": 46.99,
+      "prev_date": "2026-12-31"
     },
     {
       "brand": "Princess",
       "name": "Gourmetstel XXL 12 personen",
-      "price": 59.99,
+      "price": 55.0,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -280,21 +285,23 @@
         "2026-12-25": 46.99,
         "2026-12-26": 49.9,
         "2026-12-27": 49.9,
-        "2026-12-29": 59.99
+        "2026-12-29": 59.99,
+        "2026-12-31": 59.99,
+        "2027-01-01": 55.0
       },
       "low_price": 41.49,
       "ph_ean": "8711658533636",
-      "levering": "",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.5,
-      "synced": "2026-12-31",
-      "prev_price": 49.9,
-      "prev_date": "2026-12-27"
+      "synced": "2027-01-01",
+      "prev_price": 59.99,
+      "prev_date": "2026-12-31"
     },
     {
       "brand": "Princess",
       "name": "Gourmetstel XL 10 personen",
-      "price": 48.99,
+      "price": 51.99,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -337,16 +344,17 @@
         "2026-12-27": 48.99,
         "2026-12-29": 53.99,
         "2026-12-30": 59.99,
-        "2026-12-31": 48.99
+        "2026-12-31": 48.99,
+        "2027-01-01": 51.99
       },
       "low_price": 44.99,
       "ph_ean": "8712836970618",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.5,
-      "synced": "2026-12-31",
-      "prev_price": 59.99,
-      "prev_date": "2026-12-30"
+      "synced": "2027-01-01",
+      "prev_price": 48.99,
+      "prev_date": "2026-12-31"
     },
     {
       "score": 8.5,
@@ -390,11 +398,11 @@
       },
       "low_price": 84.99,
       "ph_ean": "8712836997479",
-      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "",
+      "levering_check": "2027-01-01",
       "rating": 4.1,
       "reviews": "bol-score 4,1 van 5",
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 89.99,
       "prev_date": "2026-12-30"
     },
@@ -404,7 +412,7 @@
       "price": 49.99,
       "score": 8.4,
       "label": null,
-      "reviews": "bol-score 3,9 van 5",
+      "reviews": "bol-score 4,0 van 5",
       "oneliner": "Betaalbaar zesersgourmetstel met afzuiging en bakplaat.",
       "specs": {
         "Personen": "6",
@@ -444,14 +452,15 @@
         "2026-12-27": 54.99,
         "2026-12-29": 44.99,
         "2026-12-30": 49.99,
-        "2026-12-31": 49.99
+        "2026-12-31": 49.99,
+        "2027-01-01": 49.99
       },
       "low_price": 44.99,
       "ph_ean": "8711658533223",
-      "levering": "Uiterlijk 6 januari in huis",
-      "levering_check": "2026-12-31",
-      "rating": 3.9,
-      "synced": "2026-12-31",
+      "levering": "Uiterlijk 7 januari in huis",
+      "levering_check": "2027-01-01",
+      "rating": 4.0,
+      "synced": "2027-01-01",
       "prev_price": 44.99,
       "prev_date": "2026-12-29"
     },
@@ -501,21 +510,22 @@
         "2026-12-27": 39.99,
         "2026-12-29": 39.99,
         "2026-12-30": 39.99,
-        "2026-12-31": 39.99
+        "2026-12-31": 39.99,
+        "2027-01-01": 39.99
       },
       "low_price": 31.99,
       "ph_ean": "8712836320802",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.5,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 31.99,
       "prev_date": "2026-12-24"
     },
     {
       "brand": "GreenPan",
       "name": "Chef's Collection Gourmet Raclette 8 personen",
-      "price": 104.99,
+      "price": 97.0,
       "score": 8.2,
       "label": null,
       "reviews": "bol-score 4,8 van 5",
@@ -542,7 +552,7 @@
       "ean": "4894871031401",
       "bol_title": "GreenPan Chef's Collection Gourmet Raclette voor 8 Personen - Dubbelzijdig Grill & Teppanyaki - 52.6x24x15.4 cm - 1700W - Keramische Antikleef - PFAS-vrij - Zwart - Jeroen Meus",
       "url": "https://www.bol.com/nl/nl/p/greenpan-chef-s-collection-gourmet-set-grill-teppanyaki/9300000184334580/",
-      "image": "https://media.s-bol.com/jDk17xJV1l9B/NLWGx4v/550x434.jpg",
+      "image": "https://media.s-bol.com/N42JQN1VlLXL/NLWGx4v/550x444.jpg",
       "ph": {
         "2026-12-15": 89.9,
         "2026-12-16": 89.9,
@@ -558,16 +568,17 @@
         "2026-12-27": 82.9,
         "2026-12-29": 82.9,
         "2026-12-30": 104.99,
-        "2026-12-31": 104.99
+        "2026-12-31": 104.99,
+        "2027-01-01": 97.0
       },
       "low_price": 82.9,
       "ph_ean": "4894871031401",
-      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.8,
-      "synced": "2026-12-31",
-      "prev_price": 82.9,
-      "prev_date": "2026-12-29"
+      "synced": "2027-01-01",
+      "prev_price": 104.99,
+      "prev_date": "2026-12-31"
     }
   ],
   "guide": [

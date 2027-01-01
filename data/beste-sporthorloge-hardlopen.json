@@ -63,14 +63,15 @@
         "2026-12-27": 337.95,
         "2026-12-29": 337.95,
         "2026-12-30": 329.0,
-        "2026-12-31": 329.0
+        "2026-12-31": 329.0,
+        "2027-01-01": 329.0
       },
       "low_price": 310.0,
       "ph_ean": "0753759313715",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01",
       "rating": 5.0,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 337.95,
       "prev_date": "2026-12-29"
     },
@@ -114,14 +115,15 @@
         "2026-12-27": 269.0,
         "2026-12-29": 269.0,
         "2026-12-30": 269.0,
-        "2026-12-31": 269.0
+        "2026-12-31": 269.0,
+        "2027-01-01": 269.0
       },
       "low_price": 269.0,
       "ph_ean": "0810005785013",
       "levering": "6 dagen",
-      "levering_check": "2026-12-31",
+      "levering_check": "2027-01-01",
       "rating": 5.0,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01"
     },
     {
       "brand": "Garmin",
@@ -163,14 +165,15 @@
         "2026-12-27": 469.0,
         "2026-12-29": 469.0,
         "2026-12-30": 469.0,
-        "2026-12-31": 499.0
+        "2026-12-31": 499.0,
+        "2027-01-01": 499.0
       },
       "low_price": 469.0,
       "ph_ean": "0753759313869",
-      "levering": "Uiterlijk 6 januari in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Uiterlijk 7 januari in huis",
+      "levering_check": "2027-01-01",
       "rating": 5.0,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 469.0,
       "prev_date": "2026-12-30"
     },
@@ -214,13 +217,14 @@
         "2026-12-27": 550.0,
         "2026-12-29": 550.0,
         "2026-12-30": 550.0,
-        "2026-12-31": 550.0
+        "2026-12-31": 550.0,
+        "2027-01-01": 550.0
       },
       "low_price": 550.0,
       "ph_ean": "0753759349783",
-      "levering": "Uiterlijk 8 januari in huis",
-      "levering_check": "2026-12-31",
-      "synced": "2026-12-31"
+      "levering": "Uiterlijk 9 januari in huis",
+      "levering_check": "2027-01-01",
+      "synced": "2027-01-01"
     },
     {
       "brand": "Polar",
@@ -262,21 +266,22 @@
         "2026-12-27": 449.0,
         "2026-12-29": 453.0,
         "2026-12-30": 454.0,
-        "2026-12-31": 419.0
+        "2026-12-31": 419.0,
+        "2027-01-01": 419.0
       },
       "low_price": 412.3,
       "ph_ean": "0725882064437",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.0,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 454.0,
       "prev_date": "2026-12-30"
     },
     {
       "brand": "Garmin",
       "name": "Forerunner 165 Music 43 mm Turquoise-Aqua",
-      "price": 209.99,
+      "price": 249.0,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -308,13 +313,17 @@
       "ph": {
         "2026-12-25": 209.99,
         "2026-12-26": 209.99,
-        "2026-12-27": 209.99
+        "2026-12-27": 209.99,
+        "2026-12-31": 209.99,
+        "2027-01-01": 249.0
       },
       "low_price": 209.99,
-      "levering": "",
-      "levering_check": "2026-12-31",
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.6,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01",
+      "prev_price": 209.99,
+      "prev_date": "2026-12-31"
     },
     {
       "brand": "Amazfit",
@@ -358,9 +367,9 @@
       "low_price": 399.99,
       "ph_ean": "6972596106692",
       "levering": "",
-      "levering_check": "2026-12-31",
+      "levering_check": "2027-01-01",
       "rating": 5.0,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01"
     },
     {
       "brand": "Polar",
@@ -402,21 +411,22 @@
         "2026-12-27": 216.0,
         "2026-12-29": 217.0,
         "2026-12-30": 217.0,
-        "2026-12-31": 217.0
+        "2026-12-31": 217.0,
+        "2027-01-01": 217.0
       },
       "low_price": 212.68,
       "ph_ean": "0725882060484",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.2,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 216.0,
       "prev_date": "2026-12-27"
     },
     {
       "brand": "Garmin",
       "name": "Forerunner 255 46 mm",
-      "price": 255.0,
+      "price": 248.63,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,1 van 5",
@@ -453,14 +463,17 @@
         "2026-12-27": 255.0,
         "2026-12-29": 255.0,
         "2026-12-30": 255.0,
-        "2026-12-31": 255.0
+        "2026-12-31": 255.0,
+        "2027-01-01": 248.63
       },
-      "low_price": 255.0,
+      "low_price": 248.63,
       "ph_ean": "0753759279875",
-      "levering": "Uiterlijk 7 januari in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Uiterlijk 8 januari in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.1,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01",
+      "prev_price": 255.0,
+      "prev_date": "2026-12-31"
     },
     {
       "brand": "Garmin",
@@ -502,14 +515,15 @@
         "2026-12-27": 137.95,
         "2026-12-29": 137.95,
         "2026-12-30": 134.5,
-        "2026-12-31": 134.5
+        "2026-12-31": 134.5,
+        "2027-01-01": 134.5
       },
       "low_price": 134.0,
       "ph_ean": "0753759279639",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.6,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 137.95,
       "prev_date": "2026-12-29"
     }

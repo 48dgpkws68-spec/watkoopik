@@ -158,16 +158,17 @@
         "2026-12-27": 189.0,
         "2026-12-29": 189.0,
         "2026-12-30": 189.0,
-        "2026-12-31": 132.5
+        "2026-12-31": 132.5,
+        "2027-01-01": 132.5
       },
       "low_price": 132.5,
       "ph_ean": "8720955640954",
       "rating": 4.1,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 189.0,
       "prev_date": "2026-12-30",
-      "levering": "Op voorraad. Voor 12:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31"
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2027-01-01"
     },
     {
       "brand": "HOOMstyle",
@@ -219,17 +220,17 @@
       },
       "low_price": 155.0,
       "ph_ean": "8720955641609",
-      "levering": "Op voorraad. Voor 12:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "",
+      "levering_check": "2027-01-01",
       "rating": 5.0,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 239.0,
       "prev_date": "2026-12-30"
     },
     {
       "brand": "Merkloos",
       "name": "Pencil kerstboom smal 210 cm met verlichting",
-      "price": 74.99,
+      "price": 89.9,
       "ean": "8720955365109",
       "score": 8.6,
       "label": "Beste prijs-kwaliteit",
@@ -284,16 +285,17 @@
         "2026-12-27": 89.9,
         "2026-12-29": 74.99,
         "2026-12-30": 74.99,
-        "2026-12-31": 74.99
+        "2026-12-31": 74.99,
+        "2027-01-01": 89.9
       },
       "low_price": 74.99,
       "ph_ean": "8720955365109",
       "rating": 4.4,
-      "synced": "2026-12-31",
-      "prev_price": 89.9,
-      "prev_date": "2026-12-27",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-31"
+      "synced": "2027-01-01",
+      "prev_price": 74.99,
+      "prev_date": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2027-01-01"
     },
     {
       "brand": "Everlands",
@@ -366,11 +368,11 @@
       },
       "low_price": 43.99,
       "ph_ean": "8718533661392",
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 58.93,
       "prev_date": "2026-12-23",
       "levering": "",
-      "levering_check": "2026-12-31"
+      "levering_check": "2027-01-01"
     },
     {
       "brand": "Merkloos",
@@ -424,14 +426,15 @@
         "2026-12-27": 106.0,
         "2026-12-29": 106.0,
         "2026-12-30": 106.0,
-        "2026-12-31": 106.0
+        "2026-12-31": 106.0,
+        "2027-01-01": 106.0
       },
       "low_price": 104.8,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 104.8,
       "prev_date": "2026-12-21",
-      "levering": "Uiterlijk 13 januari in huis",
-      "levering_check": "2026-12-31"
+      "levering": "Uiterlijk 14 januari in huis",
+      "levering_check": "2027-01-01"
     },
     {
       "brand": "COSTWAY",
@@ -491,16 +494,17 @@
         "2026-12-27": 79.99,
         "2026-12-29": 79.99,
         "2026-12-30": 79.99,
-        "2026-12-31": 79.99
+        "2026-12-31": 79.99,
+        "2027-01-01": 79.99
       },
       "low_price": 70.46,
       "ph_ean": "0602226110053",
       "rating": 3.6,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 70.46,
       "prev_date": "2026-12-26",
-      "levering": "Uiterlijk 12 januari in huis",
-      "levering_check": "2026-12-31"
+      "levering": "Uiterlijk 13 januari in huis",
+      "levering_check": "2027-01-01"
     },
     {
       "brand": "vidaXL",
@@ -560,14 +564,15 @@
         "2026-12-27": 53.99,
         "2026-12-29": 53.99,
         "2026-12-30": 53.99,
-        "2026-12-31": 53.99
+        "2026-12-31": 53.99,
+        "2027-01-01": 53.99
       },
       "low_price": 52.99,
       "ph_ean": "8720286498446",
       "rating": 3.6,
-      "synced": "2026-12-31",
-      "levering": "Uiterlijk 7 januari in huis",
-      "levering_check": "2026-12-31",
+      "synced": "2027-01-01",
+      "levering": "Uiterlijk 8 januari in huis",
+      "levering_check": "2027-01-01",
       "prev_price": 52.99,
       "prev_date": "2026-12-21"
     },
@@ -629,19 +634,20 @@
         "2026-12-27": 64.99,
         "2026-12-29": 64.99,
         "2026-12-30": 64.99,
-        "2026-12-31": 64.99
+        "2026-12-31": 64.99,
+        "2027-01-01": 64.99
       },
       "low_price": 64.99,
       "ph_ean": "6090437039036",
       "rating": 4.0,
-      "synced": "2026-12-31",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-31"
+      "synced": "2027-01-01",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2027-01-01"
     },
     {
       "brand": "Merkloos",
       "name": "Pencil kerstboom smal 210 cm",
-      "price": 49.99,
+      "price": 59.9,
       "ean": "8720955360975",
       "score": 8.0,
       "label": null,
@@ -696,16 +702,17 @@
         "2026-12-27": 59.9,
         "2026-12-29": 49.99,
         "2026-12-30": 49.99,
-        "2026-12-31": 49.99
+        "2026-12-31": 49.99,
+        "2027-01-01": 59.9
       },
       "low_price": 49.99,
       "ph_ean": "8720955360975",
       "rating": 4.3,
-      "synced": "2026-12-31",
-      "prev_price": 59.9,
-      "prev_date": "2026-12-27",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-31"
+      "synced": "2027-01-01",
+      "prev_price": 49.99,
+      "prev_date": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2027-01-01"
     },
     {
       "brand": "Merkloos",
@@ -758,9 +765,9 @@
       },
       "low_price": 219.0,
       "ph_ean": "8721632740547",
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "levering": "",
-      "levering_check": "2026-12-31"
+      "levering_check": "2027-01-01"
     }
   ]
 }

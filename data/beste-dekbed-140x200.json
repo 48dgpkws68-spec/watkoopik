@@ -79,14 +79,15 @@
         "2026-12-27": 59.0,
         "2026-12-29": 59.0,
         "2026-12-30": 39.99,
-        "2026-12-31": 39.99
+        "2026-12-31": 39.99,
+        "2027-01-01": 39.99
       },
       "low_price": 39.0,
       "ph_ean": "8719425809922",
       "rating": 4.7,
-      "synced": "2026-12-31",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-31",
+      "synced": "2027-01-01",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2027-01-01",
       "prev_price": 59.0,
       "prev_date": "2026-12-29"
     },
@@ -137,13 +138,14 @@
         "2026-12-27": 29.99,
         "2026-12-29": 29.99,
         "2026-12-30": 29.99,
-        "2026-12-31": 29.99
+        "2026-12-31": 29.99,
+        "2027-01-01": 29.99
       },
       "low_price": 29.99,
       "ph_ean": "8721339407606",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
-      "synced": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01",
+      "synced": "2027-01-01",
       "rating": 4.8
     },
     {
@@ -203,16 +205,17 @@
         "2026-12-27": 179.0,
         "2026-12-29": 179.0,
         "2026-12-30": 179.0,
-        "2026-12-31": 179.0
+        "2026-12-31": 179.0,
+        "2027-01-01": 179.0
       },
       "low_price": 179.0,
       "ph_ean": "8720701885431",
       "rating": 4.7,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 179.9,
       "prev_date": "2026-12-12",
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-31"
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2027-01-01"
     },
     {
       "brand": "Fabiola",
@@ -270,21 +273,22 @@
         "2026-12-27": 99.0,
         "2026-12-29": 99.0,
         "2026-12-30": 86.95,
-        "2026-12-31": 86.95
+        "2026-12-31": 86.95,
+        "2027-01-01": 86.95
       },
       "low_price": 79.95,
       "ph_ean": "8720618169693",
       "rating": 4.7,
-      "synced": "2026-12-31",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "synced": "2027-01-01",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01",
       "prev_price": 99.0,
       "prev_date": "2026-12-29"
     },
     {
       "brand": "Polydaun",
       "name": "Liv 4-Seizoenen Dekbed 140x200",
-      "price": 126.6,
+      "price": 126.55,
       "ean": "8717874001737",
       "score": 8.9,
       "label": null,
@@ -337,16 +341,17 @@
         "2026-12-27": 129.95,
         "2026-12-29": 129.95,
         "2026-12-30": 126.6,
-        "2026-12-31": 126.6
+        "2026-12-31": 126.6,
+        "2027-01-01": 126.55
       },
-      "low_price": 126.6,
+      "low_price": 126.55,
       "ph_ean": "8717874001737",
       "rating": 4.7,
-      "synced": "2026-12-31",
-      "prev_price": 129.95,
-      "prev_date": "2026-12-29",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31"
+      "synced": "2027-01-01",
+      "prev_price": 126.6,
+      "prev_date": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01"
     },
     {
       "brand": "Terschellinger",
@@ -404,14 +409,15 @@
         "2026-12-27": 129.0,
         "2026-12-29": 129.0,
         "2026-12-30": 99.95,
-        "2026-12-31": 99.95
+        "2026-12-31": 99.95,
+        "2027-01-01": 99.95
       },
       "low_price": 99.95,
       "ph_ean": "8720256479390",
       "rating": 4.7,
-      "synced": "2026-12-31",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "synced": "2027-01-01",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01",
       "prev_price": 129.0,
       "prev_date": "2026-12-29"
     },
@@ -471,14 +477,15 @@
         "2026-12-27": 89.0,
         "2026-12-29": 89.0,
         "2026-12-30": 89.0,
-        "2026-12-31": 89.0
+        "2026-12-31": 89.0,
+        "2027-01-01": 89.0
       },
       "low_price": 79.99,
       "ph_ean": "8721067012004",
       "rating": 5.0,
-      "synced": "2026-12-31",
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-31",
+      "synced": "2027-01-01",
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2027-01-01",
       "prev_price": 79.99,
       "prev_date": "2026-12-20"
     },
@@ -531,14 +538,15 @@
         "2026-12-27": 89.0,
         "2026-12-29": 89.0,
         "2026-12-30": 69.95,
-        "2026-12-31": 69.95
+        "2026-12-31": 69.95,
+        "2027-01-01": 69.95
       },
       "low_price": 69.95,
       "ph_ean": "8720256479468",
       "rating": 4.7,
-      "synced": "2026-12-31",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "synced": "2027-01-01",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01",
       "prev_price": 89.0,
       "prev_date": "2026-12-29"
     },
@@ -598,16 +606,17 @@
         "2026-12-27": 34.95,
         "2026-12-29": 34.95,
         "2026-12-30": 29.99,
-        "2026-12-31": 29.99
+        "2026-12-31": 29.99,
+        "2027-01-01": 29.99
       },
       "low_price": 29.82,
       "ph_ean": "8719425800172",
       "rating": 4.7,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 34.95,
       "prev_date": "2026-12-29",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-31"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2027-01-01"
     },
     {
       "brand": "Bafra",
@@ -665,14 +674,15 @@
         "2026-12-27": 19.99,
         "2026-12-29": 19.99,
         "2026-12-30": 19.99,
-        "2026-12-31": 19.99
+        "2026-12-31": 19.99,
+        "2027-01-01": 19.99
       },
       "low_price": 19.99,
       "ph_ean": "8721161251002",
       "rating": 4.6,
-      "synced": "2026-12-31",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-31"
+      "synced": "2027-01-01",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2027-01-01"
     }
   ],
   "guide": [

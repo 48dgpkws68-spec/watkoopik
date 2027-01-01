@@ -108,21 +108,22 @@
         "2026-12-27": 119.0,
         "2026-12-29": 114.5,
         "2026-12-30": 116.0,
-        "2026-12-31": 106.0
+        "2026-12-31": 106.0,
+        "2027-01-01": 106.0
       },
       "low_price": 99.95,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "ph_ean": "1200130019272",
       "rating": 4.7,
       "prev_price": 116.0,
       "prev_date": "2026-12-30",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01"
     },
     {
       "brand": "Philips",
       "name": "OneBlade Pro 360 Face + Body (20 lengtestanden)",
-      "price": 68.99,
+      "price": 56.6,
       "score": 9.0,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,4 van 5",
@@ -202,16 +203,17 @@
         "2026-12-25": 41.99,
         "2026-12-29": 41.99,
         "2026-12-30": 68.99,
-        "2026-12-31": 68.99
+        "2026-12-31": 68.99,
+        "2027-01-01": 56.6
       },
       "low_price": 41.99,
-      "synced": "2026-12-31",
-      "prev_price": 41.99,
-      "prev_date": "2026-12-29",
+      "synced": "2027-01-01",
+      "prev_price": 68.99,
+      "prev_date": "2026-12-31",
       "ph_ean": "8720689027342",
       "rating": 4.4,
-      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01"
     },
     {
       "brand": "Garmin",
@@ -276,21 +278,22 @@
         "2026-12-27": 179.95,
         "2026-12-29": 179.95,
         "2026-12-30": 175.0,
-        "2026-12-31": 175.0
+        "2026-12-31": 175.0,
+        "2027-01-01": 175.0
       },
       "low_price": 173.5,
       "ph_ean": "0753759326609",
       "rating": 4.6,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 179.95,
       "prev_date": "2026-12-29",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01"
     },
     {
       "brand": "Sony",
       "name": "WH-CH720N koptelefoon",
-      "price": 70.99,
+      "price": 70.79,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -372,16 +375,17 @@
         "2026-12-27": 71.09,
         "2026-12-29": 70.99,
         "2026-12-30": 70.94,
-        "2026-12-31": 70.99
+        "2026-12-31": 70.99,
+        "2027-01-01": 70.79
       },
       "low_price": 65.99,
-      "synced": "2026-12-31",
-      "prev_price": 70.94,
-      "prev_date": "2026-12-30",
+      "synced": "2027-01-01",
+      "prev_price": 70.99,
+      "prev_date": "2026-12-31",
       "ph_ean": "4548736142428",
       "rating": 4.3,
-      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01"
     },
     {
       "brand": "MEATER",
@@ -453,9 +457,9 @@
         "2026-12-31": 99.0
       },
       "low_price": 99.0,
-      "synced": "2026-12-31",
-      "levering": "Op voorraad. Voor 12:00 uur besteld, maandag in huis",
-      "levering_check": "2026-12-31"
+      "synced": "2027-01-01",
+      "levering": "",
+      "levering_check": "2027-01-01"
     },
     {
       "brand": "LEGO",
@@ -542,13 +546,13 @@
         "2026-12-31": 149.99
       },
       "low_price": 131.99,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 149.49,
       "prev_date": "2026-12-01",
       "ph_ean": "5702017816296",
       "rating": 4.9,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-31"
+      "levering": "",
+      "levering_check": "2027-01-01"
     },
     {
       "brand": "Rituals",
@@ -633,21 +637,21 @@
         "2026-12-23": 56.5
       },
       "low_price": 49.0,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 52.5,
       "prev_date": "2026-11-27",
       "ph_ean": "8719134100105",
       "rating": 4.8,
       "levering": "",
-      "levering_check": "2026-12-31"
+      "levering_check": "2027-01-01"
     },
     {
       "brand": "Stanley",
       "name": "Classic Legendary thermosfles 750 ml",
-      "price": 52.99,
+      "price": 54.98,
       "score": 8.5,
       "label": null,
-      "reviews": "bol-score 4,6 van 5",
+      "reviews": "bol-score 4,7 van 5",
       "oneliner": "Onverwoestbare thermosfles die koffie urenlang heet houdt.",
       "specs": {
         "Soort": "Thermosfles",
@@ -728,16 +732,17 @@
         "2026-12-27": 51.99,
         "2026-12-29": 51.99,
         "2026-12-30": 50.99,
-        "2026-12-31": 52.99
+        "2026-12-31": 52.99,
+        "2027-01-01": 54.98
       },
       "low_price": 42.98,
-      "synced": "2026-12-31",
-      "prev_price": 50.99,
-      "prev_date": "2026-12-30",
+      "synced": "2027-01-01",
+      "prev_price": 52.99,
+      "prev_date": "2026-12-31",
       "ph_ean": "1200185004612",
-      "rating": 4.6,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31"
+      "rating": 4.7,
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01"
     },
     {
       "brand": "Victorinox",
@@ -826,16 +831,17 @@
         "2026-12-27": 36.08,
         "2026-12-29": 36.08,
         "2026-12-30": 36.08,
-        "2026-12-31": 36.08
+        "2026-12-31": 36.08,
+        "2027-01-01": 36.08
       },
       "low_price": 34.28,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "ph_ean": "7611160100283",
       "rating": 4.7,
       "prev_price": 34.28,
       "prev_date": "2026-12-06",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-31"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2027-01-01"
     },
     {
       "brand": "Whisiskey",
@@ -924,16 +930,17 @@
         "2026-12-27": 29.99,
         "2026-12-29": 29.99,
         "2026-12-30": 29.99,
-        "2026-12-31": 28.49
+        "2026-12-31": 28.49,
+        "2027-01-01": 28.49
       },
       "low_price": 28.49,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "ph_ean": "8720174772429",
       "prev_price": 29.99,
       "prev_date": "2026-12-30",
       "rating": 4.8,
-      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01"
     }
   ],
   "guide": [

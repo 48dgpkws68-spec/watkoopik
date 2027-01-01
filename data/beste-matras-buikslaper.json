@@ -75,14 +75,15 @@
         "2026-12-27": 259.0,
         "2026-12-29": 259.0,
         "2026-12-30": 259.0,
-        "2026-12-31": 259.0
+        "2026-12-31": 259.0,
+        "2027-01-01": 259.0
       },
       "low_price": 259.0,
       "ph_ean": "8719128183886",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.8,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01"
     },
     {
       "brand": "Slaaploods.nl",
@@ -129,20 +130,21 @@
         "2026-12-27": 229.0,
         "2026-12-29": 229.0,
         "2026-12-30": 229.0,
-        "2026-12-31": 229.0
+        "2026-12-31": 229.0,
+        "2027-01-01": 229.0
       },
       "low_price": 229.0,
       "ph_ean": "8719128182360",
       "levering": "1 - 2 weken",
-      "levering_check": "2026-12-31",
+      "levering_check": "2027-01-01",
       "rating": 4.5,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01"
     },
     {
       "brand": "Emma",
       "name": "Diamond Hard Koudschuim Matras 90x200 25 cm",
       "ean": "4251822504122",
-      "price": 446.21,
+      "price": 435.05,
       "score": 8.9,
       "label": "Beste premium",
       "reviews": "bol-score 4,2 van 5",
@@ -183,14 +185,17 @@
         "2026-12-27": 446.21,
         "2026-12-29": 446.21,
         "2026-12-30": 446.21,
-        "2026-12-31": 446.21
+        "2026-12-31": 446.21,
+        "2027-01-01": 435.05
       },
-      "low_price": 446.21,
+      "low_price": 435.05,
       "ph_ean": "4251822504122",
-      "levering": "Op voorraad. Voor 17:00 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.2,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01",
+      "prev_price": 446.21,
+      "prev_date": "2026-12-31"
     },
     {
       "brand": "HAUSS SPOLE",
@@ -237,13 +242,14 @@
         "2026-12-27": 119.99,
         "2026-12-29": 119.99,
         "2026-12-30": 119.99,
-        "2026-12-31": 115.99
+        "2026-12-31": 115.99,
+        "2027-01-01": 115.99
       },
       "low_price": 115.99,
       "ph_ean": "4070868226061",
-      "levering": "Uiterlijk 12 januari in huis",
-      "levering_check": "2026-12-31",
-      "synced": "2026-12-31",
+      "levering": "Uiterlijk 13 januari in huis",
+      "levering_check": "2027-01-01",
+      "synced": "2027-01-01",
       "prev_price": 119.99,
       "prev_date": "2026-12-30"
     },
@@ -292,14 +298,15 @@
         "2026-12-27": 369.0,
         "2026-12-29": 369.0,
         "2026-12-30": 330.0,
-        "2026-12-31": 330.0
+        "2026-12-31": 330.0,
+        "2027-01-01": 330.0
       },
       "low_price": 330.0,
       "ph_ean": "8719128182186",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.7,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 369.0,
       "prev_date": "2026-12-29"
     },
@@ -348,13 +355,14 @@
         "2026-12-27": 249.0,
         "2026-12-29": 249.0,
         "2026-12-30": 249.0,
-        "2026-12-31": 249.0
+        "2026-12-31": 249.0,
+        "2027-01-01": 249.0
       },
       "low_price": 249.0,
       "ph_ean": "8721001038657",
-      "levering": "Uiterlijk 8 januari in huis",
-      "levering_check": "2026-12-31",
-      "synced": "2026-12-31"
+      "levering": "Uiterlijk 11 januari in huis",
+      "levering_check": "2027-01-01",
+      "synced": "2027-01-01"
     },
     {
       "brand": "TrendZzz",
@@ -401,14 +409,15 @@
         "2026-12-27": 160.0,
         "2026-12-29": 160.0,
         "2026-12-30": 160.0,
-        "2026-12-31": 160.0
+        "2026-12-31": 160.0,
+        "2027-01-01": 160.0
       },
       "low_price": 160.0,
       "ph_ean": "8438478091435",
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2027-01-01",
       "rating": 5.0,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01"
     },
     {
       "brand": "Slaaploods.nl",
@@ -455,14 +464,15 @@
         "2026-12-27": 274.0,
         "2026-12-29": 274.0,
         "2026-12-30": 274.0,
-        "2026-12-31": 274.0
+        "2026-12-31": 274.0,
+        "2027-01-01": 274.0
       },
       "low_price": 274.0,
       "ph_ean": "8719128181462",
       "levering": "1 - 2 weken",
-      "levering_check": "2026-12-31",
+      "levering_check": "2027-01-01",
       "rating": 4.0,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01"
     },
     {
       "brand": "Mytras",
@@ -509,13 +519,14 @@
         "2026-12-27": 275.0,
         "2026-12-29": 275.0,
         "2026-12-30": 275.0,
-        "2026-12-31": 375.0
+        "2026-12-31": 375.0,
+        "2027-01-01": 375.0
       },
       "low_price": 275.0,
       "ph_ean": "8719979369484",
-      "levering": "Uiterlijk 6 januari in huis",
-      "levering_check": "2026-12-31",
-      "synced": "2026-12-31",
+      "levering": "Uiterlijk 7 januari in huis",
+      "levering_check": "2027-01-01",
+      "synced": "2027-01-01",
       "prev_price": 275.0,
       "prev_date": "2026-12-30"
     },
@@ -564,14 +575,15 @@
         "2026-12-27": 139.0,
         "2026-12-29": 139.0,
         "2026-12-30": 139.0,
-        "2026-12-31": 139.0
+        "2026-12-31": 139.0,
+        "2027-01-01": 139.0
       },
       "low_price": 139.0,
       "ph_ean": "8721082815291",
-      "levering": "Uiterlijk 6 januari in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Uiterlijk 7 januari in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.5,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01"
     }
   ],
   "guide": [

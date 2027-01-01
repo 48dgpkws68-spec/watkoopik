@@ -25,7 +25,7 @@
     {
       "brand": "Black Box Trees",
       "name": "Charlton smal 215 cm met LED",
-      "price": 62.8,
+      "price": 63.1,
       "score": 9.3,
       "label": "Beste keuze",
       "oneliner": "Ruim twee meter hoog en maar 56 cm breed, met timer en dimmer.",
@@ -69,21 +69,22 @@
         "2026-12-27": 70.67,
         "2026-12-29": 68.69,
         "2026-12-30": 62.8,
-        "2026-12-31": 62.8
+        "2026-12-31": 62.8,
+        "2027-01-01": 63.1
       },
       "low_price": 62.8,
       "ph_ean": "8720967840274",
-      "levering": "6 dagen",
-      "levering_check": "2026-12-31",
-      "synced": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2027-01-01",
+      "synced": "2027-01-01",
       "rating": 4.5,
-      "prev_price": 68.69,
-      "prev_date": "2026-12-29"
+      "prev_price": 62.8,
+      "prev_date": "2026-12-31"
     },
     {
       "brand": "XMS-Trees",
       "name": "Banff H180 x 81 cm met LED",
-      "price": 160.95,
+      "price": 157.95,
       "score": 9.0,
       "label": "Beste premium",
       "oneliner": "Slanke boom van 81 cm breed met 200 leds en 751 takken.",
@@ -128,20 +129,21 @@
         "2026-12-27": 160.95,
         "2026-12-29": 160.95,
         "2026-12-30": 160.95,
-        "2026-12-31": 160.95
+        "2026-12-31": 160.95,
+        "2027-01-01": 157.95
       },
       "low_price": 157.95,
       "ph_ean": "8721325475091",
-      "levering": "6 dagen",
-      "levering_check": "2026-12-31",
-      "synced": "2026-12-31",
-      "prev_price": 157.95,
-      "prev_date": "2026-12-24"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2027-01-01",
+      "synced": "2027-01-01",
+      "prev_price": 160.95,
+      "prev_date": "2026-12-31"
     },
     {
       "brand": "Kerstboom",
       "name": "Pencil kunstkerstboom smal 210 cm met verlichting",
-      "price": 74.99,
+      "price": 89.9,
       "score": 8.9,
       "label": "Beste prijs-kwaliteit",
       "oneliner": "Potloodboom van 57 cm breed met 180 ingebouwde LED.",
@@ -186,16 +188,17 @@
         "2026-12-27": 89.9,
         "2026-12-29": 74.99,
         "2026-12-30": 74.99,
-        "2026-12-31": 74.99
+        "2026-12-31": 74.99,
+        "2027-01-01": 89.9
       },
       "low_price": 74.99,
       "ph_ean": "8720955365109",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-31",
-      "synced": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2027-01-01",
+      "synced": "2027-01-01",
       "rating": 4.4,
-      "prev_price": 89.9,
-      "prev_date": "2026-12-27"
+      "prev_price": 74.99,
+      "prev_date": "2026-12-31"
     },
     {
       "brand": "HOOMstyle",
@@ -248,9 +251,9 @@
       },
       "low_price": 155.0,
       "ph_ean": "8720955641609",
-      "levering": "Op voorraad. Voor 12:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
-      "synced": "2026-12-31",
+      "levering": "",
+      "levering_check": "2027-01-01",
+      "synced": "2027-01-01",
       "rating": 5.0,
       "prev_price": 239.0,
       "prev_date": "2026-12-30"
@@ -258,7 +261,7 @@
     {
       "brand": "Black Box Trees",
       "name": "Harma smal 260 cm met 300 LED",
-      "price": 77.95,
+      "price": 84.95,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -304,16 +307,17 @@
         "2026-12-27": 82.95,
         "2026-12-29": 82.95,
         "2026-12-30": 82.95,
-        "2026-12-31": 77.95
+        "2026-12-31": 77.95,
+        "2027-01-01": 84.95
       },
       "low_price": 77.95,
       "ph_ean": "8720983084706",
       "rating": 4.3,
-      "synced": "2026-12-31",
-      "levering": "Uiterlijk 6 januari in huis",
-      "levering_check": "2026-12-31",
-      "prev_price": 82.95,
-      "prev_date": "2026-12-30"
+      "synced": "2027-01-01",
+      "levering": "Uiterlijk 7 januari in huis",
+      "levering_check": "2027-01-01",
+      "prev_price": 77.95,
+      "prev_date": "2026-12-31"
     },
     {
       "brand": "Black Box Trees",
@@ -367,14 +371,15 @@
         "2026-12-22": 149.0,
         "2026-12-29": 149.0,
         "2026-12-30": 227.99,
-        "2026-12-31": 227.99
+        "2026-12-31": 227.99,
+        "2027-01-01": 227.99
       },
       "low_price": 149.0,
       "ph_ean": "8718861279825",
       "rating": 4.2,
-      "synced": "2026-12-31",
-      "levering": "6 dagen",
-      "levering_check": "2026-12-31",
+      "synced": "2027-01-01",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2027-01-01",
       "prev_price": 149.0,
       "prev_date": "2026-12-29"
     },
@@ -427,14 +432,15 @@
         "2026-12-27": 69.99,
         "2026-12-29": 69.99,
         "2026-12-30": 69.99,
-        "2026-12-31": 69.99
+        "2026-12-31": 69.99,
+        "2027-01-01": 69.99
       },
       "low_price": 69.99,
       "ph_ean": "0602226069931",
-      "levering": "Uiterlijk 12 januari in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Uiterlijk 13 januari in huis",
+      "levering_check": "2027-01-01",
       "rating": 3.6,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01"
     },
     {
       "brand": "Costway",
@@ -494,11 +500,11 @@
       "low_price": 72.99,
       "ph_ean": "0015706651173",
       "rating": 3.6,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 79.99,
       "prev_date": "2026-12-18",
       "levering": "",
-      "levering_check": "2026-12-31"
+      "levering_check": "2027-01-01"
     },
     {
       "brand": "Costway",
@@ -552,13 +558,14 @@
         "2026-12-27": 79.99,
         "2026-12-29": 79.99,
         "2026-12-30": 79.99,
-        "2026-12-31": 79.99
+        "2026-12-31": 79.99,
+        "2027-01-01": 79.99
       },
       "low_price": 70.46,
       "rating": 3.6,
-      "synced": "2026-12-31",
-      "levering": "Uiterlijk 12 januari in huis",
-      "levering_check": "2026-12-31",
+      "synced": "2027-01-01",
+      "levering": "Uiterlijk 13 januari in huis",
+      "levering_check": "2027-01-01",
       "prev_price": 70.46,
       "prev_date": "2026-12-26"
     },
@@ -613,9 +620,9 @@
       "low_price": 45.99,
       "ph_ean": "0015706651159",
       "rating": 3.6,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "levering": "",
-      "levering_check": "2026-12-31",
+      "levering_check": "2027-01-01",
       "prev_price": 49.99,
       "prev_date": "2026-12-16"
     }

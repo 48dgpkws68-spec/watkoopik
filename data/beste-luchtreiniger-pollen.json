@@ -70,14 +70,15 @@
         "2026-12-27": 319.0,
         "2026-12-29": 319.0,
         "2026-12-30": 319.0,
-        "2026-12-31": 319.0
+        "2026-12-31": 319.0,
+        "2027-01-01": 319.0
       },
       "low_price": 259.0,
       "ph_ean": "8720389039317",
-      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.7,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 275.0,
       "prev_date": "2026-12-21"
     },
@@ -128,14 +129,15 @@
         "2026-12-27": 239.99,
         "2026-12-29": 239.99,
         "2026-12-30": 189.99,
-        "2026-12-31": 189.99
+        "2026-12-31": 189.99,
+        "2027-01-01": 189.99
       },
       "low_price": 169.99,
       "ph_ean": "8809239758742",
-      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.7,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 239.99,
       "prev_date": "2026-12-29"
     },
@@ -186,14 +188,15 @@
         "2026-12-27": 299.99,
         "2026-12-29": 349.99,
         "2026-12-30": 269.99,
-        "2026-12-31": 269.99
+        "2026-12-31": 269.99,
+        "2027-01-01": 269.99
       },
       "low_price": 239.99,
       "ph_ean": "8809825509505",
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.6,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 349.99,
       "prev_date": "2026-12-29"
     },
@@ -248,16 +251,16 @@
       "low_price": 359.99,
       "ph_ean": "8809825509604",
       "levering": "",
-      "levering_check": "2026-12-31",
+      "levering_check": "2027-01-01",
       "rating": 4.6,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 394.99,
       "prev_date": "2026-12-27"
     },
     {
       "brand": "Philips",
       "name": "PureProtect Quiet 2200 AC2220/10",
-      "price": 188.0,
+      "price": 189.0,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -298,16 +301,17 @@
         "2026-12-27": 189.0,
         "2026-12-29": 188.0,
         "2026-12-30": 189.0,
-        "2026-12-31": 188.0
+        "2026-12-31": 188.0,
+        "2027-01-01": 189.0
       },
       "low_price": 188.0,
       "ph_ean": "8720389064678",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.6,
-      "synced": "2026-12-31",
-      "prev_price": 189.0,
-      "prev_date": "2026-12-30"
+      "synced": "2027-01-01",
+      "prev_price": 188.0,
+      "prev_date": "2026-12-31"
     },
     {
       "brand": "Winix",
@@ -360,10 +364,10 @@
       },
       "low_price": 149.0,
       "ph_ean": "8809490586054",
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-31",
+      "levering": "",
+      "levering_check": "2027-01-01",
       "rating": 4.3,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01"
     },
     {
       "brand": "Levoit",
@@ -400,19 +404,20 @@
         "2026-12-27": 107.49,
         "2026-12-29": 107.49,
         "2026-12-30": 107.49,
-        "2026-12-31": 107.49
+        "2026-12-31": 107.49,
+        "2027-01-01": 107.49
       },
       "low_price": 107.49,
       "ph_ean": "0810043372190",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2027-01-01",
       "rating": 5.0,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01"
     },
     {
       "brand": "Xiaomi",
       "name": "Smart Air Purifier 4 Lite",
-      "price": 137.21,
+      "price": 126.0,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -456,16 +461,17 @@
         "2026-12-27": 138.88,
         "2026-12-29": 138.88,
         "2026-12-30": 138.88,
-        "2026-12-31": 137.21
+        "2026-12-31": 137.21,
+        "2027-01-01": 126.0
       },
-      "low_price": 129.0,
+      "low_price": 126.0,
       "ph_ean": "6934177751158",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Uiterlijk 8 januari in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.3,
-      "synced": "2026-12-31",
-      "prev_price": 138.88,
-      "prev_date": "2026-12-30"
+      "synced": "2027-01-01",
+      "prev_price": 137.21,
+      "prev_date": "2026-12-31"
     },
     {
       "brand": "Blueair",
@@ -514,14 +520,15 @@
         "2026-12-27": 84.35,
         "2026-12-29": 80.13,
         "2026-12-30": 80.13,
-        "2026-12-31": 80.13
+        "2026-12-31": 80.13,
+        "2027-01-01": 80.13
       },
       "low_price": 80.13,
       "ph_ean": "0689122009155",
-      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.2,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 84.35,
       "prev_date": "2026-12-27"
     },
@@ -572,14 +579,15 @@
         "2026-12-27": 99.99,
         "2026-12-29": 124.99,
         "2026-12-30": 97.49,
-        "2026-12-31": 97.49
+        "2026-12-31": 97.49,
+        "2027-01-01": 97.49
       },
       "low_price": 83.99,
       "ph_ean": "8809825508829",
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.6,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 124.99,
       "prev_date": "2026-12-29"
     }

@@ -480,7 +480,7 @@
   "meervoud": "haltersets en fitnessbanken",
   "cat": "sport",
   "main": "beste-halterset",
-  "match": "^((verstelbare-)?halterset.*|kettlebell.*|fitnessbank|krachtstation|pull-up-station.*)$",
+  "match": "^((verstelbare-)?halterset.*|kettlebell.*|fitnessbank|krachtstation(-onder-500-euro)?|pull-up-station.*)$",
   "welk": false,
   "intro": "Thuis krachttraining doen begint met gewichten die bij je passen. Een vaste set is goedkoop en meteen klaar voor gebruik. Met verstelbare halters wissel je van gewicht zonder een heel rek vol schijven. Een fitnessbank geeft steun bij drukken en roeien, zodat je meer oefeningen veilig kunt doen. Kijk vooraf hoeveel vloerruimte je hebt en hoeveel kilo je over een jaar wilt tillen. Hieronder staan al onze gidsen naast elkaar."
  },

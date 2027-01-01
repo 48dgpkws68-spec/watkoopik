@@ -69,14 +69,15 @@
         "2026-12-27": 87.95,
         "2026-12-29": 87.95,
         "2026-12-30": 87.95,
-        "2026-12-31": 87.95
+        "2026-12-31": 87.95,
+        "2027-01-01": 87.95
       },
       "low_price": 87.95,
       "ph_ean": "8721238418543",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.5,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01"
     },
     {
       "brand": "Ada Sleep Kids",
@@ -124,14 +125,15 @@
         "2026-12-27": 74.0,
         "2026-12-29": 74.0,
         "2026-12-30": 74.0,
-        "2026-12-31": 74.0
+        "2026-12-31": 74.0,
+        "2027-01-01": 74.0
       },
       "low_price": 74.0,
       "ph_ean": "8720634903936",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.4,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01"
     },
     {
       "brand": "Eazzy",
@@ -179,14 +181,15 @@
         "2026-12-27": 64.9,
         "2026-12-29": 64.9,
         "2026-12-30": 64.9,
-        "2026-12-31": 64.0
+        "2026-12-31": 64.0,
+        "2027-01-01": 64.0
       },
       "low_price": 64.0,
       "ph_ean": "7435127285222",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.2,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 64.9,
       "prev_date": "2026-12-30"
     },
@@ -236,14 +239,15 @@
         "2026-12-27": 109.95,
         "2026-12-29": 109.95,
         "2026-12-30": 109.95,
-        "2026-12-31": 109.95
+        "2026-12-31": 109.95,
+        "2027-01-01": 109.95
       },
       "low_price": 109.95,
       "ph_ean": "8721164802980",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.0,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01"
     },
     {
       "brand": "Matrassenmaker",
@@ -286,8 +290,8 @@
       "low_price": 340.0,
       "ph_ean": "7444724176109",
       "levering": "",
-      "levering_check": "2026-12-31",
-      "synced": "2026-12-31"
+      "levering_check": "2027-01-01",
+      "synced": "2027-01-01"
     },
     {
       "brand": "Alavya Home",
@@ -335,18 +339,19 @@
         "2026-12-27": 134.73,
         "2026-12-29": 134.73,
         "2026-12-30": 134.73,
-        "2026-12-31": 134.73
+        "2026-12-31": 134.73,
+        "2027-01-01": 134.73
       },
       "low_price": 134.73,
       "ph_ean": "4260658685172",
-      "levering": "Uiterlijk 12 januari in huis",
-      "levering_check": "2026-12-31",
-      "synced": "2026-12-31"
+      "levering": "Uiterlijk 13 januari in huis",
+      "levering_check": "2027-01-01",
+      "synced": "2027-01-01"
     },
     {
       "brand": "Kikishop",
       "name": "Kindermatras 80x160 HR koudschuim 14 cm",
-      "price": 62.95,
+      "price": 66.95,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 3,0 van 5",
@@ -389,14 +394,17 @@
         "2026-12-27": 62.95,
         "2026-12-29": 62.95,
         "2026-12-30": 62.95,
-        "2026-12-31": 62.95
+        "2026-12-31": 62.95,
+        "2027-01-01": 66.95
       },
       "low_price": 62.95,
       "ph_ean": "8721164807008",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2027-01-01",
       "rating": 3.0,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01",
+      "prev_price": 62.95,
+      "prev_date": "2026-12-31"
     },
     {
       "brand": "Akkon",
@@ -444,19 +452,20 @@
         "2026-12-27": 74.95,
         "2026-12-29": 74.95,
         "2026-12-30": 74.95,
-        "2026-12-31": 74.95
+        "2026-12-31": 74.95,
+        "2027-01-01": 74.95
       },
       "low_price": 74.95,
       "ph_ean": "8720682557259",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.6,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01"
     },
     {
       "brand": "Golden Bedden",
       "name": "Comfortfoam koudschuim HR50 matras 80x160 14 cm",
-      "price": 59.95,
+      "price": 64.95,
       "score": 8.1,
       "label": null,
       "reviews": "bol-score 4,2 van 5",
@@ -499,14 +508,17 @@
         "2026-12-27": 59.95,
         "2026-12-29": 59.95,
         "2026-12-30": 59.95,
-        "2026-12-31": 59.95
+        "2026-12-31": 59.95,
+        "2027-01-01": 64.95
       },
       "low_price": 59.95,
       "ph_ean": "9508179143432",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.2,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01",
+      "prev_price": 59.95,
+      "prev_date": "2026-12-31"
     },
     {
       "brand": "Kikishop",
@@ -554,14 +566,15 @@
         "2026-12-27": 60.95,
         "2026-12-29": 60.95,
         "2026-12-30": 60.95,
-        "2026-12-31": 60.95
+        "2026-12-31": 60.95,
+        "2027-01-01": 60.95
       },
       "low_price": 60.95,
       "ph_ean": "8721164800481",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.2,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01"
     }
   ],
   "guide": [

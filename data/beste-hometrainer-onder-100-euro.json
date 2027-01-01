@@ -30,7 +30,7 @@
     {
       "brand": "FitBike",
       "name": "Ride X",
-      "price": 99.0,
+      "price": 90.0,
       "score": 8.9,
       "label": "Beste keuze",
       "reviews": "bol-score 4,4 van 5",
@@ -63,13 +63,16 @@
         "2026-12-27": 99.0,
         "2026-12-29": 99.0,
         "2026-12-30": 99.0,
-        "2026-12-31": 99.0
+        "2026-12-31": 99.0,
+        "2027-01-01": 90.0
       },
-      "low_price": 99.0,
+      "low_price": 90.0,
       "ph_ean": "8718627098677",
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-31",
-      "synced": "2026-12-31"
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2027-01-01",
+      "synced": "2027-01-01",
+      "prev_price": 99.0,
+      "prev_date": "2026-12-31"
     },
     {
       "brand": "YEE GOO",
@@ -107,13 +110,14 @@
         "2026-12-27": 89.99,
         "2026-12-29": 89.99,
         "2026-12-30": 89.99,
-        "2026-12-31": 89.99
+        "2026-12-31": 89.99,
+        "2027-01-01": 89.99
       },
       "low_price": 89.99,
       "ph_ean": "6978788003688",
-      "levering": "Uiterlijk 12 januari in huis",
-      "levering_check": "2026-12-31",
-      "synced": "2026-12-31"
+      "levering": "Uiterlijk 13 januari in huis",
+      "levering_check": "2027-01-01",
+      "synced": "2027-01-01"
     },
     {
       "brand": "Infinity Goods",
@@ -151,13 +155,14 @@
         "2026-12-27": 99.95,
         "2026-12-29": 109.95,
         "2026-12-30": 109.95,
-        "2026-12-31": 109.95
+        "2026-12-31": 109.95,
+        "2027-01-01": 109.95
       },
       "low_price": 99.95,
       "ph_ean": "8721022433264",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-31",
-      "synced": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2027-01-01",
+      "synced": "2027-01-01",
       "prev_price": 99.95,
       "prev_date": "2026-12-27"
     },
@@ -197,13 +202,14 @@
         "2026-12-27": 99.89,
         "2026-12-29": 99.89,
         "2026-12-30": 99.89,
-        "2026-12-31": 119.89
+        "2026-12-31": 119.89,
+        "2027-01-01": 119.89
       },
       "low_price": 99.89,
       "ph_ean": "5902308235809",
-      "levering": "Uiterlijk 13 januari in huis",
-      "levering_check": "2026-12-31",
-      "synced": "2026-12-31",
+      "levering": "Uiterlijk 12 januari in huis",
+      "levering_check": "2027-01-01",
+      "synced": "2027-01-01",
       "prev_price": 99.89,
       "prev_date": "2026-12-30"
     },
@@ -213,7 +219,7 @@
       "price": 98.99,
       "score": 8.2,
       "label": null,
-      "reviews": "bol-score 3,5 van 5",
+      "reviews": "bol-score 3,6 van 5",
       "oneliner": "Compacte rechte fiets voor gebruikers van 140 tot 165 centimeter.",
       "specs": {
         "Type": "Rechte fiets",
@@ -236,20 +242,21 @@
       "text": "De ZIPRO One S is een rechte hometrainer met een duidelijke doelgroep. De fabrikant zegt het zelf: de fiets is ontworpen voor mensen van 140 tot 165 centimeter. Ben je langer, dan zit je met je knieën te hoog en is dit niet de goede keuze. Ben je kleiner, dan is dat juist een voordeel, want op de meeste hometrainers kun je het zadel niet laag genoeg zetten. De One S heeft een vliegwiel van 4,5 kilo, magnetische weerstand in acht standen en hartslagsensoren in het stuur.\n\nHet frame is 43,5 centimeter breed en weegt 17 kilo, zodat de fiets ook in een kleine kamer past en je hem op de wieltjes verplaatst. De maximale belasting is 110 kilo. ZIPRO is een Pools merk dat in Nederland vooral via bol verkoopt. De bol-score is 3,5 van 5; de lagere scores gaan vaak over kopers die langer zijn dan 165 centimeter. Voor 98,99 euro is dit voor kleinere mensen een van de weinige goede opties. Er is ook een goudkleurige versie voor dezelfde prijs.",
       "ean": "5901793678009",
       "bol_title": "ZIPRO One S - Hometrainer Fiets - Fitness Fiets - Magnetische Fiets - Hartslagsensoren - Gemakkelijk te transporteren - Antislippedalen - Homegym - Stabiele structuur - Max. gebruikersgewicht 110 kg - Zwart en Blauw",
-      "rating": 3.5,
+      "rating": 3.6,
       "url": "https://www.bol.com/nl/nl/p/zipro-one-s-magnetische-stationaire-fiets-5304084/9300000028726698/",
       "image": "https://media.s-bol.com/Now7mLDDBJkz/pYL1kym/550x831.jpg",
       "ph": {
         "2026-12-27": 98.99,
         "2026-12-29": 98.99,
         "2026-12-30": 98.99,
-        "2026-12-31": 98.99
+        "2026-12-31": 98.99,
+        "2027-01-01": 98.99
       },
       "low_price": 98.99,
       "ph_ean": "5901793678009",
-      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
-      "synced": "2026-12-31"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01",
+      "synced": "2027-01-01"
     },
     {
       "brand": "AJ-Sports",
@@ -287,13 +294,14 @@
         "2026-12-27": 99.99,
         "2026-12-29": 99.99,
         "2026-12-30": 99.99,
-        "2026-12-31": 99.99
+        "2026-12-31": 99.99,
+        "2027-01-01": 99.99
       },
       "low_price": 99.99,
       "ph_ean": "8721225880773",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-31",
-      "synced": "2026-12-31"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2027-01-01",
+      "synced": "2027-01-01"
     },
     {
       "brand": "Trex Sport",
@@ -331,13 +339,14 @@
         "2026-12-27": 99.89,
         "2026-12-29": 99.89,
         "2026-12-30": 99.89,
-        "2026-12-31": 99.89
+        "2026-12-31": 99.89,
+        "2027-01-01": 99.89
       },
       "low_price": 99.89,
       "ph_ean": "5902308238268",
-      "levering": "Uiterlijk 13 januari in huis",
-      "levering_check": "2026-12-31",
-      "synced": "2026-12-31"
+      "levering": "Uiterlijk 12 januari in huis",
+      "levering_check": "2027-01-01",
+      "synced": "2027-01-01"
     },
     {
       "brand": "Trex Sport",
@@ -375,13 +384,14 @@
         "2026-12-27": 68.0,
         "2026-12-29": 68.0,
         "2026-12-30": 69.89,
-        "2026-12-31": 69.89
+        "2026-12-31": 69.89,
+        "2027-01-01": 69.89
       },
       "low_price": 68.0,
       "ph_ean": "5902308235076",
-      "levering": "Uiterlijk 13 januari in huis",
-      "levering_check": "2026-12-31",
-      "synced": "2026-12-31",
+      "levering": "Uiterlijk 12 januari in huis",
+      "levering_check": "2027-01-01",
+      "synced": "2027-01-01",
       "prev_price": 68.0,
       "prev_date": "2026-12-29"
     },
@@ -421,18 +431,19 @@
         "2026-12-27": 79.89,
         "2026-12-29": 79.89,
         "2026-12-30": 79.89,
-        "2026-12-31": 79.89
+        "2026-12-31": 79.89,
+        "2027-01-01": 79.89
       },
       "low_price": 79.89,
       "ph_ean": "5902308232464",
-      "levering": "Uiterlijk 13 januari in huis",
-      "levering_check": "2026-12-31",
-      "synced": "2026-12-31"
+      "levering": "Uiterlijk 12 januari in huis",
+      "levering_check": "2027-01-01",
+      "synced": "2027-01-01"
     },
     {
       "brand": "Hop-Sport",
       "name": "HS-010H Rio",
-      "price": 62.0,
+      "price": 99.99,
       "score": 7.8,
       "label": null,
       "reviews": "bol-score 2,4 van 5",
@@ -465,13 +476,16 @@
         "2026-12-27": 62.0,
         "2026-12-29": 62.0,
         "2026-12-30": 62.0,
-        "2026-12-31": 62.0
+        "2026-12-31": 62.0,
+        "2027-01-01": 99.99
       },
       "low_price": 62.0,
       "ph_ean": "5902308219892",
-      "levering": "Uiterlijk 12 januari in huis",
-      "levering_check": "2026-12-31",
-      "synced": "2026-12-31"
+      "levering": "Uiterlijk 13 januari in huis",
+      "levering_check": "2027-01-01",
+      "synced": "2027-01-01",
+      "prev_price": 62.0,
+      "prev_date": "2026-12-31"
     }
   ],
   "guide": [

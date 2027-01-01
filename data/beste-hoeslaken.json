@@ -69,14 +69,15 @@
         "2026-12-27": 41.9,
         "2026-12-29": 41.9,
         "2026-12-30": 41.9,
-        "2026-12-31": 41.9
+        "2026-12-31": 41.9,
+        "2027-01-01": 41.9
       },
       "low_price": 36.9,
       "ph_ean": "8719002203808",
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.8,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 36.9,
       "prev_date": "2026-12-21"
     },
@@ -127,14 +128,15 @@
         "2026-12-27": 25.99,
         "2026-12-29": 25.99,
         "2026-12-30": 25.99,
-        "2026-12-31": 21.99
+        "2026-12-31": 21.99,
+        "2027-01-01": 21.99
       },
       "low_price": 21.99,
       "ph_ean": "8721339409006",
-      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.7,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 25.99,
       "prev_date": "2026-12-30"
     },
@@ -185,14 +187,15 @@
         "2026-12-27": 99.0,
         "2026-12-29": 99.0,
         "2026-12-30": 89.0,
-        "2026-12-31": 89.0
+        "2026-12-31": 89.0,
+        "2027-01-01": 89.0
       },
       "low_price": 89.0,
       "ph_ean": "8721082680219",
-      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.7,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 99.0,
       "prev_date": "2026-12-29"
     },
@@ -246,16 +249,16 @@
       "low_price": 27.4,
       "ph_ean": "8719023375355",
       "levering": "",
-      "levering_check": "2026-12-31",
+      "levering_check": "2027-01-01",
       "rating": 4.5,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 27.4,
       "prev_date": "2026-12-29"
     },
     {
       "brand": "Loom One",
       "name": "Splittopper Jersey",
-      "price": 19.95,
+      "price": 16.96,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -298,14 +301,17 @@
         "2026-12-27": 19.95,
         "2026-12-29": 19.95,
         "2026-12-30": 19.95,
-        "2026-12-31": 19.95
+        "2026-12-31": 19.95,
+        "2027-01-01": 16.96
       },
-      "low_price": 19.95,
+      "low_price": 16.96,
       "ph_ean": "8720615688432",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.7,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01",
+      "prev_price": 19.95,
+      "prev_date": "2026-12-31"
     },
     {
       "brand": "24-Bedding",
@@ -354,14 +360,15 @@
         "2026-12-27": 24.95,
         "2026-12-29": 24.95,
         "2026-12-30": 24.95,
-        "2026-12-31": 24.95
+        "2026-12-31": 24.95,
+        "2027-01-01": 24.95
       },
       "low_price": 24.95,
       "ph_ean": "8719799101523",
       "levering": "Uiterlijk 7 januari in huis",
-      "levering_check": "2026-12-31",
+      "levering_check": "2027-01-01",
       "rating": 4.6,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01"
     },
     {
       "brand": "BARBONS",
@@ -409,14 +416,15 @@
         "2026-12-27": 17.9,
         "2026-12-29": 17.9,
         "2026-12-30": 17.9,
-        "2026-12-31": 17.9
+        "2026-12-31": 17.9,
+        "2027-01-01": 17.9
       },
       "low_price": 17.9,
       "ph_ean": "4064114212137",
-      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.4,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01"
     },
     {
       "brand": "Eleganzzz",
@@ -455,14 +463,15 @@
         "2026-12-27": 26.95,
         "2026-12-29": 26.95,
         "2026-12-30": 26.95,
-        "2026-12-31": 26.95
+        "2026-12-31": 26.95,
+        "2027-01-01": 26.95
       },
       "low_price": 26.95,
       "ph_ean": "8719727214745",
-      "levering": "Op voorraad. Voor 12:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.7,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01"
     },
     {
       "brand": "Bambaw",
@@ -511,14 +520,15 @@
         "2026-12-27": 39.95,
         "2026-12-29": 39.95,
         "2026-12-30": 39.95,
-        "2026-12-31": 39.95
+        "2026-12-31": 39.95,
+        "2027-01-01": 39.95
       },
       "low_price": 39.95,
       "ph_ean": "5407007653751",
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.5,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01"
     },
     {
       "brand": "Vision",
@@ -567,14 +577,15 @@
         "2026-12-27": 24.9,
         "2026-12-29": 24.9,
         "2026-12-30": 24.9,
-        "2026-12-31": 24.9
+        "2026-12-31": 24.9,
+        "2027-01-01": 24.9
       },
       "low_price": 24.9,
       "ph_ean": "5425034090257",
-      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.1,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01"
     }
   ],
   "guide": [

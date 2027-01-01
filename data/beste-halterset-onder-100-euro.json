@@ -37,7 +37,7 @@
       "price": 59.99,
       "score": 9.2,
       "label": "Beste keuze",
-      "reviews": "bol-score 4,2 van 5",
+      "reviews": "bol-score 4,3 van 5",
       "oneliner": "Dumbbells, halterstang en kettlebell in één set van 28 kilo.",
       "specs": {
         "Type": "Halterset 3-in-1",
@@ -80,14 +80,15 @@
         "2026-12-27": 59.99,
         "2026-12-29": 59.99,
         "2026-12-30": 59.99,
-        "2026-12-31": 59.99
+        "2026-12-31": 59.99,
+        "2027-01-01": 59.99
       },
       "low_price": 59.99,
       "ph_ean": "8717842037355",
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-31",
-      "rating": 4.2,
-      "synced": "2026-12-31"
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2027-01-01",
+      "rating": 4.3,
+      "synced": "2027-01-01"
     },
     {
       "brand": "Sportfloww",
@@ -138,21 +139,22 @@
         "2026-12-27": 69.95,
         "2026-12-29": 69.95,
         "2026-12-30": 59.95,
-        "2026-12-31": 59.95
+        "2026-12-31": 59.95,
+        "2027-01-01": 59.95
       },
       "low_price": 59.95,
       "ph_ean": "8721325623591",
-      "levering": "Op voorraad. Voor 15:00 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.4,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 69.95,
       "prev_date": "2026-12-29"
     },
     {
       "brand": "Trex Sport",
       "name": "TX-020SP Bitumen Halterset 2 x 20 kg",
-      "price": 99.89,
+      "price": 94.89,
       "score": 8.9,
       "label": "Beste premium",
       "reviews": "bol-score 5,0 van 5",
@@ -198,14 +200,17 @@
         "2026-12-27": 99.89,
         "2026-12-29": 99.89,
         "2026-12-30": 99.89,
-        "2026-12-31": 99.89
+        "2026-12-31": 99.89,
+        "2027-01-01": 94.89
       },
-      "low_price": 99.89,
+      "low_price": 94.89,
       "ph_ean": "5902308234819",
-      "levering": "Uiterlijk 13 januari in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Uiterlijk 12 januari in huis",
+      "levering_check": "2027-01-01",
       "rating": 5.0,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01",
+      "prev_price": 99.89,
+      "prev_date": "2026-12-31"
     },
     {
       "brand": "SONGMICS",
@@ -237,7 +242,7 @@
       "ean": "0194343620510",
       "bol_title": "SONGMICS - Dumbells - Verstelbare Halterset - Dumbell Set - Met Stalen Verbindingsbuis - 20 kg - Voor Fitness Training",
       "url": "https://www.bol.com/nl/nl/p/songmics-syl20hbk-ensemble-d-halteres-ajustables-barre-de-musculation-incluse-revetement-plastique/9300000267439982/",
-      "image": "https://media.s-bol.com/j37GVpzAn0X4/G5RzpP0/550x467.jpg",
+      "image": "https://media.s-bol.com/kpkzQ2X851QK/A60AzpB/550x550.jpg",
       "ph": {
         "2026-12-12": 36.99,
         "2026-12-13": 36.99,
@@ -256,14 +261,15 @@
         "2026-12-27": 36.99,
         "2026-12-29": 36.99,
         "2026-12-30": 36.99,
-        "2026-12-31": 36.99
+        "2026-12-31": 36.99,
+        "2027-01-01": 36.99
       },
       "low_price": 36.99,
       "ph_ean": "0194343620510",
-      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Uiterlijk 11 januari in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.8,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 38.99,
       "prev_date": "2026-12-22"
     },
@@ -316,14 +322,15 @@
         "2026-12-27": 39.95,
         "2026-12-29": 39.95,
         "2026-12-30": 39.95,
-        "2026-12-31": 39.95
+        "2026-12-31": 39.95,
+        "2027-01-01": 39.95
       },
       "low_price": 39.95,
       "ph_ean": "8721055093497",
-      "levering": "6 dagen",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2027-01-01",
       "rating": 5.0,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01"
     },
     {
       "brand": "VirtuFit",
@@ -374,14 +381,15 @@
         "2026-12-27": 45.95,
         "2026-12-29": 45.95,
         "2026-12-30": 42.95,
-        "2026-12-31": 42.95
+        "2026-12-31": 42.95,
+        "2027-01-01": 42.95
       },
       "low_price": 42.95,
       "ph_ean": "8720828508398",
-      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.7,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 45.95,
       "prev_date": "2026-12-29"
     },
@@ -434,21 +442,22 @@
         "2026-12-27": 49.94,
         "2026-12-29": 49.94,
         "2026-12-30": 49.94,
-        "2026-12-31": 49.94
+        "2026-12-31": 49.94,
+        "2027-01-01": 49.94
       },
       "low_price": 46.95,
       "ph_ean": "8721154161981",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.5,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 49.95,
       "prev_date": "2026-12-21"
     },
     {
       "brand": "Hop-Sport",
       "name": "Halterset 20 kg Gietijzer",
-      "price": 84.99,
+      "price": 59.99,
       "score": 8.4,
       "label": "",
       "reviews": "bol-score 4,5 van 5",
@@ -494,14 +503,17 @@
         "2026-12-27": 84.99,
         "2026-12-29": 84.99,
         "2026-12-30": 84.99,
-        "2026-12-31": 84.99
+        "2026-12-31": 84.99,
+        "2027-01-01": 59.99
       },
-      "low_price": 84.99,
+      "low_price": 59.99,
       "ph_ean": "5902308202368",
-      "levering": "Uiterlijk 12 januari in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Uiterlijk 13 januari in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.5,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01",
+      "prev_price": 84.99,
+      "prev_date": "2026-12-31"
     },
     {
       "brand": "Tunturi",
@@ -552,14 +564,15 @@
         "2026-12-27": 92.99,
         "2026-12-29": 92.99,
         "2026-12-30": 92.99,
-        "2026-12-31": 92.99
+        "2026-12-31": 92.99,
+        "2027-01-01": 92.99
       },
       "low_price": 92.99,
       "ph_ean": "8717842025680",
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2027-01-01",
       "rating": 3.4,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01"
     },
     {
       "brand": "Luxari",
@@ -610,14 +623,15 @@
         "2026-12-27": 49.95,
         "2026-12-29": 49.95,
         "2026-12-30": 49.95,
-        "2026-12-31": 49.95
+        "2026-12-31": 49.95,
+        "2027-01-01": 49.95
       },
       "low_price": 39.95,
       "ph_ean": "8720648581014",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-31",
+      "levering_check": "2027-01-01",
       "rating": 4.3,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 39.95,
       "prev_date": "2026-12-13"
     }

@@ -102,15 +102,16 @@
         "2026-12-27": 239.95,
         "2026-12-29": 239.95,
         "2026-12-30": 199.95,
-        "2026-12-31": 199.95
+        "2026-12-31": 199.95,
+        "2027-01-01": 199.95
       },
       "low_price": 199.95,
       "ph_ean": "8721082562607",
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 239.95,
       "prev_date": "2026-12-29",
-      "levering": "6 dagen",
-      "levering_check": "2026-12-31"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2027-01-01"
     },
     {
       "brand": "Akkon",
@@ -178,13 +179,14 @@
         "2026-12-27": 245.0,
         "2026-12-29": 245.0,
         "2026-12-30": 245.0,
-        "2026-12-31": 245.0
+        "2026-12-31": 245.0,
+        "2027-01-01": 245.0
       },
       "low_price": 245.0,
       "ph_ean": "8720682558928",
-      "synced": "2026-12-31",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-31"
+      "synced": "2027-01-01",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2027-01-01"
     },
     {
       "brand": "Tempur",
@@ -192,7 +194,7 @@
       "price": 1999.0,
       "score": 8.9,
       "label": "Beste premium",
-      "reviews": "",
+      "reviews": "bol-score 5,0 van 5",
       "oneliner": "Volledig traagschuim van 22 cm met 10 jaar garantie.",
       "specs": {
         "Type kern": "Traagschuim",
@@ -251,15 +253,17 @@
         "2026-12-27": 1999.0,
         "2026-12-29": 1999.0,
         "2026-12-30": 1999.0,
-        "2026-12-31": 1999.0
+        "2026-12-31": 1999.0,
+        "2027-01-01": 1999.0
       },
       "low_price": 1499.25,
       "ph_ean": "5714714436486",
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 1499.25,
       "prev_date": "2026-11-30",
       "levering": "1 - 2 weken",
-      "levering_check": "2026-12-31"
+      "levering_check": "2027-01-01",
+      "rating": 5.0
     },
     {
       "brand": "BSS Bedding",
@@ -304,14 +308,15 @@
         "2026-12-27": 369.0,
         "2026-12-29": 369.0,
         "2026-12-30": 369.0,
-        "2026-12-31": 369.0
+        "2026-12-31": 369.0,
+        "2027-01-01": 369.0
       },
       "low_price": 369.0,
       "ph_ean": "5407012530764",
-      "levering": "Uiterlijk 6 januari in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Uiterlijk 7 januari in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.9,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01"
     },
     {
       "brand": "Ada Sleep",
@@ -379,15 +384,16 @@
         "2026-12-27": 159.0,
         "2026-12-29": 159.0,
         "2026-12-30": 159.0,
-        "2026-12-31": 159.0
+        "2026-12-31": 159.0,
+        "2027-01-01": 159.0
       },
       "low_price": 143.1,
       "ph_ean": "8720634902007",
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 143.1,
       "prev_date": "2026-11-30",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-31"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2027-01-01"
     },
     {
       "brand": "Akkon",
@@ -455,13 +461,14 @@
         "2026-12-27": 479.0,
         "2026-12-29": 479.0,
         "2026-12-30": 479.0,
-        "2026-12-31": 479.0
+        "2026-12-31": 479.0,
+        "2027-01-01": 479.0
       },
       "low_price": 479.0,
       "ph_ean": "8720847331755",
-      "synced": "2026-12-31",
-      "levering": "Uiterlijk 8 januari in huis",
-      "levering_check": "2026-12-31"
+      "synced": "2027-01-01",
+      "levering": "Uiterlijk 11 januari in huis",
+      "levering_check": "2027-01-01"
     },
     {
       "brand": "Emma",
@@ -497,7 +504,7 @@
       "image": "https://media.s-bol.com/gJ5ODZGmN506/550x188.jpg",
       "rating": 4.0,
       "ph_ean": "4260568042294",
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "ph": {
         "2026-11-27": 237.21,
         "2026-11-28": 237.21,
@@ -531,13 +538,14 @@
         "2026-12-27": 237.21,
         "2026-12-29": 237.21,
         "2026-12-30": 237.21,
-        "2026-12-31": 237.21
+        "2026-12-31": 237.21,
+        "2027-01-01": 237.21
       },
       "low_price": 237.21,
       "prev_price": 249.7,
       "prev_date": "2026-12-05",
-      "levering": "Op voorraad. Voor 17:00 uur besteld, dinsdag in huis",
-      "levering_check": "2026-12-31"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2027-01-01"
     },
     {
       "brand": "Maan matras",
@@ -605,15 +613,16 @@
         "2026-12-27": 199.95,
         "2026-12-29": 199.95,
         "2026-12-30": 179.95,
-        "2026-12-31": 179.95
+        "2026-12-31": 179.95,
+        "2027-01-01": 179.95
       },
       "low_price": 179.95,
       "ph_ean": "8721082562539",
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 199.95,
       "prev_date": "2026-12-29",
-      "levering": "6 dagen",
-      "levering_check": "2026-12-31"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2027-01-01"
     },
     {
       "brand": "BSS Bedding",
@@ -681,15 +690,16 @@
         "2026-12-27": 336.0,
         "2026-12-29": 336.0,
         "2026-12-30": 336.0,
-        "2026-12-31": 336.0
+        "2026-12-31": 336.0,
+        "2027-01-01": 336.0
       },
       "low_price": 336.0,
       "ph_ean": "5407012530658",
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 336.44,
       "prev_date": "2026-11-27",
-      "levering": "Uiterlijk 6 januari in huis",
-      "levering_check": "2026-12-31"
+      "levering": "Uiterlijk 7 januari in huis",
+      "levering_check": "2027-01-01"
     },
     {
       "brand": "Cocoon Dreams",
@@ -757,13 +767,14 @@
         "2026-12-27": 174.0,
         "2026-12-29": 174.0,
         "2026-12-30": 174.0,
-        "2026-12-31": 174.0
+        "2026-12-31": 174.0,
+        "2027-01-01": 174.0
       },
       "low_price": 174.0,
       "ph_ean": "8721264682208",
-      "synced": "2026-12-31",
-      "levering": "6 dagen",
-      "levering_check": "2026-12-31"
+      "synced": "2027-01-01",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2027-01-01"
     }
   ],
   "guide": [

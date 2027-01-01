@@ -75,9 +75,9 @@
       "low_price": 213.77,
       "ph_ean": "8720093253733",
       "rating": 5.0,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "levering": "",
-      "levering_check": "2026-12-31",
+      "levering_check": "2027-01-01",
       "prev_price": 213.77,
       "prev_date": "2026-12-24"
     },
@@ -131,13 +131,14 @@
         "2026-12-27": 237.99,
         "2026-12-29": 237.99,
         "2026-12-30": 237.99,
-        "2026-12-31": 237.99
+        "2026-12-31": 237.99,
+        "2027-01-01": 237.99
       },
       "low_price": 199.99,
       "ph_ean": "8720093253818",
-      "synced": "2026-12-31",
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-31",
+      "synced": "2027-01-01",
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2027-01-01",
       "prev_price": 199.99,
       "prev_date": "2026-12-16"
     },
@@ -191,13 +192,14 @@
         "2026-12-27": 249.0,
         "2026-12-29": 249.0,
         "2026-12-30": 249.0,
-        "2026-12-31": 249.0
+        "2026-12-31": 249.0,
+        "2027-01-01": 249.0
       },
       "low_price": 249.0,
       "ph_ean": "8721632740554",
-      "synced": "2026-12-31",
-      "levering": "Uiterlijk 6 januari in huis",
-      "levering_check": "2026-12-31"
+      "synced": "2027-01-01",
+      "levering": "Uiterlijk 7 januari in huis",
+      "levering_check": "2027-01-01"
     },
     {
       "brand": "KJ Kunstkerstbomen",
@@ -249,13 +251,14 @@
         "2026-12-27": 299.0,
         "2026-12-29": 299.0,
         "2026-12-30": 299.0,
-        "2026-12-31": 299.0
+        "2026-12-31": 299.0,
+        "2027-01-01": 299.0
       },
       "low_price": 299.0,
       "ph_ean": "8721632740165",
-      "synced": "2026-12-31",
-      "levering": "Uiterlijk 6 januari in huis",
-      "levering_check": "2026-12-31",
+      "synced": "2027-01-01",
+      "levering": "Uiterlijk 7 januari in huis",
+      "levering_check": "2027-01-01",
       "rating": 5.0
     },
     {
@@ -308,19 +311,20 @@
         "2026-12-27": 219.99,
         "2026-12-29": 219.99,
         "2026-12-30": 219.99,
-        "2026-12-31": 219.99
+        "2026-12-31": 219.99,
+        "2027-01-01": 219.99
       },
       "low_price": 219.99,
       "ph_ean": "8717427634184",
       "rating": 3.5,
-      "synced": "2026-12-31",
-      "levering": "Op voorraad. Voor 12:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31"
+      "synced": "2027-01-01",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2027-01-01"
     },
     {
       "brand": "NAIZY",
       "name": "Kunstkerstboom 240 cm met 440 LED en sneeuw",
-      "price": 100.68,
+      "price": 105.99,
       "ean": "0741223330672",
       "score": 8.6,
       "label": null,
@@ -366,16 +370,17 @@
         "2026-12-27": 105.99,
         "2026-12-29": 100.68,
         "2026-12-30": 100.68,
-        "2026-12-31": 100.68
+        "2026-12-31": 100.68,
+        "2027-01-01": 105.99
       },
       "low_price": 100.68,
       "ph_ean": "0741223330672",
-      "levering": "Uiterlijk 7 januari in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Uiterlijk 8 januari in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.0,
-      "synced": "2026-12-31",
-      "prev_price": 105.99,
-      "prev_date": "2026-12-27"
+      "synced": "2027-01-01",
+      "prev_price": 100.68,
+      "prev_date": "2026-12-31"
     },
     {
       "brand": "vidaXL",
@@ -428,9 +433,9 @@
       "low_price": 127.46,
       "ph_ean": "8721288998965",
       "rating": 5.0,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "levering": "",
-      "levering_check": "2026-12-31",
+      "levering_check": "2027-01-01",
       "prev_price": 127.46,
       "prev_date": "2026-12-22"
     },
@@ -484,14 +489,15 @@
         "2026-12-27": 105.99,
         "2026-12-29": 105.99,
         "2026-12-30": 105.99,
-        "2026-12-31": 105.99
+        "2026-12-31": 105.99,
+        "2027-01-01": 105.99
       },
       "low_price": 100.69,
       "ph_ean": "0785396531849",
       "rating": 4.8,
-      "synced": "2026-12-31",
-      "levering": "Uiterlijk 7 januari in huis",
-      "levering_check": "2026-12-31",
+      "synced": "2027-01-01",
+      "levering": "Uiterlijk 8 januari in huis",
+      "levering_check": "2027-01-01",
       "prev_price": 100.69,
       "prev_date": "2026-12-16"
     },
@@ -545,13 +551,14 @@
         "2026-12-27": 82.99,
         "2026-12-29": 82.99,
         "2026-12-30": 82.99,
-        "2026-12-31": 82.99
+        "2026-12-31": 82.99,
+        "2027-01-01": 82.99
       },
       "low_price": 77.99,
       "ph_ean": "0795964336356",
-      "synced": "2026-12-31",
-      "levering": "Uiterlijk 7 januari in huis",
-      "levering_check": "2026-12-31",
+      "synced": "2027-01-01",
+      "levering": "Uiterlijk 8 januari in huis",
+      "levering_check": "2027-01-01",
       "prev_price": 77.99,
       "prev_date": "2026-12-25"
     },
@@ -605,15 +612,16 @@
         "2026-12-27": 86.99,
         "2026-12-29": 86.99,
         "2026-12-30": 86.99,
-        "2026-12-31": 86.99
+        "2026-12-31": 86.99,
+        "2027-01-01": 86.99
       },
       "low_price": 79.99,
       "ph_ean": "8721567801344",
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 79.99,
       "prev_date": "2026-12-12",
-      "levering": "Uiterlijk 7 januari in huis",
-      "levering_check": "2026-12-31"
+      "levering": "Uiterlijk 8 januari in huis",
+      "levering_check": "2027-01-01"
     }
   ],
   "guide": [

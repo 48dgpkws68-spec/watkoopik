@@ -84,7 +84,7 @@
     {
       "brand": "Xiaomi",
       "name": "G20 Lite",
-      "price": 95.51,
+      "price": 95.31,
       "score": 8.9,
       "label": "Beste keuze",
       "reviews": "bol-score 4,0 van 5",
@@ -125,16 +125,17 @@
         "2026-12-27": 84.99,
         "2026-12-29": 95.69,
         "2026-12-30": 95.69,
-        "2026-12-31": 95.51
+        "2026-12-31": 95.51,
+        "2027-01-01": 95.31
       },
       "low_price": 84.99,
       "ph_ean": "6941812771921",
-      "levering": "Uiterlijk 12 januari in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Uiterlijk 13 januari in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.0,
-      "synced": "2026-12-31",
-      "prev_price": 95.69,
-      "prev_date": "2026-12-30"
+      "synced": "2027-01-01",
+      "prev_price": 95.51,
+      "prev_date": "2026-12-31"
     },
     {
       "brand": "Rowenta",
@@ -180,14 +181,15 @@
         "2026-12-27": 94.99,
         "2026-12-29": 94.99,
         "2026-12-30": 94.99,
-        "2026-12-31": 94.99
+        "2026-12-31": 94.99,
+        "2027-01-01": 94.99
       },
       "low_price": 94.99,
       "ph_ean": "3221614001819",
-      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.0,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 99.99,
       "prev_date": "2026-12-25"
     },
@@ -235,14 +237,15 @@
         "2026-12-27": 74.99,
         "2026-12-29": 74.99,
         "2026-12-30": 74.99,
-        "2026-12-31": 74.99
+        "2026-12-31": 74.99,
+        "2027-01-01": 74.99
       },
       "low_price": 74.99,
       "ph_ean": "6955543381489",
-      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.7,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01"
     },
     {
       "brand": "Princess",
@@ -288,21 +291,22 @@
         "2026-12-27": 99.99,
         "2026-12-29": 99.62,
         "2026-12-30": 84.99,
-        "2026-12-31": 84.99
+        "2026-12-31": 84.99,
+        "2027-01-01": 84.99
       },
       "low_price": 84.99,
       "ph_ean": "8712836981461",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.3,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 99.62,
       "prev_date": "2026-12-29"
     },
     {
       "brand": "Black+Decker",
       "name": "BXVMS600E",
-      "price": 58.99,
+      "price": 54.0,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -343,16 +347,17 @@
         "2026-12-27": 62.8,
         "2026-12-29": 62.5,
         "2026-12-30": 62.5,
-        "2026-12-31": 58.99
+        "2026-12-31": 58.99,
+        "2027-01-01": 54.0
       },
       "low_price": 52.99,
       "ph_ean": "8432406480032",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.6,
-      "synced": "2026-12-31",
-      "prev_price": 62.5,
-      "prev_date": "2026-12-30"
+      "synced": "2027-01-01",
+      "prev_price": 58.99,
+      "prev_date": "2026-12-31"
     },
     {
       "brand": "VACTechPro",
@@ -398,14 +403,15 @@
         "2026-12-27": 64.99,
         "2026-12-29": 64.99,
         "2026-12-30": 64.99,
-        "2026-12-31": 64.99
+        "2026-12-31": 64.99,
+        "2027-01-01": 64.99
       },
       "low_price": 64.99,
       "ph_ean": "6955543367810",
-      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.6,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01"
     },
     {
       "brand": "Princess",
@@ -451,14 +457,15 @@
         "2026-12-27": 89.99,
         "2026-12-29": 89.99,
         "2026-12-30": 74.99,
-        "2026-12-31": 74.99
+        "2026-12-31": 74.99,
+        "2027-01-01": 74.99
       },
       "low_price": 74.99,
       "ph_ean": "8712836981485",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.3,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 89.99,
       "prev_date": "2026-12-29"
     },
@@ -506,14 +513,15 @@
         "2026-12-27": 51.47,
         "2026-12-29": 51.99,
         "2026-12-30": 51.99,
-        "2026-12-31": 51.99
+        "2026-12-31": 51.99,
+        "2027-01-01": 51.99
       },
       "low_price": 51.47,
       "ph_ean": "0011120236033",
-      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.2,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 51.47,
       "prev_date": "2026-12-27"
     },
@@ -561,14 +569,15 @@
         "2026-12-27": 76.18,
         "2026-12-29": 72.37,
         "2026-12-30": 72.37,
-        "2026-12-31": 72.37
+        "2026-12-31": 72.37,
+        "2027-01-01": 72.37
       },
       "low_price": 72.37,
       "ph_ean": "8712184053650",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01",
       "rating": 3.7,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 76.18,
       "prev_date": "2026-12-27"
     },
@@ -620,10 +629,10 @@
       },
       "low_price": 37.34,
       "ph_ean": "8712836988118",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "",
+      "levering_check": "2027-01-01",
       "rating": 4.0,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 38.09,
       "prev_date": "2026-12-29"
     }

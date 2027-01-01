@@ -64,21 +64,22 @@
         "2026-12-27": 139.99,
         "2026-12-29": 139.99,
         "2026-12-30": 139.99,
-        "2026-12-31": 139.99
+        "2026-12-31": 139.99,
+        "2027-01-01": 139.99
       },
       "low_price": 121.99,
       "ph_ean": "0810123671731",
-      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.5,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 142.99,
       "prev_date": "2026-12-25"
     },
     {
       "brand": "Philips",
       "name": "3000 Series Dual Airfryer NA352/04 9 liter met grillrek",
-      "price": 154.0,
+      "price": 131.41,
       "score": 9.2,
       "reviews": "bol-score 4,6 van 5",
       "ean": "8720389033018",
@@ -116,15 +117,16 @@
         "2026-12-27": 119.0,
         "2026-12-29": 119.0,
         "2026-12-30": 119.0,
-        "2026-12-31": 154.0
+        "2026-12-31": 154.0,
+        "2027-01-01": 131.41
       },
       "low_price": 119.0,
       "ph_ean": "8720389033018",
-      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
-      "synced": "2026-12-31",
-      "prev_price": 119.0,
-      "prev_date": "2026-12-30"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01",
+      "synced": "2027-01-01",
+      "prev_price": 154.0,
+      "prev_date": "2026-12-31"
     },
     {
       "brand": "Tefal",
@@ -168,14 +170,15 @@
         "2026-12-27": 128.0,
         "2026-12-29": 136.0,
         "2026-12-30": 119.0,
-        "2026-12-31": 119.0
+        "2026-12-31": 119.0,
+        "2027-01-01": 119.0
       },
       "low_price": 119.0,
       "ph_ean": "3045387299248",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.8,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 136.0,
       "prev_date": "2026-12-29"
     },
@@ -221,14 +224,15 @@
         "2026-12-27": 210.0,
         "2026-12-29": 210.0,
         "2026-12-30": 148.99,
-        "2026-12-31": 147.99
+        "2026-12-31": 147.99,
+        "2027-01-01": 147.99
       },
       "low_price": 145.77,
       "ph_ean": "0810123671519",
       "levering": "1 - 2 weken",
-      "levering_check": "2026-12-31",
+      "levering_check": "2027-01-01",
       "rating": 4.5,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 148.99,
       "prev_date": "2026-12-30"
     },
@@ -274,21 +278,22 @@
         "2026-12-27": 110.0,
         "2026-12-29": 110.0,
         "2026-12-30": 84.99,
-        "2026-12-31": 84.99
+        "2026-12-31": 84.99,
+        "2027-01-01": 84.99
       },
       "low_price": 84.99,
       "ph_ean": "3045380406018",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.8,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 110.0,
       "prev_date": "2026-12-29"
     },
     {
       "brand": "Ninja",
       "name": "CRISPi 4-in-1 Glazen Airfryer (vernieuwd model)",
-      "price": 179.99,
+      "price": 139.99,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -325,21 +330,23 @@
         "2026-12-25": 119.0,
         "2026-12-26": 119.0,
         "2026-12-27": 119.0,
-        "2026-12-29": 179.99
+        "2026-12-29": 179.99,
+        "2026-12-31": 179.99,
+        "2027-01-01": 139.99
       },
       "low_price": 118.0,
       "ph_ean": "0622356424059",
-      "levering": "",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.5,
-      "synced": "2026-12-31",
-      "prev_price": 119.0,
-      "prev_date": "2026-12-27"
+      "synced": "2027-01-01",
+      "prev_price": 179.99,
+      "prev_date": "2026-12-31"
     },
     {
       "brand": "Ninja",
       "name": "Dubbele Airfryer XXL 7,6 liter Dual Zone (model 2026)",
-      "price": 147.85,
+      "price": 159.0,
       "score": 8.7,
       "reviews": "bol-score 4,7 van 5",
       "ean": "0622356322690",
@@ -376,16 +383,18 @@
         "2026-12-26": 119.0,
         "2026-12-27": 119.0,
         "2026-12-29": 129.95,
-        "2026-12-30": 147.85
+        "2026-12-30": 147.85,
+        "2026-12-31": 147.85,
+        "2027-01-01": 159.0
       },
       "low_price": 115.0,
       "ph_ean": "0622356322690",
-      "levering": "",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.7,
-      "synced": "2026-12-31",
-      "prev_price": 129.95,
-      "prev_date": "2026-12-29",
+      "synced": "2027-01-01",
+      "prev_price": 147.85,
+      "prev_date": "2026-12-31",
       "label": null
     },
     {
@@ -430,14 +439,15 @@
         "2026-12-27": 117.99,
         "2026-12-29": 117.99,
         "2026-12-30": 117.99,
-        "2026-12-31": 120.2
+        "2026-12-31": 120.2,
+        "2027-01-01": 120.2
       },
       "low_price": 109.0,
       "ph_ean": "8720389052989",
-      "levering": "Op voorraad. Voor 13:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.6,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 117.99,
       "prev_date": "2026-12-30"
     },
@@ -483,14 +493,15 @@
         "2026-12-27": 106.0,
         "2026-12-29": 107.0,
         "2026-12-30": 98.47,
-        "2026-12-31": 98.47
+        "2026-12-31": 98.47,
+        "2027-01-01": 98.47
       },
       "low_price": 98.47,
       "ph_ean": "3045380026797",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.7,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 107.0,
       "prev_date": "2026-12-29"
     },
@@ -536,14 +547,15 @@
         "2026-12-27": 99.99,
         "2026-12-29": 99.99,
         "2026-12-30": 99.99,
-        "2026-12-31": 99.99
+        "2026-12-31": 99.99,
+        "2027-01-01": 99.99
       },
       "low_price": 99.99,
       "ph_ean": "0810043370073",
-      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01",
       "rating": 5.0,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01"
     }
   ],
   "guide": [

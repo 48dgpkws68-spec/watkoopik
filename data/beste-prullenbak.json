@@ -55,14 +55,15 @@
       "image": "https://media.s-bol.com/YNKAGqPBymzM/Nkko92K/550x738.jpg",
       "ph": {
         "2026-12-30": 155.0,
-        "2026-12-31": 155.0
+        "2026-12-31": 155.0,
+        "2027-01-01": 155.0
       },
       "low_price": 155.0,
       "ph_ean": "8710755221484",
-      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.7,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01"
     },
     {
       "brand": "Brabantia",
@@ -97,14 +98,15 @@
       "image": "https://media.s-bol.com/qm30q8pWmllk/xkkWvL9/355x840.jpg",
       "ph": {
         "2026-12-30": 57.0,
-        "2026-12-31": 57.0
+        "2026-12-31": 57.0,
+        "2027-01-01": 57.0
       },
       "low_price": 57.0,
       "ph_ean": "8710755114540",
-      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.4,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01"
     },
     {
       "brand": "Simplehuman",
@@ -143,10 +145,10 @@
       },
       "low_price": 144.79,
       "ph_ean": "0838810026978",
-      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "",
+      "levering_check": "2027-01-01",
       "rating": 5.0,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01"
     },
     {
       "brand": "EKO",
@@ -181,19 +183,20 @@
       "image": "https://media.s-bol.com/JnoDzZKQQmvD/gJPZ0Er/532x840.jpg",
       "ph": {
         "2026-12-30": 135.0,
-        "2026-12-31": 135.0
+        "2026-12-31": 135.0,
+        "2027-01-01": 135.0
       },
       "low_price": 135.0,
       "ph_ean": "8713631198498",
-      "levering": "Uiterlijk 6 januari in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Uiterlijk 7 januari in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.7,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01"
     },
     {
       "brand": "Brabantia",
       "name": "Bo Pedaalemmer 30 liter",
-      "price": 84.99,
+      "price": 84.96,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 4,8 van 5",
@@ -223,14 +226,17 @@
       "image": "https://media.s-bol.com/WNKV6DlnAoVo/j2n232P/347x840.jpg",
       "ph": {
         "2026-12-30": 84.99,
-        "2026-12-31": 84.99
+        "2026-12-31": 84.99,
+        "2027-01-01": 84.96
       },
-      "low_price": 84.99,
+      "low_price": 84.96,
       "ph_ean": "8710755238123",
-      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.8,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01",
+      "prev_price": 84.99,
+      "prev_date": "2026-12-31"
     },
     {
       "brand": "Simplehuman",
@@ -265,19 +271,20 @@
       "image": "https://media.s-bol.com/oqlvDQPkmy23/4RJ42n0/550x550.jpg",
       "ph": {
         "2026-12-30": 113.09,
-        "2026-12-31": 113.09
+        "2026-12-31": 113.09,
+        "2027-01-01": 113.09
       },
       "low_price": 113.09,
       "ph_ean": "0838810006826",
-      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.8,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01"
     },
     {
       "brand": "EKO",
       "name": "Mirage Sensor Recycler 20+20 liter",
-      "price": 109.0,
+      "price": 110.0,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -307,21 +314,22 @@
       "image": "https://media.s-bol.com/mjW6oOR6V5yp/pYkzo6m/541x840.jpg",
       "ph": {
         "2026-12-30": 115.0,
-        "2026-12-31": 109.0
+        "2026-12-31": 109.0,
+        "2027-01-01": 110.0
       },
       "low_price": 109.0,
       "ph_ean": "8713631707164",
-      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.6,
-      "synced": "2026-12-31",
-      "prev_price": 115.0,
-      "prev_date": "2026-12-30"
+      "synced": "2027-01-01",
+      "prev_price": 109.0,
+      "prev_date": "2026-12-31"
     },
     {
       "brand": "Brabantia",
       "name": "Bo Prullenbak 3 x 11 liter",
-      "price": 140.4,
+      "price": 159.0,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -351,14 +359,17 @@
       "image": "https://media.s-bol.com/YNK73GkYl1N2/G66rQ08/550x571.jpg",
       "ph": {
         "2026-12-30": 140.4,
-        "2026-12-31": 140.4
+        "2026-12-31": 140.4,
+        "2027-01-01": 159.0
       },
       "low_price": 140.4,
       "ph_ean": "8710755121104",
-      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.3,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01",
+      "prev_price": 140.4,
+      "prev_date": "2026-12-31"
     },
     {
       "brand": "EKO",
@@ -392,14 +403,15 @@
       "image": "https://media.s-bol.com/q09AANvp4WB2/4xo0nK0/424x840.jpg",
       "ph": {
         "2026-12-30": 53.99,
-        "2026-12-31": 53.99
+        "2026-12-31": 53.99,
+        "2027-01-01": 53.99
       },
       "low_price": 53.99,
       "ph_ean": "8713631192083",
-      "levering": "Uiterlijk 6 januari in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Uiterlijk 7 januari in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.4,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01"
     },
     {
       "brand": "Simplehuman",
@@ -433,14 +445,15 @@
       "image": "https://media.s-bol.com/n3q3AzXWxRD/550x550.jpg",
       "ph": {
         "2026-12-30": 76.34,
-        "2026-12-31": 76.34
+        "2026-12-31": 76.34,
+        "2027-01-01": 76.34
       },
       "low_price": 76.34,
       "ph_ean": "0838810012766",
-      "levering": "Uiterlijk 8 januari in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Uiterlijk 11 januari in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.4,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01"
     }
   ],
   "rel": [

@@ -56,14 +56,15 @@
         "2026-12-27": 45.06,
         "2026-12-29": 45.0,
         "2026-12-30": 39.9,
-        "2026-12-31": 45.0
+        "2026-12-31": 45.0,
+        "2027-01-01": 45.0
       },
       "low_price": 39.9,
       "ph_ean": "8719134221367",
-      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01",
       "rating": 5.0,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 39.9,
       "prev_date": "2026-12-30"
     },
@@ -157,14 +158,14 @@
         "2026-12-29": 45.95
       },
       "low_price": 35.99,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "reviews": "bol-score 4,9 van 5",
       "prev_price": 53.95,
       "prev_date": "2026-12-27",
       "ph_ean": "5702017812540",
       "rating": 4.9,
       "levering": "",
-      "levering_check": "2026-12-31"
+      "levering_check": "2027-01-01"
     },
     {
       "brand": "BaByliss",
@@ -196,7 +197,6 @@
       "url": "https://www.bol.com/nl/nl/p/babyliss-32mm-curling-tong-c452e-krultang/9300000008358895/",
       "image": "https://media.s-bol.com/RMwr2DE09WvE/550x573.jpg",
       "ph": {
-        "2026-11-01": 34.9,
         "2026-11-02": 34.9,
         "2026-11-03": 34.99,
         "2026-11-04": 34.99,
@@ -253,17 +253,18 @@
         "2026-12-27": 34.9,
         "2026-12-29": 45.49,
         "2026-12-30": 39.99,
-        "2026-12-31": 39.99
+        "2026-12-31": 39.99,
+        "2027-01-01": 39.99
       },
       "low_price": 33.99,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "reviews": "bol-score 4,4 van 5",
       "prev_price": 45.49,
       "prev_date": "2026-12-29",
       "ph_ean": "3030050153651",
       "rating": 4.4,
-      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01"
     },
     {
       "brand": "Remington",
@@ -295,7 +296,6 @@
       "url": "https://www.bol.com/nl/nl/p/remington-s8500-stijltang/9200000010161746/",
       "image": "https://media.s-bol.com/BLkPxZo2KGlQ/550x659.jpg",
       "ph": {
-        "2026-11-01": 32.99,
         "2026-11-02": 32.99,
         "2026-11-03": 32.99,
         "2026-11-04": 32.99,
@@ -352,17 +352,18 @@
         "2026-12-27": 32.9,
         "2026-12-29": 32.9,
         "2026-12-30": 32.99,
-        "2026-12-31": 32.99
+        "2026-12-31": 32.99,
+        "2027-01-01": 32.99
       },
       "low_price": 30.05,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "reviews": "bol-score 4,5 van 5",
       "ph_ean": "4008496759323",
       "rating": 4.5,
       "prev_price": 32.9,
       "prev_date": "2026-12-29",
-      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01"
     },
     {
       "brand": "Oral-B",
@@ -394,7 +395,6 @@
       "url": "https://www.bol.com/nl/nl/p/oral-b-io2-elektrische-tandenborstel-calm-pink-1-stuk/9300000225710111/",
       "image": "https://media.s-bol.com/o55J5kqK9PZk/6R8GK8Q/550x780.jpg",
       "ph": {
-        "2026-11-01": 37.0,
         "2026-11-02": 37.0,
         "2026-11-03": 37.0,
         "2026-11-04": 36.85,
@@ -451,22 +451,23 @@
         "2026-12-27": 37.0,
         "2026-12-29": 37.0,
         "2026-12-30": 39.9,
-        "2026-12-31": 39.9
+        "2026-12-31": 39.9,
+        "2027-01-01": 39.9
       },
       "low_price": 34.99,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "reviews": "bol-score 4,5 van 5",
       "prev_price": 37.0,
       "prev_date": "2026-12-29",
       "ph_ean": "8700216612265",
       "rating": 4.5,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01"
     },
     {
       "brand": "Yankee Candle",
       "name": "Autumn Daydream Large Jar",
-      "price": 31.89,
+      "price": 31.99,
       "score": 8.4,
       "label": null,
       "oneliner": "Grote geurkaars met tot 90 branduren.",
@@ -493,7 +494,6 @@
       "url": "https://www.bol.com/nl/nl/p/yankee-candle-autumn-daydream-signature-large-jar/9300000151778469/",
       "image": "https://media.s-bol.com/NqGxRMkvJyXz/L8nwBOw/486x840.jpg",
       "ph": {
-        "2026-11-01": 33.47,
         "2026-11-02": 33.47,
         "2026-11-03": 33.09,
         "2026-11-04": 33.3,
@@ -550,17 +550,18 @@
         "2026-12-27": 32.99,
         "2026-12-29": 35.99,
         "2026-12-30": 31.89,
-        "2026-12-31": 31.89
+        "2026-12-31": 31.89,
+        "2027-01-01": 31.99
       },
       "low_price": 31.41,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "reviews": "bol-score 5,0 van 5",
-      "prev_price": 35.99,
-      "prev_date": "2026-12-29",
+      "prev_price": 31.89,
+      "prev_date": "2026-12-31",
       "ph_ean": "5038581154046",
       "rating": 5.0,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01"
     },
     {
       "brand": "Moleskine",
@@ -592,7 +593,6 @@
       "url": "https://www.bol.com/nl/nl/p/moleskine-classic-notitieboek-a5-hardcover-gelinieerd-zwart/1001004006406215/",
       "image": "https://media.s-bol.com/m8v8jB1WkpN9/OY5G9DE/550x366.jpg",
       "ph": {
-        "2026-11-01": 15.89,
         "2026-11-02": 15.89,
         "2026-11-03": 15.89,
         "2026-11-04": 15.89,
@@ -647,17 +647,18 @@
         "2026-12-26": 16.5,
         "2026-12-27": 16.5,
         "2026-12-30": 16.5,
-        "2026-12-31": 16.5
+        "2026-12-31": 16.5,
+        "2027-01-01": 16.5
       },
       "low_price": 15.89,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "reviews": "bol-score 4,6 van 5",
       "prev_price": 17.49,
       "prev_date": "2026-12-14",
       "ph_ean": "9788883701122",
       "rating": 4.6,
-      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01"
     },
     {
       "brand": "Stanley",
@@ -705,9 +706,9 @@
       },
       "low_price": 48.06,
       "ph_ean": "1200185067853",
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "levering": "",
-      "levering_check": "2026-12-31"
+      "levering_check": "2027-01-01"
     },
     {
       "brand": "Braun",
@@ -786,16 +787,17 @@
         "2026-12-27": 34.95,
         "2026-12-29": 34.95,
         "2026-12-30": 34.95,
-        "2026-12-31": 34.95
+        "2026-12-31": 34.95,
+        "2027-01-01": 34.95
       },
       "low_price": 34.29,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "ph_ean": "4210201423508",
       "prev_price": 34.29,
       "prev_date": "2026-11-11",
       "rating": 4.3,
-      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01"
     },
     {
       "brand": "Philips",
@@ -876,16 +878,17 @@
         "2026-12-27": 34.99,
         "2026-12-29": 34.99,
         "2026-12-30": 34.99,
-        "2026-12-31": 34.99
+        "2026-12-31": 34.99,
+        "2027-01-01": 34.99
       },
       "low_price": 26.14,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "ph_ean": "8720689037846",
       "prev_price": 41.0,
       "prev_date": "2026-12-25",
       "rating": 4.3,
-      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01"
     }
   ],
   "guide": [

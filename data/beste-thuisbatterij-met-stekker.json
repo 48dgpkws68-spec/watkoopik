@@ -61,21 +61,22 @@
         "2026-12-27": 1169.0,
         "2026-12-29": 1199.0,
         "2026-12-30": 1199.0,
-        "2026-12-31": 1199.0
+        "2026-12-31": 1199.0,
+        "2027-01-01": 1199.0
       },
       "low_price": 1169.0,
       "ph_ean": "6156526013056",
-      "levering": "Op voorraad. Voor 13:00 uur besteld, maandag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.7,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 1169.0,
       "prev_date": "2026-12-27"
     },
     {
       "brand": "Anker",
       "name": "SOLIX Solarbank Max AC 7 kWh",
-      "price": 1835.0,
+      "price": 1895.0,
       "score": 9.1,
       "label": "Beste premium",
       "reviews": "bol-score 5,0 van 5",
@@ -109,16 +110,17 @@
         "2026-12-27": 1859.0,
         "2026-12-29": 1836.0,
         "2026-12-30": 1836.45,
-        "2026-12-31": 1835.0
+        "2026-12-31": 1835.0,
+        "2027-01-01": 1895.0
       },
       "low_price": 1835.0,
       "ph_ean": "0194644319809",
-      "levering": "Op voorraad. Voor 23:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2027-01-01",
       "rating": 5.0,
-      "synced": "2026-12-31",
-      "prev_price": 1836.45,
-      "prev_date": "2026-12-30"
+      "synced": "2027-01-01",
+      "prev_price": 1835.0,
+      "prev_date": "2026-12-31"
     },
     {
       "brand": "Zendure",
@@ -157,13 +159,14 @@
         "2026-12-27": 819.0,
         "2026-12-29": 819.0,
         "2026-12-30": 819.0,
-        "2026-12-31": 819.0
+        "2026-12-31": 819.0,
+        "2027-01-01": 819.0
       },
       "low_price": 819.0,
       "ph_ean": "8721139182741",
-      "levering": "Uiterlijk 8 januari in huis",
-      "levering_check": "2026-12-31",
-      "synced": "2026-12-31"
+      "levering": "Uiterlijk 9 januari in huis",
+      "levering_check": "2027-01-01",
+      "synced": "2027-01-01"
     },
     {
       "brand": "EcoFlow",
@@ -202,13 +205,14 @@
         "2026-12-27": 1379.0,
         "2026-12-29": 1379.0,
         "2026-12-30": 1379.0,
-        "2026-12-31": 1379.0
+        "2026-12-31": 1379.0,
+        "2027-01-01": 1379.0
       },
       "low_price": 1379.0,
       "ph_ean": "8721139182680",
-      "levering": "Uiterlijk 8 januari in huis",
-      "levering_check": "2026-12-31",
-      "synced": "2026-12-31"
+      "levering": "Uiterlijk 9 januari in huis",
+      "levering_check": "2027-01-01",
+      "synced": "2027-01-01"
     },
     {
       "brand": "Hoymiles",
@@ -247,14 +251,15 @@
         "2026-12-27": 1224.0,
         "2026-12-29": 1224.0,
         "2026-12-30": 1224.0,
-        "2026-12-31": 1224.0
+        "2026-12-31": 1224.0,
+        "2027-01-01": 1224.0
       },
       "low_price": 1224.0,
       "ph_ean": "6975514335402",
-      "levering": "Uiterlijk 6 januari in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Uiterlijk 7 januari in huis",
+      "levering_check": "2027-01-01",
       "rating": 5.0,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01"
     },
     {
       "brand": "Marstek",
@@ -293,14 +298,15 @@
         "2026-12-27": 580.0,
         "2026-12-29": 620.0,
         "2026-12-30": 599.0,
-        "2026-12-31": 599.0
+        "2026-12-31": 599.0,
+        "2027-01-01": 599.0
       },
       "low_price": 580.0,
       "ph_ean": "8720892730589",
-      "levering": "Uiterlijk 8 januari in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Uiterlijk 11 januari in huis",
+      "levering_check": "2027-01-01",
       "rating": 5.0,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 620.0,
       "prev_date": "2026-12-29"
     },
@@ -331,7 +337,7 @@
       "ideal": "Wie een betaalbare batterij zoekt en zelf graag met instellingen werkt.",
       "text": "Conow is een nieuwere naam op de Nederlandse markt, maar de Lyra 2500 AC heeft een duidelijke plek: 2,56 kWh opslag voor 699 euro. Daarmee zit hij qua prijs tussen de Marstek Mini en de Zendure 2400 AC+. De behuizing is IP65, dus je kunt hem in een schuur of onder een overkapping plaatsen.\n\nVoor een slimme werking op basis van je echte verbruik heb je wel een meter nodig die je slimme meter uitleest. Zonder die meter werk je met vaste laad- en ontlaadtijden, wat minder precies is. Kopers die het systeem eenmaal goed hebben ingesteld zijn tevreden over de werking. Omdat het merk jonger is, is het lastiger te zeggen hoe service en updates over vijf jaar zijn. Kies hem als prijs zwaar weegt en je bereid bent zelf even in de instellingen te duiken.",
       "ean": "6979962320010",
-      "bol_title": "Conow Lyra 2500 AC Thuisbatterij - 2.56 kWh - Plug and Play - Thuisbatterij voor Zonnepanelen - IP65 Bescherming tegen Stof en Regen - voor elke Zonnepaneleninstallatie",
+      "bol_title": "Conow Lyra 2500 AC Thuisbatterij - 2.56 kWh - Plug and Play - Noodstroomfunctie - IP65 Bescherming tegen Stof en Regen - voor Zonnepanelen",
       "url": "https://www.bol.com/nl/nl/p/conow-lyra-2500-thuisbatterij-2-56-kwh-plug-and-play-thuisbatterij-voor-zonnepanelen-met-stekker/9300000389801382/",
       "image": "https://media.s-bol.com/V33N3VLGQQK5/r2oJX1W/550x765.jpg",
       "ph": {
@@ -340,14 +346,15 @@
         "2026-12-27": 699.0,
         "2026-12-29": 699.0,
         "2026-12-30": 699.0,
-        "2026-12-31": 699.0
+        "2026-12-31": 699.0,
+        "2027-01-01": 699.0
       },
       "low_price": 699.0,
       "ph_ean": "6979962320010",
-      "levering": "Uiterlijk 6 januari in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Uiterlijk 7 januari in huis",
+      "levering_check": "2027-01-01",
       "rating": 5.0,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01"
     },
     {
       "brand": "Zendure",
@@ -385,13 +392,14 @@
         "2026-12-27": 699.0,
         "2026-12-29": 699.0,
         "2026-12-30": 699.0,
-        "2026-12-31": 699.0
+        "2026-12-31": 699.0,
+        "2027-01-01": 699.0
       },
       "low_price": 699.0,
       "ph_ean": "8721139182734",
-      "levering": "Uiterlijk 8 januari in huis",
-      "levering_check": "2026-12-31",
-      "synced": "2026-12-31"
+      "levering": "Uiterlijk 9 januari in huis",
+      "levering_check": "2027-01-01",
+      "synced": "2027-01-01"
     },
     {
       "brand": "TSUN",
@@ -428,14 +436,15 @@
         "2026-12-26": 1099.0,
         "2026-12-27": 1099.0,
         "2026-12-30": 1099.0,
-        "2026-12-31": 1099.0
+        "2026-12-31": 1099.0,
+        "2027-01-01": 1099.0
       },
       "low_price": 1099.0,
       "ph_ean": "6976384101906",
-      "levering": "Uiterlijk 6 januari in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Uiterlijk 7 januari in huis",
+      "levering_check": "2027-01-01",
       "rating": 5.0,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01"
     },
     {
       "brand": "Conow",
@@ -464,7 +473,7 @@
       "ideal": "Huishoudens met een groot overschot die opslag per euro het belangrijkst vinden.",
       "text": "De Atlas 6000 AC is de grote batterij van Conow met 6,03 kWh opslag. Voor 1.399 euro betaal je per kWh minder dan bij EcoFlow of Anker, wat hem interessant maakt voor huishoudens met een flinke installatie van twaalf panelen of meer. De IP65-behuizing maakt plaatsing buiten of in een onverwarmde schuur mogelijk.\n\nNet als bij de Lyra heb je een aparte meter nodig om op je echte verbruik te sturen. Zonder die meter werk je met een tijdschema, wat minder rendement oplevert. Het merk is jong en er is nog weinig bekend over de levensduur van de software en de bereikbaarheid van service over een aantal jaren. Wie dat risico accepteert, krijgt veel opslag voor zijn geld. Wie zekerheid zoekt, betaalt bij de Marstek Venus E 3.0 iets minder voor wat minder opslag met een P1-meter in de doos.",
       "ean": "6979962320089",
-      "bol_title": "Conow Atlas 6000 AC Thuisbatterij - 6.03 kWh - Plug and Play - Thuisbatterij voor Zonnepanelen - IP65 Bescherming tegen Stof en Regen - voor elke Zonnepaneleninstallatie",
+      "bol_title": "Conow Atlas 6000 AC Thuisbatterij - 6.03 kWh - Plug and Play - Noodstroomfunctie - IP65 Bescherming tegen Stof en Regen - voor Zonnepanelen",
       "url": "https://www.bol.com/nl/nl/p/conow-atlas-6000-thuisbatterij-6-03-kwh-plug-and-play-thuisbatterij-voor-zonnepanelen-met-stekker/9300000390983055/",
       "image": "https://media.s-bol.com/M33927kL54r3/WP052Gg/393x840.jpg",
       "ph": {
@@ -473,14 +482,15 @@
         "2026-12-27": 1399.0,
         "2026-12-29": 1399.0,
         "2026-12-30": 1399.0,
-        "2026-12-31": 1399.0
+        "2026-12-31": 1399.0,
+        "2027-01-01": 1399.0
       },
       "low_price": 1399.0,
       "ph_ean": "6979962320089",
-      "levering": "Uiterlijk 6 januari in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Uiterlijk 7 januari in huis",
+      "levering_check": "2027-01-01",
       "rating": 5.0,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01"
     }
   ],
   "guide": [

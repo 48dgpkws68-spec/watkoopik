@@ -90,16 +90,17 @@
         "2026-12-27": 33.74,
         "2026-12-29": 38.24,
         "2026-12-30": 38.24,
-        "2026-12-31": 38.24
+        "2026-12-31": 38.24,
+        "2027-01-01": 38.24
       },
       "low_price": 28.49,
       "ph_ean": "8717249196235",
       "rating": 4.7,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 33.74,
       "prev_date": "2026-12-27",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01"
     },
     {
       "score": 9.1,
@@ -139,20 +140,21 @@
         "2026-12-27": 46.99,
         "2026-12-29": 46.99,
         "2026-12-30": 46.99,
-        "2026-12-31": 46.99
+        "2026-12-31": 46.99,
+        "2027-01-01": 46.99
       },
       "low_price": 46.99,
       "ph_ean": "5702018067505",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.8,
       "reviews": "bol-score 4,8 van 5",
-      "synced": "2026-12-31"
+      "synced": "2027-01-01"
     },
     {
       "brand": "LEGO",
       "name": "Technic Audi RS Q e-tron (42160)",
-      "price": 179.95,
+      "price": 175.19,
       "score": 9.0,
       "label": "Beste premium",
       "reviews": "bol-score 4,8 van 5",
@@ -199,21 +201,22 @@
         "2026-12-27": 178.3,
         "2026-12-29": 183.21,
         "2026-12-30": 199.0,
-        "2026-12-31": 179.95
+        "2026-12-31": 179.95,
+        "2027-01-01": 175.19
       },
       "low_price": 162.78,
       "ph_ean": "5702017425207",
       "rating": 4.8,
-      "synced": "2026-12-31",
-      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
-      "prev_price": 199.0,
-      "prev_date": "2026-12-30"
+      "synced": "2027-01-01",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01",
+      "prev_price": 179.95,
+      "prev_date": "2026-12-31"
     },
     {
       "brand": "Ravensburger",
       "name": "GraviTrax PRO Starter Set Vertical",
-      "price": 48.95,
+      "price": 62.0,
       "score": 9.0,
       "label": null,
       "reviews": "bol-score 4,8 van 5",
@@ -275,16 +278,18 @@
         "2026-12-24": 48.95,
         "2026-12-25": 48.95,
         "2026-12-26": 48.95,
-        "2026-12-27": 48.95
+        "2026-12-27": 48.95,
+        "2026-12-31": 48.95,
+        "2027-01-01": 62.0
       },
       "low_price": 41.49,
       "ph_ean": "4005556224265",
       "rating": 4.8,
-      "synced": "2026-12-31",
-      "prev_price": 50.94,
-      "prev_date": "2026-12-20",
-      "levering": "",
-      "levering_check": "2026-12-31"
+      "synced": "2027-01-01",
+      "prev_price": 48.95,
+      "prev_date": "2026-12-31",
+      "levering": "Uiterlijk 7 januari in huis",
+      "levering_check": "2027-01-01"
     },
     {
       "brand": "Days of Wonder",
@@ -354,24 +359,25 @@
         "2026-12-27": 34.99,
         "2026-12-29": 34.99,
         "2026-12-30": 34.99,
-        "2026-12-31": 34.99
+        "2026-12-31": 34.99,
+        "2027-01-01": 34.99
       },
       "low_price": 29.49,
       "ph_ean": "0824968717523",
       "rating": 4.8,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 34.68,
       "prev_date": "2026-12-06",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01"
     },
     {
       "brand": "LEGO",
       "name": "Harry Potter Het Huis van Loena Leeflang (76467)",
-      "price": 79.99,
+      "price": 74.99,
       "score": 8.8,
       "label": null,
-      "reviews": "bol-score 4,8 van 5",
+      "reviews": "bol-score 4,9 van 5",
       "oneliner": "Het scheve huis van Loena met projector en vijf minifiguren.",
       "specs": {
         "Leeftijd fabrikant": "vanaf 10 jaar",
@@ -433,16 +439,17 @@
         "2026-12-27": 69.99,
         "2026-12-29": 69.99,
         "2026-12-30": 79.99,
-        "2026-12-31": 79.99
+        "2026-12-31": 79.99,
+        "2027-01-01": 74.99
       },
       "low_price": 67.99,
       "ph_ean": "5702018063439",
-      "rating": 4.8,
-      "synced": "2026-12-31",
-      "prev_price": 69.99,
-      "prev_date": "2026-12-29",
-      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31"
+      "rating": 4.9,
+      "synced": "2027-01-01",
+      "prev_price": 79.99,
+      "prev_date": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01"
     },
     {
       "brand": "Rubik's",
@@ -512,21 +519,22 @@
         "2026-12-27": 8.0,
         "2026-12-29": 8.0,
         "2026-12-30": 8.0,
-        "2026-12-31": 8.0
+        "2026-12-31": 8.0,
+        "2027-01-01": 8.0
       },
       "low_price": 8.0,
       "ph_ean": "0778988419571",
       "rating": 4.5,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 9.74,
       "prev_date": "2026-12-23",
-      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01"
     },
     {
       "brand": "Zygomatic",
       "name": "De Weerwolven van Wakkerdam 25 Jaar Editie",
-      "price": 23.99,
+      "price": 24.99,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -591,16 +599,17 @@
         "2026-12-27": 21.99,
         "2026-12-29": 23.99,
         "2026-12-30": 23.99,
-        "2026-12-31": 23.99
+        "2026-12-31": 23.99,
+        "2027-01-01": 24.99
       },
       "low_price": 21.99,
       "ph_ean": "3558387006384",
       "rating": 4.7,
-      "synced": "2026-12-31",
-      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
-      "prev_price": 21.99,
-      "prev_date": "2026-12-27"
+      "synced": "2027-01-01",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01",
+      "prev_price": 23.99,
+      "prev_date": "2026-12-31"
     },
     {
       "brand": "Nintendo",
@@ -670,16 +679,17 @@
         "2026-12-27": 69.99,
         "2026-12-29": 69.99,
         "2026-12-30": 69.99,
-        "2026-12-31": 69.99
+        "2026-12-31": 69.99,
+        "2027-01-01": 69.99
       },
       "low_price": 64.74,
       "ph_ean": "0045496312343",
       "rating": 4.8,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 64.74,
       "prev_date": "2026-12-12",
-      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01"
     },
     {
       "brand": "Spektro",
@@ -745,15 +755,16 @@
         "2026-12-27": 54.86,
         "2026-12-29": 54.86,
         "2026-12-30": 54.86,
-        "2026-12-31": 54.86
+        "2026-12-31": 54.86,
+        "2027-01-01": 54.86
       },
       "low_price": 47.99,
       "ph_ean": "8719189074000",
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 52.56,
       "prev_date": "2026-12-26",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01"
     }
   ],
   "guide": [

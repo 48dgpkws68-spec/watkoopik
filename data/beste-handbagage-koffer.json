@@ -26,7 +26,7 @@
     {
       "brand": "CarryOn",
       "name": "Skyhopper 55 cm",
-      "price": 39.95,
+      "price": 44.95,
       "score": 9.3,
       "label": "Beste keuze",
       "reviews": "bol-score 4,4 van 5",
@@ -65,14 +65,17 @@
         "2026-12-27": 39.95,
         "2026-12-29": 39.95,
         "2026-12-30": 39.95,
-        "2026-12-31": 39.95
+        "2026-12-31": 39.95,
+        "2027-01-01": 44.95
       },
       "low_price": 39.95,
       "ph_ean": "8717253521269",
-      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.4,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01",
+      "prev_price": 39.95,
+      "prev_date": "2026-12-31"
     },
     {
       "brand": "Decent",
@@ -116,14 +119,15 @@
         "2026-12-27": 64.95,
         "2026-12-29": 64.95,
         "2026-12-30": 64.95,
-        "2026-12-31": 64.95
+        "2026-12-31": 64.95,
+        "2027-01-01": 64.95
       },
       "low_price": 64.95,
       "ph_ean": "8717524850784",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.3,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01"
     },
     {
       "brand": "Princess Traveller",
@@ -167,14 +171,15 @@
         "2026-12-27": 44.99,
         "2026-12-29": 44.99,
         "2026-12-30": 44.99,
-        "2026-12-31": 44.99
+        "2026-12-31": 44.99,
+        "2027-01-01": 44.99
       },
       "low_price": 37.07,
       "ph_ean": "8718448031761",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.5,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 37.07,
       "prev_date": "2026-12-26"
     },
@@ -220,14 +225,15 @@
         "2026-12-27": 49.95,
         "2026-12-29": 49.95,
         "2026-12-30": 49.95,
-        "2026-12-31": 49.95
+        "2026-12-31": 49.95,
+        "2027-01-01": 49.95
       },
       "low_price": 49.95,
       "ph_ean": "8717253521894",
-      "levering": "Uiterlijk 8 januari in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Uiterlijk 7 januari in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.8,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01"
     },
     {
       "brand": "Samsonite",
@@ -271,14 +277,15 @@
         "2026-12-27": 395.0,
         "2026-12-29": 395.0,
         "2026-12-30": 395.0,
-        "2026-12-31": 395.0
+        "2026-12-31": 395.0,
+        "2027-01-01": 395.0
       },
       "low_price": 395.0,
       "ph_ean": "5400520082893",
-      "levering": "6 dagen",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2027-01-01",
       "rating": 5.0,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01"
     },
     {
       "brand": "Samsonite",
@@ -321,19 +328,20 @@
         "2026-12-26": 118.3,
         "2026-12-29": 118.3,
         "2026-12-30": 118.3,
-        "2026-12-31": 118.3
+        "2026-12-31": 118.3,
+        "2027-01-01": 118.3
       },
       "low_price": 118.3,
       "ph_ean": "5400520208682",
-      "levering": "Uiterlijk 6 januari in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Uiterlijk 7 januari in huis",
+      "levering_check": "2027-01-01",
       "rating": 5.0,
-      "synced": "2026-12-31"
+      "synced": "2027-01-01"
     },
     {
       "brand": "Eastpak",
       "name": "Tranverz XXS",
-      "price": 75.07,
+      "price": 48.99,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -372,16 +380,17 @@
         "2026-12-27": 48.75,
         "2026-12-29": 71.68,
         "2026-12-30": 71.7,
-        "2026-12-31": 75.07
+        "2026-12-31": 75.07,
+        "2027-01-01": 48.99
       },
       "low_price": 48.75,
       "ph_ean": "0196248503769",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.7,
-      "synced": "2026-12-31",
-      "prev_price": 71.7,
-      "prev_date": "2026-12-30"
+      "synced": "2027-01-01",
+      "prev_price": 75.07,
+      "prev_date": "2026-12-31"
     },
     {
       "brand": "American Tourister",
@@ -425,21 +434,22 @@
         "2026-12-27": 88.32,
         "2026-12-29": 89.63,
         "2026-12-30": 54.5,
-        "2026-12-31": 54.5
+        "2026-12-31": 54.5,
+        "2027-01-01": 54.5
       },
       "low_price": 54.5,
       "ph_ean": "5400520301413",
-      "levering": "Uiterlijk 6 januari in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Uiterlijk 7 januari in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.3,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 89.63,
       "prev_date": "2026-12-29"
     },
     {
       "brand": "Delsey",
       "name": "Air Armour 55 cm uitbreidbaar",
-      "price": 109.0,
+      "price": 107.59,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -478,16 +488,17 @@
         "2026-12-27": 114.35,
         "2026-12-29": 105.9,
         "2026-12-30": 110.45,
-        "2026-12-31": 109.0
+        "2026-12-31": 109.0,
+        "2027-01-01": 107.59
       },
       "low_price": 90.02,
       "ph_ean": "3219110690453",
-      "levering": "Op voorraad. Voor 14:00 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01",
       "rating": 5.0,
-      "synced": "2026-12-31",
-      "prev_price": 110.45,
-      "prev_date": "2026-12-30"
+      "synced": "2027-01-01",
+      "prev_price": 109.0,
+      "prev_date": "2026-12-31"
     },
     {
       "brand": "TRVLMORE",
@@ -531,14 +542,15 @@
         "2026-12-27": 33.99,
         "2026-12-29": 33.99,
         "2026-12-30": 32.99,
-        "2026-12-31": 32.99
+        "2026-12-31": 32.99,
+        "2027-01-01": 32.99
       },
       "low_price": 32.99,
       "ph_ean": "8718001001880",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, zaterdag in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-01",
       "rating": 4.3,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 33.99,
       "prev_date": "2026-12-29"
     }

@@ -100,13 +100,14 @@
         "2026-12-27": 999.0,
         "2026-12-29": 999.0,
         "2026-12-30": 999.0,
-        "2026-12-31": 999.0
+        "2026-12-31": 999.0,
+        "2027-01-01": 999.0
       },
       "low_price": 999.0,
       "ph_ean": "8806096361924",
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "levering": "Op voorraad. Nu besteld, maandag 4 januari in huis",
-      "levering_check": "2026-12-31"
+      "levering_check": "2027-01-01"
     },
     {
       "brand": "LG",
@@ -176,15 +177,16 @@
         "2026-12-27": 799.0,
         "2026-12-29": 799.0,
         "2026-12-30": 799.0,
-        "2026-12-31": 799.0
+        "2026-12-31": 799.0,
+        "2027-01-01": 799.0
       },
       "low_price": 769.0,
       "ph_ean": "8806096353936",
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 769.0,
       "prev_date": "2026-12-25",
-      "levering": "Op voorraad. Voor 13:00 uur besteld, maandag in huis",
-      "levering_check": "2026-12-31"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2027-01-01"
     },
     {
       "brand": "LG",
@@ -238,14 +240,15 @@
         "2026-12-27": 937.24,
         "2026-12-29": 937.24,
         "2026-12-30": 937.24,
-        "2026-12-31": 937.24
+        "2026-12-31": 937.24,
+        "2027-01-01": 937.24
       },
       "low_price": 937.24,
       "ph_ean": "8806096732168",
       "rating": 4.8,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "levering": "Uiterlijk 6 januari in huis",
-      "levering_check": "2026-12-31",
+      "levering_check": "2027-01-01",
       "prev_price": 964.99,
       "prev_date": "2026-12-13"
     },
@@ -293,24 +296,25 @@
         "2026-12-27": 999.0,
         "2026-12-29": 959.0,
         "2026-12-30": 959.0,
-        "2026-12-31": 959.0
+        "2026-12-31": 959.0,
+        "2027-01-01": 959.0
       },
       "low_price": 959.0,
       "ph_ean": "8806097979609",
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-31",
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2027-01-01",
       "rating": 5.0,
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "prev_price": 999.0,
       "prev_date": "2026-12-27"
     },
     {
       "brand": "Philips",
       "name": "55OLED761/12 55 inch",
-      "price": 999.0,
+      "price": 949.0,
       "score": 8.7,
       "label": null,
-      "reviews": "",
+      "reviews": "bol-score 5,0 van 5",
       "oneliner": "Nieuwe 55 inch OLED uit 2026 met Ambilight en zowel Dolby Vision als HDR10+.",
       "specs": {
         "Formaat": "55 inch",
@@ -352,13 +356,18 @@
         "2026-12-23": 999.0,
         "2026-12-24": 999.0,
         "2026-12-25": 999.0,
-        "2026-12-26": 999.0
+        "2026-12-26": 999.0,
+        "2026-12-31": 999.0,
+        "2027-01-01": 949.0
       },
-      "low_price": 999.0,
+      "low_price": 949.0,
       "ph_ean": "8718863052037",
-      "synced": "2026-12-31",
-      "levering": "",
-      "levering_check": "2026-12-31"
+      "synced": "2027-01-01",
+      "levering": "Op voorraad. Nu besteld, maandag 4 januari in huis",
+      "levering_check": "2027-01-01",
+      "prev_price": 999.0,
+      "prev_date": "2026-12-31",
+      "rating": 5.0
     },
     {
       "score": 8.6,
@@ -387,9 +396,9 @@
       "image": "https://media.s-bol.com/3x8627kryOgn/wpR2RxX/550x353.jpg",
       "rating": 4.4,
       "ph_ean": "8806096042540",
-      "synced": "2026-12-31",
+      "synced": "2027-01-01",
       "levering": "1 - 2 weken",
-      "levering_check": "2026-12-31",
+      "levering_check": "2027-01-01",
       "specs": {
         "Formaat": "55 inch",
         "Paneel": "OLED",
@@ -406,14 +415,15 @@
         "2026-12-27": 899.0,
         "2026-12-29": 899.0,
         "2026-12-30": 899.0,
-        "2026-12-31": 899.0
+        "2026-12-31": 899.0,
+        "2027-01-01": 899.0
       },
       "low_price": 899.0
     },
     {
       "brand": "LG",
       "name": "G5 OLED48G56LS 48 inch",
-      "price": 999.0,
+      "price": 899.0,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -479,20 +489,21 @@
         "2026-12-27": 899.0,
         "2026-12-29": 899.0,
         "2026-12-30": 899.0,
-        "2026-12-31": 999.0
+        "2026-12-31": 999.0,
+        "2027-01-01": 899.0
       },
       "low_price": 899.0,
       "ph_ean": "8806096367445",
-      "synced": "2026-12-31",
-      "prev_price": 899.0,
-      "prev_date": "2026-12-30",
-      "levering": "Uiterlijk 5 januari in huis",
-      "levering_check": "2026-12-31"
+      "synced": "2027-01-01",
+      "prev_price": 999.0,
+      "prev_date": "2026-12-31",
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2027-01-01"
     },
     {
       "brand": "LG",
       "name": "B6 OLED48B68LA 48 inch",
-      "price": 759.0,
+      "price": 899.0,
       "score": 8.3,
       "reviews": "bol-score 4,0 van 5",
       "oneliner": "Goedkoopste 48 inch OLED van LG, met Dolby Vision en webOS.",
@@ -521,14 +532,18 @@
       "url": "https://www.bol.com/nl/nl/p/lg-b6-oled48b68la-48-inch-4k-oled-2026/9300000278204415/",
       "image": "https://media.s-bol.com/jD3xo4g5mqGW/p8v46jy/550x350.jpg",
       "ph": {
-        "2026-12-22": 759.0
+        "2026-12-22": 759.0,
+        "2026-12-31": 759.0,
+        "2027-01-01": 899.0
       },
       "low_price": 759.0,
       "ph_ean": "8806096768075",
-      "levering": "",
-      "levering_check": "2026-12-31",
-      "synced": "2026-12-31",
-      "rating": 4.0
+      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
+      "levering_check": "2027-01-01",
+      "synced": "2027-01-01",
+      "rating": 4.0,
+      "prev_price": 759.0,
+      "prev_date": "2026-12-31"
     }
   ],
   "guide": [
