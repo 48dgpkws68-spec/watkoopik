@@ -137,7 +137,7 @@
     "bron": "data"
    }
   ],
-  "_tot": "591a092ffcfdbfce51425c08add928ccfa92ca9e",
+  "_tot": "6339fff36a000e37b365926fd5640713cb0cfbb2",
   "_ps": [
    {
     "brand": "LG",
@@ -386,7 +386,7 @@
     "uit": "LG G6 OLED65G64LW"
    }
   ],
-  "_tot": "591a092ffcfdbfce51425c08add928ccfa92ca9e",
+  "_tot": "6339fff36a000e37b365926fd5640713cb0cfbb2",
   "_ps": [
    {
     "brand": "Samsung",
@@ -559,7 +559,7 @@
     "bron": "data"
    }
   ],
-  "_tot": "591a092ffcfdbfce51425c08add928ccfa92ca9e",
+  "_tot": "6339fff36a000e37b365926fd5640713cb0cfbb2",
   "_ps": [
    {
     "brand": "Hisense",
@@ -1623,7 +1623,7 @@
     "bron": "data"
    }
   ],
-  "_tot": "591a092ffcfdbfce51425c08add928ccfa92ca9e",
+  "_tot": "6339fff36a000e37b365926fd5640713cb0cfbb2",
   "_ps": [
    {
     "brand": "Hisense",
@@ -3855,20 +3855,16 @@
     "paar": true,
     "waarom": "niet meer leverbaar bij bol",
     "bron": "data"
+   },
+   {
+    "d": "2027-01-01",
+    "t": "nr1",
+    "van": "Xiaomi Redmi Note 17 Pro 5G 6/256GB",
+    "naar": "Motorola moto g77 5G 8/256GB Black Olive"
    }
   ],
-  "_tot": "591a092ffcfdbfce51425c08add928ccfa92ca9e",
+  "_tot": "6339fff36a000e37b365926fd5640713cb0cfbb2",
   "_ps": [
-   {
-    "brand": "Xiaomi",
-    "name": "Redmi Note 17 Pro 5G 6/256GB",
-    "ean": "6939093009383"
-   },
-   {
-    "brand": "Motorola",
-    "name": "moto g86 5G 8/256GB",
-    "ean": "0840023294891"
-   },
    {
     "brand": "Motorola",
     "name": "moto g77 5G 8/256GB Black Olive",
@@ -3878,6 +3874,16 @@
     "brand": "Samsung",
     "name": "Galaxy A27 5G 128GB",
     "ean": "8806099353476"
+   },
+   {
+    "brand": "Xiaomi",
+    "name": "Redmi Note 17 Pro 5G 6/256GB",
+    "ean": "6939093009383"
+   },
+   {
+    "brand": "Motorola",
+    "name": "moto g86 5G 8/256GB",
+    "ean": "0840023294891"
    },
    {
     "brand": "Nothing",
