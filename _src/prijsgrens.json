@@ -9,8 +9,8 @@
    "prijs": 159.0,
    "ean": "0622356322690",
    "laagste_30d": 115.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 12,
+   "dagen_boven": 2,
+   "dagen_gemeten": 13,
    "reden": "boven grens"
   },
   {
@@ -21,8 +21,8 @@
    "prijs": 53.01,
    "ean": "8711387998416",
    "laagste_30d": 43.99,
-   "dagen_boven": 7,
-   "dagen_gemeten": 22,
+   "dagen_boven": 8,
+   "dagen_gemeten": 23,
    "reden": "boven grens"
   },
   {
@@ -33,8 +33,20 @@
    "prijs": 54.99,
    "ean": "8713016099549",
    "laagste_30d": 42.99,
-   "dagen_boven": 7,
-   "dagen_gemeten": 22,
+   "dagen_boven": 8,
+   "dagen_gemeten": 23,
+   "reden": "boven grens"
+  },
+  {
+   "slug": "beste-boxspring-140x200-onder-500-euro",
+   "grens": 500,
+   "plek": 4,
+   "product": "Golden Matrassen Zeeland Boxspring SleepEase 140x200 Antraciet",
+   "prijs": 549.0,
+   "ean": "8721352380955",
+   "laagste_30d": 426.55,
+   "dagen_boven": 1,
+   "dagen_gemeten": 21,
    "reden": "boven grens"
   },
   {
@@ -45,8 +57,8 @@
    "prijs": 101.68,
    "ean": "3614274169713",
    "laagste_30d": 78.6,
-   "dagen_boven": 1,
-   "dagen_gemeten": 3,
+   "dagen_boven": 2,
+   "dagen_gemeten": 4,
    "reden": "boven grens"
   },
   {
@@ -54,11 +66,11 @@
    "grens": 50,
    "plek": 9,
    "product": "JBL Tune 530BT koptelefoon",
-   "prijs": 52.31,
+   "prijs": 52.0,
    "ean": "1200130029974",
    "laagste_30d": 48.99,
-   "dagen_boven": 8,
-   "dagen_gemeten": 10,
+   "dagen_boven": 9,
+   "dagen_gemeten": 11,
    "reden": "boven grens"
   },
   {
@@ -69,8 +81,8 @@
    "prijs": 229.99,
    "ean": "5902308223844",
    "laagste_30d": 174.0,
-   "dagen_boven": 1,
-   "dagen_gemeten": 9,
+   "dagen_boven": 2,
+   "dagen_gemeten": 10,
    "reden": "boven grens"
   },
   {
@@ -81,8 +93,8 @@
    "prijs": 334.95,
    "ean": "4250795245209",
    "laagste_30d": 289.95,
-   "dagen_boven": 4,
-   "dagen_gemeten": 11,
+   "dagen_boven": 5,
+   "dagen_gemeten": 12,
    "reden": "boven grens"
   },
   {

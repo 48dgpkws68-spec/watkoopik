@@ -848,9 +848,17 @@
     "d": "2026-12-27",
     "t": "weg",
     "uit": "CHiQ M55QN9G"
+   },
+   {
+    "d": "2027-01-02",
+    "t": "vervangen",
+    "uit": "LG 55UA73006LA",
+    "in": "Philips 55PUS8001/12",
+    "plek": 3,
+    "paar": true
    }
   ],
-  "_tot": "e0efb7e5d3e4db3d68ec0ccb628370c501d4fe59",
+  "_tot": "b5ba1941d02e113699c2b81f0addfd047f524923",
   "_ps": [
    {
     "brand": "Samsung",
@@ -863,9 +871,9 @@
     "ean": "8718863051757"
    },
    {
-    "brand": "LG",
-    "name": "55UA73006LA",
-    "ean": "8806096340295"
+    "brand": "Philips",
+    "name": "55PUS8001/12",
+    "ean": "8718863051726"
    },
    {
     "brand": "Xiaomi",

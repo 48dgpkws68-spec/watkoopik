@@ -24,7 +24,7 @@
     {
       "brand": "LEGO",
       "name": "DUPLO 3-in-1 Bouwplaats en Voertuigen (10476)",
-      "price": 72.99,
+      "price": 71.99,
       "score": 9.3,
       "label": "Beste keuze",
       "reviews": "bol-score 4,9 van 5",
@@ -85,15 +85,16 @@
         "2026-12-29": 72.99,
         "2026-12-30": 72.99,
         "2026-12-31": 72.99,
-        "2027-01-01": 72.99
+        "2027-01-01": 72.99,
+        "2027-01-02": 71.99
       },
       "low_price": 58.0,
       "ph_ean": "5702018056554",
-      "synced": "2027-01-01",
-      "prev_price": 69.36,
-      "prev_date": "2026-12-27",
+      "synced": "2027-01-02",
+      "prev_price": 72.99,
+      "prev_date": "2027-01-01",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "By Baboo",
@@ -176,21 +177,22 @@
         "2026-12-29": 34.95,
         "2026-12-30": 34.95,
         "2026-12-31": 31.95,
-        "2027-01-01": 31.95
+        "2027-01-01": 31.95,
+        "2027-01-02": 31.95
       },
       "low_price": 28.23,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 34.95,
       "prev_date": "2026-12-30",
       "ph_ean": "8721148100491",
       "rating": 4.6,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "BRIO",
       "name": "World treinbaan cirkel met dinosaurus 12-delig",
-      "price": 36.75,
+      "price": 38.15,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 5,0 van 5",
@@ -225,15 +227,16 @@
         "2026-12-29": 36.75,
         "2026-12-30": 36.75,
         "2026-12-31": 36.75,
-        "2027-01-01": 36.75
+        "2027-01-01": 36.75,
+        "2027-01-02": 38.15
       },
       "low_price": 36.75,
-      "levering": "Uiterlijk 8 januari in huis",
-      "levering_check": "2027-01-01",
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2027-01-02",
       "rating": 5.0,
-      "synced": "2027-01-01",
-      "prev_price": 38.46,
-      "prev_date": "2026-12-27"
+      "synced": "2027-01-02",
+      "prev_price": 36.75,
+      "prev_date": "2027-01-01"
     },
     {
       "brand": "Smoby",
@@ -313,13 +316,14 @@
         "2026-12-29": 199.95,
         "2026-12-30": 199.95,
         "2026-12-31": 199.95,
-        "2027-01-01": 199.95
+        "2027-01-01": 199.95,
+        "2027-01-02": 199.95
       },
       "low_price": 199.95,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "rating": 4.8,
       "levering": "1 - 2 weken",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "VTech",
@@ -391,13 +395,14 @@
         "2026-12-29": 34.99,
         "2026-12-30": 34.99,
         "2026-12-31": 34.99,
-        "2027-01-01": 34.99
+        "2027-01-01": 34.99,
+        "2027-01-02": 34.99
       },
       "low_price": 31.49,
       "ph_ean": "3417765303234",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01",
+      "levering_check": "2027-01-02",
       "prev_price": 31.49,
       "prev_date": "2026-12-18"
     },
@@ -470,15 +475,16 @@
         "2026-12-29": 31.89,
         "2026-12-30": 32.19,
         "2026-12-31": 31.89,
-        "2027-01-01": 31.89
+        "2027-01-01": 31.89,
+        "2027-01-02": 31.89
       },
       "low_price": 26.39,
       "ph_ean": "4008789717733",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 32.19,
       "prev_date": "2026-12-30",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01",
+      "levering_check": "2027-01-02",
       "rating": 5.0
     },
     {
@@ -551,13 +557,13 @@
         "2026-12-18": 89.95
       },
       "low_price": 74.95,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 77.5,
       "prev_date": "2026-12-05",
       "ph_ean": "8718446110802",
       "rating": 4.4,
       "levering": "",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Lionelo",
@@ -639,21 +645,22 @@
         "2026-12-29": 64.99,
         "2026-12-30": 64.99,
         "2026-12-31": 64.99,
-        "2027-01-01": 64.99
+        "2027-01-01": 64.99,
+        "2027-01-02": 64.99
       },
       "low_price": 47.99,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "ph_ean": "5903771708197",
       "prev_price": 64.0,
       "prev_date": "2026-12-27",
       "rating": 4.9,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "BABY born",
       "name": "Emma Click & Play",
-      "price": 49.99,
+      "price": 44.99,
       "score": 8.3,
       "label": null,
       "reviews": "bol-score 4,4 van 5",
@@ -730,16 +737,17 @@
         "2026-12-29": 49.99,
         "2026-12-30": 49.99,
         "2026-12-31": 49.99,
-        "2027-01-01": 49.99
+        "2027-01-01": 49.99,
+        "2027-01-02": 44.99
       },
       "low_price": 41.52,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "ph_ean": "4001167840061",
-      "prev_price": 44.79,
-      "prev_date": "2026-12-26",
+      "prev_price": 49.99,
+      "prev_date": "2027-01-01",
       "rating": 4.4,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Jumbo",
@@ -821,16 +829,17 @@
         "2026-12-29": 18.26,
         "2026-12-30": 18.99,
         "2026-12-31": 18.99,
-        "2027-01-01": 18.99
+        "2027-01-01": 18.99,
+        "2027-01-02": 18.99
       },
       "low_price": 16.49,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "ph_ean": "8710126018385",
       "prev_price": 18.26,
       "prev_date": "2026-12-29",
       "rating": 4.8,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     }
   ],
   "guide": [

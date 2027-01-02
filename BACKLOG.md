@@ -51,6 +51,12 @@ Formaat: slug | cat | query | titel | emoji
 #  1. Slapen en wonen (dekbed, topper, matras, kussen, plaid, kerst): leveren het meest op. 2. Sport en fitness (loopband, drinkfles, luchtbed): 5,8-6,6%. 3. Dure elektronica en witgoed (tv, robotstofzuiger, koelkast, kachel, luchtreiniger): 3,3% maar hoge bonnen. 4. Speelgoed 4,1%, verzorging 5%: alleen als ChatGPT-vraag sterk is. Telefoon, tablet en gaming-accessoires: geen nieuwe gidsen (3,3% op bonnen onder 30 euro).
 # Telefoonaccessoires geschrapt (winstplan 11 dec 2026): geen gidsen over hoesjes, screenprotectors, opladers, snelladers, powerbanks of oplaadstations (0,02 euro per klik). Niet opnieuw toevoegen.
 
+# ChatGPT-spoor nachtrun 2 jan 2027: vier nieuwe productsoorten (sport, keuken, kind, fiets)
+[x] beste-gewichtsvest | sport | gewichtsvest | De 10 beste gewichtsvesten van 2026 | 🏋️ (google_wacht)
+[x] beste-vacumeermachine | keuken | vacumeermachine | De 10 beste vacumeermachines van 2026 | 🥩 (google_wacht)
+[x] beste-buggy | kind | buggy | De 10 beste buggy's van 2026 | 👶 (google_wacht)
+[x] beste-fietsslot | auto | fietsslot | De 10 beste fietssloten van 2026 | 🔒 (google_wacht)
+
 # ChatGPT-spoor nachtrun 25 dec 2026: vier nieuwe productsoorten (keuken, winter/buiten, gereedschap, auto/wintersport)
 [x] beste-wafelijzer | keuken | wafelijzer | De 10 beste wafelijzers van 2026 | 🧇 (google_wacht)
 [x] beste-thermosfles | keuken | thermosfles | De 10 beste thermosflessen van 2026 | 🫖 (google_wacht)
@@ -816,7 +822,7 @@ Formaat: slug | cat | query | titel | emoji
 [ ] beste-accu-grasmaaier | klussen | accu grasmaaier | De 10 beste accu-grasmaaiers van 2026 | 🌱
 [ ] beste-bakfiets | auto | bakfiets | De 10 beste bakfietsen van 2026 | 🚲
 [ ] beste-klopboormachine | klussen | klopboormachine | De 10 beste klopboormachines van 2026 | 🔨
-[ ] beste-buggy | kind | buggy | De 10 beste buggy's van 2026 | 👶
+[x] beste-buggy | kind | buggy | De 10 beste buggy's van 2026 | 👶
 [ ] beste-kettingzaag | klussen | kettingzaag | De 10 beste kettingzagen van 2026 | 🪚
 [ ] beste-racefiets | auto | racefiets | De 10 beste racefietsen van 2026 | 🚴
 [ ] beste-boorhamer | klussen | boorhamer | De 10 beste boorhamers van 2026 | 🔨
