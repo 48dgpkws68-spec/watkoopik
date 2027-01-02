@@ -21,7 +21,7 @@
     {
       "brand": "Philips",
       "name": "Series 9000 Prestige SP9883",
-      "price": 309.0,
+      "price": 319.99,
       "score": 9.4,
       "label": "Beste keuze",
       "reviews": "bol-score 4,5 van 5",
@@ -50,9 +50,8 @@
       "bol_title": "Philips Shaver S9000 Prestige Series SP9883/35 - Elektrisch scheerapparaat - Met uitklapbare trimmer - Neustrimmer opzetstuk - mannen",
       "url": "https://www.bol.com/nl/nl/p/philips-shaver-s9000-prestige-sp9883-35-scheerapparaat/9300000100760122/",
       "image": "https://media.s-bol.com/omvmOEjWM19X/YnAxz2/550x535.jpg",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "ph": {
-        "2026-11-02": 356.18,
         "2026-11-03": 356.18,
         "2026-11-04": 356.18,
         "2026-11-05": 356.18,
@@ -109,15 +108,16 @@
         "2026-12-29": 309.0,
         "2026-12-30": 319.99,
         "2026-12-31": 319.99,
-        "2027-01-01": 309.0
+        "2027-01-01": 309.0,
+        "2027-01-02": 319.99
       },
       "low_price": 309.0,
-      "prev_price": 319.99,
-      "prev_date": "2026-12-31",
+      "prev_price": 309.0,
+      "prev_date": "2027-01-01",
       "ph_ean": "8720689004206",
       "rating": 4.5,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2027-01-01"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Philips",
@@ -150,10 +150,9 @@
       "ean": "8720689029131",
       "url": "https://www.bol.com/nl/nl/p/philips-shaver-5000x-series-x5004-00-elektrisch-scheerapparaat-voor-nat-en-droog-scheren/9300000176100817/",
       "image": "https://media.s-bol.com/r30vKBmKZ6k2/GZ4gYlQ/550x562.jpg",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "bol_title": "Philips Series 5000X X5004/00 - Elektrisch Scheerapparaat - Nat & Droog - SkinProtect - Grijs/Zwart",
       "ph": {
-        "2026-11-02": 73.85,
         "2026-11-03": 73.85,
         "2026-11-04": 68.0,
         "2026-11-05": 73.85,
@@ -210,7 +209,8 @@
         "2026-12-29": 73.21,
         "2026-12-30": 68.61,
         "2026-12-31": 68.73,
-        "2027-01-01": 68.59
+        "2027-01-01": 68.59,
+        "2027-01-02": 68.59
       },
       "low_price": 61.04,
       "prev_price": 68.73,
@@ -218,7 +218,7 @@
       "ph_ean": "8720689029131",
       "rating": 4.3,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Braun",
@@ -260,14 +260,15 @@
         "2026-12-29": 299.99,
         "2026-12-30": 299.99,
         "2026-12-31": 299.99,
-        "2027-01-01": 299.99
+        "2027-01-01": 299.99,
+        "2027-01-02": 299.99
       },
       "low_price": 299.99,
       "ph_ean": "8006540914137",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2027-01-01",
+      "levering_check": "2027-01-02",
       "rating": 4.6,
-      "synced": "2027-01-01"
+      "synced": "2027-01-02"
     },
     {
       "brand": "Braun",
@@ -301,9 +302,8 @@
       "bol_title": "Braun Series 7 71-S7200cc - Elektrisch Scheerapparaat Mannen - Met Precisietrimmer",
       "url": "https://www.bol.com/nl/nl/p/braun-series-7-71-s7200cc/9300000145992462/",
       "image": "https://media.s-bol.com/yNwZo1gZwRRR/y8MkO8W/550x546.jpg",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "ph": {
-        "2026-11-02": 229.0,
         "2026-11-03": 229.0,
         "2026-11-04": 229.0,
         "2026-11-05": 229.0,
@@ -360,13 +360,14 @@
         "2026-12-29": 201.99,
         "2026-12-30": 201.99,
         "2026-12-31": 201.99,
-        "2027-01-01": 201.99
+        "2027-01-01": 201.99,
+        "2027-01-02": 201.99
       },
       "low_price": 201.99,
       "ph_ean": "4210201433637",
       "rating": 4.4,
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2027-01-01",
+      "levering_check": "2027-01-02",
       "prev_price": 203.99,
       "prev_date": "2026-12-27"
     },
@@ -401,10 +402,9 @@
       "ean": "8720689007832",
       "url": "https://www.bol.com/nl/nl/p/philips-shaver-7000-series-s7887-35-scheerapparaat/9300000139257684/",
       "image": "https://media.s-bol.com/qvvnGjQzgkG3/oQ4YoQk/550x567.jpg",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "bol_title": "Philips Shaver 7000 Series S7887/35 - Elektrisch scheerapparaat – met trimmer – mannen",
       "ph": {
-        "2026-11-02": 124.0,
         "2026-11-03": 126.0,
         "2026-11-04": 124.0,
         "2026-11-05": 126.0,
@@ -461,7 +461,8 @@
         "2026-12-29": 109.0,
         "2026-12-30": 120.0,
         "2026-12-31": 126.0,
-        "2027-01-01": 126.0
+        "2027-01-01": 126.0,
+        "2027-01-02": 126.0
       },
       "low_price": 94.99,
       "prev_price": 120.0,
@@ -469,7 +470,7 @@
       "ph_ean": "8720689007832",
       "rating": 4.2,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Panasonic",
@@ -502,9 +503,8 @@
       "bol_title": "Shaver Panasonic ES-LV69-S803",
       "url": "https://www.bol.com/nl/nl/p/panasonic-es-lv69-scheerapparaat-met-scheerblad-roestvrijstaal-zwart-zilver-batterij-accu-lithium-ion-50-min/9300000156606595/",
       "image": "https://media.s-bol.com/wzQYQz6J18Jg/9rz86mZ/550x544.jpg",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "ph": {
-        "2026-11-02": 152.0,
         "2026-11-03": 152.0,
         "2026-11-04": 162.0,
         "2026-11-05": 152.0,
@@ -561,15 +561,16 @@
         "2026-12-29": 142.85,
         "2026-12-30": 142.85,
         "2026-12-31": 142.85,
-        "2027-01-01": 147.88
+        "2027-01-01": 147.88,
+        "2027-01-02": 147.88
       },
       "low_price": 141.56,
       "prev_price": 142.85,
       "prev_date": "2026-12-31",
       "ph_ean": "5025232831265",
       "rating": 4.7,
-      "levering": "Uiterlijk 6 januari in huis",
-      "levering_check": "2027-01-01"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Philips",
@@ -603,9 +604,8 @@
       "bol_title": "Philips Shaver Series 3000 S3243/12 – Nat & droog - Scheerapparaat voor mannen - met reisetui – Stormblauw",
       "url": "https://www.bol.com/nl/nl/p/philips-shaver-3000-series-elektrisch-scheerapparaat-nat-en-droog-scheren-philips-s3243-12/9300000154343857/",
       "image": "https://media.s-bol.com/REgRRGMXBOzY/DqLBXon/550x606.jpg",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "ph": {
-        "2026-11-02": 76.73,
         "2026-11-03": 77.5,
         "2026-11-04": 77.75,
         "2026-11-05": 77.0,
@@ -662,7 +662,8 @@
         "2026-12-29": 68.43,
         "2026-12-30": 68.43,
         "2026-12-31": 68.43,
-        "2027-01-01": 68.43
+        "2027-01-01": 68.43,
+        "2027-01-02": 68.43
       },
       "low_price": 68.43,
       "prev_price": 79.99,
@@ -670,7 +671,7 @@
       "ph_ean": "8720689018593",
       "rating": 4.5,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Braun",
@@ -704,9 +705,8 @@
       "bol_title": "Braun 51-M1200s Nat en Droog - Elektrisch Scheerapparaat",
       "url": "https://www.bol.com/nl/nl/p/braun-series-5-51-m1200s-scheerapparaat-met-scheerblad-trimmer-zwart-blauw/9300000116543311/",
       "image": "https://media.s-bol.com/8zOJy8pX6EpL/KOYAvAJ/550x507.jpg",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "ph": {
-        "2026-11-02": 81.17,
         "2026-11-03": 81.17,
         "2026-11-04": 81.17,
         "2026-11-05": 81.17,
@@ -763,7 +763,8 @@
         "2026-12-29": 81.72,
         "2026-12-30": 81.72,
         "2026-12-31": 81.72,
-        "2027-01-01": 81.72
+        "2027-01-01": 81.72,
+        "2027-01-02": 81.72
       },
       "low_price": 77.11,
       "prev_price": 86.02,
@@ -771,12 +772,12 @@
       "ph_ean": "4210201432654",
       "rating": 4.3,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Philips",
       "name": "OneBlade Pro 360 QP6651",
-      "price": 90.39,
+      "price": 91.39,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,4 van 5",
@@ -805,9 +806,8 @@
       "bol_title": "Philips OneBlade Pro 360 QP6652/61 Gezicht en lichaam",
       "url": "https://www.bol.com/nl/nl/p/philips-oneblade-pro-360-qp6652-61-gezicht-en-lichaam/9300000177026091/",
       "image": "https://media.s-bol.com/k1m05Mqj4KDK/Q1yR9LG/550x549.jpg",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "ph": {
-        "2026-11-02": 99.0,
         "2026-11-03": 84.66,
         "2026-11-04": 83.98,
         "2026-11-05": 87.29,
@@ -864,15 +864,16 @@
         "2026-12-29": 95.89,
         "2026-12-30": 94.89,
         "2026-12-31": 88.09,
-        "2027-01-01": 90.39
+        "2027-01-01": 90.39,
+        "2027-01-02": 91.39
       },
       "low_price": 79.99,
-      "prev_price": 88.09,
-      "prev_date": "2026-12-31",
+      "prev_price": 90.39,
+      "prev_date": "2027-01-01",
       "ph_ean": "8720689027298",
       "rating": 4.4,
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Remington",
@@ -907,7 +908,6 @@
       "url": "https://www.bol.com/nl/nl/p/remington-x7-limitless-x-roterend-folie-scheerapparaat-in-een-xr1775/9300000189751063/",
       "image": "https://media.s-bol.com/7KPNw3rM9Rr8/qjAAVxy/293x840.jpg",
       "ph": {
-        "2026-11-02": 96.2,
         "2026-11-03": 96.2,
         "2026-11-04": 96.4,
         "2026-11-05": 96.2,
@@ -964,15 +964,16 @@
         "2026-12-29": 96.2,
         "2026-12-30": 96.8,
         "2026-12-31": 96.2,
-        "2027-01-01": 96.2
+        "2027-01-01": 96.2,
+        "2027-01-02": 96.2
       },
       "low_price": 95.1,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 96.8,
       "prev_date": "2026-12-30",
       "ph_ean": "5038061164787",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     }
   ],
   "guide": [

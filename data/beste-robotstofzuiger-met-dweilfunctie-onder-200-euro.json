@@ -86,14 +86,15 @@
         "2026-12-29": 199.0,
         "2026-12-30": 199.0,
         "2026-12-31": 199.0,
-        "2027-01-01": 243.0
+        "2027-01-01": 243.0,
+        "2027-01-02": 243.0
       },
       "low_price": 199.0,
       "ph_ean": "6977328068606",
       "rating": 4.4,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01",
+      "levering_check": "2027-01-02",
       "prev_price": 199.0,
       "prev_date": "2026-12-31"
     },
@@ -161,16 +162,17 @@
         "2026-12-29": 189.0,
         "2026-12-30": 189.0,
         "2026-12-31": 189.0,
-        "2027-01-01": 215.0
+        "2027-01-01": 215.0,
+        "2027-01-02": 215.0
       },
       "low_price": 184.0,
       "ph_ean": "6932554432416",
       "rating": 4.5,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 189.0,
       "prev_date": "2026-12-31",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Roborock",
@@ -216,14 +218,15 @@
         "2026-12-29": 243.0,
         "2026-12-30": 243.0,
         "2026-12-31": 269.99,
-        "2027-01-01": 269.99
+        "2027-01-01": 269.99,
+        "2027-01-02": 269.99
       },
       "low_price": 159.99,
       "ph_ean": "6936905901934",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01",
+      "levering_check": "2027-01-02",
       "rating": 4.3,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 243.0,
       "prev_date": "2026-12-30"
     },
@@ -288,16 +291,17 @@
         "2026-12-29": 163.2,
         "2026-12-30": 165.0,
         "2026-12-31": 166.0,
-        "2027-01-01": 156.21
+        "2027-01-01": 156.21,
+        "2027-01-02": 156.21
       },
       "low_price": 149.99,
       "ph_ean": "6932554440893",
       "rating": 5.0,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 166.0,
       "prev_date": "2026-12-31",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Roborock",
@@ -334,14 +338,16 @@
         "2026-12-27": 129.99,
         "2026-12-29": 129.99,
         "2026-12-30": 239.99,
-        "2026-12-31": 239.99
+        "2026-12-31": 239.99,
+        "2027-01-01": 239.99,
+        "2027-01-02": 239.99
       },
       "low_price": 129.99,
       "ph_ean": "6936905901187",
-      "levering": "",
-      "levering_check": "2027-01-01",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-02",
       "rating": 4.3,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 129.99,
       "prev_date": "2026-12-29"
     },
@@ -409,16 +415,17 @@
         "2026-12-29": 188.99,
         "2026-12-30": 188.99,
         "2026-12-31": 187.1,
-        "2027-01-01": 188.99
+        "2027-01-01": 188.99,
+        "2027-01-02": 188.99
       },
       "low_price": 161.66,
       "ph_ean": "5061042263162",
       "rating": 4.2,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 187.1,
       "prev_date": "2026-12-31",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Tapo",
@@ -484,16 +491,17 @@
         "2026-12-29": 133.0,
         "2026-12-30": 133.0,
         "2026-12-31": 133.0,
-        "2027-01-01": 133.0
+        "2027-01-01": 133.0,
+        "2027-01-02": 133.0
       },
       "low_price": 129.0,
       "ph_ean": "8885020625165",
       "rating": 4.2,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 129.0,
       "prev_date": "2026-12-05",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "iRobot",
@@ -541,21 +549,22 @@
         "2026-12-29": 164.99,
         "2026-12-30": 164.99,
         "2026-12-31": 164.99,
-        "2027-01-01": 164.99
+        "2027-01-01": 164.99,
+        "2027-01-02": 164.99
       },
       "low_price": 164.99,
       "ph_ean": "5061042263261",
       "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
-      "levering_check": "2027-01-01",
+      "levering_check": "2027-01-02",
       "rating": 4.2,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 169.99,
       "prev_date": "2026-12-18"
     },
     {
       "brand": "Rowenta",
       "name": "X-Plorer Serie 85 RR87C5",
-      "price": 193.81,
+      "price": 201.99,
       "score": 7.8,
       "label": null,
       "reviews": "bol-score 4,1 van 5",
@@ -613,16 +622,17 @@
         "2026-12-29": 175.31,
         "2026-12-30": 181.0,
         "2026-12-31": 181.0,
-        "2027-01-01": 193.81
+        "2027-01-01": 193.81,
+        "2027-01-02": 201.99
       },
       "low_price": 153.99,
       "ph_ean": "3221616143661",
       "rating": 4.1,
-      "synced": "2027-01-01",
-      "prev_price": 181.0,
-      "prev_date": "2026-12-31",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2027-01-01"
+      "synced": "2027-01-02",
+      "prev_price": 193.81,
+      "prev_date": "2027-01-01",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Shark",
@@ -688,14 +698,15 @@
         "2026-12-29": 189.0,
         "2026-12-30": 191.12,
         "2026-12-31": 189.0,
-        "2027-01-01": 189.0
+        "2027-01-01": 189.0,
+        "2027-01-02": 189.0
       },
       "low_price": 183.39,
       "ph_ean": "0622356298308",
       "rating": 4.0,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01",
+      "levering_check": "2027-01-02",
       "prev_price": 191.12,
       "prev_date": "2026-12-30"
     }

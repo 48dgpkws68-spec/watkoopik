@@ -94,14 +94,15 @@
         "2026-12-29": 297.0,
         "2026-12-30": 297.0,
         "2026-12-31": 297.0,
-        "2027-01-01": 297.0
+        "2027-01-01": 297.0,
+        "2027-01-02": 297.0
       },
       "low_price": 297.0,
       "ph_ean": "6942351430102",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "rating": 5.0,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "CHiQ",
@@ -138,7 +139,7 @@
       "low_price": 239.99,
       "ph_ean": "8592344206047",
       "rating": 4.3,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "ph": {
         "2026-12-03": 249.99,
         "2026-12-04": 249.99,
@@ -167,12 +168,13 @@
         "2026-12-29": 249.99,
         "2026-12-30": 249.99,
         "2026-12-31": 249.99,
-        "2027-01-01": 243.74
+        "2027-01-01": 243.74,
+        "2027-01-02": 243.74
       },
       "prev_price": 249.99,
       "prev_date": "2026-12-31",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "CHiQ",
@@ -243,15 +245,16 @@
         "2026-12-29": 269.0,
         "2026-12-30": 269.0,
         "2026-12-31": 269.0,
-        "2027-01-01": 259.0
+        "2027-01-01": 259.0,
+        "2027-01-02": 259.0
       },
       "low_price": 249.0,
       "ph_ean": "8592344205651",
       "rating": 4.7,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "label": null,
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2027-01-01",
+      "levering_check": "2027-01-02",
       "prev_price": 269.0,
       "prev_date": "2026-12-31"
     },
@@ -300,14 +303,15 @@
         "2026-12-29": 279.95,
         "2026-12-30": 279.95,
         "2026-12-31": 349.95,
-        "2027-01-01": 349.95
+        "2027-01-01": 349.95,
+        "2027-01-02": 349.95
       },
       "low_price": 279.95,
       "ph_ean": "4061275250879",
       "levering": "Uiterlijk 11 januari in huis",
-      "levering_check": "2027-01-01",
+      "levering_check": "2027-01-02",
       "rating": 5.0,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 279.95,
       "prev_date": "2026-12-30"
     },
@@ -400,13 +404,13 @@
         "2026-12-27": 228.9
       },
       "low_price": 221.3,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 298.0,
       "prev_date": "2026-12-25",
       "ph_ean": "8806091636959",
       "rating": 4.6,
       "levering": "",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Xiaomi",
@@ -441,7 +445,6 @@
       "url": "https://www.bol.com/nl/nl/p/xiaomi-tv-a-pro-2026-32-inch-smart-tv-met-google-tv-google-assistant-spraakbediening-dolby-audio-ci-slot-google-cast/9300000234606853/",
       "image": "https://media.s-bol.com/qznrn5BwwBN2/08EpjEG/550x471.jpg",
       "ph": {
-        "2026-11-02": 174.0,
         "2026-11-03": 174.0,
         "2026-11-04": 174.0,
         "2026-11-05": 174.0,
@@ -498,16 +501,17 @@
         "2026-12-29": 189.0,
         "2026-12-30": 189.0,
         "2026-12-31": 189.0,
-        "2027-01-01": 189.0
+        "2027-01-01": 189.0,
+        "2027-01-02": 189.0
       },
       "low_price": 159.0,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "ph_ean": "6941948705524",
       "rating": 4.2,
       "prev_price": 179.0,
       "prev_date": "2026-12-27",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Philips",
@@ -591,16 +595,17 @@
         "2026-12-29": 201.72,
         "2026-12-30": 206.46,
         "2026-12-31": 206.46,
-        "2027-01-01": 206.46
+        "2027-01-01": 206.46,
+        "2027-01-02": 206.46
       },
       "low_price": 187.0,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "ph_ean": "8718863051542",
       "rating": 4.2,
       "prev_price": 201.72,
       "prev_date": "2026-12-29",
       "levering": "Uiterlijk 6 januari in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "CHiQ",
@@ -635,7 +640,6 @@
       "url": "https://www.bol.com/nl/nl/p/chiq-l40ft-smart-tv-40-inch-led-google-tv-fhd-1080p-randloos-metal-design-dolby-audio-2025-nieuw/9300000238031084/",
       "image": "https://media.s-bol.com/qv8ZGxNlQoVy/oQ726j3/550x400.jpg",
       "ph": {
-        "2026-11-02": 209.99,
         "2026-11-03": 209.99,
         "2026-11-04": 219.99,
         "2026-11-05": 219.99,
@@ -692,16 +696,17 @@
         "2026-12-29": 239.99,
         "2026-12-30": 239.99,
         "2026-12-31": 239.99,
-        "2027-01-01": 229.99
+        "2027-01-01": 229.99,
+        "2027-01-02": 229.99
       },
       "low_price": 209.99,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 239.99,
       "prev_date": "2026-12-31",
       "ph_ean": "8592344206023",
       "rating": 4.6,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Samsung",
@@ -733,9 +738,8 @@
       "ean": "8806095917429",
       "bol_title": "Samsung UE32H5000F - 32 inch - HD LED - 2025 + 3 jaar extra garantie - Smart TV",
       "url": "https://www.bol.com/nl/nl/p/samsung-32-hd-smart-h5000f/9300000231402342/",
-      "image": "https://media.s-bol.com/Onx03gGgqE5L/KrMP1k8/550x505.jpg",
+      "image": "https://media.s-bol.com/N38vWW2PDXgp/579Ll7q/550x344.jpg",
       "ph": {
-        "2026-11-02": 199.0,
         "2026-11-03": 199.0,
         "2026-11-04": 199.0,
         "2026-11-05": 199.0,
@@ -792,16 +796,17 @@
         "2026-12-29": 229.0,
         "2026-12-30": 229.0,
         "2026-12-31": 229.0,
-        "2027-01-01": 229.0
+        "2027-01-01": 229.0,
+        "2027-01-02": 229.0
       },
       "low_price": 189.0,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "ph_ean": "8806095917429",
       "rating": 4.4,
       "prev_price": 189.0,
       "prev_date": "2026-12-26",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Philips",
@@ -892,16 +897,17 @@
         "2026-12-29": 265.0,
         "2026-12-30": 265.0,
         "2026-12-31": 265.0,
-        "2027-01-01": 265.0
+        "2027-01-01": 265.0,
+        "2027-01-02": 265.0
       },
       "low_price": 249.0,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "ph_ean": "8718863051580",
       "rating": 4.5,
       "prev_price": 264.7,
       "prev_date": "2026-12-15",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     }
   ],
   "guide": [

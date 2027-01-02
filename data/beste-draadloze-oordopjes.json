@@ -105,16 +105,17 @@
         "2026-12-29": 229.0,
         "2026-12-30": 229.0,
         "2026-12-31": 229.0,
-        "2027-01-01": 229.0
+        "2027-01-01": 229.0,
+        "2027-01-02": 229.0
       },
       "low_price": 229.0,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 252.0,
       "prev_date": "2026-12-26",
       "ph_ean": "4548736171824",
       "rating": 4.2,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Nothing",
@@ -147,10 +148,9 @@
       "ean": "6974434222199",
       "url": "https://www.bol.com/nl/nl/p/nothing-ear-true-wireless-draadloze-oordopjes-noice-cancelling-wit/9300000175300573/",
       "image": "https://media.s-bol.com/wqoXlVYQrmxX/Z6pZz8E/550x808.jpg",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "bol_title": "Nothing Ear (a) True Wireless Draadloze Oordopjes - Noise Cancelling - Wit",
       "ph": {
-        "2026-11-02": 65.0,
         "2026-11-03": 63.0,
         "2026-11-04": 62.99,
         "2026-11-05": 63.0,
@@ -207,7 +207,8 @@
         "2026-12-29": 64.35,
         "2026-12-30": 64.35,
         "2026-12-31": 64.35,
-        "2027-01-01": 64.35
+        "2027-01-01": 64.35,
+        "2027-01-02": 64.35
       },
       "low_price": 62.37,
       "prev_price": 65.0,
@@ -215,7 +216,7 @@
       "ph_ean": "6974434222199",
       "rating": 4.3,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Apple",
@@ -248,10 +249,9 @@
       "ean": "0195950543742",
       "url": "https://www.bol.com/nl/nl/p/apple-airpods-pro-3-in-ear-koptelefoon-usb-c/9300000239314960/",
       "image": "https://media.s-bol.com/yNOyG8Lw4Moz/1j7rONV/530x840.jpg",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "bol_title": "Apple Airpods Pro 3 - In-ear koptelefoon - USB-C",
       "ph": {
-        "2026-11-02": 212.95,
         "2026-11-03": 215.95,
         "2026-11-04": 215.95,
         "2026-11-05": 215.95,
@@ -308,7 +308,8 @@
         "2026-12-29": 205.0,
         "2026-12-30": 209.0,
         "2026-12-31": 209.0,
-        "2027-01-01": 214.0
+        "2027-01-01": 214.0,
+        "2027-01-02": 214.0
       },
       "low_price": 202.0,
       "prev_price": 209.0,
@@ -316,7 +317,7 @@
       "ph_ean": "0195950543742",
       "rating": 4.6,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Bose",
@@ -350,9 +351,8 @@
       "bol_title": "Bose QuietComfort Ultra – In-ear draadloze oordopjes – Bluetooth 5.3 – Active Noise Cancelling – Zwart",
       "url": "https://www.bol.com/nl/nl/p/bose-quietcomfort-ultra-in-ear-draadloze-oordopjes-bluetooth-5-3-active-noise-cancelling-zwart/9300000236077496/",
       "image": "https://media.s-bol.com/xK0N2gYV8DmB/46KqMZ2/550x550.jpg",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "ph": {
-        "2026-11-02": 299.99,
         "2026-11-03": 299.0,
         "2026-11-04": 299.0,
         "2026-11-05": 299.0,
@@ -409,7 +409,8 @@
         "2026-12-29": 299.0,
         "2026-12-30": 289.0,
         "2026-12-31": 276.0,
-        "2027-01-01": 276.0
+        "2027-01-01": 276.0,
+        "2027-01-02": 276.0
       },
       "low_price": 183.0,
       "prev_price": 289.0,
@@ -417,12 +418,12 @@
       "ph_ean": "0017817861120",
       "rating": 4.3,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Samsung",
       "name": "Galaxy Buds3 Pro",
-      "price": 181.99,
+      "price": 176.99,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -462,16 +463,17 @@
         "2026-12-29": 179.0,
         "2026-12-30": 167.99,
         "2026-12-31": 167.99,
-        "2027-01-01": 181.99
+        "2027-01-01": 181.99,
+        "2027-01-02": 176.99
       },
       "low_price": 163.0,
       "ph_ean": "8806095646732",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2027-01-01",
+      "levering_check": "2027-01-02",
       "rating": 4.3,
-      "synced": "2027-01-01",
-      "prev_price": 167.99,
-      "prev_date": "2026-12-31"
+      "synced": "2027-01-02",
+      "prev_price": 181.99,
+      "prev_date": "2027-01-01"
     },
     {
       "brand": "Sennheiser",
@@ -504,10 +506,9 @@
       "ean": "4260752332408",
       "url": "https://www.bol.com/nl/nl/p/sennheiser-momentum-true-wireless-4-graphite/9300000170862499/",
       "image": "https://media.s-bol.com/YN36N0xxYL4n/jRRz1Ey/550x529.jpg",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "bol_title": "Sennheiser Momentum True Wireless 4 - Draadloze oordopjes met Noise Cancelling - 30u batterij - Snelladen - 6 Microfoons - Graphite",
       "ph": {
-        "2026-11-02": 169.0,
         "2026-11-03": 169.0,
         "2026-11-04": 169.0,
         "2026-11-05": 169.0,
@@ -564,7 +565,8 @@
         "2026-12-29": 171.0,
         "2026-12-30": 174.9,
         "2026-12-31": 159.0,
-        "2027-01-01": 159.0
+        "2027-01-01": 159.0,
+        "2027-01-02": 159.0
       },
       "low_price": 132.0,
       "prev_price": 174.9,
@@ -572,7 +574,7 @@
       "ph_ean": "4260752332408",
       "rating": 3.7,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Google",
@@ -605,10 +607,9 @@
       "ean": "0840244604646",
       "url": "https://www.bol.com/nl/nl/p/google-pixel-buds-pro-2-headset-true-wireless-stereo-in-ear-gesprekken-muziek-sport-elke-dag-usb-type-c-bluetooth-hazelnoot/9300000189329007/",
       "image": "https://media.s-bol.com/V36VGjmmnwVO/MZAml51/550x745.jpg",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "bol_title": "Google Pixel Buds Pro 2 grijs",
       "ph": {
-        "2026-11-02": 198.0,
         "2026-11-03": 198.0,
         "2026-11-04": 208.0,
         "2026-11-05": 219.0,
@@ -665,7 +666,8 @@
         "2026-12-29": 234.5,
         "2026-12-30": 220.0,
         "2026-12-31": 199.99,
-        "2027-01-01": 169.0
+        "2027-01-01": 169.0,
+        "2027-01-02": 169.0
       },
       "low_price": 169.0,
       "prev_price": 199.99,
@@ -673,7 +675,7 @@
       "ph_ean": "0840244604646",
       "rating": 4.7,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "JBL",
@@ -707,9 +709,8 @@
       "bol_title": "JBL Live Beam 3 - Draadloze Noise Cancelling Oordopjes - Oortjes Draadloos - Smart Charging Case met Display - Bluetooth - Stick Design - 48 uur batterij - Zwart",
       "url": "https://www.bol.com/nl/nl/p/jbl-live-beam-3-volledig-draadloze-oordopjes-zwart/9300000167137781/",
       "image": "https://media.s-bol.com/k0wYQ99QYOWr/rkYDPB6/523x840.jpg",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "ph": {
-        "2026-11-02": 120.99,
         "2026-11-03": 120.99,
         "2026-11-04": 120.99,
         "2026-11-05": 120.99,
@@ -766,7 +767,8 @@
         "2026-12-29": 157.0,
         "2026-12-30": 129.0,
         "2026-12-31": 99.0,
-        "2027-01-01": 99.0
+        "2027-01-01": 99.0,
+        "2027-01-02": 99.0
       },
       "low_price": 99.0,
       "prev_price": 129.0,
@@ -774,7 +776,7 @@
       "ph_ean": "1200130011634",
       "rating": 4.2,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Samsung",
@@ -809,7 +811,6 @@
       "url": "https://www.bol.com/nl/nl/p/oordopjes-samsung-sm-r420nzkaxef-zwart/9300000237365116/",
       "image": "https://media.s-bol.com/NJZBW93jBrDv/mwompDp/550x760.jpg",
       "ph": {
-        "2026-11-02": 85.49,
         "2026-11-03": 85.49,
         "2026-11-04": 85.49,
         "2026-11-05": 85.49,
@@ -866,16 +867,17 @@
         "2026-12-29": 94.95,
         "2026-12-30": 96.29,
         "2026-12-31": 96.89,
-        "2027-01-01": 91.89
+        "2027-01-01": 91.89,
+        "2027-01-02": 91.89
       },
       "low_price": 84.0,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "ph_ean": "8806097621041",
       "prev_price": 96.89,
       "prev_date": "2026-12-31",
       "rating": 4.5,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Soundcore by Anker",
@@ -909,9 +911,8 @@
       "bol_title": "soundcore Liberty 4 NC - Wireless Noise Cancelling Earbuds (Light Blauw) - 98.5% Noise Reduction - draadloze oordopjes- Adaptive Noise Cancelling to Ears and Environment - Hi-Res Sound - 50H Battery",
       "url": "https://www.bol.com/nl/nl/p/soundcore-liberty-4-nc-wireless-noise-cancelling-earbuds-98-5-noise-reduction-adaptive-noise-cancelling-to-ears-and-environment-hi-res-sound-50h-battery/9300000169762239/",
       "image": "https://media.s-bol.com/JpmMowj22p3g/Nxyo2Bv/550x622.jpg",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "ph": {
-        "2026-11-02": 79.0,
         "2026-11-03": 79.0,
         "2026-11-04": 79.0,
         "2026-11-05": 79.0,
@@ -968,7 +969,8 @@
         "2026-12-29": 79.0,
         "2026-12-30": 79.0,
         "2026-12-31": 79.0,
-        "2027-01-01": 79.0
+        "2027-01-01": 79.0,
+        "2027-01-02": 79.0
       },
       "low_price": 69.99,
       "prev_price": 69.99,
@@ -976,7 +978,7 @@
       "ph_ean": "0194644132262",
       "rating": 4.3,
       "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     }
   ],
   "guide": [

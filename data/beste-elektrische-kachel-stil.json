@@ -102,15 +102,16 @@
         "2026-12-29": 89.99,
         "2026-12-30": 77.0,
         "2026-12-31": 77.0,
-        "2027-01-01": 77.0
+        "2027-01-01": 77.0,
+        "2027-01-02": 77.0
       },
       "low_price": 77.0,
       "ph_ean": "8716412237201",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 89.99,
       "prev_date": "2026-12-29",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Mill",
@@ -184,15 +185,16 @@
         "2026-12-29": 179.0,
         "2026-12-30": 179.0,
         "2026-12-31": 179.0,
-        "2027-01-01": 193.99
+        "2027-01-01": 193.99,
+        "2027-01-02": 193.99
       },
       "low_price": 179.0,
       "ph_ean": "7090019823830",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 179.0,
       "prev_date": "2026-12-31",
       "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Mill",
@@ -266,20 +268,21 @@
         "2026-12-29": 289.0,
         "2026-12-30": 289.0,
         "2026-12-31": 299.0,
-        "2027-01-01": 289.0
+        "2027-01-01": 289.0,
+        "2027-01-02": 289.0
       },
       "low_price": 283.25,
       "ph_ean": "7090019823847",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 299.0,
       "prev_date": "2026-12-31",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Duux",
       "name": "Edge Oil 1500 W",
-      "price": 205.86,
+      "price": 212.0,
       "score": 8.8,
       "label": null,
       "reviews": "bol-score 4,2 van 5",
@@ -347,15 +350,16 @@
         "2026-12-29": 199.0,
         "2026-12-30": 199.0,
         "2026-12-31": 199.0,
-        "2027-01-01": 205.86
+        "2027-01-01": 205.86,
+        "2027-01-02": 212.0
       },
       "low_price": 199.0,
       "ph_ean": "8716164989038",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
-      "levering_check": "2027-01-01",
-      "prev_price": 199.0,
-      "prev_date": "2026-12-31"
+      "levering_check": "2027-01-02",
+      "prev_price": 205.86,
+      "prev_date": "2027-01-01"
     },
     {
       "brand": "Mill",
@@ -428,15 +432,16 @@
         "2026-12-29": 84.99,
         "2026-12-30": 84.99,
         "2026-12-31": 84.99,
-        "2027-01-01": 84.99
+        "2027-01-01": 84.99,
+        "2027-01-02": 84.99
       },
       "low_price": 78.7,
       "ph_ean": "7090019821126",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 81.99,
       "prev_date": "2026-12-27",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Aigostar",
@@ -509,13 +514,14 @@
         "2026-12-29": 99.99,
         "2026-12-30": 99.99,
         "2026-12-31": 99.99,
-        "2027-01-01": 99.99
+        "2027-01-01": 99.99,
+        "2027-01-02": 99.99
       },
       "low_price": 99.99,
       "ph_ean": "8719138877850",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01",
+      "levering_check": "2027-01-02",
       "prev_price": 109.99,
       "prev_date": "2026-12-27"
     },
@@ -590,15 +596,16 @@
         "2026-12-29": 99.0,
         "2026-12-30": 99.0,
         "2026-12-31": 99.0,
-        "2027-01-01": 99.0
+        "2027-01-01": 99.0,
+        "2027-01-02": 99.0
       },
       "low_price": 99.0,
       "ph_ean": "8720813382590",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 109.0,
       "prev_date": "2026-12-06",
       "levering": "Uiterlijk 6 januari in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Mill",
@@ -671,15 +678,16 @@
         "2026-12-29": 99.0,
         "2026-12-30": 103.0,
         "2026-12-31": 99.0,
-        "2027-01-01": 99.0
+        "2027-01-01": 99.0,
+        "2027-01-02": 99.0
       },
       "low_price": 99.0,
       "ph_ean": "7090019823731",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 103.0,
       "prev_date": "2026-12-30",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Tomado",
@@ -749,9 +757,9 @@
       },
       "low_price": 59.99,
       "ph_ean": "8712876501834",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "levering": "",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Heinner",
@@ -805,14 +813,15 @@
         "2026-12-29": 59.99,
         "2026-12-30": 59.99,
         "2026-12-31": 59.99,
-        "2027-01-01": 59.99
+        "2027-01-01": 59.99,
+        "2027-01-02": 59.99
       },
       "low_price": 59.99,
       "ph_ean": "5949088543762",
       "rating": 4.5,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     }
   ],
   "guide": [

@@ -91,16 +91,17 @@
         "2026-12-29": 207.95,
         "2026-12-30": 207.95,
         "2026-12-31": 207.95,
-        "2027-01-01": 207.95
+        "2027-01-01": 207.95,
+        "2027-01-02": 207.95
       },
       "low_price": 204.0,
       "ph_ean": "8715946725949",
       "rating": 4.1,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 204.0,
       "prev_date": "2026-11-30",
       "levering": "Uiterlijk 6 januari in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Canon",
@@ -133,9 +134,8 @@
       "bol_title": "Canon PIXMA TS6550i - All-in-One Inkjetprinter - Wit",
       "url": "https://www.bol.com/nl/nl/p/canon-pixma-ts6550i-all-in-one-inkjetprinter-wit/9300000237516585/",
       "image": "https://media.s-bol.com/RG3XpmYVDPwK/nZGOKrD/550x300.jpg",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "ph": {
-        "2026-11-02": 71.99,
         "2026-11-03": 71.99,
         "2026-11-04": 71.99,
         "2026-11-05": 71.99,
@@ -192,7 +192,8 @@
         "2026-12-29": 71.99,
         "2026-12-30": 76.91,
         "2026-12-31": 66.19,
-        "2027-01-01": 71.99
+        "2027-01-01": 71.99,
+        "2027-01-02": 71.99
       },
       "low_price": 62.99,
       "prev_price": 66.19,
@@ -200,7 +201,7 @@
       "ph_ean": "4549292247985",
       "rating": 4.6,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Epson",
@@ -241,14 +242,15 @@
         "2026-12-29": 642.51,
         "2026-12-30": 757.7,
         "2026-12-31": 757.7,
-        "2027-01-01": 624.0
+        "2027-01-01": 624.0,
+        "2027-01-02": 624.0
       },
       "low_price": 624.0,
       "ph_ean": "8715946702957",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01",
+      "levering_check": "2027-01-02",
       "rating": 4.5,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 757.7,
       "prev_date": "2026-12-31"
     },
@@ -283,7 +285,7 @@
       "bol_title": "Brother DCP-L2627DWE - All-in-One Laserprinter - Zwart-Wit Printer",
       "url": "https://www.bol.com/nl/nl/p/brother-dcpl2627dwe-laserprinter-a4-1200-x-1200-dpi-32-ppm-wifi/9300000160100237/",
       "image": "https://media.s-bol.com/yKlJXGN1VRPw/w0DZkXJ/550x428.jpg",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "ph": {
         "2026-11-01": 200.0,
         "2026-11-02": 180.58,
@@ -349,12 +351,12 @@
       "ph_ean": "4977766831284",
       "rating": 4.8,
       "levering": "",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "HP",
       "name": "OfficeJet Pro 9135e",
-      "price": 209.99,
+      "price": 199.99,
       "score": 8.9,
       "label": null,
       "reviews": "bol-score 3,0 van 5",
@@ -382,9 +384,8 @@
       "bol_title": "HP OfficeJet Pro 9135e - All-in-One Kleurenduplexprinter - 3 maanden Instant Ink inbegrepen bij HP+ - Cement",
       "url": "https://www.bol.com/nl/nl/p/hp-officejet-pro-9135e-all-in-one-kleurenduplexprinter-3-maanden-instant-ink-inbegrepen-bij-hp/9300000170341895/",
       "image": "https://media.s-bol.com/3N3RxWYQwqLn/1jlxz1j/550x470.jpg",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "ph": {
-        "2026-11-02": 271.06,
         "2026-11-03": 299.99,
         "2026-11-04": 299.99,
         "2026-11-05": 279.99,
@@ -441,15 +442,16 @@
         "2026-12-29": 209.99,
         "2026-12-30": 209.99,
         "2026-12-31": 209.99,
-        "2027-01-01": 209.99
+        "2027-01-01": 209.99,
+        "2027-01-02": 199.99
       },
       "low_price": 185.0,
-      "prev_price": 209.0,
-      "prev_date": "2026-12-04",
+      "prev_price": 209.99,
+      "prev_date": "2027-01-01",
       "ph_ean": "0196786896095",
       "rating": 3.0,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2027-01-01"
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "HP",
@@ -482,9 +484,8 @@
       "bol_title": "HP LaserJet MFP M234dw - Laserprinter - Zwart-Wit Printer",
       "url": "https://www.bol.com/nl/nl/p/hp-laserjet-m234dw-laser-printer/9300000026458371/",
       "image": "https://media.s-bol.com/qpMWwV2E1zDR/v22WN65/550x520.jpg",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "ph": {
-        "2026-11-02": 146.0,
         "2026-11-03": 139.95,
         "2026-11-04": 139.95,
         "2026-11-05": 139.95,
@@ -541,15 +542,16 @@
         "2026-12-29": 139.95,
         "2026-12-30": 139.95,
         "2026-12-31": 139.95,
-        "2027-01-01": 139.95
+        "2027-01-01": 139.95,
+        "2027-01-02": 139.95
       },
       "low_price": 119.0,
       "prev_price": 146.0,
       "prev_date": "2026-12-01",
       "ph_ean": "0194850664199",
       "rating": 4.9,
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2027-01-01"
+      "levering": "Uiterlijk 7 januari in huis",
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "HP",
@@ -639,21 +641,22 @@
         "2026-12-29": 167.9,
         "2026-12-30": 159.0,
         "2026-12-31": 167.9,
-        "2027-01-01": 170.7
+        "2027-01-01": 170.7,
+        "2027-01-02": 170.7
       },
       "low_price": 141.73,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 167.9,
       "prev_date": "2026-12-31",
       "ph_ean": "0198828752772",
       "rating": 3.9,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Brother",
       "name": "HL-L2400DWE",
-      "price": 121.0,
+      "price": 131.0,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -681,9 +684,8 @@
       "bol_title": "Brother HL-L2400DWE - Laserprinter - Zwart-Wit Printer",
       "url": "https://www.bol.com/nl/nl/p/brother-hll2400dw-printer-zwart/9300000160100201/",
       "image": "https://media.s-bol.com/MnPzMqJlkyY5/5yKxBrA/550x383.jpg",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "ph": {
-        "2026-11-02": 107.33,
         "2026-11-03": 107.33,
         "2026-11-04": 108.32,
         "2026-11-05": 117.68,
@@ -740,15 +742,16 @@
         "2026-12-29": 108.19,
         "2026-12-30": 108.19,
         "2026-12-31": 109.93,
-        "2027-01-01": 121.0
+        "2027-01-01": 121.0,
+        "2027-01-02": 131.0
       },
       "low_price": 105.25,
-      "prev_price": 109.93,
-      "prev_date": "2026-12-31",
+      "prev_price": 121.0,
+      "prev_date": "2027-01-01",
       "ph_ean": "4977766831048",
       "rating": 4.7,
-      "levering": "Uiterlijk 7 januari in huis",
-      "levering_check": "2027-01-01"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Brother",
@@ -782,7 +785,6 @@
       "url": "https://www.bol.com/nl/nl/p/brother-mfc-j4350dw-multifunctionele-printer-inkjet-a4-1200-x-4800-dpi-wifi/9300000232449339/",
       "image": "https://media.s-bol.com/l46JE4EEWBm5/lO7jYvJ/550x398.jpg",
       "ph": {
-        "2026-11-02": 144.57,
         "2026-11-03": 148.56,
         "2026-11-04": 150.95,
         "2026-11-05": 149.94,
@@ -839,16 +841,17 @@
         "2026-12-29": 145.0,
         "2026-12-30": 145.0,
         "2026-12-31": 145.0,
-        "2027-01-01": 159.0
+        "2027-01-01": 159.0,
+        "2027-01-02": 159.0
       },
       "low_price": 144.57,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 145.0,
       "prev_date": "2026-12-31",
       "ph_ean": "4977766841924",
       "rating": 4.7,
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "HP",
@@ -881,7 +884,7 @@
       "bol_title": "HP ENVY 6520e - All-in-one wifi Kleurenprinter - Scannen & Kopiëren - Dubbelzijdig printen - Geschikt voor HP Instant Ink",
       "url": "https://www.bol.com/nl/nl/p/hp-envy-6520e-all-in-one-printer-geschikt-voor-instant-ink/9300000186171951/",
       "image": "https://media.s-bol.com/747vBwX1NEqw/0YXz2RK/550x368.jpg",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "ph": {
         "2026-11-02": 89.95,
         "2026-11-03": 89.95,
@@ -947,8 +950,8 @@
       "prev_date": "2026-12-31",
       "ph_ean": "0197029817624",
       "rating": 4.0,
-      "levering": "Uiterlijk 6 januari in huis",
-      "levering_check": "2027-01-01"
+      "levering": "",
+      "levering_check": "2027-01-02"
     }
   ],
   "guide": [

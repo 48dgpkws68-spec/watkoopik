@@ -83,14 +83,15 @@
         "2026-12-29": 78.95,
         "2026-12-30": 56.2,
         "2026-12-31": 56.2,
-        "2027-01-01": 56.2
+        "2027-01-01": 56.2,
+        "2027-01-02": 56.2
       },
       "low_price": 56.2,
       "ph_ean": "8720892346209",
       "rating": 4.7,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2027-01-01",
+      "levering_check": "2027-01-02",
       "prev_price": 78.95,
       "prev_date": "2026-12-29"
     },
@@ -145,14 +146,15 @@
         "2026-12-29": 39.99,
         "2026-12-30": 34.99,
         "2026-12-31": 34.99,
-        "2027-01-01": 34.99
+        "2027-01-01": 34.99,
+        "2027-01-02": 34.99
       },
       "low_price": 34.99,
       "ph_ean": "8719326847696",
       "rating": 4.5,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01",
+      "levering_check": "2027-01-02",
       "prev_price": 39.99,
       "prev_date": "2026-12-29"
     },
@@ -208,14 +210,15 @@
         "2026-12-29": 169.0,
         "2026-12-30": 169.0,
         "2026-12-31": 169.0,
-        "2027-01-01": 169.0
+        "2027-01-01": 169.0,
+        "2027-01-02": 169.0
       },
       "low_price": 169.0,
       "ph_ean": "5705940618104",
       "rating": 4.5,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Cloudpillo",
@@ -268,14 +271,15 @@
         "2026-12-29": 89.0,
         "2026-12-30": 89.0,
         "2026-12-31": 89.0,
-        "2027-01-01": 89.0
+        "2027-01-01": 89.0,
+        "2027-01-02": 89.0
       },
       "low_price": 89.0,
       "ph_ean": "8720299281707",
       "rating": 4.4,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "TEMPUR",
@@ -328,14 +332,15 @@
         "2026-12-29": 79.0,
         "2026-12-30": 79.0,
         "2026-12-31": 79.0,
-        "2027-01-01": 79.0
+        "2027-01-01": 79.0,
+        "2027-01-02": 79.0
       },
       "low_price": 79.0,
       "ph_ean": "5714714543290",
       "rating": 4.5,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "M line",
@@ -388,14 +393,15 @@
         "2026-12-29": 159.0,
         "2026-12-30": 159.0,
         "2026-12-31": 159.0,
-        "2027-01-01": 159.0
+        "2027-01-01": 159.0,
+        "2027-01-02": 159.0
       },
       "low_price": 159.0,
       "ph_ean": "8720106335975",
       "rating": 4.2,
-      "synced": "2027-01-01",
-      "levering": "Uiterlijk 14 januari in huis",
-      "levering_check": "2027-01-01"
+      "synced": "2027-01-02",
+      "levering": "Uiterlijk 11 januari in huis",
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Maqi Living",
@@ -448,21 +454,22 @@
         "2026-12-29": 49.99,
         "2026-12-30": 49.99,
         "2026-12-31": 44.99,
-        "2027-01-01": 44.99
+        "2027-01-01": 44.99,
+        "2027-01-02": 44.99
       },
       "low_price": 44.99,
       "ph_ean": "8720598012064",
       "rating": 4.4,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01",
+      "levering_check": "2027-01-02",
       "prev_price": 49.99,
       "prev_date": "2026-12-30"
     },
     {
       "brand": "Ella",
       "name": "Hoofdkussen afstelbaar traagschuim 50x70",
-      "price": 37.99,
+      "price": 32.99,
       "score": 8.4,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -510,16 +517,17 @@
         "2026-12-29": 37.99,
         "2026-12-30": 37.99,
         "2026-12-31": 37.99,
-        "2027-01-01": 37.99
+        "2027-01-01": 37.99,
+        "2027-01-02": 32.99
       },
       "low_price": 29.99,
       "ph_ean": "8720618853202",
       "rating": 4.5,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01",
-      "prev_price": 29.99,
-      "prev_date": "2026-12-16"
+      "levering_check": "2027-01-02",
+      "prev_price": 37.99,
+      "prev_date": "2027-01-01"
     },
     {
       "brand": "Comfeur",
@@ -568,14 +576,15 @@
         "2026-12-29": 32.95,
         "2026-12-30": 32.95,
         "2026-12-31": 32.13,
-        "2027-01-01": 32.13
+        "2027-01-01": 32.13,
+        "2027-01-02": 32.13
       },
       "low_price": 31.95,
       "ph_ean": "8721161762829",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2027-01-01",
+      "levering_check": "2027-01-02",
       "rating": 4.9,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 32.95,
       "prev_date": "2026-12-30"
     },
@@ -630,14 +639,15 @@
         "2026-12-29": 27.95,
         "2026-12-30": 27.95,
         "2026-12-31": 27.95,
-        "2027-01-01": 27.95
+        "2027-01-01": 27.95,
+        "2027-01-02": 27.95
       },
       "low_price": 27.95,
       "ph_ean": "8720828504574",
       "rating": 4.3,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01",
+      "levering_check": "2027-01-02",
       "prev_price": 29.95,
       "prev_date": "2026-12-21"
     }

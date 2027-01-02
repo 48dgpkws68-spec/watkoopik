@@ -100,15 +100,16 @@
         "2026-12-29": 111.0,
         "2026-12-30": 111.0,
         "2026-12-31": 111.0,
-        "2027-01-01": 111.0
+        "2027-01-01": 111.0,
+        "2027-01-02": 111.0
       },
       "low_price": 99.0,
       "ph_ean": "4895252501254",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 110.09,
       "prev_date": "2026-12-09",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "eufy",
@@ -180,20 +181,21 @@
         "2026-12-29": 146.0,
         "2026-12-30": 146.0,
         "2026-12-31": 141.0,
-        "2027-01-01": 140.0
+        "2027-01-01": 140.0,
+        "2027-01-02": 140.0
       },
       "low_price": 131.0,
       "ph_ean": "0194644151942",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 141.0,
       "prev_date": "2026-12-31",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2027-01-01"
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Ring",
       "name": "Battery Video Doorbell 2K met Chime",
-      "price": 103.9,
+      "price": 104.46,
       "score": 9.0,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -260,15 +262,16 @@
         "2026-12-29": 108.91,
         "2026-12-30": 108.91,
         "2026-12-31": 107.12,
-        "2027-01-01": 103.9
+        "2027-01-01": 103.9,
+        "2027-01-02": 104.46
       },
       "low_price": 59.99,
       "ph_ean": "0840414621060",
-      "synced": "2027-01-01",
-      "prev_price": 107.12,
-      "prev_date": "2026-12-31",
+      "synced": "2027-01-02",
+      "prev_price": 103.9,
+      "prev_date": "2027-01-01",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Tapo",
@@ -340,15 +343,16 @@
         "2026-12-29": 65.0,
         "2026-12-30": 66.0,
         "2026-12-31": 64.32,
-        "2027-01-01": 65.0
+        "2027-01-01": 65.0,
+        "2027-01-02": 65.0
       },
       "low_price": 59.0,
       "ph_ean": "4897098688069",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 64.32,
       "prev_date": "2026-12-31",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "IMOU",
@@ -420,15 +424,16 @@
         "2026-12-29": 79.9,
         "2026-12-30": 79.9,
         "2026-12-31": 79.9,
-        "2027-01-01": 79.9
+        "2027-01-01": 79.9,
+        "2027-01-02": 79.9
       },
       "low_price": 73.0,
       "ph_ean": "6976391032453",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 78.99,
       "prev_date": "2026-12-22",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "EZVIZ",
@@ -500,15 +505,16 @@
         "2026-12-29": 89.99,
         "2026-12-30": 82.93,
         "2026-12-31": 82.93,
-        "2027-01-01": 89.99
+        "2027-01-01": 89.99,
+        "2027-01-02": 89.99
       },
       "low_price": 67.0,
       "ph_ean": "6941545644585",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 82.93,
       "prev_date": "2026-12-31",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Reolink",
@@ -553,14 +559,15 @@
         "2026-12-29": 116.99,
         "2026-12-30": 129.99,
         "2026-12-31": 129.99,
-        "2027-01-01": 129.99
+        "2027-01-01": 129.99,
+        "2027-01-02": 129.99
       },
       "low_price": 116.99,
       "ph_ean": "6976930226527",
       "levering": "1 - 2 weken",
-      "levering_check": "2027-01-01",
+      "levering_check": "2027-01-02",
       "rating": 4.1,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 116.99,
       "prev_date": "2026-12-29"
     },
@@ -633,21 +640,22 @@
         "2026-12-29": 89.0,
         "2026-12-30": 89.0,
         "2026-12-31": 99.0,
-        "2027-01-01": 99.0
+        "2027-01-01": 99.0,
+        "2027-01-02": 99.0
       },
       "low_price": 89.0,
       "ph_ean": "0194644255367",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 89.0,
       "prev_date": "2026-12-30",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01",
+      "levering_check": "2027-01-02",
       "rating": 4.3
     },
     {
       "brand": "Ring",
       "name": "Battery Video Doorbell met Chime (2nd Gen)",
-      "price": 96.0,
+      "price": 99.0,
       "score": 8.1,
       "label": null,
       "reviews": "bol-score 4,6 van 5",
@@ -712,20 +720,22 @@
         "2026-12-27": 96.0,
         "2026-12-29": 96.0,
         "2026-12-30": 96.0,
-        "2026-12-31": 96.0
+        "2026-12-31": 96.0,
+        "2027-01-01": 96.0,
+        "2027-01-02": 99.0
       },
       "low_price": 96.0,
       "ph_ean": "0840268997984",
-      "synced": "2027-01-01",
-      "prev_price": 99.0,
-      "prev_date": "2026-12-13",
-      "levering": "",
-      "levering_check": "2027-01-01"
+      "synced": "2027-01-02",
+      "prev_price": 96.0,
+      "prev_date": "2027-01-01",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "EZVIZ",
       "name": "DB2 Pro 5MP met chime",
-      "price": 54.99,
+      "price": 59.99,
       "score": 7.9,
       "label": null,
       "reviews": "bol-score 4,0 van 5",
@@ -792,15 +802,16 @@
         "2026-12-29": 59.99,
         "2026-12-30": 54.99,
         "2026-12-31": 54.99,
-        "2027-01-01": 54.99
+        "2027-01-01": 54.99,
+        "2027-01-02": 59.99
       },
       "low_price": 49.99,
       "ph_ean": "6941545607450",
-      "synced": "2027-01-01",
-      "prev_price": 59.99,
-      "prev_date": "2026-12-29",
+      "synced": "2027-01-02",
+      "prev_price": 54.99,
+      "prev_date": "2027-01-01",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     }
   ],
   "guide": [

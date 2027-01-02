@@ -65,14 +65,15 @@
         "2026-12-29": 109.99,
         "2026-12-30": 107.24,
         "2026-12-31": 107.24,
-        "2027-01-01": 107.24
+        "2027-01-01": 107.24,
+        "2027-01-02": 107.24
       },
       "low_price": 107.24,
       "ph_ean": "5060596028197",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01",
+      "levering_check": "2027-01-02",
       "rating": 4.6,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 109.99,
       "prev_date": "2026-12-29"
     },
@@ -126,14 +127,15 @@
         "2026-12-29": 129.99,
         "2026-12-30": 124.99,
         "2026-12-31": 119.99,
-        "2027-01-01": 119.99
+        "2027-01-01": 119.99,
+        "2027-01-02": 119.99
       },
       "low_price": 111.99,
       "ph_ean": "8720195254744",
       "rating": 4.6,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "levering": "Uiterlijk 8 januari in huis",
-      "levering_check": "2027-01-01",
+      "levering_check": "2027-01-02",
       "prev_price": 124.99,
       "prev_date": "2026-12-30"
     },
@@ -187,14 +189,15 @@
         "2026-12-29": 89.99,
         "2026-12-30": 89.99,
         "2026-12-31": 89.99,
-        "2027-01-01": 89.99
+        "2027-01-01": 89.99,
+        "2027-01-02": 89.99
       },
       "low_price": 87.69,
       "ph_ean": "0788856597720",
       "rating": 4.9,
-      "synced": "2027-01-01",
-      "levering": "Uiterlijk 8 januari in huis",
-      "levering_check": "2027-01-01",
+      "synced": "2027-01-02",
+      "levering": "Uiterlijk 11 januari in huis",
+      "levering_check": "2027-01-02",
       "prev_price": 87.69,
       "prev_date": "2026-12-27"
     },
@@ -248,14 +251,15 @@
         "2026-12-29": 145.0,
         "2026-12-30": 145.0,
         "2026-12-31": 145.0,
-        "2027-01-01": 145.0
+        "2027-01-01": 145.0,
+        "2027-01-02": 145.0
       },
       "low_price": 145.0,
       "ph_ean": "5060409605768",
       "rating": 4.8,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
-      "levering_check": "2027-01-01",
+      "levering_check": "2027-01-02",
       "prev_price": 222.0,
       "prev_date": "2026-12-19"
     },
@@ -309,14 +313,15 @@
         "2026-12-29": 99.99,
         "2026-12-30": 99.99,
         "2026-12-31": 99.99,
-        "2027-01-01": 89.99
+        "2027-01-01": 89.99,
+        "2027-01-02": 89.99
       },
       "low_price": 89.99,
       "ph_ean": "8711658522593",
       "rating": 4.5,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2027-01-01",
+      "levering_check": "2027-01-02",
       "prev_price": 99.99,
       "prev_date": "2026-12-31"
     },
@@ -370,21 +375,22 @@
         "2026-12-29": 139.99,
         "2026-12-30": 129.99,
         "2026-12-31": 129.99,
-        "2027-01-01": 129.99
+        "2027-01-01": 129.99,
+        "2027-01-02": 129.99
       },
       "low_price": 129.99,
       "ph_ean": "8720828027219",
       "rating": 4.6,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01",
+      "levering_check": "2027-01-02",
       "prev_price": 139.99,
       "prev_date": "2026-12-29"
     },
     {
       "brand": "Qlima",
       "name": "D 812 Smart",
-      "price": 188.77,
+      "price": 189.99,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -431,16 +437,17 @@
         "2026-12-29": 184.87,
         "2026-12-30": 185.07,
         "2026-12-31": 178.21,
-        "2027-01-01": 188.77
+        "2027-01-01": 188.77,
+        "2027-01-02": 189.99
       },
       "low_price": 178.21,
       "ph_ean": "8713508793023",
       "rating": 4.3,
-      "synced": "2027-01-01",
-      "prev_price": 178.21,
-      "prev_date": "2026-12-31",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2027-01-01"
+      "synced": "2027-01-02",
+      "prev_price": 188.77,
+      "prev_date": "2027-01-01",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Pro Breeze",
@@ -493,9 +500,9 @@
       "low_price": 180.73,
       "ph_ean": "5060596026124",
       "rating": 4.4,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "levering": "",
-      "levering_check": "2027-01-01",
+      "levering_check": "2027-01-02",
       "prev_price": 180.73,
       "prev_date": "2026-12-16"
     },
@@ -551,9 +558,9 @@
       "low_price": 82.95,
       "ph_ean": "8721325892157",
       "rating": 4.6,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "levering": "",
-      "levering_check": "2027-01-01",
+      "levering_check": "2027-01-02",
       "prev_price": 82.95,
       "prev_date": "2026-12-27"
     },
@@ -607,14 +614,15 @@
         "2026-12-29": 149.99,
         "2026-12-30": 119.99,
         "2026-12-31": 129.99,
-        "2027-01-01": 129.99
+        "2027-01-01": 129.99,
+        "2027-01-02": 129.99
       },
       "low_price": 119.99,
       "ph_ean": "8720892262844",
       "rating": 4.3,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01",
+      "levering_check": "2027-01-02",
       "prev_price": 119.99,
       "prev_date": "2026-12-30"
     }

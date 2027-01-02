@@ -81,14 +81,15 @@
         "2026-12-29": 53.49,
         "2026-12-30": 51.99,
         "2026-12-31": 51.99,
-        "2027-01-01": 51.99
+        "2027-01-01": 51.99,
+        "2027-01-02": 51.99
       },
       "low_price": 51.99,
       "ph_ean": "8720828027936",
       "rating": 3.3,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01",
+      "levering_check": "2027-01-02",
       "prev_price": 53.49,
       "prev_date": "2026-12-29"
     },
@@ -150,21 +151,22 @@
         "2026-12-29": 89.99,
         "2026-12-30": 89.99,
         "2026-12-31": 89.99,
-        "2027-01-01": 89.99
+        "2027-01-01": 89.99,
+        "2027-01-02": 89.99
       },
       "low_price": 87.69,
       "ph_ean": "0788856597720",
       "rating": 4.9,
-      "synced": "2027-01-01",
-      "levering": "Uiterlijk 8 januari in huis",
-      "levering_check": "2027-01-01",
+      "synced": "2027-01-02",
+      "levering": "Uiterlijk 11 januari in huis",
+      "levering_check": "2027-01-02",
       "prev_price": 87.69,
       "prev_date": "2026-12-27"
     },
     {
       "brand": "Komodo",
       "name": "Humi 800 ml",
-      "price": 59.95,
+      "price": 49.95,
       "score": 8.7,
       "label": "Beste prijs-kwaliteit",
       "reviews": "bol-score 4,4 van 5",
@@ -217,14 +219,17 @@
         "2026-12-29": 59.95,
         "2026-12-30": 59.95,
         "2026-12-31": 59.95,
-        "2027-01-01": 59.95
+        "2027-01-01": 59.95,
+        "2027-01-02": 49.95
       },
-      "low_price": 59.95,
+      "low_price": 49.95,
       "ph_ean": "8720892460134",
       "rating": 4.4,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02",
+      "prev_price": 59.95,
+      "prev_date": "2027-01-01"
     },
     {
       "brand": "Trotec",
@@ -282,14 +287,15 @@
         "2026-12-29": 79.99,
         "2026-12-30": 79.99,
         "2026-12-31": 79.99,
-        "2027-01-01": 79.99
+        "2027-01-01": 79.99,
+        "2027-01-02": 79.99
       },
       "low_price": 79.99,
       "ph_ean": "4052138016862",
       "rating": 3.0,
-      "synced": "2027-01-01",
-      "levering": "Uiterlijk 6 januari in huis",
-      "levering_check": "2027-01-01"
+      "synced": "2027-01-02",
+      "levering": "Uiterlijk 7 januari in huis",
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "AtmosPure",
@@ -347,14 +353,15 @@
         "2026-12-29": 49.99,
         "2026-12-30": 42.99,
         "2026-12-31": 44.99,
-        "2027-01-01": 44.99
+        "2027-01-01": 44.99,
+        "2027-01-02": 44.99
       },
       "low_price": 42.99,
       "ph_ean": "8720892262851",
       "rating": 4.3,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01",
+      "levering_check": "2027-01-02",
       "prev_price": 42.99,
       "prev_date": "2026-12-30"
     },
@@ -394,14 +401,15 @@
         "2026-12-29": 44.99,
         "2026-12-30": 44.99,
         "2026-12-31": 44.99,
-        "2027-01-01": 44.99
+        "2027-01-01": 44.99,
+        "2027-01-02": 44.99
       },
       "low_price": 44.99,
       "ph_ean": "8721249760372",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2027-01-01",
+      "levering_check": "2027-01-02",
       "rating": 5.0,
-      "synced": "2027-01-01"
+      "synced": "2027-01-02"
     },
     {
       "brand": "Auronic",
@@ -459,16 +467,17 @@
         "2026-12-29": 44.99,
         "2026-12-30": 41.49,
         "2026-12-31": 39.99,
-        "2027-01-01": 39.99
+        "2027-01-01": 39.99,
+        "2027-01-02": 39.99
       },
       "low_price": 37.99,
       "ph_ean": "8720195254737",
       "rating": 4.1,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 41.49,
       "prev_date": "2026-12-30",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Trotec",
@@ -527,14 +536,15 @@
         "2026-12-29": 34.99,
         "2026-12-30": 34.99,
         "2026-12-31": 34.99,
-        "2027-01-01": 34.99
+        "2027-01-01": 34.99,
+        "2027-01-02": 34.99
       },
       "low_price": 34.99,
       "ph_ean": "4052138016954",
       "rating": 3.7,
-      "synced": "2027-01-01",
-      "levering": "Uiterlijk 6 januari in huis",
-      "levering_check": "2027-01-01"
+      "synced": "2027-01-02",
+      "levering": "Uiterlijk 7 januari in huis",
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Laavir",
@@ -592,16 +602,17 @@
         "2026-12-29": 34.95,
         "2026-12-30": 34.95,
         "2026-12-31": 29.95,
-        "2027-01-01": 29.95
+        "2027-01-01": 29.95,
+        "2027-01-02": 29.95
       },
       "low_price": 29.95,
       "ph_ean": "8721154100584",
       "rating": 4.3,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 34.95,
       "prev_date": "2026-12-30",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Dynter",
@@ -662,11 +673,11 @@
       "low_price": 82.95,
       "ph_ean": "8721325892157",
       "rating": 4.6,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 82.95,
       "prev_date": "2026-12-27",
       "levering": "",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     }
   ],
   "guide": [

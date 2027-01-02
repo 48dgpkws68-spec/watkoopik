@@ -51,7 +51,6 @@
       "url": "https://www.bol.com/nl/nl/p/bosch-kgn49aibt-serie-6-koel-vriescombinatie-rvs/9300000113336084/",
       "image": "https://media.s-bol.com/gmJoRK6mXwz9/q7wBOpR/329x840.jpg",
       "ph": {
-        "2026-11-02": 1129.0,
         "2026-11-03": 1089.0,
         "2026-11-04": 1089.0,
         "2026-11-05": 1089.0,
@@ -108,16 +107,17 @@
         "2026-12-29": 1068.99,
         "2026-12-30": 1042.0,
         "2026-12-31": 1042.0,
-        "2027-01-01": 1042.0
+        "2027-01-01": 1042.0,
+        "2027-01-02": 1042.0
       },
       "low_price": 999.0,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 1068.99,
       "prev_date": "2026-12-29",
       "ph_ean": "4242005291991",
       "rating": 4.5,
       "levering": "Op voorraad. Nu besteld, maandag 4 januari in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Samsung",
@@ -189,15 +189,16 @@
         "2026-12-29": 969.0,
         "2026-12-30": 969.0,
         "2026-12-31": 969.0,
-        "2027-01-01": 969.0
+        "2027-01-01": 969.0,
+        "2027-01-02": 969.0
       },
       "low_price": 929.0,
       "ph_ean": "8806095078250",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 929.0,
       "prev_date": "2026-11-30",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Siemens",
@@ -252,13 +253,14 @@
         "2026-12-29": 878.99,
         "2026-12-30": 878.99,
         "2026-12-31": 878.99,
-        "2027-01-01": 878.99
+        "2027-01-01": 878.99,
+        "2027-01-02": 878.99
       },
       "low_price": 878.99,
       "ph_ean": "4242003945629",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "levering": "Uiterlijk 7 januari in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Liebherr",
@@ -293,7 +295,7 @@
       "bol_title": "Liebherr CNd 5704 Pure - Koel-vriescombinatie - 201,5 cm - No Frost - Langer vers met EasyFresh",
       "url": "https://www.bol.com/nl/nl/p/liebherr-cnd-5704-pure-koel-vriescombinatie-201-5-cm-no-frost-langer-vers-met-easyfresh/9300000184105300/",
       "image": "https://media.s-bol.com/AYRRDkw56mXP/9rOpqoB/294x840.jpg",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "ph": {
         "2026-10-31": 999.0,
         "2026-11-01": 999.0,
@@ -360,7 +362,7 @@
       "ph_ean": "4016803126010",
       "rating": 3.0,
       "levering": "",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "SMEG",
@@ -396,7 +398,7 @@
       "bol_title": "SMEG S9C1741E Inbouw Koelkast met Vriesvak - 286 Liter - 178 cm - Energieklasse E - Wit",
       "url": "https://www.bol.com/nl/nl/p/smeg-s9c1741e-inbouw-koelkast-met-vriesvak-286-liter-178-cm-energieklasse-e-wit/9300000306027459/",
       "image": "https://media.s-bol.com/gzoVZD9Jv8QD/K1VpNGz/387x840.jpg",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "ph": {
         "2026-12-22": 1299.0,
         "2026-12-23": 1299.0,
@@ -407,11 +409,12 @@
         "2026-12-29": 1299.0,
         "2026-12-30": 1299.0,
         "2026-12-31": 1299.0,
-        "2027-01-01": 1299.0
+        "2027-01-01": 1299.0,
+        "2027-01-02": 1299.0
       },
       "ph_ean": "8017709348014",
       "levering": "Op voorraad. Nu besteld, maandag 4 januari in huis",
-      "levering_check": "2027-01-01",
+      "levering_check": "2027-01-02",
       "low_price": 1299.0
     },
     {
@@ -446,9 +449,8 @@
       "bol_title": "Hisense RB440N4ACA, Koelkast met A Energielabel - Koel-vriescombinatie - No Frost - RVS - Multi-Air Flow - Fast Freeze - 35dB (A) -Inverter Compressor - 336 Liter",
       "url": "https://www.bol.com/nl/nl/p/hisense-rb440n4aca-koelkast-met-a-energielabel-koel-vriescombinatie-no-frost-rvs-multi-air-flow-fast-freeze-35db-inverter-compressor-336-liter/9300000162079102/",
       "image": "https://media.s-bol.com/goPp8462D91j/WnBlWGx/301x840.jpg",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "ph": {
-        "2026-11-02": 772.0,
         "2026-11-03": 839.0,
         "2026-11-04": 772.0,
         "2026-11-05": 772.0,
@@ -505,7 +507,8 @@
         "2026-12-29": 839.0,
         "2026-12-30": 839.0,
         "2026-12-31": 839.0,
-        "2027-01-01": 772.0
+        "2027-01-01": 772.0,
+        "2027-01-02": 772.0
       },
       "low_price": 699.0,
       "prev_price": 839.0,
@@ -513,7 +516,7 @@
       "ph_ean": "6921727073983",
       "rating": 4.9,
       "levering": "Op voorraad. Nu besteld, maandag 4 januari in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Samsung",
@@ -547,9 +550,8 @@
       "bol_title": "Samsung RS68A8840B1 -  Amerikaanse Koelkast - Strak design - Zwart - Ijsmaker - Waterdispenser - Zuinig - 634L - NofFrost",
       "url": "https://www.bol.com/nl/nl/p/samsung-rs68a8840b1-amerikaanse-koelkast-strak-design-zwart-ijsmaker-waterdispenser-zuinig-634l-noffrost/9300000030513482/",
       "image": "https://media.s-bol.com/zBERQrYqDPGZ/31KP7ZQ/429x840.jpg",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "ph": {
-        "2026-11-02": 1349.0,
         "2026-11-03": 1349.0,
         "2026-11-04": 1349.0,
         "2026-11-05": 1349.0,
@@ -606,13 +608,14 @@
         "2026-12-29": 1349.0,
         "2026-12-30": 1349.0,
         "2026-12-31": 1349.0,
-        "2027-01-01": 1349.0
+        "2027-01-01": 1349.0,
+        "2027-01-02": 1349.0
       },
       "low_price": 1349.0,
       "ph_ean": "8806090805608",
       "rating": 3.0,
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Bosch",
@@ -647,9 +650,8 @@
       "bol_title": "Bosch KFN96VPEA - Serie 4 - Amerikaanse koelkast - 4 French Door - Extra breed - RVS - VitaFresh XXL - Total No Frost",
       "url": "https://www.bol.com/nl/nl/p/bosch-kfn96vpea-serie-4-amerikaanse-koelkast-rvs/9300000048670994/",
       "image": "https://media.s-bol.com/7B5332qwJ81y/G6Qr877/550x810.jpg",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "ph": {
-        "2026-11-02": 1563.21,
         "2026-11-03": 1545.0,
         "2026-11-04": 1545.0,
         "2026-11-05": 1545.0,
@@ -706,7 +708,8 @@
         "2026-12-29": 1529.0,
         "2026-12-30": 1529.0,
         "2026-12-31": 1529.0,
-        "2027-01-01": 1529.0
+        "2027-01-01": 1529.0,
+        "2027-01-02": 1529.0
       },
       "low_price": 1529.0,
       "prev_price": 1545.0,
@@ -714,7 +717,7 @@
       "ph_ean": "4242005264568",
       "rating": 5.0,
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Bosch",
@@ -748,9 +751,8 @@
       "bol_title": "Bosch KTL15NWEB - Serie 2 - Tafelmodel koelkast - superKoelen - Multi Box - Wit - Energielabel E",
       "url": "https://www.bol.com/nl/nl/p/bosch-ktl15nweb-serie-2-tafelmodel-koelkast/9300000169856430/",
       "image": "https://media.s-bol.com/yv66j7y6329W/ADmGR6z/550x705.jpg",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "ph": {
-        "2026-11-02": 371.0,
         "2026-11-03": 371.0,
         "2026-11-04": 370.0,
         "2026-11-05": 370.0,
@@ -807,15 +809,16 @@
         "2026-12-29": 409.0,
         "2026-12-30": 409.0,
         "2026-12-31": 409.0,
-        "2027-01-01": 409.0
+        "2027-01-01": 409.0,
+        "2027-01-02": 409.0
       },
       "low_price": 362.0,
       "prev_price": 362.0,
       "prev_date": "2026-12-24",
       "ph_ean": "4242005424795",
       "rating": 4.3,
-      "levering": "Uiterlijk 7 januari in huis",
-      "levering_check": "2027-01-01"
+      "levering": "Uiterlijk 6 januari in huis",
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Smeg",
@@ -850,9 +853,8 @@
       "bol_title": "SMEG FC18EN4AX - Koel-vriescombinatie - 324 Liter - RVS - No Frost - Energieklasse E - Vrijstaand",
       "url": "https://www.bol.com/nl/nl/p/smeg-fc18en4ax-koel-vriescombinatie-vrijstaand-324-l-e-roestvrijstaal/9300000022142904/",
       "image": "https://media.s-bol.com/mzx3zrxVpPyR/Bg0R7EX/320x840.jpg",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "ph": {
-        "2026-11-02": 919.0,
         "2026-11-03": 919.0,
         "2026-11-04": 919.0,
         "2026-11-05": 929.0,
@@ -909,14 +911,15 @@
         "2026-12-29": 929.0,
         "2026-12-30": 929.0,
         "2026-12-31": 929.0,
-        "2027-01-01": 929.0
+        "2027-01-01": 929.0,
+        "2027-01-02": 929.0
       },
       "low_price": 879.0,
       "prev_price": 879.0,
       "prev_date": "2026-12-01",
       "ph_ean": "8017709295752",
       "levering": "Op voorraad. Nu besteld, maandag 4 januari in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     }
   ],
   "guide": [

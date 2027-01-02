@@ -88,16 +88,17 @@
         "2026-12-29": 148.0,
         "2026-12-30": 148.0,
         "2026-12-31": 148.0,
-        "2027-01-01": 131.88
+        "2027-01-01": 131.88,
+        "2027-01-02": 131.88
       },
       "low_price": 131.88,
       "ph_ean": "8004399850798",
       "rating": 4.3,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 148.0,
       "prev_date": "2026-12-31",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Auronic",
@@ -156,16 +157,17 @@
         "2026-12-29": 144.99,
         "2026-12-30": 97.49,
         "2026-12-31": 97.49,
-        "2027-01-01": 97.49
+        "2027-01-01": 97.49,
+        "2027-01-02": 97.49
       },
       "low_price": 97.49,
       "ph_ean": "8721055567417",
       "rating": 4.4,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 144.99,
       "prev_date": "2026-12-29",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Heinner",
@@ -224,21 +226,22 @@
         "2026-12-29": 69.99,
         "2026-12-30": 69.99,
         "2026-12-31": 69.99,
-        "2027-01-01": 69.99
+        "2027-01-01": 69.99,
+        "2027-01-02": 69.99
       },
       "low_price": 69.99,
       "ph_ean": "5949494030368",
       "rating": 4.5,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 79.99,
       "prev_date": "2026-12-22",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Duux",
       "name": "Edge Oil 1500 W",
-      "price": 205.86,
+      "price": 212.0,
       "score": 9.1,
       "label": "Beste premium",
       "reviews": "bol-score 4,2 van 5",
@@ -293,16 +296,17 @@
         "2026-12-29": 199.0,
         "2026-12-30": 199.0,
         "2026-12-31": 199.0,
-        "2027-01-01": 205.86
+        "2027-01-01": 205.86,
+        "2027-01-02": 212.0
       },
       "low_price": 199.0,
       "ph_ean": "8716164989038",
       "rating": 4.2,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
-      "levering_check": "2027-01-01",
-      "prev_price": 199.0,
-      "prev_date": "2026-12-31"
+      "levering_check": "2027-01-02",
+      "prev_price": 205.86,
+      "prev_date": "2027-01-01"
     },
     {
       "brand": "Auronic",
@@ -361,16 +365,17 @@
         "2026-12-29": 114.99,
         "2026-12-30": 99.99,
         "2026-12-31": 99.99,
-        "2027-01-01": 99.99
+        "2027-01-01": 99.99,
+        "2027-01-02": 99.99
       },
       "low_price": 99.99,
       "ph_ean": "8718001003334",
       "rating": 4.4,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 114.99,
       "prev_date": "2026-12-29",
       "levering": "Uiterlijk 8 januari in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Erikssøn",
@@ -429,16 +434,17 @@
         "2026-12-29": 79.99,
         "2026-12-30": 74.99,
         "2026-12-31": 74.99,
-        "2027-01-01": 74.99
+        "2027-01-01": 74.99,
+        "2027-01-02": 74.99
       },
       "low_price": 74.99,
       "ph_ean": "8721325170804",
       "rating": 4.4,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 79.99,
       "prev_date": "2026-12-29",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Kumtel",
@@ -490,14 +496,15 @@
         "2026-12-29": 71.89,
         "2026-12-30": 71.89,
         "2026-12-31": 71.89,
-        "2027-01-01": 71.8
+        "2027-01-01": 71.8,
+        "2027-01-02": 71.8
       },
       "low_price": 71.8,
       "ph_ean": "8694740507107",
       "rating": 4.5,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
-      "levering_check": "2027-01-01",
+      "levering_check": "2027-01-02",
       "prev_price": 71.89,
       "prev_date": "2026-12-31"
     },
@@ -558,14 +565,15 @@
         "2026-12-29": 89.0,
         "2026-12-30": 89.0,
         "2026-12-31": 89.0,
-        "2027-01-01": 89.0
+        "2027-01-01": 89.0,
+        "2027-01-02": 89.0
       },
       "low_price": 89.0,
       "ph_ean": "4903462803300",
       "rating": 4.3,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Brandson",
@@ -620,13 +628,14 @@
         "2026-12-29": 108.95,
         "2026-12-30": 108.95,
         "2026-12-31": 108.95,
-        "2027-01-01": 108.95
+        "2027-01-01": 108.95,
+        "2027-01-02": 108.95
       },
       "low_price": 108.95,
       "ph_ean": "4062861892534",
-      "synced": "2027-01-01",
-      "levering": "Uiterlijk 6 januari in huis",
-      "levering_check": "2027-01-01"
+      "synced": "2027-01-02",
+      "levering": "Uiterlijk 7 januari in huis",
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Auronic",
@@ -685,16 +694,17 @@
         "2026-12-29": 64.99,
         "2026-12-30": 58.49,
         "2026-12-31": 58.49,
-        "2027-01-01": 58.49
+        "2027-01-01": 58.49,
+        "2027-01-02": 58.49
       },
       "low_price": 54.99,
       "ph_ean": "8720195258599",
       "rating": 4.4,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 64.99,
       "prev_date": "2026-12-29",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     }
   ],
   "guide": [

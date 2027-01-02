@@ -88,16 +88,17 @@
         "2026-12-29": 29.99,
         "2026-12-30": 29.99,
         "2026-12-31": 28.99,
-        "2027-01-01": 27.99
+        "2027-01-01": 27.99,
+        "2027-01-02": 27.99
       },
       "low_price": 27.99,
       "ph_ean": "0756770889153",
       "rating": 4.4,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 28.99,
       "prev_date": "2026-12-31",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Black Box Trees",
@@ -152,14 +153,15 @@
         "2026-12-29": 18.99,
         "2026-12-30": 18.99,
         "2026-12-31": 17.99,
-        "2027-01-01": 17.99
+        "2027-01-01": 17.99,
+        "2027-01-02": 17.99
       },
       "low_price": 17.99,
       "ph_ean": "8718861279337",
       "rating": 4.1,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01",
+      "levering_check": "2027-01-02",
       "prev_price": 18.99,
       "prev_date": "2026-12-30"
     },
@@ -225,11 +227,11 @@
       "low_price": 34.99,
       "ph_ean": "8720629443300",
       "rating": 4.2,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 42.45,
       "prev_date": "2026-12-30",
-      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering": "",
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Black Box Trees",
@@ -288,21 +290,22 @@
         "2026-12-29": 30.99,
         "2026-12-30": 30.99,
         "2026-12-31": 30.99,
-        "2027-01-01": 30.99
+        "2027-01-01": 30.99,
+        "2027-01-02": 30.99
       },
       "low_price": 30.99,
       "ph_ean": "8718861279375",
       "rating": 4.0,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 32.99,
       "prev_date": "2026-12-27",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "vidaXL",
       "name": "Pop-up kunstkerstboom 120 cm met sneeuw en 50 LED",
-      "price": 33.99,
+      "price": 34.28,
       "score": 8.7,
       "label": null,
       "reviews": "bol-score 4,7 van 5",
@@ -356,16 +359,17 @@
         "2026-12-29": 33.99,
         "2026-12-30": 33.99,
         "2026-12-31": 33.99,
-        "2027-01-01": 33.99
+        "2027-01-01": 33.99,
+        "2027-01-02": 34.28
       },
       "low_price": 32.79,
       "ph_ean": "8720845472481",
       "rating": 4.7,
-      "synced": "2027-01-01",
-      "prev_price": 34.28,
-      "prev_date": "2026-12-26",
+      "synced": "2027-01-02",
+      "prev_price": 33.99,
+      "prev_date": "2027-01-01",
       "levering": "Uiterlijk 8 januari in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "COSTWAY",
@@ -424,15 +428,16 @@
         "2026-12-29": 49.99,
         "2026-12-30": 49.99,
         "2026-12-31": 49.99,
-        "2027-01-01": 49.99
+        "2027-01-01": 49.99,
+        "2027-01-02": 49.99
       },
       "low_price": 48.74,
       "ph_ean": "0602226066237",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 48.74,
       "prev_date": "2026-12-26",
-      "levering": "Uiterlijk 13 januari in huis",
-      "levering_check": "2027-01-01"
+      "levering": "Uiterlijk 14 januari in huis",
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "vidaXL",
@@ -491,15 +496,16 @@
         "2026-12-29": 44.93,
         "2026-12-30": 44.93,
         "2026-12-31": 44.93,
-        "2027-01-01": 44.93
+        "2027-01-01": 44.93,
+        "2027-01-02": 44.93
       },
       "low_price": 44.93,
       "ph_ean": "8721567938507",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 44.99,
       "prev_date": "2026-12-27",
       "levering": "Uiterlijk 8 januari in huis",
-      "levering_check": "2027-01-01",
+      "levering_check": "2027-01-02",
       "rating": 5.0
     },
     {
@@ -559,15 +565,16 @@
         "2026-12-29": 42.99,
         "2026-12-30": 42.99,
         "2026-12-31": 42.99,
-        "2027-01-01": 42.99
+        "2027-01-01": 42.99,
+        "2027-01-02": 42.99
       },
       "low_price": 41.92,
       "ph_ean": "0672669081173",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 41.92,
       "prev_date": "2026-12-26",
-      "levering": "Uiterlijk 13 januari in huis",
-      "levering_check": "2027-01-01"
+      "levering": "Uiterlijk 14 januari in huis",
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "NAIZY",
@@ -626,14 +633,15 @@
         "2026-12-29": 37.99,
         "2026-12-30": 37.99,
         "2026-12-31": 37.99,
-        "2027-01-01": 37.99
+        "2027-01-01": 37.99,
+        "2027-01-02": 37.99
       },
       "low_price": 37.99,
       "ph_ean": "0751203549833",
       "rating": 3.6,
-      "synced": "2027-01-01",
-      "levering": "Uiterlijk 8 januari in huis",
-      "levering_check": "2027-01-01"
+      "synced": "2027-01-02",
+      "levering": "Uiterlijk 11 januari in huis",
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Black Box Trees",
@@ -692,16 +700,17 @@
         "2026-12-29": 24.95,
         "2026-12-30": 24.95,
         "2026-12-31": 23.95,
-        "2027-01-01": 24.95
+        "2027-01-01": 24.95,
+        "2027-01-02": 24.95
       },
       "low_price": 23.95,
       "ph_ean": "8720967812356",
       "rating": 3.7,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 23.95,
       "prev_date": "2026-12-31",
       "levering": "Uiterlijk 7 januari in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     }
   ],
   "guide": [

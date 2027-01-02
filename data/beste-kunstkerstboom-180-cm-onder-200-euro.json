@@ -82,9 +82,9 @@
       },
       "low_price": 110.99,
       "ph_ean": "0756770520339",
-      "levering": "Uiterlijk 11 januari in huis",
-      "levering_check": "2027-01-01",
-      "synced": "2027-01-01",
+      "levering": "",
+      "levering_check": "2027-01-02",
+      "synced": "2027-01-02",
       "rating": 4.8,
       "prev_price": 118.99,
       "prev_date": "2026-12-31"
@@ -137,13 +137,14 @@
         "2026-12-29": 169.95,
         "2026-12-30": 169.95,
         "2026-12-31": 169.95,
-        "2027-01-01": 169.95
+        "2027-01-01": 169.95,
+        "2027-01-02": 169.95
       },
       "low_price": 169.95,
       "ph_ean": "8720929477647",
       "levering": "Uiterlijk 7 januari in huis",
-      "levering_check": "2027-01-01",
-      "synced": "2027-01-01",
+      "levering_check": "2027-01-02",
+      "synced": "2027-01-02",
       "rating": 4.9
     },
     {
@@ -197,14 +198,15 @@
         "2026-12-29": 89.0,
         "2026-12-30": 89.0,
         "2026-12-31": 89.0,
-        "2027-01-01": 89.0
+        "2027-01-01": 89.0,
+        "2027-01-02": 89.0
       },
       "low_price": 89.0,
       "ph_ean": "8717931854375",
       "rating": 4.5,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Excellent Trees",
@@ -256,8 +258,8 @@
       "low_price": 179.0,
       "ph_ean": "8719323084391",
       "levering": "",
-      "levering_check": "2027-01-01",
-      "synced": "2027-01-01",
+      "levering_check": "2027-01-02",
+      "synced": "2027-01-02",
       "rating": 4.3,
       "prev_price": 179.0,
       "prev_date": "2026-12-30"
@@ -311,13 +313,14 @@
         "2026-12-29": 88.95,
         "2026-12-30": 88.95,
         "2026-12-31": 88.95,
-        "2027-01-01": 88.95
+        "2027-01-01": 88.95,
+        "2027-01-02": 88.95
       },
       "low_price": 88.95,
       "ph_ean": "8721569480417",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2027-01-01",
-      "synced": "2027-01-01",
+      "levering_check": "2027-01-02",
+      "synced": "2027-01-02",
       "rating": 4.2
     },
     {
@@ -369,13 +372,14 @@
         "2026-12-29": 97.0,
         "2026-12-30": 97.0,
         "2026-12-31": 97.0,
-        "2027-01-01": 97.0
+        "2027-01-01": 97.0,
+        "2027-01-02": 97.0
       },
       "low_price": 97.0,
       "ph_ean": "8717591881742",
       "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
-      "levering_check": "2027-01-01",
-      "synced": "2027-01-01",
+      "levering_check": "2027-01-02",
+      "synced": "2027-01-02",
       "rating": 4.5,
       "prev_price": 109.0,
       "prev_date": "2026-12-16"
@@ -428,13 +432,14 @@
         "2026-12-29": 128.99,
         "2026-12-30": 135.99,
         "2026-12-31": 135.99,
-        "2027-01-01": 135.99
+        "2027-01-01": 135.99,
+        "2027-01-02": 135.99
       },
       "low_price": 82.95,
       "ph_ean": "8712799685918",
       "levering": "Uiterlijk 11 januari in huis",
-      "levering_check": "2027-01-01",
-      "synced": "2027-01-01",
+      "levering_check": "2027-01-02",
+      "synced": "2027-01-02",
       "rating": 4.3,
       "prev_price": 128.99,
       "prev_date": "2026-12-29"
@@ -488,13 +493,14 @@
         "2026-12-29": 106.62,
         "2026-12-30": 106.62,
         "2026-12-31": 106.62,
-        "2027-01-01": 106.62
+        "2027-01-01": 106.62,
+        "2027-01-02": 106.62
       },
       "low_price": 102.99,
       "ph_ean": "8719152783106",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2027-01-01",
-      "synced": "2027-01-01",
+      "levering_check": "2027-01-02",
+      "synced": "2027-01-02",
       "rating": 4.1,
       "prev_price": 102.99,
       "prev_date": "2026-12-26"
@@ -550,16 +556,17 @@
         "2026-12-29": 70.8,
         "2026-12-30": 74.63,
         "2026-12-31": 57.5,
-        "2027-01-01": 57.5
+        "2027-01-01": 57.5,
+        "2027-01-02": 57.5
       },
       "low_price": 49.99,
       "ph_ean": "8720194653227",
       "rating": 5.0,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 74.63,
       "prev_date": "2026-12-30",
       "levering": "Uiterlijk 11 januari in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Springos",
@@ -610,14 +617,15 @@
         "2026-12-29": 29.95,
         "2026-12-30": 29.95,
         "2026-12-31": 29.95,
-        "2027-01-01": 64.95
+        "2027-01-01": 64.95,
+        "2027-01-02": 64.95
       },
       "low_price": 29.95,
       "ph_ean": "5907719441733",
       "rating": 4.6,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2027-01-01",
+      "levering_check": "2027-01-02",
       "prev_price": 29.95,
       "prev_date": "2026-12-31"
     }

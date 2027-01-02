@@ -80,16 +80,17 @@
         "2026-12-29": 99.99,
         "2026-12-30": 109.99,
         "2026-12-31": 96.9,
-        "2027-01-01": 107.0
+        "2027-01-01": 107.0,
+        "2027-01-02": 107.0
       },
       "low_price": 87.95,
       "ph_ean": "6932554452667",
       "rating": 4.1,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 96.9,
       "prev_date": "2026-12-31",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Amazfit",
@@ -149,21 +150,22 @@
         "2026-12-29": 94.95,
         "2026-12-30": 94.95,
         "2026-12-31": 94.95,
-        "2027-01-01": 94.95
+        "2027-01-01": 94.95,
+        "2027-01-02": 94.95
       },
       "low_price": 93.99,
       "ph_ean": "6978099570077",
       "rating": 5.0,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 99.95,
       "prev_date": "2026-12-16",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "REDMI",
       "name": "Watch 6 Active",
-      "price": 44.99,
+      "price": 47.95,
       "ean": "6932554406103",
       "score": 9.0,
       "label": "Beste prijs-kwaliteit",
@@ -218,16 +220,17 @@
         "2026-12-29": 44.99,
         "2026-12-30": 44.99,
         "2026-12-31": 47.95,
-        "2027-01-01": 44.99
+        "2027-01-01": 44.99,
+        "2027-01-02": 47.95
       },
       "low_price": 44.99,
       "ph_ean": "6932554406103",
       "rating": 5.0,
-      "synced": "2027-01-01",
-      "levering": "Uiterlijk 8 januari in huis",
-      "levering_check": "2027-01-01",
-      "prev_price": 47.95,
-      "prev_date": "2026-12-31"
+      "synced": "2027-01-02",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
+      "levering_check": "2027-01-02",
+      "prev_price": 44.99,
+      "prev_date": "2027-01-01"
     },
     {
       "brand": "Redmi",
@@ -287,16 +290,17 @@
         "2026-12-29": 89.99,
         "2026-12-30": 89.99,
         "2026-12-31": 89.99,
-        "2027-01-01": 89.99
+        "2027-01-01": 89.99,
+        "2027-01-02": 89.99
       },
       "low_price": 69.99,
       "ph_ean": "6941812725115",
       "rating": 4.8,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 79.99,
       "prev_date": "2026-12-26",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Xiaomi",
@@ -355,16 +359,17 @@
         "2026-12-29": 73.99,
         "2026-12-30": 73.99,
         "2026-12-31": 69.96,
-        "2027-01-01": 69.96
+        "2027-01-01": 69.96,
+        "2027-01-02": 69.96
       },
       "low_price": 69.96,
       "ph_ean": "6932554487522",
       "rating": 4.9,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 73.99,
       "prev_date": "2026-12-30",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Amazfit",
@@ -423,16 +428,17 @@
         "2026-12-29": 95.0,
         "2026-12-30": 89.0,
         "2026-12-31": 89.0,
-        "2027-01-01": 89.0
+        "2027-01-01": 89.0,
+        "2027-01-02": 89.0
       },
       "low_price": 85.0,
       "ph_ean": "6972596106708",
       "rating": 4.7,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 95.0,
       "prev_date": "2026-12-29",
       "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "REDMI",
@@ -484,13 +490,14 @@
         "2026-12-29": 69.99,
         "2026-12-30": 69.99,
         "2026-12-31": 69.99,
-        "2027-01-01": 69.99
+        "2027-01-01": 69.99,
+        "2027-01-02": 69.99
       },
       "low_price": 69.99,
       "ph_ean": "6932554406004",
-      "synced": "2027-01-01",
-      "levering": "Uiterlijk 8 januari in huis",
-      "levering_check": "2027-01-01"
+      "synced": "2027-01-02",
+      "levering": "Uiterlijk 11 januari in huis",
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "HUAWEI",
@@ -539,14 +546,15 @@
         "2026-12-29": 54.99,
         "2026-12-30": 54.99,
         "2026-12-31": 54.99,
-        "2027-01-01": 54.99
+        "2027-01-01": 54.99,
+        "2027-01-02": 54.99
       },
       "low_price": 54.99,
       "ph_ean": "6942103182563",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01",
+      "levering_check": "2027-01-02",
       "rating": 4.7,
-      "synced": "2027-01-01"
+      "synced": "2027-01-02"
     },
     {
       "brand": "HUAWEI",
@@ -605,16 +613,17 @@
         "2026-12-29": 97.09,
         "2026-12-30": 97.19,
         "2026-12-31": 97.19,
-        "2027-01-01": 97.19
+        "2027-01-01": 97.19,
+        "2027-01-02": 97.19
       },
       "low_price": 58.09,
       "ph_ean": "6941487294800",
       "rating": 4.1,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 97.09,
       "prev_date": "2026-12-29",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Samsung",
@@ -673,14 +682,15 @@
         "2026-12-29": 50.99,
         "2026-12-30": 50.99,
         "2026-12-31": 49.0,
-        "2027-01-01": 60.99
+        "2027-01-01": 60.99,
+        "2027-01-02": 60.99
       },
       "low_price": 49.0,
       "ph_ean": "8806095362175",
       "rating": 4.3,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01",
+      "levering_check": "2027-01-02",
       "prev_price": 49.0,
       "prev_date": "2026-12-31"
     }

@@ -94,14 +94,15 @@
         "2026-12-29": 59.95,
         "2026-12-30": 59.95,
         "2026-12-31": 59.95,
-        "2027-01-01": 79.95
+        "2027-01-01": 79.95,
+        "2027-01-02": 79.95
       },
       "low_price": 59.95,
       "ph_ean": "8720892714602",
       "rating": 5.0,
-      "synced": "2027-01-01",
-      "levering": "6 dagen",
-      "levering_check": "2027-01-01",
+      "synced": "2027-01-02",
+      "levering": "Op voorraad. Voor 23:59 uur besteld, donderdag in huis",
+      "levering_check": "2027-01-02",
       "prev_price": 59.95,
       "prev_date": "2026-12-31"
     },
@@ -165,14 +166,15 @@
         "2026-12-29": 229.0,
         "2026-12-30": 229.0,
         "2026-12-31": 229.0,
-        "2027-01-01": 229.0
+        "2027-01-01": 229.0,
+        "2027-01-02": 229.0
       },
       "low_price": 229.0,
       "ph_ean": "5714714469880",
       "rating": 5.0,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Jaraleesa",
@@ -233,16 +235,17 @@
         "2026-12-29": 49.95,
         "2026-12-30": 49.95,
         "2026-12-31": 48.7,
-        "2027-01-01": 48.7
+        "2027-01-01": 48.7,
+        "2027-01-02": 48.7
       },
       "low_price": 48.7,
       "ph_ean": "8721398991009",
       "rating": 4.9,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 49.95,
       "prev_date": "2026-12-30",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "BellyCloud",
@@ -296,9 +299,9 @@
       "low_price": 29.95,
       "ph_ean": "8718889109777",
       "rating": 4.0,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "levering": "",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Emma",
@@ -356,9 +359,9 @@
       "low_price": 68.99,
       "ph_ean": "4260568040016",
       "rating": 3.9,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "levering": "",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Cloudpillo",
@@ -419,19 +422,20 @@
         "2026-12-29": 89.0,
         "2026-12-30": 89.0,
         "2026-12-31": 89.0,
-        "2027-01-01": 89.0
+        "2027-01-01": 89.0,
+        "2027-01-02": 89.0
       },
       "low_price": 89.0,
       "ph_ean": "8720299281707",
       "rating": 4.4,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Ella",
       "name": "Hoofdkussen 50x70 cm Afstelbaar Traagschuim",
-      "price": 37.99,
+      "price": 32.99,
       "score": 8.5,
       "label": null,
       "reviews": "bol-score 4,5 van 5",
@@ -487,16 +491,17 @@
         "2026-12-29": 37.99,
         "2026-12-30": 37.99,
         "2026-12-31": 37.99,
-        "2027-01-01": 37.99
+        "2027-01-01": 37.99,
+        "2027-01-02": 32.99
       },
       "low_price": 29.99,
       "ph_ean": "8720618853202",
       "rating": 4.5,
-      "synced": "2027-01-01",
-      "prev_price": 29.99,
-      "prev_date": "2026-12-16",
+      "synced": "2027-01-02",
+      "prev_price": 37.99,
+      "prev_date": "2027-01-01",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "TEMPUR",
@@ -557,14 +562,15 @@
         "2026-12-29": 79.0,
         "2026-12-30": 79.0,
         "2026-12-31": 79.0,
-        "2027-01-01": 79.0
+        "2027-01-01": 79.0,
+        "2027-01-02": 79.0
       },
       "low_price": 79.0,
       "ph_ean": "5714714543269",
       "rating": 4.5,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Mahoton",
@@ -625,13 +631,14 @@
         "2026-12-29": 69.0,
         "2026-12-30": 69.0,
         "2026-12-31": 69.0,
-        "2027-01-01": 69.0
+        "2027-01-01": 69.0,
+        "2027-01-02": 69.0
       },
       "low_price": 69.0,
       "ph_ean": "8720876330545",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "levering": "Uiterlijk 14 januari in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "sleepling",
@@ -693,16 +700,17 @@
         "2026-12-29": 19.99,
         "2026-12-30": 19.99,
         "2026-12-31": 19.99,
-        "2027-01-01": 19.99
+        "2027-01-01": 19.99,
+        "2027-01-02": 19.99
       },
       "low_price": 15.51,
       "ph_ean": "4251342714759",
       "rating": 3.0,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 15.51,
       "prev_date": "2026-12-16",
       "levering": "1 - 2 weken",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     }
   ],
   "guide": [

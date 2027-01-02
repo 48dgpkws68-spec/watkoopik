@@ -112,16 +112,17 @@
         "2026-12-29": 19.0,
         "2026-12-30": 19.0,
         "2026-12-31": 19.0,
-        "2027-01-01": 19.0
+        "2027-01-01": 19.0,
+        "2027-01-02": 19.0
       },
       "low_price": 18.04,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "ph_ean": "4060539123942",
       "prev_price": 18.19,
       "prev_date": "2026-12-03",
       "rating": 4.7,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Asmodee",
@@ -207,16 +208,17 @@
         "2026-12-29": 13.45,
         "2026-12-30": 13.45,
         "2026-12-31": 13.45,
-        "2027-01-01": 12.99
+        "2027-01-01": 12.99,
+        "2027-01-02": 12.99
       },
       "low_price": 12.69,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 13.45,
       "prev_date": "2026-12-31",
       "ph_ean": "3558380043874",
       "rating": 4.8,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Jumbo",
@@ -302,16 +304,17 @@
         "2026-12-29": 18.99,
         "2026-12-30": 18.99,
         "2026-12-31": 18.99,
-        "2027-01-01": 18.99
+        "2027-01-01": 18.99,
+        "2027-01-02": 18.99
       },
       "low_price": 16.09,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "ph_ean": "8710126130070",
       "rating": 4.8,
       "prev_price": 25.0,
       "prev_date": "2026-12-27",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Emsa",
@@ -364,14 +367,15 @@
         "2026-12-29": 21.37,
         "2026-12-30": 21.37,
         "2026-12-31": 21.37,
-        "2027-01-01": 21.37
+        "2027-01-01": 21.37,
+        "2027-01-02": 21.37
       },
       "low_price": 21.37,
       "ph_ean": "4009049351674",
       "rating": 4.5,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "levering": "Uiterlijk 11 januari in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "LEGO",
@@ -457,16 +461,17 @@
         "2026-12-29": 16.21,
         "2026-12-30": 16.21,
         "2026-12-31": 16.21,
-        "2027-01-01": 19.99
+        "2027-01-01": 19.99,
+        "2027-01-02": 19.99
       },
       "low_price": 13.99,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 16.21,
       "prev_date": "2026-12-31",
       "ph_ean": "5702018054734",
       "rating": 4.8,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Komfortec",
@@ -541,13 +546,13 @@
         "2026-12-16": 21.99
       },
       "low_price": 19.83,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "ph_ean": "4255684900252",
       "rating": 4.7,
       "prev_price": 19.83,
       "prev_date": "2026-12-06",
       "levering": "",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Yankee Candle",
@@ -556,7 +561,7 @@
       "score": 8.6,
       "label": null,
       "ean": "5038581167510",
-      "reviews": "bol-score 4,4 van 5",
+      "reviews": "bol-score 4,3 van 5",
       "oneliner": "Geurkaars met de geur van vers gebakken kerstkoekjes.",
       "specs": {
         "Voor wie": "Liefhebbers van sfeer thuis",
@@ -627,13 +632,13 @@
         "2026-12-22": 16.0
       },
       "low_price": 14.9,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "ph_ean": "5038581167510",
-      "rating": 4.4,
+      "rating": 4.3,
       "prev_price": 14.9,
       "prev_date": "2026-11-22",
       "levering": "",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Qomfor",
@@ -708,14 +713,15 @@
         "2026-12-29": 18.0,
         "2026-12-30": 16.5,
         "2026-12-31": 16.5,
-        "2027-01-01": 18.0
+        "2027-01-01": 18.0,
+        "2027-01-02": 18.0
       },
       "low_price": 16.5,
       "ph_ean": "8720165757718",
       "rating": 4.6,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2027-01-01",
+      "levering_check": "2027-01-02",
       "prev_price": 16.5,
       "prev_date": "2026-12-31"
     },
@@ -795,16 +801,17 @@
         "2026-12-29": 15.0,
         "2026-12-30": 15.0,
         "2026-12-31": 15.0,
-        "2027-01-01": 22.46
+        "2027-01-01": 22.46,
+        "2027-01-02": 22.46
       },
       "low_price": 15.0,
       "ph_ean": "8719134189643",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "rating": 4.1,
       "prev_price": 15.0,
       "prev_date": "2026-12-31",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Happy Socks",
@@ -857,14 +864,15 @@
         "2026-12-29": 28.0,
         "2026-12-30": 24.5,
         "2026-12-31": 24.5,
-        "2027-01-01": 24.5
+        "2027-01-01": 24.5,
+        "2027-01-02": 24.5
       },
       "low_price": 22.95,
       "ph_ean": "7333102254013",
       "rating": 4.4,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "levering": "Uiterlijk 7 januari in huis",
-      "levering_check": "2027-01-01",
+      "levering_check": "2027-01-02",
       "prev_price": 28.0,
       "prev_date": "2026-12-29"
     }

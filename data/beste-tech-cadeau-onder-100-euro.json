@@ -58,14 +58,15 @@
         "2026-12-29": 79.5,
         "2026-12-30": 79.5,
         "2026-12-31": 71.95,
-        "2027-01-01": 71.95
+        "2027-01-01": 71.95,
+        "2027-01-02": 71.95
       },
       "low_price": 71.95,
       "ph_ean": "1200130024887",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01",
+      "levering_check": "2027-01-02",
       "rating": 4.8,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 79.5,
       "prev_date": "2026-12-30"
     },
@@ -119,14 +120,15 @@
         "2026-12-29": 59.99,
         "2026-12-30": 64.79,
         "2026-12-31": 64.69,
-        "2027-01-01": 69.99
+        "2027-01-01": 69.99,
+        "2027-01-02": 69.99
       },
       "low_price": 48.99,
       "ph_ean": "0194644320881",
       "rating": 4.5,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01",
+      "levering_check": "2027-01-02",
       "prev_price": 64.69,
       "prev_date": "2026-12-31"
     },
@@ -160,7 +162,6 @@
       "url": "https://www.bol.com/nl/nl/p/apple-airtag-2e-generatie-1-stuk/9300000259692759/",
       "image": "https://media.s-bol.com/3WOL9o5EEzY4/nxZpX3p/550x550.jpg",
       "ph": {
-        "2026-11-02": 31.99,
         "2026-11-03": 31.99,
         "2026-11-04": 31.99,
         "2026-11-05": 31.99,
@@ -217,17 +218,18 @@
         "2026-12-29": 31.49,
         "2026-12-30": 31.99,
         "2026-12-31": 31.49,
-        "2027-01-01": 30.49
+        "2027-01-01": 30.49,
+        "2027-01-02": 30.49
       },
       "low_price": 28.79,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "reviews": "bol-score 4,6 van 5",
       "ph_ean": "0195950667363",
       "rating": 4.6,
       "prev_price": 31.49,
       "prev_date": "2026-12-31",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Philips Hue",
@@ -259,7 +261,6 @@
       "url": "https://www.bol.com/nl/nl/p/philips-hue-play-lichtbalk-tafellamp-basis-white-and-color-ambiance-geintegreerd-led-zwart-42w/9200000097879064/",
       "image": "https://media.s-bol.com/BRLRRAKoW1G2/nr5pXx4/550x402.jpg",
       "ph": {
-        "2026-11-02": 74.99,
         "2026-11-03": 74.99,
         "2026-11-04": 78.5,
         "2026-11-05": 75.0,
@@ -316,17 +317,18 @@
         "2026-12-29": 71.0,
         "2026-12-30": 71.0,
         "2026-12-31": 71.0,
-        "2027-01-01": 71.0
+        "2027-01-01": 71.0,
+        "2027-01-02": 71.0
       },
       "low_price": 65.0,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "reviews": "bol-score 4,6 van 5",
       "prev_price": 74.99,
       "prev_date": "2026-12-19",
       "ph_ean": "8718696170717",
       "rating": 4.6,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Ring",
@@ -358,7 +360,6 @@
       "url": "https://www.bol.com/nl/nl/p/ring-battery-video-doorbell-speckled-grey-2k-video/9300000269606299/",
       "image": "https://media.s-bol.com/q3Opr92KDlEG/L87BZXw/550x805.jpg",
       "ph": {
-        "2026-11-02": 73.95,
         "2026-11-03": 73.95,
         "2026-11-04": 73.95,
         "2026-11-05": 73.95,
@@ -415,17 +416,18 @@
         "2026-12-29": 44.99,
         "2026-12-30": 49.99,
         "2026-12-31": 64.99,
-        "2027-01-01": 63.99
+        "2027-01-01": 63.99,
+        "2027-01-02": 63.99
       },
       "low_price": 44.99,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "reviews": "bol-score 4,6 van 5",
       "prev_price": 64.99,
       "prev_date": "2026-12-31",
       "ph_ean": "0840414681798",
       "rating": 4.6,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Xiaomi",
@@ -475,14 +477,15 @@
         "2026-12-29": 73.99,
         "2026-12-30": 73.99,
         "2026-12-31": 69.96,
-        "2027-01-01": 69.96
+        "2027-01-01": 69.96,
+        "2027-01-02": 69.96
       },
       "low_price": 69.96,
       "ph_ean": "6932554487522",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01",
+      "levering_check": "2027-01-02",
       "rating": 4.9,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 73.99,
       "prev_date": "2026-12-30"
     },
@@ -527,14 +530,15 @@
         "2026-12-29": 71.5,
         "2026-12-30": 71.5,
         "2026-12-31": 63.89,
-        "2027-01-01": 63.93
+        "2027-01-01": 63.93,
+        "2027-01-02": 63.93
       },
       "low_price": 63.89,
       "ph_ean": "1200130029851",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01",
+      "levering_check": "2027-01-02",
       "rating": 4.6,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 63.89,
       "prev_date": "2026-12-31"
     },
@@ -568,7 +572,6 @@
       "url": "https://www.bol.com/nl/nl/p/nintendo-switch-2-pro-controller-zwart/9300000228511367/",
       "image": "https://media.s-bol.com/nqgOJVoGEoBp/Z6xyBxw/550x392.jpg",
       "ph": {
-        "2026-11-02": 79.99,
         "2026-11-03": 79.99,
         "2026-11-04": 78.0,
         "2026-11-05": 79.99,
@@ -625,17 +628,18 @@
         "2026-12-29": 79.99,
         "2026-12-30": 79.99,
         "2026-12-31": 79.99,
-        "2027-01-01": 79.99
+        "2027-01-01": 79.99,
+        "2027-01-02": 79.99
       },
       "low_price": 69.99,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "reviews": "bol-score 4,9 van 5",
       "prev_price": 77.99,
       "prev_date": "2026-12-25",
       "ph_ean": "0045496321475",
       "rating": 4.9,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Polaroid",
@@ -701,15 +705,16 @@
         "2026-12-29": 79.99,
         "2026-12-30": 79.99,
         "2026-12-31": 79.99,
-        "2027-01-01": 85.0
+        "2027-01-01": 85.0,
+        "2027-01-02": 85.0
       },
       "low_price": 77.0,
       "ph_ean": "9120134285843",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 79.99,
       "prev_date": "2026-12-31",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "soundcore by Anker",
@@ -752,14 +757,15 @@
         "2026-12-29": 89.0,
         "2026-12-30": 88.0,
         "2026-12-31": 88.0,
-        "2027-01-01": 85.0
+        "2027-01-01": 85.0,
+        "2027-01-02": 85.0
       },
       "low_price": 59.0,
       "ph_ean": "0194644230807",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01",
+      "levering_check": "2027-01-02",
       "rating": 4.3,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 88.0,
       "prev_date": "2026-12-31"
     }

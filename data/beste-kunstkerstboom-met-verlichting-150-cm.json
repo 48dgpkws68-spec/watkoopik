@@ -150,15 +150,16 @@
         "2026-12-29": 94.99,
         "2026-12-30": 94.99,
         "2026-12-31": 94.99,
-        "2027-01-01": 97.49
+        "2027-01-01": 97.49,
+        "2027-01-02": 97.49
       },
       "low_price": 54.99,
       "ph_ean": "8721008069357",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 94.99,
       "prev_date": "2026-12-31",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Excellent Trees",
@@ -229,11 +230,11 @@
       },
       "low_price": 139.0,
       "ph_ean": "8720629443379",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 159.0,
       "prev_date": "2026-12-08",
       "levering": "",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Black Box Trees",
@@ -282,13 +283,14 @@
         "2026-12-29": 79.99,
         "2026-12-30": 79.99,
         "2026-12-31": 79.99,
-        "2027-01-01": 79.99
+        "2027-01-01": 79.99,
+        "2027-01-02": 79.99
       },
       "low_price": 79.99,
       "ph_ean": "8720983308932",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01",
-      "synced": "2027-01-01",
+      "levering_check": "2027-01-02",
+      "synced": "2027-01-02",
       "rating": 5.0
     },
     {
@@ -357,16 +359,17 @@
         "2026-12-29": 44.99,
         "2026-12-30": 44.99,
         "2026-12-31": 44.99,
-        "2027-01-01": 44.99
+        "2027-01-01": 44.99,
+        "2027-01-02": 44.99
       },
       "low_price": 44.99,
       "ph_ean": "8718861279382",
       "rating": 4.0,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 45.99,
       "prev_date": "2026-12-26",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Costway",
@@ -422,13 +425,14 @@
         "2026-12-29": 76.99,
         "2026-12-30": 76.99,
         "2026-12-31": 76.99,
-        "2027-01-01": 76.99
+        "2027-01-01": 76.99,
+        "2027-01-02": 76.99
       },
       "low_price": 70.87,
       "rating": 5.0,
-      "synced": "2027-01-01",
-      "levering": "Uiterlijk 8 januari in huis",
-      "levering_check": "2027-01-01",
+      "synced": "2027-01-02",
+      "levering": "Uiterlijk 11 januari in huis",
+      "levering_check": "2027-01-02",
       "prev_price": 70.87,
       "prev_date": "2026-12-26"
     },
@@ -499,13 +503,14 @@
         "2026-12-29": 129.0,
         "2026-12-30": 129.0,
         "2026-12-31": 129.0,
-        "2027-01-01": 129.0
+        "2027-01-01": 129.0,
+        "2027-01-02": 129.0
       },
       "low_price": 99.0,
       "ph_ean": "8721632740134",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "levering": "Uiterlijk 7 januari in huis",
-      "levering_check": "2027-01-01",
+      "levering_check": "2027-01-02",
       "rating": 5.0,
       "prev_price": 99.0,
       "prev_date": "2026-12-19"
@@ -577,13 +582,14 @@
         "2026-12-29": 89.99,
         "2026-12-30": 89.99,
         "2026-12-31": 89.99,
-        "2027-01-01": 89.99
+        "2027-01-01": 89.99,
+        "2027-01-02": 89.99
       },
       "low_price": 89.99,
       "ph_ean": "0602226142160",
-      "synced": "2027-01-01",
-      "levering": "Uiterlijk 13 januari in huis",
-      "levering_check": "2027-01-01"
+      "synced": "2027-01-02",
+      "levering": "Uiterlijk 14 januari in huis",
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Cheqo",
@@ -640,12 +646,13 @@
         "2026-12-29": 64.99,
         "2026-12-30": 64.99,
         "2026-12-31": 64.99,
-        "2027-01-01": 64.99
+        "2027-01-01": 64.99,
+        "2027-01-02": 64.99
       },
       "low_price": 64.99,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "levering": "Uiterlijk 7 januari in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "vidaXL",
@@ -694,13 +701,14 @@
         "2026-12-29": 38.99,
         "2026-12-30": 38.99,
         "2026-12-31": 38.99,
-        "2027-01-01": 38.3
+        "2027-01-01": 38.3,
+        "2027-01-02": 38.3
       },
       "low_price": 38.3,
       "ph_ean": "8720845472498",
       "levering": "Uiterlijk 8 januari in huis",
-      "levering_check": "2027-01-01",
-      "synced": "2027-01-01",
+      "levering_check": "2027-01-02",
+      "synced": "2027-01-02",
       "rating": 4.7,
       "prev_price": 38.99,
       "prev_date": "2026-12-31"
@@ -759,13 +767,14 @@
         "2026-12-29": 53.99,
         "2026-12-30": 53.99,
         "2026-12-31": 53.99,
-        "2027-01-01": 53.99
+        "2027-01-01": 53.99,
+        "2027-01-02": 53.99
       },
       "low_price": 51.29,
       "rating": 3.6,
-      "synced": "2027-01-01",
-      "levering": "Uiterlijk 13 januari in huis",
-      "levering_check": "2027-01-01",
+      "synced": "2027-01-02",
+      "levering": "Uiterlijk 14 januari in huis",
+      "levering_check": "2027-01-02",
       "prev_price": 51.29,
       "prev_date": "2026-12-26"
     }

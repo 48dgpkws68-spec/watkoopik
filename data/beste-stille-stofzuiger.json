@@ -89,15 +89,16 @@
         "2026-12-29": 249.0,
         "2026-12-30": 249.0,
         "2026-12-31": 249.0,
-        "2027-01-01": 249.0
+        "2027-01-01": 249.0,
+        "2027-01-02": 249.0
       },
       "low_price": 202.64,
       "ph_ean": "7333394095967",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 202.64,
       "prev_date": "2026-12-25",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Rowenta",
@@ -177,16 +178,17 @@
         "2026-12-29": 215.95,
         "2026-12-30": 213.79,
         "2026-12-31": 215.95,
-        "2027-01-01": 220.99
+        "2027-01-01": 220.99,
+        "2027-01-02": 220.99
       },
       "low_price": 213.79,
       "ph_ean": "3221614007248",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 215.95,
       "prev_date": "2026-12-31",
       "rating": 4.4,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Rowenta",
@@ -239,14 +241,15 @@
         "2026-12-29": 150.99,
         "2026-12-30": 159.0,
         "2026-12-31": 147.79,
-        "2027-01-01": 149.99
+        "2027-01-01": 149.99,
+        "2027-01-02": 149.99
       },
       "low_price": 141.99,
       "ph_ean": "3221616107298",
       "rating": 3.7,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01",
+      "levering_check": "2027-01-02",
       "prev_price": 147.79,
       "prev_date": "2026-12-31"
     },
@@ -280,9 +283,8 @@
       "bol_title": "AEG VX83-2DB - Stofzuiger met zak - Extreem stil 64 dB - Zeer stille stofzuiger - Sterke zuigkracht - HEPA filtratie - Vacuum cleaner - Harde vloeren en tapijt - Geschikt voor allergieën - 12m actieradius - Denim Blauw - 64 dB",
       "url": "https://www.bol.com/nl/nl/p/aeg-vx83-2db-vx8-3-stofzuiger-met-stofzak-allfloor-denim-blauw-64-db/9300000250725613/",
       "image": "https://media.s-bol.com/BW9kDG7JBgYo/Nxz515K/550x561.jpg",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "ph": {
-        "2026-11-02": 179.0,
         "2026-11-03": 179.0,
         "2026-11-04": 180.79,
         "2026-11-05": 179.0,
@@ -338,7 +340,8 @@
         "2026-12-29": 165.99,
         "2026-12-30": 165.99,
         "2026-12-31": 165.99,
-        "2027-01-01": 174.99
+        "2027-01-01": 174.99,
+        "2027-01-02": 174.99
       },
       "low_price": 156.99,
       "prev_price": 165.99,
@@ -346,7 +349,7 @@
       "ph_ean": "7333394096100",
       "rating": 4.3,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Bosch",
@@ -378,9 +381,8 @@
       "bol_title": "Bosch Prosilence BGS7SIL64 Serie 8 - Stofzuiger zonder zak - Zwart",
       "url": "https://www.bol.com/nl/nl/p/bosch-relaxx-x-bgs7sil64-stofzuiger-zonder-zak/9200000082583251/",
       "image": "https://media.s-bol.com/B9y96Wq2jK1x/y8n6NEw/550x623.jpg",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "ph": {
-        "2026-11-02": 314.95,
         "2026-11-03": 314.95,
         "2026-11-04": 314.95,
         "2026-11-05": 314.95,
@@ -437,7 +439,8 @@
         "2026-12-29": 314.95,
         "2026-12-30": 329.0,
         "2026-12-31": 329.0,
-        "2027-01-01": 314.95
+        "2027-01-01": 314.95,
+        "2027-01-02": 314.95
       },
       "low_price": 314.95,
       "ph_ean": "4242002997957",
@@ -445,12 +448,12 @@
       "prev_price": 329.0,
       "prev_date": "2026-12-31",
       "levering": "Op voorraad. Voor 23:59 uur besteld, woensdag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Rowenta",
       "name": "Silence Force RO7450",
-      "price": 163.99,
+      "price": 157.99,
       "score": 8.6,
       "label": null,
       "reviews": "bol-score 4,3 van 5",
@@ -478,7 +481,6 @@
       "url": "https://www.bol.com/nl/nl/p/rowenta-silence-force-ro7450-stofzuiger-met-zak/9300000045751230/",
       "image": "https://media.s-bol.com/VoVgp3GD8LLW/vgxq7jV/436x840.jpg",
       "ph": {
-        "2026-11-02": 192.0,
         "2026-11-03": 192.0,
         "2026-11-04": 192.0,
         "2026-11-05": 192.0,
@@ -535,16 +537,17 @@
         "2026-12-29": 152.47,
         "2026-12-30": 152.47,
         "2026-12-31": 153.36,
-        "2027-01-01": 163.99
+        "2027-01-01": 163.99,
+        "2027-01-02": 157.99
       },
       "low_price": 152.47,
-      "synced": "2027-01-01",
-      "prev_price": 153.36,
-      "prev_date": "2026-12-31",
+      "synced": "2027-01-02",
+      "prev_price": 163.99,
+      "prev_date": "2027-01-01",
       "ph_ean": "3221616020238",
       "rating": 4.3,
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Bosch",
@@ -612,15 +615,16 @@
         "2026-12-29": 203.75,
         "2026-12-30": 203.75,
         "2026-12-31": 203.75,
-        "2027-01-01": 203.75
+        "2027-01-01": 203.75,
+        "2027-01-02": 203.75
       },
       "low_price": 159.99,
       "ph_ean": "4242005580828",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 200.0,
       "prev_date": "2026-12-27",
       "levering": "Op voorraad. Voor 23:59 uur besteld, dinsdag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Nilfisk",
@@ -652,9 +656,8 @@
       "bol_title": "Nilfisk Elite RCL14E08A2  - Stofzuiger met zak",
       "url": "https://www.bol.com/nl/nl/p/nilfisk-elite-rcl14e08a2-stofzuiger-met-zak/9200000083927729/",
       "image": "https://media.s-bol.com/qJqrwzGxQ2p/550x394.jpg",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "ph": {
-        "2026-11-02": 299.0,
         "2026-11-03": 299.0,
         "2026-11-04": 299.0,
         "2026-11-05": 299.0,
@@ -711,7 +714,8 @@
         "2026-12-29": 179.0,
         "2026-12-30": 159.0,
         "2026-12-31": 213.01,
-        "2027-01-01": 155.03
+        "2027-01-01": 155.03,
+        "2027-01-02": 155.03
       },
       "low_price": 155.03,
       "prev_price": 213.01,
@@ -719,7 +723,7 @@
       "ph_ean": "5715492189601",
       "rating": 4.4,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Electrolux",
@@ -752,7 +756,6 @@
       "url": "https://www.bol.com/nl/nl/p/electrolux-pd82-4st-3-5-l-cilinderstofzuiger-droog-600-w-stofzak/9300000027425947/",
       "image": "https://media.s-bol.com/JADK1wnyzl2K/mw8D05O/550x463.jpg",
       "ph": {
-        "2026-11-02": 168.54,
         "2026-11-03": 187.11,
         "2026-11-04": 194.74,
         "2026-11-05": 194.74,
@@ -809,16 +812,17 @@
         "2026-12-29": 167.42,
         "2026-12-30": 167.36,
         "2026-12-31": 187.11,
-        "2027-01-01": 189.0
+        "2027-01-01": 189.0,
+        "2027-01-02": 189.0
       },
       "low_price": 157.79,
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "prev_price": 187.11,
       "prev_date": "2026-12-31",
       "ph_ean": "7332543693887",
       "rating": 3.8,
       "levering": "Op voorraad. Voor 23:59 uur besteld, maandag in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     },
     {
       "brand": "Tomado",
@@ -850,9 +854,8 @@
       "bol_title": "Tomado TVC3003B - Krachtige stofzuiger met zak - Extra stil - HEPA 13 filter - 12 meter bereik - Zwart",
       "url": "https://www.bol.com/nl/nl/p/tomado-tvc3003b-krachtige-stofzuiger-met-zak-hepa-13-filter-snoerlengte-9-meter-zwart/9300000007240498/",
       "image": "https://media.s-bol.com/g0BXVGg3QAZ3/Y6GJvQA/550x726.jpg",
-      "synced": "2027-01-01",
+      "synced": "2027-01-02",
       "ph": {
-        "2026-11-02": 69.0,
         "2026-11-03": 69.0,
         "2026-11-04": 69.0,
         "2026-11-05": 69.0,
@@ -909,7 +912,8 @@
         "2026-12-29": 69.0,
         "2026-12-30": 69.0,
         "2026-12-31": 62.0,
-        "2027-01-01": 62.0
+        "2027-01-01": 62.0,
+        "2027-01-02": 62.0
       },
       "low_price": 59.99,
       "prev_price": 69.0,
@@ -917,7 +921,7 @@
       "ph_ean": "8712876500622",
       "rating": 4.5,
       "levering": "Uiterlijk 6 januari in huis",
-      "levering_check": "2027-01-01"
+      "levering_check": "2027-01-02"
     }
   ],
   "guide": [
