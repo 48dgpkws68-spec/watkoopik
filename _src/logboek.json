@@ -904,7 +904,7 @@
     "bron": "data"
    }
   ],
-  "_tot": "8c765a53423a56827c7f136788a42ed75cdafddd",
+  "_tot": "5d054841dad527e3c050c054fda40b13194ce146",
   "_ps": [
    {
     "brand": "Roborock",
@@ -914,7 +914,7 @@
    {
     "brand": "Dreame",
     "name": "L40s Pro Ultra",
-    "ean": "6977328066190"
+    "ean": "6977328066206"
    },
    {
     "brand": "Dreame",
@@ -1929,9 +1929,17 @@
     "t": "nr1",
     "van": "Scan 3XS Systems Elite Stage 4 (Ryzen 5 7500X3D, RTX 5070)",
     "naar": "AZZA Prime Gaming PC (Ryzen 7 7800X3D, RTX 5070)"
+   },
+   {
+    "d": "2027-01-02",
+    "t": "vervangen",
+    "uit": "Lenovo LOQ Tower 26ADR10 91DF004AMH (Ryzen 7 8745HX, RTX 5060)",
+    "in": "MSI Pano Gaming PC (Ryzen 7 5700X, RTX 5060)",
+    "plek": 9,
+    "paar": true
    }
   ],
-  "_tot": "8c765a53423a56827c7f136788a42ed75cdafddd",
+  "_tot": "5d054841dad527e3c050c054fda40b13194ce146",
   "_ps": [
    {
     "brand": "AZZA",
@@ -1974,9 +1982,9 @@
     "ean": "0199274389871"
    },
    {
-    "brand": "Lenovo",
-    "name": "LOQ Tower 26ADR10 91DF004AMH (Ryzen 7 8745HX, RTX 5060)",
-    "ean": "0199275159718"
+    "brand": "MSI",
+    "name": "Pano Gaming PC (Ryzen 7 5700X, RTX 5060)",
+    "ean": "8721447841897"
    },
    {
     "brand": "Scan",
