@@ -953,3 +953,9 @@ Formaat: slug | cat | query | titel | emoji
 [x] beste-krachtstation-onder-500-euro | sport | krachtstation | De 10 beste krachtstations onder 500 euro van 2027 | 🏋️ (google_wacht)
 [x] beste-laptop-onder-700-euro | computer | laptop | De 10 beste laptops onder 700 euro van 2027 | 💻 (google_wacht, januari-uitverkoop)
 [x] beste-matras-140x200-onder-200-euro | slapen | matras 140x200 | De 10 beste matrassen 140x200 onder 200 euro van 2027 | 🛏️ (google_wacht)
+
+# ChatGPT-spoor ochtendrun 2 jan 2027: seizoenswissel (slapen + goede voornemens, bedrag in titel)
+[x] beste-hoofdkussen-zijslaper-onder-50-euro | slapen | hoofdkussen zijslaper | De 10 beste hoofdkussens voor zijslapers onder 50 euro van 2026 | 🛏️ (google_wacht)
+[x] beste-dekbed-allergie-onder-100-euro | slapen | anti allergie dekbed | De 10 beste anti-allergie dekbedden onder 100 euro van 2026 | 🛏️ (google_wacht)
+[x] beste-topper-zijslaper-onder-100-euro | slapen | topper zijslaper | De 10 beste toppers voor zijslapers onder 100 euro van 2026 | 🛏️ (google_wacht)
+[x] beste-hometrainer-met-rugleuning-onder-300-euro | sport | hometrainer met rugleuning | De 10 beste hometrainers met rugleuning onder 300 euro van 2026 | 🚴 (google_wacht)
